@@ -4,62 +4,69 @@
 part of 'integrations_create_integration_store.dart';
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription();
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionString(json);
+      return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionString(
+          json);
     }
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObjectModel(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionString
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription {
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription {
   final String value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionString(this.value);
-  @override Object? toJson() => value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescription {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDescriptionObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

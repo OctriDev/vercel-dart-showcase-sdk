@@ -8,26 +8,37 @@ part of 'inline.dart';
 class CreateDeploymentRequestBodyGitMetadata implements SdkJsonModel {
   /// The git repository's remote origin url
   final String? remoteUrl;
+
   /// The name of the author of the commit
   final String? commitAuthorName;
+
   /// The email of the author of the commit
   final String? commitAuthorEmail;
+
   /// The commit message
   final String? commitMessage;
+
   /// The branch on which the commit was made
   final String? commitRef;
+
   /// The hash of the commit
   final String? commitSha;
+
   /// Whether or not there have been modifications to the working tree since the latest commit
   final bool? dirty;
+
   /// True if process.env.CI was set when deploying
   final bool? ci;
+
   /// The type of CI system used
   final String? ciType;
+
   /// The username used for the Git Provider (e.g. GitHub) if their CI (e.g. GitHub Actions) was used, if available
   final String? ciGitProviderUsername;
+
   /// The visibility of the Git repository if their CI (e.g. GitHub Actions) was used, if available
   final String? ciGitRepoVisibility;
+
   /// Path of the deployed directory relative to the detected git repository root. Empty string when deploying from the
   /// repository root.
   final String? rootDirectory;
@@ -75,64 +86,89 @@ class CreateDeploymentRequestBodyGitMetadata implements SdkJsonModel {
     Object? ciGitProviderUsername = sdkOmittedValue,
     Object? ciGitRepoVisibility = sdkOmittedValue,
     Object? rootDirectory = sdkOmittedValue,
-  }) => CreateDeploymentRequestBodyGitMetadata(
-    remoteUrl: identical(remoteUrl, sdkOmittedValue) ? this.remoteUrl : remoteUrl as String?,
-    commitAuthorName: identical(
-      commitAuthorName,
-      sdkOmittedValue,
-    ) ? this.commitAuthorName : commitAuthorName as String?,
-    commitAuthorEmail: identical(
-      commitAuthorEmail,
-      sdkOmittedValue,
-    ) ? this.commitAuthorEmail : commitAuthorEmail as String?,
-    commitMessage: identical(commitMessage, sdkOmittedValue) ? this.commitMessage : commitMessage as String?,
-    commitRef: identical(commitRef, sdkOmittedValue) ? this.commitRef : commitRef as String?,
-    commitSha: identical(commitSha, sdkOmittedValue) ? this.commitSha : commitSha as String?,
-    dirty: identical(dirty, sdkOmittedValue) ? this.dirty : dirty as bool?,
-    ci: identical(ci, sdkOmittedValue) ? this.ci : ci as bool?,
-    ciType: identical(ciType, sdkOmittedValue) ? this.ciType : ciType as String?,
-    ciGitProviderUsername: identical(
-      ciGitProviderUsername,
-      sdkOmittedValue,
-    ) ? this.ciGitProviderUsername : ciGitProviderUsername as String?,
-    ciGitRepoVisibility: identical(
-      ciGitRepoVisibility,
-      sdkOmittedValue,
-    ) ? this.ciGitRepoVisibility : ciGitRepoVisibility as String?,
-    rootDirectory: identical(rootDirectory, sdkOmittedValue) ? this.rootDirectory : rootDirectory as String?,
-  );
+  }) =>
+      CreateDeploymentRequestBodyGitMetadata(
+        remoteUrl: identical(remoteUrl, sdkOmittedValue)
+            ? this.remoteUrl
+            : remoteUrl as String?,
+        commitAuthorName: identical(
+          commitAuthorName,
+          sdkOmittedValue,
+        )
+            ? this.commitAuthorName
+            : commitAuthorName as String?,
+        commitAuthorEmail: identical(
+          commitAuthorEmail,
+          sdkOmittedValue,
+        )
+            ? this.commitAuthorEmail
+            : commitAuthorEmail as String?,
+        commitMessage: identical(commitMessage, sdkOmittedValue)
+            ? this.commitMessage
+            : commitMessage as String?,
+        commitRef: identical(commitRef, sdkOmittedValue)
+            ? this.commitRef
+            : commitRef as String?,
+        commitSha: identical(commitSha, sdkOmittedValue)
+            ? this.commitSha
+            : commitSha as String?,
+        dirty: identical(dirty, sdkOmittedValue) ? this.dirty : dirty as bool?,
+        ci: identical(ci, sdkOmittedValue) ? this.ci : ci as bool?,
+        ciType: identical(ciType, sdkOmittedValue)
+            ? this.ciType
+            : ciType as String?,
+        ciGitProviderUsername: identical(
+          ciGitProviderUsername,
+          sdkOmittedValue,
+        )
+            ? this.ciGitProviderUsername
+            : ciGitProviderUsername as String?,
+        ciGitRepoVisibility: identical(
+          ciGitRepoVisibility,
+          sdkOmittedValue,
+        )
+            ? this.ciGitRepoVisibility
+            : ciGitRepoVisibility as String?,
+        rootDirectory: identical(rootDirectory, sdkOmittedValue)
+            ? this.rootDirectory
+            : rootDirectory as String?,
+      );
 
-  factory CreateDeploymentRequestBodyGitMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestBodyGitMetadata(
-    remoteUrl: json['remoteUrl'] as String?,
-    commitAuthorName: json['commitAuthorName'] as String?,
-    commitAuthorEmail: json['commitAuthorEmail'] as String?,
-    commitMessage: json['commitMessage'] as String?,
-    commitRef: json['commitRef'] as String?,
-    commitSha: json['commitSha'] as String?,
-    dirty: json['dirty'] as bool?,
-    ci: json['ci'] as bool?,
-    ciType: json['ciType'] as String?,
-    ciGitProviderUsername: json['ciGitProviderUsername'] as String?,
-    ciGitRepoVisibility: json['ciGitRepoVisibility'] as String?,
-    rootDirectory: json['rootDirectory'] as String?,
-  ), json);
+  factory CreateDeploymentRequestBodyGitMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestBodyGitMetadata(
+            remoteUrl: json['remoteUrl'] as String?,
+            commitAuthorName: json['commitAuthorName'] as String?,
+            commitAuthorEmail: json['commitAuthorEmail'] as String?,
+            commitMessage: json['commitMessage'] as String?,
+            commitRef: json['commitRef'] as String?,
+            commitSha: json['commitSha'] as String?,
+            dirty: json['dirty'] as bool?,
+            ci: json['ci'] as bool?,
+            ciType: json['ciType'] as String?,
+            ciGitProviderUsername: json['ciGitProviderUsername'] as String?,
+            ciGitRepoVisibility: json['ciGitRepoVisibility'] as String?,
+            rootDirectory: json['rootDirectory'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (remoteUrl case final value?) 'remoteUrl': value,
-    if (commitAuthorName case final value?) 'commitAuthorName': value,
-    if (commitAuthorEmail case final value?) 'commitAuthorEmail': value,
-    if (commitMessage case final value?) 'commitMessage': value,
-    if (commitRef case final value?) 'commitRef': value,
-    if (commitSha case final value?) 'commitSha': value,
-    if (dirty case final value?) 'dirty': value,
-    if (ci case final value?) 'ci': value,
-    if (ciType case final value?) 'ciType': value,
-    if (ciGitProviderUsername case final value?) 'ciGitProviderUsername': value,
-    if (ciGitRepoVisibility case final value?) 'ciGitRepoVisibility': value,
-    if (rootDirectory case final value?) 'rootDirectory': value,
-  };
+        if (remoteUrl case final value?) 'remoteUrl': value,
+        if (commitAuthorName case final value?) 'commitAuthorName': value,
+        if (commitAuthorEmail case final value?) 'commitAuthorEmail': value,
+        if (commitMessage case final value?) 'commitMessage': value,
+        if (commitRef case final value?) 'commitRef': value,
+        if (commitSha case final value?) 'commitSha': value,
+        if (dirty case final value?) 'dirty': value,
+        if (ci case final value?) 'ci': value,
+        if (ciType case final value?) 'ciType': value,
+        if (ciGitProviderUsername case final value?)
+          'ciGitProviderUsername': value,
+        if (ciGitRepoVisibility case final value?) 'ciGitRepoVisibility': value,
+        if (rootDirectory case final value?) 'rootDirectory': value,
+      };
 }
 
 /// Project settings that will be applied to the deployment. It is required for the first deployment of a project and
@@ -141,25 +177,35 @@ class CreateDeploymentRequestBodyProjectSettings implements SdkJsonModel {
   /// The build command for this project. When `null` is used this value will be automatically detected
   final String? buildCommand;
   final String? commandForIgnoringBuildStep;
+
   /// The dev command for this project. When `null` is used this value will be automatically detected
   final String? devCommand;
+
   /// The framework that is being used for this project. When `null` is used no framework is selected
   final CreateDeploymentRequestBodyProjectSettingsFramework? framework;
+
   /// The install command for this project. When `null` is used this value will be automatically detected
   final String? installCommand;
+
   /// Override the Node.js version that should be used for this deployment
   final CreateDeploymentRequestBodyProjectSettingsNodeVersion? nodeVersion;
+
   /// The output directory of the project. When `null` is used this value will be automatically detected
   final String? outputDirectory;
+
   /// The name of a directory or relative path to the source code of your project. When `null` is used it will default
   /// to the project root
   final String? rootDirectory;
+
   /// The region to deploy Serverless Functions in this project
   final String? serverlessFunctionRegion;
+
   /// Opts-out of the message prompting a CLI user to connect a Git repository in `vercel link`.
   final bool? skipGitConnectDuringLink;
+
   /// Indicates if there are source files outside of the root directory, typically used for monorepos
   final bool? sourceFilesOutsideRootDirectory;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -204,129 +250,179 @@ class CreateDeploymentRequestBodyProjectSettings implements SdkJsonModel {
     Object? serverlessFunctionRegion = sdkOmittedValue,
     Object? skipGitConnectDuringLink = sdkOmittedValue,
     Object? sourceFilesOutsideRootDirectory = sdkOmittedValue,
-  }) => CreateDeploymentRequestBodyProjectSettings(
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    commandForIgnoringBuildStep: identical(
-      commandForIgnoringBuildStep,
-      sdkOmittedValue,
-    ) ? this.commandForIgnoringBuildStep : commandForIgnoringBuildStep as String?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as CreateDeploymentRequestBodyProjectSettingsFramework?,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as CreateDeploymentRequestBodyProjectSettingsNodeVersion?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    rootDirectory: identical(rootDirectory, sdkOmittedValue) ? this.rootDirectory : rootDirectory as String?,
-    serverlessFunctionRegion: identical(
-      serverlessFunctionRegion,
-      sdkOmittedValue,
-    ) ? this.serverlessFunctionRegion : serverlessFunctionRegion as String?,
-    skipGitConnectDuringLink: identical(
-      skipGitConnectDuringLink,
-      sdkOmittedValue,
-    ) ? this.skipGitConnectDuringLink : skipGitConnectDuringLink as bool?,
-    sourceFilesOutsideRootDirectory: identical(
-      sourceFilesOutsideRootDirectory,
-      sdkOmittedValue,
-    ) ? this.sourceFilesOutsideRootDirectory : sourceFilesOutsideRootDirectory as bool?,
-    clear: clear,
-  );
+  }) =>
+      CreateDeploymentRequestBodyProjectSettings(
+        buildCommand: identical(buildCommand, sdkOmittedValue)
+            ? this.buildCommand
+            : buildCommand as String?,
+        commandForIgnoringBuildStep: identical(
+          commandForIgnoringBuildStep,
+          sdkOmittedValue,
+        )
+            ? this.commandForIgnoringBuildStep
+            : commandForIgnoringBuildStep as String?,
+        devCommand: identical(devCommand, sdkOmittedValue)
+            ? this.devCommand
+            : devCommand as String?,
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework as CreateDeploymentRequestBodyProjectSettingsFramework?,
+        installCommand: identical(installCommand, sdkOmittedValue)
+            ? this.installCommand
+            : installCommand as String?,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion
+                as CreateDeploymentRequestBodyProjectSettingsNodeVersion?,
+        outputDirectory: identical(outputDirectory, sdkOmittedValue)
+            ? this.outputDirectory
+            : outputDirectory as String?,
+        rootDirectory: identical(rootDirectory, sdkOmittedValue)
+            ? this.rootDirectory
+            : rootDirectory as String?,
+        serverlessFunctionRegion: identical(
+          serverlessFunctionRegion,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionRegion
+            : serverlessFunctionRegion as String?,
+        skipGitConnectDuringLink: identical(
+          skipGitConnectDuringLink,
+          sdkOmittedValue,
+        )
+            ? this.skipGitConnectDuringLink
+            : skipGitConnectDuringLink as bool?,
+        sourceFilesOutsideRootDirectory: identical(
+          sourceFilesOutsideRootDirectory,
+          sdkOmittedValue,
+        )
+            ? this.sourceFilesOutsideRootDirectory
+            : sourceFilesOutsideRootDirectory as bool?,
+        clear: clear,
+      );
 
-  factory CreateDeploymentRequestBodyProjectSettings.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestBodyProjectSettings(
-    buildCommand: json['buildCommand'] as String?,
-    commandForIgnoringBuildStep: json['commandForIgnoringBuildStep'] as String?,
-    devCommand: json['devCommand'] as String?,
-    framework: json['framework'] != null
-      ? CreateDeploymentRequestBodyProjectSettingsFramework.fromJson(json['framework'] as String)
-      : null,
-    installCommand: json['installCommand'] as String?,
-    nodeVersion: json['nodeVersion'] != null
-      ? CreateDeploymentRequestBodyProjectSettingsNodeVersion.fromJson(json['nodeVersion'] as String)
-      : null,
-    outputDirectory: json['outputDirectory'] as String?,
-    rootDirectory: json['rootDirectory'] as String?,
-    serverlessFunctionRegion: json['serverlessFunctionRegion'] as String?,
-    skipGitConnectDuringLink: json['skipGitConnectDuringLink'] as bool?,
-    sourceFilesOutsideRootDirectory: json['sourceFilesOutsideRootDirectory'] as bool?,
-  ), json);
+  factory CreateDeploymentRequestBodyProjectSettings.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestBodyProjectSettings(
+            buildCommand: json['buildCommand'] as String?,
+            commandForIgnoringBuildStep:
+                json['commandForIgnoringBuildStep'] as String?,
+            devCommand: json['devCommand'] as String?,
+            framework: json['framework'] != null
+                ? CreateDeploymentRequestBodyProjectSettingsFramework.fromJson(
+                    json['framework'] as String)
+                : null,
+            installCommand: json['installCommand'] as String?,
+            nodeVersion: json['nodeVersion'] != null
+                ? CreateDeploymentRequestBodyProjectSettingsNodeVersion
+                    .fromJson(json['nodeVersion'] as String)
+                : null,
+            outputDirectory: json['outputDirectory'] as String?,
+            rootDirectory: json['rootDirectory'] as String?,
+            serverlessFunctionRegion:
+                json['serverlessFunctionRegion'] as String?,
+            skipGitConnectDuringLink: json['skipGitConnectDuringLink'] as bool?,
+            sourceFilesOutsideRootDirectory:
+                json['sourceFilesOutsideRootDirectory'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(
-      clear,
-      const {
-        'buildCommand',
-        'commandForIgnoringBuildStep',
-        'devCommand',
-        'framework',
-        'installCommand',
-        'outputDirectory',
-        'rootDirectory',
-        'serverlessFunctionRegion',
-      },
-    ),
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (commandForIgnoringBuildStep case final value?) 'commandForIgnoringBuildStep': value,
-    if (devCommand case final value?) 'devCommand': value,
-    if (framework case final value?) 'framework': value.toJson(),
-    if (installCommand case final value?) 'installCommand': value,
-    if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (rootDirectory case final value?) 'rootDirectory': value,
-    if (serverlessFunctionRegion case final value?) 'serverlessFunctionRegion': value,
-    if (skipGitConnectDuringLink case final value?) 'skipGitConnectDuringLink': value,
-    if (sourceFilesOutsideRootDirectory case final value?) 'sourceFilesOutsideRootDirectory': value,
-  };
+        ...sdkClearedFields(
+          clear,
+          const {
+            'buildCommand',
+            'commandForIgnoringBuildStep',
+            'devCommand',
+            'framework',
+            'installCommand',
+            'outputDirectory',
+            'rootDirectory',
+            'serverlessFunctionRegion',
+          },
+        ),
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (commandForIgnoringBuildStep case final value?)
+          'commandForIgnoringBuildStep': value,
+        if (devCommand case final value?) 'devCommand': value,
+        if (framework case final value?) 'framework': value.toJson(),
+        if (installCommand case final value?) 'installCommand': value,
+        if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (rootDirectory case final value?) 'rootDirectory': value,
+        if (serverlessFunctionRegion case final value?)
+          'serverlessFunctionRegion': value,
+        if (skipGitConnectDuringLink case final value?)
+          'skipGitConnectDuringLink': value,
+        if (sourceFilesOutsideRootDirectory case final value?)
+          'sourceFilesOutsideRootDirectory': value,
+      };
 }
 
 class CreateDeploymentRequestBody implements SdkJsonModel {
   /// Selects a custom build machine for this deployment without changing project settings.
   final CreateDeploymentRequestBodyBuildMachine? buildMachine;
+
   /// The slug or ID of a custom environment to deploy to, overriding the default target environment. When omitted, the
   /// deployment targets the environment inferred from the branch (production or preview).
   final String? customEnvironmentSlugOrId;
+
   /// The ID of an existing deployment to redeploy. All project settings and environment variables are inherited from
   /// the original unless explicitly overridden in this request. The redeployment gets a new ID, URL, and build.
   final String? deploymentId;
+
   /// The files to include in the deployment. Each entry is either an inlined file (with `data` and `encoding`) or a
   /// reference to a previously uploaded file (with `sha` and `size`). Required for non-git deployments. Cannot be used
   /// together with `gitSource`.
   final List<CreateDeploymentRequestFilesItem>? files;
+
   /// Available only to Vercel platform accounts. A read-only GitHub access token scoped to the requested repository.
   /// Use a token with a lifetime of 24 hours or less that remains valid until source retrieval completes.
   final String? gitAccessToken;
+
   /// Populates initial git metadata for different git providers.
   final CreateDeploymentRequestBodyGitMetadata? gitMetadata;
+
   /// Defines the Git Repository source to be deployed. This property can not be used in combination with `files`.
   final CreateDeploymentRequestGitSource? gitSource;
+
   /// An object containing the deployment's metadata. Multiple key-value pairs can be attached to a deployment. For
   /// deployments created with a Cursor Origin `gitSource`, Vercel automatically adds `cursorOriginDeployment`,
   /// `cursorOriginCommitSha`, `cursorOriginCommitRef`, `cursorOriginCommitMessage`, `cursorOriginCommitAuthorName`,
   /// `cursorOriginCommitAuthorEmail` when available, `cursorOriginOwner`, `cursorOriginRepo`, `cursorOriginRepoId`, and
   /// `cursorOriginPrId` for pull request deployments.
   final Map<String, String>? meta;
+
   /// The monorepo manager that is being used for this deployment. When `null` is used no monorepo manager is selected
   final String? monorepoManager;
+
   /// A string with the project name used in the deployment URL
   final String name;
+
   /// The target project identifier in which the deployment will be created. When defined, this parameter overrides name
   final String? project;
+
   /// Project settings that will be applied to the deployment. It is required for the first deployment of a project and
   /// will be saved for any following deployments
   final CreateDeploymentRequestBodyProjectSettings? projectSettings;
+
   /// Either not defined, `staging`, `production`, or a custom environment identifier. If `staging`, a staging alias in
   /// the format `&lt;project&gt;-&lt;team&gt;.vercel.app` will be assigned. If `production`, any aliases defined in
   /// `alias` will be assigned. If omitted, the target will be `preview`.
   final String? target;
+
   /// When `true` and `deploymentId` is passed in, the sha from the previous deployment's `gitSource` is removed forcing
   /// the latest commit to be used.
   final bool? withLatestCommit;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -380,79 +476,121 @@ class CreateDeploymentRequestBody implements SdkJsonModel {
     Object? projectSettings = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? withLatestCommit = sdkOmittedValue,
-  }) => CreateDeploymentRequestBody(
-    buildMachine: identical(
-      buildMachine,
-      sdkOmittedValue,
-    ) ? this.buildMachine : buildMachine as CreateDeploymentRequestBodyBuildMachine?,
-    customEnvironmentSlugOrId: identical(
-      customEnvironmentSlugOrId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlugOrId : customEnvironmentSlugOrId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    files: identical(files, sdkOmittedValue) ? this.files : files as List<CreateDeploymentRequestFilesItem>?,
-    gitAccessToken: identical(gitAccessToken, sdkOmittedValue) ? this.gitAccessToken : gitAccessToken as String?,
-    gitMetadata: identical(
-      gitMetadata,
-      sdkOmittedValue,
-    ) ? this.gitMetadata : gitMetadata as CreateDeploymentRequestBodyGitMetadata?,
-    gitSource: identical(gitSource, sdkOmittedValue) ? this.gitSource : gitSource as CreateDeploymentRequestGitSource?,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    projectSettings: identical(
-      projectSettings,
-      sdkOmittedValue,
-    ) ? this.projectSettings : projectSettings as CreateDeploymentRequestBodyProjectSettings?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    withLatestCommit: identical(withLatestCommit, sdkOmittedValue) ? this.withLatestCommit : withLatestCommit as bool?,
-    clear: clear,
-  );
+  }) =>
+      CreateDeploymentRequestBody(
+        buildMachine: identical(
+          buildMachine,
+          sdkOmittedValue,
+        )
+            ? this.buildMachine
+            : buildMachine as CreateDeploymentRequestBodyBuildMachine?,
+        customEnvironmentSlugOrId: identical(
+          customEnvironmentSlugOrId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentSlugOrId
+            : customEnvironmentSlugOrId as String?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        files: identical(files, sdkOmittedValue)
+            ? this.files
+            : files as List<CreateDeploymentRequestFilesItem>?,
+        gitAccessToken: identical(gitAccessToken, sdkOmittedValue)
+            ? this.gitAccessToken
+            : gitAccessToken as String?,
+        gitMetadata: identical(
+          gitMetadata,
+          sdkOmittedValue,
+        )
+            ? this.gitMetadata
+            : gitMetadata as CreateDeploymentRequestBodyGitMetadata?,
+        gitSource: identical(gitSource, sdkOmittedValue)
+            ? this.gitSource
+            : gitSource as CreateDeploymentRequestGitSource?,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String?,
+        projectSettings: identical(
+          projectSettings,
+          sdkOmittedValue,
+        )
+            ? this.projectSettings
+            : projectSettings as CreateDeploymentRequestBodyProjectSettings?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        withLatestCommit: identical(withLatestCommit, sdkOmittedValue)
+            ? this.withLatestCommit
+            : withLatestCommit as bool?,
+        clear: clear,
+      );
 
-  factory CreateDeploymentRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateDeploymentRequestBody(
-    buildMachine: json['buildMachine'] != null
-      ? CreateDeploymentRequestBodyBuildMachine.fromJson(json['buildMachine'] as String)
-      : null,
-    customEnvironmentSlugOrId: json['customEnvironmentSlugOrId'] as String?,
-    deploymentId: json['deploymentId'] as String?,
-    files: (json['files'] as List?)?.map((e) => CreateDeploymentRequestFilesItem.fromJson(e)).toList(),
-    gitAccessToken: json['gitAccessToken'] as String?,
-    gitMetadata: json['gitMetadata'] != null ? CreateDeploymentRequestBodyGitMetadata.fromJson(
-      json['gitMetadata'] as Map<String, dynamic>
-    ) : null,
-    gitSource: json['gitSource'] != null ? CreateDeploymentRequestGitSource.fromJson(json['gitSource']) : null,
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    project: json['project'] as String?,
-    projectSettings: json['projectSettings'] != null ? CreateDeploymentRequestBodyProjectSettings.fromJson(
-      json['projectSettings'] as Map<String, dynamic>
-    ) : null,
-    target: json['target'] as String?,
-    withLatestCommit: json['withLatestCommit'] as bool?,
-  ), json);
+  factory CreateDeploymentRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestBody(
+            buildMachine: json['buildMachine'] != null
+                ? CreateDeploymentRequestBodyBuildMachine.fromJson(
+                    json['buildMachine'] as String)
+                : null,
+            customEnvironmentSlugOrId:
+                json['customEnvironmentSlugOrId'] as String?,
+            deploymentId: json['deploymentId'] as String?,
+            files: (json['files'] as List?)
+                ?.map((e) => CreateDeploymentRequestFilesItem.fromJson(e))
+                .toList(),
+            gitAccessToken: json['gitAccessToken'] as String?,
+            gitMetadata: json['gitMetadata'] != null
+                ? CreateDeploymentRequestBodyGitMetadata.fromJson(
+                    json['gitMetadata'] as Map<String, dynamic>)
+                : null,
+            gitSource: json['gitSource'] != null
+                ? CreateDeploymentRequestGitSource.fromJson(json['gitSource'])
+                : null,
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            project: json['project'] as String?,
+            projectSettings: json['projectSettings'] != null
+                ? CreateDeploymentRequestBodyProjectSettings.fromJson(
+                    json['projectSettings'] as Map<String, dynamic>)
+                : null,
+            target: json['target'] as String?,
+            withLatestCommit: json['withLatestCommit'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'monorepoManager'}),
-    if (buildMachine case final value?) 'buildMachine': value.toJson(),
-    if (customEnvironmentSlugOrId case final value?) 'customEnvironmentSlugOrId': value,
-    if (deploymentId case final value?) 'deploymentId': value,
-    if (files case final value?) 'files': value.map((item) => item.toJson()).toList(),
-    if (gitAccessToken case final value?) 'gitAccessToken': value,
-    if (gitMetadata case final value?) 'gitMetadata': value.toJson(),
-    if (gitSource case final value?) 'gitSource': value.toJson(),
-    if (meta case final value?) 'meta': value,
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (project case final value?) 'project': value,
-    if (projectSettings case final value?) 'projectSettings': value.toJson(),
-    if (target case final value?) 'target': value,
-    if (withLatestCommit case final value?) 'withLatestCommit': value,
-  };
+        ...sdkClearedFields(clear, const {'monorepoManager'}),
+        if (buildMachine case final value?) 'buildMachine': value.toJson(),
+        if (customEnvironmentSlugOrId case final value?)
+          'customEnvironmentSlugOrId': value,
+        if (deploymentId case final value?) 'deploymentId': value,
+        if (files case final value?)
+          'files': value.map((item) => item.toJson()).toList(),
+        if (gitAccessToken case final value?) 'gitAccessToken': value,
+        if (gitMetadata case final value?) 'gitMetadata': value.toJson(),
+        if (gitSource case final value?) 'gitSource': value.toJson(),
+        if (meta case final value?) 'meta': value,
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (project case final value?) 'project': value,
+        if (projectSettings case final value?)
+          'projectSettings': value.toJson(),
+        if (target case final value?) 'target': value,
+        if (withLatestCommit case final value?) 'withLatestCommit': value,
+      };
 }
 
 /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
@@ -460,27 +598,35 @@ class CancelDeploymentResponseAliasError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const CancelDeploymentResponseAliasError({required this.code, required this.message});
+  const CancelDeploymentResponseAliasError(
+      {required this.code, required this.message});
 
-  CancelDeploymentResponseAliasError Function({String code, String message}) get copyWith => _copyWith;
+  CancelDeploymentResponseAliasError Function({String code, String message})
+      get copyWith => _copyWith;
 
   CancelDeploymentResponseAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CancelDeploymentResponseAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CancelDeploymentResponseAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CancelDeploymentResponseAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CancelDeploymentResponseAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }

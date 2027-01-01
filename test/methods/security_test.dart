@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/security.dart' as security_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -32,11 +33,11 @@ void main() {
         config,
         projectId: 'project-1',
         domain: 'domain',
-        conditionGroup: (example.argument('conditionGroup') as List).map(
-          (element) => CreateConditionalBypassRequestBodyConditionGroupItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        conditionGroup: (example.argument('conditionGroup') as List)
+            .map((element) =>
+                CreateConditionalBypassRequestBodyConditionGroupItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         slug: 'my-team-url-slug',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         note: 'note',
@@ -45,8 +46,10 @@ void main() {
     });
 
     test('createSecurityFirewallConfigByConfigVersionActivate', () async {
-      final example = MethodExample('createSecurityFirewallConfigByConfigVersionActivate');
-      final actual = await security_methods.createSecurityFirewallConfigByConfigVersionActivate(
+      final example =
+          MethodExample('createSecurityFirewallConfigByConfigVersionActivate');
+      final actual = await security_methods
+          .createSecurityFirewallConfigByConfigVersionActivate(
         config,
         configVersion: 'configVersion',
       );
@@ -66,7 +69,8 @@ void main() {
     });
 
     test('deleteSecurityFirewallConfigByConfigVersion', () async {
-      await security_methods.deleteSecurityFirewallConfigByConfigVersion(config, configVersion: 'configVersion');
+      await security_methods.deleteSecurityFirewallConfigByConfigVersion(config,
+          configVersion: 'configVersion');
     });
 
     test('generateFirewallRule', () async {
@@ -154,7 +158,9 @@ void main() {
         ip: ['ip'],
         isActive: false,
         action: [GetSecurityFirewallEventsAction.fromJson('deny')],
-        actionType: [GetSecurityFirewallEventsActionType.fromJson('system-action')],
+        actionType: [
+          GetSecurityFirewallEventsActionType.fromJson('system-action')
+        ],
         ruleKind: GetSecurityFirewallEventsRuleKind.fromJson('system'),
         ruleId: ['rule-1'],
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -174,7 +180,9 @@ void main() {
         ip: ['ip'],
         isActive: false,
         action: [GetSecurityFirewallEventsSummaryAction.fromJson('deny')],
-        actionType: [GetSecurityFirewallEventsSummaryActionType.fromJson('system-action')],
+        actionType: [
+          GetSecurityFirewallEventsSummaryActionType.fromJson('system-action')
+        ],
         ruleKind: GetSecurityFirewallEventsSummaryRuleKind.fromJson('system'),
         ruleId: ['rule-1'],
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -192,14 +200,18 @@ void main() {
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         managedRules: {},
-        crs: PutFirewallConfigRequestBodyCrs.fromJson((example.argument('crs') as Map).cast<String, dynamic>()),
-        rules: (example.argument('rules') as List).map(
-          (element) => PutFirewallConfigRequestBodyRulesItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
-        rulesets: PutFirewallConfigBodyRulesets.fromJson(example.argument('rulesets')),
-        ips: (example.argument('ips') as List).map(
-          (element) => PutFirewallConfigRequestBodyIpsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        crs: PutFirewallConfigRequestBodyCrs.fromJson(
+            (example.argument('crs') as Map).cast<String, dynamic>()),
+        rules: (example.argument('rules') as List)
+            .map((element) => PutFirewallConfigRequestBodyRulesItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
+        rulesets: PutFirewallConfigBodyRulesets.fromJson(
+            example.argument('rulesets')),
+        ips: (example.argument('ips') as List)
+            .map((element) => PutFirewallConfigRequestBodyIpsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         botIdEnabled: false,
         logHeaders: ['logHeaders'],
       );
@@ -226,7 +238,8 @@ void main() {
       final example = MethodExample('updateAttackChallengeMode');
       final actual = await security_methods.updateAttackChallengeMode(
         config,
-        body: UpdateAttackChallengeModeBody.fromJson((example.argument('body') as Map).cast<String, dynamic>()),
+        body: UpdateAttackChallengeModeBody.fromJson(
+            (example.argument('body') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
@@ -238,7 +251,8 @@ void main() {
       final actual = await security_methods.updateFirewallConfig(
         config,
         projectId: 'project-1',
-        body: UpdateFirewallConfigBody.fromJson((example.argument('body') as Map).cast<String, dynamic>()),
+        body: UpdateFirewallConfigBody.fromJson(
+            (example.argument('body') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );

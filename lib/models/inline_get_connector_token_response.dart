@@ -7,6 +7,7 @@ part of 'inline.dart';
 class GetConnectorTokenResponse implements SdkJsonModel {
   /// Stable id correlating all tokens (including refreshes) back to the original authorization.
   final String? authorizationId;
+
   /// Claims extracted from the provider's tokens per the connector's `ForwardedClaims` allow-list. Currently sourced
   /// from the OIDC id_token only.
   final Map<String, Object?>? claims;
@@ -14,11 +15,13 @@ class GetConnectorTokenResponse implements SdkJsonModel {
   final double expiresAt;
   final String? externalSubject;
   final String? installationId;
+
   /// Driver-specific metadata (e.g., botUserId for Slack).
   final Map<String, Object?>? metadata;
   final String? name;
   final String? tenantId;
   final String token;
+
   /// Stable id that groups all tokens with the same parameters across refreshes.
   final String? tokenGroupId;
   final String tokenId;
@@ -66,94 +69,126 @@ class GetConnectorTokenResponse implements SdkJsonModel {
     Object? token = sdkOmittedValue,
     Object? tokenGroupId = sdkOmittedValue,
     Object? tokenId = sdkOmittedValue,
-  }) => GetConnectorTokenResponse(
-    authorizationId: identical(authorizationId, sdkOmittedValue) ? this.authorizationId : authorizationId as String?,
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as Map<String, Object?>?,
-    connector: identical(connector, sdkOmittedValue) ? this.connector : connector as GetConnectorTokenResponseConnector,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    externalSubject: identical(externalSubject, sdkOmittedValue) ? this.externalSubject : externalSubject as String?,
-    installationId: identical(installationId, sdkOmittedValue) ? this.installationId : installationId as String?,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, Object?>?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    tenantId: identical(tenantId, sdkOmittedValue) ? this.tenantId : tenantId as String?,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-    tokenGroupId: identical(tokenGroupId, sdkOmittedValue) ? this.tokenGroupId : tokenGroupId as String?,
-    tokenId: identical(tokenId, sdkOmittedValue) ? this.tokenId : tokenId as String,
-  );
+  }) =>
+      GetConnectorTokenResponse(
+        authorizationId: identical(authorizationId, sdkOmittedValue)
+            ? this.authorizationId
+            : authorizationId as String?,
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as Map<String, Object?>?,
+        connector: identical(connector, sdkOmittedValue)
+            ? this.connector
+            : connector as GetConnectorTokenResponseConnector,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+        externalSubject: identical(externalSubject, sdkOmittedValue)
+            ? this.externalSubject
+            : externalSubject as String?,
+        installationId: identical(installationId, sdkOmittedValue)
+            ? this.installationId
+            : installationId as String?,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, Object?>?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        tenantId: identical(tenantId, sdkOmittedValue)
+            ? this.tenantId
+            : tenantId as String?,
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+        tokenGroupId: identical(tokenGroupId, sdkOmittedValue)
+            ? this.tokenGroupId
+            : tokenGroupId as String?,
+        tokenId: identical(tokenId, sdkOmittedValue)
+            ? this.tokenId
+            : tokenId as String,
+      );
 
-  factory GetConnectorTokenResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetConnectorTokenResponse(
-    authorizationId: json['authorizationId'] as String?,
-    claims: json['claims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['claims'] as Map).map((key, value) => MapEntry(key, value)),
-    connector: sdkRequired<GetConnectorTokenResponseConnector>(
-      json['connector'] != null ? GetConnectorTokenResponseConnector.fromJson(
-        json['connector'] as Map<String, dynamic>
-      ) : null,
-      'connector',
-    ),
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    externalSubject: json['externalSubject'] as String?,
-    installationId: json['installationId'] as String?,
-    metadata: json['metadata'] == null
-      ? null
-      : Map<String, dynamic>.from(json['metadata'] as Map).map((key, value) => MapEntry(key, value)),
-    name: json['name'] as String?,
-    tenantId: json['tenantId'] as String?,
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-    tokenGroupId: json['tokenGroupId'] as String?,
-    tokenId: sdkRequired<String>(json['tokenId'] as String?, 'tokenId'),
-  ), json);
+  factory GetConnectorTokenResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConnectorTokenResponse(
+            authorizationId: json['authorizationId'] as String?,
+            claims: json['claims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['claims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            connector: sdkRequired<GetConnectorTokenResponseConnector>(
+              json['connector'] != null
+                  ? GetConnectorTokenResponseConnector.fromJson(
+                      json['connector'] as Map<String, dynamic>)
+                  : null,
+              'connector',
+            ),
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            externalSubject: json['externalSubject'] as String?,
+            installationId: json['installationId'] as String?,
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            name: json['name'] as String?,
+            tenantId: json['tenantId'] as String?,
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+            tokenGroupId: json['tokenGroupId'] as String?,
+            tokenId: sdkRequired<String>(json['tokenId'] as String?, 'tokenId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (authorizationId case final value?) 'authorizationId': value,
-    if (claims case final value?) 'claims': value,
-    'connector': connector.toJson(),
-    'expiresAt': expiresAt,
-    if (externalSubject case final value?) 'externalSubject': value,
-    if (installationId case final value?) 'installationId': value,
-    if (metadata case final value?) 'metadata': value,
-    if (name case final value?) 'name': value,
-    if (tenantId case final value?) 'tenantId': value,
-    'token': token,
-    if (tokenGroupId case final value?) 'tokenGroupId': value,
-    'tokenId': tokenId,
-  };
+        if (authorizationId case final value?) 'authorizationId': value,
+        if (claims case final value?) 'claims': value,
+        'connector': connector.toJson(),
+        'expiresAt': expiresAt,
+        if (externalSubject case final value?) 'externalSubject': value,
+        if (installationId case final value?) 'installationId': value,
+        if (metadata case final value?) 'metadata': value,
+        if (name case final value?) 'name': value,
+        if (tenantId case final value?) 'tenantId': value,
+        'token': token,
+        if (tokenGroupId case final value?) 'tokenGroupId': value,
+        'tokenId': tokenId,
+      };
 }
 
-class CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem
+    implements SdkJsonModel {
   final String? type;
   final Map<String, dynamic> additionalProperties;
 
   const CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem({
     this.type,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
-  CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem Function(
-    {String? type}
-  ) get copyWith => _copyWith;
+  CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem
+      Function({String? type}) get copyWith => _copyWith;
 
-  CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-    additionalProperties: additionalProperties,
-  );
+  CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem
+      _copyWith({Object? type = sdkOmittedValue}) =>
+          CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem(
+            type:
+                identical(type, sdkOmittedValue) ? this.type : type as String?,
+            additionalProperties: additionalProperties,
+          );
 
-  factory CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem(
-    type: json['type'] as String?,
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type'}.contains(key)),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem(
+            type: json['type'] as String?,
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{'type'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    if (type case final value?) 'type': value,
-  };
+        ...additionalProperties,
+        if (type case final value?) 'type': value,
+      };
 }
 
 class CreateConnectorAuthorizationRequestRequestBody implements SdkJsonModel {
@@ -162,7 +197,9 @@ class CreateConnectorAuthorizationRequestRequestBody implements SdkJsonModel {
   final List<String>? audience;
   final List<String>? scopes;
   final List<String>? resources;
-  final List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>? authorizationDetails;
+  final List<
+          CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>?
+      authorizationDetails;
   final double? validityBufferMs;
   final String? returnUrl;
   final String? webhook;
@@ -193,7 +230,8 @@ class CreateConnectorAuthorizationRequestRequestBody implements SdkJsonModel {
     List<String>? audience,
     List<String>? scopes,
     List<String>? resources,
-    List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>? authorizationDetails,
+    List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>?
+        authorizationDetails,
     double? validityBufferMs,
     String? returnUrl,
     String? webhook,
@@ -217,95 +255,136 @@ class CreateConnectorAuthorizationRequestRequestBody implements SdkJsonModel {
     Object? deviceCode = sdkOmittedValue,
     Object? expiresInMs = sdkOmittedValue,
     Object? additionalParams = sdkOmittedValue,
-  }) => CreateConnectorAuthorizationRequestRequestBody(
-    subject: identical(
-      subject,
-      sdkOmittedValue,
-    ) ? this.subject : subject as CreateConnectorAuthorizationRequestRequestSubject?,
-    installationId: identical(installationId, sdkOmittedValue) ? this.installationId : installationId as String?,
-    audience: identical(audience, sdkOmittedValue) ? this.audience : audience as List<String>?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-    resources: identical(resources, sdkOmittedValue) ? this.resources : resources as List<String>?,
-    authorizationDetails: identical(
-      authorizationDetails,
-      sdkOmittedValue,
-    )
-      ? this.authorizationDetails
-      : authorizationDetails as List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>?,
-    validityBufferMs: identical(
-      validityBufferMs,
-      sdkOmittedValue,
-    ) ? this.validityBufferMs : validityBufferMs as double?,
-    returnUrl: identical(returnUrl, sdkOmittedValue) ? this.returnUrl : returnUrl as String?,
-    webhook: identical(webhook, sdkOmittedValue) ? this.webhook : webhook as String?,
-    prompt: identical(prompt, sdkOmittedValue) ? this.prompt : prompt as String?,
-    deviceCode: identical(deviceCode, sdkOmittedValue) ? this.deviceCode : deviceCode as bool?,
-    expiresInMs: identical(expiresInMs, sdkOmittedValue) ? this.expiresInMs : expiresInMs as double?,
-    additionalParams: identical(
-      additionalParams,
-      sdkOmittedValue,
-    ) ? this.additionalParams : additionalParams as Map<String, String>?,
-  );
+  }) =>
+      CreateConnectorAuthorizationRequestRequestBody(
+        subject: identical(
+          subject,
+          sdkOmittedValue,
+        )
+            ? this.subject
+            : subject as CreateConnectorAuthorizationRequestRequestSubject?,
+        installationId: identical(installationId, sdkOmittedValue)
+            ? this.installationId
+            : installationId as String?,
+        audience: identical(audience, sdkOmittedValue)
+            ? this.audience
+            : audience as List<String>?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+        resources: identical(resources, sdkOmittedValue)
+            ? this.resources
+            : resources as List<String>?,
+        authorizationDetails: identical(
+          authorizationDetails,
+          sdkOmittedValue,
+        )
+            ? this.authorizationDetails
+            : authorizationDetails as List<
+                CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>?,
+        validityBufferMs: identical(
+          validityBufferMs,
+          sdkOmittedValue,
+        )
+            ? this.validityBufferMs
+            : validityBufferMs as double?,
+        returnUrl: identical(returnUrl, sdkOmittedValue)
+            ? this.returnUrl
+            : returnUrl as String?,
+        webhook: identical(webhook, sdkOmittedValue)
+            ? this.webhook
+            : webhook as String?,
+        prompt: identical(prompt, sdkOmittedValue)
+            ? this.prompt
+            : prompt as String?,
+        deviceCode: identical(deviceCode, sdkOmittedValue)
+            ? this.deviceCode
+            : deviceCode as bool?,
+        expiresInMs: identical(expiresInMs, sdkOmittedValue)
+            ? this.expiresInMs
+            : expiresInMs as double?,
+        additionalParams: identical(
+          additionalParams,
+          sdkOmittedValue,
+        )
+            ? this.additionalParams
+            : additionalParams as Map<String, String>?,
+      );
 
-  factory CreateConnectorAuthorizationRequestRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestRequestBody(
-    subject: json['subject'] != null
-      ? CreateConnectorAuthorizationRequestRequestSubject.fromJson(json['subject'])
-      : null,
-    installationId: json['installationId'] as String?,
-    audience: (json['audience'] as List?)?.map((e) => e as String).toList(),
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-    resources: (json['resources'] as List?)?.map((e) => e as String).toList(),
-    authorizationDetails: (json['authorizationDetails'] as List?)?.map(
-      (e) => CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    validityBufferMs: (json['validityBufferMs'] as num?)?.toDouble(),
-    returnUrl: json['returnUrl'] as String?,
-    webhook: json['webhook'] as String?,
-    prompt: json['prompt'] as String?,
-    deviceCode: json['deviceCode'] as bool?,
-    expiresInMs: (json['expiresInMs'] as num?)?.toDouble(),
-    additionalParams: json['additionalParams'] == null
-      ? null
-      : Map<String, dynamic>.from(json['additionalParams'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+  factory CreateConnectorAuthorizationRequestRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestRequestBody(
+            subject: json['subject'] != null
+                ? CreateConnectorAuthorizationRequestRequestSubject.fromJson(
+                    json['subject'])
+                : null,
+            installationId: json['installationId'] as String?,
+            audience:
+                (json['audience'] as List?)?.map((e) => e as String).toList(),
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+            resources:
+                (json['resources'] as List?)?.map((e) => e as String).toList(),
+            authorizationDetails: (json['authorizationDetails'] as List?)
+                ?.map((e) =>
+                    CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            validityBufferMs: (json['validityBufferMs'] as num?)?.toDouble(),
+            returnUrl: json['returnUrl'] as String?,
+            webhook: json['webhook'] as String?,
+            prompt: json['prompt'] as String?,
+            deviceCode: json['deviceCode'] as bool?,
+            expiresInMs: (json['expiresInMs'] as num?)?.toDouble(),
+            additionalParams: json['additionalParams'] == null
+                ? null
+                : Map<String, dynamic>.from(json['additionalParams'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (subject case final value?) 'subject': value.toJson(),
-    if (installationId case final value?) 'installationId': value,
-    if (audience case final value?) 'audience': value,
-    if (scopes case final value?) 'scopes': value,
-    if (resources case final value?) 'resources': value,
-    if (authorizationDetails case final value?) 'authorizationDetails': value.map((item) => item.toJson()).toList(),
-    if (validityBufferMs case final value?) 'validityBufferMs': value,
-    if (returnUrl case final value?) 'returnUrl': value,
-    if (webhook case final value?) 'webhook': value,
-    if (prompt case final value?) 'prompt': value,
-    if (deviceCode case final value?) 'deviceCode': value,
-    if (expiresInMs case final value?) 'expiresInMs': value,
-    if (additionalParams case final value?) 'additionalParams': value,
-  };
+        if (subject case final value?) 'subject': value.toJson(),
+        if (installationId case final value?) 'installationId': value,
+        if (audience case final value?) 'audience': value,
+        if (scopes case final value?) 'scopes': value,
+        if (resources case final value?) 'resources': value,
+        if (authorizationDetails case final value?)
+          'authorizationDetails': value.map((item) => item.toJson()).toList(),
+        if (validityBufferMs case final value?) 'validityBufferMs': value,
+        if (returnUrl case final value?) 'returnUrl': value,
+        if (webhook case final value?) 'webhook': value,
+        if (prompt case final value?) 'prompt': value,
+        if (deviceCode case final value?) 'deviceCode': value,
+        if (expiresInMs case final value?) 'expiresInMs': value,
+        if (additionalParams case final value?) 'additionalParams': value,
+      };
 }
 
-class CreateConnectorAuthorizationRequestResponseConnector implements SdkJsonModel {
+class CreateConnectorAuthorizationRequestResponseConnector
+    implements SdkJsonModel {
   /// Provider-facing display name when the connector type exposes one, falling back to the stored connector name.
   final String displayName;
+
   /// Client id (e.g. `scl_…`).
   final String id;
+
   /// The connector's own name: the operator-given client name, falling back to the client type's name for legacy rows
   /// without one.
   final String name;
+
   /// Resolved service id when known (e.g. `salesforce`), following the `stored.service ?? typeDef.service ??
   /// stored.type` convention.
   final String? service;
+
   /// Curated display name of the resolved service (e.g. "Salesforce"), present when the service is a known service.
   /// Suited for end-user surfaces like "Sign in with {serviceName}".
   final String? serviceName;
+
   /// Client type (e.g. `oauth`, `salesforce`).
   final String type;
+
   /// Client uid (e.g. `salesforce/my-org`).
   final String uid;
 
@@ -337,37 +416,48 @@ class CreateConnectorAuthorizationRequestResponseConnector implements SdkJsonMod
     Object? serviceName = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => CreateConnectorAuthorizationRequestResponseConnector(
-    displayName: identical(displayName, sdkOmittedValue) ? this.displayName : displayName as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-  );
+  }) =>
+      CreateConnectorAuthorizationRequestResponseConnector(
+        displayName: identical(displayName, sdkOmittedValue)
+            ? this.displayName
+            : displayName as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        service: identical(service, sdkOmittedValue)
+            ? this.service
+            : service as String?,
+        serviceName: identical(serviceName, sdkOmittedValue)
+            ? this.serviceName
+            : serviceName as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+      );
 
-  factory CreateConnectorAuthorizationRequestResponseConnector.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestResponseConnector(
-    displayName: sdkRequired<String>(json['displayName'] as String?, 'displayName'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    service: json['service'] as String?,
-    serviceName: json['serviceName'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-  ), json);
+  factory CreateConnectorAuthorizationRequestResponseConnector.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestResponseConnector(
+            displayName: sdkRequired<String>(
+                json['displayName'] as String?, 'displayName'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            service: json['service'] as String?,
+            serviceName: json['serviceName'] as String?,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'displayName': displayName,
-    'id': id,
-    'name': name,
-    if (service case final value?) 'service': value,
-    if (serviceName case final value?) 'serviceName': value,
-    'type': type,
-    'uid': uid,
-  };
+        'displayName': displayName,
+        'id': id,
+        'name': name,
+        if (service case final value?) 'service': value,
+        if (serviceName case final value?) 'serviceName': value,
+        'type': type,
+        'uid': uid,
+      };
 }
 
 class CreateConnectorAuthorizationRequestResponse implements SdkJsonModel {
@@ -403,42 +493,60 @@ class CreateConnectorAuthorizationRequestResponse implements SdkJsonModel {
     Object? request = sdkOmittedValue,
     Object? url = sdkOmittedValue,
     Object? verifier = sdkOmittedValue,
-  }) => CreateConnectorAuthorizationRequestResponse(
-    connector: identical(
-      connector,
-      sdkOmittedValue,
-    ) ? this.connector : connector as CreateConnectorAuthorizationRequestResponseConnector,
-    deviceCode: identical(deviceCode, sdkOmittedValue) ? this.deviceCode : deviceCode as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    request: identical(request, sdkOmittedValue) ? this.request : request as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    verifier: identical(verifier, sdkOmittedValue) ? this.verifier : verifier as String,
-  );
+  }) =>
+      CreateConnectorAuthorizationRequestResponse(
+        connector: identical(
+          connector,
+          sdkOmittedValue,
+        )
+            ? this.connector
+            : connector as CreateConnectorAuthorizationRequestResponseConnector,
+        deviceCode: identical(deviceCode, sdkOmittedValue)
+            ? this.deviceCode
+            : deviceCode as String?,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+        request: identical(request, sdkOmittedValue)
+            ? this.request
+            : request as String,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        verifier: identical(verifier, sdkOmittedValue)
+            ? this.verifier
+            : verifier as String,
+      );
 
-  factory CreateConnectorAuthorizationRequestResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConnectorAuthorizationRequestResponse(
-    connector: sdkRequired<CreateConnectorAuthorizationRequestResponseConnector>(
-      json['connector'] != null ? CreateConnectorAuthorizationRequestResponseConnector.fromJson(
-        json['connector'] as Map<String, dynamic>
-      ) : null,
-      'connector',
-    ),
-    deviceCode: json['deviceCode'] as String?,
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    request: sdkRequired<String>(json['request'] as String?, 'request'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    verifier: sdkRequired<String>(json['verifier'] as String?, 'verifier'),
-  ), json);
+  factory CreateConnectorAuthorizationRequestResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConnectorAuthorizationRequestResponse(
+            connector: sdkRequired<
+                CreateConnectorAuthorizationRequestResponseConnector>(
+              json['connector'] != null
+                  ? CreateConnectorAuthorizationRequestResponseConnector
+                      .fromJson(json['connector'] as Map<String, dynamic>)
+                  : null,
+              'connector',
+            ),
+            deviceCode: json['deviceCode'] as String?,
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            request: sdkRequired<String>(json['request'] as String?, 'request'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            verifier:
+                sdkRequired<String>(json['verifier'] as String?, 'verifier'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connector': connector.toJson(),
-    if (deviceCode case final value?) 'deviceCode': value,
-    'expiresAt': expiresAt,
-    'request': request,
-    'url': url,
-    'verifier': verifier,
-  };
+        'connector': connector.toJson(),
+        if (deviceCode case final value?) 'deviceCode': value,
+        'expiresAt': expiresAt,
+        'request': request,
+        'url': url,
+        'verifier': verifier,
+      };
 }
 
 class UpdateIntegrationDeploymentActionRequestBody implements SdkJsonModel {
@@ -447,7 +555,8 @@ class UpdateIntegrationDeploymentActionRequestBody implements SdkJsonModel {
   final String? statusUrl;
   final List<UpdateIntegrationDeploymentActionRequestOutcomesItem>? outcomes;
 
-  const UpdateIntegrationDeploymentActionRequestBody({this.status, this.statusText, this.statusUrl, this.outcomes});
+  const UpdateIntegrationDeploymentActionRequestBody(
+      {this.status, this.statusText, this.statusUrl, this.outcomes});
 
   UpdateIntegrationDeploymentActionRequestBody Function({
     UpdateIntegrationDeploymentActionRequestBodyStatus? status,
@@ -461,36 +570,53 @@ class UpdateIntegrationDeploymentActionRequestBody implements SdkJsonModel {
     Object? statusText = sdkOmittedValue,
     Object? statusUrl = sdkOmittedValue,
     Object? outcomes = sdkOmittedValue,
-  }) => UpdateIntegrationDeploymentActionRequestBody(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as UpdateIntegrationDeploymentActionRequestBodyStatus?,
-    statusText: identical(statusText, sdkOmittedValue) ? this.statusText : statusText as String?,
-    statusUrl: identical(statusUrl, sdkOmittedValue) ? this.statusUrl : statusUrl as String?,
-    outcomes: identical(
-      outcomes,
-      sdkOmittedValue,
-    ) ? this.outcomes : outcomes as List<UpdateIntegrationDeploymentActionRequestOutcomesItem>?,
-  );
+  }) =>
+      UpdateIntegrationDeploymentActionRequestBody(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as UpdateIntegrationDeploymentActionRequestBodyStatus?,
+        statusText: identical(statusText, sdkOmittedValue)
+            ? this.statusText
+            : statusText as String?,
+        statusUrl: identical(statusUrl, sdkOmittedValue)
+            ? this.statusUrl
+            : statusUrl as String?,
+        outcomes: identical(
+          outcomes,
+          sdkOmittedValue,
+        )
+            ? this.outcomes
+            : outcomes
+                as List<UpdateIntegrationDeploymentActionRequestOutcomesItem>?,
+      );
 
-  factory UpdateIntegrationDeploymentActionRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateIntegrationDeploymentActionRequestBody(
-    status: json['status'] != null
-      ? UpdateIntegrationDeploymentActionRequestBodyStatus.fromJson(json['status'] as String)
-      : null,
-    statusText: json['statusText'] as String?,
-    statusUrl: json['statusUrl'] as String?,
-    outcomes: (json['outcomes'] as List?)?.map(
-      (e) => UpdateIntegrationDeploymentActionRequestOutcomesItem.fromJson(e)
-    ).toList(),
-  ), json);
+  factory UpdateIntegrationDeploymentActionRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateIntegrationDeploymentActionRequestBody(
+            status: json['status'] != null
+                ? UpdateIntegrationDeploymentActionRequestBodyStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            statusText: json['statusText'] as String?,
+            statusUrl: json['statusUrl'] as String?,
+            outcomes: (json['outcomes'] as List?)
+                ?.map((e) =>
+                    UpdateIntegrationDeploymentActionRequestOutcomesItem
+                        .fromJson(e))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (status case final value?) 'status': value.toJson(),
-    if (statusText case final value?) 'statusText': value,
-    if (statusUrl case final value?) 'statusUrl': value,
-    if (outcomes case final value?) 'outcomes': value.map((item) => item.toJson()).toList(),
-  };
+        if (status case final value?) 'status': value.toJson(),
+        if (statusText case final value?) 'statusText': value,
+        if (statusUrl case final value?) 'statusUrl': value,
+        if (outcomes case final value?)
+          'outcomes': value.map((item) => item.toJson()).toList(),
+      };
 }

@@ -3,7 +3,8 @@
 
 part of 'deployments_get_deployment_events.dart';
 
-class GetDeploymentEventsResponseWithPayloadPayloadInfo implements SdkJsonModel {
+class GetDeploymentEventsResponseWithPayloadPayloadInfo
+    implements SdkJsonModel {
   final String? entrypoint;
   final String name;
   final String? path;
@@ -40,40 +41,51 @@ class GetDeploymentEventsResponseWithPayloadPayloadInfo implements SdkJsonModel 
     Object? serviceName = sdkOmittedValue,
     Object? step = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseWithPayloadPayloadInfo(
-    entrypoint: identical(entrypoint, sdkOmittedValue) ? this.entrypoint : entrypoint as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    readyState: identical(readyState, sdkOmittedValue) ? this.readyState : readyState as String?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String?,
-    step: identical(step, sdkOmittedValue) ? this.step : step as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      GetDeploymentEventsResponseWithPayloadPayloadInfo(
+        entrypoint: identical(entrypoint, sdkOmittedValue)
+            ? this.entrypoint
+            : entrypoint as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        readyState: identical(readyState, sdkOmittedValue)
+            ? this.readyState
+            : readyState as String?,
+        serviceName: identical(serviceName, sdkOmittedValue)
+            ? this.serviceName
+            : serviceName as String?,
+        step: identical(step, sdkOmittedValue) ? this.step : step as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory GetDeploymentEventsResponseWithPayloadPayloadInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseWithPayloadPayloadInfo(
-    entrypoint: json['entrypoint'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    path: json['path'] as String?,
-    readyState: json['readyState'] as String?,
-    serviceName: json['serviceName'] as String?,
-    step: json['step'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory GetDeploymentEventsResponseWithPayloadPayloadInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseWithPayloadPayloadInfo(
+            entrypoint: json['entrypoint'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            path: json['path'] as String?,
+            readyState: json['readyState'] as String?,
+            serviceName: json['serviceName'] as String?,
+            step: json['step'] as String?,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (entrypoint case final value?) 'entrypoint': value,
-    'name': name,
-    if (path case final value?) 'path': value,
-    if (readyState case final value?) 'readyState': value,
-    if (serviceName case final value?) 'serviceName': value,
-    if (step case final value?) 'step': value,
-    'type': type,
-  };
+        if (entrypoint case final value?) 'entrypoint': value,
+        'name': name,
+        if (path case final value?) 'path': value,
+        if (readyState case final value?) 'readyState': value,
+        if (serviceName case final value?) 'serviceName': value,
+        if (step case final value?) 'step': value,
+        'type': type,
+      };
 }
 
-class GetDeploymentEventsResponseWithPayloadPayloadProxy implements SdkJsonModel {
+class GetDeploymentEventsResponseWithPayloadPayloadProxy
+    implements SdkJsonModel {
   final String? cacheId;
   final String? clientIp;
   final String host;
@@ -89,7 +101,8 @@ class GetDeploymentEventsResponseWithPayloadPayloadProxy implements SdkJsonModel
   final double? statusCode;
   final double timestamp;
   final List<String>? userAgent;
-  final GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache? vercelCache;
+  final GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache?
+      vercelCache;
   final String? vercelId;
   final GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction? wafAction;
   final String? wafRuleId;
@@ -158,86 +171,129 @@ class GetDeploymentEventsResponseWithPayloadPayloadProxy implements SdkJsonModel
     Object? vercelId = sdkOmittedValue,
     Object? wafAction = sdkOmittedValue,
     Object? wafRuleId = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseWithPayloadPayloadProxy(
-    cacheId: identical(cacheId, sdkOmittedValue) ? this.cacheId : cacheId as String?,
-    clientIp: identical(clientIp, sdkOmittedValue) ? this.clientIp : clientIp as String?,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    lambdaRegion: identical(lambdaRegion, sdkOmittedValue) ? this.lambdaRegion : lambdaRegion as String?,
-    method: identical(method, sdkOmittedValue) ? this.method : method as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    pathType: identical(pathType, sdkOmittedValue) ? this.pathType : pathType as String?,
-    pathTypeVariant: identical(pathTypeVariant, sdkOmittedValue) ? this.pathTypeVariant : pathTypeVariant as String?,
-    referer: identical(referer, sdkOmittedValue) ? this.referer : referer as String?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String?,
-    responseByteSize: identical(
-      responseByteSize,
-      sdkOmittedValue,
-    ) ? this.responseByteSize : responseByteSize as double?,
-    scheme: identical(scheme, sdkOmittedValue) ? this.scheme : scheme as String?,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as double,
-    userAgent: identical(userAgent, sdkOmittedValue) ? this.userAgent : userAgent as List<String>?,
-    vercelCache: identical(
-      vercelCache,
-      sdkOmittedValue,
-    ) ? this.vercelCache : vercelCache as GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache?,
-    vercelId: identical(vercelId, sdkOmittedValue) ? this.vercelId : vercelId as String?,
-    wafAction: identical(
-      wafAction,
-      sdkOmittedValue,
-    ) ? this.wafAction : wafAction as GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction?,
-    wafRuleId: identical(wafRuleId, sdkOmittedValue) ? this.wafRuleId : wafRuleId as String?,
-  );
+  }) =>
+      GetDeploymentEventsResponseWithPayloadPayloadProxy(
+        cacheId: identical(cacheId, sdkOmittedValue)
+            ? this.cacheId
+            : cacheId as String?,
+        clientIp: identical(clientIp, sdkOmittedValue)
+            ? this.clientIp
+            : clientIp as String?,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        lambdaRegion: identical(lambdaRegion, sdkOmittedValue)
+            ? this.lambdaRegion
+            : lambdaRegion as String?,
+        method:
+            identical(method, sdkOmittedValue) ? this.method : method as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        pathType: identical(pathType, sdkOmittedValue)
+            ? this.pathType
+            : pathType as String?,
+        pathTypeVariant: identical(pathTypeVariant, sdkOmittedValue)
+            ? this.pathTypeVariant
+            : pathTypeVariant as String?,
+        referer: identical(referer, sdkOmittedValue)
+            ? this.referer
+            : referer as String?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as String?,
+        responseByteSize: identical(
+          responseByteSize,
+          sdkOmittedValue,
+        )
+            ? this.responseByteSize
+            : responseByteSize as double?,
+        scheme: identical(scheme, sdkOmittedValue)
+            ? this.scheme
+            : scheme as String?,
+        statusCode: identical(statusCode, sdkOmittedValue)
+            ? this.statusCode
+            : statusCode as double?,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as double,
+        userAgent: identical(userAgent, sdkOmittedValue)
+            ? this.userAgent
+            : userAgent as List<String>?,
+        vercelCache: identical(
+          vercelCache,
+          sdkOmittedValue,
+        )
+            ? this.vercelCache
+            : vercelCache
+                as GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache?,
+        vercelId: identical(vercelId, sdkOmittedValue)
+            ? this.vercelId
+            : vercelId as String?,
+        wafAction: identical(
+          wafAction,
+          sdkOmittedValue,
+        )
+            ? this.wafAction
+            : wafAction
+                as GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction?,
+        wafRuleId: identical(wafRuleId, sdkOmittedValue)
+            ? this.wafRuleId
+            : wafRuleId as String?,
+      );
 
-  factory GetDeploymentEventsResponseWithPayloadPayloadProxy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseWithPayloadPayloadProxy(
-    cacheId: json['cacheId'] as String?,
-    clientIp: json['clientIp'] as String?,
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    lambdaRegion: json['lambdaRegion'] as String?,
-    method: sdkRequired<String>(json['method'] as String?, 'method'),
-    path: json['path'] as String?,
-    pathType: json['pathType'] as String?,
-    pathTypeVariant: json['pathTypeVariant'] as String?,
-    referer: json['referer'] as String?,
-    region: json['region'] as String?,
-    responseByteSize: (json['responseByteSize'] as num?)?.toDouble(),
-    scheme: json['scheme'] as String?,
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-    timestamp: sdkRequired<double>((json['timestamp'] as num?)?.toDouble(), 'timestamp'),
-    userAgent: (json['userAgent'] as List?)?.map((e) => e as String).toList(),
-    vercelCache: json['vercelCache'] != null
-      ? GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache.fromJson(json['vercelCache'] as String)
-      : null,
-    vercelId: json['vercelId'] as String?,
-    wafAction: json['wafAction'] != null
-      ? GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction.fromJson(json['wafAction'] as String)
-      : null,
-    wafRuleId: json['wafRuleId'] as String?,
-  ), json);
+  factory GetDeploymentEventsResponseWithPayloadPayloadProxy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseWithPayloadPayloadProxy(
+            cacheId: json['cacheId'] as String?,
+            clientIp: json['clientIp'] as String?,
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            lambdaRegion: json['lambdaRegion'] as String?,
+            method: sdkRequired<String>(json['method'] as String?, 'method'),
+            path: json['path'] as String?,
+            pathType: json['pathType'] as String?,
+            pathTypeVariant: json['pathTypeVariant'] as String?,
+            referer: json['referer'] as String?,
+            region: json['region'] as String?,
+            responseByteSize: (json['responseByteSize'] as num?)?.toDouble(),
+            scheme: json['scheme'] as String?,
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+            timestamp: sdkRequired<double>(
+                (json['timestamp'] as num?)?.toDouble(), 'timestamp'),
+            userAgent:
+                (json['userAgent'] as List?)?.map((e) => e as String).toList(),
+            vercelCache: json['vercelCache'] != null
+                ? GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache
+                    .fromJson(json['vercelCache'] as String)
+                : null,
+            vercelId: json['vercelId'] as String?,
+            wafAction: json['wafAction'] != null
+                ? GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction
+                    .fromJson(json['wafAction'] as String)
+                : null,
+            wafRuleId: json['wafRuleId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cacheId case final value?) 'cacheId': value,
-    if (clientIp case final value?) 'clientIp': value,
-    'host': host,
-    if (lambdaRegion case final value?) 'lambdaRegion': value,
-    'method': method,
-    if (path case final value?) 'path': value,
-    if (pathType case final value?) 'pathType': value,
-    if (pathTypeVariant case final value?) 'pathTypeVariant': value,
-    if (referer case final value?) 'referer': value,
-    if (region case final value?) 'region': value,
-    if (responseByteSize case final value?) 'responseByteSize': value,
-    if (scheme case final value?) 'scheme': value,
-    if (statusCode case final value?) 'statusCode': value,
-    'timestamp': timestamp,
-    if (userAgent case final value?) 'userAgent': value,
-    if (vercelCache case final value?) 'vercelCache': value.toJson(),
-    if (vercelId case final value?) 'vercelId': value,
-    if (wafAction case final value?) 'wafAction': value.toJson(),
-    if (wafRuleId case final value?) 'wafRuleId': value,
-  };
+        if (cacheId case final value?) 'cacheId': value,
+        if (clientIp case final value?) 'clientIp': value,
+        'host': host,
+        if (lambdaRegion case final value?) 'lambdaRegion': value,
+        'method': method,
+        if (path case final value?) 'path': value,
+        if (pathType case final value?) 'pathType': value,
+        if (pathTypeVariant case final value?) 'pathTypeVariant': value,
+        if (referer case final value?) 'referer': value,
+        if (region case final value?) 'region': value,
+        if (responseByteSize case final value?) 'responseByteSize': value,
+        if (scheme case final value?) 'scheme': value,
+        if (statusCode case final value?) 'statusCode': value,
+        'timestamp': timestamp,
+        if (userAgent case final value?) 'userAgent': value,
+        if (vercelCache case final value?) 'vercelCache': value.toJson(),
+        if (vercelId case final value?) 'vercelId': value,
+        if (wafAction case final value?) 'wafAction': value.toJson(),
+        if (wafRuleId case final value?) 'wafRuleId': value,
+      };
 }
 
 class GetDeploymentEventsResponseWithPayloadPayload implements SdkJsonModel {
@@ -289,53 +345,74 @@ class GetDeploymentEventsResponseWithPayloadPayload implements SdkJsonModel {
     Object? serial = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
     Object? text = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseWithPayloadPayload(
-    created: identical(created, sdkOmittedValue) ? this.created : created as double?,
-    date: identical(date, sdkOmittedValue) ? this.date : date as double,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    info: identical(info, sdkOmittedValue) ? this.info : info as GetDeploymentEventsResponseWithPayloadPayloadInfo?,
-    proxy: identical(
-      proxy,
-      sdkOmittedValue,
-    ) ? this.proxy : proxy as GetDeploymentEventsResponseWithPayloadPayloadProxy?,
-    requestId: identical(requestId, sdkOmittedValue) ? this.requestId : requestId as String?,
-    serial: identical(serial, sdkOmittedValue) ? this.serial : serial as String,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-    text: identical(text, sdkOmittedValue) ? this.text : text as String?,
-  );
+  }) =>
+      GetDeploymentEventsResponseWithPayloadPayload(
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double?,
+        date: identical(date, sdkOmittedValue) ? this.date : date as double,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        info: identical(info, sdkOmittedValue)
+            ? this.info
+            : info as GetDeploymentEventsResponseWithPayloadPayloadInfo?,
+        proxy: identical(
+          proxy,
+          sdkOmittedValue,
+        )
+            ? this.proxy
+            : proxy as GetDeploymentEventsResponseWithPayloadPayloadProxy?,
+        requestId: identical(requestId, sdkOmittedValue)
+            ? this.requestId
+            : requestId as String?,
+        serial:
+            identical(serial, sdkOmittedValue) ? this.serial : serial as String,
+        statusCode: identical(statusCode, sdkOmittedValue)
+            ? this.statusCode
+            : statusCode as double?,
+        text: identical(text, sdkOmittedValue) ? this.text : text as String?,
+      );
 
-  factory GetDeploymentEventsResponseWithPayloadPayload.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseWithPayloadPayload(
-    created: (json['created'] as num?)?.toDouble(),
-    date: sdkRequired<double>((json['date'] as num?)?.toDouble(), 'date'),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    info: json['info'] != null
-      ? GetDeploymentEventsResponseWithPayloadPayloadInfo.fromJson(json['info'] as Map<String, dynamic>)
-      : null,
-    proxy: json['proxy'] != null
-      ? GetDeploymentEventsResponseWithPayloadPayloadProxy.fromJson(json['proxy'] as Map<String, dynamic>)
-      : null,
-    requestId: json['requestId'] as String?,
-    serial: sdkRequired<String>(json['serial'] as String?, 'serial'),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-    text: json['text'] as String?,
-  ), json);
+  factory GetDeploymentEventsResponseWithPayloadPayload.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseWithPayloadPayload(
+            created: (json['created'] as num?)?.toDouble(),
+            date:
+                sdkRequired<double>((json['date'] as num?)?.toDouble(), 'date'),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            info: json['info'] != null
+                ? GetDeploymentEventsResponseWithPayloadPayloadInfo.fromJson(
+                    json['info'] as Map<String, dynamic>)
+                : null,
+            proxy: json['proxy'] != null
+                ? GetDeploymentEventsResponseWithPayloadPayloadProxy.fromJson(
+                    json['proxy'] as Map<String, dynamic>)
+                : null,
+            requestId: json['requestId'] as String?,
+            serial: sdkRequired<String>(json['serial'] as String?, 'serial'),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+            text: json['text'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (created case final value?) 'created': value,
-    'date': date,
-    'deploymentId': deploymentId,
-    'id': id,
-    if (info case final value?) 'info': value.toJson(),
-    if (proxy case final value?) 'proxy': value.toJson(),
-    if (requestId case final value?) 'requestId': value,
-    'serial': serial,
-    if (statusCode case final value?) 'statusCode': value,
-    if (text case final value?) 'text': value,
-  };
+        if (created case final value?) 'created': value,
+        'date': date,
+        'deploymentId': deploymentId,
+        'id': id,
+        if (info case final value?) 'info': value.toJson(),
+        if (proxy case final value?) 'proxy': value.toJson(),
+        if (requestId case final value?) 'requestId': value,
+        'serial': serial,
+        if (statusCode case final value?) 'statusCode': value,
+        if (text case final value?) 'text': value,
+      };
 }
 
 class GetDeploymentEventsResponseWithPayload implements SdkJsonModel {
@@ -343,7 +420,8 @@ class GetDeploymentEventsResponseWithPayload implements SdkJsonModel {
   final GetDeploymentEventsResponseWithPayloadPayload payload;
   final GetDeploymentEventsResponseWithPayloadType type;
 
-  const GetDeploymentEventsResponseWithPayload({required this.created, required this.payload, required this.type});
+  const GetDeploymentEventsResponseWithPayload(
+      {required this.created, required this.payload, required this.type});
 
   GetDeploymentEventsResponseWithPayload Function({
     double created,
@@ -355,36 +433,51 @@ class GetDeploymentEventsResponseWithPayload implements SdkJsonModel {
     Object? created = sdkOmittedValue,
     Object? payload = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseWithPayload(
-    created: identical(created, sdkOmittedValue) ? this.created : created as double,
-    payload: identical(
-      payload,
-      sdkOmittedValue,
-    ) ? this.payload : payload as GetDeploymentEventsResponseWithPayloadPayload,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentEventsResponseWithPayloadType,
-  );
+  }) =>
+      GetDeploymentEventsResponseWithPayload(
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double,
+        payload: identical(
+          payload,
+          sdkOmittedValue,
+        )
+            ? this.payload
+            : payload as GetDeploymentEventsResponseWithPayloadPayload,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentEventsResponseWithPayloadType,
+      );
 
-  factory GetDeploymentEventsResponseWithPayload.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseWithPayload(
-    created: sdkRequired<double>((json['created'] as num?)?.toDouble(), 'created'),
-    payload: sdkRequired<GetDeploymentEventsResponseWithPayloadPayload>(
-      json['payload'] != null
-        ? GetDeploymentEventsResponseWithPayloadPayload.fromJson(json['payload'] as Map<String, dynamic>)
-        : null,
-      'payload',
-    ),
-    type: sdkRequired<GetDeploymentEventsResponseWithPayloadType>(
-      json['type'] != null ? GetDeploymentEventsResponseWithPayloadType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentEventsResponseWithPayload.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseWithPayload(
+            created: sdkRequired<double>(
+                (json['created'] as num?)?.toDouble(), 'created'),
+            payload: sdkRequired<GetDeploymentEventsResponseWithPayloadPayload>(
+              json['payload'] != null
+                  ? GetDeploymentEventsResponseWithPayloadPayload.fromJson(
+                      json['payload'] as Map<String, dynamic>)
+                  : null,
+              'payload',
+            ),
+            type: sdkRequired<GetDeploymentEventsResponseWithPayloadType>(
+              json['type'] != null
+                  ? GetDeploymentEventsResponseWithPayloadType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'created': created,
-    'payload': payload.toJson(),
-    'type': type.toJson(),
-  };
+        'created': created,
+        'payload': payload.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class GetDeploymentEventsResponseWithIdInfo implements SdkJsonModel {
@@ -424,35 +517,45 @@ class GetDeploymentEventsResponseWithIdInfo implements SdkJsonModel {
     Object? serviceName = sdkOmittedValue,
     Object? step = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentEventsResponseWithIdInfo(
-    entrypoint: identical(entrypoint, sdkOmittedValue) ? this.entrypoint : entrypoint as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    readyState: identical(readyState, sdkOmittedValue) ? this.readyState : readyState as String?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String?,
-    step: identical(step, sdkOmittedValue) ? this.step : step as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      GetDeploymentEventsResponseWithIdInfo(
+        entrypoint: identical(entrypoint, sdkOmittedValue)
+            ? this.entrypoint
+            : entrypoint as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        readyState: identical(readyState, sdkOmittedValue)
+            ? this.readyState
+            : readyState as String?,
+        serviceName: identical(serviceName, sdkOmittedValue)
+            ? this.serviceName
+            : serviceName as String?,
+        step: identical(step, sdkOmittedValue) ? this.step : step as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory GetDeploymentEventsResponseWithIdInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentEventsResponseWithIdInfo(
-    entrypoint: json['entrypoint'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    path: json['path'] as String?,
-    readyState: json['readyState'] as String?,
-    serviceName: json['serviceName'] as String?,
-    step: json['step'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory GetDeploymentEventsResponseWithIdInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentEventsResponseWithIdInfo(
+            entrypoint: json['entrypoint'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            path: json['path'] as String?,
+            readyState: json['readyState'] as String?,
+            serviceName: json['serviceName'] as String?,
+            step: json['step'] as String?,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (entrypoint case final value?) 'entrypoint': value,
-    'name': name,
-    if (path case final value?) 'path': value,
-    if (readyState case final value?) 'readyState': value,
-    if (serviceName case final value?) 'serviceName': value,
-    if (step case final value?) 'step': value,
-    'type': type,
-  };
+        if (entrypoint case final value?) 'entrypoint': value,
+        'name': name,
+        if (path case final value?) 'path': value,
+        if (readyState case final value?) 'readyState': value,
+        if (serviceName case final value?) 'serviceName': value,
+        if (step case final value?) 'step': value,
+        'type': type,
+      };
 }

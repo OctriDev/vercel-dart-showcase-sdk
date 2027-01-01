@@ -7,10 +7,12 @@ part of 'inline.dart';
 class UploadProjectAvatarResponseGitComments implements SdkJsonModel {
   /// Whether the Vercel bot should comment on commits
   final UploadProjectAvatarResponseGitCommentsOnCommit onCommit;
+
   /// Whether the Vercel bot should comment on PRs
   final UploadProjectAvatarResponseGitCommentsOnPullRequest onPullRequest;
 
-  const UploadProjectAvatarResponseGitComments({required this.onCommit, required this.onPullRequest});
+  const UploadProjectAvatarResponseGitComments(
+      {required this.onCommit, required this.onPullRequest});
 
   UploadProjectAvatarResponseGitComments Function({
     UploadProjectAvatarResponseGitCommentsOnCommit onCommit,
@@ -20,117 +22,159 @@ class UploadProjectAvatarResponseGitComments implements SdkJsonModel {
   UploadProjectAvatarResponseGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as UploadProjectAvatarResponseGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    ) ? this.onPullRequest : onPullRequest as UploadProjectAvatarResponseGitCommentsOnPullRequest,
-  );
+  }) =>
+      UploadProjectAvatarResponseGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit as UploadProjectAvatarResponseGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest
+                as UploadProjectAvatarResponseGitCommentsOnPullRequest,
+      );
 
-  factory UploadProjectAvatarResponseGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseGitComments(
-    onCommit: sdkRequired<UploadProjectAvatarResponseGitCommentsOnCommit>(
-      json['onCommit'] != null
-        ? UploadProjectAvatarResponseGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
-        : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<UploadProjectAvatarResponseGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? UploadProjectAvatarResponseGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseGitComments(
+            onCommit:
+                sdkRequired<UploadProjectAvatarResponseGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? UploadProjectAvatarResponseGitCommentsOnCommit.fromJson(
+                      json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest: sdkRequired<
+                UploadProjectAvatarResponseGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? UploadProjectAvatarResponseGitCommentsOnPullRequest
+                      .fromJson(json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
 /// commit status instead of individual statuses for each deployment.
-class UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus implements SdkJsonModel {
+class UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+    implements SdkJsonModel {
   /// Whether consolidated commit status is enabled.
-  final UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled;
+  final UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+      enabled;
+
   /// Whether to propagate individual deployment failures to the consolidated status.
-  final UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures;
+  final UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+      propagateFailures;
 
   const UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus({
     required this.enabled,
     required this.propagateFailures,
   });
 
-  UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus Function({
-    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled,
-    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures,
+  UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+      Function({
+    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+        enabled,
+    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+        propagateFailures,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus _copyWith({
+  UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? propagateFailures = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled,
-    propagateFailures: identical(
-      propagateFailures,
-      sdkOmittedValue,
-    )
-      ? this.propagateFailures
-      : propagateFailures as UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
-  );
+  }) =>
+          UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled,
+            propagateFailures: identical(
+              propagateFailures,
+              sdkOmittedValue,
+            )
+                ? this.propagateFailures
+                : propagateFailures
+                    as UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
+          );
 
-  factory UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: sdkRequired<UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
-      json['enabled'] != null
-        ? UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    propagateFailures: sdkRequired<UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
-      json['propagateFailures'] != null
-        ? UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(json['propagateFailures'] as bool)
-        : null,
-      'propagateFailures',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: sdkRequired<
+                UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
+              json['enabled'] != null
+                  ? UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            propagateFailures: sdkRequired<
+                UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
+              json['propagateFailures'] != null
+                  ? UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+                      .fromJson(json['propagateFailures'] as bool)
+                  : null,
+              'propagateFailures',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'propagateFailures': propagateFailures.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'propagateFailures': propagateFailures.toJson(),
+      };
 }
 
 class UploadProjectAvatarResponseGitProviderOptions implements SdkJsonModel {
   /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
   /// commit status instead of individual statuses for each deployment.
-  final UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus;
+  final UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?
+      consolidatedGitCommitStatus;
+
   /// Whether the Vercel bot should automatically create GitHub deployments
   /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should
   /// be used instead
-  final UploadProjectAvatarResponseGitProviderOptionsCreateDeployments createDeployments;
+  final UploadProjectAvatarResponseGitProviderOptionsCreateDeployments
+      createDeployments;
+
   /// Whether the Vercel bot should not automatically create GitHub repository-dispatch events on deployment events.
   /// https://vercel.com/docs/git/vercel-for-github#repository-dispatch-events - `true`: disable repository-dispatch
   /// events for this project (explicit override of the team setting). - `false`: enable repository-dispatch events for
   /// this project (explicit override of the team setting). - absent: inherit from
   /// `team.disableRepositoryDispatchEvents`.
-  final UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents;
+  final UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?
+      disableRepositoryDispatchEvents;
+
   /// Whether Vercel should post commit statuses for this project. When omitted, commit statuses remain enabled.
-  final UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus? gitCommitStatus;
+  final UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus?
+      gitCommitStatus;
+
   /// Whether the project requires commits to be signed & verified before deployments will be created. - `true`: require
   /// verified commits for this project (explicit override of the team setting). - `false`: do not require verified
   /// commits (explicit override of the team setting). - absent: inherit from `team.requireVerifiedCommits`.
-  final UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits;
+  final UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?
+      requireVerifiedCommits;
 
   const UploadProjectAvatarResponseGitProviderOptions({
     this.consolidatedGitCommitStatus,
@@ -141,11 +185,16 @@ class UploadProjectAvatarResponseGitProviderOptions implements SdkJsonModel {
   });
 
   UploadProjectAvatarResponseGitProviderOptions Function({
-    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus,
-    UploadProjectAvatarResponseGitProviderOptionsCreateDeployments createDeployments,
-    UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents,
-    UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus? gitCommitStatus,
-    UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits,
+    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?
+        consolidatedGitCommitStatus,
+    UploadProjectAvatarResponseGitProviderOptionsCreateDeployments
+        createDeployments,
+    UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?
+        disableRepositoryDispatchEvents,
+    UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus?
+        gitCommitStatus,
+    UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?
+        requireVerifiedCommits,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseGitProviderOptions _copyWith({
@@ -154,67 +203,92 @@ class UploadProjectAvatarResponseGitProviderOptions implements SdkJsonModel {
     Object? disableRepositoryDispatchEvents = sdkOmittedValue,
     Object? gitCommitStatus = sdkOmittedValue,
     Object? requireVerifiedCommits = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseGitProviderOptions(
-    consolidatedGitCommitStatus: identical(
-      consolidatedGitCommitStatus,
-      sdkOmittedValue,
-    )
-      ? this.consolidatedGitCommitStatus
-      : consolidatedGitCommitStatus as UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?,
-    createDeployments: identical(
-      createDeployments,
-      sdkOmittedValue,
-    ) ? this.createDeployments : createDeployments as UploadProjectAvatarResponseGitProviderOptionsCreateDeployments,
-    disableRepositoryDispatchEvents: identical(
-      disableRepositoryDispatchEvents,
-      sdkOmittedValue,
-    )
-      ? this.disableRepositoryDispatchEvents
-      : disableRepositoryDispatchEvents as UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?,
-    gitCommitStatus: identical(
-      gitCommitStatus,
-      sdkOmittedValue,
-    ) ? this.gitCommitStatus : gitCommitStatus as UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus?,
-    requireVerifiedCommits: identical(
-      requireVerifiedCommits,
-      sdkOmittedValue,
-    )
-      ? this.requireVerifiedCommits
-      : requireVerifiedCommits as UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?,
-  );
+  }) =>
+      UploadProjectAvatarResponseGitProviderOptions(
+        consolidatedGitCommitStatus: identical(
+          consolidatedGitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.consolidatedGitCommitStatus
+            : consolidatedGitCommitStatus
+                as UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?,
+        createDeployments: identical(
+          createDeployments,
+          sdkOmittedValue,
+        )
+            ? this.createDeployments
+            : createDeployments
+                as UploadProjectAvatarResponseGitProviderOptionsCreateDeployments,
+        disableRepositoryDispatchEvents: identical(
+          disableRepositoryDispatchEvents,
+          sdkOmittedValue,
+        )
+            ? this.disableRepositoryDispatchEvents
+            : disableRepositoryDispatchEvents
+                as UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?,
+        gitCommitStatus: identical(
+          gitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.gitCommitStatus
+            : gitCommitStatus
+                as UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus?,
+        requireVerifiedCommits: identical(
+          requireVerifiedCommits,
+          sdkOmittedValue,
+        )
+            ? this.requireVerifiedCommits
+            : requireVerifiedCommits
+                as UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?,
+      );
 
-  factory UploadProjectAvatarResponseGitProviderOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseGitProviderOptions(
-    consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] != null
-      ? UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
-      json['consolidatedGitCommitStatus'] as Map<String, dynamic>
-    ) : null,
-    createDeployments: sdkRequired<UploadProjectAvatarResponseGitProviderOptionsCreateDeployments>(
-      json['createDeployments'] != null
-        ? UploadProjectAvatarResponseGitProviderOptionsCreateDeployments.fromJson(json['createDeployments'] as String)
-        : null,
-      'createDeployments',
-    ),
-    disableRepositoryDispatchEvents: json['disableRepositoryDispatchEvents'] != null
-      ? UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(
-      json['disableRepositoryDispatchEvents'] as bool
-    ) : null,
-    gitCommitStatus: json['gitCommitStatus'] != null
-      ? UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus.fromJson(json['gitCommitStatus'] as bool)
-      : null,
-    requireVerifiedCommits: json['requireVerifiedCommits'] != null
-      ? UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits.fromJson(json['requireVerifiedCommits'] as bool)
-      : null,
-  ), json);
+  factory UploadProjectAvatarResponseGitProviderOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseGitProviderOptions(
+            consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] !=
+                    null
+                ? UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+                    .fromJson(json['consolidatedGitCommitStatus']
+                        as Map<String, dynamic>)
+                : null,
+            createDeployments: sdkRequired<
+                UploadProjectAvatarResponseGitProviderOptionsCreateDeployments>(
+              json['createDeployments'] != null
+                  ? UploadProjectAvatarResponseGitProviderOptionsCreateDeployments
+                      .fromJson(json['createDeployments'] as String)
+                  : null,
+              'createDeployments',
+            ),
+            disableRepositoryDispatchEvents: json[
+                        'disableRepositoryDispatchEvents'] !=
+                    null
+                ? UploadProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents
+                    .fromJson(json['disableRepositoryDispatchEvents'] as bool)
+                : null,
+            gitCommitStatus: json['gitCommitStatus'] != null
+                ? UploadProjectAvatarResponseGitProviderOptionsGitCommitStatus
+                    .fromJson(json['gitCommitStatus'] as bool)
+                : null,
+            requireVerifiedCommits: json['requireVerifiedCommits'] != null
+                ? UploadProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits
+                    .fromJson(json['requireVerifiedCommits'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (consolidatedGitCommitStatus case final value?) 'consolidatedGitCommitStatus': value.toJson(),
-    'createDeployments': createDeployments.toJson(),
-    if (disableRepositoryDispatchEvents case final value?) 'disableRepositoryDispatchEvents': value.toJson(),
-    if (gitCommitStatus case final value?) 'gitCommitStatus': value.toJson(),
-    if (requireVerifiedCommits case final value?) 'requireVerifiedCommits': value.toJson(),
-  };
+        if (consolidatedGitCommitStatus case final value?)
+          'consolidatedGitCommitStatus': value.toJson(),
+        'createDeployments': createDeployments.toJson(),
+        if (disableRepositoryDispatchEvents case final value?)
+          'disableRepositoryDispatchEvents': value.toJson(),
+        if (gitCommitStatus case final value?)
+          'gitCommitStatus': value.toJson(),
+        if (requireVerifiedCommits case final value?)
+          'requireVerifiedCommits': value.toJson(),
+      };
 }
 
 class UploadProjectAvatarResponseIpBucketsItem implements SdkJsonModel {
@@ -222,7 +296,8 @@ class UploadProjectAvatarResponseIpBucketsItem implements SdkJsonModel {
   final UploadProjectAvatarResponseIpBucketsItemDefault? default_;
   final double? supportUntil;
 
-  const UploadProjectAvatarResponseIpBucketsItem({required this.bucket, this.default_, this.supportUntil});
+  const UploadProjectAvatarResponseIpBucketsItem(
+      {required this.bucket, this.default_, this.supportUntil});
 
   UploadProjectAvatarResponseIpBucketsItem Function({
     String bucket,
@@ -234,54 +309,74 @@ class UploadProjectAvatarResponseIpBucketsItem implements SdkJsonModel {
     Object? bucket = sdkOmittedValue,
     Object? default_ = sdkOmittedValue,
     Object? supportUntil = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseIpBucketsItem(
-    bucket: identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
-    default_: identical(
-      default_,
-      sdkOmittedValue,
-    ) ? this.default_ : default_ as UploadProjectAvatarResponseIpBucketsItemDefault?,
-    supportUntil: identical(supportUntil, sdkOmittedValue) ? this.supportUntil : supportUntil as double?,
-  );
+  }) =>
+      UploadProjectAvatarResponseIpBucketsItem(
+        bucket:
+            identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
+        default_: identical(
+          default_,
+          sdkOmittedValue,
+        )
+            ? this.default_
+            : default_ as UploadProjectAvatarResponseIpBucketsItemDefault?,
+        supportUntil: identical(supportUntil, sdkOmittedValue)
+            ? this.supportUntil
+            : supportUntil as double?,
+      );
 
-  factory UploadProjectAvatarResponseIpBucketsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseIpBucketsItem(
-    bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
-    default_: json['default'] != null
-      ? UploadProjectAvatarResponseIpBucketsItemDefault.fromJson(json['default'] as bool)
-      : null,
-    supportUntil: (json['supportUntil'] as num?)?.toDouble(),
-  ), json);
+  factory UploadProjectAvatarResponseIpBucketsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseIpBucketsItem(
+            bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
+            default_: json['default'] != null
+                ? UploadProjectAvatarResponseIpBucketsItemDefault.fromJson(
+                    json['default'] as bool)
+                : null,
+            supportUntil: (json['supportUntil'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bucket': bucket,
-    if (default_ case final value?) 'default': value.toJson(),
-    if (supportUntil case final value?) 'supportUntil': value,
-  };
+        'bucket': bucket,
+        if (default_ case final value?) 'default': value.toJson(),
+        if (supportUntil case final value?) 'supportUntil': value,
+      };
 }
 
-class UploadProjectAvatarResponseJobsFlagDefinitionsPresent implements SdkJsonModel {
+class UploadProjectAvatarResponseJobsFlagDefinitionsPresent
+    implements SdkJsonModel {
   final List<String> targets;
 
-  const UploadProjectAvatarResponseJobsFlagDefinitionsPresent({required this.targets});
+  const UploadProjectAvatarResponseJobsFlagDefinitionsPresent(
+      {required this.targets});
 
-  UploadProjectAvatarResponseJobsFlagDefinitionsPresent Function({List<String> targets}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseJobsFlagDefinitionsPresent Function(
+      {List<String> targets}) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseJobsFlagDefinitionsPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseJobsFlagDefinitionsPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseJobsFlagDefinitionsPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UploadProjectAvatarResponseJobsFlagDefinitionsPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseJobsFlagDefinitionsPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UploadProjectAvatarResponseJobsFlagDefinitionsPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseJobsFlagDefinitionsPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UploadProjectAvatarResponseJobsLint implements SdkJsonModel {
@@ -289,47 +384,64 @@ class UploadProjectAvatarResponseJobsLint implements SdkJsonModel {
 
   const UploadProjectAvatarResponseJobsLint({required this.targets});
 
-  UploadProjectAvatarResponseJobsLint Function({List<String> targets}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseJobsLint Function({List<String> targets})
+      get copyWith => _copyWith;
 
   UploadProjectAvatarResponseJobsLint _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseJobsLint(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseJobsLint(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UploadProjectAvatarResponseJobsLint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseJobsLint(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UploadProjectAvatarResponseJobsLint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseJobsLint(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UploadProjectAvatarResponseJobsMfeConfigPresent implements SdkJsonModel {
   final List<String> targets;
 
-  const UploadProjectAvatarResponseJobsMfeConfigPresent({required this.targets});
+  const UploadProjectAvatarResponseJobsMfeConfigPresent(
+      {required this.targets});
 
-  UploadProjectAvatarResponseJobsMfeConfigPresent Function({List<String> targets}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseJobsMfeConfigPresent Function(
+      {List<String> targets}) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseJobsMfeConfigPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseJobsMfeConfigPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseJobsMfeConfigPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UploadProjectAvatarResponseJobsMfeConfigPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseJobsMfeConfigPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UploadProjectAvatarResponseJobsMfeConfigPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseJobsMfeConfigPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UploadProjectAvatarResponseJobsTypecheck implements SdkJsonModel {
@@ -337,27 +449,36 @@ class UploadProjectAvatarResponseJobsTypecheck implements SdkJsonModel {
 
   const UploadProjectAvatarResponseJobsTypecheck({required this.targets});
 
-  UploadProjectAvatarResponseJobsTypecheck Function({List<String> targets}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseJobsTypecheck Function({List<String> targets})
+      get copyWith => _copyWith;
 
   UploadProjectAvatarResponseJobsTypecheck _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseJobsTypecheck(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseJobsTypecheck(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UploadProjectAvatarResponseJobsTypecheck.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseJobsTypecheck(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UploadProjectAvatarResponseJobsTypecheck.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseJobsTypecheck(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UploadProjectAvatarResponseJobs implements SdkJsonModel {
-  final UploadProjectAvatarResponseJobsFlagDefinitionsPresent? flagDefinitionsPresent;
+  final UploadProjectAvatarResponseJobsFlagDefinitionsPresent?
+      flagDefinitionsPresent;
   final UploadProjectAvatarResponseJobsLint? lint;
   final UploadProjectAvatarResponseJobsMfeConfigPresent? mfeConfigPresent;
   final UploadProjectAvatarResponseJobsTypecheck? typecheck;
@@ -370,7 +491,8 @@ class UploadProjectAvatarResponseJobs implements SdkJsonModel {
   });
 
   UploadProjectAvatarResponseJobs Function({
-    UploadProjectAvatarResponseJobsFlagDefinitionsPresent? flagDefinitionsPresent,
+    UploadProjectAvatarResponseJobsFlagDefinitionsPresent?
+        flagDefinitionsPresent,
     UploadProjectAvatarResponseJobsLint? lint,
     UploadProjectAvatarResponseJobsMfeConfigPresent? mfeConfigPresent,
     UploadProjectAvatarResponseJobsTypecheck? typecheck,
@@ -381,50 +503,70 @@ class UploadProjectAvatarResponseJobs implements SdkJsonModel {
     Object? lint = sdkOmittedValue,
     Object? mfeConfigPresent = sdkOmittedValue,
     Object? typecheck = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseJobs(
-    flagDefinitionsPresent: identical(
-      flagDefinitionsPresent,
-      sdkOmittedValue,
-    ) ? this.flagDefinitionsPresent : flagDefinitionsPresent as UploadProjectAvatarResponseJobsFlagDefinitionsPresent?,
-    lint: identical(lint, sdkOmittedValue) ? this.lint : lint as UploadProjectAvatarResponseJobsLint?,
-    mfeConfigPresent: identical(
-      mfeConfigPresent,
-      sdkOmittedValue,
-    ) ? this.mfeConfigPresent : mfeConfigPresent as UploadProjectAvatarResponseJobsMfeConfigPresent?,
-    typecheck: identical(
-      typecheck,
-      sdkOmittedValue,
-    ) ? this.typecheck : typecheck as UploadProjectAvatarResponseJobsTypecheck?,
-  );
+  }) =>
+      UploadProjectAvatarResponseJobs(
+        flagDefinitionsPresent: identical(
+          flagDefinitionsPresent,
+          sdkOmittedValue,
+        )
+            ? this.flagDefinitionsPresent
+            : flagDefinitionsPresent
+                as UploadProjectAvatarResponseJobsFlagDefinitionsPresent?,
+        lint: identical(lint, sdkOmittedValue)
+            ? this.lint
+            : lint as UploadProjectAvatarResponseJobsLint?,
+        mfeConfigPresent: identical(
+          mfeConfigPresent,
+          sdkOmittedValue,
+        )
+            ? this.mfeConfigPresent
+            : mfeConfigPresent
+                as UploadProjectAvatarResponseJobsMfeConfigPresent?,
+        typecheck: identical(
+          typecheck,
+          sdkOmittedValue,
+        )
+            ? this.typecheck
+            : typecheck as UploadProjectAvatarResponseJobsTypecheck?,
+      );
 
   factory UploadProjectAvatarResponseJobs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseJobs(
-    flagDefinitionsPresent: json['flag-definitions-present'] != null
-      ? UploadProjectAvatarResponseJobsFlagDefinitionsPresent.fromJson(
-      json['flag-definitions-present'] as Map<String, dynamic>
-    ) : null,
-    lint: json['lint'] != null
-      ? UploadProjectAvatarResponseJobsLint.fromJson(json['lint'] as Map<String, dynamic>)
-      : null,
-    mfeConfigPresent: json['mfe-config-present'] != null ? UploadProjectAvatarResponseJobsMfeConfigPresent.fromJson(
-      json['mfe-config-present'] as Map<String, dynamic>
-    ) : null,
-    typecheck: json['typecheck'] != null ? UploadProjectAvatarResponseJobsTypecheck.fromJson(
-      json['typecheck'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseJobs(
+            flagDefinitionsPresent: json['flag-definitions-present'] != null
+                ? UploadProjectAvatarResponseJobsFlagDefinitionsPresent
+                    .fromJson(json['flag-definitions-present']
+                        as Map<String, dynamic>)
+                : null,
+            lint: json['lint'] != null
+                ? UploadProjectAvatarResponseJobsLint.fromJson(
+                    json['lint'] as Map<String, dynamic>)
+                : null,
+            mfeConfigPresent: json['mfe-config-present'] != null
+                ? UploadProjectAvatarResponseJobsMfeConfigPresent.fromJson(
+                    json['mfe-config-present'] as Map<String, dynamic>)
+                : null,
+            typecheck: json['typecheck'] != null
+                ? UploadProjectAvatarResponseJobsTypecheck.fromJson(
+                    json['typecheck'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (flagDefinitionsPresent case final value?) 'flag-definitions-present': value.toJson(),
-    if (lint case final value?) 'lint': value.toJson(),
-    if (mfeConfigPresent case final value?) 'mfe-config-present': value.toJson(),
-    if (typecheck case final value?) 'typecheck': value.toJson(),
-  };
+        if (flagDefinitionsPresent case final value?)
+          'flag-definitions-present': value.toJson(),
+        if (lint case final value?) 'lint': value.toJson(),
+        if (mfeConfigPresent case final value?)
+          'mfe-config-present': value.toJson(),
+        if (typecheck case final value?) 'typecheck': value.toJson(),
+      };
 }
 
 class UploadProjectAvatarResponseLastAliasRequest implements SdkJsonModel {
   final String? fromDeploymentId;
+
   /// If rolling back from a rolling release, fromDeploymentId captures the "base" of that rolling release, and
   /// fromRollingReleaseId captures the "target" of that rolling release.
   final String? fromRollingReleaseId;
@@ -458,49 +600,73 @@ class UploadProjectAvatarResponseLastAliasRequest implements SdkJsonModel {
     Object? requestedAt = sdkOmittedValue,
     Object? toDeploymentId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseLastAliasRequest(
-    fromDeploymentId: identical(
-      fromDeploymentId,
-      sdkOmittedValue,
-    ) ? this.fromDeploymentId : fromDeploymentId as String?,
-    fromRollingReleaseId: identical(
-      fromRollingReleaseId,
-      sdkOmittedValue,
-    ) ? this.fromRollingReleaseId : fromRollingReleaseId as String?,
-    jobStatus: identical(
-      jobStatus,
-      sdkOmittedValue,
-    ) ? this.jobStatus : jobStatus as UploadProjectAvatarResponseLastAliasRequestJobStatus,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double,
-    toDeploymentId: identical(toDeploymentId, sdkOmittedValue) ? this.toDeploymentId : toDeploymentId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UploadProjectAvatarResponseLastAliasRequestType,
-  );
+  }) =>
+      UploadProjectAvatarResponseLastAliasRequest(
+        fromDeploymentId: identical(
+          fromDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.fromDeploymentId
+            : fromDeploymentId as String?,
+        fromRollingReleaseId: identical(
+          fromRollingReleaseId,
+          sdkOmittedValue,
+        )
+            ? this.fromRollingReleaseId
+            : fromRollingReleaseId as String?,
+        jobStatus: identical(
+          jobStatus,
+          sdkOmittedValue,
+        )
+            ? this.jobStatus
+            : jobStatus as UploadProjectAvatarResponseLastAliasRequestJobStatus,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double,
+        toDeploymentId: identical(toDeploymentId, sdkOmittedValue)
+            ? this.toDeploymentId
+            : toDeploymentId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UploadProjectAvatarResponseLastAliasRequestType,
+      );
 
-  factory UploadProjectAvatarResponseLastAliasRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseLastAliasRequest(
-    fromDeploymentId: json['fromDeploymentId'] as String?,
-    fromRollingReleaseId: json['fromRollingReleaseId'] as String?,
-    jobStatus: sdkRequired<UploadProjectAvatarResponseLastAliasRequestJobStatus>(
-      json['jobStatus'] != null
-        ? UploadProjectAvatarResponseLastAliasRequestJobStatus.fromJson(json['jobStatus'] as String)
-        : null,
-      'jobStatus',
-    ),
-    requestedAt: sdkRequired<double>((json['requestedAt'] as num?)?.toDouble(), 'requestedAt'),
-    toDeploymentId: sdkRequired<String>(json['toDeploymentId'] as String?, 'toDeploymentId'),
-    type: sdkRequired<UploadProjectAvatarResponseLastAliasRequestType>(
-      json['type'] != null ? UploadProjectAvatarResponseLastAliasRequestType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseLastAliasRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseLastAliasRequest(
+            fromDeploymentId: json['fromDeploymentId'] as String?,
+            fromRollingReleaseId: json['fromRollingReleaseId'] as String?,
+            jobStatus: sdkRequired<
+                UploadProjectAvatarResponseLastAliasRequestJobStatus>(
+              json['jobStatus'] != null
+                  ? UploadProjectAvatarResponseLastAliasRequestJobStatus
+                      .fromJson(json['jobStatus'] as String)
+                  : null,
+              'jobStatus',
+            ),
+            requestedAt: sdkRequired<double>(
+                (json['requestedAt'] as num?)?.toDouble(), 'requestedAt'),
+            toDeploymentId: sdkRequired<String>(
+                json['toDeploymentId'] as String?, 'toDeploymentId'),
+            type: sdkRequired<UploadProjectAvatarResponseLastAliasRequestType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseLastAliasRequestType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'fromDeploymentId': fromDeploymentId,
-    if (fromRollingReleaseId case final value?) 'fromRollingReleaseId': value,
-    'jobStatus': jobStatus.toJson(),
-    'requestedAt': requestedAt,
-    'toDeploymentId': toDeploymentId,
-    'type': type.toJson(),
-  };
+        'fromDeploymentId': fromDeploymentId,
+        if (fromRollingReleaseId case final value?)
+          'fromRollingReleaseId': value,
+        'jobStatus': jobStatus.toJson(),
+        'requestedAt': requestedAt,
+        'toDeploymentId': toDeploymentId,
+        'type': type.toJson(),
+      };
 }

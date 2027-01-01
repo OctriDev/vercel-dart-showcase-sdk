@@ -6,20 +6,29 @@ part of 'teams.dart';
 sealed class TeamLimitedMembershipJoinedFromGitUserId extends SdkUnion {
   const TeamLimitedMembershipJoinedFromGitUserId();
   factory TeamLimitedMembershipJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return TeamLimitedMembershipJoinedFromGitUserIdString(json); }
-    if (json is num) { return TeamLimitedMembershipJoinedFromGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for TeamLimitedMembershipJoinedFromGitUserId");
+    if (json is String) {
+      return TeamLimitedMembershipJoinedFromGitUserIdString(json);
+    }
+    if (json is num) {
+      return TeamLimitedMembershipJoinedFromGitUserIdDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for TeamLimitedMembershipJoinedFromGitUserId");
   }
 }
 
-final class TeamLimitedMembershipJoinedFromGitUserIdString extends TeamLimitedMembershipJoinedFromGitUserId {
+final class TeamLimitedMembershipJoinedFromGitUserIdString
+    extends TeamLimitedMembershipJoinedFromGitUserId {
   final String value;
   const TeamLimitedMembershipJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class TeamLimitedMembershipJoinedFromGitUserIdDouble extends TeamLimitedMembershipJoinedFromGitUserId {
+final class TeamLimitedMembershipJoinedFromGitUserIdDouble
+    extends TeamLimitedMembershipJoinedFromGitUserId {
   final double value;
   const TeamLimitedMembershipJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

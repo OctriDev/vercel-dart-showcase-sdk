@@ -3,31 +3,38 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq extends SdkUnion {
+sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq
+    extends SdkUnion {
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq();
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq.fromJson(Object? json) {
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(json);
+      return CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(json.toDouble());
+      return CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq"
-    );
+        "No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq");
   }
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString
-  extends CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
+    extends CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
   final String value;
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble
-  extends CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
+    extends CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
   final double value;
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

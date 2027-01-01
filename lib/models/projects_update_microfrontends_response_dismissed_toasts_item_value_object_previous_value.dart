@@ -3,41 +3,53 @@
 
 part of 'projects_update_microfrontends.dart';
 
-sealed class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue();
-  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {
-    if (json is String) { return UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueString(json); }
+  factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueString(
+          json);
+    }
     if (json is num) {
-      return UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueDouble(json.toDouble());
+      return UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueDouble(
+          json.toDouble());
     }
     try {
       return UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePresetModel(
-        UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(json as bool)
-      );
+          UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue"
-    );
+        "No variant matched for UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue");
   }
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueString
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue {
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue {
   final String value;
-  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueString(this.value);
-  @override Object? toJson() => value;
+  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueDouble
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue {
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue {
   final double value;
-  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePresetModel
-  extends UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue {
-  final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset value;
-  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue {
+  final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePreset
+      value;
+  const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

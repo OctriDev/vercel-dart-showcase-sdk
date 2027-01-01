@@ -4,22 +4,28 @@
 part of 'projects_filter.dart';
 
 final class FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSslModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSsl value;
-  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecretModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecret value;
-  const FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionStringModel
-  extends FilterProjectEnvsResponseWithKeyContentHint {
+    extends FilterProjectEnvsResponseWithKeyContentHint {
   final FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionString value;
-  const FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithKeyContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

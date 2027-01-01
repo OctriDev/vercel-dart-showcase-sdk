@@ -8,7 +8,8 @@ class RegistrantFieldStringOptionsItem implements SdkJsonModel {
   final String label;
   final Map<String, dynamic>? fields;
 
-  const RegistrantFieldStringOptionsItem({required this.value, required this.label, this.fields});
+  const RegistrantFieldStringOptionsItem(
+      {required this.value, required this.label, this.fields});
 
   RegistrantFieldStringOptionsItem Function({
     String value,
@@ -20,25 +21,33 @@ class RegistrantFieldStringOptionsItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? fields = sdkOmittedValue,
-  }) => RegistrantFieldStringOptionsItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    fields: identical(fields, sdkOmittedValue) ? this.fields : fields as Map<String, dynamic>?,
-  );
+  }) =>
+      RegistrantFieldStringOptionsItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        fields: identical(fields, sdkOmittedValue)
+            ? this.fields
+            : fields as Map<String, dynamic>?,
+      );
 
-  factory RegistrantFieldStringOptionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RegistrantFieldStringOptionsItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    fields: json['fields'] == null ? null : json['fields'] as Map<String, dynamic>,
-  ), json);
+  factory RegistrantFieldStringOptionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldStringOptionsItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            fields: json['fields'] == null
+                ? null
+                : json['fields'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    'label': label,
-    if (fields case final value?) 'fields': value,
-  };
+        'value': value,
+        'label': label,
+        if (fields case final value?) 'fields': value,
+      };
 }
 
 class RegistrantFieldString implements SdkJsonModel {
@@ -82,49 +91,76 @@ class RegistrantFieldString implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? options = sdkOmittedValue,
     Object? fields = sdkOmittedValue,
-  }) => RegistrantFieldString(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    required_: identical(required_, sdkOmittedValue) ? this.required_ : required_ as bool,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    validation: identical(validation, sdkOmittedValue) ? this.validation : validation as String?,
-    requiredWhen: identical(
-      requiredWhen,
-      sdkOmittedValue,
-    ) ? this.requiredWhen : requiredWhen as RegistrantFieldStringRequiredWhen?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as RegistrantFieldStringType,
-    options: identical(options, sdkOmittedValue) ? this.options : options as List<RegistrantFieldStringOptionsItem>?,
-    fields: identical(fields, sdkOmittedValue) ? this.fields : fields as Map<String, dynamic>?,
-  );
+  }) =>
+      RegistrantFieldString(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        required_: identical(required_, sdkOmittedValue)
+            ? this.required_
+            : required_ as bool,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        validation: identical(validation, sdkOmittedValue)
+            ? this.validation
+            : validation as String?,
+        requiredWhen: identical(
+          requiredWhen,
+          sdkOmittedValue,
+        )
+            ? this.requiredWhen
+            : requiredWhen as RegistrantFieldStringRequiredWhen?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as RegistrantFieldStringType,
+        options: identical(options, sdkOmittedValue)
+            ? this.options
+            : options as List<RegistrantFieldStringOptionsItem>?,
+        fields: identical(fields, sdkOmittedValue)
+            ? this.fields
+            : fields as Map<String, dynamic>?,
+      );
 
-  factory RegistrantFieldString.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RegistrantFieldString(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
-    label: json['label'] as String?,
-    validation: json['validation'] as String?,
-    requiredWhen: json['required_when'] != null
-      ? RegistrantFieldStringRequiredWhen.fromJson(json['required_when'])
-      : null,
-    type: sdkRequired<RegistrantFieldStringType>(
-      json['type'] != null ? RegistrantFieldStringType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    options: (json['options'] as List?)?.map(
-      (e) => RegistrantFieldStringOptionsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    fields: json['fields'] == null ? null : json['fields'] as Map<String, dynamic>,
-  ), json);
+  factory RegistrantFieldString.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldString(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
+            label: json['label'] as String?,
+            validation: json['validation'] as String?,
+            requiredWhen: json['required_when'] != null
+                ? RegistrantFieldStringRequiredWhen.fromJson(
+                    json['required_when'])
+                : null,
+            type: sdkRequired<RegistrantFieldStringType>(
+              json['type'] != null
+                  ? RegistrantFieldStringType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            options: (json['options'] as List?)
+                ?.map((e) => RegistrantFieldStringOptionsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            fields: json['fields'] == null
+                ? null
+                : json['fields'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'required': required_,
-    if (label case final value?) 'label': value,
-    if (validation case final value?) 'validation': value,
-    if (requiredWhen case final value?) 'required_when': value.toJson(),
-    'type': type.toJson(),
-    if (options case final value?) 'options': value.map((item) => item.toJson()).toList(),
-    if (fields case final value?) 'fields': value,
-  };
+        'description': description,
+        'required': required_,
+        if (label case final value?) 'label': value,
+        if (validation case final value?) 'validation': value,
+        if (requiredWhen case final value?) 'required_when': value.toJson(),
+        'type': type.toJson(),
+        if (options case final value?)
+          'options': value.map((item) => item.toJson()).toList(),
+        if (fields case final value?) 'fields': value,
+      };
 }
 
 class RegistrantFieldEnumOptionsItem implements SdkJsonModel {
@@ -132,7 +168,8 @@ class RegistrantFieldEnumOptionsItem implements SdkJsonModel {
   final String label;
   final Map<String, dynamic>? fields;
 
-  const RegistrantFieldEnumOptionsItem({required this.value, required this.label, this.fields});
+  const RegistrantFieldEnumOptionsItem(
+      {required this.value, required this.label, this.fields});
 
   RegistrantFieldEnumOptionsItem Function({
     String value,
@@ -144,25 +181,32 @@ class RegistrantFieldEnumOptionsItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? fields = sdkOmittedValue,
-  }) => RegistrantFieldEnumOptionsItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    fields: identical(fields, sdkOmittedValue) ? this.fields : fields as Map<String, dynamic>?,
-  );
+  }) =>
+      RegistrantFieldEnumOptionsItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        fields: identical(fields, sdkOmittedValue)
+            ? this.fields
+            : fields as Map<String, dynamic>?,
+      );
 
   factory RegistrantFieldEnumOptionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RegistrantFieldEnumOptionsItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    fields: json['fields'] == null ? null : json['fields'] as Map<String, dynamic>,
-  ), json);
+      sdkKeepRawJson(
+          RegistrantFieldEnumOptionsItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            fields: json['fields'] == null
+                ? null
+                : json['fields'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    'label': label,
-    if (fields case final value?) 'fields': value,
-  };
+        'value': value,
+        'label': label,
+        if (fields case final value?) 'fields': value,
+      };
 }
 
 class RegistrantFieldEnum implements SdkJsonModel {
@@ -206,52 +250,78 @@ class RegistrantFieldEnum implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? options = sdkOmittedValue,
     Object? fields = sdkOmittedValue,
-  }) => RegistrantFieldEnum(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    required_: identical(required_, sdkOmittedValue) ? this.required_ : required_ as bool,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    validation: identical(validation, sdkOmittedValue) ? this.validation : validation as String?,
-    requiredWhen: identical(
-      requiredWhen,
-      sdkOmittedValue,
-    ) ? this.requiredWhen : requiredWhen as RegistrantFieldEnumRequiredWhen?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as RegistrantFieldEnumType,
-    options: identical(options, sdkOmittedValue) ? this.options : options as List<RegistrantFieldEnumOptionsItem>,
-    fields: identical(fields, sdkOmittedValue) ? this.fields : fields as Map<String, dynamic>?,
-  );
+  }) =>
+      RegistrantFieldEnum(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        required_: identical(required_, sdkOmittedValue)
+            ? this.required_
+            : required_ as bool,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        validation: identical(validation, sdkOmittedValue)
+            ? this.validation
+            : validation as String?,
+        requiredWhen: identical(
+          requiredWhen,
+          sdkOmittedValue,
+        )
+            ? this.requiredWhen
+            : requiredWhen as RegistrantFieldEnumRequiredWhen?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as RegistrantFieldEnumType,
+        options: identical(options, sdkOmittedValue)
+            ? this.options
+            : options as List<RegistrantFieldEnumOptionsItem>,
+        fields: identical(fields, sdkOmittedValue)
+            ? this.fields
+            : fields as Map<String, dynamic>?,
+      );
 
-  factory RegistrantFieldEnum.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RegistrantFieldEnum(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
-    label: json['label'] as String?,
-    validation: json['validation'] as String?,
-    requiredWhen: json['required_when'] != null
-      ? RegistrantFieldEnumRequiredWhen.fromJson(json['required_when'])
-      : null,
-    type: sdkRequired<RegistrantFieldEnumType>(
-      json['type'] != null ? RegistrantFieldEnumType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    options: sdkRequired<List<RegistrantFieldEnumOptionsItem>>(
-      (json['options'] as List?)?.map(
-        (e) => RegistrantFieldEnumOptionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'options',
-    ),
-    fields: json['fields'] == null ? null : json['fields'] as Map<String, dynamic>,
-  ), json);
+  factory RegistrantFieldEnum.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldEnum(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
+            label: json['label'] as String?,
+            validation: json['validation'] as String?,
+            requiredWhen: json['required_when'] != null
+                ? RegistrantFieldEnumRequiredWhen.fromJson(
+                    json['required_when'])
+                : null,
+            type: sdkRequired<RegistrantFieldEnumType>(
+              json['type'] != null
+                  ? RegistrantFieldEnumType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            options: sdkRequired<List<RegistrantFieldEnumOptionsItem>>(
+              (json['options'] as List?)
+                  ?.map((e) => RegistrantFieldEnumOptionsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'options',
+            ),
+            fields: json['fields'] == null
+                ? null
+                : json['fields'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'required': required_,
-    if (label case final value?) 'label': value,
-    if (validation case final value?) 'validation': value,
-    if (requiredWhen case final value?) 'required_when': value.toJson(),
-    'type': type.toJson(),
-    'options': options.map((item) => item.toJson()).toList(),
-    if (fields case final value?) 'fields': value,
-  };
+        'description': description,
+        'required': required_,
+        if (label case final value?) 'label': value,
+        if (validation case final value?) 'validation': value,
+        if (requiredWhen case final value?) 'required_when': value.toJson(),
+        'type': type.toJson(),
+        'options': options.map((item) => item.toJson()).toList(),
+        if (fields case final value?) 'fields': value,
+      };
 }
 
 class RegistrantFieldAcknowledgement implements SdkJsonModel {
@@ -291,45 +361,65 @@ class RegistrantFieldAcknowledgement implements SdkJsonModel {
     Object? requiredWhen = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => RegistrantFieldAcknowledgement(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    required_: identical(required_, sdkOmittedValue) ? this.required_ : required_ as bool,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    validation: identical(validation, sdkOmittedValue) ? this.validation : validation as String?,
-    requiredWhen: identical(
-      requiredWhen,
-      sdkOmittedValue,
-    ) ? this.requiredWhen : requiredWhen as RegistrantFieldAcknowledgementRequiredWhen?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as RegistrantFieldAcknowledgementType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      RegistrantFieldAcknowledgement(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        required_: identical(required_, sdkOmittedValue)
+            ? this.required_
+            : required_ as bool,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        validation: identical(validation, sdkOmittedValue)
+            ? this.validation
+            : validation as String?,
+        requiredWhen: identical(
+          requiredWhen,
+          sdkOmittedValue,
+        )
+            ? this.requiredWhen
+            : requiredWhen as RegistrantFieldAcknowledgementRequiredWhen?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as RegistrantFieldAcknowledgementType,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
   factory RegistrantFieldAcknowledgement.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RegistrantFieldAcknowledgement(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
-    label: json['label'] as String?,
-    validation: json['validation'] as String?,
-    requiredWhen: json['required_when'] != null
-      ? RegistrantFieldAcknowledgementRequiredWhen.fromJson(json['required_when'])
-      : null,
-    type: sdkRequired<RegistrantFieldAcknowledgementType>(
-      json['type'] != null ? RegistrantFieldAcknowledgementType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: json['value'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          RegistrantFieldAcknowledgement(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
+            label: json['label'] as String?,
+            validation: json['validation'] as String?,
+            requiredWhen: json['required_when'] != null
+                ? RegistrantFieldAcknowledgementRequiredWhen.fromJson(
+                    json['required_when'])
+                : null,
+            type: sdkRequired<RegistrantFieldAcknowledgementType>(
+              json['type'] != null
+                  ? RegistrantFieldAcknowledgementType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'required': required_,
-    if (label case final value?) 'label': value,
-    if (validation case final value?) 'validation': value,
-    if (requiredWhen case final value?) 'required_when': value.toJson(),
-    'type': type.toJson(),
-    if (value case final value?) 'value': value,
-  };
+        'description': description,
+        'required': required_,
+        if (label case final value?) 'label': value,
+        if (validation case final value?) 'validation': value,
+        if (requiredWhen case final value?) 'required_when': value.toJson(),
+        'type': type.toJson(),
+        if (value case final value?) 'value': value,
+      };
 }
 
 class RegistrantFieldNotice implements SdkJsonModel {
@@ -365,41 +455,60 @@ class RegistrantFieldNotice implements SdkJsonModel {
     Object? validation = sdkOmittedValue,
     Object? requiredWhen = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => RegistrantFieldNotice(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    required_: identical(required_, sdkOmittedValue) ? this.required_ : required_ as bool,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    validation: identical(validation, sdkOmittedValue) ? this.validation : validation as String?,
-    requiredWhen: identical(
-      requiredWhen,
-      sdkOmittedValue,
-    ) ? this.requiredWhen : requiredWhen as RegistrantFieldNoticeRequiredWhen?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as RegistrantFieldNoticeType,
-  );
+  }) =>
+      RegistrantFieldNotice(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        required_: identical(required_, sdkOmittedValue)
+            ? this.required_
+            : required_ as bool,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        validation: identical(validation, sdkOmittedValue)
+            ? this.validation
+            : validation as String?,
+        requiredWhen: identical(
+          requiredWhen,
+          sdkOmittedValue,
+        )
+            ? this.requiredWhen
+            : requiredWhen as RegistrantFieldNoticeRequiredWhen?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as RegistrantFieldNoticeType,
+      );
 
-  factory RegistrantFieldNotice.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RegistrantFieldNotice(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
-    label: json['label'] as String?,
-    validation: json['validation'] as String?,
-    requiredWhen: json['required_when'] != null
-      ? RegistrantFieldNoticeRequiredWhen.fromJson(json['required_when'])
-      : null,
-    type: sdkRequired<RegistrantFieldNoticeType>(
-      json['type'] != null ? RegistrantFieldNoticeType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory RegistrantFieldNotice.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RegistrantFieldNotice(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            required_: sdkRequired<bool>(json['required'] as bool?, 'required'),
+            label: json['label'] as String?,
+            validation: json['validation'] as String?,
+            requiredWhen: json['required_when'] != null
+                ? RegistrantFieldNoticeRequiredWhen.fromJson(
+                    json['required_when'])
+                : null,
+            type: sdkRequired<RegistrantFieldNoticeType>(
+              json['type'] != null
+                  ? RegistrantFieldNoticeType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'required': required_,
-    if (label case final value?) 'label': value,
-    if (validation case final value?) 'validation': value,
-    if (requiredWhen case final value?) 'required_when': value.toJson(),
-    'type': type.toJson(),
-  };
+        'description': description,
+        'required': required_,
+        if (label case final value?) 'label': value,
+        if (validation case final value?) 'validation': value,
+        if (requiredWhen case final value?) 'required_when': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 sealed class RegistrantField extends SdkUnion {
@@ -409,10 +518,13 @@ sealed class RegistrantField extends SdkUnion {
       final closest = sdkClosestMember<RegistrantField>(json, [
         () => RegistrantFieldStringModel(RegistrantFieldString.fromJson(json)),
         () => RegistrantFieldEnumModel(RegistrantFieldEnum.fromJson(json)),
-        () => RegistrantFieldAcknowledgementModel(RegistrantFieldAcknowledgement.fromJson(json)),
+        () => RegistrantFieldAcknowledgementModel(
+            RegistrantFieldAcknowledgement.fromJson(json)),
         () => RegistrantFieldNoticeModel(RegistrantFieldNotice.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for RegistrantField");
   }
@@ -421,23 +533,27 @@ sealed class RegistrantField extends SdkUnion {
 final class RegistrantFieldStringModel extends RegistrantField {
   final RegistrantFieldString value;
   const RegistrantFieldStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RegistrantFieldEnumModel extends RegistrantField {
   final RegistrantFieldEnum value;
   const RegistrantFieldEnumModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RegistrantFieldAcknowledgementModel extends RegistrantField {
   final RegistrantFieldAcknowledgement value;
   const RegistrantFieldAcknowledgementModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RegistrantFieldNoticeModel extends RegistrantField {
   final RegistrantFieldNotice value;
   const RegistrantFieldNoticeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

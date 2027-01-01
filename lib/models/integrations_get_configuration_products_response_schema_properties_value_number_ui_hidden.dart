@@ -4,75 +4,86 @@
 part of 'integrations_get_configuration_products.dart';
 
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
-sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden extends SdkUnion {
+sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden.fromJson(
+      Object? json) {
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObjectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalseModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse.fromJson(json as bool)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreateModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate.fromJson(json as String)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObjectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObject
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalseModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreateModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreateModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreateModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

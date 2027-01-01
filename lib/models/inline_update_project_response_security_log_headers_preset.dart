@@ -5,303 +5,382 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateProjectResponseSecurityLogHeadersPreset {
-
   final String value;
 
   const UpdateProjectResponseSecurityLogHeadersPreset._(this.value);
 
-  factory UpdateProjectResponseSecurityLogHeadersPreset.fromJson(String value) =>
-    UpdateProjectResponseSecurityLogHeadersPreset._(value);
+  factory UpdateProjectResponseSecurityLogHeadersPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseSecurityLogHeadersPreset._(value);
 
   static const unknown = UpdateProjectResponseSecurityLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseSecurityLogHeadersPreset && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset {
-
-  final String value;
-
-  const UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset._(this.value);
-
-  factory UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset.fromJson(String value) =>
-    UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset._(value);
-
-  static const unknown = UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset._('*');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset && other.value == value;
+      other is UpdateProjectResponseSecurityLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset {
+  final String value;
+
+  const UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset._(
+      this.value);
+
+  factory UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset._(value);
+
+  static const unknown =
+      UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset._('*');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseSecurityRulesetsValueLogHeadersPreset &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTargetsValueAliasAssignedPreset {
-
   final bool value;
 
   const UpdateProjectResponseTargetsValueAliasAssignedPreset._(this.value);
 
-  factory UpdateProjectResponseTargetsValueAliasAssignedPreset.fromJson(bool value) =>
-    UpdateProjectResponseTargetsValueAliasAssignedPreset._(value);
+  factory UpdateProjectResponseTargetsValueAliasAssignedPreset.fromJson(
+          bool value) =>
+      UpdateProjectResponseTargetsValueAliasAssignedPreset._(value);
 
-  static const false_ = UpdateProjectResponseTargetsValueAliasAssignedPreset._(false);
-  static const true_ = UpdateProjectResponseTargetsValueAliasAssignedPreset._(true);
+  static const false_ =
+      UpdateProjectResponseTargetsValueAliasAssignedPreset._(false);
+  static const true_ =
+      UpdateProjectResponseTargetsValueAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTargetsValueAliasAssignedPreset && other.value == value;
+      other is UpdateProjectResponseTargetsValueAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedIpsWithAddressesDeploymentType {
-
   final String value;
 
-  const UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(this.value);
+  const UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedIpsWithAddressesDeploymentType.fromJson(String value) =>
-    UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(value);
+  factory UpdateProjectResponseTrustedIpsWithAddressesDeploymentType.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(value);
 
-  static const all = UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('all');
+  static const all =
+      UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('all');
   static const allExceptCustomDomains =
-    UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('all_except_custom_domains');
-  static const preview = UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('preview');
+      UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._('production');
+      UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      UpdateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedIpsWithAddressesDeploymentType && other.value == value;
+      other is UpdateProjectResponseTrustedIpsWithAddressesDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedIpsWithAddressesProtectionMode {
-
   final String value;
 
-  const UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._(this.value);
+  const UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedIpsWithAddressesProtectionMode.fromJson(String value) =>
-    UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._(value);
+  factory UpdateProjectResponseTrustedIpsWithAddressesProtectionMode.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._(value);
 
-  static const additional = UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._('additional');
-  static const exclusive = UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
+  static const additional =
+      UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._(
+          'additional');
+  static const exclusive =
+      UpdateProjectResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedIpsWithAddressesProtectionMode && other.value == value;
+      other is UpdateProjectResponseTrustedIpsWithAddressesProtectionMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType {
-
   final String value;
 
-  const UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(this.value);
+  const UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(String value) =>
-    UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(value);
+  factory UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          value);
 
-  static const all = UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all');
+  static const all =
+      UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'all');
   static const allExceptCustomDomains =
-    UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all_except_custom_domains');
-  static const preview = UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('preview');
+      UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('production');
+      UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType && other.value == value;
+      other
+          is UpdateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset {
-
   final String value;
 
-  const UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(this.value);
+  const UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(String value) =>
-    UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(value);
+  factory UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset && other.value == value;
+      other
+          is UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset && other.value == value;
+      other
+          is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset && other.value == value;
+      other
+          is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset && other.value == value;
+      other
+          is UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateResourceRequestNotificationObjectLevel {
-
   final String value;
 
   const UpdateResourceRequestNotificationObjectLevel._(this.value);
 
   factory UpdateResourceRequestNotificationObjectLevel.fromJson(String value) =>
-    UpdateResourceRequestNotificationObjectLevel._(value);
+      UpdateResourceRequestNotificationObjectLevel._(value);
 
   static const info = UpdateResourceRequestNotificationObjectLevel._('info');
   static const warn = UpdateResourceRequestNotificationObjectLevel._('warn');
@@ -309,11 +388,14 @@ final class UpdateResourceRequestNotificationObjectLevel {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateResourceRequestNotificationObjectLevel && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateResourceRequestNotificationObjectLevel &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType {
   redisUrl;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-url': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType: $value'
-      );
+      case 'redis-url':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType
+            .redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -29,18 +34,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlType {
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType: $value'
-      );
+      case 'redis-rest-api-url':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -51,18 +61,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlTy
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType {
   postgresUser;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType: $value'
-      );
+      case 'postgres-user':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -73,18 +88,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserType 
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType {
   postgresHost;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-host': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType: $value'
-      );
+      case 'postgres-host':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -95,18 +115,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType 
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType {
   postgresPassword;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType: $value'
-      );
+      case 'postgres-password':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -117,18 +142,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordT
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType: $value'
-      );
+      case 'postgres-database':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -139,18 +169,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseT
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType: $value'
-      );
+      case 'postgres-url-no-ssl':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -161,18 +196,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslT
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -183,18 +223,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreS
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -205,18 +250,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionSt
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -228,18 +278,22 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadO
   redisRestApiReadOnlyToken;
 
   static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -250,18 +304,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadO
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -272,18 +331,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToke
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-store-id': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType: $value'
-      );
+      case 'blob-store-id':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -294,18 +358,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdType {
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 

@@ -4,10 +4,12 @@
 part of 'integrations_get_configuration_products.dart';
 
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? description;
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled? disabled;
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden? hidden;
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled?
+      disabled;
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden?
+      hidden;
   final String label;
   final String value;
 
@@ -19,66 +21,86 @@ class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueA
     required this.value,
   });
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel Function({
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel
+      Function({
     String? description,
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled? disabled,
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden? hidden,
+    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled?
+        disabled,
+    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden?
+        hidden,
     String label,
     String value,
   }) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel _copyWith({
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel
+      _copyWith({
     Object? description = sdkOmittedValue,
     Object? disabled = sdkOmittedValue,
     Object? hidden = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    disabled: identical(
-      disabled,
-      sdkOmittedValue,
-    )
-      ? this.disabled
-      : disabled as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled?,
-    hidden: identical(
-      hidden,
-      sdkOmittedValue,
-    )
-      ? this.hidden
-      : hidden as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden?,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel(
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            disabled: identical(
+              disabled,
+              sdkOmittedValue,
+            )
+                ? this.disabled
+                : disabled
+                    as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled?,
+            hidden: identical(
+              hidden,
+              sdkOmittedValue,
+            )
+                ? this.hidden
+                : hidden
+                    as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden?,
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel(
-    description: json['description'] as String?,
-    disabled: json['disabled'] != null
-      ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled.fromJson(json['disabled'])
-      : null,
-    hidden: json['hidden'] != null
-      ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden.fromJson(json['hidden'])
-      : null,
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel(
+            description: json['description'] as String?,
+            disabled: json['disabled'] != null
+                ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled
+                    .fromJson(json['disabled'])
+                : null,
+            hidden: json['hidden'] != null
+                ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelHidden
+                    .fromJson(json['hidden'])
+                : null,
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (disabled case final value?) 'disabled': value.toJson(),
-    if (hidden case final value?) 'hidden': value.toJson(),
-    'label': label,
-    'value': value,
-  };
+        if (description case final value?) 'description': value,
+        if (disabled case final value?) 'disabled': value.toJson(),
+        if (hidden case final value?) 'hidden': value.toJson(),
+        'label': label,
+        'value': value,
+      };
 }
 
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? description;
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled? disabled;
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden? hidden;
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled?
+      disabled;
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden?
+      hidden;
   final String value;
 
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel({
@@ -88,99 +110,126 @@ class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueA
     required this.value,
   });
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel Function({
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel
+      Function({
     String? description,
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled? disabled,
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden? hidden,
+    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled?
+        disabled,
+    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden?
+        hidden,
     String value,
   }) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel _copyWith({
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel
+      _copyWith({
     Object? description = sdkOmittedValue,
     Object? disabled = sdkOmittedValue,
     Object? hidden = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    disabled: identical(
-      disabled,
-      sdkOmittedValue,
-    )
-      ? this.disabled
-      : disabled as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled?,
-    hidden: identical(
-      hidden,
-      sdkOmittedValue,
-    )
-      ? this.hidden
-      : hidden as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel(
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            disabled: identical(
+              disabled,
+              sdkOmittedValue,
+            )
+                ? this.disabled
+                : disabled
+                    as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled?,
+            hidden: identical(
+              hidden,
+              sdkOmittedValue,
+            )
+                ? this.hidden
+                : hidden
+                    as GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel(
-    description: json['description'] as String?,
-    disabled: json['disabled'] != null
-      ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled.fromJson(json['disabled'])
-      : null,
-    hidden: json['hidden'] != null
-      ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden.fromJson(json['hidden'])
-      : null,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel(
+            description: json['description'] as String?,
+            disabled: json['disabled'] != null
+                ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabled
+                    .fromJson(json['disabled'])
+                : null,
+            hidden: json['hidden'] != null
+                ? GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelHidden
+                    .fromJson(json['hidden'])
+                : null,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (disabled case final value?) 'disabled': value.toJson(),
-    if (hidden case final value?) 'hidden': value.toJson(),
-    'value': value,
-  };
+        if (description case final value?) 'description': value,
+        if (disabled case final value?) 'disabled': value.toJson(),
+        if (hidden case final value?) 'hidden': value.toJson(),
+        'value': value,
+      };
 }
 
 sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem
-  extends SdkUnion {
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemString(json);
+      return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemString(
+          json);
     }
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem>(
-        json,
-        [
-          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(
-            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel.fromJson(json)
-          ),
-          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(
-            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem>(
+          json, [
+        () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel
+                .fromJson(json)),
+        () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemString
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem {
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem {
   final String value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemString(this.value);
-  @override Object? toJson() => value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

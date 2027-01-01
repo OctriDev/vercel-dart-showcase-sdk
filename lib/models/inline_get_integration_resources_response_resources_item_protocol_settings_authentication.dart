@@ -4,45 +4,59 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication implements SdkJsonModel {
-  final List<GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem>? appUrls;
+class GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication
+    implements SdkJsonModel {
+  final List<
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem>?
+      appUrls;
 
-  const GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication({this.appUrls});
+  const GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication(
+      {this.appUrls});
 
-  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication Function({
-    List<GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem>? appUrls
-  }) get copyWith => _copyWith;
+  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication Function(
+      {List<GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem>?
+          appUrls}) get copyWith => _copyWith;
 
-  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication _copyWith(
-    {Object? appUrls = sdkOmittedValue}
-  ) => GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication(
-    appUrls: identical(
-      appUrls,
-      sdkOmittedValue,
-    )
-      ? this.appUrls
-      : appUrls as List<GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem>?,
-  );
+  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication
+      _copyWith({Object? appUrls = sdkOmittedValue}) =>
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication(
+            appUrls: identical(
+              appUrls,
+              sdkOmittedValue,
+            )
+                ? this.appUrls
+                : appUrls as List<
+                    GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem>?,
+          );
 
-  factory GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication(
-    appUrls: (json['appUrls'] as List?)?.map(
-      (e) => GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication(
+            appUrls: (json['appUrls'] as List?)
+                ?.map((e) =>
+                    GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (appUrls case final value?) 'appUrls': value.map((item) => item.toJson()).toList(),
-  };
+        if (appUrls case final value?)
+          'appUrls': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation implements SdkJsonModel {
+class GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation
+    implements SdkJsonModel {
   final String? edgeConfigId;
-  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled? edgeConfigSyncingEnabled;
+  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled?
+      edgeConfigSyncingEnabled;
   final String? edgeConfigTokenId;
   final String? globalConfigId;
-  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled? globalConfigSyncingEnabled;
+  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled?
+      globalConfigSyncingEnabled;
 
   const GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation({
     this.edgeConfigId,
@@ -52,132 +66,174 @@ class GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentatio
     this.globalConfigSyncingEnabled,
   });
 
-  GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation Function({
+  GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation
+      Function({
     String? edgeConfigId,
-    GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled? edgeConfigSyncingEnabled,
+    GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled?
+        edgeConfigSyncingEnabled,
     String? edgeConfigTokenId,
     String? globalConfigId,
-    GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled? globalConfigSyncingEnabled,
+    GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled?
+        globalConfigSyncingEnabled,
   }) get copyWith => _copyWith;
 
-  GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation _copyWith({
+  GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation
+      _copyWith({
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigSyncingEnabled = sdkOmittedValue,
     Object? edgeConfigTokenId = sdkOmittedValue,
     Object? globalConfigId = sdkOmittedValue,
     Object? globalConfigSyncingEnabled = sdkOmittedValue,
-  }) => GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation(
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigSyncingEnabled: identical(
-      edgeConfigSyncingEnabled,
-      sdkOmittedValue,
-    )
-      ? this.edgeConfigSyncingEnabled
-      : edgeConfigSyncingEnabled as GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    globalConfigId: identical(globalConfigId, sdkOmittedValue) ? this.globalConfigId : globalConfigId as String?,
-    globalConfigSyncingEnabled: identical(
-      globalConfigSyncingEnabled,
-      sdkOmittedValue,
-    )
-      ? this.globalConfigSyncingEnabled
-      : globalConfigSyncingEnabled as GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled?,
-  );
+  }) =>
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation(
+            edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+                ? this.edgeConfigId
+                : edgeConfigId as String?,
+            edgeConfigSyncingEnabled: identical(
+              edgeConfigSyncingEnabled,
+              sdkOmittedValue,
+            )
+                ? this.edgeConfigSyncingEnabled
+                : edgeConfigSyncingEnabled
+                    as GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled?,
+            edgeConfigTokenId: identical(
+              edgeConfigTokenId,
+              sdkOmittedValue,
+            )
+                ? this.edgeConfigTokenId
+                : edgeConfigTokenId as String?,
+            globalConfigId: identical(globalConfigId, sdkOmittedValue)
+                ? this.globalConfigId
+                : globalConfigId as String?,
+            globalConfigSyncingEnabled: identical(
+              globalConfigSyncingEnabled,
+              sdkOmittedValue,
+            )
+                ? this.globalConfigSyncingEnabled
+                : globalConfigSyncingEnabled
+                    as GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled?,
+          );
 
-  factory GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation(
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigSyncingEnabled: json['edgeConfigSyncingEnabled'] != null
-      ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled.fromJson(
-      json['edgeConfigSyncingEnabled'] as bool
-    ) : null,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    globalConfigId: json['globalConfigId'] as String?,
-    globalConfigSyncingEnabled: json['globalConfigSyncingEnabled'] != null
-      ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled.fromJson(
-      json['globalConfigSyncingEnabled'] as bool
-    ) : null,
-  ), json);
+  factory GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation(
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigSyncingEnabled: json['edgeConfigSyncingEnabled'] != null
+                ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationEdgeConfigSyncingEnabled
+                    .fromJson(json['edgeConfigSyncingEnabled'] as bool)
+                : null,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            globalConfigId: json['globalConfigId'] as String?,
+            globalConfigSyncingEnabled: json['globalConfigSyncingEnabled'] !=
+                    null
+                ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentationGlobalConfigSyncingEnabled
+                    .fromJson(json['globalConfigSyncingEnabled'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigSyncingEnabled case final value?) 'edgeConfigSyncingEnabled': value.toJson(),
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (globalConfigId case final value?) 'globalConfigId': value,
-    if (globalConfigSyncingEnabled case final value?) 'globalConfigSyncingEnabled': value.toJson(),
-  };
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigSyncingEnabled case final value?)
+          'edgeConfigSyncingEnabled': value.toJson(),
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (globalConfigId case final value?) 'globalConfigId': value,
+        if (globalConfigSyncingEnabled case final value?)
+          'globalConfigSyncingEnabled': value.toJson(),
+      };
 }
 
 /// Any settings provided for the resource to support its product's protocols
-class GetIntegrationResourcesResponseResourcesItemProtocolSettings implements SdkJsonModel {
-  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication? authentication;
-  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation? experimentation;
+class GetIntegrationResourcesResponseResourcesItemProtocolSettings
+    implements SdkJsonModel {
+  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication?
+      authentication;
+  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation?
+      experimentation;
 
-  const GetIntegrationResourcesResponseResourcesItemProtocolSettings({this.authentication, this.experimentation});
+  const GetIntegrationResourcesResponseResourcesItemProtocolSettings(
+      {this.authentication, this.experimentation});
 
   GetIntegrationResourcesResponseResourcesItemProtocolSettings Function({
-    GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication? authentication,
-    GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation? experimentation,
+    GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication?
+        authentication,
+    GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation?
+        experimentation,
   }) get copyWith => _copyWith;
 
   GetIntegrationResourcesResponseResourcesItemProtocolSettings _copyWith({
     Object? authentication = sdkOmittedValue,
     Object? experimentation = sdkOmittedValue,
-  }) => GetIntegrationResourcesResponseResourcesItemProtocolSettings(
-    authentication: identical(
-      authentication,
-      sdkOmittedValue,
-    )
-      ? this.authentication
-      : authentication as GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication?,
-    experimentation: identical(
-      experimentation,
-      sdkOmittedValue,
-    )
-      ? this.experimentation
-      : experimentation as GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation?,
-  );
+  }) =>
+      GetIntegrationResourcesResponseResourcesItemProtocolSettings(
+        authentication: identical(
+          authentication,
+          sdkOmittedValue,
+        )
+            ? this.authentication
+            : authentication
+                as GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication?,
+        experimentation: identical(
+          experimentation,
+          sdkOmittedValue,
+        )
+            ? this.experimentation
+            : experimentation
+                as GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation?,
+      );
 
-  factory GetIntegrationResourcesResponseResourcesItemProtocolSettings.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponseResourcesItemProtocolSettings(
-    authentication: json['authentication'] != null
-      ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication.fromJson(
-      json['authentication'] as Map<String, dynamic>
-    ) : null,
-    experimentation: json['experimentation'] != null
-      ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation.fromJson(
-      json['experimentation'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetIntegrationResourcesResponseResourcesItemProtocolSettings.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponseResourcesItemProtocolSettings(
+            authentication: json['authentication'] != null
+                ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication
+                    .fromJson(json['authentication'] as Map<String, dynamic>)
+                : null,
+            experimentation: json['experimentation'] != null
+                ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsExperimentation
+                    .fromJson(json['experimentation'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (authentication case final value?) 'authentication': value.toJson(),
-    if (experimentation case final value?) 'experimentation': value.toJson(),
-  };
+        if (authentication case final value?) 'authentication': value.toJson(),
+        if (experimentation case final value?)
+          'experimentation': value.toJson(),
+      };
 }
 
 class GetIntegrationResourcesResponseResourcesItem implements SdkJsonModel {
   /// The ID of the billing plan the resource is subscribed to, if applicable
   final String? billingPlanId;
+
   /// The ID assigned by Vercel for the given resource
   final String internalId;
+
   /// The configured metadata for the resource as defined by its product's Metadata Schema
-  final Map<String, GetIntegrationResourcesResponseResourcesItemMetadataValue>? metadata;
+  final Map<String, GetIntegrationResourcesResponseResourcesItemMetadataValue>?
+      metadata;
+
   /// The name of the resource as it is recorded in Vercel
   final String name;
+
   /// The notification, if set, displayed to the user when viewing the resource in Vercel
   final GetIntegrationResourcesResponseResourcesItemNotification? notification;
+
   /// The ID provided by the partner for the given resource
   final String partnerId;
+
   /// The ID of the product the resource is derived from
   final String productId;
+
   /// Any settings provided for the resource to support its product's protocols
-  final GetIntegrationResourcesResponseResourcesItemProtocolSettings? protocolSettings;
+  final GetIntegrationResourcesResponseResourcesItemProtocolSettings?
+      protocolSettings;
+
   /// The current status of the resource
   final GetIntegrationResourcesResponseResourcesItemStatus? status;
 
@@ -196,12 +252,14 @@ class GetIntegrationResourcesResponseResourcesItem implements SdkJsonModel {
   GetIntegrationResourcesResponseResourcesItem Function({
     String? billingPlanId,
     String internalId,
-    Map<String, GetIntegrationResourcesResponseResourcesItemMetadataValue>? metadata,
+    Map<String, GetIntegrationResourcesResponseResourcesItemMetadataValue>?
+        metadata,
     String name,
     GetIntegrationResourcesResponseResourcesItemNotification? notification,
     String partnerId,
     String productId,
-    GetIntegrationResourcesResponseResourcesItemProtocolSettings? protocolSettings,
+    GetIntegrationResourcesResponseResourcesItemProtocolSettings?
+        protocolSettings,
     GetIntegrationResourcesResponseResourcesItemStatus? status,
   }) get copyWith => _copyWith;
 
@@ -215,64 +273,98 @@ class GetIntegrationResourcesResponseResourcesItem implements SdkJsonModel {
     Object? productId = sdkOmittedValue,
     Object? protocolSettings = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => GetIntegrationResourcesResponseResourcesItem(
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String?,
-    internalId: identical(internalId, sdkOmittedValue) ? this.internalId : internalId as String,
-    metadata: identical(
-      metadata,
-      sdkOmittedValue,
-    ) ? this.metadata : metadata as Map<String, GetIntegrationResourcesResponseResourcesItemMetadataValue>?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    notification: identical(
-      notification,
-      sdkOmittedValue,
-    ) ? this.notification : notification as GetIntegrationResourcesResponseResourcesItemNotification?,
-    partnerId: identical(partnerId, sdkOmittedValue) ? this.partnerId : partnerId as String,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String,
-    protocolSettings: identical(
-      protocolSettings,
-      sdkOmittedValue,
-    ) ? this.protocolSettings : protocolSettings as GetIntegrationResourcesResponseResourcesItemProtocolSettings?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetIntegrationResourcesResponseResourcesItemStatus?,
-  );
+  }) =>
+      GetIntegrationResourcesResponseResourcesItem(
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String?,
+        internalId: identical(internalId, sdkOmittedValue)
+            ? this.internalId
+            : internalId as String,
+        metadata: identical(
+          metadata,
+          sdkOmittedValue,
+        )
+            ? this.metadata
+            : metadata as Map<String,
+                GetIntegrationResourcesResponseResourcesItemMetadataValue>?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        notification: identical(
+          notification,
+          sdkOmittedValue,
+        )
+            ? this.notification
+            : notification
+                as GetIntegrationResourcesResponseResourcesItemNotification?,
+        partnerId: identical(partnerId, sdkOmittedValue)
+            ? this.partnerId
+            : partnerId as String,
+        productId: identical(productId, sdkOmittedValue)
+            ? this.productId
+            : productId as String,
+        protocolSettings: identical(
+          protocolSettings,
+          sdkOmittedValue,
+        )
+            ? this.protocolSettings
+            : protocolSettings
+                as GetIntegrationResourcesResponseResourcesItemProtocolSettings?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as GetIntegrationResourcesResponseResourcesItemStatus?,
+      );
 
-  factory GetIntegrationResourcesResponseResourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponseResourcesItem(
-    billingPlanId: json['billingPlanId'] as String?,
-    internalId: sdkRequired<String>(json['internalId'] as String?, 'internalId'),
-    metadata: json['metadata'] == null ? null : Map<String, dynamic>.from(json['metadata'] as Map).map(
-      (key, value) => MapEntry(key, GetIntegrationResourcesResponseResourcesItemMetadataValue.fromJson(value))
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    notification: json['notification'] != null ? GetIntegrationResourcesResponseResourcesItemNotification.fromJson(
-      json['notification'] as Map<String, dynamic>
-    ) : null,
-    partnerId: sdkRequired<String>(json['partnerId'] as String?, 'partnerId'),
-    productId: sdkRequired<String>(json['productId'] as String?, 'productId'),
-    protocolSettings: json['protocolSettings'] != null
-      ? GetIntegrationResourcesResponseResourcesItemProtocolSettings.fromJson(
-      json['protocolSettings'] as Map<String, dynamic>
-    ) : null,
-    status: json['status'] != null
-      ? GetIntegrationResourcesResponseResourcesItemStatus.fromJson(json['status'] as String)
-      : null,
-  ), json);
+  factory GetIntegrationResourcesResponseResourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponseResourcesItem(
+            billingPlanId: json['billingPlanId'] as String?,
+            internalId: sdkRequired<String>(
+                json['internalId'] as String?, 'internalId'),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        GetIntegrationResourcesResponseResourcesItemMetadataValue
+                            .fromJson(value))),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            notification: json['notification'] != null
+                ? GetIntegrationResourcesResponseResourcesItemNotification
+                    .fromJson(json['notification'] as Map<String, dynamic>)
+                : null,
+            partnerId:
+                sdkRequired<String>(json['partnerId'] as String?, 'partnerId'),
+            productId:
+                sdkRequired<String>(json['productId'] as String?, 'productId'),
+            protocolSettings: json['protocolSettings'] != null
+                ? GetIntegrationResourcesResponseResourcesItemProtocolSettings
+                    .fromJson(json['protocolSettings'] as Map<String, dynamic>)
+                : null,
+            status: json['status'] != null
+                ? GetIntegrationResourcesResponseResourcesItemStatus.fromJson(
+                    json['status'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (billingPlanId case final value?) 'billingPlanId': value,
-    'internalId': internalId,
-    if (metadata case final value?) 'metadata': value.map((key, value) => MapEntry(key, value.toJson())),
-    'name': name,
-    if (notification case final value?) 'notification': value.toJson(),
-    'partnerId': partnerId,
-    'productId': productId,
-    if (protocolSettings case final value?) 'protocolSettings': value.toJson(),
-    if (status case final value?) 'status': value.toJson(),
-  };
+        if (billingPlanId case final value?) 'billingPlanId': value,
+        'internalId': internalId,
+        if (metadata case final value?)
+          'metadata': value.map((key, value) => MapEntry(key, value.toJson())),
+        'name': name,
+        if (notification case final value?) 'notification': value.toJson(),
+        'partnerId': partnerId,
+        'productId': productId,
+        if (protocolSettings case final value?)
+          'protocolSettings': value.toJson(),
+        if (status case final value?) 'status': value.toJson(),
+      };
 }
 
 class GetIntegrationResourcesResponse implements SdkJsonModel {
@@ -280,38 +372,49 @@ class GetIntegrationResourcesResponse implements SdkJsonModel {
 
   const GetIntegrationResourcesResponse({required this.resources});
 
-  GetIntegrationResourcesResponse Function({
-    List<GetIntegrationResourcesResponseResourcesItem> resources
-  }) get copyWith => _copyWith;
+  GetIntegrationResourcesResponse Function(
+          {List<GetIntegrationResourcesResponseResourcesItem> resources})
+      get copyWith => _copyWith;
 
-  GetIntegrationResourcesResponse _copyWith({Object? resources = sdkOmittedValue}) => GetIntegrationResourcesResponse(
-    resources: identical(
-      resources,
-      sdkOmittedValue,
-    ) ? this.resources : resources as List<GetIntegrationResourcesResponseResourcesItem>,
-  );
+  GetIntegrationResourcesResponse _copyWith(
+          {Object? resources = sdkOmittedValue}) =>
+      GetIntegrationResourcesResponse(
+        resources: identical(
+          resources,
+          sdkOmittedValue,
+        )
+            ? this.resources
+            : resources as List<GetIntegrationResourcesResponseResourcesItem>,
+      );
 
   factory GetIntegrationResourcesResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponse(
-    resources: sdkRequired<List<GetIntegrationResourcesResponseResourcesItem>>(
-      (json['resources'] as List?)?.map(
-        (e) => GetIntegrationResourcesResponseResourcesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'resources',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponse(
+            resources:
+                sdkRequired<List<GetIntegrationResourcesResponseResourcesItem>>(
+              (json['resources'] as List?)
+                  ?.map((e) =>
+                      GetIntegrationResourcesResponseResourcesItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'resources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'resources': resources.map((item) => item.toJson()).toList(),
-  };
+        'resources': resources.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen implements SdkJsonModel {
+class GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen
+    implements SdkJsonModel {
   final List<String>? environment;
   final List<String>? role;
 
-  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen({this.environment, this.role});
+  const GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen(
+      {this.environment, this.role});
 
   GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen Function({
     List<String>? environment,
@@ -321,79 +424,114 @@ class GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen implements Sd
   GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen _copyWith({
     Object? environment = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen(
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as List<String>?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as List<String>?,
-  );
+  }) =>
+      GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen(
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as List<String>?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as List<String>?,
+      );
 
-  factory GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen(
-    environment: (json['environment'] as List?)?.map((e) => e as String).toList(),
-    role: (json['role'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen(
+            environment: (json['environment'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            role: (json['role'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (environment case final value?) 'environment': value,
-    if (role case final value?) 'role': value,
-  };
+        if (environment case final value?) 'environment': value,
+        if (role case final value?) 'role': value,
+      };
 }
 
-class GetIntegrationResourceResponseCustomClaimsClaimRulesItem implements SdkJsonModel {
-  final Map<String, GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?> claims;
+class GetIntegrationResourceResponseCustomClaimsClaimRulesItem
+    implements SdkJsonModel {
+  final Map<String,
+          GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?>
+      claims;
   final GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen? when;
 
-  const GetIntegrationResourceResponseCustomClaimsClaimRulesItem({required this.claims, this.when});
+  const GetIntegrationResourceResponseCustomClaimsClaimRulesItem(
+      {required this.claims, this.when});
 
   GetIntegrationResourceResponseCustomClaimsClaimRulesItem Function({
-    Map<String, GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?> claims,
+    Map<String,
+            GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?>
+        claims,
     GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen? when,
   }) get copyWith => _copyWith;
 
   GetIntegrationResourceResponseCustomClaimsClaimRulesItem _copyWith({
     Object? claims = sdkOmittedValue,
     Object? when = sdkOmittedValue,
-  }) => GetIntegrationResourceResponseCustomClaimsClaimRulesItem(
-    claims: identical(
-      claims,
-      sdkOmittedValue,
-    ) ? this.claims : claims as Map<String, GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?>,
-    when: identical(
-      when,
-      sdkOmittedValue,
-    ) ? this.when : when as GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen?,
-  );
-
-  factory GetIntegrationResourceResponseCustomClaimsClaimRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourceResponseCustomClaimsClaimRulesItem(
-    claims: sdkRequired<Map<String, GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          value == null ? null : GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue.fromJson(value),
+  }) =>
+      GetIntegrationResourceResponseCustomClaimsClaimRulesItem(
+        claims: identical(
+          claims,
+          sdkOmittedValue,
         )
-      ),
-      'claims',
-    ),
-    when: json['when'] != null
-      ? GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen.fromJson(json['when'] as Map<String, dynamic>)
-      : null,
-  ), json);
+            ? this.claims
+            : claims as Map<String,
+                GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?>,
+        when: identical(
+          when,
+          sdkOmittedValue,
+        )
+            ? this.when
+            : when
+                as GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen?,
+      );
+
+  factory GetIntegrationResourceResponseCustomClaimsClaimRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourceResponseCustomClaimsClaimRulesItem(
+            claims: sdkRequired<
+                Map<String,
+                    GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue?>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            value == null
+                                ? null
+                                : GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue
+                                    .fromJson(value),
+                          )),
+              'claims',
+            ),
+            when: json['when'] != null
+                ? GetIntegrationResourceResponseCustomClaimsClaimRulesItemWhen
+                    .fromJson(json['when'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
-    if (when case final value?) 'when': value.toJson(),
-  };
+        'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
+        if (when case final value?) 'when': value.toJson(),
+      };
 }
 
 /// The roles and claim rules Vercel resolves into the resource tokens it mints for this resource
 class GetIntegrationResourceResponseCustomClaims implements SdkJsonModel {
-  final List<GetIntegrationResourceResponseCustomClaimsClaimRulesItem>? claimRules;
+  final List<GetIntegrationResourceResponseCustomClaimsClaimRulesItem>?
+      claimRules;
   final String? defaultRole;
   final List<String>? roles;
 
-  const GetIntegrationResourceResponseCustomClaims({this.claimRules, this.defaultRole, this.roles});
+  const GetIntegrationResourceResponseCustomClaims(
+      {this.claimRules, this.defaultRole, this.roles});
 
   GetIntegrationResourceResponseCustomClaims Function({
     List<GetIntegrationResourceResponseCustomClaimsClaimRulesItem>? claimRules,
@@ -405,30 +543,44 @@ class GetIntegrationResourceResponseCustomClaims implements SdkJsonModel {
     Object? claimRules = sdkOmittedValue,
     Object? defaultRole = sdkOmittedValue,
     Object? roles = sdkOmittedValue,
-  }) => GetIntegrationResourceResponseCustomClaims(
-    claimRules: identical(
-      claimRules,
-      sdkOmittedValue,
-    ) ? this.claimRules : claimRules as List<GetIntegrationResourceResponseCustomClaimsClaimRulesItem>?,
-    defaultRole: identical(defaultRole, sdkOmittedValue) ? this.defaultRole : defaultRole as String?,
-    roles: identical(roles, sdkOmittedValue) ? this.roles : roles as List<String>?,
-  );
+  }) =>
+      GetIntegrationResourceResponseCustomClaims(
+        claimRules: identical(
+          claimRules,
+          sdkOmittedValue,
+        )
+            ? this.claimRules
+            : claimRules as List<
+                GetIntegrationResourceResponseCustomClaimsClaimRulesItem>?,
+        defaultRole: identical(defaultRole, sdkOmittedValue)
+            ? this.defaultRole
+            : defaultRole as String?,
+        roles: identical(roles, sdkOmittedValue)
+            ? this.roles
+            : roles as List<String>?,
+      );
 
-  factory GetIntegrationResourceResponseCustomClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourceResponseCustomClaims(
-    claimRules: (json['claimRules'] as List?)?.map(
-      (e) => GetIntegrationResourceResponseCustomClaimsClaimRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    defaultRole: json['defaultRole'] as String?,
-    roles: (json['roles'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory GetIntegrationResourceResponseCustomClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourceResponseCustomClaims(
+            claimRules: (json['claimRules'] as List?)
+                ?.map((e) =>
+                    GetIntegrationResourceResponseCustomClaimsClaimRulesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            defaultRole: json['defaultRole'] as String?,
+            roles: (json['roles'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (claimRules case final value?) 'claimRules': value.map((item) => item.toJson()).toList(),
-    if (defaultRole case final value?) 'defaultRole': value,
-    if (roles case final value?) 'roles': value,
-  };
+        if (claimRules case final value?)
+          'claimRules': value.map((item) => item.toJson()).toList(),
+        if (defaultRole case final value?) 'defaultRole': value,
+        if (roles case final value?) 'roles': value,
+      };
 }
 
 /// The notification, if set, displayed to the user when viewing the resource in Vercel
@@ -438,7 +590,8 @@ class GetIntegrationResourceResponseNotification implements SdkJsonModel {
   final String? message;
   final String title;
 
-  const GetIntegrationResourceResponseNotification({this.href, required this.level, this.message, required this.title});
+  const GetIntegrationResourceResponseNotification(
+      {this.href, required this.level, this.message, required this.title});
 
   GetIntegrationResourceResponseNotification Function({
     String? href,
@@ -452,29 +605,40 @@ class GetIntegrationResourceResponseNotification implements SdkJsonModel {
     Object? level = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? title = sdkOmittedValue,
-  }) => GetIntegrationResourceResponseNotification(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String?,
-    level: identical(level, sdkOmittedValue) ? this.level : level as GetIntegrationResourceResponseNotificationLevel,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-  );
+  }) =>
+      GetIntegrationResourceResponseNotification(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String?,
+        level: identical(level, sdkOmittedValue)
+            ? this.level
+            : level as GetIntegrationResourceResponseNotificationLevel,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+      );
 
-  factory GetIntegrationResourceResponseNotification.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourceResponseNotification(
-    href: json['href'] as String?,
-    level: sdkRequired<GetIntegrationResourceResponseNotificationLevel>(
-      json['level'] != null ? GetIntegrationResourceResponseNotificationLevel.fromJson(json['level'] as String) : null,
-      'level',
-    ),
-    message: json['message'] as String?,
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-  ), json);
+  factory GetIntegrationResourceResponseNotification.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourceResponseNotification(
+            href: json['href'] as String?,
+            level: sdkRequired<GetIntegrationResourceResponseNotificationLevel>(
+              json['level'] != null
+                  ? GetIntegrationResourceResponseNotificationLevel.fromJson(
+                      json['level'] as String)
+                  : null,
+              'level',
+            ),
+            message: json['message'] as String?,
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (href case final value?) 'href': value,
-    'level': level.toJson(),
-    if (message case final value?) 'message': value,
-    'title': title,
-  };
+        if (href case final value?) 'href': value,
+        'level': level.toJson(),
+        if (message case final value?) 'message': value,
+        'title': title,
+      };
 }

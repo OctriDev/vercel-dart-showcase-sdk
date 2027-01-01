@@ -7,36 +7,44 @@ class ListSessionsResponseObjectPagination implements SdkJsonModel {
   final double count;
   final String? next;
 
-  const ListSessionsResponseObjectPagination({required this.count, required this.next});
+  const ListSessionsResponseObjectPagination(
+      {required this.count, required this.next});
 
-  ListSessionsResponseObjectPagination Function({double count, String? next}) get copyWith => _copyWith;
+  ListSessionsResponseObjectPagination Function({double count, String? next})
+      get copyWith => _copyWith;
 
   ListSessionsResponseObjectPagination _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListSessionsResponseObjectPagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      ListSessionsResponseObjectPagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory ListSessionsResponseObjectPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListSessionsResponseObjectPagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+  factory ListSessionsResponseObjectPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSessionsResponseObjectPagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
 class ListSessionsResponseObject implements SdkJsonModel {
   final ListSessionsResponseObjectPagination pagination;
   final List<Session> sessions;
 
-  const ListSessionsResponseObject({required this.pagination, required this.sessions});
+  const ListSessionsResponseObject(
+      {required this.pagination, required this.sessions});
 
   ListSessionsResponseObject Function({
     ListSessionsResponseObjectPagination pagination,
@@ -46,32 +54,43 @@ class ListSessionsResponseObject implements SdkJsonModel {
   ListSessionsResponseObject _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? sessions = sdkOmittedValue,
-  }) => ListSessionsResponseObject(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListSessionsResponseObjectPagination,
-    sessions: identical(sessions, sdkOmittedValue) ? this.sessions : sessions as List<Session>,
-  );
+  }) =>
+      ListSessionsResponseObject(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as ListSessionsResponseObjectPagination,
+        sessions: identical(sessions, sdkOmittedValue)
+            ? this.sessions
+            : sessions as List<Session>,
+      );
 
-  factory ListSessionsResponseObject.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListSessionsResponseObject(
-    pagination: sdkRequired<ListSessionsResponseObjectPagination>(
-      json['pagination'] != null ? ListSessionsResponseObjectPagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    sessions: sdkRequired<List<Session>>(
-      (json['sessions'] as List?)?.map((e) => Session.fromJson(e as Map<String, dynamic>)).toList(),
-      'sessions',
-    ),
-  ), json);
+  factory ListSessionsResponseObject.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSessionsResponseObject(
+            pagination: sdkRequired<ListSessionsResponseObjectPagination>(
+              json['pagination'] != null
+                  ? ListSessionsResponseObjectPagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            sessions: sdkRequired<List<Session>>(
+              (json['sessions'] as List?)
+                  ?.map((e) => Session.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'sessions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'sessions': sessions.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'sessions': sessions.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class ListSessionsResponse extends SdkUnion {
@@ -80,12 +99,17 @@ sealed class ListSessionsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ListSessionsResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListSessionsResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListSessionsResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return ListSessionsResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return ListSessionsResponseMap(Map<String, Object?>.from(json));
+    }
     try {
-      return ListSessionsResponseObjectModel(ListSessionsResponseObject.fromJson(json as Map<String, dynamic>));
+      return ListSessionsResponseObjectModel(
+          ListSessionsResponseObject.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for ListSessionsResponse");
   }
@@ -94,33 +118,38 @@ sealed class ListSessionsResponse extends SdkUnion {
 final class ListSessionsResponseMap extends ListSessionsResponse {
   final Map<String, Object?> value;
   const ListSessionsResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ListSessionsResponseObjectModel extends ListSessionsResponse {
   final ListSessionsResponseObject value;
   const ListSessionsResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// Sort direction for results by creation time.
 final class ListSessionsSortOrder {
-
   final String value;
 
   const ListSessionsSortOrder._(this.value);
 
-  factory ListSessionsSortOrder.fromJson(String value) => ListSessionsSortOrder._(value);
+  factory ListSessionsSortOrder.fromJson(String value) =>
+      ListSessionsSortOrder._(value);
 
   static const asc = ListSessionsSortOrder._('asc');
   static const desc = ListSessionsSortOrder._('desc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListSessionsSortOrder && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListSessionsSortOrder && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

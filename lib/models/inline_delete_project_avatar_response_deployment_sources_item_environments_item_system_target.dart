@@ -5,45 +5,58 @@ part of 'inline.dart';
 
 // Inline operation models
 final class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+      fromJson(String value) {
     switch (value) {
-      case 'system': return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -54,18 +67,23 @@ enum DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSy
 enum DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -74,138 +92,181 @@ enum DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCu
 }
 
 final class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider {
-
   final String value;
 
-  const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(this.value);
+  const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(String value) =>
-    DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(value);
+  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._(value);
 
-  static const bitbucket = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('bitbucket');
-  static const github = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('github');
+  static const bitbucket =
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('bitbucket');
+  static const github =
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider {
-
   final String value;
 
-  const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(this.value);
+  const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(String value) =>
-    DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(value);
+  factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._(value);
 
-  static const gitlab = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._('gitlab');
+  static const gitlab =
+      DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider && other.value == value;
+      other
+          is DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValuePreset {
-
   final bool value;
 
   const DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(this.value);
 
-  factory DeleteProjectAvatarResponseDismissedToastsItemValuePreset.fromJson(bool value) =>
-    DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(value);
+  factory DeleteProjectAvatarResponseDismissedToastsItemValuePreset.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(value);
 
-  static const false_ = DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(false);
-  static const true_ = DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseDismissedToastsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseDismissedToastsItemValuePreset && other.value == value;
+      other is DeleteProjectAvatarResponseDismissedToastsItemValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(this.value);
+  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(bool value) =>
-    DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(value);
+  factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(false);
-  static const true_ = DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset && other.value == value;
+      other
+          is DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(this.value);
+  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(bool value) =>
-    DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(value);
+  factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(false);
-  static const true_ = DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset && other.value == value;
+      other
+          is DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType {
   redisUrl;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-url': return DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType: $value');
+      case 'redis-url':
+        return DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType.redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -216,16 +277,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType {
 enum DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType: $value');
+      case 'redis-rest-api-url':
+        return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -236,16 +304,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType {
   postgresUser;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-user': return DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -256,16 +331,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUserType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType {
   postgresHost;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-host': return DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -276,16 +358,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresHostType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType {
   postgresPassword;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType: $value');
+      case 'postgres-password':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -296,16 +385,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresPasswordType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType: $value');
+      case 'postgres-database':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 

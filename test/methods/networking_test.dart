@@ -2,7 +2,8 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/methods/networking.dart' as networking_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -29,7 +30,8 @@ void main() {
         projectId: 'prj_a1b2c3d4e5f6g7h8',
         name: 'payments-db',
         vercelRegion: 'iad1',
-        awsServiceName: 'com.amazonaws.vpce.us-east-1.vpce-svc-0123456789abcdef0',
+        awsServiceName:
+            'com.amazonaws.vpce.us-east-1.vpce-svc-0123456789abcdef0',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         enablePrivateDns: false,

@@ -3,65 +3,82 @@
 
 part of 'marketplace.dart';
 
-sealed class GetIntegrationResourcesResponseResourcesItemMetadataValue extends SdkUnion {
+sealed class GetIntegrationResourcesResponseResourcesItemMetadataValue
+    extends SdkUnion {
   const GetIntegrationResourcesResponseResourcesItemMetadataValue();
-  factory GetIntegrationResourcesResponseResourcesItemMetadataValue.fromJson(Object? json) {
-    if (json is String) { return GetIntegrationResourcesResponseResourcesItemMetadataValueString(json); }
-    if (json is num) { return GetIntegrationResourcesResponseResourcesItemMetadataValueDouble(json.toDouble()); }
+  factory GetIntegrationResourcesResponseResourcesItemMetadataValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetIntegrationResourcesResponseResourcesItemMetadataValueString(
+          json);
+    }
+    if (json is num) {
+      return GetIntegrationResourcesResponseResourcesItemMetadataValueDouble(
+          json.toDouble());
+    }
     if (json is List) {
       try {
         return GetIntegrationResourcesResponseResourcesItemMetadataValueListString(
-          json.map((item) => item as String).toList()
-        );
+            json.map((item) => item as String).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return GetIntegrationResourcesResponseResourcesItemMetadataValueListdouble(
-          json.map((item) => (item as num).toDouble()).toList()
-        );
+            json.map((item) => (item as num).toDouble()).toList());
       } catch (_) {}
     }
     try {
       return GetIntegrationResourcesResponseResourcesItemMetadataValuePresetModel(
-        GetIntegrationResourcesResponseResourcesItemMetadataValuePreset.fromJson(json as bool)
-      );
+          GetIntegrationResourcesResponseResourcesItemMetadataValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetIntegrationResourcesResponseResourcesItemMetadataValue");
+    throw FormatException(
+        "No variant matched for GetIntegrationResourcesResponseResourcesItemMetadataValue");
   }
 }
 
 final class GetIntegrationResourcesResponseResourcesItemMetadataValueString
-  extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
+    extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
   final String value;
-  const GetIntegrationResourcesResponseResourcesItemMetadataValueString(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourcesResponseResourcesItemMetadataValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourcesResponseResourcesItemMetadataValueDouble
-  extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
+    extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
   final double value;
-  const GetIntegrationResourcesResponseResourcesItemMetadataValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourcesResponseResourcesItemMetadataValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourcesResponseResourcesItemMetadataValueListString
-  extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
+    extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
   final List<String> value;
-  const GetIntegrationResourcesResponseResourcesItemMetadataValueListString(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourcesResponseResourcesItemMetadataValueListString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourcesResponseResourcesItemMetadataValueListdouble
-  extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
+    extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
   final List<double> value;
-  const GetIntegrationResourcesResponseResourcesItemMetadataValueListdouble(this.value);
-  @override Object? toJson() => value;
+  const GetIntegrationResourcesResponseResourcesItemMetadataValueListdouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetIntegrationResourcesResponseResourcesItemMetadataValuePresetModel
-  extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
+    extends GetIntegrationResourcesResponseResourcesItemMetadataValue {
   final GetIntegrationResourcesResponseResourcesItemMetadataValuePreset value;
-  const GetIntegrationResourcesResponseResourcesItemMetadataValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetIntegrationResourcesResponseResourcesItemMetadataValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -3,46 +3,62 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget implements SdkJsonModel {
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey key;
+class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey
+      key;
 
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget({required this.key});
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget(
+      {required this.key});
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget Function({
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey key
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget Function(
+      {GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey
+          key}) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget _copyWith(
-    {Object? key = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey,
-  );
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget
+      _copyWith({Object? key = sdkOmittedValue}) =>
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey,
+          );
 
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget(
-    key: sdkRequired<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey>(
-      json['key'] != null
-        ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey.fromJson(json['key'])
-        : null,
-      'key',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget(
+            key: sdkRequired<
+                GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey>(
+              json['key'] != null
+                  ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey
+                      .fromJson(json['key'])
+                  : null,
+              'key',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-  };
+        'key': key.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget implements SdkJsonModel {
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs? args;
+class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs?
+      args;
   final List<String>? env;
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp op;
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget target;
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType type;
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+      op;
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget
+      target;
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+      type;
 
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget({
     this.args,
@@ -52,81 +68,115 @@ class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithT
     required this.type,
   });
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget Function({
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs? args,
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget
+      Function({
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs?
+        args,
     List<String>? env,
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp op,
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget target,
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType type,
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+        op,
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget
+        target,
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+        type,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget _copyWith({
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget
+      _copyWith({
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget(
-    args: identical(
-      args,
-      sdkOmittedValue,
-    ) ? this.args : args as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType,
-  );
+  }) =>
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget(
+            args: identical(
+              args,
+              sdkOmittedValue,
+            )
+                ? this.args
+                : args
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs?,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType,
+          );
 
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget(
-    args: json['args'] != null
-      ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs.fromJson(json['args'])
-      : null,
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp>(
-      json['op'] != null
-        ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    target: sdkRequired<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget>(
-      json['target'] != null
-        ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget.fromJson(json['target'] as Map<String, dynamic>)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget(
+            args: json['args'] != null
+                ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs
+                    .fromJson(json['args'])
+                : null,
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp>(
+              json['op'] != null
+                  ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            target: sdkRequired<
+                GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget>(
+              json['target'] != null
+                  ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget
+                      .fromJson(json['target'] as Map<String, dynamic>)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (args case final value?) 'args': value.toJson(),
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        if (args case final value?) 'args': value.toJson(),
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath implements SdkJsonModel {
+class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath
+    implements SdkJsonModel {
   final String args;
   final List<String>? env;
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp op;
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType type;
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp
+      op;
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType
+      type;
 
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath({
     required this.args,
@@ -135,88 +185,119 @@ class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemReque
     required this.type,
   });
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath Function({
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath
+      Function({
     String args,
     List<String>? env,
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp op,
-    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType type,
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp
+        op,
+    GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType
+        type,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath _copyWith({
+  GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath
+      _copyWith({
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath(
-    args: identical(args, sdkOmittedValue) ? this.args : args as String,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType,
-  );
+  }) =>
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath(
+            args: identical(args, sdkOmittedValue) ? this.args : args as String,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType,
+          );
 
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath(
-    args: sdkRequired<String>(json['args'] as String?, 'args'),
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp>(
-      json['op'] != null
-        ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    type: sdkRequired<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath(
+            args: sdkRequired<String>(json['args'] as String?, 'args'),
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp>(
+              json['op'] != null
+                  ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'args': args,
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'type': type.toJson(),
-  };
+        'args': args,
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem extends SdkUnion {
+sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem
+    extends SdkUnion {
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem();
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem>(json, [
+      final closest = sdkClosestMember<
+              GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem>(
+          json, [
         () => GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget(
-          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget
+                .fromJson(json)),
         () => GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel(
-          GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem"
-    );
+        "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem");
   }
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem {
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem {
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget
+      value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem {
-  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem {
+  final GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath
+      value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

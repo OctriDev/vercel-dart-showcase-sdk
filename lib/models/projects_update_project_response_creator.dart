@@ -8,23 +8,27 @@ class UpdateProjectResponseCreatorUserUser implements SdkJsonModel {
 
   const UpdateProjectResponseCreatorUserUser({required this.id});
 
-  UpdateProjectResponseCreatorUserUser Function({String id}) get copyWith => _copyWith;
+  UpdateProjectResponseCreatorUserUser Function({String id}) get copyWith =>
+      _copyWith;
 
   UpdateProjectResponseCreatorUserUser _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => UpdateProjectResponseCreatorUserUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+          {Object? id = sdkOmittedValue}) =>
+      UpdateProjectResponseCreatorUserUser(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateProjectResponseCreatorUserUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorUserUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateProjectResponseCreatorUserUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorUserUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class UpdateProjectResponseCreatorUser implements SdkJsonModel {
@@ -32,7 +36,8 @@ class UpdateProjectResponseCreatorUser implements SdkJsonModel {
   final UpdateProjectResponseCreatorUserVia? via;
   final UpdateProjectResponseCreatorUserUser user;
 
-  const UpdateProjectResponseCreatorUser({required this.type, required this.via, required this.user});
+  const UpdateProjectResponseCreatorUser(
+      {required this.type, required this.via, required this.user});
 
   UpdateProjectResponseCreatorUser Function({
     UpdateProjectResponseCreatorUserType type,
@@ -44,70 +49,97 @@ class UpdateProjectResponseCreatorUser implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? via = sdkOmittedValue,
     Object? user = sdkOmittedValue,
-  }) => UpdateProjectResponseCreatorUser(
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseCreatorUserType,
-    via: identical(via, sdkOmittedValue) ? this.via : via as UpdateProjectResponseCreatorUserVia?,
-    user: identical(user, sdkOmittedValue) ? this.user : user as UpdateProjectResponseCreatorUserUser,
-  );
+  }) =>
+      UpdateProjectResponseCreatorUser(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseCreatorUserType,
+        via: identical(via, sdkOmittedValue)
+            ? this.via
+            : via as UpdateProjectResponseCreatorUserVia?,
+        user: identical(user, sdkOmittedValue)
+            ? this.user
+            : user as UpdateProjectResponseCreatorUserUser,
+      );
 
-  factory UpdateProjectResponseCreatorUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorUser(
-    type: sdkRequired<UpdateProjectResponseCreatorUserType>(
-      json['type'] != null ? UpdateProjectResponseCreatorUserType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    via: json['via'] != null ? UpdateProjectResponseCreatorUserVia.fromJson(json['via']) : null,
-    user: sdkRequired<UpdateProjectResponseCreatorUserUser>(
-      json['user'] != null ? UpdateProjectResponseCreatorUserUser.fromJson(json['user'] as Map<String, dynamic>) : null,
-      'user',
-    ),
-  ), json);
+  factory UpdateProjectResponseCreatorUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorUser(
+            type: sdkRequired<UpdateProjectResponseCreatorUserType>(
+              json['type'] != null
+                  ? UpdateProjectResponseCreatorUserType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            via: json['via'] != null
+                ? UpdateProjectResponseCreatorUserVia.fromJson(json['via'])
+                : null,
+            user: sdkRequired<UpdateProjectResponseCreatorUserUser>(
+              json['user'] != null
+                  ? UpdateProjectResponseCreatorUserUser.fromJson(
+                      json['user'] as Map<String, dynamic>)
+                  : null,
+              'user',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'via': via?.toJson(),
-    'user': user.toJson(),
-  };
+        'type': type.toJson(),
+        'via': via?.toJson(),
+        'user': user.toJson(),
+      };
 }
 
 class UpdateProjectResponseCreatorAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
   const UpdateProjectResponseCreatorAppApp({this.clientId, required this.id});
 
-  UpdateProjectResponseCreatorAppApp Function({String? clientId, String id}) get copyWith => _copyWith;
+  UpdateProjectResponseCreatorAppApp Function({String? clientId, String id})
+      get copyWith => _copyWith;
 
   UpdateProjectResponseCreatorAppApp _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UpdateProjectResponseCreatorAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UpdateProjectResponseCreatorAppApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateProjectResponseCreatorAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateProjectResponseCreatorAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 class UpdateProjectResponseCreatorApp implements SdkJsonModel {
   final UpdateProjectResponseCreatorAppApp app;
   final UpdateProjectResponseCreatorAppType type;
 
-  const UpdateProjectResponseCreatorApp({required this.app, required this.type});
+  const UpdateProjectResponseCreatorApp(
+      {required this.app, required this.type});
 
   UpdateProjectResponseCreatorApp Function({
     UpdateProjectResponseCreatorAppApp app,
@@ -117,31 +149,45 @@ class UpdateProjectResponseCreatorApp implements SdkJsonModel {
   UpdateProjectResponseCreatorApp _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseCreatorApp(
-    app: identical(app, sdkOmittedValue) ? this.app : app as UpdateProjectResponseCreatorAppApp,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseCreatorAppType,
-  );
+  }) =>
+      UpdateProjectResponseCreatorApp(
+        app: identical(app, sdkOmittedValue)
+            ? this.app
+            : app as UpdateProjectResponseCreatorAppApp,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseCreatorAppType,
+      );
 
   factory UpdateProjectResponseCreatorApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorApp(
-    app: sdkRequired<UpdateProjectResponseCreatorAppApp>(
-      json['app'] != null ? UpdateProjectResponseCreatorAppApp.fromJson(json['app'] as Map<String, dynamic>) : null,
-      'app',
-    ),
-    type: sdkRequired<UpdateProjectResponseCreatorAppType>(
-      json['type'] != null ? UpdateProjectResponseCreatorAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorApp(
+            app: sdkRequired<UpdateProjectResponseCreatorAppApp>(
+              json['app'] != null
+                  ? UpdateProjectResponseCreatorAppApp.fromJson(
+                      json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<UpdateProjectResponseCreatorAppType>(
+              json['type'] != null
+                  ? UpdateProjectResponseCreatorAppType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseCreatorIntegrationIntegration implements SdkJsonModel {
+class UpdateProjectResponseCreatorIntegrationIntegration
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -158,29 +204,40 @@ class UpdateProjectResponseCreatorIntegrationIntegration implements SdkJsonModel
   UpdateProjectResponseCreatorIntegrationIntegration _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => UpdateProjectResponseCreatorIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+      UpdateProjectResponseCreatorIntegrationIntegration(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+      );
 
-  factory UpdateProjectResponseCreatorIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory UpdateProjectResponseCreatorIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 class UpdateProjectResponseCreatorIntegration implements SdkJsonModel {
   final UpdateProjectResponseCreatorIntegrationIntegration integration;
   final UpdateProjectResponseCreatorIntegrationType type;
 
-  const UpdateProjectResponseCreatorIntegration({required this.integration, required this.type});
+  const UpdateProjectResponseCreatorIntegration(
+      {required this.integration, required this.type});
 
   UpdateProjectResponseCreatorIntegration Function({
     UpdateProjectResponseCreatorIntegrationIntegration integration,
@@ -190,33 +247,46 @@ class UpdateProjectResponseCreatorIntegration implements SdkJsonModel {
   UpdateProjectResponseCreatorIntegration _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseCreatorIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    ) ? this.integration : integration as UpdateProjectResponseCreatorIntegrationIntegration,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseCreatorIntegrationType,
-  );
+  }) =>
+      UpdateProjectResponseCreatorIntegration(
+        integration: identical(
+          integration,
+          sdkOmittedValue,
+        )
+            ? this.integration
+            : integration as UpdateProjectResponseCreatorIntegrationIntegration,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseCreatorIntegrationType,
+      );
 
-  factory UpdateProjectResponseCreatorIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorIntegration(
-    integration: sdkRequired<UpdateProjectResponseCreatorIntegrationIntegration>(
-      json['integration'] != null ? UpdateProjectResponseCreatorIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<UpdateProjectResponseCreatorIntegrationType>(
-      json['type'] != null ? UpdateProjectResponseCreatorIntegrationType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseCreatorIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorIntegration(
+            integration:
+                sdkRequired<UpdateProjectResponseCreatorIntegrationIntegration>(
+              json['integration'] != null
+                  ? UpdateProjectResponseCreatorIntegrationIntegration.fromJson(
+                      json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<UpdateProjectResponseCreatorIntegrationType>(
+              json['type'] != null
+                  ? UpdateProjectResponseCreatorIntegrationType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class UpdateProjectResponseCreatorSystem implements SdkJsonModel {
@@ -224,24 +294,35 @@ class UpdateProjectResponseCreatorSystem implements SdkJsonModel {
 
   const UpdateProjectResponseCreatorSystem({required this.type});
 
-  UpdateProjectResponseCreatorSystem Function({UpdateProjectResponseCreatorSystemType type}) get copyWith => _copyWith;
+  UpdateProjectResponseCreatorSystem Function(
+      {UpdateProjectResponseCreatorSystemType type}) get copyWith => _copyWith;
 
-  UpdateProjectResponseCreatorSystem _copyWith({Object? type = sdkOmittedValue}) => UpdateProjectResponseCreatorSystem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseCreatorSystemType,
-  );
+  UpdateProjectResponseCreatorSystem _copyWith(
+          {Object? type = sdkOmittedValue}) =>
+      UpdateProjectResponseCreatorSystem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseCreatorSystemType,
+      );
 
-  factory UpdateProjectResponseCreatorSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCreatorSystem(
-    type: sdkRequired<UpdateProjectResponseCreatorSystemType>(
-      json['type'] != null ? UpdateProjectResponseCreatorSystemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseCreatorSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCreatorSystem(
+            type: sdkRequired<UpdateProjectResponseCreatorSystemType>(
+              json['type'] != null
+                  ? UpdateProjectResponseCreatorSystemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 sealed class UpdateProjectResponseCreator extends SdkUnion {
@@ -249,37 +330,52 @@ sealed class UpdateProjectResponseCreator extends SdkUnion {
   factory UpdateProjectResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateProjectResponseCreator>(json, [
-        () => UpdateProjectResponseCreatorUserModel(UpdateProjectResponseCreatorUser.fromJson(json)),
-        () => UpdateProjectResponseCreatorAppModel(UpdateProjectResponseCreatorApp.fromJson(json)),
-        () => UpdateProjectResponseCreatorIntegrationModel(UpdateProjectResponseCreatorIntegration.fromJson(json)),
-        () => UpdateProjectResponseCreatorSystemModel(UpdateProjectResponseCreatorSystem.fromJson(json)),
+        () => UpdateProjectResponseCreatorUserModel(
+            UpdateProjectResponseCreatorUser.fromJson(json)),
+        () => UpdateProjectResponseCreatorAppModel(
+            UpdateProjectResponseCreatorApp.fromJson(json)),
+        () => UpdateProjectResponseCreatorIntegrationModel(
+            UpdateProjectResponseCreatorIntegration.fromJson(json)),
+        () => UpdateProjectResponseCreatorSystemModel(
+            UpdateProjectResponseCreatorSystem.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateProjectResponseCreator");
+    throw FormatException(
+        "No variant matched for UpdateProjectResponseCreator");
   }
 }
 
-final class UpdateProjectResponseCreatorUserModel extends UpdateProjectResponseCreator {
+final class UpdateProjectResponseCreatorUserModel
+    extends UpdateProjectResponseCreator {
   final UpdateProjectResponseCreatorUser value;
   const UpdateProjectResponseCreatorUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseCreatorAppModel extends UpdateProjectResponseCreator {
+final class UpdateProjectResponseCreatorAppModel
+    extends UpdateProjectResponseCreator {
   final UpdateProjectResponseCreatorApp value;
   const UpdateProjectResponseCreatorAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseCreatorIntegrationModel extends UpdateProjectResponseCreator {
+final class UpdateProjectResponseCreatorIntegrationModel
+    extends UpdateProjectResponseCreator {
   final UpdateProjectResponseCreatorIntegration value;
   const UpdateProjectResponseCreatorIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseCreatorSystemModel extends UpdateProjectResponseCreator {
+final class UpdateProjectResponseCreatorSystemModel
+    extends UpdateProjectResponseCreator {
   final UpdateProjectResponseCreatorSystem value;
   const UpdateProjectResponseCreatorSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

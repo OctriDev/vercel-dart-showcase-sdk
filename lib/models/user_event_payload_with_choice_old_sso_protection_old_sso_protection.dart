@@ -3,10 +3,14 @@
 
 part of 'user.dart';
 
-class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject implements SdkJsonModel {
-  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom;
-  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom;
-  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType deploymentType;
+class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject
+    implements SdkJsonModel {
+  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom?
+      april2026SecurityIncidentMigrationAppliedFrom;
+  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom?
+      cve55182MigrationAppliedFrom;
+  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+      deploymentType;
 
   const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject({
     this.april2026SecurityIncidentMigrationAppliedFrom,
@@ -15,93 +19,116 @@ class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject implement
   });
 
   UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject Function({
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom,
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom,
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType deploymentType,
+    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom?
+        april2026SecurityIncidentMigrationAppliedFrom,
+    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom?
+        cve55182MigrationAppliedFrom,
+    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject _copyWith({
     Object? april2026SecurityIncidentMigrationAppliedFrom = sdkOmittedValue,
     Object? cve55182MigrationAppliedFrom = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject(
-    april2026SecurityIncidentMigrationAppliedFrom: identical(
-      april2026SecurityIncidentMigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.april2026SecurityIncidentMigrationAppliedFrom
-      : april2026SecurityIncidentMigrationAppliedFrom as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom?,
-    cve55182MigrationAppliedFrom: identical(
-      cve55182MigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.cve55182MigrationAppliedFrom
-      : cve55182MigrationAppliedFrom as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom?,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType,
-  );
+  }) =>
+      UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject(
+        april2026SecurityIncidentMigrationAppliedFrom: identical(
+          april2026SecurityIncidentMigrationAppliedFrom,
+          sdkOmittedValue,
+        )
+            ? this.april2026SecurityIncidentMigrationAppliedFrom
+            : april2026SecurityIncidentMigrationAppliedFrom
+                as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom?,
+        cve55182MigrationAppliedFrom: identical(
+          cve55182MigrationAppliedFrom,
+          sdkOmittedValue,
+        )
+            ? this.cve55182MigrationAppliedFrom
+            : cve55182MigrationAppliedFrom
+                as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom?,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType,
+      );
 
-  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject(
-    april2026SecurityIncidentMigrationAppliedFrom: json[
-      'april2026SecurityIncidentMigrationAppliedFrom'
-    ] != null
-      ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom.fromJson(
-      json['april2026SecurityIncidentMigrationAppliedFrom'] as String
-    ) : null,
-    cve55182MigrationAppliedFrom: json['cve55182MigrationAppliedFrom'] != null
-      ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom.fromJson(
-      json['cve55182MigrationAppliedFrom'] as String
-    ) : null,
-    deploymentType: sdkRequired<UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject(
+            april2026SecurityIncidentMigrationAppliedFrom: json[
+                        'april2026SecurityIncidentMigrationAppliedFrom'] !=
+                    null
+                ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom
+                    .fromJson(
+                        json['april2026SecurityIncidentMigrationAppliedFrom']
+                            as String)
+                : null,
+            cve55182MigrationAppliedFrom: json[
+                        'cve55182MigrationAppliedFrom'] !=
+                    null
+                ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectCve55182MigrationAppliedFrom
+                    .fromJson(json['cve55182MigrationAppliedFrom'] as String)
+                : null,
+            deploymentType: sdkRequired<
+                UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (
-      april2026SecurityIncidentMigrationAppliedFrom case final value?
-    ) 'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
-    if (cve55182MigrationAppliedFrom case final value?) 'cve55182MigrationAppliedFrom': value.toJson(),
-    'deploymentType': deploymentType.toJson(),
-  };
+        if (april2026SecurityIncidentMigrationAppliedFrom case final value?)
+          'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
+        if (cve55182MigrationAppliedFrom case final value?)
+          'cve55182MigrationAppliedFrom': value.toJson(),
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
-sealed class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection extends SdkUnion {
+sealed class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection
+    extends SdkUnion {
   const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection();
-  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection.fromJson(Object? json) {
+  factory UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection.fromJson(
+      Object? json) {
     try {
       return UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectModel(
-        UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPresetModel(
-        UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset.fromJson(json as String)
-      );
+          UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection");
   }
 }
 
 final class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectModel
-  extends UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection {
+    extends UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection {
   final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObject value;
-  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPresetModel
-  extends UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection {
+    extends UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection {
   final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPreset value;
-  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtectionPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

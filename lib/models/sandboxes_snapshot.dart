@@ -7,32 +7,45 @@ part of 'sandboxes.dart';
 class Snapshot implements SdkJsonModel {
   /// CPU architecture required to restore the snapshot.
   final SnapshotArchitecture? architecture;
+
   /// The time when the snapshot was created, in milliseconds since the epoch.
   final double createdAt;
+
   /// The method used to create the snapshot.
   final SnapshotCreationMethod? creationMethod;
+
   /// The time when the snapshot will expire, in milliseconds since the epoch. If not set, the snapshot does not have
   /// any expiration.
   final double? expiresAt;
+
   /// The unique identifier of the snapshot.
   final String id;
+
   /// The last time the snapshot was used (e.g. to resume or create a sandbox), in milliseconds since the epoch. Falls
   /// back to `createdAt` for older snapshots that predate this field.
   final double lastUsedAt;
+
   /// The unique identifier of the parent snapshot, if this snapshot was created from another snapshot.
   final String? parentId;
+
   /// The region where the snapshot is stored.
   final String? region;
+
   /// The regions where the snapshot is available.
   final List<String>? regions;
+
   /// The size of the snapshot in bytes.
   final double sizeBytes;
+
   /// The unique identifier of the session from which the snapshot was created.
   final String sourceSessionId;
+
   /// The status of the snapshot.
   final SnapshotStatus status;
+
   /// The last time the snapshot was updated, in milliseconds since the epoch.
   final double updatedAt;
+
   /// Whether this snapshot is managed by v0 on the customer's behalf.
   final SnapshotV0? v0;
 
@@ -85,63 +98,99 @@ class Snapshot implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? v0 = sdkOmittedValue,
-  }) => Snapshot(
-    architecture: identical(architecture, sdkOmittedValue) ? this.architecture : architecture as SnapshotArchitecture?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    creationMethod: identical(
-      creationMethod,
-      sdkOmittedValue,
-    ) ? this.creationMethod : creationMethod as SnapshotCreationMethod?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    lastUsedAt: identical(lastUsedAt, sdkOmittedValue) ? this.lastUsedAt : lastUsedAt as double,
-    parentId: identical(parentId, sdkOmittedValue) ? this.parentId : parentId as String?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-    sizeBytes: identical(sizeBytes, sdkOmittedValue) ? this.sizeBytes : sizeBytes as double,
-    sourceSessionId: identical(sourceSessionId, sdkOmittedValue) ? this.sourceSessionId : sourceSessionId as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as SnapshotStatus,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as SnapshotV0?,
-  );
+  }) =>
+      Snapshot(
+        architecture: identical(architecture, sdkOmittedValue)
+            ? this.architecture
+            : architecture as SnapshotArchitecture?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        creationMethod: identical(
+          creationMethod,
+          sdkOmittedValue,
+        )
+            ? this.creationMethod
+            : creationMethod as SnapshotCreationMethod?,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        lastUsedAt: identical(lastUsedAt, sdkOmittedValue)
+            ? this.lastUsedAt
+            : lastUsedAt as double,
+        parentId: identical(parentId, sdkOmittedValue)
+            ? this.parentId
+            : parentId as String?,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as String?,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+        sizeBytes: identical(sizeBytes, sdkOmittedValue)
+            ? this.sizeBytes
+            : sizeBytes as double,
+        sourceSessionId: identical(sourceSessionId, sdkOmittedValue)
+            ? this.sourceSessionId
+            : sourceSessionId as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as SnapshotStatus,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as SnapshotV0?,
+      );
 
-  factory Snapshot.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Snapshot(
-    architecture: json['architecture'] != null ? SnapshotArchitecture.fromJson(json['architecture'] as String) : null,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    creationMethod: json['creationMethod'] != null
-      ? SnapshotCreationMethod.fromJson(json['creationMethod'] as String)
-      : null,
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    lastUsedAt: sdkRequired<double>((json['lastUsedAt'] as num?)?.toDouble(), 'lastUsedAt'),
-    parentId: json['parentId'] as String?,
-    region: json['region'] as String?,
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-    sizeBytes: sdkRequired<double>((json['sizeBytes'] as num?)?.toDouble(), 'sizeBytes'),
-    sourceSessionId: sdkRequired<String>(json['sourceSessionId'] as String?, 'sourceSessionId'),
-    status: sdkRequired<SnapshotStatus>(
-      json['status'] != null ? SnapshotStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    v0: json['v0'] != null ? SnapshotV0.fromJson(json['v0'] as bool) : null,
-  ), json);
+  factory Snapshot.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Snapshot(
+        architecture: json['architecture'] != null
+            ? SnapshotArchitecture.fromJson(json['architecture'] as String)
+            : null,
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        creationMethod: json['creationMethod'] != null
+            ? SnapshotCreationMethod.fromJson(json['creationMethod'] as String)
+            : null,
+        expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        lastUsedAt: sdkRequired<double>(
+            (json['lastUsedAt'] as num?)?.toDouble(), 'lastUsedAt'),
+        parentId: json['parentId'] as String?,
+        region: json['region'] as String?,
+        regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
+        sizeBytes: sdkRequired<double>(
+            (json['sizeBytes'] as num?)?.toDouble(), 'sizeBytes'),
+        sourceSessionId: sdkRequired<String>(
+            json['sourceSessionId'] as String?, 'sourceSessionId'),
+        status: sdkRequired<SnapshotStatus>(
+          json['status'] != null
+              ? SnapshotStatus.fromJson(json['status'] as String)
+              : null,
+          'status',
+        ),
+        updatedAt: sdkRequired<double>(
+            (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+        v0: json['v0'] != null ? SnapshotV0.fromJson(json['v0'] as bool) : null,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (architecture case final value?) 'architecture': value.toJson(),
-    'createdAt': createdAt,
-    if (creationMethod case final value?) 'creationMethod': value.toJson(),
-    if (expiresAt case final value?) 'expiresAt': value,
-    'id': id,
-    'lastUsedAt': lastUsedAt,
-    if (parentId case final value?) 'parentId': value,
-    if (region case final value?) 'region': value,
-    if (regions case final value?) 'regions': value,
-    'sizeBytes': sizeBytes,
-    'sourceSessionId': sourceSessionId,
-    'status': status.toJson(),
-    'updatedAt': updatedAt,
-    if (v0 case final value?) 'v0': value.toJson(),
-  };
+        if (architecture case final value?) 'architecture': value.toJson(),
+        'createdAt': createdAt,
+        if (creationMethod case final value?) 'creationMethod': value.toJson(),
+        if (expiresAt case final value?) 'expiresAt': value,
+        'id': id,
+        'lastUsedAt': lastUsedAt,
+        if (parentId case final value?) 'parentId': value,
+        if (region case final value?) 'region': value,
+        if (regions case final value?) 'regions': value,
+        'sizeBytes': sizeBytes,
+        'sourceSessionId': sourceSessionId,
+        'status': status.toJson(),
+        'updatedAt': updatedAt,
+        if (v0 case final value?) 'v0': value.toJson(),
+      };
 }

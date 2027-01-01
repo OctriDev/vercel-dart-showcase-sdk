@@ -4,48 +4,70 @@
 part of 'projects_update_microfrontends.dart';
 
 /// The target envs on the current project that may be accessed.
-class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
+class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs({this.preset, required this.slugs});
+  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
+      {this.preset, required this.slugs});
 
-  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs Function({
-    UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset,
+  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+      Function({
+    UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs _copyWith({
+  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: json['preset'] != null
-      ? UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: json['preset'] != null
+                ? UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The target envs on the current project that may be accessed.
-class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset;
+class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -55,68 +77,95 @@ class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPres
     this.slugs,
   });
 
-  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset Function({
-    UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset,
+  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+      Function({
+    UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset _copyWith({
+  UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: sdkRequired<UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
-      json['preset'] != null
-        ? UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
+              json['preset'] != null
+                  ? UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo();
-  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
+  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo>(json, [
+      final closest = sdkClosestMember<
+              UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo>(
+          json, [
         () => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+                .fromJson(json)),
         () => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo");
   }
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel
-  extends UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo {
-  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs value;
-  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo {
+  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+      value;
+  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel
-  extends UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo {
-  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset value;
-  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo {
+  final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+      value;
+  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

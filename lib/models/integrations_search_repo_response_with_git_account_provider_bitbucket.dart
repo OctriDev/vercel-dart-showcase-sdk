@@ -3,11 +3,13 @@
 
 part of 'integrations_search.dart';
 
-class SearchRepoResponseWithGitAccountProviderBitbucket implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountProviderBitbucket
+    implements SdkJsonModel {
   final SearchRepoResponseWithGitAccountProviderBitbucketGitAccount gitAccount;
   final List<SearchRepoResponseWithGitAccountProviderBitbucketReposItem> repos;
 
-  const SearchRepoResponseWithGitAccountProviderBitbucket({required this.gitAccount, required this.repos});
+  const SearchRepoResponseWithGitAccountProviderBitbucket(
+      {required this.gitAccount, required this.repos});
 
   SearchRepoResponseWithGitAccountProviderBitbucket Function({
     SearchRepoResponseWithGitAccountProviderBitbucketGitAccount gitAccount,
@@ -17,38 +19,54 @@ class SearchRepoResponseWithGitAccountProviderBitbucket implements SdkJsonModel 
   SearchRepoResponseWithGitAccountProviderBitbucket _copyWith({
     Object? gitAccount = sdkOmittedValue,
     Object? repos = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountProviderBitbucket(
-    gitAccount: identical(
-      gitAccount,
-      sdkOmittedValue,
-    ) ? this.gitAccount : gitAccount as SearchRepoResponseWithGitAccountProviderBitbucketGitAccount,
-    repos: identical(
-      repos,
-      sdkOmittedValue,
-    ) ? this.repos : repos as List<SearchRepoResponseWithGitAccountProviderBitbucketReposItem>,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountProviderBitbucket(
+        gitAccount: identical(
+          gitAccount,
+          sdkOmittedValue,
+        )
+            ? this.gitAccount
+            : gitAccount
+                as SearchRepoResponseWithGitAccountProviderBitbucketGitAccount,
+        repos: identical(
+          repos,
+          sdkOmittedValue,
+        )
+            ? this.repos
+            : repos as List<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItem>,
+      );
 
-  factory SearchRepoResponseWithGitAccountProviderBitbucket.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountProviderBitbucket(
-    gitAccount: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketGitAccount>(
-      json['gitAccount'] != null ? SearchRepoResponseWithGitAccountProviderBitbucketGitAccount.fromJson(
-        json['gitAccount'] as Map<String, dynamic>
-      ) : null,
-      'gitAccount',
-    ),
-    repos: sdkRequired<List<SearchRepoResponseWithGitAccountProviderBitbucketReposItem>>(
-      (json['repos'] as List?)?.map(
-        (e) => SearchRepoResponseWithGitAccountProviderBitbucketReposItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'repos',
-    ),
-  ), json);
+  factory SearchRepoResponseWithGitAccountProviderBitbucket.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountProviderBitbucket(
+            gitAccount: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketGitAccount>(
+              json['gitAccount'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketGitAccount
+                      .fromJson(json['gitAccount'] as Map<String, dynamic>)
+                  : null,
+              'gitAccount',
+            ),
+            repos: sdkRequired<
+                List<
+                    SearchRepoResponseWithGitAccountProviderBitbucketReposItem>>(
+              (json['repos'] as List?)
+                  ?.map((e) =>
+                      SearchRepoResponseWithGitAccountProviderBitbucketReposItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'repos',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitAccount': gitAccount.toJson(),
-    'repos': repos.map((item) => item.toJson()).toList(),
-  };
+        'gitAccount': gitAccount.toJson(),
+        'repos': repos.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class SearchRepoResponse extends SdkUnion {
@@ -57,34 +75,41 @@ sealed class SearchRepoResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = SearchRepoResponseWithError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SearchRepoResponseWithErrorModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return SearchRepoResponseWithErrorModel(value);
+        }
       } catch (_) {}
       try {
-        final value = SearchRepoResponseWithGitAccountStringNamespaceId.fromJson(json);
+        final value =
+            SearchRepoResponseWithGitAccountStringNamespaceId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return SearchRepoResponseWithGitAccountStringNamespaceIdModel(value);
         }
       } catch (_) {}
       try {
-        final value = SearchRepoResponseWithGitAccountProviderBitbucket.fromJson(json);
+        final value =
+            SearchRepoResponseWithGitAccountProviderBitbucket.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return SearchRepoResponseWithGitAccountProviderBitbucketModel(value);
         }
       } catch (_) {}
     }
-    if (json is Map) { return SearchRepoResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return SearchRepoResponseMap(Map<String, Object?>.from(json));
+    }
     try {
-      return SearchRepoResponseWithErrorModel(SearchRepoResponseWithError.fromJson(json as Map<String, dynamic>));
+      return SearchRepoResponseWithErrorModel(
+          SearchRepoResponseWithError.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return SearchRepoResponseWithGitAccountStringNamespaceIdModel(
-        SearchRepoResponseWithGitAccountStringNamespaceId.fromJson(json as Map<String, dynamic>)
-      );
+          SearchRepoResponseWithGitAccountStringNamespaceId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return SearchRepoResponseWithGitAccountProviderBitbucketModel(
-        SearchRepoResponseWithGitAccountProviderBitbucket.fromJson(json as Map<String, dynamic>)
-      );
+          SearchRepoResponseWithGitAccountProviderBitbucket.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for SearchRepoResponse");
   }
@@ -93,23 +118,29 @@ sealed class SearchRepoResponse extends SdkUnion {
 final class SearchRepoResponseMap extends SearchRepoResponse {
   final Map<String, Object?> value;
   const SearchRepoResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class SearchRepoResponseWithErrorModel extends SearchRepoResponse {
   final SearchRepoResponseWithError value;
   const SearchRepoResponseWithErrorModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SearchRepoResponseWithGitAccountStringNamespaceIdModel extends SearchRepoResponse {
+final class SearchRepoResponseWithGitAccountStringNamespaceIdModel
+    extends SearchRepoResponse {
   final SearchRepoResponseWithGitAccountStringNamespaceId value;
   const SearchRepoResponseWithGitAccountStringNamespaceIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SearchRepoResponseWithGitAccountProviderBitbucketModel extends SearchRepoResponse {
+final class SearchRepoResponseWithGitAccountProviderBitbucketModel
+    extends SearchRepoResponse {
   final SearchRepoResponseWithGitAccountProviderBitbucket value;
   const SearchRepoResponseWithGitAccountProviderBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

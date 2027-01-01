@@ -11,7 +11,8 @@ class TldNotSupported implements SdkJsonModel {
   final TldNotSupportedCode code;
   final String message;
 
-  const TldNotSupported({required this.status, required this.code, required this.message});
+  const TldNotSupported(
+      {required this.status, required this.code, required this.message});
 
   TldNotSupported Function({
     TldNotSupportedStatus status,
@@ -23,28 +24,41 @@ class TldNotSupported implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => TldNotSupported(
-    status: identical(status, sdkOmittedValue) ? this.status : status as TldNotSupportedStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as TldNotSupportedCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      TldNotSupported(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as TldNotSupportedStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as TldNotSupportedCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory TldNotSupported.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TldNotSupported(
-    status: sdkRequired<TldNotSupportedStatus>(
-      json['status'] != null ? TldNotSupportedStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<TldNotSupportedCode>(
-      json['code'] != null ? TldNotSupportedCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory TldNotSupported.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TldNotSupported(
+        status: sdkRequired<TldNotSupportedStatus>(
+          json['status'] != null
+              ? TldNotSupportedStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<TldNotSupportedCode>(
+          json['code'] != null
+              ? TldNotSupportedCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

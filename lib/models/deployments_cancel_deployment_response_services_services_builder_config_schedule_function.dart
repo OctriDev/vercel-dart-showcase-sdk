@@ -4,8 +4,12 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 /// Set when this build produces a function for schedule entrypoints.
-class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction implements SdkJsonModel {
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem> entrypoints;
+class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction
+    implements SdkJsonModel {
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>
+      entrypoints;
+
   /// Function output path every schedule in this build targets.
   final String outputPath;
 
@@ -14,74 +18,109 @@ class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigSched
     required this.outputPath,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction Function({
-    List<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem> entrypoints,
+  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction
+      Function({
+    List<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>
+        entrypoints,
     String outputPath,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction
+      _copyWith({
     Object? entrypoints = sdkOmittedValue,
     Object? outputPath = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction(
-    entrypoints: identical(
-      entrypoints,
-      sdkOmittedValue,
-    )
-      ? this.entrypoints
-      : entrypoints as List<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>,
-    outputPath: identical(outputPath, sdkOmittedValue) ? this.outputPath : outputPath as String,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction(
+            entrypoints: identical(
+              entrypoints,
+              sdkOmittedValue,
+            )
+                ? this.entrypoints
+                : entrypoints as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>,
+            outputPath: identical(outputPath, sdkOmittedValue)
+                ? this.outputPath
+                : outputPath as String,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction(
-    entrypoints: sdkRequired<List<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>>(
-      (json['entrypoints'] as List?)?.map(
-        (e) => CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'entrypoints',
-    ),
-    outputPath: sdkRequired<String>(json['outputPath'] as String?, 'outputPath'),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction(
+            entrypoints: sdkRequired<
+                List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>>(
+              (json['entrypoints'] as List?)
+                  ?.map((e) =>
+                      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'entrypoints',
+            ),
+            outputPath: sdkRequired<String>(
+                json['outputPath'] as String?, 'outputPath'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'entrypoints': entrypoints.map((item) => item.toJson()).toList(),
-    'outputPath': outputPath,
-  };
+        'entrypoints': entrypoints.map((item) => item.toJson()).toList(),
+        'outputPath': outputPath,
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig
+    implements SdkJsonModel {
   final String? buildCommand;
+
   /// Buildpack runtime slug (e.g. "ruby").
   final String? buildpack;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle? bundle;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle?
+      bundle;
   final String? bunVersion;
+
   /// Set when this build produces the named daemon.
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon? daemon;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug? debug;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon?
+      daemon;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug?
+      debug;
   final String? devCommand;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles? excludeFiles;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles?
+      excludeFiles;
   final String? framework;
-  final Map<String, CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue>? functions;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers? helpers;
+  final Map<String,
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue>?
+      functions;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers?
+      helpers;
   final Map<String, String>? import;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles? includeFiles;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles?
+      includeFiles;
   final String? installCommand;
   final String? ldsflags;
   final String? maxLambdaSize;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware? middleware;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher? middlewareMatcher;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware?
+      middleware;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?
+      middlewareMatcher;
+
   /// Enforced runtime for explicitly configured Routing Middleware.
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime? middlewareRuntime;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?
+      middlewareRuntime;
   final String? nodeVersion;
   final String? outputDirectory;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings? projectSettings;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings?
+      projectSettings;
   final String? rust;
+
   /// Set when this build produces a function for schedule entrypoints.
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction? scheduleFunction;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction?
+      scheduleFunction;
+
   /// Owning service name; scopes per-function config such as the v2beta consumer.
   final String? serviceName;
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig? zeroConfig;
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig?
+      zeroConfig;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig({
     this.buildCommand,
@@ -112,36 +151,52 @@ class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig impl
     this.zeroConfig,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig
+      Function({
     String? buildCommand,
     String? buildpack,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle? bundle,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle?
+        bundle,
     String? bunVersion,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon? daemon,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug? debug,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon?
+        daemon,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug?
+        debug,
     String? devCommand,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles? excludeFiles,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles?
+        excludeFiles,
     String? framework,
-    Map<String, CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue>? functions,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers? helpers,
+    Map<String,
+            CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue>?
+        functions,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers?
+        helpers,
     Map<String, String>? import,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles? includeFiles,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles?
+        includeFiles,
     String? installCommand,
     String? ldsflags,
     String? maxLambdaSize,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware? middleware,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher? middlewareMatcher,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime? middlewareRuntime,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware?
+        middleware,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?
+        middlewareMatcher,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?
+        middlewareRuntime,
     String? nodeVersion,
     String? outputDirectory,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings? projectSettings,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings?
+        projectSettings,
     String? rust,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction? scheduleFunction,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction?
+        scheduleFunction,
     String? serviceName,
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig? zeroConfig,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig?
+        zeroConfig,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig
+      _copyWith({
     Object? buildCommand = sdkOmittedValue,
     Object? buildpack = sdkOmittedValue,
     Object? bundle = sdkOmittedValue,
@@ -168,193 +223,267 @@ class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig impl
     Object? scheduleFunction = sdkOmittedValue,
     Object? serviceName = sdkOmittedValue,
     Object? zeroConfig = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig(
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    buildpack: identical(buildpack, sdkOmittedValue) ? this.buildpack : buildpack as String?,
-    bundle: identical(
-      bundle,
-      sdkOmittedValue,
-    ) ? this.bundle : bundle as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle?,
-    bunVersion: identical(bunVersion, sdkOmittedValue) ? this.bunVersion : bunVersion as String?,
-    daemon: identical(
-      daemon,
-      sdkOmittedValue,
-    ) ? this.daemon : daemon as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon?,
-    debug: identical(
-      debug,
-      sdkOmittedValue,
-    ) ? this.debug : debug as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    excludeFiles: identical(
-      excludeFiles,
-      sdkOmittedValue,
-    )
-      ? this.excludeFiles
-      : excludeFiles as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles?,
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as String?,
-    functions: identical(
-      functions,
-      sdkOmittedValue,
-    )
-      ? this.functions
-      : functions as Map<String, CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue>?,
-    helpers: identical(
-      helpers,
-      sdkOmittedValue,
-    ) ? this.helpers : helpers as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers?,
-    import: identical(import, sdkOmittedValue) ? this.import : import as Map<String, String>?,
-    includeFiles: identical(
-      includeFiles,
-      sdkOmittedValue,
-    )
-      ? this.includeFiles
-      : includeFiles as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles?,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    ldsflags: identical(ldsflags, sdkOmittedValue) ? this.ldsflags : ldsflags as String?,
-    maxLambdaSize: identical(maxLambdaSize, sdkOmittedValue) ? this.maxLambdaSize : maxLambdaSize as String?,
-    middleware: identical(
-      middleware,
-      sdkOmittedValue,
-    )
-      ? this.middleware
-      : middleware as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware?,
-    middlewareMatcher: identical(
-      middlewareMatcher,
-      sdkOmittedValue,
-    )
-      ? this.middlewareMatcher
-      : middlewareMatcher as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?,
-    middlewareRuntime: identical(
-      middlewareRuntime,
-      sdkOmittedValue,
-    )
-      ? this.middlewareRuntime
-      : middlewareRuntime as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?,
-    nodeVersion: identical(nodeVersion, sdkOmittedValue) ? this.nodeVersion : nodeVersion as String?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    projectSettings: identical(
-      projectSettings,
-      sdkOmittedValue,
-    )
-      ? this.projectSettings
-      : projectSettings as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings?,
-    rust: identical(rust, sdkOmittedValue) ? this.rust : rust as String?,
-    scheduleFunction: identical(
-      scheduleFunction,
-      sdkOmittedValue,
-    )
-      ? this.scheduleFunction
-      : scheduleFunction as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String?,
-    zeroConfig: identical(
-      zeroConfig,
-      sdkOmittedValue,
-    )
-      ? this.zeroConfig
-      : zeroConfig as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig(
+            buildCommand: identical(buildCommand, sdkOmittedValue)
+                ? this.buildCommand
+                : buildCommand as String?,
+            buildpack: identical(buildpack, sdkOmittedValue)
+                ? this.buildpack
+                : buildpack as String?,
+            bundle: identical(
+              bundle,
+              sdkOmittedValue,
+            )
+                ? this.bundle
+                : bundle
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle?,
+            bunVersion: identical(bunVersion, sdkOmittedValue)
+                ? this.bunVersion
+                : bunVersion as String?,
+            daemon: identical(
+              daemon,
+              sdkOmittedValue,
+            )
+                ? this.daemon
+                : daemon
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon?,
+            debug: identical(
+              debug,
+              sdkOmittedValue,
+            )
+                ? this.debug
+                : debug
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug?,
+            devCommand: identical(devCommand, sdkOmittedValue)
+                ? this.devCommand
+                : devCommand as String?,
+            excludeFiles: identical(
+              excludeFiles,
+              sdkOmittedValue,
+            )
+                ? this.excludeFiles
+                : excludeFiles
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles?,
+            framework: identical(framework, sdkOmittedValue)
+                ? this.framework
+                : framework as String?,
+            functions: identical(
+              functions,
+              sdkOmittedValue,
+            )
+                ? this.functions
+                : functions as Map<String,
+                    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue>?,
+            helpers: identical(
+              helpers,
+              sdkOmittedValue,
+            )
+                ? this.helpers
+                : helpers
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers?,
+            import: identical(import, sdkOmittedValue)
+                ? this.import
+                : import as Map<String, String>?,
+            includeFiles: identical(
+              includeFiles,
+              sdkOmittedValue,
+            )
+                ? this.includeFiles
+                : includeFiles
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles?,
+            installCommand: identical(installCommand, sdkOmittedValue)
+                ? this.installCommand
+                : installCommand as String?,
+            ldsflags: identical(ldsflags, sdkOmittedValue)
+                ? this.ldsflags
+                : ldsflags as String?,
+            maxLambdaSize: identical(maxLambdaSize, sdkOmittedValue)
+                ? this.maxLambdaSize
+                : maxLambdaSize as String?,
+            middleware: identical(
+              middleware,
+              sdkOmittedValue,
+            )
+                ? this.middleware
+                : middleware
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware?,
+            middlewareMatcher: identical(
+              middlewareMatcher,
+              sdkOmittedValue,
+            )
+                ? this.middlewareMatcher
+                : middlewareMatcher
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?,
+            middlewareRuntime: identical(
+              middlewareRuntime,
+              sdkOmittedValue,
+            )
+                ? this.middlewareRuntime
+                : middlewareRuntime
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?,
+            nodeVersion: identical(nodeVersion, sdkOmittedValue)
+                ? this.nodeVersion
+                : nodeVersion as String?,
+            outputDirectory: identical(outputDirectory, sdkOmittedValue)
+                ? this.outputDirectory
+                : outputDirectory as String?,
+            projectSettings: identical(
+              projectSettings,
+              sdkOmittedValue,
+            )
+                ? this.projectSettings
+                : projectSettings
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings?,
+            rust:
+                identical(rust, sdkOmittedValue) ? this.rust : rust as String?,
+            scheduleFunction: identical(
+              scheduleFunction,
+              sdkOmittedValue,
+            )
+                ? this.scheduleFunction
+                : scheduleFunction
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction?,
+            serviceName: identical(serviceName, sdkOmittedValue)
+                ? this.serviceName
+                : serviceName as String?,
+            zeroConfig: identical(
+              zeroConfig,
+              sdkOmittedValue,
+            )
+                ? this.zeroConfig
+                : zeroConfig
+                    as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig(
-    buildCommand: json['buildCommand'] as String?,
-    buildpack: json['buildpack'] as String?,
-    bundle: json['bundle'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle.fromJson(json['bundle'] as bool)
-      : null,
-    bunVersion: json['bunVersion'] as String?,
-    daemon: json['daemon'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon.fromJson(json['daemon'] as Map<String, dynamic>)
-      : null,
-    debug: json['debug'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug.fromJson(json['debug'] as bool)
-      : null,
-    devCommand: json['devCommand'] as String?,
-    excludeFiles: json['excludeFiles'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles.fromJson(json['excludeFiles'])
-      : null,
-    framework: json['framework'] as String?,
-    functions: json['functions'] == null ? null : Map<String, dynamic>.from(json['functions'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    helpers: json['helpers'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers.fromJson(json['helpers'] as bool)
-      : null,
-    import: json['import'] == null ? null : Map<String, dynamic>.from(json['import'] as Map).map((key, value) => MapEntry(key, value as String)),
-    includeFiles: json['includeFiles'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles.fromJson(json['includeFiles'])
-      : null,
-    installCommand: json['installCommand'] as String?,
-    ldsflags: json['ldsflags'] as String?,
-    maxLambdaSize: json['maxLambdaSize'] as String?,
-    middleware: json['middleware'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware.fromJson(json['middleware'] as bool)
-      : null,
-    middlewareMatcher: json['middlewareMatcher'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher.fromJson(json['middlewareMatcher'])
-      : null,
-    middlewareRuntime: json['middlewareRuntime'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime.fromJson(json['middlewareRuntime'] as String)
-      : null,
-    nodeVersion: json['nodeVersion'] as String?,
-    outputDirectory: json['outputDirectory'] as String?,
-    projectSettings: json['projectSettings'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings.fromJson(
-      json['projectSettings'] as Map<String, dynamic>
-    ) : null,
-    rust: json['rust'] as String?,
-    scheduleFunction: json['scheduleFunction'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction.fromJson(
-      json['scheduleFunction'] as Map<String, dynamic>
-    ) : null,
-    serviceName: json['serviceName'] as String?,
-    zeroConfig: json['zeroConfig'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig.fromJson(json['zeroConfig'] as bool)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig(
+            buildCommand: json['buildCommand'] as String?,
+            buildpack: json['buildpack'] as String?,
+            bundle: json['bundle'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle
+                    .fromJson(json['bundle'] as bool)
+                : null,
+            bunVersion: json['bunVersion'] as String?,
+            daemon: json['daemon'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemon
+                    .fromJson(json['daemon'] as Map<String, dynamic>)
+                : null,
+            debug: json['debug'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug
+                    .fromJson(json['debug'] as bool)
+                : null,
+            devCommand: json['devCommand'] as String?,
+            excludeFiles: json['excludeFiles'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigExcludeFiles
+                    .fromJson(json['excludeFiles'])
+                : null,
+            framework: json['framework'] as String?,
+            functions: json['functions'] == null
+                ? null
+                : Map<String, dynamic>.from(json['functions'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            helpers: json['helpers'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers
+                    .fromJson(json['helpers'] as bool)
+                : null,
+            import: json['import'] == null
+                ? null
+                : Map<String, dynamic>.from(json['import'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            includeFiles: json['includeFiles'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigIncludeFiles
+                    .fromJson(json['includeFiles'])
+                : null,
+            installCommand: json['installCommand'] as String?,
+            ldsflags: json['ldsflags'] as String?,
+            maxLambdaSize: json['maxLambdaSize'] as String?,
+            middleware: json['middleware'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware
+                    .fromJson(json['middleware'] as bool)
+                : null,
+            middlewareMatcher: json['middlewareMatcher'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher
+                    .fromJson(json['middlewareMatcher'])
+                : null,
+            middlewareRuntime: json['middlewareRuntime'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime
+                    .fromJson(json['middlewareRuntime'] as String)
+                : null,
+            nodeVersion: json['nodeVersion'] as String?,
+            outputDirectory: json['outputDirectory'] as String?,
+            projectSettings: json['projectSettings'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettings
+                    .fromJson(json['projectSettings'] as Map<String, dynamic>)
+                : null,
+            rust: json['rust'] as String?,
+            scheduleFunction: json['scheduleFunction'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction
+                    .fromJson(json['scheduleFunction'] as Map<String, dynamic>)
+                : null,
+            serviceName: json['serviceName'] as String?,
+            zeroConfig: json['zeroConfig'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigZeroConfig
+                    .fromJson(json['zeroConfig'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (buildpack case final value?) 'buildpack': value,
-    if (bundle case final value?) 'bundle': value.toJson(),
-    if (bunVersion case final value?) 'bunVersion': value,
-    if (daemon case final value?) 'daemon': value.toJson(),
-    if (debug case final value?) 'debug': value.toJson(),
-    if (devCommand case final value?) 'devCommand': value,
-    if (excludeFiles case final value?) 'excludeFiles': value.toJson(),
-    if (framework case final value?) 'framework': value,
-    if (functions case final value?) 'functions': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (helpers case final value?) 'helpers': value.toJson(),
-    if (import case final value?) 'import': value,
-    if (includeFiles case final value?) 'includeFiles': value.toJson(),
-    if (installCommand case final value?) 'installCommand': value,
-    if (ldsflags case final value?) 'ldsflags': value,
-    if (maxLambdaSize case final value?) 'maxLambdaSize': value,
-    if (middleware case final value?) 'middleware': value.toJson(),
-    if (middlewareMatcher case final value?) 'middlewareMatcher': value.toJson(),
-    if (middlewareRuntime case final value?) 'middlewareRuntime': value.toJson(),
-    if (nodeVersion case final value?) 'nodeVersion': value,
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (projectSettings case final value?) 'projectSettings': value.toJson(),
-    if (rust case final value?) 'rust': value,
-    if (scheduleFunction case final value?) 'scheduleFunction': value.toJson(),
-    if (serviceName case final value?) 'serviceName': value,
-    if (zeroConfig case final value?) 'zeroConfig': value.toJson(),
-  };
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (buildpack case final value?) 'buildpack': value,
+        if (bundle case final value?) 'bundle': value.toJson(),
+        if (bunVersion case final value?) 'bunVersion': value,
+        if (daemon case final value?) 'daemon': value.toJson(),
+        if (debug case final value?) 'debug': value.toJson(),
+        if (devCommand case final value?) 'devCommand': value,
+        if (excludeFiles case final value?) 'excludeFiles': value.toJson(),
+        if (framework case final value?) 'framework': value,
+        if (functions case final value?)
+          'functions': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (helpers case final value?) 'helpers': value.toJson(),
+        if (import case final value?) 'import': value,
+        if (includeFiles case final value?) 'includeFiles': value.toJson(),
+        if (installCommand case final value?) 'installCommand': value,
+        if (ldsflags case final value?) 'ldsflags': value,
+        if (maxLambdaSize case final value?) 'maxLambdaSize': value,
+        if (middleware case final value?) 'middleware': value.toJson(),
+        if (middlewareMatcher case final value?)
+          'middlewareMatcher': value.toJson(),
+        if (middlewareRuntime case final value?)
+          'middlewareRuntime': value.toJson(),
+        if (nodeVersion case final value?) 'nodeVersion': value,
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (projectSettings case final value?)
+          'projectSettings': value.toJson(),
+        if (rust case final value?) 'rust': value,
+        if (scheduleFunction case final value?)
+          'scheduleFunction': value.toJson(),
+        if (serviceName case final value?) 'serviceName': value,
+        if (zeroConfig case final value?) 'zeroConfig': value.toJson(),
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesBuilder implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig? config;
+class CancelDeploymentResponseServicesItemExperimentalServicesBuilder
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig?
+      config;
   final String? src;
   final String use;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilder({this.config, this.src, required this.use});
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilder(
+      {this.config, this.src, required this.use});
 
   CancelDeploymentResponseServicesItemExperimentalServicesBuilder Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig? config,
+    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig?
+        config,
     String? src,
     String use,
   }) get copyWith => _copyWith;
@@ -363,37 +492,48 @@ class CancelDeploymentResponseServicesItemExperimentalServicesBuilder implements
     Object? config = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? use = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesBuilder(
-    config: identical(
-      config,
-      sdkOmittedValue,
-    ) ? this.config : config as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    use: identical(use, sdkOmittedValue) ? this.use : use as String,
-  );
+  }) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilder(
+        config: identical(
+          config,
+          sdkOmittedValue,
+        )
+            ? this.config
+            : config
+                as CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+        use: identical(use, sdkOmittedValue) ? this.use : use as String,
+      );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilder.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesBuilder(
-    config: json['config'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig.fromJson(json['config'] as Map<String, dynamic>)
-      : null,
-    src: json['src'] as String?,
-    use: sdkRequired<String>(json['use'] as String?, 'use'),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilder.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesBuilder(
+            config: json['config'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfig
+                    .fromJson(json['config'] as Map<String, dynamic>)
+                : null,
+            src: json['src'] as String?,
+            use: sdkRequired<String>(json['use'] as String?, 'use'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (config case final value?) 'config': value.toJson(),
-    if (src case final value?) 'src': value,
-    'use': use,
-  };
+        if (config case final value?) 'config': value.toJson(),
+        if (src case final value?) 'src': value,
+        'use': use,
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesEnvValue implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesEnvValue
+    implements SdkJsonModel {
   final String service;
-  final CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType
+      type;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesEnvValue({required this.service, required this.type});
+  const CancelDeploymentResponseServicesItemExperimentalServicesEnvValue(
+      {required this.service, required this.type});
 
   CancelDeploymentResponseServicesItemExperimentalServicesEnvValue Function({
     String service,
@@ -403,28 +543,39 @@ class CancelDeploymentResponseServicesItemExperimentalServicesEnvValue implement
   CancelDeploymentResponseServicesItemExperimentalServicesEnvValue _copyWith({
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesEnvValue(
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType,
-  );
+  }) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesEnvValue(
+        service: identical(service, sdkOmittedValue)
+            ? this.service
+            : service as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType,
+      );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesEnvValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesEnvValue(
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesEnvValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesEnvValue(
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesEnvValueType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'service': service,
-    'type': type.toJson(),
-  };
+        'service': service,
+        'type': type.toJson(),
+      };
 }

@@ -8,53 +8,73 @@ class GetOrderResponseErrorPaymentFailed implements SdkJsonModel {
 
   const GetOrderResponseErrorPaymentFailed({required this.code});
 
-  GetOrderResponseErrorPaymentFailed Function({GetOrderResponseErrorPaymentFailedCode code}) get copyWith => _copyWith;
+  GetOrderResponseErrorPaymentFailed Function(
+      {GetOrderResponseErrorPaymentFailedCode code}) get copyWith => _copyWith;
 
-  GetOrderResponseErrorPaymentFailed _copyWith({Object? code = sdkOmittedValue}) => GetOrderResponseErrorPaymentFailed(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetOrderResponseErrorPaymentFailedCode,
-  );
+  GetOrderResponseErrorPaymentFailed _copyWith(
+          {Object? code = sdkOmittedValue}) =>
+      GetOrderResponseErrorPaymentFailed(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetOrderResponseErrorPaymentFailedCode,
+      );
 
-  factory GetOrderResponseErrorPaymentFailed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorPaymentFailed(
-    code: sdkRequired<GetOrderResponseErrorPaymentFailedCode>(
-      json['code'] != null ? GetOrderResponseErrorPaymentFailedCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-  ), json);
+  factory GetOrderResponseErrorPaymentFailed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorPaymentFailed(
+            code: sdkRequired<GetOrderResponseErrorPaymentFailedCode>(
+              json['code'] != null
+                  ? GetOrderResponseErrorPaymentFailedCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-  };
+        'code': code.toJson(),
+      };
 }
 
 class GetOrderResponseErrorTldOutageDetailsTldsItem implements SdkJsonModel {
   final String tldName;
   final String endsAt;
 
-  const GetOrderResponseErrorTldOutageDetailsTldsItem({required this.tldName, required this.endsAt});
+  const GetOrderResponseErrorTldOutageDetailsTldsItem(
+      {required this.tldName, required this.endsAt});
 
-  GetOrderResponseErrorTldOutageDetailsTldsItem Function({String tldName, String endsAt}) get copyWith => _copyWith;
+  GetOrderResponseErrorTldOutageDetailsTldsItem Function(
+      {String tldName, String endsAt}) get copyWith => _copyWith;
 
   GetOrderResponseErrorTldOutageDetailsTldsItem _copyWith({
     Object? tldName = sdkOmittedValue,
     Object? endsAt = sdkOmittedValue,
-  }) => GetOrderResponseErrorTldOutageDetailsTldsItem(
-    tldName: identical(tldName, sdkOmittedValue) ? this.tldName : tldName as String,
-    endsAt: identical(endsAt, sdkOmittedValue) ? this.endsAt : endsAt as String,
-  );
+  }) =>
+      GetOrderResponseErrorTldOutageDetailsTldsItem(
+        tldName: identical(tldName, sdkOmittedValue)
+            ? this.tldName
+            : tldName as String,
+        endsAt:
+            identical(endsAt, sdkOmittedValue) ? this.endsAt : endsAt as String,
+      );
 
-  factory GetOrderResponseErrorTldOutageDetailsTldsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorTldOutageDetailsTldsItem(
-    tldName: sdkRequired<String>(json['tldName'] as String?, 'tldName'),
-    endsAt: sdkRequired<String>(json['endsAt'] as String?, 'endsAt'),
-  ), json);
+  factory GetOrderResponseErrorTldOutageDetailsTldsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorTldOutageDetailsTldsItem(
+            tldName: sdkRequired<String>(json['tldName'] as String?, 'tldName'),
+            endsAt: sdkRequired<String>(json['endsAt'] as String?, 'endsAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'tldName': tldName,
-    'endsAt': endsAt,
-  };
+        'tldName': tldName,
+        'endsAt': endsAt,
+      };
 }
 
 class GetOrderResponseErrorTldOutageDetails implements SdkJsonModel {
@@ -62,37 +82,46 @@ class GetOrderResponseErrorTldOutageDetails implements SdkJsonModel {
 
   const GetOrderResponseErrorTldOutageDetails({required this.tlds});
 
-  GetOrderResponseErrorTldOutageDetails Function({
-    List<GetOrderResponseErrorTldOutageDetailsTldsItem> tlds
-  }) get copyWith => _copyWith;
+  GetOrderResponseErrorTldOutageDetails Function(
+          {List<GetOrderResponseErrorTldOutageDetailsTldsItem> tlds})
+      get copyWith => _copyWith;
 
   GetOrderResponseErrorTldOutageDetails _copyWith(
-    {Object? tlds = sdkOmittedValue}
-  ) => GetOrderResponseErrorTldOutageDetails(
-    tlds: identical(tlds, sdkOmittedValue) ? this.tlds : tlds as List<GetOrderResponseErrorTldOutageDetailsTldsItem>,
-  );
+          {Object? tlds = sdkOmittedValue}) =>
+      GetOrderResponseErrorTldOutageDetails(
+        tlds: identical(tlds, sdkOmittedValue)
+            ? this.tlds
+            : tlds as List<GetOrderResponseErrorTldOutageDetailsTldsItem>,
+      );
 
-  factory GetOrderResponseErrorTldOutageDetails.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorTldOutageDetails(
-    tlds: sdkRequired<List<GetOrderResponseErrorTldOutageDetailsTldsItem>>(
-      (json['tlds'] as List?)?.map(
-        (e) => GetOrderResponseErrorTldOutageDetailsTldsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'tlds',
-    ),
-  ), json);
+  factory GetOrderResponseErrorTldOutageDetails.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorTldOutageDetails(
+            tlds: sdkRequired<
+                List<GetOrderResponseErrorTldOutageDetailsTldsItem>>(
+              (json['tlds'] as List?)
+                  ?.map((e) =>
+                      GetOrderResponseErrorTldOutageDetailsTldsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'tlds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'tlds': tlds.map((item) => item.toJson()).toList(),
-  };
+        'tlds': tlds.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetOrderResponseErrorTldOutage implements SdkJsonModel {
   final GetOrderResponseErrorTldOutageCode code;
   final GetOrderResponseErrorTldOutageDetails details;
 
-  const GetOrderResponseErrorTldOutage({required this.code, required this.details});
+  const GetOrderResponseErrorTldOutage(
+      {required this.code, required this.details});
 
   GetOrderResponseErrorTldOutage Function({
     GetOrderResponseErrorTldOutageCode code,
@@ -102,37 +131,49 @@ class GetOrderResponseErrorTldOutage implements SdkJsonModel {
   GetOrderResponseErrorTldOutage _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseErrorTldOutage(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetOrderResponseErrorTldOutageCode,
-    details: identical(details, sdkOmittedValue) ? this.details : details as GetOrderResponseErrorTldOutageDetails,
-  );
+  }) =>
+      GetOrderResponseErrorTldOutage(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetOrderResponseErrorTldOutageCode,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as GetOrderResponseErrorTldOutageDetails,
+      );
 
   factory GetOrderResponseErrorTldOutage.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorTldOutage(
-    code: sdkRequired<GetOrderResponseErrorTldOutageCode>(
-      json['code'] != null ? GetOrderResponseErrorTldOutageCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    details: sdkRequired<GetOrderResponseErrorTldOutageDetails>(
-      json['details'] != null
-        ? GetOrderResponseErrorTldOutageDetails.fromJson(json['details'] as Map<String, dynamic>)
-        : null,
-      'details',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetOrderResponseErrorTldOutage(
+            code: sdkRequired<GetOrderResponseErrorTldOutageCode>(
+              json['code'] != null
+                  ? GetOrderResponseErrorTldOutageCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            details: sdkRequired<GetOrderResponseErrorTldOutageDetails>(
+              json['details'] != null
+                  ? GetOrderResponseErrorTldOutageDetails.fromJson(
+                      json['details'] as Map<String, dynamic>)
+                  : null,
+              'details',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'details': details.toJson(),
-  };
+        'code': code.toJson(),
+        'details': details.toJson(),
+      };
 }
 
 class GetOrderResponseErrorPriceMismatchDetails implements SdkJsonModel {
   final double expectedPrice;
   final double? actualPrice;
 
-  const GetOrderResponseErrorPriceMismatchDetails({required this.expectedPrice, this.actualPrice});
+  const GetOrderResponseErrorPriceMismatchDetails(
+      {required this.expectedPrice, this.actualPrice});
 
   GetOrderResponseErrorPriceMismatchDetails Function({
     double expectedPrice,
@@ -142,29 +183,39 @@ class GetOrderResponseErrorPriceMismatchDetails implements SdkJsonModel {
   GetOrderResponseErrorPriceMismatchDetails _copyWith({
     Object? expectedPrice = sdkOmittedValue,
     Object? actualPrice = sdkOmittedValue,
-  }) => GetOrderResponseErrorPriceMismatchDetails(
-    expectedPrice: identical(expectedPrice, sdkOmittedValue) ? this.expectedPrice : expectedPrice as double,
-    actualPrice: identical(actualPrice, sdkOmittedValue) ? this.actualPrice : actualPrice as double?,
-  );
+  }) =>
+      GetOrderResponseErrorPriceMismatchDetails(
+        expectedPrice: identical(expectedPrice, sdkOmittedValue)
+            ? this.expectedPrice
+            : expectedPrice as double,
+        actualPrice: identical(actualPrice, sdkOmittedValue)
+            ? this.actualPrice
+            : actualPrice as double?,
+      );
 
-  factory GetOrderResponseErrorPriceMismatchDetails.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorPriceMismatchDetails(
-    expectedPrice: sdkRequired<double>((json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
-    actualPrice: (json['actualPrice'] as num?)?.toDouble(),
-  ), json);
+  factory GetOrderResponseErrorPriceMismatchDetails.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorPriceMismatchDetails(
+            expectedPrice: sdkRequired<double>(
+                (json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
+            actualPrice: (json['actualPrice'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expectedPrice': expectedPrice,
-    if (actualPrice case final value?) 'actualPrice': value,
-  };
+        'expectedPrice': expectedPrice,
+        if (actualPrice case final value?) 'actualPrice': value,
+      };
 }
 
 class GetOrderResponseErrorPriceMismatch implements SdkJsonModel {
   final GetOrderResponseErrorPriceMismatchCode code;
   final GetOrderResponseErrorPriceMismatchDetails details;
 
-  const GetOrderResponseErrorPriceMismatch({required this.code, required this.details});
+  const GetOrderResponseErrorPriceMismatch(
+      {required this.code, required this.details});
 
   GetOrderResponseErrorPriceMismatch Function({
     GetOrderResponseErrorPriceMismatchCode code,
@@ -174,30 +225,42 @@ class GetOrderResponseErrorPriceMismatch implements SdkJsonModel {
   GetOrderResponseErrorPriceMismatch _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseErrorPriceMismatch(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetOrderResponseErrorPriceMismatchCode,
-    details: identical(details, sdkOmittedValue) ? this.details : details as GetOrderResponseErrorPriceMismatchDetails,
-  );
+  }) =>
+      GetOrderResponseErrorPriceMismatch(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetOrderResponseErrorPriceMismatchCode,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as GetOrderResponseErrorPriceMismatchDetails,
+      );
 
-  factory GetOrderResponseErrorPriceMismatch.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorPriceMismatch(
-    code: sdkRequired<GetOrderResponseErrorPriceMismatchCode>(
-      json['code'] != null ? GetOrderResponseErrorPriceMismatchCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    details: sdkRequired<GetOrderResponseErrorPriceMismatchDetails>(
-      json['details'] != null
-        ? GetOrderResponseErrorPriceMismatchDetails.fromJson(json['details'] as Map<String, dynamic>)
-        : null,
-      'details',
-    ),
-  ), json);
+  factory GetOrderResponseErrorPriceMismatch.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorPriceMismatch(
+            code: sdkRequired<GetOrderResponseErrorPriceMismatchCode>(
+              json['code'] != null
+                  ? GetOrderResponseErrorPriceMismatchCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            details: sdkRequired<GetOrderResponseErrorPriceMismatchDetails>(
+              json['details'] != null
+                  ? GetOrderResponseErrorPriceMismatchDetails.fromJson(
+                      json['details'] as Map<String, dynamic>)
+                  : null,
+              'details',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'details': details.toJson(),
-  };
+        'code': code.toJson(),
+        'details': details.toJson(),
+      };
 }
 
 class GetOrderResponseErrorUnexpectedError implements SdkJsonModel {
@@ -205,35 +268,44 @@ class GetOrderResponseErrorUnexpectedError implements SdkJsonModel {
 
   const GetOrderResponseErrorUnexpectedError({required this.code});
 
-  GetOrderResponseErrorUnexpectedError Function({
-    GetOrderResponseErrorUnexpectedErrorCode code
-  }) get copyWith => _copyWith;
+  GetOrderResponseErrorUnexpectedError Function(
+          {GetOrderResponseErrorUnexpectedErrorCode code})
+      get copyWith => _copyWith;
 
   GetOrderResponseErrorUnexpectedError _copyWith(
-    {Object? code = sdkOmittedValue}
-  ) => GetOrderResponseErrorUnexpectedError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetOrderResponseErrorUnexpectedErrorCode,
-  );
+          {Object? code = sdkOmittedValue}) =>
+      GetOrderResponseErrorUnexpectedError(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetOrderResponseErrorUnexpectedErrorCode,
+      );
 
-  factory GetOrderResponseErrorUnexpectedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorUnexpectedError(
-    code: sdkRequired<GetOrderResponseErrorUnexpectedErrorCode>(
-      json['code'] != null ? GetOrderResponseErrorUnexpectedErrorCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-  ), json);
+  factory GetOrderResponseErrorUnexpectedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorUnexpectedError(
+            code: sdkRequired<GetOrderResponseErrorUnexpectedErrorCode>(
+              json['code'] != null
+                  ? GetOrderResponseErrorUnexpectedErrorCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-  };
+        'code': code.toJson(),
+      };
 }
 
 class GetOrderResponseErrorClaimsRequiredDetails implements SdkJsonModel {
   final String message;
   final List<String> domainNames;
 
-  const GetOrderResponseErrorClaimsRequiredDetails({required this.message, required this.domainNames});
+  const GetOrderResponseErrorClaimsRequiredDetails(
+      {required this.message, required this.domainNames});
 
   GetOrderResponseErrorClaimsRequiredDetails Function({
     String message,
@@ -243,32 +315,41 @@ class GetOrderResponseErrorClaimsRequiredDetails implements SdkJsonModel {
   GetOrderResponseErrorClaimsRequiredDetails _copyWith({
     Object? message = sdkOmittedValue,
     Object? domainNames = sdkOmittedValue,
-  }) => GetOrderResponseErrorClaimsRequiredDetails(
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    domainNames: identical(domainNames, sdkOmittedValue) ? this.domainNames : domainNames as List<String>,
-  );
+  }) =>
+      GetOrderResponseErrorClaimsRequiredDetails(
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        domainNames: identical(domainNames, sdkOmittedValue)
+            ? this.domainNames
+            : domainNames as List<String>,
+      );
 
-  factory GetOrderResponseErrorClaimsRequiredDetails.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorClaimsRequiredDetails(
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    domainNames: sdkRequired<List<String>>(
-      (json['domainNames'] as List?)?.map((e) => e as String).toList(),
-      'domainNames',
-    ),
-  ), json);
+  factory GetOrderResponseErrorClaimsRequiredDetails.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorClaimsRequiredDetails(
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            domainNames: sdkRequired<List<String>>(
+              (json['domainNames'] as List?)?.map((e) => e as String).toList(),
+              'domainNames',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'message': message,
-    'domainNames': domainNames,
-  };
+        'message': message,
+        'domainNames': domainNames,
+      };
 }
 
 class GetOrderResponseErrorClaimsRequired implements SdkJsonModel {
   final GetOrderResponseErrorClaimsRequiredCode code;
   final GetOrderResponseErrorClaimsRequiredDetails details;
 
-  const GetOrderResponseErrorClaimsRequired({required this.code, required this.details});
+  const GetOrderResponseErrorClaimsRequired(
+      {required this.code, required this.details});
 
   GetOrderResponseErrorClaimsRequired Function({
     GetOrderResponseErrorClaimsRequiredCode code,
@@ -278,30 +359,42 @@ class GetOrderResponseErrorClaimsRequired implements SdkJsonModel {
   GetOrderResponseErrorClaimsRequired _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseErrorClaimsRequired(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetOrderResponseErrorClaimsRequiredCode,
-    details: identical(details, sdkOmittedValue) ? this.details : details as GetOrderResponseErrorClaimsRequiredDetails,
-  );
+  }) =>
+      GetOrderResponseErrorClaimsRequired(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetOrderResponseErrorClaimsRequiredCode,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as GetOrderResponseErrorClaimsRequiredDetails,
+      );
 
-  factory GetOrderResponseErrorClaimsRequired.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorClaimsRequired(
-    code: sdkRequired<GetOrderResponseErrorClaimsRequiredCode>(
-      json['code'] != null ? GetOrderResponseErrorClaimsRequiredCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    details: sdkRequired<GetOrderResponseErrorClaimsRequiredDetails>(
-      json['details'] != null
-        ? GetOrderResponseErrorClaimsRequiredDetails.fromJson(json['details'] as Map<String, dynamic>)
-        : null,
-      'details',
-    ),
-  ), json);
+  factory GetOrderResponseErrorClaimsRequired.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorClaimsRequired(
+            code: sdkRequired<GetOrderResponseErrorClaimsRequiredCode>(
+              json['code'] != null
+                  ? GetOrderResponseErrorClaimsRequiredCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            details: sdkRequired<GetOrderResponseErrorClaimsRequiredDetails>(
+              json['details'] != null
+                  ? GetOrderResponseErrorClaimsRequiredDetails.fromJson(
+                      json['details'] as Map<String, dynamic>)
+                  : null,
+              'details',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'details': details.toJson(),
-  };
+        'code': code.toJson(),
+        'details': details.toJson(),
+      };
 }
 
 class GetOrderResponseErrorDomainMismatch implements SdkJsonModel {
@@ -309,28 +402,35 @@ class GetOrderResponseErrorDomainMismatch implements SdkJsonModel {
 
   const GetOrderResponseErrorDomainMismatch({required this.code});
 
-  GetOrderResponseErrorDomainMismatch Function({
-    GetOrderResponseErrorDomainMismatchCode code
-  }) get copyWith => _copyWith;
+  GetOrderResponseErrorDomainMismatch Function(
+      {GetOrderResponseErrorDomainMismatchCode code}) get copyWith => _copyWith;
 
   GetOrderResponseErrorDomainMismatch _copyWith(
-    {Object? code = sdkOmittedValue}
-  ) => GetOrderResponseErrorDomainMismatch(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetOrderResponseErrorDomainMismatchCode,
-  );
+          {Object? code = sdkOmittedValue}) =>
+      GetOrderResponseErrorDomainMismatch(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetOrderResponseErrorDomainMismatchCode,
+      );
 
-  factory GetOrderResponseErrorDomainMismatch.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorDomainMismatch(
-    code: sdkRequired<GetOrderResponseErrorDomainMismatchCode>(
-      json['code'] != null ? GetOrderResponseErrorDomainMismatchCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-  ), json);
+  factory GetOrderResponseErrorDomainMismatch.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorDomainMismatch(
+            code: sdkRequired<GetOrderResponseErrorDomainMismatchCode>(
+              json['code'] != null
+                  ? GetOrderResponseErrorDomainMismatchCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-  };
+        'code': code.toJson(),
+      };
 }
 
 class GetOrderResponseErrorWithStringCode implements SdkJsonModel {
@@ -339,27 +439,34 @@ class GetOrderResponseErrorWithStringCode implements SdkJsonModel {
 
   const GetOrderResponseErrorWithStringCode({required this.code, this.details});
 
-  GetOrderResponseErrorWithStringCode Function({String code, dynamic details}) get copyWith => _copyWith;
+  GetOrderResponseErrorWithStringCode Function({String code, dynamic details})
+      get copyWith => _copyWith;
 
   GetOrderResponseErrorWithStringCode _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseErrorWithStringCode(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as dynamic,
-  );
+  }) =>
+      GetOrderResponseErrorWithStringCode(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as dynamic,
+      );
 
-  factory GetOrderResponseErrorWithStringCode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseErrorWithStringCode(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    details: json['details'],
-  ), json);
+  factory GetOrderResponseErrorWithStringCode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseErrorWithStringCode(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            details: json['details'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    if (details case final value?) 'details': value,
-  };
+        'code': code,
+        if (details case final value?) 'details': value,
+      };
 }
 
 sealed class GetOrderResponseError extends SdkUnion {
@@ -367,22 +474,33 @@ sealed class GetOrderResponseError extends SdkUnion {
   factory GetOrderResponseError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetOrderResponseError>(json, [
-        () => GetOrderResponseErrorPaymentFailedModel(GetOrderResponseErrorPaymentFailed.fromJson(json)),
-        () => GetOrderResponseErrorTldOutageModel(GetOrderResponseErrorTldOutage.fromJson(json)),
-        () => GetOrderResponseErrorPriceMismatchModel(GetOrderResponseErrorPriceMismatch.fromJson(json)),
-        () => GetOrderResponseErrorUnexpected(GetOrderResponseErrorUnexpectedError.fromJson(json)),
-        () => GetOrderResponseErrorClaimsRequiredModel(GetOrderResponseErrorClaimsRequired.fromJson(json)),
-        () => GetOrderResponseErrorDomainMismatchModel(GetOrderResponseErrorDomainMismatch.fromJson(json)),
-        () => GetOrderResponseErrorWithStringCodeModel(GetOrderResponseErrorWithStringCode.fromJson(json)),
+        () => GetOrderResponseErrorPaymentFailedModel(
+            GetOrderResponseErrorPaymentFailed.fromJson(json)),
+        () => GetOrderResponseErrorTldOutageModel(
+            GetOrderResponseErrorTldOutage.fromJson(json)),
+        () => GetOrderResponseErrorPriceMismatchModel(
+            GetOrderResponseErrorPriceMismatch.fromJson(json)),
+        () => GetOrderResponseErrorUnexpected(
+            GetOrderResponseErrorUnexpectedError.fromJson(json)),
+        () => GetOrderResponseErrorClaimsRequiredModel(
+            GetOrderResponseErrorClaimsRequired.fromJson(json)),
+        () => GetOrderResponseErrorDomainMismatchModel(
+            GetOrderResponseErrorDomainMismatch.fromJson(json)),
+        () => GetOrderResponseErrorWithStringCodeModel(
+            GetOrderResponseErrorWithStringCode.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for GetOrderResponseError");
   }
 }
 
-final class GetOrderResponseErrorPaymentFailedModel extends GetOrderResponseError {
+final class GetOrderResponseErrorPaymentFailedModel
+    extends GetOrderResponseError {
   final GetOrderResponseErrorPaymentFailed value;
   const GetOrderResponseErrorPaymentFailedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

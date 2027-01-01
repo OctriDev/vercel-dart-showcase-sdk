@@ -8,65 +8,87 @@ sealed class GetDomainAuthCodeBadRequestError extends SdkUnion {
   factory GetDomainAuthCodeBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetDomainAuthCodeBadRequestError>(json, [
-        () => GetDomainAuthCodeBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json)),
-        () => GetDomainAuthCodeBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+        () => GetDomainAuthCodeBadRequestErrorNotRegistered(
+            DomainNotRegistered.fromJson(json)),
+        () => GetDomainAuthCodeBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetDomainAuthCodeBadRequestError");
+    throw FormatException(
+        "No variant matched for GetDomainAuthCodeBadRequestError");
   }
 }
 
-final class GetDomainAuthCodeBadRequestErrorNotRegistered extends GetDomainAuthCodeBadRequestError {
+final class GetDomainAuthCodeBadRequestErrorNotRegistered
+    extends GetDomainAuthCodeBadRequestError {
   final DomainNotRegistered value;
   const GetDomainAuthCodeBadRequestErrorNotRegistered(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDomainAuthCodeBadRequestErrorHttpApiDecode extends GetDomainAuthCodeBadRequestError {
+final class GetDomainAuthCodeBadRequestErrorHttpApiDecode
+    extends GetDomainAuthCodeBadRequestError {
   final HttpApiDecodeError value;
   const GetDomainAuthCodeBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class GetDomainAuthCodePermissionDeniedError extends SdkUnion {
   const GetDomainAuthCodePermissionDeniedError();
   factory GetDomainAuthCodePermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDomainAuthCodePermissionDeniedError>(json, [
-        () => GetDomainAuthCodePermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
-        () => GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      final closest =
+          sdkClosestMember<GetDomainAuthCodePermissionDeniedError>(json, [
+        () => GetDomainAuthCodePermissionDeniedErrorForbidden(
+            Forbidden.fromJson(json)),
+        () => GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope(
+            NotAuthorizedForScope.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownGetDomainAuthCodePermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for GetDomainAuthCodePermissionDeniedError");
+    throw FormatException(
+        "No variant matched for GetDomainAuthCodePermissionDeniedError");
   }
 }
 
-final class GetDomainAuthCodePermissionDeniedErrorForbidden extends GetDomainAuthCodePermissionDeniedError {
+final class GetDomainAuthCodePermissionDeniedErrorForbidden
+    extends GetDomainAuthCodePermissionDeniedError {
   final Forbidden value;
   const GetDomainAuthCodePermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope extends GetDomainAuthCodePermissionDeniedError {
+final class GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope
+    extends GetDomainAuthCodePermissionDeniedError {
   final NotAuthorizedForScope value;
   const GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [GetDomainAuthCodePermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownGetDomainAuthCodePermissionDeniedError extends GetDomainAuthCodePermissionDeniedError {
+final class UnknownGetDomainAuthCodePermissionDeniedError
+    extends GetDomainAuthCodePermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownGetDomainAuthCodePermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

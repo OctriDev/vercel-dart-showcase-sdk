@@ -3,12 +3,14 @@
 
 part of 'projects_delete.dart';
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithStatus implements SdkJsonModel {
+class DeleteProjectAvatarResponseInternalRoutesItemWithStatus
+    implements SdkJsonModel {
   final double? expiry;
   final String src;
   final double status;
 
-  const DeleteProjectAvatarResponseInternalRoutesItemWithStatus({this.expiry, required this.src, required this.status});
+  const DeleteProjectAvatarResponseInternalRoutesItemWithStatus(
+      {this.expiry, required this.src, required this.status});
 
   DeleteProjectAvatarResponseInternalRoutesItemWithStatus Function({
     double? expiry,
@@ -20,67 +22,88 @@ class DeleteProjectAvatarResponseInternalRoutesItemWithStatus implements SdkJson
     Object? expiry = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseInternalRoutesItemWithStatus(
-    expiry: identical(expiry, sdkOmittedValue) ? this.expiry : expiry as double?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double,
-  );
+  }) =>
+      DeleteProjectAvatarResponseInternalRoutesItemWithStatus(
+        expiry: identical(expiry, sdkOmittedValue)
+            ? this.expiry
+            : expiry as double?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as double,
+      );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithStatus(
-    expiry: (json['expiry'] as num?)?.toDouble(),
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: sdkRequired<double>((json['status'] as num?)?.toDouble(), 'status'),
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithStatus(
+            expiry: (json['expiry'] as num?)?.toDouble(),
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: sdkRequired<double>(
+                (json['status'] as num?)?.toDouble(), 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (expiry case final value?) 'expiry': value,
-    'src': src,
-    'status': status,
-  };
+        if (expiry case final value?) 'expiry': value,
+        'src': src,
+        'status': status,
+      };
 }
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate implements SdkJsonModel {
-  final DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction action;
+class DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction
+      action;
 
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate({required this.action});
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate(
+      {required this.action});
 
-  DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate Function({
-    DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction action
-  }) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate Function(
+      {DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction
+          action}) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction,
+      );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate(
-    action: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction>(
-      json['action'] != null
-        ? DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate(
+            action: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction>(
+              json['action'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithHas implements SdkJsonModel {
+class DeleteProjectAvatarResponseInternalRoutesItemWithHas
+    implements SdkJsonModel {
   final List<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem> has;
   final DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate mitigate;
   final String? src;
 
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHas({required this.has, required this.mitigate, this.src});
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHas(
+      {required this.has, required this.mitigate, this.src});
 
   DeleteProjectAvatarResponseInternalRoutesItemWithHas Function({
     List<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem> has,
@@ -92,71 +115,95 @@ class DeleteProjectAvatarResponseInternalRoutesItemWithHas implements SdkJsonMod
     Object? has = sdkOmittedValue,
     Object? mitigate = sdkOmittedValue,
     Object? src = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseInternalRoutesItemWithHas(
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseInternalRoutesItemWithHas(
+        has: identical(
+          has,
+          sdkOmittedValue,
+        )
+            ? this.has
+            : has as List<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>,
+        mitigate: identical(
+          mitigate,
+          sdkOmittedValue,
+        )
+            ? this.mitigate
+            : mitigate
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+      );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithHas(
-    has: sdkRequired<List<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>>(
-      (json['has'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem.fromJson(e)
-      ).toList(),
-      'has',
-    ),
-    mitigate: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate>(
-      json['mitigate'] != null ? DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate.fromJson(
-        json['mitigate'] as Map<String, dynamic>
-      ) : null,
-      'mitigate',
-    ),
-    src: json['src'] as String?,
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHas(
+            has: sdkRequired<
+                List<
+                    DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>>(
+              (json['has'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem
+                          .fromJson(e))
+                  .toList(),
+              'has',
+            ),
+            mitigate: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate>(
+              json['mitigate'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigate
+                      .fromJson(json['mitigate'] as Map<String, dynamic>)
+                  : null,
+              'mitigate',
+            ),
+            src: json['src'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'has': has.map((item) => item.toJson()).toList(),
-    'mitigate': mitigate.toJson(),
-    if (src case final value?) 'src': value,
-  };
+        'has': has.map((item) => item.toJson()).toList(),
+        'mitigate': mitigate.toJson(),
+        if (src case final value?) 'src': value,
+      };
 }
 
 sealed class DeleteProjectAvatarResponseInternalRoutesItem extends SdkUnion {
   const DeleteProjectAvatarResponseInternalRoutesItem();
   factory DeleteProjectAvatarResponseInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<DeleteProjectAvatarResponseInternalRoutesItem>(json, [
+      final closest =
+          sdkClosestMember<DeleteProjectAvatarResponseInternalRoutesItem>(
+              json, [
         () => DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel(
-          DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(
+                json)),
         () => DeleteProjectAvatarResponseInternalRoutesItemWithHasModel(
-          DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseInternalRoutesItem");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseInternalRoutesItem");
   }
 }
 
 final class DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel
-  extends DeleteProjectAvatarResponseInternalRoutesItem {
+    extends DeleteProjectAvatarResponseInternalRoutesItem {
   final DeleteProjectAvatarResponseInternalRoutesItemWithStatus value;
-  const DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseInternalRoutesItemWithHasModel
-  extends DeleteProjectAvatarResponseInternalRoutesItem {
+    extends DeleteProjectAvatarResponseInternalRoutesItem {
   final DeleteProjectAvatarResponseInternalRoutesItemWithHas value;
   const DeleteProjectAvatarResponseInternalRoutesItemWithHasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

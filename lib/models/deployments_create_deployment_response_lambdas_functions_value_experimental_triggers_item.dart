@@ -4,26 +4,34 @@
 part of 'deployments_create_deployment_response.dart';
 
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
-class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta implements SdkJsonModel {
+class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta
+    implements SdkJsonModel {
   /// Name of the consumer group for this trigger (REQUIRED)
   final String consumer;
+
   /// Initial delay in seconds before first execution attempt (OPTIONAL) Must be 0 or greater. Use 0 for no initial
   /// delay. Behavior when not specified depends on the server's default configuration.
   final double? initialDelaySeconds;
+
   /// Maximum number of concurrent executions for this consumer (OPTIONAL) Must be at least 1 if specified. Behavior
   /// when not specified depends on the server's default configuration.
   final double? maxConcurrency;
+
   /// Maximum number of delivery attempts for message processing (OPTIONAL) This represents the total number of times a
   /// message can be delivered, not the number of retries. Must be at least 1 if specified. Behavior when not specified
   /// depends on the server's default configuration.
   final double? maxDeliveries;
+
   /// Delay in seconds before retrying failed executions (OPTIONAL) Behavior when not specified depends on the server's
   /// default configuration.
   final double? retryAfterSeconds;
+
   /// Name of the queue topic to consume from (REQUIRED)
   final String topic;
+
   /// Event type - must be "queue/v1beta" (REQUIRED)
-  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType type;
+  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType
+      type;
 
   const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta({
     required this.consumer,
@@ -35,17 +43,20 @@ class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueue
     required this.type,
   });
 
-  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta Function({
+  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta
+      Function({
     String consumer,
     double? initialDelaySeconds,
     double? maxConcurrency,
     double? maxDeliveries,
     double? retryAfterSeconds,
     String topic,
-    CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType type,
+    CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType
+        type,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta _copyWith({
+  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta
+      _copyWith({
     Object? consumer = sdkOmittedValue,
     Object? initialDelaySeconds = sdkOmittedValue,
     Object? maxConcurrency = sdkOmittedValue,
@@ -53,73 +64,103 @@ class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueue
     Object? retryAfterSeconds = sdkOmittedValue,
     Object? topic = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta(
-    consumer: identical(consumer, sdkOmittedValue) ? this.consumer : consumer as String,
-    initialDelaySeconds: identical(
-      initialDelaySeconds,
-      sdkOmittedValue,
-    ) ? this.initialDelaySeconds : initialDelaySeconds as double?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDeliveries: identical(maxDeliveries, sdkOmittedValue) ? this.maxDeliveries : maxDeliveries as double?,
-    retryAfterSeconds: identical(
-      retryAfterSeconds,
-      sdkOmittedValue,
-    ) ? this.retryAfterSeconds : retryAfterSeconds as double?,
-    topic: identical(topic, sdkOmittedValue) ? this.topic : topic as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta(
+            consumer: identical(consumer, sdkOmittedValue)
+                ? this.consumer
+                : consumer as String,
+            initialDelaySeconds: identical(
+              initialDelaySeconds,
+              sdkOmittedValue,
+            )
+                ? this.initialDelaySeconds
+                : initialDelaySeconds as double?,
+            maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+                ? this.maxConcurrency
+                : maxConcurrency as double?,
+            maxDeliveries: identical(maxDeliveries, sdkOmittedValue)
+                ? this.maxDeliveries
+                : maxDeliveries as double?,
+            retryAfterSeconds: identical(
+              retryAfterSeconds,
+              sdkOmittedValue,
+            )
+                ? this.retryAfterSeconds
+                : retryAfterSeconds as double?,
+            topic: identical(topic, sdkOmittedValue)
+                ? this.topic
+                : topic as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType,
+          );
 
-  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta(
-    consumer: sdkRequired<String>(json['consumer'] as String?, 'consumer'),
-    initialDelaySeconds: (json['initialDelaySeconds'] as num?)?.toDouble(),
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
-    retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
-    topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
-    type: sdkRequired<CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType>(
-      json['type'] != null
-        ? CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta(
+            consumer:
+                sdkRequired<String>(json['consumer'] as String?, 'consumer'),
+            initialDelaySeconds:
+                (json['initialDelaySeconds'] as num?)?.toDouble(),
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
+            retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
+            topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
+            type: sdkRequired<
+                CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType>(
+              json['type'] != null
+                  ? CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'consumer': consumer,
-    if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDeliveries case final value?) 'maxDeliveries': value,
-    if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
-    'topic': topic,
-    'type': type.toJson(),
-  };
+        'consumer': consumer,
+        if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDeliveries case final value?) 'maxDeliveries': value,
+        if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
+        'topic': topic,
+        'type': type.toJson(),
+      };
 }
 
 /// Queue trigger input event for v2beta (from vercel.json config). Consumer name is implicitly derived from the
 /// function path. Only one trigger per function is allowed.
-class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta implements SdkJsonModel {
+class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta
+    implements SdkJsonModel {
   /// Initial delay in seconds before first execution attempt (OPTIONAL) Must be 0 or greater. Use 0 for no initial
   /// delay. Behavior when not specified depends on the server's default configuration.
   final double? initialDelaySeconds;
+
   /// Maximum number of concurrent executions for this consumer (OPTIONAL) Must be at least 1 if specified. Behavior
   /// when not specified depends on the server's default configuration.
   final double? maxConcurrency;
+
   /// Maximum number of delivery attempts for message processing (OPTIONAL) This represents the total number of times a
   /// message can be delivered, not the number of retries. Must be at least 1 if specified. Behavior when not specified
   /// depends on the server's default configuration.
   final double? maxDeliveries;
+
   /// Delay in seconds before retrying failed executions (OPTIONAL) Behavior when not specified depends on the server's
   /// default configuration.
   final double? retryAfterSeconds;
+
   /// Name of the queue topic to consume from (REQUIRED)
   final String topic;
+
   /// Event type - must be "queue/v2beta" (REQUIRED)
-  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType type;
+  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType
+      type;
 
   const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta({
     this.initialDelaySeconds,
@@ -130,141 +171,189 @@ class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueue
     required this.type,
   });
 
-  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta Function({
+  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta
+      Function({
     double? initialDelaySeconds,
     double? maxConcurrency,
     double? maxDeliveries,
     double? retryAfterSeconds,
     String topic,
-    CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType type,
+    CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType
+        type,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta _copyWith({
+  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta
+      _copyWith({
     Object? initialDelaySeconds = sdkOmittedValue,
     Object? maxConcurrency = sdkOmittedValue,
     Object? maxDeliveries = sdkOmittedValue,
     Object? retryAfterSeconds = sdkOmittedValue,
     Object? topic = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta(
-    initialDelaySeconds: identical(
-      initialDelaySeconds,
-      sdkOmittedValue,
-    ) ? this.initialDelaySeconds : initialDelaySeconds as double?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDeliveries: identical(maxDeliveries, sdkOmittedValue) ? this.maxDeliveries : maxDeliveries as double?,
-    retryAfterSeconds: identical(
-      retryAfterSeconds,
-      sdkOmittedValue,
-    ) ? this.retryAfterSeconds : retryAfterSeconds as double?,
-    topic: identical(topic, sdkOmittedValue) ? this.topic : topic as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta(
+            initialDelaySeconds: identical(
+              initialDelaySeconds,
+              sdkOmittedValue,
+            )
+                ? this.initialDelaySeconds
+                : initialDelaySeconds as double?,
+            maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+                ? this.maxConcurrency
+                : maxConcurrency as double?,
+            maxDeliveries: identical(maxDeliveries, sdkOmittedValue)
+                ? this.maxDeliveries
+                : maxDeliveries as double?,
+            retryAfterSeconds: identical(
+              retryAfterSeconds,
+              sdkOmittedValue,
+            )
+                ? this.retryAfterSeconds
+                : retryAfterSeconds as double?,
+            topic: identical(topic, sdkOmittedValue)
+                ? this.topic
+                : topic as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType,
+          );
 
-  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta(
-    initialDelaySeconds: (json['initialDelaySeconds'] as num?)?.toDouble(),
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
-    retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
-    topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
-    type: sdkRequired<CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType>(
-      json['type'] != null
-        ? CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta(
+            initialDelaySeconds:
+                (json['initialDelaySeconds'] as num?)?.toDouble(),
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDeliveries: (json['maxDeliveries'] as num?)?.toDouble(),
+            retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
+            topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
+            type: sdkRequired<
+                CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType>(
+              json['type'] != null
+                  ? CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDeliveries case final value?) 'maxDeliveries': value,
-    if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
-    'topic': topic,
-    'type': type.toJson(),
-  };
+        if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDeliveries case final value?) 'maxDeliveries': value,
+        if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
+        'topic': topic,
+        'type': type.toJson(),
+      };
 }
 
-class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta implements SdkJsonModel {
+class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta
+    implements SdkJsonModel {
   /// Event type - must be "schedule/v1beta" (REQUIRED)
-  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType type;
+  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType
+      type;
 
-  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta({required this.type});
+  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta(
+      {required this.type});
 
-  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta Function({
-    CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType type
-  }) get copyWith => _copyWith;
+  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta Function(
+      {CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType
+          type}) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType,
-  );
+  CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta
+      _copyWith({Object? type = sdkOmittedValue}) =>
+          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType,
+          );
 
-  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta(
-    type: sdkRequired<CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType>(
-      json['type'] != null
-        ? CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta(
+            type: sdkRequired<
+                CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType>(
+              json['type'] != null
+                  ? CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
-sealed class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem();
-  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>(json, [
+      final closest = sdkClosestMember<
+              CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>(
+          json, [
         () => CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel(
-          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta
+                .fromJson(json)),
         () => CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel(
-          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta
+                .fromJson(json)),
         () => CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-          CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem");
   }
 }
 
 final class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel
-  extends CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem {
-  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta value;
-  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem {
+  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta
+      value;
+  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel
-  extends CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem {
-  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta value;
-  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem {
+  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta
+      value;
+  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel
-  extends CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem {
-  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta value;
-  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem {
+  final CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta
+      value;
+  const CreateDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

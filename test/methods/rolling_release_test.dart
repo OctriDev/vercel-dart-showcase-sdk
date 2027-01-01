@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/rolling_release.dart' as rolling_release_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/rolling_release.dart'
+    as rolling_release_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -59,7 +61,8 @@ void main() {
 
     test('getRollingReleaseBillingStatus', () async {
       final example = MethodExample('getRollingReleaseBillingStatus');
-      final actual = await rolling_release_methods.getRollingReleaseBillingStatus(
+      final actual =
+          await rolling_release_methods.getRollingReleaseBillingStatus(
         config,
         idOrName: 'Example Name',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',

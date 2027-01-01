@@ -8,21 +8,27 @@ class UserEventPayloadWithElevatedScopeCount implements SdkJsonModel {
   final String eventId;
   final double occurredAt;
   final String sessionId;
+
   /// Currently emitted session kinds: chat, investigation.
   final String sessionKind;
+
   /// Currently emitted surfaces: dashboard, internal, slack, automation, github.
   final String surface;
   final double elevatedScopeCount;
+
   /// Requested Vercel scopes that are not included in the baseline token.
   final List<String> elevatedScopes;
   final double githubScopeCount;
+
   /// External GitHub scopes requested by the plan; these are not Vercel token scopes.
   final List<String> githubScopes;
   final double mergedScopeCount;
+
   /// Baseline plus elevated Vercel scopes used when minting scoped tokens.
   final List<String> mergedScopes;
   final String planId;
   final double requestedScopeCount;
+
   /// Scopes requested by the model-authored plan.
   final List<String> requestedScopes;
 
@@ -75,79 +81,125 @@ class UserEventPayloadWithElevatedScopeCount implements SdkJsonModel {
     Object? planId = sdkOmittedValue,
     Object? requestedScopeCount = sdkOmittedValue,
     Object? requestedScopes = sdkOmittedValue,
-  }) => UserEventPayloadWithElevatedScopeCount(
-    eventId: identical(eventId, sdkOmittedValue) ? this.eventId : eventId as String,
-    occurredAt: identical(occurredAt, sdkOmittedValue) ? this.occurredAt : occurredAt as double,
-    sessionId: identical(sessionId, sdkOmittedValue) ? this.sessionId : sessionId as String,
-    sessionKind: identical(sessionKind, sdkOmittedValue) ? this.sessionKind : sessionKind as String,
-    surface: identical(surface, sdkOmittedValue) ? this.surface : surface as String,
-    elevatedScopeCount: identical(
-      elevatedScopeCount,
-      sdkOmittedValue,
-    ) ? this.elevatedScopeCount : elevatedScopeCount as double,
-    elevatedScopes: identical(elevatedScopes, sdkOmittedValue) ? this.elevatedScopes : elevatedScopes as List<String>,
-    githubScopeCount: identical(githubScopeCount, sdkOmittedValue) ? this.githubScopeCount : githubScopeCount as double,
-    githubScopes: identical(githubScopes, sdkOmittedValue) ? this.githubScopes : githubScopes as List<String>,
-    mergedScopeCount: identical(mergedScopeCount, sdkOmittedValue) ? this.mergedScopeCount : mergedScopeCount as double,
-    mergedScopes: identical(mergedScopes, sdkOmittedValue) ? this.mergedScopes : mergedScopes as List<String>,
-    planId: identical(planId, sdkOmittedValue) ? this.planId : planId as String,
-    requestedScopeCount: identical(
-      requestedScopeCount,
-      sdkOmittedValue,
-    ) ? this.requestedScopeCount : requestedScopeCount as double,
-    requestedScopes: identical(
-      requestedScopes,
-      sdkOmittedValue,
-    ) ? this.requestedScopes : requestedScopes as List<String>,
-  );
+  }) =>
+      UserEventPayloadWithElevatedScopeCount(
+        eventId: identical(eventId, sdkOmittedValue)
+            ? this.eventId
+            : eventId as String,
+        occurredAt: identical(occurredAt, sdkOmittedValue)
+            ? this.occurredAt
+            : occurredAt as double,
+        sessionId: identical(sessionId, sdkOmittedValue)
+            ? this.sessionId
+            : sessionId as String,
+        sessionKind: identical(sessionKind, sdkOmittedValue)
+            ? this.sessionKind
+            : sessionKind as String,
+        surface: identical(surface, sdkOmittedValue)
+            ? this.surface
+            : surface as String,
+        elevatedScopeCount: identical(
+          elevatedScopeCount,
+          sdkOmittedValue,
+        )
+            ? this.elevatedScopeCount
+            : elevatedScopeCount as double,
+        elevatedScopes: identical(elevatedScopes, sdkOmittedValue)
+            ? this.elevatedScopes
+            : elevatedScopes as List<String>,
+        githubScopeCount: identical(githubScopeCount, sdkOmittedValue)
+            ? this.githubScopeCount
+            : githubScopeCount as double,
+        githubScopes: identical(githubScopes, sdkOmittedValue)
+            ? this.githubScopes
+            : githubScopes as List<String>,
+        mergedScopeCount: identical(mergedScopeCount, sdkOmittedValue)
+            ? this.mergedScopeCount
+            : mergedScopeCount as double,
+        mergedScopes: identical(mergedScopes, sdkOmittedValue)
+            ? this.mergedScopes
+            : mergedScopes as List<String>,
+        planId:
+            identical(planId, sdkOmittedValue) ? this.planId : planId as String,
+        requestedScopeCount: identical(
+          requestedScopeCount,
+          sdkOmittedValue,
+        )
+            ? this.requestedScopeCount
+            : requestedScopeCount as double,
+        requestedScopes: identical(
+          requestedScopes,
+          sdkOmittedValue,
+        )
+            ? this.requestedScopes
+            : requestedScopes as List<String>,
+      );
 
-  factory UserEventPayloadWithElevatedScopeCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithElevatedScopeCount(
-    eventId: sdkRequired<String>(json['eventId'] as String?, 'eventId'),
-    occurredAt: sdkRequired<double>((json['occurredAt'] as num?)?.toDouble(), 'occurredAt'),
-    sessionId: sdkRequired<String>(json['sessionId'] as String?, 'sessionId'),
-    sessionKind: sdkRequired<String>(json['sessionKind'] as String?, 'sessionKind'),
-    surface: sdkRequired<String>(json['surface'] as String?, 'surface'),
-    elevatedScopeCount: sdkRequired<double>((json['elevatedScopeCount'] as num?)?.toDouble(), 'elevatedScopeCount'),
-    elevatedScopes: sdkRequired<List<String>>(
-      (json['elevatedScopes'] as List?)?.map((e) => e as String).toList(),
-      'elevatedScopes',
-    ),
-    githubScopeCount: sdkRequired<double>((json['githubScopeCount'] as num?)?.toDouble(), 'githubScopeCount'),
-    githubScopes: sdkRequired<List<String>>(
-      (json['githubScopes'] as List?)?.map((e) => e as String).toList(),
-      'githubScopes',
-    ),
-    mergedScopeCount: sdkRequired<double>((json['mergedScopeCount'] as num?)?.toDouble(), 'mergedScopeCount'),
-    mergedScopes: sdkRequired<List<String>>(
-      (json['mergedScopes'] as List?)?.map((e) => e as String).toList(),
-      'mergedScopes',
-    ),
-    planId: sdkRequired<String>(json['planId'] as String?, 'planId'),
-    requestedScopeCount: sdkRequired<double>((json['requestedScopeCount'] as num?)?.toDouble(), 'requestedScopeCount'),
-    requestedScopes: sdkRequired<List<String>>(
-      (json['requestedScopes'] as List?)?.map((e) => e as String).toList(),
-      'requestedScopes',
-    ),
-  ), json);
+  factory UserEventPayloadWithElevatedScopeCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithElevatedScopeCount(
+            eventId: sdkRequired<String>(json['eventId'] as String?, 'eventId'),
+            occurredAt: sdkRequired<double>(
+                (json['occurredAt'] as num?)?.toDouble(), 'occurredAt'),
+            sessionId:
+                sdkRequired<String>(json['sessionId'] as String?, 'sessionId'),
+            sessionKind: sdkRequired<String>(
+                json['sessionKind'] as String?, 'sessionKind'),
+            surface: sdkRequired<String>(json['surface'] as String?, 'surface'),
+            elevatedScopeCount: sdkRequired<double>(
+                (json['elevatedScopeCount'] as num?)?.toDouble(),
+                'elevatedScopeCount'),
+            elevatedScopes: sdkRequired<List<String>>(
+              (json['elevatedScopes'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'elevatedScopes',
+            ),
+            githubScopeCount: sdkRequired<double>(
+                (json['githubScopeCount'] as num?)?.toDouble(),
+                'githubScopeCount'),
+            githubScopes: sdkRequired<List<String>>(
+              (json['githubScopes'] as List?)?.map((e) => e as String).toList(),
+              'githubScopes',
+            ),
+            mergedScopeCount: sdkRequired<double>(
+                (json['mergedScopeCount'] as num?)?.toDouble(),
+                'mergedScopeCount'),
+            mergedScopes: sdkRequired<List<String>>(
+              (json['mergedScopes'] as List?)?.map((e) => e as String).toList(),
+              'mergedScopes',
+            ),
+            planId: sdkRequired<String>(json['planId'] as String?, 'planId'),
+            requestedScopeCount: sdkRequired<double>(
+                (json['requestedScopeCount'] as num?)?.toDouble(),
+                'requestedScopeCount'),
+            requestedScopes: sdkRequired<List<String>>(
+              (json['requestedScopes'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'requestedScopes',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eventId': eventId,
-    'occurredAt': occurredAt,
-    'sessionId': sessionId,
-    'sessionKind': sessionKind,
-    'surface': surface,
-    'elevatedScopeCount': elevatedScopeCount,
-    'elevatedScopes': elevatedScopes,
-    'githubScopeCount': githubScopeCount,
-    'githubScopes': githubScopes,
-    'mergedScopeCount': mergedScopeCount,
-    'mergedScopes': mergedScopes,
-    'planId': planId,
-    'requestedScopeCount': requestedScopeCount,
-    'requestedScopes': requestedScopes,
-  };
+        'eventId': eventId,
+        'occurredAt': occurredAt,
+        'sessionId': sessionId,
+        'sessionKind': sessionKind,
+        'surface': surface,
+        'elevatedScopeCount': elevatedScopeCount,
+        'elevatedScopes': elevatedScopes,
+        'githubScopeCount': githubScopeCount,
+        'githubScopes': githubScopes,
+        'mergedScopeCount': mergedScopeCount,
+        'mergedScopes': mergedScopes,
+        'planId': planId,
+        'requestedScopeCount': requestedScopeCount,
+        'requestedScopes': requestedScopes,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -156,7 +208,8 @@ class UserEventPayloadWithNextAutoApproval implements SdkJsonModel {
   final UserEventPayloadWithNextAutoApprovalPrevious? previous;
   final String? teamSlug;
 
-  const UserEventPayloadWithNextAutoApproval({required this.next, required this.previous, this.teamSlug});
+  const UserEventPayloadWithNextAutoApproval(
+      {required this.next, required this.previous, this.teamSlug});
 
   UserEventPayloadWithNextAutoApproval Function({
     UserEventPayloadWithNextAutoApprovalNext? next,
@@ -168,30 +221,44 @@ class UserEventPayloadWithNextAutoApproval implements SdkJsonModel {
     Object? next = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithNextAutoApproval(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextAutoApprovalNext?,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextAutoApprovalPrevious?,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String?,
-  );
+  }) =>
+      UserEventPayloadWithNextAutoApproval(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextAutoApprovalNext?,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithNextAutoApprovalPrevious?,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String?,
+      );
 
-  factory UserEventPayloadWithNextAutoApproval.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextAutoApproval(
-    next: json['next'] != null ? UserEventPayloadWithNextAutoApprovalNext.fromJson(json['next'] as String) : null,
-    previous: json['previous'] != null
-      ? UserEventPayloadWithNextAutoApprovalPrevious.fromJson(json['previous'] as String)
-      : null,
-    teamSlug: json['teamSlug'] as String?,
-  ), json);
+  factory UserEventPayloadWithNextAutoApproval.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextAutoApproval(
+            next: json['next'] != null
+                ? UserEventPayloadWithNextAutoApprovalNext.fromJson(
+                    json['next'] as String)
+                : null,
+            previous: json['previous'] != null
+                ? UserEventPayloadWithNextAutoApprovalPrevious.fromJson(
+                    json['previous'] as String)
+                : null,
+            teamSlug: json['teamSlug'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next?.toJson(),
-    'previous': previous?.toJson(),
-    if (teamSlug case final value?) 'teamSlug': value,
-  };
+        'next': next?.toJson(),
+        'previous': previous?.toJson(),
+        if (teamSlug case final value?) 'teamSlug': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -201,7 +268,8 @@ class UserEventPayloadWithNextBasic implements SdkJsonModel {
   final UserEventPayloadWithNextBasicPrevious? previous;
   final UserEventPayloadWithNextBasicReason? reason;
 
-  const UserEventPayloadWithNextBasic({this.isSystemInitiated, this.next, this.previous, this.reason});
+  const UserEventPayloadWithNextBasic(
+      {this.isSystemInitiated, this.next, this.previous, this.reason});
 
   UserEventPayloadWithNextBasic Function({
     UserEventPayloadWithNextBasicIsSystemInitiated? isSystemInitiated,
@@ -215,35 +283,56 @@ class UserEventPayloadWithNextBasic implements SdkJsonModel {
     Object? next = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadWithNextBasic(
-    isSystemInitiated: identical(
-      isSystemInitiated,
-      sdkOmittedValue,
-    ) ? this.isSystemInitiated : isSystemInitiated as UserEventPayloadWithNextBasicIsSystemInitiated?,
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextBasicNext?,
-    previous: identical(previous, sdkOmittedValue) ? this.previous : previous as UserEventPayloadWithNextBasicPrevious?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as UserEventPayloadWithNextBasicReason?,
-  );
+  }) =>
+      UserEventPayloadWithNextBasic(
+        isSystemInitiated: identical(
+          isSystemInitiated,
+          sdkOmittedValue,
+        )
+            ? this.isSystemInitiated
+            : isSystemInitiated
+                as UserEventPayloadWithNextBasicIsSystemInitiated?,
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextBasicNext?,
+        previous: identical(previous, sdkOmittedValue)
+            ? this.previous
+            : previous as UserEventPayloadWithNextBasicPrevious?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as UserEventPayloadWithNextBasicReason?,
+      );
 
   factory UserEventPayloadWithNextBasic.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextBasic(
-    isSystemInitiated: json['isSystemInitiated'] != null
-      ? UserEventPayloadWithNextBasicIsSystemInitiated.fromJson(json['isSystemInitiated'] as bool)
-      : null,
-    next: json['next'] != null ? UserEventPayloadWithNextBasicNext.fromJson(json['next'] as String) : null,
-    previous: json['previous'] != null
-      ? UserEventPayloadWithNextBasicPrevious.fromJson(json['previous'] as String)
-      : null,
-    reason: json['reason'] != null ? UserEventPayloadWithNextBasicReason.fromJson(json['reason'] as String) : null,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithNextBasic(
+            isSystemInitiated: json['isSystemInitiated'] != null
+                ? UserEventPayloadWithNextBasicIsSystemInitiated.fromJson(
+                    json['isSystemInitiated'] as bool)
+                : null,
+            next: json['next'] != null
+                ? UserEventPayloadWithNextBasicNext.fromJson(
+                    json['next'] as String)
+                : null,
+            previous: json['previous'] != null
+                ? UserEventPayloadWithNextBasicPrevious.fromJson(
+                    json['previous'] as String)
+                : null,
+            reason: json['reason'] != null
+                ? UserEventPayloadWithNextBasicReason.fromJson(
+                    json['reason'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (isSystemInitiated case final value?) 'isSystemInitiated': value.toJson(),
-    if (next case final value?) 'next': value.toJson(),
-    if (previous case final value?) 'previous': value.toJson(),
-    if (reason case final value?) 'reason': value.toJson(),
-  };
+        if (isSystemInitiated case final value?)
+          'isSystemInitiated': value.toJson(),
+        if (next case final value?) 'next': value.toJson(),
+        if (previous case final value?) 'previous': value.toJson(),
+        if (reason case final value?) 'reason': value.toJson(),
+      };
 }
 
 class UserEventPayloadWithByRemovedUsersValue implements SdkJsonModel {
@@ -251,7 +340,8 @@ class UserEventPayloadWithByRemovedUsersValue implements SdkJsonModel {
   final double? confirmedAt;
   final UserEventPayloadWithByRemovedUsersValueRole role;
 
-  const UserEventPayloadWithByRemovedUsersValue({required this.confirmed, this.confirmedAt, required this.role});
+  const UserEventPayloadWithByRemovedUsersValue(
+      {required this.confirmed, this.confirmedAt, required this.role});
 
   UserEventPayloadWithByRemovedUsersValue Function({
     UserEventPayloadWithByRemovedUsersValueConfirmed confirmed,
@@ -263,65 +353,89 @@ class UserEventPayloadWithByRemovedUsersValue implements SdkJsonModel {
     Object? confirmed = sdkOmittedValue,
     Object? confirmedAt = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => UserEventPayloadWithByRemovedUsersValue(
-    confirmed: identical(
-      confirmed,
-      sdkOmittedValue,
-    ) ? this.confirmed : confirmed as UserEventPayloadWithByRemovedUsersValueConfirmed,
-    confirmedAt: identical(confirmedAt, sdkOmittedValue) ? this.confirmedAt : confirmedAt as double?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as UserEventPayloadWithByRemovedUsersValueRole,
-  );
+  }) =>
+      UserEventPayloadWithByRemovedUsersValue(
+        confirmed: identical(
+          confirmed,
+          sdkOmittedValue,
+        )
+            ? this.confirmed
+            : confirmed as UserEventPayloadWithByRemovedUsersValueConfirmed,
+        confirmedAt: identical(confirmedAt, sdkOmittedValue)
+            ? this.confirmedAt
+            : confirmedAt as double?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UserEventPayloadWithByRemovedUsersValueRole,
+      );
 
-  factory UserEventPayloadWithByRemovedUsersValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithByRemovedUsersValue(
-    confirmed: sdkRequired<UserEventPayloadWithByRemovedUsersValueConfirmed>(
-      json['confirmed'] != null
-        ? UserEventPayloadWithByRemovedUsersValueConfirmed.fromJson(json['confirmed'] as bool)
-        : null,
-      'confirmed',
-    ),
-    confirmedAt: (json['confirmedAt'] as num?)?.toDouble(),
-    role: sdkRequired<UserEventPayloadWithByRemovedUsersValueRole>(
-      json['role'] != null ? UserEventPayloadWithByRemovedUsersValueRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-  ), json);
+  factory UserEventPayloadWithByRemovedUsersValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithByRemovedUsersValue(
+            confirmed:
+                sdkRequired<UserEventPayloadWithByRemovedUsersValueConfirmed>(
+              json['confirmed'] != null
+                  ? UserEventPayloadWithByRemovedUsersValueConfirmed.fromJson(
+                      json['confirmed'] as bool)
+                  : null,
+              'confirmed',
+            ),
+            confirmedAt: (json['confirmedAt'] as num?)?.toDouble(),
+            role: sdkRequired<UserEventPayloadWithByRemovedUsersValueRole>(
+              json['role'] != null
+                  ? UserEventPayloadWithByRemovedUsersValueRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'confirmed': confirmed.toJson(),
-    if (confirmedAt case final value?) 'confirmedAt': value,
-    'role': role.toJson(),
-  };
+        'confirmed': confirmed.toJson(),
+        if (confirmedAt case final value?) 'confirmedAt': value,
+        'role': role.toJson(),
+      };
 }
 
 class UserEventPayloadWithByReasonsItem implements SdkJsonModel {
   final String description;
   final String slug;
 
-  const UserEventPayloadWithByReasonsItem({required this.description, required this.slug});
+  const UserEventPayloadWithByReasonsItem(
+      {required this.description, required this.slug});
 
-  UserEventPayloadWithByReasonsItem Function({String description, String slug}) get copyWith => _copyWith;
+  UserEventPayloadWithByReasonsItem Function({String description, String slug})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithByReasonsItem _copyWith({
     Object? description = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => UserEventPayloadWithByReasonsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      UserEventPayloadWithByReasonsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory UserEventPayloadWithByReasonsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithByReasonsItem(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory UserEventPayloadWithByReasonsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithByReasonsItem(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'slug': slug,
-  };
+        'description': description,
+        'slug': slug,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -366,49 +480,73 @@ class UserEventPayloadWithBy implements SdkJsonModel {
     Object? slug = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
-  }) => UserEventPayloadWithBy(
-    by: identical(by, sdkOmittedValue) ? this.by : by as String,
-    byUid: identical(byUid, sdkOmittedValue) ? this.byUid : byUid as String?,
-    reasons: identical(reasons, sdkOmittedValue) ? this.reasons : reasons as List<UserEventPayloadWithByReasonsItem>?,
-    removedMemberCount: identical(
-      removedMemberCount,
-      sdkOmittedValue,
-    ) ? this.removedMemberCount : removedMemberCount as double?,
-    removedUsers: identical(
-      removedUsers,
-      sdkOmittedValue,
-    ) ? this.removedUsers : removedUsers as Map<String, UserEventPayloadWithByRemovedUsersValue>?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as double?,
-  );
+  }) =>
+      UserEventPayloadWithBy(
+        by: identical(by, sdkOmittedValue) ? this.by : by as String,
+        byUid:
+            identical(byUid, sdkOmittedValue) ? this.byUid : byUid as String?,
+        reasons: identical(reasons, sdkOmittedValue)
+            ? this.reasons
+            : reasons as List<UserEventPayloadWithByReasonsItem>?,
+        removedMemberCount: identical(
+          removedMemberCount,
+          sdkOmittedValue,
+        )
+            ? this.removedMemberCount
+            : removedMemberCount as double?,
+        removedUsers: identical(
+          removedUsers,
+          sdkOmittedValue,
+        )
+            ? this.removedUsers
+            : removedUsers
+                as Map<String, UserEventPayloadWithByRemovedUsersValue>?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as double?,
+      );
 
-  factory UserEventPayloadWithBy.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithBy(
-    by: sdkRequired<String>(json['by'] as String?, 'by'),
-    byUid: json['byUid'] as String?,
-    reasons: (json['reasons'] as List?)?.map(
-      (e) => UserEventPayloadWithByReasonsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    removedMemberCount: (json['removedMemberCount'] as num?)?.toDouble(),
-    removedUsers: json['removedUsers'] == null ? null : Map<String, dynamic>.from(json['removedUsers'] as Map).map(
-      (key, value) => MapEntry(key, UserEventPayloadWithByRemovedUsersValue.fromJson(value as Map<String, dynamic>))
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    timestamp: (json['timestamp'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithBy.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBy(
+            by: sdkRequired<String>(json['by'] as String?, 'by'),
+            byUid: json['byUid'] as String?,
+            reasons: (json['reasons'] as List?)
+                ?.map((e) => UserEventPayloadWithByReasonsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            removedMemberCount:
+                (json['removedMemberCount'] as num?)?.toDouble(),
+            removedUsers: json['removedUsers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['removedUsers'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        UserEventPayloadWithByRemovedUsersValue.fromJson(
+                            value as Map<String, dynamic>))),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            timestamp: (json['timestamp'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'by': by,
-    if (byUid case final value?) 'byUid': value,
-    if (reasons case final value?) 'reasons': value.map((item) => item.toJson()).toList(),
-    if (removedMemberCount case final value?) 'removedMemberCount': value,
-    if (removedUsers case final value?) 'removedUsers': value.map((key, value) => MapEntry(key, value.toJson())),
-    'slug': slug,
-    'teamId': teamId,
-    if (timestamp case final value?) 'timestamp': value,
-  };
+        'by': by,
+        if (byUid case final value?) 'byUid': value,
+        if (reasons case final value?)
+          'reasons': value.map((item) => item.toJson()).toList(),
+        if (removedMemberCount case final value?) 'removedMemberCount': value,
+        if (removedUsers case final value?)
+          'removedUsers':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        'slug': slug,
+        'teamId': teamId,
+        if (timestamp case final value?) 'timestamp': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -416,7 +554,8 @@ class UserEventPayloadOrganizationWithEnabled implements SdkJsonModel {
   final UserEventPayloadOrganizationWithEnabledEnabled enabled;
   final UserEventPayloadOrganizationWithEnabledScope? scope;
 
-  const UserEventPayloadOrganizationWithEnabled({required this.enabled, this.scope});
+  const UserEventPayloadOrganizationWithEnabled(
+      {required this.enabled, this.scope});
 
   UserEventPayloadOrganizationWithEnabled Function({
     UserEventPayloadOrganizationWithEnabledEnabled enabled,
@@ -426,28 +565,41 @@ class UserEventPayloadOrganizationWithEnabled implements SdkJsonModel {
   UserEventPayloadOrganizationWithEnabled _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UserEventPayloadOrganizationWithEnabled(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadOrganizationWithEnabledEnabled,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadOrganizationWithEnabledScope?,
-  );
+  }) =>
+      UserEventPayloadOrganizationWithEnabled(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadOrganizationWithEnabledEnabled,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadOrganizationWithEnabledScope?,
+      );
 
-  factory UserEventPayloadOrganizationWithEnabled.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadOrganizationWithEnabled(
-    enabled: sdkRequired<UserEventPayloadOrganizationWithEnabledEnabled>(
-      json['enabled'] != null ? UserEventPayloadOrganizationWithEnabledEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    scope: json['scope'] != null
-      ? UserEventPayloadOrganizationWithEnabledScope.fromJson(json['scope'] as String)
-      : null,
-  ), json);
+  factory UserEventPayloadOrganizationWithEnabled.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadOrganizationWithEnabled(
+            enabled:
+                sdkRequired<UserEventPayloadOrganizationWithEnabledEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadOrganizationWithEnabledEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            scope: json['scope'] != null
+                ? UserEventPayloadOrganizationWithEnabledScope.fromJson(
+                    json['scope'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    if (scope case final value?) 'scope': value.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        if (scope case final value?) 'scope': value.toJson(),
+      };
 }

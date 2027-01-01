@@ -7,16 +7,21 @@ part of 'inline.dart';
 enum GetDrainsResponseDrainsItemFilterV2FilterValueBasicType {
   basic;
 
-  static GetDrainsResponseDrainsItemFilterV2FilterValueBasicType fromJson(String value) {
+  static GetDrainsResponseDrainsItemFilterV2FilterValueBasicType fromJson(
+      String value) {
     switch (value) {
-      case 'basic': return GetDrainsResponseDrainsItemFilterV2FilterValueBasicType.basic;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemFilterV2FilterValueBasicType: $value');
+      case 'basic':
+        return GetDrainsResponseDrainsItemFilterV2FilterValueBasicType.basic;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemFilterV2FilterValueBasicType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemFilterV2FilterValueBasicType.basic: return 'basic';
+      case GetDrainsResponseDrainsItemFilterV2FilterValueBasicType.basic:
+        return 'basic';
     }
   }
 
@@ -27,16 +32,21 @@ enum GetDrainsResponseDrainsItemFilterV2FilterValueBasicType {
 enum GetDrainsResponseDrainsItemFilterV2FilterValueOdataType {
   odata;
 
-  static GetDrainsResponseDrainsItemFilterV2FilterValueOdataType fromJson(String value) {
+  static GetDrainsResponseDrainsItemFilterV2FilterValueOdataType fromJson(
+      String value) {
     switch (value) {
-      case 'odata': return GetDrainsResponseDrainsItemFilterV2FilterValueOdataType.odata;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemFilterV2FilterValueOdataType: $value');
+      case 'odata':
+        return GetDrainsResponseDrainsItemFilterV2FilterValueOdataType.odata;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemFilterV2FilterValueOdataType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemFilterV2FilterValueOdataType.odata: return 'odata';
+      case GetDrainsResponseDrainsItemFilterV2FilterValueOdataType.odata:
+        return 'odata';
     }
   }
 
@@ -47,16 +57,21 @@ enum GetDrainsResponseDrainsItemFilterV2FilterValueOdataType {
 enum GetDrainsResponseDrainsItemProjectAccessAllAccess {
   all;
 
-  static GetDrainsResponseDrainsItemProjectAccessAllAccess fromJson(String value) {
+  static GetDrainsResponseDrainsItemProjectAccessAllAccess fromJson(
+      String value) {
     switch (value) {
-      case 'all': return GetDrainsResponseDrainsItemProjectAccessAllAccess.all;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemProjectAccessAllAccess: $value');
+      case 'all':
+        return GetDrainsResponseDrainsItemProjectAccessAllAccess.all;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemProjectAccessAllAccess: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemProjectAccessAllAccess.all: return 'all';
+      case GetDrainsResponseDrainsItemProjectAccessAllAccess.all:
+        return 'all';
     }
   }
 
@@ -65,42 +80,51 @@ enum GetDrainsResponseDrainsItemProjectAccessAllAccess {
 }
 
 final class GetDrainsResponseDrainsItemProjectAccessAllManagedBy {
-
   final String value;
 
   const GetDrainsResponseDrainsItemProjectAccessAllManagedBy._(this.value);
 
-  factory GetDrainsResponseDrainsItemProjectAccessAllManagedBy.fromJson(String value) =>
-    GetDrainsResponseDrainsItemProjectAccessAllManagedBy._(value);
+  factory GetDrainsResponseDrainsItemProjectAccessAllManagedBy.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemProjectAccessAllManagedBy._(value);
 
-  static const drain = GetDrainsResponseDrainsItemProjectAccessAllManagedBy._('drain');
-  static const integration = GetDrainsResponseDrainsItemProjectAccessAllManagedBy._('integration');
+  static const drain =
+      GetDrainsResponseDrainsItemProjectAccessAllManagedBy._('drain');
+  static const integration =
+      GetDrainsResponseDrainsItemProjectAccessAllManagedBy._('integration');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDrainsResponseDrainsItemProjectAccessAllManagedBy && other.value == value;
+      other is GetDrainsResponseDrainsItemProjectAccessAllManagedBy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemProjectAccessSomeAccess {
   some;
 
-  static GetDrainsResponseDrainsItemProjectAccessSomeAccess fromJson(String value) {
+  static GetDrainsResponseDrainsItemProjectAccessSomeAccess fromJson(
+      String value) {
     switch (value) {
-      case 'some': return GetDrainsResponseDrainsItemProjectAccessSomeAccess.some;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemProjectAccessSomeAccess: $value');
+      case 'some':
+        return GetDrainsResponseDrainsItemProjectAccessSomeAccess.some;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemProjectAccessSomeAccess: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemProjectAccessSomeAccess.some: return 'some';
+      case GetDrainsResponseDrainsItemProjectAccessSomeAccess.some:
+        return 'some';
     }
   }
 
@@ -109,66 +133,78 @@ enum GetDrainsResponseDrainsItemProjectAccessSomeAccess {
 }
 
 final class GetDrainsResponseDrainsItemProjectAccessSomeManagedBy {
-
   final String value;
 
   const GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._(this.value);
 
-  factory GetDrainsResponseDrainsItemProjectAccessSomeManagedBy.fromJson(String value) =>
-    GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._(value);
+  factory GetDrainsResponseDrainsItemProjectAccessSomeManagedBy.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._(value);
 
-  static const drain = GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._('drain');
-  static const integration = GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._('integration');
+  static const drain =
+      GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._('drain');
+  static const integration =
+      GetDrainsResponseDrainsItemProjectAccessSomeManagedBy._('integration');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDrainsResponseDrainsItemProjectAccessSomeManagedBy && other.value == value;
+      other is GetDrainsResponseDrainsItemProjectAccessSomeManagedBy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Informational marker for a system-owned default drain.
 final class GetDrainsResponseDrainsItemSourceSelfServedDefaultFor {
-
   final String value;
 
   const GetDrainsResponseDrainsItemSourceSelfServedDefaultFor._(this.value);
 
-  factory GetDrainsResponseDrainsItemSourceSelfServedDefaultFor.fromJson(String value) =>
-    GetDrainsResponseDrainsItemSourceSelfServedDefaultFor._(value);
+  factory GetDrainsResponseDrainsItemSourceSelfServedDefaultFor.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemSourceSelfServedDefaultFor._(value);
 
-  static const eveTracing = GetDrainsResponseDrainsItemSourceSelfServedDefaultFor._('eve-tracing');
+  static const eveTracing =
+      GetDrainsResponseDrainsItemSourceSelfServedDefaultFor._('eve-tracing');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDrainsResponseDrainsItemSourceSelfServedDefaultFor && other.value == value;
+      other is GetDrainsResponseDrainsItemSourceSelfServedDefaultFor &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemSourceSelfServedKind {
   selfServed;
 
-  static GetDrainsResponseDrainsItemSourceSelfServedKind fromJson(String value) {
+  static GetDrainsResponseDrainsItemSourceSelfServedKind fromJson(
+      String value) {
     switch (value) {
-      case 'self-served': return GetDrainsResponseDrainsItemSourceSelfServedKind.selfServed;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemSourceSelfServedKind: $value');
+      case 'self-served':
+        return GetDrainsResponseDrainsItemSourceSelfServedKind.selfServed;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemSourceSelfServedKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemSourceSelfServedKind.selfServed: return 'self-served';
+      case GetDrainsResponseDrainsItemSourceSelfServedKind.selfServed:
+        return 'self-served';
     }
   }
 
@@ -179,16 +215,21 @@ enum GetDrainsResponseDrainsItemSourceSelfServedKind {
 enum GetDrainsResponseDrainsItemSourceIntegrationKind {
   integration;
 
-  static GetDrainsResponseDrainsItemSourceIntegrationKind fromJson(String value) {
+  static GetDrainsResponseDrainsItemSourceIntegrationKind fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return GetDrainsResponseDrainsItemSourceIntegrationKind.integration;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemSourceIntegrationKind: $value');
+      case 'integration':
+        return GetDrainsResponseDrainsItemSourceIntegrationKind.integration;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemSourceIntegrationKind.integration: return 'integration';
+      case GetDrainsResponseDrainsItemSourceIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -198,41 +239,51 @@ enum GetDrainsResponseDrainsItemSourceIntegrationKind {
 
 /// Informational marker for a system-owned default drain.
 final class GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor {
-
   final String value;
 
-  const GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor._(this.value);
+  const GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor._(
+      this.value);
 
-  factory GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor.fromJson(String value) =>
-    GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor._(value);
+  factory GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor._(value);
 
-  static const eveTracing = GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor._('eve-tracing');
+  static const eveTracing =
+      GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor._(
+          'eve-tracing');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor && other.value == value;
+      other is GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemSourceValueSelfServedKind {
   selfServed;
 
-  static GetDrainsResponseDrainsItemSourceValueSelfServedKind fromJson(String value) {
+  static GetDrainsResponseDrainsItemSourceValueSelfServedKind fromJson(
+      String value) {
     switch (value) {
-      case 'self-served': return GetDrainsResponseDrainsItemSourceValueSelfServedKind.selfServed;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemSourceValueSelfServedKind: $value');
+      case 'self-served':
+        return GetDrainsResponseDrainsItemSourceValueSelfServedKind.selfServed;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemSourceValueSelfServedKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemSourceValueSelfServedKind.selfServed: return 'self-served';
+      case GetDrainsResponseDrainsItemSourceValueSelfServedKind.selfServed:
+        return 'self-served';
     }
   }
 
@@ -243,16 +294,22 @@ enum GetDrainsResponseDrainsItemSourceValueSelfServedKind {
 enum GetDrainsResponseDrainsItemSourceValueIntegrationKind {
   integration;
 
-  static GetDrainsResponseDrainsItemSourceValueIntegrationKind fromJson(String value) {
+  static GetDrainsResponseDrainsItemSourceValueIntegrationKind fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return GetDrainsResponseDrainsItemSourceValueIntegrationKind.integration;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemSourceValueIntegrationKind: $value');
+      case 'integration':
+        return GetDrainsResponseDrainsItemSourceValueIntegrationKind
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemSourceValueIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemSourceValueIntegrationKind.integration: return 'integration';
+      case GetDrainsResponseDrainsItemSourceValueIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -261,23 +318,25 @@ enum GetDrainsResponseDrainsItemSourceValueIntegrationKind {
 }
 
 final class GetFirewallConfigResponseLogHeadersPreset {
-
   final String value;
 
   const GetFirewallConfigResponseLogHeadersPreset._(this.value);
 
   factory GetFirewallConfigResponseLogHeadersPreset.fromJson(String value) =>
-    GetFirewallConfigResponseLogHeadersPreset._(value);
+      GetFirewallConfigResponseLogHeadersPreset._(value);
 
   static const unknown = GetFirewallConfigResponseLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetFirewallConfigResponseLogHeadersPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetFirewallConfigResponseLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

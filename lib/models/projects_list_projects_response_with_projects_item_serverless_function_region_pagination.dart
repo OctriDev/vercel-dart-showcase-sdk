@@ -5,9 +5,11 @@ part of 'projects_list_projects_response.dart';
 
 /// This object contains information related to the pagination of the current request using continuation tokens. Since
 /// CosmosDB doesn't support going to previous pages, only count and next are provided.
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext
+    implements SdkJsonModel {
   /// Amount of items in the current page.
   final double count;
+
   /// Continuation token that must be used to request the next page. Base32 encoded for safe URL transmission.
   final String? next;
 
@@ -16,60 +18,82 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWith
     required this.next,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext
+      Function({
     double count,
     String? next,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext
+      _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext(
+            count: identical(count, sdkOmittedValue)
+                ? this.count
+                : count as double,
+            next:
+                identical(next, sdkOmittedValue) ? this.next : next as String?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
-sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination>(json, [
+      final closest = sdkClosestMember<
+              ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination>(
+          json, [
         () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext(
-          ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext.fromJson(json)
-        ),
-        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(Pagination.fromJson(json)),
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext
+                .fromJson(json)),
+        () =>
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(
+                Pagination.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination {
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination {
   final Pagination value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

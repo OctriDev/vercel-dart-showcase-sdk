@@ -7,27 +7,32 @@ sealed class GetProjectsResponseEnvItemTarget extends SdkUnion {
   const GetProjectsResponseEnvItemTarget();
   factory GetProjectsResponseEnvItemTarget.fromJson(Object? json) {
     if (json is List) {
-      return GetProjectsResponseEnvItemTargetList(
-        json.map((item) => GetProjectsResponseEnvItemTargetItem.fromJson(item as String)).toList()
-      );
+      return GetProjectsResponseEnvItemTargetList(json
+          .map((item) =>
+              GetProjectsResponseEnvItemTargetItem.fromJson(item as String))
+          .toList());
     }
     try {
       return GetProjectsResponseEnvItemTargetPresetModel(
-        GetProjectsResponseEnvItemTargetPreset.fromJson(json as String)
-      );
+          GetProjectsResponseEnvItemTargetPreset.fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectsResponseEnvItemTarget");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseEnvItemTarget");
   }
 }
 
-final class GetProjectsResponseEnvItemTargetList extends GetProjectsResponseEnvItemTarget {
+final class GetProjectsResponseEnvItemTargetList
+    extends GetProjectsResponseEnvItemTarget {
   final List<GetProjectsResponseEnvItemTargetItem> value;
   const GetProjectsResponseEnvItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class GetProjectsResponseEnvItemTargetPresetModel extends GetProjectsResponseEnvItemTarget {
+final class GetProjectsResponseEnvItemTargetPresetModel
+    extends GetProjectsResponseEnvItemTarget {
   final GetProjectsResponseEnvItemTargetPreset value;
   const GetProjectsResponseEnvItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

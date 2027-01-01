@@ -3,7 +3,8 @@
 
 part of 'projects_list_projects_domains.dart';
 
-class ListProjectsDomainsResponseWithObjectPaginationPagination implements SdkJsonModel {
+class ListProjectsDomainsResponseWithObjectPaginationPagination
+    implements SdkJsonModel {
   final double count;
   final double? next;
   final double? prev;
@@ -24,32 +25,38 @@ class ListProjectsDomainsResponseWithObjectPaginationPagination implements SdkJs
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
     Object? prev = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithObjectPaginationPagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as double?,
-    prev: identical(prev, sdkOmittedValue) ? this.prev : prev as double?,
-  );
+  }) =>
+      ListProjectsDomainsResponseWithObjectPaginationPagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as double?,
+        prev: identical(prev, sdkOmittedValue) ? this.prev : prev as double?,
+      );
 
-  factory ListProjectsDomainsResponseWithObjectPaginationPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithObjectPaginationPagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: (json['next'] as num?)?.toDouble(),
-    prev: (json['prev'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsDomainsResponseWithObjectPaginationPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithObjectPaginationPagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: (json['next'] as num?)?.toDouble(),
+            prev: (json['prev'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-    'prev': prev,
-  };
+        'count': count,
+        'next': next,
+        'prev': prev,
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem implements SdkJsonModel {
+class ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -62,43 +69,56 @@ class ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem
     required this.value,
   });
 
-  ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem Function({
+  ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem _copyWith({
+  ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
-class ListProjectsDomainsResponseWithObjectPaginationDomainsItem implements SdkJsonModel {
+class ListProjectsDomainsResponseWithObjectPaginationDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -106,16 +126,22 @@ class ListProjectsDomainsResponseWithObjectPaginationDomainsItem implements SdkJ
   final String name;
   final String projectId;
   final String? redirect;
-  final ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode? redirectStatusCode;
+  final ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem>? verification;
+  final List<
+          ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified verified;
+  final ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified
+      verified;
 
   const ListProjectsDomainsResponseWithObjectPaginationDomainsItem({
     required this.apexName,
@@ -139,9 +165,11 @@ class ListProjectsDomainsResponseWithObjectPaginationDomainsItem implements SdkJ
     String name,
     String projectId,
     String? redirect,
-    ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode? redirectStatusCode,
+    ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem>? verification,
+    List<ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem>?
+        verification,
     ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified verified,
   }) get copyWith => _copyWith;
 
@@ -157,82 +185,115 @@ class ListProjectsDomainsResponseWithObjectPaginationDomainsItem implements SdkJ
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithObjectPaginationDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified,
-  );
+  }) =>
+      ListProjectsDomainsResponseWithObjectPaginationDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified,
+      );
 
-  factory ListProjectsDomainsResponseWithObjectPaginationDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithObjectPaginationDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified>(
-      json['verified'] != null
-        ? ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory ListProjectsDomainsResponseWithObjectPaginationDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithObjectPaginationDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? ListProjectsDomainsResponseWithObjectPaginationDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified>(
+              json['verified'] != null
+                  ? ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
 class ListProjectsDomainsResponseWithObjectPagination implements SdkJsonModel {
-  final List<ListProjectsDomainsResponseWithObjectPaginationDomainsItem> domains;
+  final List<ListProjectsDomainsResponseWithObjectPaginationDomainsItem>
+      domains;
   final ListProjectsDomainsResponseWithObjectPaginationPagination pagination;
 
-  const ListProjectsDomainsResponseWithObjectPagination({required this.domains, required this.pagination});
+  const ListProjectsDomainsResponseWithObjectPagination(
+      {required this.domains, required this.pagination});
 
   ListProjectsDomainsResponseWithObjectPagination Function({
     List<ListProjectsDomainsResponseWithObjectPaginationDomainsItem> domains,
@@ -242,45 +303,62 @@ class ListProjectsDomainsResponseWithObjectPagination implements SdkJsonModel {
   ListProjectsDomainsResponseWithObjectPagination _copyWith({
     Object? domains = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithObjectPagination(
-    domains: identical(
-      domains,
-      sdkOmittedValue,
-    ) ? this.domains : domains as List<ListProjectsDomainsResponseWithObjectPaginationDomainsItem>,
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListProjectsDomainsResponseWithObjectPaginationPagination,
-  );
+  }) =>
+      ListProjectsDomainsResponseWithObjectPagination(
+        domains: identical(
+          domains,
+          sdkOmittedValue,
+        )
+            ? this.domains
+            : domains as List<
+                ListProjectsDomainsResponseWithObjectPaginationDomainsItem>,
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination
+                as ListProjectsDomainsResponseWithObjectPaginationPagination,
+      );
 
-  factory ListProjectsDomainsResponseWithObjectPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithObjectPagination(
-    domains: sdkRequired<List<ListProjectsDomainsResponseWithObjectPaginationDomainsItem>>(
-      (json['domains'] as List?)?.map(
-        (e) => ListProjectsDomainsResponseWithObjectPaginationDomainsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'domains',
-    ),
-    pagination: sdkRequired<ListProjectsDomainsResponseWithObjectPaginationPagination>(
-      json['pagination'] != null ? ListProjectsDomainsResponseWithObjectPaginationPagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ListProjectsDomainsResponseWithObjectPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithObjectPagination(
+            domains: sdkRequired<
+                List<
+                    ListProjectsDomainsResponseWithObjectPaginationDomainsItem>>(
+              (json['domains'] as List?)
+                  ?.map((e) =>
+                      ListProjectsDomainsResponseWithObjectPaginationDomainsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'domains',
+            ),
+            pagination: sdkRequired<
+                ListProjectsDomainsResponseWithObjectPaginationPagination>(
+              json['pagination'] != null
+                  ? ListProjectsDomainsResponseWithObjectPaginationPagination
+                      .fromJson(json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domains': domains.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'domains': domains.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem implements SdkJsonModel {
+class ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -293,43 +371,56 @@ class ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerification
     required this.value,
   });
 
-  ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem Function({
+  ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem _copyWith({
+  ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
-class ListProjectsDomainsResponseWithPaginationPaginationDomainsItem implements SdkJsonModel {
+class ListProjectsDomainsResponseWithPaginationPaginationDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -337,16 +428,22 @@ class ListProjectsDomainsResponseWithPaginationPaginationDomainsItem implements 
   final String name;
   final String projectId;
   final String? redirect;
-  final ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode? redirectStatusCode;
+  final ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem>? verification;
+  final List<
+          ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified verified;
+  final ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified
+      verified;
 
   const ListProjectsDomainsResponseWithPaginationPaginationDomainsItem({
     required this.apexName,
@@ -370,10 +467,13 @@ class ListProjectsDomainsResponseWithPaginationPaginationDomainsItem implements 
     String name,
     String projectId,
     String? redirect,
-    ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode? redirectStatusCode,
+    ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem>? verification,
-    ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified verified,
+    List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem>?
+        verification,
+    ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified
+        verified,
   }) get copyWith => _copyWith;
 
   ListProjectsDomainsResponseWithPaginationPaginationDomainsItem _copyWith({
@@ -388,120 +488,172 @@ class ListProjectsDomainsResponseWithPaginationPaginationDomainsItem implements 
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithPaginationPaginationDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified,
-  );
+  }) =>
+      ListProjectsDomainsResponseWithPaginationPaginationDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified,
+      );
 
-  factory ListProjectsDomainsResponseWithPaginationPaginationDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithPaginationPaginationDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified>(
-      json['verified'] != null
-        ? ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory ListProjectsDomainsResponseWithPaginationPaginationDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithPaginationPaginationDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? ListProjectsDomainsResponseWithPaginationPaginationDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified>(
+              json['verified'] != null
+                  ? ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }
 
-class ListProjectsDomainsResponseWithPaginationPagination implements SdkJsonModel {
-  final List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItem> domains;
+class ListProjectsDomainsResponseWithPaginationPagination
+    implements SdkJsonModel {
+  final List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItem>
+      domains;
+
   /// This object contains information related to the pagination of the current request, including the necessary
   /// parameters to get the next or previous page of data.
   final Pagination pagination;
 
-  const ListProjectsDomainsResponseWithPaginationPagination({required this.domains, required this.pagination});
+  const ListProjectsDomainsResponseWithPaginationPagination(
+      {required this.domains, required this.pagination});
 
   ListProjectsDomainsResponseWithPaginationPagination Function({
-    List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItem> domains,
+    List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItem>
+        domains,
     Pagination pagination,
   }) get copyWith => _copyWith;
 
   ListProjectsDomainsResponseWithPaginationPagination _copyWith({
     Object? domains = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListProjectsDomainsResponseWithPaginationPagination(
-    domains: identical(
-      domains,
-      sdkOmittedValue,
-    ) ? this.domains : domains as List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItem>,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Pagination,
-  );
+  }) =>
+      ListProjectsDomainsResponseWithPaginationPagination(
+        domains: identical(
+          domains,
+          sdkOmittedValue,
+        )
+            ? this.domains
+            : domains as List<
+                ListProjectsDomainsResponseWithPaginationPaginationDomainsItem>,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Pagination,
+      );
 
-  factory ListProjectsDomainsResponseWithPaginationPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsDomainsResponseWithPaginationPagination(
-    domains: sdkRequired<List<ListProjectsDomainsResponseWithPaginationPaginationDomainsItem>>(
-      (json['domains'] as List?)?.map(
-        (e) => ListProjectsDomainsResponseWithPaginationPaginationDomainsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'domains',
-    ),
-    pagination: sdkRequired<Pagination>(
-      json['pagination'] != null ? Pagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ListProjectsDomainsResponseWithPaginationPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsDomainsResponseWithPaginationPagination(
+            domains: sdkRequired<
+                List<
+                    ListProjectsDomainsResponseWithPaginationPaginationDomainsItem>>(
+              (json['domains'] as List?)
+                  ?.map((e) =>
+                      ListProjectsDomainsResponseWithPaginationPaginationDomainsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'domains',
+            ),
+            pagination: sdkRequired<Pagination>(
+              json['pagination'] != null
+                  ? Pagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domains': domains.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'domains': domains.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 sealed class ListProjectsDomainsResponse extends SdkUnion {
@@ -510,13 +662,13 @@ sealed class ListProjectsDomainsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListProjectsDomainsResponse>(json, [
         () => ListProjectsDomainsResponseWithObjectPaginationModel(
-          ListProjectsDomainsResponseWithObjectPagination.fromJson(json)
-        ),
+            ListProjectsDomainsResponseWithObjectPagination.fromJson(json)),
         () => ListProjectsDomainsResponseWithPaginationPaginationModel(
-          ListProjectsDomainsResponseWithPaginationPagination.fromJson(json)
-        ),
+            ListProjectsDomainsResponseWithPaginationPagination.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for ListProjectsDomainsResponse");
   }

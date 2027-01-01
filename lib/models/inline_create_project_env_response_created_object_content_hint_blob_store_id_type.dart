@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType {
   blobStoreId;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-store-id': return CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError('Unknown CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType: $value');
+      case 'blob-store-id':
+        return CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -27,18 +34,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdType {
 enum CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 
@@ -49,16 +61,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType {
   postgresUrl;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url': return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError('Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType: $value');
+      case 'postgres-url':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType
+            .postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -69,18 +88,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType {
   postgresUrlNonPooling;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType: $value'
-      );
+      case 'postgres-url-non-pooling':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 
@@ -91,18 +115,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-prisma-url': return CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType: $value'
-      );
+      case 'postgres-prisma-url':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -111,148 +140,182 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlType {
 }
 
 final class CreateProjectEnvResponseCreatedObjectTargetItem {
-
   final String value;
 
   const CreateProjectEnvResponseCreatedObjectTargetItem._(this.value);
 
-  factory CreateProjectEnvResponseCreatedObjectTargetItem.fromJson(String value) =>
-    CreateProjectEnvResponseCreatedObjectTargetItem._(value);
+  factory CreateProjectEnvResponseCreatedObjectTargetItem.fromJson(
+          String value) =>
+      CreateProjectEnvResponseCreatedObjectTargetItem._(value);
 
-  static const production = CreateProjectEnvResponseCreatedObjectTargetItem._('production');
-  static const preview = CreateProjectEnvResponseCreatedObjectTargetItem._('preview');
-  static const development = CreateProjectEnvResponseCreatedObjectTargetItem._('development');
+  static const production =
+      CreateProjectEnvResponseCreatedObjectTargetItem._('production');
+  static const preview =
+      CreateProjectEnvResponseCreatedObjectTargetItem._('preview');
+  static const development =
+      CreateProjectEnvResponseCreatedObjectTargetItem._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectEnvResponseCreatedObjectTargetItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectEnvResponseCreatedObjectTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectEnvResponseCreatedObjectTargetPreset {
-
   final String value;
 
   const CreateProjectEnvResponseCreatedObjectTargetPreset._(this.value);
 
-  factory CreateProjectEnvResponseCreatedObjectTargetPreset.fromJson(String value) =>
-    CreateProjectEnvResponseCreatedObjectTargetPreset._(value);
+  factory CreateProjectEnvResponseCreatedObjectTargetPreset.fromJson(
+          String value) =>
+      CreateProjectEnvResponseCreatedObjectTargetPreset._(value);
 
-  static const production = CreateProjectEnvResponseCreatedObjectTargetPreset._('production');
-  static const preview = CreateProjectEnvResponseCreatedObjectTargetPreset._('preview');
-  static const development = CreateProjectEnvResponseCreatedObjectTargetPreset._('development');
+  static const production =
+      CreateProjectEnvResponseCreatedObjectTargetPreset._('production');
+  static const preview =
+      CreateProjectEnvResponseCreatedObjectTargetPreset._('preview');
+  static const development =
+      CreateProjectEnvResponseCreatedObjectTargetPreset._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectEnvResponseCreatedObjectTargetPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectEnvResponseCreatedObjectTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectEnvResponseFailedItemErrorTargetItem {
-
   final String value;
 
   const CreateProjectEnvResponseFailedItemErrorTargetItem._(this.value);
 
-  factory CreateProjectEnvResponseFailedItemErrorTargetItem.fromJson(String value) =>
-    CreateProjectEnvResponseFailedItemErrorTargetItem._(value);
+  factory CreateProjectEnvResponseFailedItemErrorTargetItem.fromJson(
+          String value) =>
+      CreateProjectEnvResponseFailedItemErrorTargetItem._(value);
 
-  static const development = CreateProjectEnvResponseFailedItemErrorTargetItem._('development');
-  static const preview = CreateProjectEnvResponseFailedItemErrorTargetItem._('preview');
-  static const production = CreateProjectEnvResponseFailedItemErrorTargetItem._('production');
+  static const development =
+      CreateProjectEnvResponseFailedItemErrorTargetItem._('development');
+  static const preview =
+      CreateProjectEnvResponseFailedItemErrorTargetItem._('preview');
+  static const production =
+      CreateProjectEnvResponseFailedItemErrorTargetItem._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectEnvResponseFailedItemErrorTargetItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectEnvResponseFailedItemErrorTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectEnvResponseFailedItemErrorTargetPreset {
-
   final String value;
 
   const CreateProjectEnvResponseFailedItemErrorTargetPreset._(this.value);
 
-  factory CreateProjectEnvResponseFailedItemErrorTargetPreset.fromJson(String value) =>
-    CreateProjectEnvResponseFailedItemErrorTargetPreset._(value);
+  factory CreateProjectEnvResponseFailedItemErrorTargetPreset.fromJson(
+          String value) =>
+      CreateProjectEnvResponseFailedItemErrorTargetPreset._(value);
 
-  static const production = CreateProjectEnvResponseFailedItemErrorTargetPreset._('production');
-  static const preview = CreateProjectEnvResponseFailedItemErrorTargetPreset._('preview');
-  static const development = CreateProjectEnvResponseFailedItemErrorTargetPreset._('development');
+  static const production =
+      CreateProjectEnvResponseFailedItemErrorTargetPreset._('production');
+  static const preview =
+      CreateProjectEnvResponseFailedItemErrorTargetPreset._('preview');
+  static const development =
+      CreateProjectEnvResponseFailedItemErrorTargetPreset._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectEnvResponseFailedItemErrorTargetPreset && other.value == value;
+      other is CreateProjectEnvResponseFailedItemErrorTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectEnvResponseFailedItemErrorValueItem {
-
   final String value;
 
   const CreateProjectEnvResponseFailedItemErrorValueItem._(this.value);
 
-  factory CreateProjectEnvResponseFailedItemErrorValueItem.fromJson(String value) =>
-    CreateProjectEnvResponseFailedItemErrorValueItem._(value);
+  factory CreateProjectEnvResponseFailedItemErrorValueItem.fromJson(
+          String value) =>
+      CreateProjectEnvResponseFailedItemErrorValueItem._(value);
 
-  static const production = CreateProjectEnvResponseFailedItemErrorValueItem._('production');
-  static const preview = CreateProjectEnvResponseFailedItemErrorValueItem._('preview');
-  static const development = CreateProjectEnvResponseFailedItemErrorValueItem._('development');
+  static const production =
+      CreateProjectEnvResponseFailedItemErrorValueItem._('production');
+  static const preview =
+      CreateProjectEnvResponseFailedItemErrorValueItem._('preview');
+  static const development =
+      CreateProjectEnvResponseFailedItemErrorValueItem._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is CreateProjectEnvResponseFailedItemErrorValueItem && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class CreateProjectResponseAliasItemDeploymentAliasAssignedPreset {
-
-  final bool value;
-
-  const CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(this.value);
-
-  factory CreateProjectResponseAliasItemDeploymentAliasAssignedPreset.fromJson(bool value) =>
-    CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(value);
-
-  static const false_ = CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(false);
-  static const true_ = CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseAliasItemDeploymentAliasAssignedPreset && other.value == value;
+      other is CreateProjectEnvResponseFailedItemErrorValueItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class CreateProjectResponseAliasItemDeploymentAliasAssignedPreset {
+  final bool value;
+
+  const CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(
+      this.value);
+
+  factory CreateProjectResponseAliasItemDeploymentAliasAssignedPreset.fromJson(
+          bool value) =>
+      CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(value);
+
+  static const false_ =
+      CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(false);
+  static const true_ =
+      CreateProjectResponseAliasItemDeploymentAliasAssignedPreset._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseAliasItemDeploymentAliasAssignedPreset &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseCreatorUserType {
@@ -260,14 +323,18 @@ enum CreateProjectResponseCreatorUserType {
 
   static CreateProjectResponseCreatorUserType fromJson(String value) {
     switch (value) {
-      case 'user': return CreateProjectResponseCreatorUserType.user;
-      default: throw ArgumentError('Unknown CreateProjectResponseCreatorUserType: $value');
+      case 'user':
+        return CreateProjectResponseCreatorUserType.user;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseCreatorUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseCreatorUserType.user: return 'user';
+      case CreateProjectResponseCreatorUserType.user:
+        return 'user';
     }
   }
 
@@ -280,14 +347,18 @@ enum CreateProjectResponseCreatorAppType {
 
   static CreateProjectResponseCreatorAppType fromJson(String value) {
     switch (value) {
-      case 'app': return CreateProjectResponseCreatorAppType.app;
-      default: throw ArgumentError('Unknown CreateProjectResponseCreatorAppType: $value');
+      case 'app':
+        return CreateProjectResponseCreatorAppType.app;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseCreatorAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseCreatorAppType.app: return 'app';
+      case CreateProjectResponseCreatorAppType.app:
+        return 'app';
     }
   }
 

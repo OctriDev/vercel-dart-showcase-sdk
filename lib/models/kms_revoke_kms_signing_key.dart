@@ -3,8 +3,10 @@
 
 part of 'kms.dart';
 
-class RevokeKmsSigningKeyResponsePoliciesItemProjectGrant implements SdkJsonModel {
+class RevokeKmsSigningKeyResponsePoliciesItemProjectGrant
+    implements SdkJsonModel {
   final String createdAt;
+
   /// Environments whose OIDC tokens this grant authorizes. Each entry is either a system environment slug
   /// (`production`, `preview`, `development`) or a custom environment ID (prefixed `env_`). Custom environments are
   /// matched against the token's `custom_environment_id` claim (the stable ID); system environments against its
@@ -44,53 +46,77 @@ class RevokeKmsSigningKeyResponsePoliciesItemProjectGrant implements SdkJsonMode
     Object? teamId = sdkOmittedValue,
     Object? tokenClaims = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => RevokeKmsSigningKeyResponsePoliciesItemProjectGrant(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as RevokeKmsSigningKeyResponsePoliciesItemProjectGrantKind,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    tokenClaims: identical(tokenClaims, sdkOmittedValue) ? this.tokenClaims : tokenClaims as Map<String, Object?>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      RevokeKmsSigningKeyResponsePoliciesItemProjectGrant(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind as RevokeKmsSigningKeyResponsePoliciesItemProjectGrantKind,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        tokenClaims: identical(tokenClaims, sdkOmittedValue)
+            ? this.tokenClaims
+            : tokenClaims as Map<String, Object?>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RevokeKmsSigningKeyResponsePoliciesItemProjectGrant(
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    kind: sdkRequired<RevokeKmsSigningKeyResponsePoliciesItemProjectGrantKind>(
-      json['kind'] != null
-        ? RevokeKmsSigningKeyResponsePoliciesItemProjectGrantKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    tokenClaims: json['tokenClaims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['tokenClaims'] as Map).map((key, value) => MapEntry(key, value)),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RevokeKmsSigningKeyResponsePoliciesItemProjectGrant(
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            kind: sdkRequired<
+                RevokeKmsSigningKeyResponsePoliciesItemProjectGrantKind>(
+              json['kind'] != null
+                  ? RevokeKmsSigningKeyResponsePoliciesItemProjectGrantKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            tokenClaims: json['tokenClaims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['tokenClaims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'environments': environments,
-    'kind': kind.toJson(),
-    'projectId': projectId,
-    'teamId': teamId,
-    if (tokenClaims case final value?) 'tokenClaims': value,
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        'environments': environments,
+        'kind': kind.toJson(),
+        'projectId': projectId,
+        'teamId': teamId,
+        if (tokenClaims case final value?) 'tokenClaims': value,
+        'updatedAt': updatedAt,
+      };
 }
 
-class RevokeKmsSigningKeyResponsePoliciesItemConnexGrant implements SdkJsonModel {
+class RevokeKmsSigningKeyResponsePoliciesItemConnexGrant
+    implements SdkJsonModel {
   final String clientId;
   final String createdAt;
   final RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind kind;
@@ -119,66 +145,92 @@ class RevokeKmsSigningKeyResponsePoliciesItemConnexGrant implements SdkJsonModel
     Object? kind = sdkOmittedValue,
     Object? tokenClaims = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => RevokeKmsSigningKeyResponsePoliciesItemConnexGrant(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind,
-    tokenClaims: identical(tokenClaims, sdkOmittedValue) ? this.tokenClaims : tokenClaims as Map<String, Object?>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      RevokeKmsSigningKeyResponsePoliciesItemConnexGrant(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind,
+        tokenClaims: identical(tokenClaims, sdkOmittedValue)
+            ? this.tokenClaims
+            : tokenClaims as Map<String, Object?>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RevokeKmsSigningKeyResponsePoliciesItemConnexGrant(
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    kind: sdkRequired<RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind>(
-      json['kind'] != null
-        ? RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    tokenClaims: json['tokenClaims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['tokenClaims'] as Map).map((key, value) => MapEntry(key, value)),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RevokeKmsSigningKeyResponsePoliciesItemConnexGrant(
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            kind: sdkRequired<
+                RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind>(
+              json['kind'] != null
+                  ? RevokeKmsSigningKeyResponsePoliciesItemConnexGrantKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            tokenClaims: json['tokenClaims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['tokenClaims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'clientId': clientId,
-    'createdAt': createdAt,
-    'kind': kind.toJson(),
-    if (tokenClaims case final value?) 'tokenClaims': value,
-    'updatedAt': updatedAt,
-  };
+        'clientId': clientId,
+        'createdAt': createdAt,
+        'kind': kind.toJson(),
+        if (tokenClaims case final value?) 'tokenClaims': value,
+        'updatedAt': updatedAt,
+      };
 }
 
 sealed class RevokeKmsSigningKeyResponsePoliciesItem extends SdkUnion {
   const RevokeKmsSigningKeyResponsePoliciesItem();
   factory RevokeKmsSigningKeyResponsePoliciesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<RevokeKmsSigningKeyResponsePoliciesItem>(json, [
+      final closest =
+          sdkClosestMember<RevokeKmsSigningKeyResponsePoliciesItem>(json, [
         () => RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel(
-          RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(json)
-        ),
+            RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(json)),
         () => RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel(
-          RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(json)
-        ),
+            RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for RevokeKmsSigningKeyResponsePoliciesItem");
+    throw FormatException(
+        "No variant matched for RevokeKmsSigningKeyResponsePoliciesItem");
   }
 }
 
-final class RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel extends RevokeKmsSigningKeyResponsePoliciesItem {
+final class RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel
+    extends RevokeKmsSigningKeyResponsePoliciesItem {
   final RevokeKmsSigningKeyResponsePoliciesItemProjectGrant value;
   const RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel extends RevokeKmsSigningKeyResponsePoliciesItem {
+final class RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel
+    extends RevokeKmsSigningKeyResponsePoliciesItem {
   final RevokeKmsSigningKeyResponsePoliciesItemConnexGrant value;
   const RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

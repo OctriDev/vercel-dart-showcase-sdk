@@ -4,13 +4,16 @@
 part of 'connect.dart';
 
 /// User authorization grant settings.
-class ConnectConnectorUpdateDataTypeOauthUserAuthorization implements SdkJsonModel {
+class ConnectConnectorUpdateDataTypeOauthUserAuthorization
+    implements SdkJsonModel {
   /// Whether this OAuth grant is enabled.
   final bool enabled;
+
   /// Default scopes to request when token params specify scopes: [\"*\"].
   final List<String>? scopes;
 
-  const ConnectConnectorUpdateDataTypeOauthUserAuthorization({required this.enabled, this.scopes});
+  const ConnectConnectorUpdateDataTypeOauthUserAuthorization(
+      {required this.enabled, this.scopes});
 
   ConnectConnectorUpdateDataTypeOauthUserAuthorization Function({
     bool enabled,
@@ -20,22 +23,30 @@ class ConnectConnectorUpdateDataTypeOauthUserAuthorization implements SdkJsonMod
   ConnectConnectorUpdateDataTypeOauthUserAuthorization _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? scopes = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeOauthUserAuthorization(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeOauthUserAuthorization(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauthUserAuthorization.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauthUserAuthorization(
-    enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauthUserAuthorization.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauthUserAuthorization(
+            enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled,
-    if (scopes case final value?) 'scopes': value,
-  };
+        'enabled': enabled,
+        if (scopes case final value?) 'scopes': value,
+      };
 }
 
 /// Refresh token settings.
@@ -43,35 +54,45 @@ class ConnectConnectorUpdateDataTypeOauthRefreshTokens implements SdkJsonModel {
   /// Whether this OAuth grant is enabled.
   final bool enabled;
 
-  const ConnectConnectorUpdateDataTypeOauthRefreshTokens({required this.enabled});
+  const ConnectConnectorUpdateDataTypeOauthRefreshTokens(
+      {required this.enabled});
 
-  ConnectConnectorUpdateDataTypeOauthRefreshTokens Function({bool enabled}) get copyWith => _copyWith;
+  ConnectConnectorUpdateDataTypeOauthRefreshTokens Function({bool enabled})
+      get copyWith => _copyWith;
 
   ConnectConnectorUpdateDataTypeOauthRefreshTokens _copyWith(
-    {Object? enabled = sdkOmittedValue}
-  ) => ConnectConnectorUpdateDataTypeOauthRefreshTokens(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool,
-  );
+          {Object? enabled = sdkOmittedValue}) =>
+      ConnectConnectorUpdateDataTypeOauthRefreshTokens(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauthRefreshTokens.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauthRefreshTokens(
-    enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauthRefreshTokens.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauthRefreshTokens(
+            enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled,
-  };
+        'enabled': enabled,
+      };
 }
 
 /// Client credentials grant settings.
-class ConnectConnectorUpdateDataTypeOauthClientCredentials implements SdkJsonModel {
+class ConnectConnectorUpdateDataTypeOauthClientCredentials
+    implements SdkJsonModel {
   /// Whether this OAuth grant is enabled.
   final bool enabled;
+
   /// Default scopes to request when token params specify scopes: [\"*\"].
   final List<String>? scopes;
 
-  const ConnectConnectorUpdateDataTypeOauthClientCredentials({required this.enabled, this.scopes});
+  const ConnectConnectorUpdateDataTypeOauthClientCredentials(
+      {required this.enabled, this.scopes});
 
   ConnectConnectorUpdateDataTypeOauthClientCredentials Function({
     bool enabled,
@@ -81,67 +102,90 @@ class ConnectConnectorUpdateDataTypeOauthClientCredentials implements SdkJsonMod
   ConnectConnectorUpdateDataTypeOauthClientCredentials _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? scopes = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeOauthClientCredentials(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeOauthClientCredentials(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauthClientCredentials.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauthClientCredentials(
-    enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauthClientCredentials.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauthClientCredentials(
+            enabled: sdkRequired<bool>(json['enabled'] as bool?, 'enabled'),
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled,
-    if (scopes case final value?) 'scopes': value,
-  };
+        'enabled': enabled,
+        if (scopes case final value?) 'scopes': value,
+      };
 }
 
 /// Allow-list of extra claims to propagate, keyed by source (idToken). Only claims named here and present in that
 /// source are exposed.
-class ConnectConnectorUpdateDataTypeOauthForwardedClaims implements SdkJsonModel {
+class ConnectConnectorUpdateDataTypeOauthForwardedClaims
+    implements SdkJsonModel {
   /// ID token claim names that Connect can expose.
   final List<String>? idToken;
 
   const ConnectConnectorUpdateDataTypeOauthForwardedClaims({this.idToken});
 
-  ConnectConnectorUpdateDataTypeOauthForwardedClaims Function({List<String>? idToken}) get copyWith => _copyWith;
+  ConnectConnectorUpdateDataTypeOauthForwardedClaims Function(
+      {List<String>? idToken}) get copyWith => _copyWith;
 
   ConnectConnectorUpdateDataTypeOauthForwardedClaims _copyWith(
-    {Object? idToken = sdkOmittedValue}
-  ) => ConnectConnectorUpdateDataTypeOauthForwardedClaims(
-    idToken: identical(idToken, sdkOmittedValue) ? this.idToken : idToken as List<String>?,
-  );
+          {Object? idToken = sdkOmittedValue}) =>
+      ConnectConnectorUpdateDataTypeOauthForwardedClaims(
+        idToken: identical(idToken, sdkOmittedValue)
+            ? this.idToken
+            : idToken as List<String>?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauthForwardedClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauthForwardedClaims(
-    idToken: (json['idToken'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauthForwardedClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauthForwardedClaims(
+            idToken:
+                (json['idToken'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (idToken case final value?) 'idToken': value,
-  };
+        if (idToken case final value?) 'idToken': value,
+      };
 }
 
 /// JWT bearer grant settings.
 class ConnectConnectorUpdateDataTypeOauthJwtBearer implements SdkJsonModel {
   /// Whether JWT bearer grants are enabled.
   final bool? enabled;
+
   /// Default scopes to request when token params specify scopes: [\"*\"].
   final List<String>? scopes;
+
   /// Default JWT subject claim.
   final String? sub;
+
   /// Default JWT issuer claim.
   final String? iss;
+
   /// Default JWT audience claim.
   final String? aud;
+
   /// Additional claims included in generated JWT assertions.
   final Map<String, dynamic>? additionalClaims;
+
   /// JWT lifetime in seconds.
   final double? ttl;
+
   /// Whether JWT bearer requests also use client credentials.
   final bool? useClientCredentials;
 
@@ -176,59 +220,78 @@ class ConnectConnectorUpdateDataTypeOauthJwtBearer implements SdkJsonModel {
     Object? additionalClaims = sdkOmittedValue,
     Object? ttl = sdkOmittedValue,
     Object? useClientCredentials = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeOauthJwtBearer(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String?,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String?,
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String?,
-    additionalClaims: identical(
-      additionalClaims,
-      sdkOmittedValue,
-    ) ? this.additionalClaims : additionalClaims as Map<String, dynamic>?,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    useClientCredentials: identical(
-      useClientCredentials,
-      sdkOmittedValue,
-    ) ? this.useClientCredentials : useClientCredentials as bool?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeOauthJwtBearer(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String?,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String?,
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String?,
+        additionalClaims: identical(
+          additionalClaims,
+          sdkOmittedValue,
+        )
+            ? this.additionalClaims
+            : additionalClaims as Map<String, dynamic>?,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        useClientCredentials: identical(
+          useClientCredentials,
+          sdkOmittedValue,
+        )
+            ? this.useClientCredentials
+            : useClientCredentials as bool?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauthJwtBearer.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauthJwtBearer(
-    enabled: json['enabled'] as bool?,
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-    sub: json['sub'] as String?,
-    iss: json['iss'] as String?,
-    aud: json['aud'] as String?,
-    additionalClaims: json['additionalClaims'] == null ? null : json['additionalClaims'] as Map<String, dynamic>,
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    useClientCredentials: json['useClientCredentials'] as bool?,
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauthJwtBearer.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauthJwtBearer(
+            enabled: json['enabled'] as bool?,
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+            sub: json['sub'] as String?,
+            iss: json['iss'] as String?,
+            aud: json['aud'] as String?,
+            additionalClaims: json['additionalClaims'] == null
+                ? null
+                : json['additionalClaims'] as Map<String, dynamic>,
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            useClientCredentials: json['useClientCredentials'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value,
-    if (scopes case final value?) 'scopes': value,
-    if (sub case final value?) 'sub': value,
-    if (iss case final value?) 'iss': value,
-    if (aud case final value?) 'aud': value,
-    if (additionalClaims case final value?) 'additionalClaims': value,
-    if (ttl case final value?) 'ttl': value,
-    if (useClientCredentials case final value?) 'useClientCredentials': value,
-  };
+        if (enabled case final value?) 'enabled': value,
+        if (scopes case final value?) 'scopes': value,
+        if (sub case final value?) 'sub': value,
+        if (iss case final value?) 'iss': value,
+        if (aud case final value?) 'aud': value,
+        if (additionalClaims case final value?) 'additionalClaims': value,
+        if (ttl case final value?) 'ttl': value,
+        if (useClientCredentials case final value?)
+          'useClientCredentials': value,
+      };
 }
 
 /// `private_key_jwt` client assertion settings.
-class ConnectConnectorUpdateDataTypeOauthClientAssertion implements SdkJsonModel {
+class ConnectConnectorUpdateDataTypeOauthClientAssertion
+    implements SdkJsonModel {
   /// OAuth client assertion type. Defaults to urn:ietf:params:oauth:client-assertion-type:jwt-bearer. An empty string
   /// clears the configured type.
   final String? type;
+
   /// Client assertion lifetime in seconds.
   final double? ttl;
+
   /// Additional claims included in the client assertion.
   final Map<String, dynamic>? claims;
 
-  const ConnectConnectorUpdateDataTypeOauthClientAssertion({this.type, this.ttl, this.claims});
+  const ConnectConnectorUpdateDataTypeOauthClientAssertion(
+      {this.type, this.ttl, this.claims});
 
   ConnectConnectorUpdateDataTypeOauthClientAssertion Function({
     String? type,
@@ -240,23 +303,31 @@ class ConnectConnectorUpdateDataTypeOauthClientAssertion implements SdkJsonModel
     Object? type = sdkOmittedValue,
     Object? ttl = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
-  }) => ConnectConnectorUpdateDataTypeOauthClientAssertion(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorUpdateDataTypeOauthClientAssertion(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String?,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorUpdateDataTypeOauthClientAssertion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorUpdateDataTypeOauthClientAssertion(
-    type: json['type'] as String?,
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    claims: json['claims'] == null ? null : json['claims'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorUpdateDataTypeOauthClientAssertion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorUpdateDataTypeOauthClientAssertion(
+            type: json['type'] as String?,
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            claims: json['claims'] == null
+                ? null
+                : json['claims'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value,
-    if (ttl case final value?) 'ttl': value,
-    if (claims case final value?) 'claims': value,
-  };
+        if (type case final value?) 'type': value,
+        if (ttl case final value?) 'ttl': value,
+        if (claims case final value?) 'claims': value,
+      };
 }

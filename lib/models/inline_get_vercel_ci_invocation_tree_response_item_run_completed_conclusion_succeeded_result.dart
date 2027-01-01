@@ -8,18 +8,22 @@ enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSuc
   succeeded;
 
   static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'succeeded': return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult.succeeded;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult: $value'
-      );
+      case 'succeeded':
+        return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult.succeeded: return 'succeeded';
+      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 
@@ -30,18 +34,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSuc
 enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult {
   cached;
 
-  static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult
+      fromJson(String value) {
     switch (value) {
-      case 'cached': return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult.cached;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult: $value'
-      );
+      case 'cached':
+        return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult
+            .cached;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult.cached: return 'cached';
+      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedResult
+            .cached:
+        return 'cached';
     }
   }
 
@@ -52,18 +61,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCac
 enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult {
   failed;
 
-  static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult
+      fromJson(String value) {
     switch (value) {
-      case 'failed': return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult.failed;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult: $value'
-      );
+      case 'failed':
+        return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult.failed: return 'failed';
+      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedResult
+            .failed:
+        return 'failed';
     }
   }
 
@@ -74,18 +88,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFai
 enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult {
   skipped;
 
-  static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult fromJson(String value) {
+  static GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult
+      fromJson(String value) {
     switch (value) {
-      case 'skipped': return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult.skipped;
-      default: throw ArgumentError(
-        'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult: $value'
-      );
+      case 'skipped':
+        return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult.skipped: return 'skipped';
+      case GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedResult
+            .skipped:
+        return 'skipped';
     }
   }
 
@@ -96,16 +115,23 @@ enum GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSki
 enum GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult {
   succeeded;
 
-  static GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult fromJson(String value) {
+  static GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult
+      fromJson(String value) {
     switch (value) {
-      case 'succeeded': return GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult.succeeded;
-      default: throw ArgumentError('Unknown GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult: $value');
+      case 'succeeded':
+        return GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult.succeeded: return 'succeeded';
+      case GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 
@@ -116,16 +142,23 @@ enum GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult {
 enum GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult {
   failed;
 
-  static GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult fromJson(String value) {
+  static GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult
+      fromJson(String value) {
     switch (value) {
-      case 'failed': return GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult.failed;
-      default: throw ArgumentError('Unknown GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult: $value');
+      case 'failed':
+        return GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult.failed: return 'failed';
+      case GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult
+            .failed:
+        return 'failed';
     }
   }
 
@@ -136,16 +169,23 @@ enum GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult {
 enum GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult {
   skipped;
 
-  static GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult fromJson(String value) {
+  static GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult
+      fromJson(String value) {
     switch (value) {
-      case 'skipped': return GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult.skipped;
-      default: throw ArgumentError('Unknown GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult: $value');
+      case 'skipped':
+        return GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult.skipped: return 'skipped';
+      case GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult
+            .skipped:
+        return 'skipped';
     }
   }
 
@@ -156,16 +196,23 @@ enum GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult {
 enum GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult {
   succeeded;
 
-  static GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult fromJson(String value) {
+  static GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult fromJson(
+      String value) {
     switch (value) {
-      case 'succeeded': return GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult.succeeded;
-      default: throw ArgumentError('Unknown GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult: $value');
+      case 'succeeded':
+        return GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult
+            .succeeded;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult.succeeded: return 'succeeded';
+      case GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult
+            .succeeded:
+        return 'succeeded';
     }
   }
 
@@ -176,16 +223,22 @@ enum GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult {
 enum GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult {
   cached;
 
-  static GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult fromJson(String value) {
+  static GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult fromJson(
+      String value) {
     switch (value) {
-      case 'cached': return GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult.cached;
-      default: throw ArgumentError('Unknown GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult: $value');
+      case 'cached':
+        return GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult
+            .cached;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult.cached: return 'cached';
+      case GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult.cached:
+        return 'cached';
     }
   }
 
@@ -196,16 +249,22 @@ enum GetVercelCiTaskLogsResponseTasksItemConclusionCachedResult {
 enum GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult {
   failed;
 
-  static GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult fromJson(String value) {
+  static GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult fromJson(
+      String value) {
     switch (value) {
-      case 'failed': return GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult.failed;
-      default: throw ArgumentError('Unknown GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult: $value');
+      case 'failed':
+        return GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult
+            .failed;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult.failed: return 'failed';
+      case GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult.failed:
+        return 'failed';
     }
   }
 
@@ -216,16 +275,22 @@ enum GetVercelCiTaskLogsResponseTasksItemConclusionFailedResult {
 enum GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult {
   skipped;
 
-  static GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult fromJson(String value) {
+  static GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult fromJson(
+      String value) {
     switch (value) {
-      case 'skipped': return GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult.skipped;
-      default: throw ArgumentError('Unknown GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult: $value');
+      case 'skipped':
+        return GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult
+            .skipped;
+      default:
+        throw ArgumentError(
+            'Unknown GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult.skipped: return 'skipped';
+      case GetVercelCiTaskLogsResponseTasksItemConclusionSkippedResult.skipped:
+        return 'skipped';
     }
   }
 

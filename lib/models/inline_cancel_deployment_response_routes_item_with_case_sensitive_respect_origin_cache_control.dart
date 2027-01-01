@@ -5,316 +5,420 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl {
-
   final bool value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl.fromJson(bool value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl.fromJson(
+          bool value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl._(false);
-  static const true_ = CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl._(true);
+  static const false_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveRespectOriginCacheControl &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithHandleHandle {
-
   final String value;
 
   const CancelDeploymentResponseRoutesItemWithHandleHandle._(this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithHandleHandle.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithHandleHandle._(value);
+  factory CancelDeploymentResponseRoutesItemWithHandleHandle.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithHandleHandle._(value);
 
-  static const error = CancelDeploymentResponseRoutesItemWithHandleHandle._('error');
-  static const filesystem = CancelDeploymentResponseRoutesItemWithHandleHandle._('filesystem');
-  static const hit = CancelDeploymentResponseRoutesItemWithHandleHandle._('hit');
-  static const miss = CancelDeploymentResponseRoutesItemWithHandleHandle._('miss');
-  static const resource = CancelDeploymentResponseRoutesItemWithHandleHandle._('resource');
-  static const rewrite = CancelDeploymentResponseRoutesItemWithHandleHandle._('rewrite');
+  static const error =
+      CancelDeploymentResponseRoutesItemWithHandleHandle._('error');
+  static const filesystem =
+      CancelDeploymentResponseRoutesItemWithHandleHandle._('filesystem');
+  static const hit =
+      CancelDeploymentResponseRoutesItemWithHandleHandle._('hit');
+  static const miss =
+      CancelDeploymentResponseRoutesItemWithHandleHandle._('miss');
+  static const resource =
+      CancelDeploymentResponseRoutesItemWithHandleHandle._('resource');
+  static const rewrite =
+      CancelDeploymentResponseRoutesItemWithHandleHandle._('rewrite');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseRoutesItemWithHandleHandle && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseRoutesItemWithHandleHandle &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithContinueContinue {
-
   final bool value;
 
   const CancelDeploymentResponseRoutesItemWithContinueContinue._(this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithContinueContinue.fromJson(bool value) =>
-    CancelDeploymentResponseRoutesItemWithContinueContinue._(value);
+  factory CancelDeploymentResponseRoutesItemWithContinueContinue.fromJson(
+          bool value) =>
+      CancelDeploymentResponseRoutesItemWithContinueContinue._(value);
 
-  static const false_ = CancelDeploymentResponseRoutesItemWithContinueContinue._(false);
-  static const true_ = CancelDeploymentResponseRoutesItemWithContinueContinue._(true);
+  static const false_ =
+      CancelDeploymentResponseRoutesItemWithContinueContinue._(false);
+  static const true_ =
+      CancelDeploymentResponseRoutesItemWithContinueContinue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithContinueContinue && other.value == value;
+      other is CancelDeploymentResponseRoutesItemWithContinueContinue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithContinueMiddleware {
-
   final int value;
 
   const CancelDeploymentResponseRoutesItemWithContinueMiddleware._(this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithContinueMiddleware.fromJson(int value) =>
-    CancelDeploymentResponseRoutesItemWithContinueMiddleware._(value);
+  factory CancelDeploymentResponseRoutesItemWithContinueMiddleware.fromJson(
+          int value) =>
+      CancelDeploymentResponseRoutesItemWithContinueMiddleware._(value);
 
-  static const v0 = CancelDeploymentResponseRoutesItemWithContinueMiddleware._(0);
+  static const v0 =
+      CancelDeploymentResponseRoutesItemWithContinueMiddleware._(0);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithContinueMiddleware && other.value == value;
+      other is CancelDeploymentResponseRoutesItemWithContinueMiddleware &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no longer
 /// required.
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType
+          ._(value);
 
-  static const service = CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType._('service');
+  static const service =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType
+          ._('service');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveDestinationServiceType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType._(
+          value);
 
-  static const host = CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType._('host');
+  static const host =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType._(
+          'host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(
+          value);
 
-  static const cookie = CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._('cookie');
-  static const header = CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._('header');
-  static const query = CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._('query');
+  static const cookie =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(
+          'cookie');
+  static const header =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(
+          'header');
+  static const query =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType._(
+          'query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType._(
+          value);
 
-  static const host = CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType._('host');
+  static const host =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType._(
+          'host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType
+          ._(value);
 
-  static const cookie = CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType._('cookie');
-  static const header = CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType._('header');
-  static const query = CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType._('query');
+  static const cookie =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType
+          ._('cookie');
+  static const header =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType
+          ._('header');
+  static const query =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType
+          ._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveMissingItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+          ._(value);
 
-  static const append = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp._('append');
-  static const delete = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp._('delete');
-  static const set = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp._('set');
+  static const append =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+          ._('append');
+  static const delete =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+          ._('delete');
+  static const set =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp
+          ._('set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+          ._(value);
 
-  static const requestHeaders = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType._('request.headers');
-  static const requestQuery = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType._('request.query');
-  static const responseHeaders = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType._('response.headers');
+  static const requestHeaders =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+          ._('request.headers');
+  static const requestQuery =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+          ._('request.query');
+  static const responseHeaders =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType
+          ._('response.headers');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp
+          ._(value);
 
-  static const set = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp._('set');
+  static const set =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp
+          ._('set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType {
-
   final String value;
 
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType._(this.value);
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType._(
+      this.value);
 
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType.fromJson(String value) =>
-    CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType._(value);
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType.fromJson(
+          String value) =>
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType
+          ._(value);
 
-  static const requestPath = CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType._('request.path');
+  static const requestPath =
+      CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType
+          ._('request.path');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType && other.value == value;
+      other
+          is CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemRequestPathType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

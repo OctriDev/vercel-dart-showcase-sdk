@@ -5,85 +5,97 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards {
-
   final bool value;
 
-  const UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(this.value);
+  const UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(
+      this.value);
 
-  factory UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards.fromJson(bool value) =>
-    UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(value);
+  factory UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards.fromJson(
+          bool value) =>
+      UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(value);
 
-  static const false_ = UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(false);
-  static const true_ = UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(true);
+  static const false_ =
+      UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(false);
+  static const true_ =
+      UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards && other.value == value;
+      other is UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards {
-
   final bool value;
 
-  const UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(this.value);
+  const UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(
+      this.value);
 
-  factory UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards.fromJson(bool value) =>
-    UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(value);
+  factory UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards.fromJson(
+          bool value) =>
+      UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(value);
 
-  static const false_ = UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(false);
-  static const true_ = UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(true);
+  static const false_ =
+      UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(false);
+  static const true_ =
+      UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards && other.value == value;
+      other is UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the token was issued with RFC 9396 authorization details.
 final class UserEventPayloadV0HasAuthorizationDetails {
-
   final bool value;
 
   const UserEventPayloadV0HasAuthorizationDetails._(this.value);
 
   factory UserEventPayloadV0HasAuthorizationDetails.fromJson(bool value) =>
-    UserEventPayloadV0HasAuthorizationDetails._(value);
+      UserEventPayloadV0HasAuthorizationDetails._(value);
 
   static const false_ = UserEventPayloadV0HasAuthorizationDetails._(false);
   static const true_ = UserEventPayloadV0HasAuthorizationDetails._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadV0HasAuthorizationDetails && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadV0HasAuthorizationDetails &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// How the token was issued. Always `'manual'` for explicit PAT creation.
 final class UserEventPayloadV0Origin {
-
   final String value;
 
   const UserEventPayloadV0Origin._(this.value);
 
-  factory UserEventPayloadV0Origin.fromJson(String value) => UserEventPayloadV0Origin._(value);
+  factory UserEventPayloadV0Origin.fromJson(String value) =>
+      UserEventPayloadV0Origin._(value);
 
   static const app = UserEventPayloadV0Origin._('app');
   static const apple = UserEventPayloadV0Origin._('apple');
@@ -101,49 +113,56 @@ final class UserEventPayloadV0Origin {
   static const passkey = UserEventPayloadV0Origin._('passkey');
   static const saml = UserEventPayloadV0Origin._('saml');
   static const sms = UserEventPayloadV0Origin._('sms');
-  static const tokenExchangeOidc = UserEventPayloadV0Origin._('token-exchange-oidc');
+  static const tokenExchangeOidc =
+      UserEventPayloadV0Origin._('token-exchange-oidc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadV0Origin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadV0Origin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Present when `scope` is `'project'`.
 final class UserEventPayloadV0ProjectScope {
-
   final String value;
 
   const UserEventPayloadV0ProjectScope._(this.value);
 
-  factory UserEventPayloadV0ProjectScope.fromJson(String value) => UserEventPayloadV0ProjectScope._(value);
+  factory UserEventPayloadV0ProjectScope.fromJson(String value) =>
+      UserEventPayloadV0ProjectScope._(value);
 
   static const account = UserEventPayloadV0ProjectScope._('account');
   static const projectOnly = UserEventPayloadV0ProjectScope._('project-only');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadV0ProjectScope && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadV0ProjectScope && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Scope of the token: - `'user'`: full-account token (not tied to any team). - `'team'`: scoped to a single team. -
 /// `'project'`: scoped to a single project within a team.
 final class UserEventPayloadV0Scope {
-
   final String value;
 
   const UserEventPayloadV0Scope._(this.value);
 
-  factory UserEventPayloadV0Scope.fromJson(String value) => UserEventPayloadV0Scope._(value);
+  factory UserEventPayloadV0Scope.fromJson(String value) =>
+      UserEventPayloadV0Scope._(value);
 
   static const project = UserEventPayloadV0Scope._('project');
   static const team = UserEventPayloadV0Scope._('team');
@@ -151,125 +170,143 @@ final class UserEventPayloadV0Scope {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadV0Scope && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadV0Scope && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadV0Source {
-
   final String value;
 
   const UserEventPayloadV0Source._(this.value);
 
-  factory UserEventPayloadV0Source.fromJson(String value) => UserEventPayloadV0Source._(value);
+  factory UserEventPayloadV0Source.fromJson(String value) =>
+      UserEventPayloadV0Source._(value);
 
   static const v0 = UserEventPayloadV0Source._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadV0Source && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadV0Source && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The token prefix used when showing a safe checksum-style fingerprint.
 final class UserEventPayloadV0TokenPrefix {
-
   final String value;
 
   const UserEventPayloadV0TokenPrefix._(this.value);
 
-  factory UserEventPayloadV0TokenPrefix.fromJson(String value) => UserEventPayloadV0TokenPrefix._(value);
+  factory UserEventPayloadV0TokenPrefix.fromJson(String value) =>
+      UserEventPayloadV0TokenPrefix._(value);
 
   static const vcp = UserEventPayloadV0TokenPrefix._('vcp_');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadV0TokenPrefix && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadV0TokenPrefix && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadLogoutExpired {
-
   final bool value;
 
   const UserEventPayloadLogoutExpired._(this.value);
 
-  factory UserEventPayloadLogoutExpired.fromJson(bool value) => UserEventPayloadLogoutExpired._(value);
+  factory UserEventPayloadLogoutExpired.fromJson(bool value) =>
+      UserEventPayloadLogoutExpired._(value);
 
   static const false_ = UserEventPayloadLogoutExpired._(false);
   static const true_ = UserEventPayloadLogoutExpired._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutExpired && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutExpired && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadLogoutLeaked {
-
   final bool value;
 
   const UserEventPayloadLogoutLeaked._(this.value);
 
-  factory UserEventPayloadLogoutLeaked.fromJson(bool value) => UserEventPayloadLogoutLeaked._(value);
+  factory UserEventPayloadLogoutLeaked.fromJson(bool value) =>
+      UserEventPayloadLogoutLeaked._(value);
 
   static const false_ = UserEventPayloadLogoutLeaked._(false);
   static const true_ = UserEventPayloadLogoutLeaked._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutLeaked && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutLeaked && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadLogoutLogoutSource {
-
   final String value;
 
   const UserEventPayloadLogoutLogoutSource._(this.value);
 
-  factory UserEventPayloadLogoutLogoutSource.fromJson(String value) => UserEventPayloadLogoutLogoutSource._(value);
+  factory UserEventPayloadLogoutLogoutSource.fromJson(String value) =>
+      UserEventPayloadLogoutLogoutSource._(value);
 
   static const v0 = UserEventPayloadLogoutLogoutSource._('v0');
   static const vercel = UserEventPayloadLogoutLogoutSource._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutLogoutSource && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutLogoutSource && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadLogoutOrigin {
-
   final String value;
 
   const UserEventPayloadLogoutOrigin._(this.value);
 
-  factory UserEventPayloadLogoutOrigin.fromJson(String value) => UserEventPayloadLogoutOrigin._(value);
+  factory UserEventPayloadLogoutOrigin.fromJson(String value) =>
+      UserEventPayloadLogoutOrigin._(value);
 
   static const app = UserEventPayloadLogoutOrigin._('app');
   static const apple = UserEventPayloadLogoutOrigin._('apple');
@@ -287,14 +324,18 @@ final class UserEventPayloadLogoutOrigin {
   static const passkey = UserEventPayloadLogoutOrigin._('passkey');
   static const saml = UserEventPayloadLogoutOrigin._('saml');
   static const sms = UserEventPayloadLogoutOrigin._('sms');
-  static const tokenExchangeOidc = UserEventPayloadLogoutOrigin._('token-exchange-oidc');
+  static const tokenExchangeOidc =
+      UserEventPayloadLogoutOrigin._('token-exchange-oidc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLogoutOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLogoutOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

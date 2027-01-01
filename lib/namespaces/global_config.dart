@@ -6,13 +6,15 @@ part of '../vercel.dart';
 class GlobalConfigNamespace {
   final ClientConfig _config;
   GlobalConfigNamespace(ClientConfig config) : _config = config;
+
   /// Lists all Global Configs available to the authenticated user. Use `teamId` or `slug` to perform the request on
   /// behalf of a team. Each result includes its identifier, name, digest, item count, size, and timestamps.
   ///
   /// Returns all Global Configs.
   Future<List<GetEdgeConfigsResponseItem>> getEdgeConfigs(
       {String? teamId, String? slug, RequestOptions? requestOptions}) async {
-    return global_config_methods.getEdgeConfigs(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return global_config_methods.getEdgeConfigs(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Creates a Global Config for the authenticated user or specified team. Supply a `slug` that is at most 64
@@ -354,5 +356,4 @@ class GlobalConfigNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

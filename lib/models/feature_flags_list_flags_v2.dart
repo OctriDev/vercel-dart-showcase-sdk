@@ -9,45 +9,54 @@ sealed class ListFlagsV2ResponseDataItem extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListFlagsV2ResponseDataItem>(json, [
         () => ListFlagsV2ResponseDataItemFlag(Flag.fromJson(json)),
-        () => ListFlagsV2ResponseDataItemMarketplaceFlag(MarketplaceFlag.fromJson(json)),
+        () => ListFlagsV2ResponseDataItemMarketplaceFlag(
+            MarketplaceFlag.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["typeName"] is String && !const {
-        "flag",
-        "marketplaceFlag",
-      }.contains(json["typeName"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["typeName"] is String &&
+        !const {
+          "flag",
+          "marketplaceFlag",
+        }.contains(json["typeName"])) {
       return UnknownListFlagsV2ResponseDataItem(json);
     }
     throw FormatException("No variant matched for ListFlagsV2ResponseDataItem");
   }
 }
 
-final class ListFlagsV2ResponseDataItemFlag extends ListFlagsV2ResponseDataItem {
+final class ListFlagsV2ResponseDataItemFlag
+    extends ListFlagsV2ResponseDataItem {
   final Flag value;
   const ListFlagsV2ResponseDataItemFlag(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListFlagsV2ResponseDataItemMarketplaceFlag extends ListFlagsV2ResponseDataItem {
+final class ListFlagsV2ResponseDataItemMarketplaceFlag
+    extends ListFlagsV2ResponseDataItem {
   final MarketplaceFlag value;
   const ListFlagsV2ResponseDataItemMarketplaceFlag(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [ListFlagsV2ResponseDataItem] whose `typeName` names no branch this SDK knows, kept as received.
-final class UnknownListFlagsV2ResponseDataItem extends ListFlagsV2ResponseDataItem {
+final class UnknownListFlagsV2ResponseDataItem
+    extends ListFlagsV2ResponseDataItem {
   final Map<String, dynamic> raw;
   const UnknownListFlagsV2ResponseDataItem(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }
 
 /// The state of the flags to retrieve. Defaults to `active`.
 final class ListFlagsV2State {
-
   final String value;
 
   const ListFlagsV2State._(this.value);
@@ -59,10 +68,13 @@ final class ListFlagsV2State {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListFlagsV2State && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListFlagsV2State && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

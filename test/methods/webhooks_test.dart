@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/webhooks.dart' as webhooks_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 

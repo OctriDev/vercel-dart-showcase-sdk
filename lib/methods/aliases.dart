@@ -14,18 +14,19 @@ import '../types.dart';
 /// [id] The ID of the deployment the aliases should be listed for
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListAliasesForDeploymentResponse>
-    listAliasesForDeployment(ClientConfig config,
-        {required String id,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ListAliasesForDeploymentResponse> listAliasesForDeployment(
+    ClientConfig config,
+    {required String id,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListAliasesForDeploymentResponse>(
           'GET', '/v2/deployments/${SdkUtils.pathSegment('id', id)}/aliases',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listAliasesForDeployment',
-          fromJsonRaw: (value) => ListAliasesForDeploymentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListAliasesForDeploymentResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -61,7 +62,8 @@ Future<AssignAliasResponse> assignAlias(ClientConfig config,
             'redirect': SdkUtils.optional(redirect)
           },
           operationId: 'assignAlias',
-          fromJsonRaw: (value) => AssignAliasResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AssignAliasResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -108,7 +110,8 @@ Future<ListAliasesResponse> listAliases(ClientConfig config,
             'slug': slug
           },
           operationId: 'listAliases',
-          fromJsonRaw: (value) => ListAliasesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListAliasesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -147,7 +150,8 @@ Future<GetAliasResponse> getAlias(ClientConfig config,
             'slug': slug
           },
           operationId: 'getAlias',
-          fromJsonRaw: (value) => GetAliasResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetAliasResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -170,7 +174,8 @@ Future<DeleteAliasResponse> deleteAlias(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteAlias',
-          fromJsonRaw: (value) => DeleteAliasResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteAliasResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -198,7 +203,8 @@ Future<Map<String, Object?>> patchUrlProtectionBypass(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: SdkUtils.optional(body),
           operationId: 'patchUrlProtectionBypass',
-          fromJsonRaw: (value) => Map<String, dynamic>.from(value as Map).map((key, value) => MapEntry(key, value)),
+          fromJsonRaw: (value) => Map<String, dynamic>.from(value as Map)
+              .map((key, value) => MapEntry(key, value)),
           options: requestOptions))
       .data;
 }

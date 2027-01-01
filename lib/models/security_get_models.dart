@@ -3,7 +3,8 @@
 
 part of 'security_get.dart';
 
-class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue implements SdkJsonModel {
+class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue
+    implements SdkJsonModel {
   final String atMinute;
   final double avgRequests;
   final double stddevRequests;
@@ -18,7 +19,8 @@ class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomal
     required this.zscore,
   });
 
-  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue Function({
+  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue
+      Function({
     String atMinute,
     double avgRequests,
     double stddevRequests,
@@ -26,46 +28,67 @@ class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomal
     double zscore,
   }) get copyWith => _copyWith;
 
-  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue _copyWith({
+  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue
+      _copyWith({
     Object? atMinute = sdkOmittedValue,
     Object? avgRequests = sdkOmittedValue,
     Object? stddevRequests = sdkOmittedValue,
     Object? totalRequestsMinute = sdkOmittedValue,
     Object? zscore = sdkOmittedValue,
-  }) => GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue(
-    atMinute: identical(atMinute, sdkOmittedValue) ? this.atMinute : atMinute as String,
-    avgRequests: identical(avgRequests, sdkOmittedValue) ? this.avgRequests : avgRequests as double,
-    stddevRequests: identical(stddevRequests, sdkOmittedValue) ? this.stddevRequests : stddevRequests as double,
-    totalRequestsMinute: identical(
-      totalRequestsMinute,
-      sdkOmittedValue,
-    ) ? this.totalRequestsMinute : totalRequestsMinute as double,
-    zscore: identical(zscore, sdkOmittedValue) ? this.zscore : zscore as double,
-  );
+  }) =>
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue(
+            atMinute: identical(atMinute, sdkOmittedValue)
+                ? this.atMinute
+                : atMinute as String,
+            avgRequests: identical(avgRequests, sdkOmittedValue)
+                ? this.avgRequests
+                : avgRequests as double,
+            stddevRequests: identical(stddevRequests, sdkOmittedValue)
+                ? this.stddevRequests
+                : stddevRequests as double,
+            totalRequestsMinute: identical(
+              totalRequestsMinute,
+              sdkOmittedValue,
+            )
+                ? this.totalRequestsMinute
+                : totalRequestsMinute as double,
+            zscore: identical(zscore, sdkOmittedValue)
+                ? this.zscore
+                : zscore as double,
+          );
 
-  factory GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue(
-    atMinute: sdkRequired<String>(json['at_minute'] as String?, 'at_minute'),
-    avgRequests: sdkRequired<double>((json['avg_requests'] as num?)?.toDouble(), 'avg_requests'),
-    stddevRequests: sdkRequired<double>((json['stddev_requests'] as num?)?.toDouble(), 'stddev_requests'),
-    totalRequestsMinute: sdkRequired<double>(
-      (json['total_requests_minute'] as num?)?.toDouble(),
-      'total_requests_minute',
-    ),
-    zscore: sdkRequired<double>((json['zscore'] as num?)?.toDouble(), 'zscore'),
-  ), json);
+  factory GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue(
+            atMinute:
+                sdkRequired<String>(json['at_minute'] as String?, 'at_minute'),
+            avgRequests: sdkRequired<double>(
+                (json['avg_requests'] as num?)?.toDouble(), 'avg_requests'),
+            stddevRequests: sdkRequired<double>(
+                (json['stddev_requests'] as num?)?.toDouble(),
+                'stddev_requests'),
+            totalRequestsMinute: sdkRequired<double>(
+              (json['total_requests_minute'] as num?)?.toDouble(),
+              'total_requests_minute',
+            ),
+            zscore: sdkRequired<double>(
+                (json['zscore'] as num?)?.toDouble(), 'zscore'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'at_minute': atMinute,
-    'avg_requests': avgRequests,
-    'stddev_requests': stddevRequests,
-    'total_requests_minute': totalRequestsMinute,
-    'zscore': zscore,
-  };
+        'at_minute': atMinute,
+        'avg_requests': avgRequests,
+        'stddev_requests': stddevRequests,
+        'total_requests_minute': totalRequestsMinute,
+        'zscore': zscore,
+      };
 }
 
-class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue implements SdkJsonModel {
+class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue
+    implements SdkJsonModel {
   final String atMinute;
   final double totalReqs;
 
@@ -74,86 +97,126 @@ class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAl
     required this.totalReqs,
   });
 
-  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue Function({
+  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue
+      Function({
     String atMinute,
     double totalReqs,
   }) get copyWith => _copyWith;
 
-  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue _copyWith({
+  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue
+      _copyWith({
     Object? atMinute = sdkOmittedValue,
     Object? totalReqs = sdkOmittedValue,
-  }) => GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue(
-    atMinute: identical(atMinute, sdkOmittedValue) ? this.atMinute : atMinute as String,
-    totalReqs: identical(totalReqs, sdkOmittedValue) ? this.totalReqs : totalReqs as double,
-  );
+  }) =>
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue(
+            atMinute: identical(atMinute, sdkOmittedValue)
+                ? this.atMinute
+                : atMinute as String,
+            totalReqs: identical(totalReqs, sdkOmittedValue)
+                ? this.totalReqs
+                : totalReqs as double,
+          );
 
-  factory GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue(
-    atMinute: sdkRequired<String>(json['atMinute'] as String?, 'atMinute'),
-    totalReqs: sdkRequired<double>((json['totalReqs'] as num?)?.toDouble(), 'totalReqs'),
-  ), json);
+  factory GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue(
+            atMinute:
+                sdkRequired<String>(json['atMinute'] as String?, 'atMinute'),
+            totalReqs: sdkRequired<double>(
+                (json['totalReqs'] as num?)?.toDouble(), 'totalReqs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'atMinute': atMinute,
-    'totalReqs': totalReqs,
-  };
+        'atMinute': atMinute,
+        'totalReqs': totalReqs,
+      };
 }
 
-class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue implements SdkJsonModel {
-  final Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue>? anomalyAlerts;
-  final Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue>? ddosAlerts;
+class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue
+    implements SdkJsonModel {
+  final Map<String,
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue>?
+      anomalyAlerts;
+  final Map<String,
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue>?
+      ddosAlerts;
 
-  const GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue({this.anomalyAlerts, this.ddosAlerts});
+  const GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue(
+      {this.anomalyAlerts, this.ddosAlerts});
 
-  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue Function({
-    Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue>? anomalyAlerts,
-    Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue>? ddosAlerts,
+  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue
+      Function({
+    Map<String,
+            GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue>?
+        anomalyAlerts,
+    Map<String,
+            GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue>?
+        ddosAlerts,
   }) get copyWith => _copyWith;
 
-  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue _copyWith({
+  GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue
+      _copyWith({
     Object? anomalyAlerts = sdkOmittedValue,
     Object? ddosAlerts = sdkOmittedValue,
-  }) => GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue(
-    anomalyAlerts: identical(
-      anomalyAlerts,
-      sdkOmittedValue,
-    )
-      ? this.anomalyAlerts
-      : anomalyAlerts as Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue>?,
-    ddosAlerts: identical(
-      ddosAlerts,
-      sdkOmittedValue,
-    )
-      ? this.ddosAlerts
-      : ddosAlerts as Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue>?,
-  );
+  }) =>
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue(
+            anomalyAlerts: identical(
+              anomalyAlerts,
+              sdkOmittedValue,
+            )
+                ? this.anomalyAlerts
+                : anomalyAlerts as Map<String,
+                    GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue>?,
+            ddosAlerts: identical(
+              ddosAlerts,
+              sdkOmittedValue,
+            )
+                ? this.ddosAlerts
+                : ddosAlerts as Map<String,
+                    GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue>?,
+          );
 
-  factory GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue(
-    anomalyAlerts: json['anomalyAlerts'] == null ? null : Map<String, dynamic>.from(json['anomalyAlerts'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    ddosAlerts: json['ddosAlerts'] == null ? null : Map<String, dynamic>.from(json['ddosAlerts'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue(
+            anomalyAlerts: json['anomalyAlerts'] == null
+                ? null
+                : Map<String, dynamic>.from(json['anomalyAlerts'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            ddosAlerts: json['ddosAlerts'] == null
+                ? null
+                : Map<String, dynamic>.from(json['ddosAlerts'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueDdosAlertsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (anomalyAlerts case final value?) 'anomalyAlerts': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (ddosAlerts case final value?) 'ddosAlerts': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (anomalyAlerts case final value?)
+          'anomalyAlerts':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        if (ddosAlerts case final value?)
+          'ddosAlerts':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class GetActiveAttackStatusResponseObjectAnomaliesItem implements SdkJsonModel {
-  final Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue> affectedHostMap;
+  final Map<String,
+          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue>
+      affectedHostMap;
   final double atMinute;
   final double? endTime;
   final String ownerId;
@@ -172,7 +235,9 @@ class GetActiveAttackStatusResponseObjectAnomaliesItem implements SdkJsonModel {
   });
 
   GetActiveAttackStatusResponseObjectAnomaliesItem Function({
-    Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue> affectedHostMap,
+    Map<String,
+            GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue>
+        affectedHostMap,
     double atMinute,
     double? endTime,
     String ownerId,
@@ -189,50 +254,74 @@ class GetActiveAttackStatusResponseObjectAnomaliesItem implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? startTime = sdkOmittedValue,
     Object? state = sdkOmittedValue,
-  }) => GetActiveAttackStatusResponseObjectAnomaliesItem(
-    affectedHostMap: identical(
-      affectedHostMap,
-      sdkOmittedValue,
-    )
-      ? this.affectedHostMap
-      : affectedHostMap as Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue>,
-    atMinute: identical(atMinute, sdkOmittedValue) ? this.atMinute : atMinute as double,
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as double?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as double,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String?,
-  );
-
-  factory GetActiveAttackStatusResponseObjectAnomaliesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetActiveAttackStatusResponseObjectAnomaliesItem(
-    affectedHostMap: sdkRequired<Map<String, GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue>>(
-      json['affectedHostMap'] == null ? null : Map<String, dynamic>.from(json['affectedHostMap'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue.fromJson(value as Map<String, dynamic>),
+  }) =>
+      GetActiveAttackStatusResponseObjectAnomaliesItem(
+        affectedHostMap: identical(
+          affectedHostMap,
+          sdkOmittedValue,
         )
-      ),
-      'affectedHostMap',
-    ),
-    atMinute: sdkRequired<double>((json['atMinute'] as num?)?.toDouble(), 'atMinute'),
-    endTime: (json['endTime'] as num?)?.toDouble(),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    startTime: sdkRequired<double>((json['startTime'] as num?)?.toDouble(), 'startTime'),
-    state: json['state'] as String?,
-  ), json);
+            ? this.affectedHostMap
+            : affectedHostMap as Map<String,
+                GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue>,
+        atMinute: identical(atMinute, sdkOmittedValue)
+            ? this.atMinute
+            : atMinute as double,
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as double?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as double,
+        state:
+            identical(state, sdkOmittedValue) ? this.state : state as String?,
+      );
+
+  factory GetActiveAttackStatusResponseObjectAnomaliesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetActiveAttackStatusResponseObjectAnomaliesItem(
+            affectedHostMap: sdkRequired<
+                Map<String,
+                    GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue>>(
+              json['affectedHostMap'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['affectedHostMap'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'affectedHostMap',
+            ),
+            atMinute: sdkRequired<double>(
+                (json['atMinute'] as num?)?.toDouble(), 'atMinute'),
+            endTime: (json['endTime'] as num?)?.toDouble(),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            startTime: sdkRequired<double>(
+                (json['startTime'] as num?)?.toDouble(), 'startTime'),
+            state: json['state'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'affectedHostMap': affectedHostMap.map((key, value) => MapEntry(key, value.toJson())),
-    'atMinute': atMinute,
-    'endTime': endTime,
-    'ownerId': ownerId,
-    'projectId': projectId,
-    'startTime': startTime,
-    if (state case final value?) 'state': value,
-  };
+        'affectedHostMap':
+            affectedHostMap.map((key, value) => MapEntry(key, value.toJson())),
+        'atMinute': atMinute,
+        'endTime': endTime,
+        'ownerId': ownerId,
+        'projectId': projectId,
+        'startTime': startTime,
+        if (state case final value?) 'state': value,
+      };
 }
 
 class GetActiveAttackStatusResponseObject implements SdkJsonModel {
@@ -240,33 +329,42 @@ class GetActiveAttackStatusResponseObject implements SdkJsonModel {
 
   const GetActiveAttackStatusResponseObject({required this.anomalies});
 
-  GetActiveAttackStatusResponseObject Function({
-    List<GetActiveAttackStatusResponseObjectAnomaliesItem> anomalies
-  }) get copyWith => _copyWith;
+  GetActiveAttackStatusResponseObject Function(
+          {List<GetActiveAttackStatusResponseObjectAnomaliesItem> anomalies})
+      get copyWith => _copyWith;
 
   GetActiveAttackStatusResponseObject _copyWith(
-    {Object? anomalies = sdkOmittedValue}
-  ) => GetActiveAttackStatusResponseObject(
-    anomalies: identical(
-      anomalies,
-      sdkOmittedValue,
-    ) ? this.anomalies : anomalies as List<GetActiveAttackStatusResponseObjectAnomaliesItem>,
-  );
+          {Object? anomalies = sdkOmittedValue}) =>
+      GetActiveAttackStatusResponseObject(
+        anomalies: identical(
+          anomalies,
+          sdkOmittedValue,
+        )
+            ? this.anomalies
+            : anomalies
+                as List<GetActiveAttackStatusResponseObjectAnomaliesItem>,
+      );
 
-  factory GetActiveAttackStatusResponseObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetActiveAttackStatusResponseObject(
-    anomalies: sdkRequired<List<GetActiveAttackStatusResponseObjectAnomaliesItem>>(
-      (json['anomalies'] as List?)?.map(
-        (e) => GetActiveAttackStatusResponseObjectAnomaliesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'anomalies',
-    ),
-  ), json);
+  factory GetActiveAttackStatusResponseObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetActiveAttackStatusResponseObject(
+            anomalies: sdkRequired<
+                List<GetActiveAttackStatusResponseObjectAnomaliesItem>>(
+              (json['anomalies'] as List?)
+                  ?.map((e) =>
+                      GetActiveAttackStatusResponseObjectAnomaliesItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'anomalies',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'anomalies': anomalies.map((item) => item.toJson()).toList(),
-  };
+        'anomalies': anomalies.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class GetActiveAttackStatusResponse extends SdkUnion {
@@ -275,27 +373,36 @@ sealed class GetActiveAttackStatusResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = GetActiveAttackStatusResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetActiveAttackStatusResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetActiveAttackStatusResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return GetActiveAttackStatusResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return GetActiveAttackStatusResponseMap(Map<String, Object?>.from(json));
+    }
     try {
       return GetActiveAttackStatusResponseObjectModel(
-        GetActiveAttackStatusResponseObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetActiveAttackStatusResponseObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetActiveAttackStatusResponse");
+    throw FormatException(
+        "No variant matched for GetActiveAttackStatusResponse");
   }
 }
 
-final class GetActiveAttackStatusResponseMap extends GetActiveAttackStatusResponse {
+final class GetActiveAttackStatusResponseMap
+    extends GetActiveAttackStatusResponse {
   final Map<String, Object?> value;
   const GetActiveAttackStatusResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetActiveAttackStatusResponseObjectModel extends GetActiveAttackStatusResponse {
+final class GetActiveAttackStatusResponseObjectModel
+    extends GetActiveAttackStatusResponse {
   final GetActiveAttackStatusResponseObject value;
   const GetActiveAttackStatusResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

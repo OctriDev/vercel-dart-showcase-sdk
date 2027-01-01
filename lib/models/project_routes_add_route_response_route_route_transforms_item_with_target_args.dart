@@ -3,27 +3,36 @@
 
 part of 'project_routes_add.dart';
 
-sealed class AddRouteResponseRouteRouteTransformsItemWithTargetArgs extends SdkUnion {
+sealed class AddRouteResponseRouteRouteTransformsItemWithTargetArgs
+    extends SdkUnion {
   const AddRouteResponseRouteRouteTransformsItemWithTargetArgs();
-  factory AddRouteResponseRouteRouteTransformsItemWithTargetArgs.fromJson(Object? json) {
-    if (json is String) { return AddRouteResponseRouteRouteTransformsItemWithTargetArgsString(json); }
-    if (json is List) {
-      return AddRouteResponseRouteRouteTransformsItemWithTargetArgsList(json.map((item) => item as String).toList());
+  factory AddRouteResponseRouteRouteTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
+    if (json is String) {
+      return AddRouteResponseRouteRouteTransformsItemWithTargetArgsString(json);
     }
-    throw FormatException("No variant matched for AddRouteResponseRouteRouteTransformsItemWithTargetArgs");
+    if (json is List) {
+      return AddRouteResponseRouteRouteTransformsItemWithTargetArgsList(
+          json.map((item) => item as String).toList());
+    }
+    throw FormatException(
+        "No variant matched for AddRouteResponseRouteRouteTransformsItemWithTargetArgs");
   }
 }
 
 final class AddRouteResponseRouteRouteTransformsItemWithTargetArgsString
-  extends AddRouteResponseRouteRouteTransformsItemWithTargetArgs {
+    extends AddRouteResponseRouteRouteTransformsItemWithTargetArgs {
   final String value;
-  const AddRouteResponseRouteRouteTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const AddRouteResponseRouteRouteTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class AddRouteResponseRouteRouteTransformsItemWithTargetArgsList
-  extends AddRouteResponseRouteRouteTransformsItemWithTargetArgs {
+    extends AddRouteResponseRouteRouteTransformsItemWithTargetArgs {
   final List<String> value;
   const AddRouteResponseRouteRouteTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

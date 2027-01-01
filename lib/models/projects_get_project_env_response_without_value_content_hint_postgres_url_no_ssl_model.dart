@@ -4,22 +4,29 @@
 part of 'projects_get.dart';
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
-  final GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret value;
-  const GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithoutValueContentHint {
+  final GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret
+      value;
+  const GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString value;
-  const GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

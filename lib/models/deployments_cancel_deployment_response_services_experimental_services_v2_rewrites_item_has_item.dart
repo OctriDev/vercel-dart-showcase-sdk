@@ -3,61 +3,85 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType type;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue value;
+class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType
+      type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue
+      value;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost({
     required this.type,
     required this.value,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType type,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue value,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost
+      Function({
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType
+        type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue
+        value,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost(
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue>(
-      json['value'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue.fromJson(json['value'])
-        : null,
-      'value',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost(
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue>(
+              json['value'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostValue
+                      .fromJson(json['value'])
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+    implements SdkJsonModel {
   final String key;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType type;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue? value;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType
+      type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?
+      value;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey({
     required this.key,
@@ -65,84 +89,108 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasI
     this.value,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+      Function({
     String key,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType type,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue? value,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType
+        type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?
+        value,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        'key': key,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
-sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem extends SdkUnion {
+sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem>(
-        json,
-        [
-          () => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(
-            CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost.fromJson(json)
-          ),
-          () => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(
-            CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem>(
+          json, [
+        () => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost
+                .fromJson(json)),
+        () => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHost
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItem {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKey
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemHasItemWithKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

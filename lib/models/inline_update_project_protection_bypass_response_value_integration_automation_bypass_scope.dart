@@ -8,18 +8,22 @@ enum UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutoma
   integrationAutomationBypass;
 
   static UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'integration-automation-bypass': return UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope: $value'
-      );
+      case 'integration-automation-bypass':
+        return UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass: return 'integration-automation-bypass';
+      case UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass:
+        return 'integration-automation-bypass';
     }
   }
 
@@ -32,44 +36,58 @@ enum UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutoma
 /// field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one must be the
 /// env var.
 final class UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar {
-
   final bool value;
 
-  const UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar._(this.value);
+  const UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+      this.value);
 
-  factory UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(bool value) =>
-    UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar._(value);
+  factory UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(
+          bool value) =>
+      UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar
+          ._(value);
 
-  static const false_ = UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar._(false);
-  static const true_ = UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar._(true);
+  static const false_ =
+      UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar
+          ._(false);
+  static const true_ =
+      UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar && other.value == value;
+      other
+          is UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassIsEnvVar &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope {
   automationBypass;
 
-  static UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope fromJson(String value) {
+  static UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope
+      fromJson(String value) {
     switch (value) {
-      case 'automation-bypass': return UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope.automationBypass;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope: $value'
-      );
+      case 'automation-bypass':
+        return UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope.automationBypass: return 'automation-bypass';
+      case UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass:
+        return 'automation-bypass';
     }
   }
 
@@ -78,74 +96,103 @@ enum UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypassS
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem {
-
   final String value;
 
-  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._(this.value);
+  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._(
+      this.value);
 
-  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem.fromJson(String value) =>
-    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._(value);
+  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem.fromJson(
+          String value) =>
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._(value);
 
-  static const git = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._('git');
-  static const cli = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._('cli');
-  static const restApi = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._('rest-api');
-  static const deployHook = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._('deploy-hook');
-  static const integration = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._('integration');
-  static const v0 = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem._('v0');
+  static const git =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._('git');
+  static const cli =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._('cli');
+  static const restApi =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._('rest-api');
+  static const deployHook =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._('deploy-hook');
+  static const integration =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._('integration');
+  static const v0 =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem
+          ._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem && other.value == value;
+      other
+          is UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const production = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget._('production');
-  static const preview = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget._('preview');
+  static const production =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
+  static const preview =
+      UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType {
   system;
 
   static UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'system': return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -157,18 +204,22 @@ enum UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironments
   custom;
 
   static UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -177,45 +228,58 @@ enum UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironments
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const production = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget._('production');
-  static const preview = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget._('preview');
+  static const production =
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
+  static const preview =
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType
+      fromJson(String value) {
     switch (value) {
-      case 'system': return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -226,18 +290,23 @@ enum UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSys
 enum UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -246,72 +315,93 @@ enum UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCus
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider {
-
   final String value;
 
-  const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider._(this.value);
+  const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider._(
+      this.value);
 
-  factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider.fromJson(String value) =>
-    UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider._(value);
+  factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider.fromJson(
+          String value) =>
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider
+          ._(value);
 
-  static const github = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider._('github');
-  static const bitbucket = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider._('bitbucket');
+  static const github =
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider
+          ._('github');
+  static const bitbucket =
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider
+          ._('bitbucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider && other.value == value;
+      other
+          is UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider {
-
   final String value;
 
-  const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider._(this.value);
+  const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider._(
+      this.value);
 
-  factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider.fromJson(String value) =>
-    UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider._(value);
+  factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider.fromJson(
+          String value) =>
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider
+          ._(value);
 
-  static const gitlab = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider._('gitlab');
+  static const gitlab =
+      UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider
+          ._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider && other.value == value;
+      other
+          is UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset {
-
   final bool value;
 
-  const UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(this.value);
+  const UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(
+      this.value);
 
-  factory UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset.fromJson(bool value) =>
-    UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(value);
+  factory UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset.fromJson(
+          bool value) =>
+      UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(value);
 
-  static const false_ = UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(false);
-  static const true_ = UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(true);
+  static const false_ =
+      UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(false);
+  static const true_ =
+      UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset && other.value == value;
+      other is UpdateProjectResponseAliasItemDeploymentAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

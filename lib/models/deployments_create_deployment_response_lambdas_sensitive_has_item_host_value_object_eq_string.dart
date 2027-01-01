@@ -4,31 +4,37 @@
 part of 'deployments_create_deployment_response.dart';
 
 sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq();
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqString(json);
+      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqDouble(json.toDouble());
+      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq");
   }
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqString
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq {
   final String value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqDouble
-  extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq {
+    extends CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEq {
   final double value;
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

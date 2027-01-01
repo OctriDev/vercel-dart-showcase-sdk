@@ -4,35 +4,39 @@
 part of 'security_get_security.dart';
 
 sealed class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders
-  extends SdkUnion {
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders();
-  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPresetModel(
-        GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPreset.fromJson(json as String)
-      );
+          GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersList
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPresetModel
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders {
-  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPreset value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeaders {
+  final GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPreset
+      value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemActionMitigateLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

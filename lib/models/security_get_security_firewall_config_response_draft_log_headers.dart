@@ -5,29 +5,34 @@ part of 'security_get_security.dart';
 
 sealed class GetSecurityFirewallConfigResponseDraftLogHeaders extends SdkUnion {
   const GetSecurityFirewallConfigResponseDraftLogHeaders();
-  factory GetSecurityFirewallConfigResponseDraftLogHeaders.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseDraftLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetSecurityFirewallConfigResponseDraftLogHeadersList(json.map((item) => item as String).toList());
+      return GetSecurityFirewallConfigResponseDraftLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return GetSecurityFirewallConfigResponseDraftLogHeadersPresetModel(
-        GetSecurityFirewallConfigResponseDraftLogHeadersPreset.fromJson(json as String)
-      );
+          GetSecurityFirewallConfigResponseDraftLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetSecurityFirewallConfigResponseDraftLogHeaders");
+    throw FormatException(
+        "No variant matched for GetSecurityFirewallConfigResponseDraftLogHeaders");
   }
 }
 
 final class GetSecurityFirewallConfigResponseDraftLogHeadersList
-  extends GetSecurityFirewallConfigResponseDraftLogHeaders {
+    extends GetSecurityFirewallConfigResponseDraftLogHeaders {
   final List<String> value;
   const GetSecurityFirewallConfigResponseDraftLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseDraftLogHeadersPresetModel
-  extends GetSecurityFirewallConfigResponseDraftLogHeaders {
+    extends GetSecurityFirewallConfigResponseDraftLogHeaders {
   final GetSecurityFirewallConfigResponseDraftLogHeadersPreset value;
   const GetSecurityFirewallConfigResponseDraftLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

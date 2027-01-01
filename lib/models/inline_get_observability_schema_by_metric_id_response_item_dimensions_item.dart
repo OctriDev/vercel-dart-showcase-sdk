@@ -4,7 +4,8 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetObservabilitySchemaByMetricIdResponseItemDimensionsItem implements SdkJsonModel {
+class GetObservabilitySchemaByMetricIdResponseItemDimensionsItem
+    implements SdkJsonModel {
   final String? description;
   final String label;
   final String name;
@@ -25,32 +26,39 @@ class GetObservabilitySchemaByMetricIdResponseItemDimensionsItem implements SdkJ
     Object? description = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetObservabilitySchemaByMetricIdResponseItemDimensionsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      GetObservabilitySchemaByMetricIdResponseItemDimensionsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory GetObservabilitySchemaByMetricIdResponseItemDimensionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetObservabilitySchemaByMetricIdResponseItemDimensionsItem(
-    description: json['description'] as String?,
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetObservabilitySchemaByMetricIdResponseItemDimensionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetObservabilitySchemaByMetricIdResponseItemDimensionsItem(
+            description: json['description'] as String?,
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'label': label,
-    'name': name,
-  };
+        if (description case final value?) 'description': value,
+        'label': label,
+        'name': name,
+      };
 }
 
 class GetObservabilitySchemaByMetricIdResponseItem implements SdkJsonModel {
   final List<String> aggregations;
   final String defaultAggregation;
   final String description;
-  final List<GetObservabilitySchemaByMetricIdResponseItemDimensionsItem> dimensions;
+  final List<GetObservabilitySchemaByMetricIdResponseItemDimensionsItem>
+      dimensions;
   final String id;
   final String unit;
 
@@ -79,61 +87,84 @@ class GetObservabilitySchemaByMetricIdResponseItem implements SdkJsonModel {
     Object? dimensions = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? unit = sdkOmittedValue,
-  }) => GetObservabilitySchemaByMetricIdResponseItem(
-    aggregations: identical(aggregations, sdkOmittedValue) ? this.aggregations : aggregations as List<String>,
-    defaultAggregation: identical(
-      defaultAggregation,
-      sdkOmittedValue,
-    ) ? this.defaultAggregation : defaultAggregation as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    dimensions: identical(
-      dimensions,
-      sdkOmittedValue,
-    ) ? this.dimensions : dimensions as List<GetObservabilitySchemaByMetricIdResponseItemDimensionsItem>,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    unit: identical(unit, sdkOmittedValue) ? this.unit : unit as String,
-  );
+  }) =>
+      GetObservabilitySchemaByMetricIdResponseItem(
+        aggregations: identical(aggregations, sdkOmittedValue)
+            ? this.aggregations
+            : aggregations as List<String>,
+        defaultAggregation: identical(
+          defaultAggregation,
+          sdkOmittedValue,
+        )
+            ? this.defaultAggregation
+            : defaultAggregation as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        dimensions: identical(
+          dimensions,
+          sdkOmittedValue,
+        )
+            ? this.dimensions
+            : dimensions as List<
+                GetObservabilitySchemaByMetricIdResponseItemDimensionsItem>,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        unit: identical(unit, sdkOmittedValue) ? this.unit : unit as String,
+      );
 
-  factory GetObservabilitySchemaByMetricIdResponseItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetObservabilitySchemaByMetricIdResponseItem(
-    aggregations: sdkRequired<List<String>>(
-      (json['aggregations'] as List?)?.map((e) => e as String).toList(),
-      'aggregations',
-    ),
-    defaultAggregation: sdkRequired<String>(json['defaultAggregation'] as String?, 'defaultAggregation'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    dimensions: sdkRequired<List<GetObservabilitySchemaByMetricIdResponseItemDimensionsItem>>(
-      (json['dimensions'] as List?)?.map(
-        (e) => GetObservabilitySchemaByMetricIdResponseItemDimensionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'dimensions',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    unit: sdkRequired<String>(json['unit'] as String?, 'unit'),
-  ), json);
+  factory GetObservabilitySchemaByMetricIdResponseItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetObservabilitySchemaByMetricIdResponseItem(
+            aggregations: sdkRequired<List<String>>(
+              (json['aggregations'] as List?)?.map((e) => e as String).toList(),
+              'aggregations',
+            ),
+            defaultAggregation: sdkRequired<String>(
+                json['defaultAggregation'] as String?, 'defaultAggregation'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            dimensions: sdkRequired<
+                List<
+                    GetObservabilitySchemaByMetricIdResponseItemDimensionsItem>>(
+              (json['dimensions'] as List?)
+                  ?.map((e) =>
+                      GetObservabilitySchemaByMetricIdResponseItemDimensionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'dimensions',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            unit: sdkRequired<String>(json['unit'] as String?, 'unit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aggregations': aggregations,
-    'defaultAggregation': defaultAggregation,
-    'description': description,
-    'dimensions': dimensions.map((item) => item.toJson()).toList(),
-    'id': id,
-    'unit': unit,
-  };
+        'aggregations': aggregations,
+        'defaultAggregation': defaultAggregation,
+        'description': description,
+        'dimensions': dimensions.map((item) => item.toJson()).toList(),
+        'id': id,
+        'unit': unit,
+      };
 }
 
 class AddProjectMemberRequestBody implements SdkJsonModel {
   /// The ID of the team member that should be added to this project.
   final String? uid;
+
   /// The username of the team member that should be added to this project.
   final String? username;
+
   /// The email of the team member that should be added to this project.
   final String? email;
+
   /// The project role of the member that will be added.
   final AddProjectMemberRequestBodyRole role;
 
-  const AddProjectMemberRequestBody({this.uid, this.username, this.email, required this.role});
+  const AddProjectMemberRequestBody(
+      {this.uid, this.username, this.email, required this.role});
 
   AddProjectMemberRequestBody Function({
     String? uid,
@@ -147,30 +178,42 @@ class AddProjectMemberRequestBody implements SdkJsonModel {
     Object? username = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => AddProjectMemberRequestBody(
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as AddProjectMemberRequestBodyRole,
-  );
+  }) =>
+      AddProjectMemberRequestBody(
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as AddProjectMemberRequestBodyRole,
+      );
 
-  factory AddProjectMemberRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AddProjectMemberRequestBody(
-    uid: json['uid'] as String?,
-    username: json['username'] as String?,
-    email: json['email'] as String?,
-    role: sdkRequired<AddProjectMemberRequestBodyRole>(
-      json['role'] != null ? AddProjectMemberRequestBodyRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-  ), json);
+  factory AddProjectMemberRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddProjectMemberRequestBody(
+            uid: json['uid'] as String?,
+            username: json['username'] as String?,
+            email: json['email'] as String?,
+            role: sdkRequired<AddProjectMemberRequestBodyRole>(
+              json['role'] != null
+                  ? AddProjectMemberRequestBodyRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (uid case final value?) 'uid': value,
-    if (username case final value?) 'username': value,
-    if (email case final value?) 'email': value,
-    'role': role.toJson(),
-  };
+        if (uid case final value?) 'uid': value,
+        if (username case final value?) 'username': value,
+        if (email case final value?) 'email': value,
+        'role': role.toJson(),
+      };
 }
 
 /// Responds with the project ID on success.
@@ -181,18 +224,22 @@ class AddProjectMemberResponse implements SdkJsonModel {
 
   AddProjectMemberResponse Function({String id}) get copyWith => _copyWith;
 
-  AddProjectMemberResponse _copyWith({Object? id = sdkOmittedValue}) => AddProjectMemberResponse(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  AddProjectMemberResponse _copyWith({Object? id = sdkOmittedValue}) =>
+      AddProjectMemberResponse(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory AddProjectMemberResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AddProjectMemberResponse(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory AddProjectMemberResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddProjectMemberResponse(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class RemoveProjectMemberResponse implements SdkJsonModel {
@@ -202,18 +249,22 @@ class RemoveProjectMemberResponse implements SdkJsonModel {
 
   RemoveProjectMemberResponse Function({String id}) get copyWith => _copyWith;
 
-  RemoveProjectMemberResponse _copyWith({Object? id = sdkOmittedValue}) => RemoveProjectMemberResponse(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  RemoveProjectMemberResponse _copyWith({Object? id = sdkOmittedValue}) =>
+      RemoveProjectMemberResponse(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory RemoveProjectMemberResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RemoveProjectMemberResponse(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory RemoveProjectMemberResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RemoveProjectMemberResponse(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class StageRoutesRequestBodyRoutesItemRouteHasItem implements SdkJsonModel {
@@ -221,7 +272,8 @@ class StageRoutesRequestBodyRoutesItemRouteHasItem implements SdkJsonModel {
   final String? key;
   final String? value;
 
-  const StageRoutesRequestBodyRoutesItemRouteHasItem({this.type, this.key, this.value});
+  const StageRoutesRequestBodyRoutesItemRouteHasItem(
+      {this.type, this.key, this.value});
 
   StageRoutesRequestBodyRoutesItemRouteHasItem Function({
     StageRoutesRequestBodyRoutesItemRouteHasItemType? type,
@@ -233,27 +285,35 @@ class StageRoutesRequestBodyRoutesItemRouteHasItem implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => StageRoutesRequestBodyRoutesItemRouteHasItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as StageRoutesRequestBodyRoutesItemRouteHasItemType?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      StageRoutesRequestBodyRoutesItemRouteHasItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as StageRoutesRequestBodyRoutesItemRouteHasItemType?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory StageRoutesRequestBodyRoutesItemRouteHasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StageRoutesRequestBodyRoutesItemRouteHasItem(
-    type: json['type'] != null
-      ? StageRoutesRequestBodyRoutesItemRouteHasItemType.fromJson(json['type'] as String)
-      : null,
-    key: json['key'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory StageRoutesRequestBodyRoutesItemRouteHasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          StageRoutesRequestBodyRoutesItemRouteHasItem(
+            type: json['type'] != null
+                ? StageRoutesRequestBodyRoutesItemRouteHasItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            key: json['key'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value.toJson(),
-    if (key case final value?) 'key': value,
-    if (value case final value?) 'value': value,
-  };
+        if (type case final value?) 'type': value.toJson(),
+        if (key case final value?) 'key': value,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class StageRoutesRequestBodyRoutesItemRouteMissingItem implements SdkJsonModel {
@@ -261,7 +321,8 @@ class StageRoutesRequestBodyRoutesItemRouteMissingItem implements SdkJsonModel {
   final String? key;
   final String? value;
 
-  const StageRoutesRequestBodyRoutesItemRouteMissingItem({this.type, this.key, this.value});
+  const StageRoutesRequestBodyRoutesItemRouteMissingItem(
+      {this.type, this.key, this.value});
 
   StageRoutesRequestBodyRoutesItemRouteMissingItem Function({
     StageRoutesRequestBodyRoutesItemRouteMissingItemType? type,
@@ -273,37 +334,47 @@ class StageRoutesRequestBodyRoutesItemRouteMissingItem implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => StageRoutesRequestBodyRoutesItemRouteMissingItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as StageRoutesRequestBodyRoutesItemRouteMissingItemType?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      StageRoutesRequestBodyRoutesItemRouteMissingItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as StageRoutesRequestBodyRoutesItemRouteMissingItemType?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory StageRoutesRequestBodyRoutesItemRouteMissingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StageRoutesRequestBodyRoutesItemRouteMissingItem(
-    type: json['type'] != null
-      ? StageRoutesRequestBodyRoutesItemRouteMissingItemType.fromJson(json['type'] as String)
-      : null,
-    key: json['key'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory StageRoutesRequestBodyRoutesItemRouteMissingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          StageRoutesRequestBodyRoutesItemRouteMissingItem(
+            type: json['type'] != null
+                ? StageRoutesRequestBodyRoutesItemRouteMissingItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            key: json['key'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value.toJson(),
-    if (key case final value?) 'key': value,
-    if (value case final value?) 'value': value,
-  };
+        if (type case final value?) 'type': value.toJson(),
+        if (key case final value?) 'key': value,
+        if (value case final value?) 'value': value,
+      };
 }
 
-class StageRoutesRequestBodyRoutesItemRouteTransformsItem implements SdkJsonModel {
+class StageRoutesRequestBodyRoutesItemRouteTransformsItem
+    implements SdkJsonModel {
   final StageRoutesRequestBodyRoutesItemRouteTransformsItemType? type;
   final StageRoutesRequestBodyRoutesItemRouteTransformsItemOp? op;
   final Map<String, dynamic>? target;
   final dynamic args;
   final List<String>? env;
 
-  const StageRoutesRequestBodyRoutesItemRouteTransformsItem({this.type, this.op, this.target, this.args, this.env});
+  const StageRoutesRequestBodyRoutesItemRouteTransformsItem(
+      {this.type, this.op, this.target, this.args, this.env});
 
   StageRoutesRequestBodyRoutesItemRouteTransformsItem Function({
     StageRoutesRequestBodyRoutesItemRouteTransformsItemType? type,
@@ -319,36 +390,50 @@ class StageRoutesRequestBodyRoutesItemRouteTransformsItem implements SdkJsonMode
     Object? target = sdkOmittedValue,
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
-  }) => StageRoutesRequestBodyRoutesItemRouteTransformsItem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as StageRoutesRequestBodyRoutesItemRouteTransformsItemType?,
-    op: identical(op, sdkOmittedValue) ? this.op : op as StageRoutesRequestBodyRoutesItemRouteTransformsItemOp?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as Map<String, dynamic>?,
-    args: identical(args, sdkOmittedValue) ? this.args : args as dynamic,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-  );
+  }) =>
+      StageRoutesRequestBodyRoutesItemRouteTransformsItem(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as StageRoutesRequestBodyRoutesItemRouteTransformsItemType?,
+        op: identical(op, sdkOmittedValue)
+            ? this.op
+            : op as StageRoutesRequestBodyRoutesItemRouteTransformsItemOp?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as Map<String, dynamic>?,
+        args: identical(args, sdkOmittedValue) ? this.args : args as dynamic,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
+      );
 
-  factory StageRoutesRequestBodyRoutesItemRouteTransformsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StageRoutesRequestBodyRoutesItemRouteTransformsItem(
-    type: json['type'] != null
-      ? StageRoutesRequestBodyRoutesItemRouteTransformsItemType.fromJson(json['type'] as String)
-      : null,
-    op: json['op'] != null
-      ? StageRoutesRequestBodyRoutesItemRouteTransformsItemOp.fromJson(json['op'] as String)
-      : null,
-    target: json['target'] == null ? null : json['target'] as Map<String, dynamic>,
-    args: json['args'],
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory StageRoutesRequestBodyRoutesItemRouteTransformsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          StageRoutesRequestBodyRoutesItemRouteTransformsItem(
+            type: json['type'] != null
+                ? StageRoutesRequestBodyRoutesItemRouteTransformsItemType
+                    .fromJson(json['type'] as String)
+                : null,
+            op: json['op'] != null
+                ? StageRoutesRequestBodyRoutesItemRouteTransformsItemOp
+                    .fromJson(json['op'] as String)
+                : null,
+            target: json['target'] == null
+                ? null
+                : json['target'] as Map<String, dynamic>,
+            args: json['args'],
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value.toJson(),
-    if (op case final value?) 'op': value.toJson(),
-    if (target case final value?) 'target': value,
-    if (args case final value?) 'args': value,
-    if (env case final value?) 'env': value,
-  };
+        if (type case final value?) 'type': value.toJson(),
+        if (op case final value?) 'op': value.toJson(),
+        if (target case final value?) 'target': value,
+        if (args case final value?) 'args': value,
+        if (env case final value?) 'env': value,
+      };
 }

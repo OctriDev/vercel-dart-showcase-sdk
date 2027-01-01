@@ -3,75 +3,110 @@
 
 part of 'deployments_get_deployments.dart';
 
-sealed class GetDeploymentsResponseDeploymentsItemAliasAssigned extends SdkUnion {
+sealed class GetDeploymentsResponseDeploymentsItemAliasAssigned
+    extends SdkUnion {
   const GetDeploymentsResponseDeploymentsItemAliasAssigned();
-  factory GetDeploymentsResponseDeploymentsItemAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return GetDeploymentsResponseDeploymentsItemAliasAssignedDouble(json.toDouble()); }
+  factory GetDeploymentsResponseDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return GetDeploymentsResponseDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return GetDeploymentsResponseDeploymentsItemAliasAssignedPresetModel(
-        GetDeploymentsResponseDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          GetDeploymentsResponseDeploymentsItemAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentsResponseDeploymentsItemAliasAssigned");
+    throw FormatException(
+        "No variant matched for GetDeploymentsResponseDeploymentsItemAliasAssigned");
   }
 }
 
 final class GetDeploymentsResponseDeploymentsItemAliasAssignedDouble
-  extends GetDeploymentsResponseDeploymentsItemAliasAssigned {
+    extends GetDeploymentsResponseDeploymentsItemAliasAssigned {
   final double value;
   const GetDeploymentsResponseDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentsResponseDeploymentsItemAliasAssignedPresetModel
-  extends GetDeploymentsResponseDeploymentsItemAliasAssigned {
+    extends GetDeploymentsResponseDeploymentsItemAliasAssigned {
   final GetDeploymentsResponseDeploymentsItemAliasAssignedPreset value;
-  const GetDeploymentsResponseDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDeploymentsResponseDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class GetDeploymentsResponseDeploymentsItemAttributionGitUserId extends SdkUnion {
+sealed class GetDeploymentsResponseDeploymentsItemAttributionGitUserId
+    extends SdkUnion {
   const GetDeploymentsResponseDeploymentsItemAttributionGitUserId();
-  factory GetDeploymentsResponseDeploymentsItemAttributionGitUserId.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentsResponseDeploymentsItemAttributionGitUserIdString(json); }
-    if (json is num) { return GetDeploymentsResponseDeploymentsItemAttributionGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDeploymentsResponseDeploymentsItemAttributionGitUserId");
+  factory GetDeploymentsResponseDeploymentsItemAttributionGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentsResponseDeploymentsItemAttributionGitUserIdString(
+          json);
+    }
+    if (json is num) {
+      return GetDeploymentsResponseDeploymentsItemAttributionGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDeploymentsResponseDeploymentsItemAttributionGitUserId");
   }
 }
 
 final class GetDeploymentsResponseDeploymentsItemAttributionGitUserIdString
-  extends GetDeploymentsResponseDeploymentsItemAttributionGitUserId {
+    extends GetDeploymentsResponseDeploymentsItemAttributionGitUserId {
   final String value;
-  const GetDeploymentsResponseDeploymentsItemAttributionGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentsResponseDeploymentsItemAttributionGitUserIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentsResponseDeploymentsItemAttributionGitUserIdDouble
-  extends GetDeploymentsResponseDeploymentsItemAttributionGitUserId {
+    extends GetDeploymentsResponseDeploymentsItemAttributionGitUserId {
   final double value;
-  const GetDeploymentsResponseDeploymentsItemAttributionGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentsResponseDeploymentsItemAttributionGitUserIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
-sealed class GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId extends SdkUnion {
+sealed class GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId
+    extends SdkUnion {
   const GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId();
-  factory GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdString(json); }
-    if (json is num) { return GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId");
+  factory GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdString(
+          json);
+    }
+    if (json is num) {
+      return GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId");
   }
 }
 
 final class GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdString
-  extends GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId {
+    extends GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId {
   final String value;
-  const GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdDouble
-  extends GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId {
+    extends GetDeploymentsResponseDeploymentsItemSeatBlockGitUserId {
   final double value;
-  const GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentsResponseDeploymentsItemSeatBlockGitUserIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

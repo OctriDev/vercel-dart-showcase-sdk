@@ -8,7 +8,8 @@ class UserEventPayloadWithTotpVerified implements SdkJsonModel {
   final UserEventPayloadWithTotpVerifiedEnabled enabled;
   final UserEventPayloadWithTotpVerifiedTotpVerified totpVerified;
 
-  const UserEventPayloadWithTotpVerified({required this.enabled, required this.totpVerified});
+  const UserEventPayloadWithTotpVerified(
+      {required this.enabled, required this.totpVerified});
 
   UserEventPayloadWithTotpVerified Function({
     UserEventPayloadWithTotpVerifiedEnabled enabled,
@@ -18,38 +19,54 @@ class UserEventPayloadWithTotpVerified implements SdkJsonModel {
   UserEventPayloadWithTotpVerified _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? totpVerified = sdkOmittedValue,
-  }) => UserEventPayloadWithTotpVerified(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as UserEventPayloadWithTotpVerifiedEnabled,
-    totpVerified: identical(
-      totpVerified,
-      sdkOmittedValue,
-    ) ? this.totpVerified : totpVerified as UserEventPayloadWithTotpVerifiedTotpVerified,
-  );
+  }) =>
+      UserEventPayloadWithTotpVerified(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as UserEventPayloadWithTotpVerifiedEnabled,
+        totpVerified: identical(
+          totpVerified,
+          sdkOmittedValue,
+        )
+            ? this.totpVerified
+            : totpVerified as UserEventPayloadWithTotpVerifiedTotpVerified,
+      );
 
-  factory UserEventPayloadWithTotpVerified.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithTotpVerified(
-    enabled: sdkRequired<UserEventPayloadWithTotpVerifiedEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithTotpVerifiedEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    totpVerified: sdkRequired<UserEventPayloadWithTotpVerifiedTotpVerified>(
-      json['totpVerified'] != null
-        ? UserEventPayloadWithTotpVerifiedTotpVerified.fromJson(json['totpVerified'] as bool)
-        : null,
-      'totpVerified',
-    ),
-  ), json);
+  factory UserEventPayloadWithTotpVerified.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithTotpVerified(
+            enabled: sdkRequired<UserEventPayloadWithTotpVerifiedEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithTotpVerifiedEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            totpVerified:
+                sdkRequired<UserEventPayloadWithTotpVerifiedTotpVerified>(
+              json['totpVerified'] != null
+                  ? UserEventPayloadWithTotpVerifiedTotpVerified.fromJson(
+                      json['totpVerified'] as bool)
+                  : null,
+              'totpVerified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'totpVerified': totpVerified.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'totpVerified': totpVerified.toJson(),
+      };
 }
 
-class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext implements SdkJsonModel {
-  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled enabled;
-  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified totpVerified;
+class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext
+    implements SdkJsonModel {
+  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled
+      enabled;
+  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified
+      totpVerified;
 
   const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext({
     required this.enabled,
@@ -57,50 +74,69 @@ class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext implements 
   });
 
   UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext Function({
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled enabled,
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified totpVerified,
+    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled
+        enabled,
+    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified
+        totpVerified,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? totpVerified = sdkOmittedValue,
-  }) => UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled,
-    totpVerified: identical(
-      totpVerified,
-      sdkOmittedValue,
-    ) ? this.totpVerified : totpVerified as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified,
-  );
+  }) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled,
+        totpVerified: identical(
+          totpVerified,
+          sdkOmittedValue,
+        )
+            ? this.totpVerified
+            : totpVerified
+                as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified,
+      );
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext(
-    enabled: sdkRequired<UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    totpVerified: sdkRequired<UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified>(
-      json['totpVerified'] != null
-        ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified.fromJson(json['totpVerified'] as bool)
-        : null,
-      'totpVerified',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext(
+            enabled: sdkRequired<
+                UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            totpVerified: sdkRequired<
+                UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified>(
+              json['totpVerified'] != null
+                  ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified
+                      .fromJson(json['totpVerified'] as bool)
+                  : null,
+              'totpVerified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'totpVerified': totpVerified.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'totpVerified': totpVerified.toJson(),
+      };
 }
 
-class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious implements SdkJsonModel {
-  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled enabled;
-  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified totpVerified;
+class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious
+    implements SdkJsonModel {
+  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled
+      enabled;
+  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified
+      totpVerified;
 
   const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious({
     required this.enabled,
@@ -108,55 +144,72 @@ class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious impleme
   });
 
   UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious Function({
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled enabled,
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified totpVerified,
+    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled
+        enabled,
+    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified
+        totpVerified,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? totpVerified = sdkOmittedValue,
-  }) => UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled,
-    totpVerified: identical(
-      totpVerified,
-      sdkOmittedValue,
-    )
-      ? this.totpVerified
-      : totpVerified as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified,
-  );
+  }) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled,
+        totpVerified: identical(
+          totpVerified,
+          sdkOmittedValue,
+        )
+            ? this.totpVerified
+            : totpVerified
+                as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified,
+      );
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious(
-    enabled: sdkRequired<UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    totpVerified: sdkRequired<UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified>(
-      json['totpVerified'] != null
-        ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified.fromJson(json['totpVerified'] as bool)
-        : null,
-      'totpVerified',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious(
+            enabled: sdkRequired<
+                UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            totpVerified: sdkRequired<
+                UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified>(
+              json['totpVerified'] != null
+                  ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified
+                      .fromJson(json['totpVerified'] as bool)
+                  : null,
+              'totpVerified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'totpVerified': totpVerified.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'totpVerified': totpVerified.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious implements SdkJsonModel {
+class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious
+    implements SdkJsonModel {
   final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext next;
-  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious previous;
+  final UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious
+      previous;
 
-  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious({required this.next, required this.previous});
+  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious(
+      {required this.next, required this.previous});
 
   UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious Function({
     UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext next,
@@ -166,38 +219,52 @@ class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious implements SdkJ
   UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious _copyWith({
     Object? next = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
-  }) => UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious(
-    next: identical(
-      next,
-      sdkOmittedValue,
-    ) ? this.next : next as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious,
-  );
+  }) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious(
+        next: identical(
+          next,
+          sdkOmittedValue,
+        )
+            ? this.next
+            : next
+                as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious,
+      );
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious(
-    next: sdkRequired<UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious(
+            next: sdkRequired<
+                UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNext
+                      .fromJson(json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+      };
 }
 
 class UserEventPayloadGoogleDecision implements SdkJsonModel {
@@ -233,67 +300,96 @@ class UserEventPayloadGoogleDecision implements SdkJsonModel {
     Object? emailVerified = sdkOmittedValue,
     Object? hostedDomainMatch = sdkOmittedValue,
     Object? mxOutcome = sdkOmittedValue,
-  }) => UserEventPayloadGoogleDecision(
-    authoritative: identical(
-      authoritative,
-      sdkOmittedValue,
-    ) ? this.authoritative : authoritative as UserEventPayloadGoogleDecisionAuthoritative,
-    basis: identical(basis, sdkOmittedValue) ? this.basis : basis as UserEventPayloadGoogleDecisionBasis,
-    emailDomain: identical(emailDomain, sdkOmittedValue) ? this.emailDomain : emailDomain as String,
-    emailVerified: identical(
-      emailVerified,
-      sdkOmittedValue,
-    ) ? this.emailVerified : emailVerified as UserEventPayloadGoogleDecisionEmailVerified,
-    hostedDomainMatch: identical(
-      hostedDomainMatch,
-      sdkOmittedValue,
-    ) ? this.hostedDomainMatch : hostedDomainMatch as UserEventPayloadGoogleDecisionHostedDomainMatch,
-    mxOutcome: identical(
-      mxOutcome,
-      sdkOmittedValue,
-    ) ? this.mxOutcome : mxOutcome as UserEventPayloadGoogleDecisionMxOutcome,
-  );
+  }) =>
+      UserEventPayloadGoogleDecision(
+        authoritative: identical(
+          authoritative,
+          sdkOmittedValue,
+        )
+            ? this.authoritative
+            : authoritative as UserEventPayloadGoogleDecisionAuthoritative,
+        basis: identical(basis, sdkOmittedValue)
+            ? this.basis
+            : basis as UserEventPayloadGoogleDecisionBasis,
+        emailDomain: identical(emailDomain, sdkOmittedValue)
+            ? this.emailDomain
+            : emailDomain as String,
+        emailVerified: identical(
+          emailVerified,
+          sdkOmittedValue,
+        )
+            ? this.emailVerified
+            : emailVerified as UserEventPayloadGoogleDecisionEmailVerified,
+        hostedDomainMatch: identical(
+          hostedDomainMatch,
+          sdkOmittedValue,
+        )
+            ? this.hostedDomainMatch
+            : hostedDomainMatch
+                as UserEventPayloadGoogleDecisionHostedDomainMatch,
+        mxOutcome: identical(
+          mxOutcome,
+          sdkOmittedValue,
+        )
+            ? this.mxOutcome
+            : mxOutcome as UserEventPayloadGoogleDecisionMxOutcome,
+      );
 
   factory UserEventPayloadGoogleDecision.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadGoogleDecision(
-    authoritative: sdkRequired<UserEventPayloadGoogleDecisionAuthoritative>(
-      json['authoritative'] != null
-        ? UserEventPayloadGoogleDecisionAuthoritative.fromJson(json['authoritative'] as bool)
-        : null,
-      'authoritative',
-    ),
-    basis: sdkRequired<UserEventPayloadGoogleDecisionBasis>(
-      json['basis'] != null ? UserEventPayloadGoogleDecisionBasis.fromJson(json['basis'] as String) : null,
-      'basis',
-    ),
-    emailDomain: sdkRequired<String>(json['emailDomain'] as String?, 'emailDomain'),
-    emailVerified: sdkRequired<UserEventPayloadGoogleDecisionEmailVerified>(
-      json['emailVerified'] != null
-        ? UserEventPayloadGoogleDecisionEmailVerified.fromJson(json['emailVerified'] as bool)
-        : null,
-      'emailVerified',
-    ),
-    hostedDomainMatch: sdkRequired<UserEventPayloadGoogleDecisionHostedDomainMatch>(
-      json['hostedDomainMatch'] != null
-        ? UserEventPayloadGoogleDecisionHostedDomainMatch.fromJson(json['hostedDomainMatch'] as bool)
-        : null,
-      'hostedDomainMatch',
-    ),
-    mxOutcome: sdkRequired<UserEventPayloadGoogleDecisionMxOutcome>(
-      json['mxOutcome'] != null ? UserEventPayloadGoogleDecisionMxOutcome.fromJson(json['mxOutcome'] as String) : null,
-      'mxOutcome',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadGoogleDecision(
+            authoritative:
+                sdkRequired<UserEventPayloadGoogleDecisionAuthoritative>(
+              json['authoritative'] != null
+                  ? UserEventPayloadGoogleDecisionAuthoritative.fromJson(
+                      json['authoritative'] as bool)
+                  : null,
+              'authoritative',
+            ),
+            basis: sdkRequired<UserEventPayloadGoogleDecisionBasis>(
+              json['basis'] != null
+                  ? UserEventPayloadGoogleDecisionBasis.fromJson(
+                      json['basis'] as String)
+                  : null,
+              'basis',
+            ),
+            emailDomain: sdkRequired<String>(
+                json['emailDomain'] as String?, 'emailDomain'),
+            emailVerified:
+                sdkRequired<UserEventPayloadGoogleDecisionEmailVerified>(
+              json['emailVerified'] != null
+                  ? UserEventPayloadGoogleDecisionEmailVerified.fromJson(
+                      json['emailVerified'] as bool)
+                  : null,
+              'emailVerified',
+            ),
+            hostedDomainMatch:
+                sdkRequired<UserEventPayloadGoogleDecisionHostedDomainMatch>(
+              json['hostedDomainMatch'] != null
+                  ? UserEventPayloadGoogleDecisionHostedDomainMatch.fromJson(
+                      json['hostedDomainMatch'] as bool)
+                  : null,
+              'hostedDomainMatch',
+            ),
+            mxOutcome: sdkRequired<UserEventPayloadGoogleDecisionMxOutcome>(
+              json['mxOutcome'] != null
+                  ? UserEventPayloadGoogleDecisionMxOutcome.fromJson(
+                      json['mxOutcome'] as String)
+                  : null,
+              'mxOutcome',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'authoritative': authoritative.toJson(),
-    'basis': basis.toJson(),
-    'emailDomain': emailDomain,
-    'emailVerified': emailVerified.toJson(),
-    'hostedDomainMatch': hostedDomainMatch.toJson(),
-    'mxOutcome': mxOutcome.toJson(),
-  };
+        'authoritative': authoritative.toJson(),
+        'basis': basis.toJson(),
+        'emailDomain': emailDomain,
+        'emailVerified': emailVerified.toJson(),
+        'hostedDomainMatch': hostedDomainMatch.toJson(),
+        'mxOutcome': mxOutcome.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -322,41 +418,61 @@ class UserEventPayloadGoogle implements SdkJsonModel {
     Object? outcome = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
     Object? providerSubjectId = sdkOmittedValue,
-  }) => UserEventPayloadGoogle(
-    decision: identical(decision, sdkOmittedValue) ? this.decision : decision as UserEventPayloadGoogleDecision,
-    outcome: identical(outcome, sdkOmittedValue) ? this.outcome : outcome as UserEventPayloadGoogleOutcome,
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as UserEventPayloadGoogleProvider,
-    providerSubjectId: identical(
-      providerSubjectId,
-      sdkOmittedValue,
-    ) ? this.providerSubjectId : providerSubjectId as String,
-  );
+  }) =>
+      UserEventPayloadGoogle(
+        decision: identical(decision, sdkOmittedValue)
+            ? this.decision
+            : decision as UserEventPayloadGoogleDecision,
+        outcome: identical(outcome, sdkOmittedValue)
+            ? this.outcome
+            : outcome as UserEventPayloadGoogleOutcome,
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as UserEventPayloadGoogleProvider,
+        providerSubjectId: identical(
+          providerSubjectId,
+          sdkOmittedValue,
+        )
+            ? this.providerSubjectId
+            : providerSubjectId as String,
+      );
 
-  factory UserEventPayloadGoogle.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadGoogle(
-    decision: sdkRequired<UserEventPayloadGoogleDecision>(
-      json['decision'] != null ? UserEventPayloadGoogleDecision.fromJson(
-        json['decision'] as Map<String, dynamic>
-      ) : null,
-      'decision',
-    ),
-    outcome: sdkRequired<UserEventPayloadGoogleOutcome>(
-      json['outcome'] != null ? UserEventPayloadGoogleOutcome.fromJson(json['outcome'] as String) : null,
-      'outcome',
-    ),
-    provider: sdkRequired<UserEventPayloadGoogleProvider>(
-      json['provider'] != null ? UserEventPayloadGoogleProvider.fromJson(json['provider'] as String) : null,
-      'provider',
-    ),
-    providerSubjectId: sdkRequired<String>(json['providerSubjectId'] as String?, 'providerSubjectId'),
-  ), json);
+  factory UserEventPayloadGoogle.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadGoogle(
+            decision: sdkRequired<UserEventPayloadGoogleDecision>(
+              json['decision'] != null
+                  ? UserEventPayloadGoogleDecision.fromJson(
+                      json['decision'] as Map<String, dynamic>)
+                  : null,
+              'decision',
+            ),
+            outcome: sdkRequired<UserEventPayloadGoogleOutcome>(
+              json['outcome'] != null
+                  ? UserEventPayloadGoogleOutcome.fromJson(
+                      json['outcome'] as String)
+                  : null,
+              'outcome',
+            ),
+            provider: sdkRequired<UserEventPayloadGoogleProvider>(
+              json['provider'] != null
+                  ? UserEventPayloadGoogleProvider.fromJson(
+                      json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            providerSubjectId: sdkRequired<String>(
+                json['providerSubjectId'] as String?, 'providerSubjectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'decision': decision.toJson(),
-    'outcome': outcome.toJson(),
-    'provider': provider.toJson(),
-    'providerSubjectId': providerSubjectId,
-  };
+        'decision': decision.toJson(),
+        'outcome': outcome.toJson(),
+        'provider': provider.toJson(),
+        'providerSubjectId': providerSubjectId,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -364,35 +480,45 @@ class UserEventPayloadWithOnlyEmailAndPrevEmail implements SdkJsonModel {
   final String email;
   final String prevEmail;
 
-  const UserEventPayloadWithOnlyEmailAndPrevEmail({required this.email, required this.prevEmail});
+  const UserEventPayloadWithOnlyEmailAndPrevEmail(
+      {required this.email, required this.prevEmail});
 
-  UserEventPayloadWithOnlyEmailAndPrevEmail Function({String email, String prevEmail}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyEmailAndPrevEmail Function(
+      {String email, String prevEmail}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyEmailAndPrevEmail _copyWith({
     Object? email = sdkOmittedValue,
     Object? prevEmail = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyEmailAndPrevEmail(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    prevEmail: identical(prevEmail, sdkOmittedValue) ? this.prevEmail : prevEmail as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyEmailAndPrevEmail(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        prevEmail: identical(prevEmail, sdkOmittedValue)
+            ? this.prevEmail
+            : prevEmail as String,
+      );
 
-  factory UserEventPayloadWithOnlyEmailAndPrevEmail.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyEmailAndPrevEmail(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    prevEmail: sdkRequired<String>(json['prevEmail'] as String?, 'prevEmail'),
-  ), json);
+  factory UserEventPayloadWithOnlyEmailAndPrevEmail.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyEmailAndPrevEmail(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            prevEmail:
+                sdkRequired<String>(json['prevEmail'] as String?, 'prevEmail'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'prevEmail': prevEmail,
-  };
+        'email': email,
+        'prevEmail': prevEmail,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdminWithPrevEmail implements SdkJsonModel {
   final String email;
   final String prevEmail;
+
   /// Okta user id.
   final String actorId;
   final String? actorName;
@@ -420,44 +546,60 @@ class UserEventPayloadAdminWithPrevEmail implements SdkJsonModel {
     Object? actorId = sdkOmittedValue,
     Object? actorName = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithPrevEmail(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    prevEmail: identical(prevEmail, sdkOmittedValue) ? this.prevEmail : prevEmail as String,
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadAdminWithPrevEmailActorType,
-  );
+  }) =>
+      UserEventPayloadAdminWithPrevEmail(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        prevEmail: identical(prevEmail, sdkOmittedValue)
+            ? this.prevEmail
+            : prevEmail as String,
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorName: identical(actorName, sdkOmittedValue)
+            ? this.actorName
+            : actorName as String?,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType as UserEventPayloadAdminWithPrevEmailActorType,
+      );
 
-  factory UserEventPayloadAdminWithPrevEmail.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithPrevEmail(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    prevEmail: sdkRequired<String>(json['prevEmail'] as String?, 'prevEmail'),
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorName: json['actorName'] as String?,
-    actorType: sdkRequired<UserEventPayloadAdminWithPrevEmailActorType>(
-      json['actorType'] != null
-        ? UserEventPayloadAdminWithPrevEmailActorType.fromJson(json['actorType'] as String)
-        : null,
-      'actorType',
-    ),
-  ), json);
+  factory UserEventPayloadAdminWithPrevEmail.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithPrevEmail(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            prevEmail:
+                sdkRequired<String>(json['prevEmail'] as String?, 'prevEmail'),
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorName: json['actorName'] as String?,
+            actorType: sdkRequired<UserEventPayloadAdminWithPrevEmailActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithPrevEmailActorType.fromJson(
+                      json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'prevEmail': prevEmail,
-    'actorId': actorId,
-    if (actorName case final value?) 'actorName': value,
-    'actorType': actorType.toJson(),
-  };
+        'email': email,
+        'prevEmail': prevEmail,
+        'actorId': actorId,
+        if (actorName case final value?) 'actorName': value,
+        'actorType': actorType.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadAdminWithUsernameWithoutDeletedAt implements SdkJsonModel {
+class UserEventPayloadAdminWithUsernameWithoutDeletedAt
+    implements SdkJsonModel {
   final String username;
+
   /// Okta user id.
   final String actorId;
   final String? actorName;
@@ -482,34 +624,50 @@ class UserEventPayloadAdminWithUsernameWithoutDeletedAt implements SdkJsonModel 
     Object? actorId = sdkOmittedValue,
     Object? actorName = sdkOmittedValue,
     Object? actorType = sdkOmittedValue,
-  }) => UserEventPayloadAdminWithUsernameWithoutDeletedAt(
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String,
-    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
-    actorType: identical(
-      actorType,
-      sdkOmittedValue,
-    ) ? this.actorType : actorType as UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType,
-  );
+  }) =>
+      UserEventPayloadAdminWithUsernameWithoutDeletedAt(
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String,
+        actorName: identical(actorName, sdkOmittedValue)
+            ? this.actorName
+            : actorName as String?,
+        actorType: identical(
+          actorType,
+          sdkOmittedValue,
+        )
+            ? this.actorType
+            : actorType
+                as UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType,
+      );
 
-  factory UserEventPayloadAdminWithUsernameWithoutDeletedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadAdminWithUsernameWithoutDeletedAt(
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-    actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
-    actorName: json['actorName'] as String?,
-    actorType: sdkRequired<UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType>(
-      json['actorType'] != null
-        ? UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType.fromJson(json['actorType'] as String)
-        : null,
-      'actorType',
-    ),
-  ), json);
+  factory UserEventPayloadAdminWithUsernameWithoutDeletedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadAdminWithUsernameWithoutDeletedAt(
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+            actorId: sdkRequired<String>(json['actorId'] as String?, 'actorId'),
+            actorName: json['actorName'] as String?,
+            actorType: sdkRequired<
+                UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType>(
+              json['actorType'] != null
+                  ? UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType
+                      .fromJson(json['actorType'] as String)
+                  : null,
+              'actorType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'username': username,
-    'actorId': actorId,
-    if (actorName case final value?) 'actorName': value,
-    'actorType': actorType.toJson(),
-  };
+        'username': username,
+        'actorId': actorId,
+        if (actorName case final value?) 'actorName': value,
+        'actorType': actorType.toJson(),
+      };
 }

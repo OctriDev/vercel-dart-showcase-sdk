@@ -61,7 +61,8 @@ Future<void> dangerouslyDeleteByTags(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateItems('tags', tags, min: 1, max: 16);
   if (revalidationDeadlineSeconds != null) {
-    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds, min: 0, max: 31536000);
+    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds,
+        min: 0, max: 31536000);
   }
 
   return (await sdkRequest<void>(
@@ -74,7 +75,8 @@ Future<void> dangerouslyDeleteByTags(ClientConfig config,
           },
           body: {
             'tags': tags,
-            'revalidationDeadlineSeconds': SdkUtils.optional(revalidationDeadlineSeconds),
+            'revalidationDeadlineSeconds':
+                SdkUtils.optional(revalidationDeadlineSeconds),
             'target': SdkUtils.optional(target)
           },
           decoder: SdkResponseDecoder.empty,
@@ -136,7 +138,8 @@ Future<void> dangerouslyDeleteBySrcImages(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateItems('srcImages', srcImages, min: 1, max: 8);
   if (revalidationDeadlineSeconds != null) {
-    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds, min: 0, max: 31536000);
+    validateRange('revalidationDeadlineSeconds', revalidationDeadlineSeconds,
+        min: 0, max: 31536000);
   }
 
   return (await sdkRequest<void>(
@@ -149,7 +152,8 @@ Future<void> dangerouslyDeleteBySrcImages(ClientConfig config,
           },
           body: {
             'srcImages': srcImages,
-            'revalidationDeadlineSeconds': SdkUtils.optional(revalidationDeadlineSeconds)
+            'revalidationDeadlineSeconds':
+                SdkUtils.optional(revalidationDeadlineSeconds)
           },
           decoder: SdkResponseDecoder.empty,
           operationId: 'dangerouslyDeleteBySrcImages',

@@ -11,7 +11,9 @@ sealed class GetAuthUserResponseUser extends SdkUnion {
         () => GetAuthUserResponseUserAuthUser(AuthUser.fromJson(json)),
         () => GetAuthUserResponseUserLimited(AuthUserLimited.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for GetAuthUserResponseUser");
   }
@@ -20,11 +22,13 @@ sealed class GetAuthUserResponseUser extends SdkUnion {
 final class GetAuthUserResponseUserAuthUser extends GetAuthUserResponseUser {
   final AuthUser value;
   const GetAuthUserResponseUserAuthUser(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetAuthUserResponseUserLimited extends GetAuthUserResponseUser {
   final AuthUserLimited value;
   const GetAuthUserResponseUserLimited(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

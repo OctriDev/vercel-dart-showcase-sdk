@@ -4,98 +4,133 @@
 part of 'billing.dart';
 
 /// How the subscription change is applied to Orb.
-class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync implements SdkJsonModel {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode mode;
+class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync
+    implements SdkJsonModel {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode
+      mode;
 
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync({required this.mode});
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync(
+      {required this.mode});
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync Function({
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode mode
-  }) get copyWith => _copyWith;
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync Function(
+      {BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode
+          mode}) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync _copyWith(
-    {Object? mode = sdkOmittedValue}
-  ) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync(
-    mode: identical(
-      mode,
-      sdkOmittedValue,
-    ) ? this.mode : mode as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode,
-  );
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync
+      _copyWith({Object? mode = sdkOmittedValue}) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync(
+            mode: identical(
+              mode,
+              sdkOmittedValue,
+            )
+                ? this.mode
+                : mode
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync(
-    mode: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode>(
-      json['mode'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode.fromJson(json['mode'] as String)
-        : null,
-      'mode',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync(
+            mode: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode>(
+              json['mode'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode
+                      .fromJson(json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-  };
+        'mode': mode.toJson(),
+      };
 }
 
 /// How the subscription change is applied to Orb.
-class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync implements SdkJsonModel {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode mode;
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus status;
+class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync
+    implements SdkJsonModel {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode
+      mode;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus
+      status;
 
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync({
     required this.mode,
     required this.status,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync Function({
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode mode,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus status,
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync
+      Function({
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode
+        mode,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus
+        status,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync
+      _copyWith({
     Object? mode = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync(
-    mode: identical(
-      mode,
-      sdkOmittedValue,
-    ) ? this.mode : mode as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync(
+            mode: identical(
+              mode,
+              sdkOmittedValue,
+            )
+                ? this.mode
+                : mode
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode,
+            status: identical(
+              status,
+              sdkOmittedValue,
+            )
+                ? this.status
+                : status
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync(
-    mode: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode>(
-      json['mode'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode.fromJson(json['mode'] as String)
-        : null,
-      'mode',
-    ),
-    status: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus>(
-      json['status'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync(
+            mode: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode>(
+              json['mode'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncMode
+                      .fromJson(json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+            status: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus>(
+              json['status'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-    'status': status.toJson(),
-  };
+        'mode': mode.toJson(),
+        'status': status.toJson(),
+      };
 }
 
 /// How the subscription change is applied to Orb.
-class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded implements SdkJsonModel {
+class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded
+    implements SdkJsonModel {
   /// The ISO 8601 date-time that the subscription change was applied to Orb.
   final String appliedAt;
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode mode;
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus status;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode
+      mode;
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus
+      status;
 
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded({
     required this.appliedAt,
@@ -103,97 +138,128 @@ class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateS
     required this.status,
   });
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded Function({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded
+      Function({
     String appliedAt,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode mode,
-    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus status,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode
+        mode,
+    BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus
+        status,
   }) get copyWith => _copyWith;
 
-  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded _copyWith({
+  BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded
+      _copyWith({
     Object? appliedAt = sdkOmittedValue,
     Object? mode = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded(
-    appliedAt: identical(appliedAt, sdkOmittedValue) ? this.appliedAt : appliedAt as String,
-    mode: identical(
-      mode,
-      sdkOmittedValue,
-    ) ? this.mode : mode as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    )
-      ? this.status
-      : status as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus,
-  );
+  }) =>
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded(
+            appliedAt: identical(appliedAt, sdkOmittedValue)
+                ? this.appliedAt
+                : appliedAt as String,
+            mode: identical(
+              mode,
+              sdkOmittedValue,
+            )
+                ? this.mode
+                : mode
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode,
+            status: identical(
+              status,
+              sdkOmittedValue,
+            )
+                ? this.status
+                : status
+                    as BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus,
+          );
 
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded(
-    appliedAt: sdkRequired<String>(json['appliedAt'] as String?, 'appliedAt'),
-    mode: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode>(
-      json['mode'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode.fromJson(json['mode'] as String)
-        : null,
-      'mode',
-    ),
-    status: sdkRequired<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus>(
-      json['status'] != null
-        ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded(
+            appliedAt:
+                sdkRequired<String>(json['appliedAt'] as String?, 'appliedAt'),
+            mode: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode>(
+              json['mode'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededMode
+                      .fromJson(json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+            status: sdkRequired<
+                BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus>(
+              json['status'] != null
+                  ? BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'appliedAt': appliedAt,
-    'mode': mode.toJson(),
-    'status': status.toJson(),
-  };
+        'appliedAt': appliedAt,
+        'mode': mode.toJson(),
+        'status': status.toJson(),
+      };
 }
 
-sealed class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate extends SdkUnion {
+sealed class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate
+    extends SdkUnion {
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate();
-  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate.fromJson(Object? json) {
+  factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate>(
-        json,
-        [
-          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(
-            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync.fromJson(json)
-          ),
-          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(
-            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync.fromJson(json)
-          ),
-          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(
-            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate>(
+          json, [
+        () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync
+                .fromJson(json)),
+        () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync
+                .fromJson(json)),
+        () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate"
-    );
+        "No variant matched for BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate");
   }
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel
-  extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate {
-  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded value;
-  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate {
+  final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded
+      value;
+  const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

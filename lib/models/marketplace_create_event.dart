@@ -5,10 +5,12 @@ part of 'marketplace.dart';
 
 class CreateEventRequestEventInstallationUpdated implements SdkJsonModel {
   final CreateEventRequestEventInstallationUpdatedType type;
+
   /// The installation-level billing plan ID
   final String? billingPlanId;
 
-  const CreateEventRequestEventInstallationUpdated({required this.type, this.billingPlanId});
+  const CreateEventRequestEventInstallationUpdated(
+      {required this.type, this.billingPlanId});
 
   CreateEventRequestEventInstallationUpdated Function({
     CreateEventRequestEventInstallationUpdatedType type,
@@ -18,35 +20,49 @@ class CreateEventRequestEventInstallationUpdated implements SdkJsonModel {
   CreateEventRequestEventInstallationUpdated _copyWith({
     Object? type = sdkOmittedValue,
     Object? billingPlanId = sdkOmittedValue,
-  }) => CreateEventRequestEventInstallationUpdated(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateEventRequestEventInstallationUpdatedType,
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String?,
-  );
+  }) =>
+      CreateEventRequestEventInstallationUpdated(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateEventRequestEventInstallationUpdatedType,
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String?,
+      );
 
-  factory CreateEventRequestEventInstallationUpdated.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateEventRequestEventInstallationUpdated(
-    type: sdkRequired<CreateEventRequestEventInstallationUpdatedType>(
-      json['type'] != null ? CreateEventRequestEventInstallationUpdatedType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    billingPlanId: json['billingPlanId'] as String?,
-  ), json);
+  factory CreateEventRequestEventInstallationUpdated.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateEventRequestEventInstallationUpdated(
+            type: sdkRequired<CreateEventRequestEventInstallationUpdatedType>(
+              json['type'] != null
+                  ? CreateEventRequestEventInstallationUpdatedType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            billingPlanId: json['billingPlanId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    if (billingPlanId case final value?) 'billingPlanId': value,
-  };
+        'type': type.toJson(),
+        if (billingPlanId case final value?) 'billingPlanId': value,
+      };
 }
 
 class CreateEventRequestEventResourceUpdated implements SdkJsonModel {
   final CreateEventRequestEventResourceUpdatedType type;
+
   /// Partner-provided product slug or id
   final String? productId;
+
   /// Partner provided resource ID
   final String resourceId;
 
-  const CreateEventRequestEventResourceUpdated({required this.type, this.productId, required this.resourceId});
+  const CreateEventRequestEventResourceUpdated(
+      {required this.type, this.productId, required this.resourceId});
 
   CreateEventRequestEventResourceUpdated Function({
     CreateEventRequestEventResourceUpdatedType type,
@@ -58,28 +74,42 @@ class CreateEventRequestEventResourceUpdated implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? productId = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => CreateEventRequestEventResourceUpdated(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateEventRequestEventResourceUpdatedType,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String?,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-  );
+  }) =>
+      CreateEventRequestEventResourceUpdated(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateEventRequestEventResourceUpdatedType,
+        productId: identical(productId, sdkOmittedValue)
+            ? this.productId
+            : productId as String?,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+      );
 
-  factory CreateEventRequestEventResourceUpdated.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateEventRequestEventResourceUpdated(
-    type: sdkRequired<CreateEventRequestEventResourceUpdatedType>(
-      json['type'] != null ? CreateEventRequestEventResourceUpdatedType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    productId: json['productId'] as String?,
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-  ), json);
+  factory CreateEventRequestEventResourceUpdated.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateEventRequestEventResourceUpdated(
+            type: sdkRequired<CreateEventRequestEventResourceUpdatedType>(
+              json['type'] != null
+                  ? CreateEventRequestEventResourceUpdatedType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            productId: json['productId'] as String?,
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    if (productId case final value?) 'productId': value,
-    'resourceId': resourceId,
-  };
+        'type': type.toJson(),
+        if (productId case final value?) 'productId': value,
+        'resourceId': resourceId,
+      };
 }
 
 sealed class CreateEventRequestEvent extends SdkUnion {
@@ -88,24 +118,30 @@ sealed class CreateEventRequestEvent extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<CreateEventRequestEvent>(json, [
         () => CreateEventRequestEventInstallationUpdatedModel(
-          CreateEventRequestEventInstallationUpdated.fromJson(json)
-        ),
-        () => CreateEventRequestEventResourceUpdatedModel(CreateEventRequestEventResourceUpdated.fromJson(json)),
+            CreateEventRequestEventInstallationUpdated.fromJson(json)),
+        () => CreateEventRequestEventResourceUpdatedModel(
+            CreateEventRequestEventResourceUpdated.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for CreateEventRequestEvent");
   }
 }
 
-final class CreateEventRequestEventInstallationUpdatedModel extends CreateEventRequestEvent {
+final class CreateEventRequestEventInstallationUpdatedModel
+    extends CreateEventRequestEvent {
   final CreateEventRequestEventInstallationUpdated value;
   const CreateEventRequestEventInstallationUpdatedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateEventRequestEventResourceUpdatedModel extends CreateEventRequestEvent {
+final class CreateEventRequestEventResourceUpdatedModel
+    extends CreateEventRequestEvent {
   final CreateEventRequestEventResourceUpdated value;
   const CreateEventRequestEventResourceUpdatedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

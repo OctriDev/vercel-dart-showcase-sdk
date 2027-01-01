@@ -7,7 +7,8 @@ class AddRouteResponseRouteRouteMissingItemHost implements SdkJsonModel {
   final AddRouteResponseRouteRouteMissingItemHostType type;
   final AddRouteResponseRouteRouteMissingItemHostValue value;
 
-  const AddRouteResponseRouteRouteMissingItemHost({required this.type, required this.value});
+  const AddRouteResponseRouteRouteMissingItemHost(
+      {required this.type, required this.value});
 
   AddRouteResponseRouteRouteMissingItemHost Function({
     AddRouteResponseRouteRouteMissingItemHostType type,
@@ -17,28 +18,42 @@ class AddRouteResponseRouteRouteMissingItemHost implements SdkJsonModel {
   AddRouteResponseRouteRouteMissingItemHost _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => AddRouteResponseRouteRouteMissingItemHost(
-    type: identical(type, sdkOmittedValue) ? this.type : type as AddRouteResponseRouteRouteMissingItemHostType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as AddRouteResponseRouteRouteMissingItemHostValue,
-  );
+  }) =>
+      AddRouteResponseRouteRouteMissingItemHost(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as AddRouteResponseRouteRouteMissingItemHostType,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as AddRouteResponseRouteRouteMissingItemHostValue,
+      );
 
-  factory AddRouteResponseRouteRouteMissingItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddRouteResponseRouteRouteMissingItemHost(
-    type: sdkRequired<AddRouteResponseRouteRouteMissingItemHostType>(
-      json['type'] != null ? AddRouteResponseRouteRouteMissingItemHostType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: sdkRequired<AddRouteResponseRouteRouteMissingItemHostValue>(
-      json['value'] != null ? AddRouteResponseRouteRouteMissingItemHostValue.fromJson(json['value']) : null,
-      'value',
-    ),
-  ), json);
+  factory AddRouteResponseRouteRouteMissingItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddRouteResponseRouteRouteMissingItemHost(
+            type: sdkRequired<AddRouteResponseRouteRouteMissingItemHostType>(
+              json['type'] != null
+                  ? AddRouteResponseRouteRouteMissingItemHostType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<AddRouteResponseRouteRouteMissingItemHostValue>(
+              json['value'] != null
+                  ? AddRouteResponseRouteRouteMissingItemHostValue.fromJson(
+                      json['value'])
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
 class AddRouteResponseRouteRouteMissingItemWithKey implements SdkJsonModel {
@@ -46,7 +61,8 @@ class AddRouteResponseRouteRouteMissingItemWithKey implements SdkJsonModel {
   final AddRouteResponseRouteRouteMissingItemWithKeyType type;
   final AddRouteResponseRouteRouteMissingItemWithKeyValue? value;
 
-  const AddRouteResponseRouteRouteMissingItemWithKey({required this.key, required this.type, this.value});
+  const AddRouteResponseRouteRouteMissingItemWithKey(
+      {required this.key, required this.type, this.value});
 
   AddRouteResponseRouteRouteMissingItemWithKey Function({
     String key,
@@ -58,54 +74,76 @@ class AddRouteResponseRouteRouteMissingItemWithKey implements SdkJsonModel {
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => AddRouteResponseRouteRouteMissingItemWithKey(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as AddRouteResponseRouteRouteMissingItemWithKeyType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as AddRouteResponseRouteRouteMissingItemWithKeyValue?,
-  );
+  }) =>
+      AddRouteResponseRouteRouteMissingItemWithKey(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as AddRouteResponseRouteRouteMissingItemWithKeyType,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as AddRouteResponseRouteRouteMissingItemWithKeyValue?,
+      );
 
-  factory AddRouteResponseRouteRouteMissingItemWithKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddRouteResponseRouteRouteMissingItemWithKey(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    type: sdkRequired<AddRouteResponseRouteRouteMissingItemWithKeyType>(
-      json['type'] != null ? AddRouteResponseRouteRouteMissingItemWithKeyType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: json['value'] != null ? AddRouteResponseRouteRouteMissingItemWithKeyValue.fromJson(json['value']) : null,
-  ), json);
+  factory AddRouteResponseRouteRouteMissingItemWithKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddRouteResponseRouteRouteMissingItemWithKey(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            type: sdkRequired<AddRouteResponseRouteRouteMissingItemWithKeyType>(
+              json['type'] != null
+                  ? AddRouteResponseRouteRouteMissingItemWithKeyType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? AddRouteResponseRouteRouteMissingItemWithKeyValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        'key': key,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 sealed class AddRouteResponseRouteRouteMissingItem extends SdkUnion {
   const AddRouteResponseRouteRouteMissingItem();
   factory AddRouteResponseRouteRouteMissingItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<AddRouteResponseRouteRouteMissingItem>(json, [
-        () => AddRouteResponseRouteRouteMissingItemHostModel(AddRouteResponseRouteRouteMissingItemHost.fromJson(json)),
+      final closest =
+          sdkClosestMember<AddRouteResponseRouteRouteMissingItem>(json, [
+        () => AddRouteResponseRouteRouteMissingItemHostModel(
+            AddRouteResponseRouteRouteMissingItemHost.fromJson(json)),
         () => AddRouteResponseRouteRouteMissingItemWithKeyModel(
-          AddRouteResponseRouteRouteMissingItemWithKey.fromJson(json)
-        ),
+            AddRouteResponseRouteRouteMissingItemWithKey.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for AddRouteResponseRouteRouteMissingItem");
+    throw FormatException(
+        "No variant matched for AddRouteResponseRouteRouteMissingItem");
   }
 }
 
-final class AddRouteResponseRouteRouteMissingItemHostModel extends AddRouteResponseRouteRouteMissingItem {
+final class AddRouteResponseRouteRouteMissingItemHostModel
+    extends AddRouteResponseRouteRouteMissingItem {
   final AddRouteResponseRouteRouteMissingItemHost value;
   const AddRouteResponseRouteRouteMissingItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class AddRouteResponseRouteRouteMissingItemWithKeyModel extends AddRouteResponseRouteRouteMissingItem {
+final class AddRouteResponseRouteRouteMissingItemWithKeyModel
+    extends AddRouteResponseRouteRouteMissingItem {
   final AddRouteResponseRouteRouteMissingItemWithKey value;
   const AddRouteResponseRouteRouteMissingItemWithKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

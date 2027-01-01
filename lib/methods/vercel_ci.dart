@@ -15,14 +15,14 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetVercelCiRepositorySettingsResponse>
-    getVercelCiRepositorySettings(ClientConfig config,
-        {required GetVercelCiRepositorySettingsProvider provider,
-        required String organizationId,
-        required String repository,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetVercelCiRepositorySettingsResponse> getVercelCiRepositorySettings(
+    ClientConfig config,
+    {required GetVercelCiRepositorySettingsProvider provider,
+    required String organizationId,
+    required String repository,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetVercelCiRepositorySettingsResponse>(
           'GET', '/v1/vercel-ci/repository-settings',
           config: config,
@@ -34,13 +34,23 @@ Future<GetVercelCiRepositorySettingsResponse>
             'slug': slug
           },
           operationId: 'getVercelCiRepositorySettings',
-          fromJsonRaw: (value) => GetVercelCiRepositorySettingsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetVercelCiRepositorySettingsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiRepositorySettingsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiRepositorySettingsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiRepositorySettingsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiRepositorySettingsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                GetVercelCiRepositorySettingsUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiRepositorySettingsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) =>
+                GetVercelCiRepositorySettingsRateLimitError.fromJson(
+                    value as Map<String, dynamic>),
+            '500': (value) =>
+                GetVercelCiRepositorySettingsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -74,13 +84,23 @@ Future<UpdateVercelCiRepositorySettingsResponse>
           },
           body: {'ciEnabled': ciEnabled},
           operationId: 'updateVercelCiRepositorySettings',
-          fromJsonRaw: (value) => UpdateVercelCiRepositorySettingsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateVercelCiRepositorySettingsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => UpdateVercelCiRepositorySettingsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => UpdateVercelCiRepositorySettingsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => UpdateVercelCiRepositorySettingsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => UpdateVercelCiRepositorySettingsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                UpdateVercelCiRepositorySettingsUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                UpdateVercelCiRepositorySettingsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) =>
+                UpdateVercelCiRepositorySettingsRateLimitError.fromJson(
+                    value as Map<String, dynamic>),
+            '500': (value) =>
+                UpdateVercelCiRepositorySettingsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -100,24 +120,24 @@ Future<UpdateVercelCiRepositorySettingsResponse>
 /// [cursor] Pagination cursor from a previous response.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListVercelCiInvocationsResponse>
-    listVercelCiInvocations(ClientConfig config,
-        {ListVercelCiInvocationsProvider? provider,
-        String? repository,
-        String? branchName,
-        String? snapshot,
-        List<ListVercelCiInvocationsStatu>? status,
-        List<ListVercelCiInvocationsConclusion>? conclusion,
-        List<ListVercelCiInvocationsSource>? source,
-        String? authorGitHubId,
-        String? author,
-        double? createdAfter,
-        double? createdBefore,
-        double? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ListVercelCiInvocationsResponse> listVercelCiInvocations(
+    ClientConfig config,
+    {ListVercelCiInvocationsProvider? provider,
+    String? repository,
+    String? branchName,
+    String? snapshot,
+    List<ListVercelCiInvocationsStatu>? status,
+    List<ListVercelCiInvocationsConclusion>? conclusion,
+    List<ListVercelCiInvocationsSource>? source,
+    String? authorGitHubId,
+    String? author,
+    double? createdAfter,
+    double? createdBefore,
+    double? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (status != null) {
     validateItems('status', status, min: 1);
   }
@@ -149,13 +169,20 @@ Future<ListVercelCiInvocationsResponse>
             'slug': slug
           },
           operationId: 'listVercelCiInvocations',
-          fromJsonRaw: (value) => ListVercelCiInvocationsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListVercelCiInvocationsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiInvocationsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiInvocationsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiInvocationsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiInvocationsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => ListVercelCiInvocationsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiInvocationsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => ListVercelCiInvocationsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                ListVercelCiInvocationsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -190,13 +217,19 @@ Future<ListVercelCiBranchesResponse> listVercelCiBranches(ClientConfig config,
             'slug': slug
           },
           operationId: 'listVercelCiBranches',
-          fromJsonRaw: (value) => ListVercelCiBranchesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListVercelCiBranchesResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiBranchesUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiBranchesPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiBranchesRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiBranchesInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => ListVercelCiBranchesUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiBranchesPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => ListVercelCiBranchesRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => ListVercelCiBranchesInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -209,13 +242,13 @@ Future<ListVercelCiBranchesResponse> listVercelCiBranches(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<CreateVercelCiTaskAnalysisResponse>
-    createVercelCiTaskAnalysis(ClientConfig config,
-        {required String owner,
-        required String repo,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<CreateVercelCiTaskAnalysisResponse> createVercelCiTaskAnalysis(
+    ClientConfig config,
+    {required String owner,
+    required String repo,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   validateLength('owner', owner, max: 100);
   validateLength('repo', repo, max: 100);
 
@@ -225,13 +258,21 @@ Future<CreateVercelCiTaskAnalysisResponse>
           query: {'teamId': teamId, 'slug': slug},
           body: {'owner': owner, 'repo': repo},
           operationId: 'createVercelCiTaskAnalysis',
-          fromJsonRaw: (value) => CreateVercelCiTaskAnalysisResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateVercelCiTaskAnalysisResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => CreateVercelCiTaskAnalysisUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => CreateVercelCiTaskAnalysisPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => CreateVercelCiTaskAnalysisRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => CreateVercelCiTaskAnalysisInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                CreateVercelCiTaskAnalysisUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                CreateVercelCiTaskAnalysisPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => CreateVercelCiTaskAnalysisRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                CreateVercelCiTaskAnalysisInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -244,25 +285,33 @@ Future<CreateVercelCiTaskAnalysisResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetVercelCiTaskAnalysisResponse>
-    getVercelCiTaskAnalysis(ClientConfig config,
-        {required String analysisId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetVercelCiTaskAnalysisResponse>('GET',
+Future<GetVercelCiTaskAnalysisResponse> getVercelCiTaskAnalysis(
+    ClientConfig config,
+    {required String analysisId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetVercelCiTaskAnalysisResponse>(
+          'GET',
           '/v1/vercel-ci/task-analyses'
               '/${SdkUtils.pathSegment('analysisId', analysisId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiTaskAnalysis',
-          fromJsonRaw: (value) => GetVercelCiTaskAnalysisResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiTaskAnalysisResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiTaskAnalysisUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiTaskAnalysisPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiTaskAnalysisRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiTaskAnalysisInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => GetVercelCiTaskAnalysisUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiTaskAnalysisPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiTaskAnalysisRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                GetVercelCiTaskAnalysisInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -278,26 +327,39 @@ Future<GetVercelCiTaskAnalysisResponse>
 Future<CreateVercelCiTaskConfigurationPullRequestResponse>
     createVercelCiTaskConfigurationPullRequest(ClientConfig config,
         {required String analysisId,
-        required List<CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem> tasks,
+        required List<
+                CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem>
+            tasks,
         String? teamId,
         String? slug,
         RequestOptions? requestOptions}) async {
   validateItems('tasks', tasks, min: 1, max: 100);
 
-  return (await sdkRequest<CreateVercelCiTaskConfigurationPullRequestResponse>('POST',
+  return (await sdkRequest<CreateVercelCiTaskConfigurationPullRequestResponse>(
+          'POST',
           '/v1/vercel-ci/task-analyses'
               '/${SdkUtils.pathSegment('analysisId', analysisId)}/pull-request',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'tasks': tasks},
           operationId: 'createVercelCiTaskConfigurationPullRequest',
-          fromJsonRaw: (value) => CreateVercelCiTaskConfigurationPullRequestResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateVercelCiTaskConfigurationPullRequestResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => CreateVercelCiTaskConfigurationPullRequestUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => CreateVercelCiTaskConfigurationPullRequestRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => CreateVercelCiTaskConfigurationPullRequestInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                CreateVercelCiTaskConfigurationPullRequestUnauthorizedError
+                    .fromJson(value as Map<String, dynamic>),
+            '403': (value) =>
+                CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError
+                    .fromJson(value as Map<String, dynamic>),
+            '429': (value) =>
+                CreateVercelCiTaskConfigurationPullRequestRateLimitError
+                    .fromJson(value as Map<String, dynamic>),
+            '500': (value) =>
+                CreateVercelCiTaskConfigurationPullRequestInternalServerError
+                    .fromJson(value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -310,15 +372,16 @@ Future<CreateVercelCiTaskConfigurationPullRequestResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListVercelCiTaskAnalysisTasksResponse>
-    listVercelCiTaskAnalysisTasks(ClientConfig config,
-        {required String analysisId,
-        String? cursor,
-        String? limit,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListVercelCiTaskAnalysisTasksResponse>('GET',
+Future<ListVercelCiTaskAnalysisTasksResponse> listVercelCiTaskAnalysisTasks(
+    ClientConfig config,
+    {required String analysisId,
+    String? cursor,
+    String? limit,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ListVercelCiTaskAnalysisTasksResponse>(
+          'GET',
           '/v1/vercel-ci/task-analyses'
               '/${SdkUtils.pathSegment('analysisId', analysisId)}/tasks',
           config: config,
@@ -329,13 +392,23 @@ Future<ListVercelCiTaskAnalysisTasksResponse>
             'slug': slug
           },
           operationId: 'listVercelCiTaskAnalysisTasks',
-          fromJsonRaw: (value) => ListVercelCiTaskAnalysisTasksResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListVercelCiTaskAnalysisTasksResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiTaskAnalysisTasksUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiTaskAnalysisTasksPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiTaskAnalysisTasksRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiTaskAnalysisTasksInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ListVercelCiTaskAnalysisTasksUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiTaskAnalysisTasksPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) =>
+                ListVercelCiTaskAnalysisTasksRateLimitError.fromJson(
+                    value as Map<String, dynamic>),
+            '500': (value) =>
+                ListVercelCiTaskAnalysisTasksInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -348,25 +421,36 @@ Future<ListVercelCiTaskAnalysisTasksResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListVercelCiInvocationAttemptsResponse>
-    listVercelCiInvocationAttempts(ClientConfig config,
-        {required String invocationId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListVercelCiInvocationAttemptsResponse>('GET',
+Future<ListVercelCiInvocationAttemptsResponse> listVercelCiInvocationAttempts(
+    ClientConfig config,
+    {required String invocationId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ListVercelCiInvocationAttemptsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiInvocationAttempts',
-          fromJsonRaw: (value) => ListVercelCiInvocationAttemptsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListVercelCiInvocationAttemptsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiInvocationAttemptsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiInvocationAttemptsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiInvocationAttemptsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiInvocationAttemptsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ListVercelCiInvocationAttemptsUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiInvocationAttemptsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) =>
+                ListVercelCiInvocationAttemptsRateLimitError.fromJson(
+                    value as Map<String, dynamic>),
+            '500': (value) =>
+                ListVercelCiInvocationAttemptsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -386,19 +470,20 @@ Future<ListVercelCiInvocationAttemptsResponse>
 ///   finishes.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetVercelCiInvocationTreeResponse>
-    getVercelCiInvocationTree(ClientConfig config,
-        {required String invocationId,
-        String? attempt,
-        GetVercelCiInvocationTreeFollow? follow,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetVercelCiInvocationTreeResponse> getVercelCiInvocationTree(
+    ClientConfig config,
+    {required String invocationId,
+    String? attempt,
+    GetVercelCiInvocationTreeFollow? follow,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (attempt != null) {
     sdkValidatePattern('attempt', attempt, '^[1-9][0-9]*\$');
   }
 
-  return (await sdkRequest<GetVercelCiInvocationTreeResponse>('GET',
+  return (await sdkRequest<GetVercelCiInvocationTreeResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/tree',
           config: config,
@@ -409,13 +494,21 @@ Future<GetVercelCiInvocationTreeResponse>
             'slug': slug
           },
           operationId: 'getVercelCiInvocationTree',
-          fromJsonRaw: (value) => GetVercelCiInvocationTreeResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiInvocationTreeResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiInvocationTreeUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiInvocationTreePermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiInvocationTreeRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiInvocationTreeInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                GetVercelCiInvocationTreeUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiInvocationTreePermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiInvocationTreeRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                GetVercelCiInvocationTreeInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -433,20 +526,27 @@ Future<GetVercelCiInvocationResponse> getVercelCiInvocation(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetVercelCiInvocationResponse>('GET',
+  return (await sdkRequest<GetVercelCiInvocationResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiInvocation',
-          fromJsonRaw: (value) => GetVercelCiInvocationResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiInvocationResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiInvocationUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiInvocationPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiInvocationRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiInvocationInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => GetVercelCiInvocationUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiInvocationPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiInvocationRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => GetVercelCiInvocationInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -458,27 +558,35 @@ Future<GetVercelCiInvocationResponse> getVercelCiInvocation(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<RetryVercelCiInvocationResponse>
-    retryVercelCiInvocation(ClientConfig config,
-        {required String invocationId,
-        required String attempt,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RetryVercelCiInvocationResponse>('POST',
+Future<RetryVercelCiInvocationResponse> retryVercelCiInvocation(
+    ClientConfig config,
+    {required String invocationId,
+    required String attempt,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<RetryVercelCiInvocationResponse>(
+          'POST',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/retry',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'retryVercelCiInvocation',
-          fromJsonRaw: (value) => RetryVercelCiInvocationResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RetryVercelCiInvocationResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => RetryVercelCiInvocationUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => RetryVercelCiInvocationPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => RetryVercelCiInvocationRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => RetryVercelCiInvocationInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => RetryVercelCiInvocationUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                RetryVercelCiInvocationPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => RetryVercelCiInvocationRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                RetryVercelCiInvocationInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -491,27 +599,36 @@ Future<RetryVercelCiInvocationResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListVercelCiJobDefinitionsResponse>
-    listVercelCiJobDefinitions(ClientConfig config,
-        {required String invocationId,
-        required String attempt,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListVercelCiJobDefinitionsResponse>('GET',
+Future<ListVercelCiJobDefinitionsResponse> listVercelCiJobDefinitions(
+    ClientConfig config,
+    {required String invocationId,
+    required String attempt,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ListVercelCiJobDefinitionsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiJobDefinitions',
-          fromJsonRaw: (value) => ListVercelCiJobDefinitionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListVercelCiJobDefinitionsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiJobDefinitionsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiJobDefinitionsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiJobDefinitionsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiJobDefinitionsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ListVercelCiJobDefinitionsUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiJobDefinitionsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => ListVercelCiJobDefinitionsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                ListVercelCiJobDefinitionsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -523,15 +640,16 @@ Future<ListVercelCiJobDefinitionsResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetVercelCiJobDefinitionResponse>
-    getVercelCiJobDefinition(ClientConfig config,
-        {required String invocationId,
-        required String attempt,
-        required String jobDefinitionId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetVercelCiJobDefinitionResponse>('GET',
+Future<GetVercelCiJobDefinitionResponse> getVercelCiJobDefinition(
+    ClientConfig config,
+    {required String invocationId,
+    required String attempt,
+    required String jobDefinitionId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetVercelCiJobDefinitionResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -539,13 +657,21 @@ Future<GetVercelCiJobDefinitionResponse>
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiJobDefinition',
-          fromJsonRaw: (value) => GetVercelCiJobDefinitionResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiJobDefinitionResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiJobDefinitionUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiJobDefinitionPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiJobDefinitionRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiJobDefinitionInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                GetVercelCiJobDefinitionUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiJobDefinitionPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiJobDefinitionRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                GetVercelCiJobDefinitionInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -565,7 +691,8 @@ Future<ListVercelCiJobRunsResponse> listVercelCiJobRuns(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListVercelCiJobRunsResponse>('GET',
+  return (await sdkRequest<ListVercelCiJobRunsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -573,13 +700,18 @@ Future<ListVercelCiJobRunsResponse> listVercelCiJobRuns(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiJobRuns',
-          fromJsonRaw: (value) => ListVercelCiJobRunsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListVercelCiJobRunsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiJobRunsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiJobRunsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiJobRunsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiJobRunsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => ListVercelCiJobRunsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) => ListVercelCiJobRunsPermissionDeniedError.fromJson(
+                value as Map<String, dynamic>),
+            '429': (value) => ListVercelCiJobRunsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => ListVercelCiJobRunsInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -600,7 +732,8 @@ Future<GetVercelCiJobRunResponse> getVercelCiJobRun(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetVercelCiJobRunResponse>('GET',
+  return (await sdkRequest<GetVercelCiJobRunResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -609,13 +742,18 @@ Future<GetVercelCiJobRunResponse> getVercelCiJobRun(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiJobRun',
-          fromJsonRaw: (value) => GetVercelCiJobRunResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetVercelCiJobRunResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiJobRunUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiJobRunPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiJobRunRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiJobRunInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => GetVercelCiJobRunUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) => GetVercelCiJobRunPermissionDeniedError.fromJson(
+                value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiJobRunRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => GetVercelCiJobRunInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -628,16 +766,17 @@ Future<GetVercelCiJobRunResponse> getVercelCiJobRun(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListVercelCiTaskDefinitionsResponse>
-    listVercelCiTaskDefinitions(ClientConfig config,
-        {required String invocationId,
-        required String attempt,
-        required String jobDefinitionId,
-        required String runAttempt,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListVercelCiTaskDefinitionsResponse>('GET',
+Future<ListVercelCiTaskDefinitionsResponse> listVercelCiTaskDefinitions(
+    ClientConfig config,
+    {required String invocationId,
+    required String attempt,
+    required String jobDefinitionId,
+    required String runAttempt,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ListVercelCiTaskDefinitionsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -646,13 +785,22 @@ Future<ListVercelCiTaskDefinitionsResponse>
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiTaskDefinitions',
-          fromJsonRaw: (value) => ListVercelCiTaskDefinitionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListVercelCiTaskDefinitionsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiTaskDefinitionsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiTaskDefinitionsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiTaskDefinitionsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiTaskDefinitionsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                ListVercelCiTaskDefinitionsUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiTaskDefinitionsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) =>
+                ListVercelCiTaskDefinitionsRateLimitError.fromJson(
+                    value as Map<String, dynamic>),
+            '500': (value) =>
+                ListVercelCiTaskDefinitionsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -674,7 +822,8 @@ Future<ListVercelCiTaskRunsResponse> listVercelCiTaskRuns(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListVercelCiTaskRunsResponse>('GET',
+  return (await sdkRequest<ListVercelCiTaskRunsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -687,13 +836,19 @@ Future<ListVercelCiTaskRunsResponse> listVercelCiTaskRuns(ClientConfig config,
             'slug': slug
           },
           operationId: 'listVercelCiTaskRuns',
-          fromJsonRaw: (value) => ListVercelCiTaskRunsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListVercelCiTaskRunsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => ListVercelCiTaskRunsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => ListVercelCiTaskRunsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => ListVercelCiTaskRunsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => ListVercelCiTaskRunsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => ListVercelCiTaskRunsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                ListVercelCiTaskRunsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => ListVercelCiTaskRunsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => ListVercelCiTaskRunsInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -706,32 +861,41 @@ Future<ListVercelCiTaskRunsResponse> listVercelCiTaskRuns(ClientConfig config,
 /// [level] Only return log lines with one of these levels.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetVercelCiInvocationLogsResponse>
-    getVercelCiInvocationLogs(ClientConfig config,
-        {required String invocationId,
-        required String attempt,
-        List<GetVercelCiInvocationLogsLevel>? level,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetVercelCiInvocationLogsResponse> getVercelCiInvocationLogs(
+    ClientConfig config,
+    {required String invocationId,
+    required String attempt,
+    List<GetVercelCiInvocationLogsLevel>? level,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (level != null) {
     validateItems('level', level, min: 1);
   }
 
-  return (await sdkRequest<GetVercelCiInvocationLogsResponse>('GET',
+  return (await sdkRequest<GetVercelCiInvocationLogsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/logs',
           config: config,
           query: {'level': level, 'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiInvocationLogs',
-          fromJsonRaw: (value) => GetVercelCiInvocationLogsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiInvocationLogsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiInvocationLogsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiInvocationLogsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiInvocationLogsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiInvocationLogsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) =>
+                GetVercelCiInvocationLogsUnauthorizedError.fromJson(
+                    value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiInvocationLogsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiInvocationLogsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                GetVercelCiInvocationLogsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -777,7 +941,8 @@ Future<GetVercelCiTaskLogsResponse> getVercelCiTaskLogs(ClientConfig config,
     validateLength('search', search, max: 256);
   }
 
-  return (await sdkRequest<GetVercelCiTaskLogsResponse>('GET',
+  return (await sdkRequest<GetVercelCiTaskLogsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/task-logs',
@@ -792,13 +957,18 @@ Future<GetVercelCiTaskLogsResponse> getVercelCiTaskLogs(ClientConfig config,
             'slug': slug
           },
           operationId: 'getVercelCiTaskLogs',
-          fromJsonRaw: (value) => GetVercelCiTaskLogsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiTaskLogsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiTaskLogsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiTaskLogsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiTaskLogsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiTaskLogsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => GetVercelCiTaskLogsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) => GetVercelCiTaskLogsPermissionDeniedError.fromJson(
+                value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiTaskLogsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => GetVercelCiTaskLogsInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -841,13 +1011,18 @@ Future<SearchVercelCiLogsResponse> searchVercelCiLogs(ClientConfig config,
             'slug': slug
           },
           operationId: 'searchVercelCiLogs',
-          fromJsonRaw: (value) => SearchVercelCiLogsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => SearchVercelCiLogsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => SearchVercelCiLogsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => SearchVercelCiLogsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => SearchVercelCiLogsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => SearchVercelCiLogsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => SearchVercelCiLogsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) => SearchVercelCiLogsPermissionDeniedError.fromJson(
+                value as Map<String, dynamic>),
+            '429': (value) => SearchVercelCiLogsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => SearchVercelCiLogsInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -875,7 +1050,8 @@ Future<GetVercelCiJobRunLogsResponse> getVercelCiJobRunLogs(ClientConfig config,
     validateItems('level', level, min: 1);
   }
 
-  return (await sdkRequest<GetVercelCiJobRunLogsResponse>('GET',
+  return (await sdkRequest<GetVercelCiJobRunLogsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -890,13 +1066,19 @@ Future<GetVercelCiJobRunLogsResponse> getVercelCiJobRunLogs(ClientConfig config,
             'slug': slug
           },
           operationId: 'getVercelCiJobRunLogs',
-          fromJsonRaw: (value) => GetVercelCiJobRunLogsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiJobRunLogsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiJobRunLogsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiJobRunLogsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiJobRunLogsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiJobRunLogsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => GetVercelCiJobRunLogsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiJobRunLogsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiJobRunLogsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) => GetVercelCiJobRunLogsInternalServerError.fromJson(
+                value as Map<String, dynamic>),
           }))
       .data;
 }
@@ -913,25 +1095,26 @@ Future<GetVercelCiJobRunLogsResponse> getVercelCiJobRunLogs(ClientConfig config,
 /// [level] Only return log lines with one of these levels.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetVercelCiTaskRunLogsResponse>
-    getVercelCiTaskRunLogs(ClientConfig config,
-        {required String invocationId,
-        required String attempt,
-        required String jobDefinitionId,
-        required String runAttempt,
-        required String taskDefinitionId,
-        required String taskRunAttempt,
-        GetVercelCiTaskRunLogsFollow? follow,
-        double? since,
-        List<GetVercelCiTaskRunLogsLevel>? level,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetVercelCiTaskRunLogsResponse> getVercelCiTaskRunLogs(
+    ClientConfig config,
+    {required String invocationId,
+    required String attempt,
+    required String jobDefinitionId,
+    required String runAttempt,
+    required String taskDefinitionId,
+    required String taskRunAttempt,
+    GetVercelCiTaskRunLogsFollow? follow,
+    double? since,
+    List<GetVercelCiTaskRunLogsLevel>? level,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (level != null) {
     validateItems('level', level, min: 1);
   }
 
-  return (await sdkRequest<GetVercelCiTaskRunLogsResponse>('GET',
+  return (await sdkRequest<GetVercelCiTaskRunLogsResponse>(
+          'GET',
           '/v1/vercel-ci/invocations'
               '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
               '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
@@ -948,13 +1131,20 @@ Future<GetVercelCiTaskRunLogsResponse>
             'slug': slug
           },
           operationId: 'getVercelCiTaskRunLogs',
-          fromJsonRaw: (value) => GetVercelCiTaskRunLogsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetVercelCiTaskRunLogsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions,
           errors: {
-            '401': (value) => GetVercelCiTaskRunLogsUnauthorizedError.fromJson(value as Map<String, dynamic>),
-            '403': (value) => GetVercelCiTaskRunLogsPermissionDeniedError.fromJson(value as Map<String, dynamic>),
-            '429': (value) => GetVercelCiTaskRunLogsRateLimitError.fromJson(value as Map<String, dynamic>),
-            '500': (value) => GetVercelCiTaskRunLogsInternalServerError.fromJson(value as Map<String, dynamic>),
+            '401': (value) => GetVercelCiTaskRunLogsUnauthorizedError.fromJson(
+                value as Map<String, dynamic>),
+            '403': (value) =>
+                GetVercelCiTaskRunLogsPermissionDeniedError.fromJson(
+                    value as Map<String, dynamic>),
+            '429': (value) => GetVercelCiTaskRunLogsRateLimitError.fromJson(
+                value as Map<String, dynamic>),
+            '500': (value) =>
+                GetVercelCiTaskRunLogsInternalServerError.fromJson(
+                    value as Map<String, dynamic>),
           }))
       .data;
 }

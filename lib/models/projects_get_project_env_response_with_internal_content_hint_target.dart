@@ -3,31 +3,38 @@
 
 part of 'projects_get.dart';
 
-sealed class GetProjectEnvResponseWithInternalContentHintTarget extends SdkUnion {
+sealed class GetProjectEnvResponseWithInternalContentHintTarget
+    extends SdkUnion {
   const GetProjectEnvResponseWithInternalContentHintTarget();
-  factory GetProjectEnvResponseWithInternalContentHintTarget.fromJson(Object? json) {
+  factory GetProjectEnvResponseWithInternalContentHintTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetProjectEnvResponseWithInternalContentHintTargetList(json.map((item) => item as String).toList());
+      return GetProjectEnvResponseWithInternalContentHintTargetList(
+          json.map((item) => item as String).toList());
     }
     try {
       return GetProjectEnvResponseWithInternalContentHintTargetPresetModel(
-        GetProjectEnvResponseWithInternalContentHintTargetPreset.fromJson(json as String)
-      );
+          GetProjectEnvResponseWithInternalContentHintTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectEnvResponseWithInternalContentHintTarget");
+    throw FormatException(
+        "No variant matched for GetProjectEnvResponseWithInternalContentHintTarget");
   }
 }
 
 final class GetProjectEnvResponseWithInternalContentHintTargetList
-  extends GetProjectEnvResponseWithInternalContentHintTarget {
+    extends GetProjectEnvResponseWithInternalContentHintTarget {
   final List<String> value;
   const GetProjectEnvResponseWithInternalContentHintTargetList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetProjectEnvResponseWithInternalContentHintTargetPresetModel
-  extends GetProjectEnvResponseWithInternalContentHintTarget {
+    extends GetProjectEnvResponseWithInternalContentHintTarget {
   final GetProjectEnvResponseWithInternalContentHintTargetPreset value;
-  const GetProjectEnvResponseWithInternalContentHintTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithInternalContentHintTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

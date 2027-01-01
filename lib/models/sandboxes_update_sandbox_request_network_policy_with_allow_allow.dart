@@ -5,30 +5,37 @@ part of 'sandboxes_update.dart';
 
 sealed class UpdateSandboxRequestNetworkPolicyWithAllowAllow extends SdkUnion {
   const UpdateSandboxRequestNetworkPolicyWithAllowAllow();
-  factory UpdateSandboxRequestNetworkPolicyWithAllowAllow.fromJson(Object? json) {
+  factory UpdateSandboxRequestNetworkPolicyWithAllowAllow.fromJson(
+      Object? json) {
     if (json is List) {
-      return UpdateSandboxRequestNetworkPolicyWithAllowAllowList(json.map((item) => item as String).toList());
+      return UpdateSandboxRequestNetworkPolicyWithAllowAllowList(
+          json.map((item) => item as String).toList());
     }
     if (json is Map) {
-      return UpdateSandboxRequestNetworkPolicyWithAllowAllowMap(
-        json.map(
-          (key, value) => MapEntry(key as String, (value as List).map((item) => item as Map<String, dynamic>).toList())
-        )
-      );
+      return UpdateSandboxRequestNetworkPolicyWithAllowAllowMap(json.map(
+          (key, value) => MapEntry(
+              key as String,
+              (value as List)
+                  .map((item) => item as Map<String, dynamic>)
+                  .toList())));
     }
-    throw FormatException("No variant matched for UpdateSandboxRequestNetworkPolicyWithAllowAllow");
+    throw FormatException(
+        "No variant matched for UpdateSandboxRequestNetworkPolicyWithAllowAllow");
   }
 }
 
 final class UpdateSandboxRequestNetworkPolicyWithAllowAllowList
-  extends UpdateSandboxRequestNetworkPolicyWithAllowAllow {
+    extends UpdateSandboxRequestNetworkPolicyWithAllowAllow {
   final List<String> value;
   const UpdateSandboxRequestNetworkPolicyWithAllowAllowList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateSandboxRequestNetworkPolicyWithAllowAllowMap extends UpdateSandboxRequestNetworkPolicyWithAllowAllow {
+final class UpdateSandboxRequestNetworkPolicyWithAllowAllowMap
+    extends UpdateSandboxRequestNetworkPolicyWithAllowAllow {
   final Map<String, List<Map<String, dynamic>>> value;
   const UpdateSandboxRequestNetworkPolicyWithAllowAllowMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

@@ -38,47 +38,65 @@ class CancelDeploymentResponseLambdasItem implements SdkJsonModel {
     Object? readyState = sdkOmittedValue,
     Object? readyStateAt = sdkOmittedValue,
     Object? output = sdkOmittedValue,
-  }) => CancelDeploymentResponseLambdasItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    entrypoint: identical(entrypoint, sdkOmittedValue) ? this.entrypoint : entrypoint as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as CancelDeploymentResponseLambdasItemReadyState?,
-    readyStateAt: identical(readyStateAt, sdkOmittedValue) ? this.readyStateAt : readyStateAt as double?,
-    output: identical(
-      output,
-      sdkOmittedValue,
-    ) ? this.output : output as List<CancelDeploymentResponseLambdasItemOutputItem>,
-  );
+  }) =>
+      CancelDeploymentResponseLambdasItem(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        entrypoint: identical(entrypoint, sdkOmittedValue)
+            ? this.entrypoint
+            : entrypoint as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState as CancelDeploymentResponseLambdasItemReadyState?,
+        readyStateAt: identical(readyStateAt, sdkOmittedValue)
+            ? this.readyStateAt
+            : readyStateAt as double?,
+        output: identical(
+          output,
+          sdkOmittedValue,
+        )
+            ? this.output
+            : output as List<CancelDeploymentResponseLambdasItemOutputItem>,
+      );
 
-  factory CancelDeploymentResponseLambdasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseLambdasItem(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    entrypoint: json['entrypoint'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    readyState: json['readyState'] != null
-      ? CancelDeploymentResponseLambdasItemReadyState.fromJson(json['readyState'] as String)
-      : null,
-    readyStateAt: (json['readyStateAt'] as num?)?.toDouble(),
-    output: sdkRequired<List<CancelDeploymentResponseLambdasItemOutputItem>>(
-      (json['output'] as List?)?.map(
-        (e) => CancelDeploymentResponseLambdasItemOutputItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'output',
-    ),
-  ), json);
+  factory CancelDeploymentResponseLambdasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseLambdasItem(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            entrypoint: json['entrypoint'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            readyState: json['readyState'] != null
+                ? CancelDeploymentResponseLambdasItemReadyState.fromJson(
+                    json['readyState'] as String)
+                : null,
+            readyStateAt: (json['readyStateAt'] as num?)?.toDouble(),
+            output: sdkRequired<
+                List<CancelDeploymentResponseLambdasItemOutputItem>>(
+              (json['output'] as List?)
+                  ?.map((e) =>
+                      CancelDeploymentResponseLambdasItemOutputItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'output',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    if (entrypoint case final value?) 'entrypoint': value,
-    'id': id,
-    if (readyState case final value?) 'readyState': value.toJson(),
-    if (readyStateAt case final value?) 'readyStateAt': value,
-    'output': output.map((item) => item.toJson()).toList(),
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        if (entrypoint case final value?) 'entrypoint': value,
+        'id': id,
+        if (readyState case final value?) 'readyState': value.toJson(),
+        if (readyStateAt case final value?) 'readyStateAt': value,
+        'output': output.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Present when deployment was created with manual provisioning enabled, either explicitly or via the experimental BYOC
@@ -86,10 +104,12 @@ class CancelDeploymentResponseLambdasItem implements SdkJsonModel {
 class CancelDeploymentResponseManualProvisioning implements SdkJsonModel {
   /// Timestamp when manual provisioning completed
   final double? completedAt;
+
   /// Current provisioning state
   final CancelDeploymentResponseManualProvisioningState state;
 
-  const CancelDeploymentResponseManualProvisioning({this.completedAt, required this.state});
+  const CancelDeploymentResponseManualProvisioning(
+      {this.completedAt, required this.state});
 
   CancelDeploymentResponseManualProvisioning Function({
     double? completedAt,
@@ -99,25 +119,36 @@ class CancelDeploymentResponseManualProvisioning implements SdkJsonModel {
   CancelDeploymentResponseManualProvisioning _copyWith({
     Object? completedAt = sdkOmittedValue,
     Object? state = sdkOmittedValue,
-  }) => CancelDeploymentResponseManualProvisioning(
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    state: identical(state, sdkOmittedValue) ? this.state : state as CancelDeploymentResponseManualProvisioningState,
-  );
+  }) =>
+      CancelDeploymentResponseManualProvisioning(
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        state: identical(state, sdkOmittedValue)
+            ? this.state
+            : state as CancelDeploymentResponseManualProvisioningState,
+      );
 
-  factory CancelDeploymentResponseManualProvisioning.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseManualProvisioning(
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    state: sdkRequired<CancelDeploymentResponseManualProvisioningState>(
-      json['state'] != null ? CancelDeploymentResponseManualProvisioningState.fromJson(json['state'] as String) : null,
-      'state',
-    ),
-  ), json);
+  factory CancelDeploymentResponseManualProvisioning.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseManualProvisioning(
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            state: sdkRequired<CancelDeploymentResponseManualProvisioningState>(
+              json['state'] != null
+                  ? CancelDeploymentResponseManualProvisioningState.fromJson(
+                      json['state'] as String)
+                  : null,
+              'state',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (completedAt case final value?) 'completedAt': value,
-    'state': state.toJson(),
-  };
+        if (completedAt case final value?) 'completedAt': value,
+        'state': state.toJson(),
+      };
 }
 
 class CancelDeploymentResponseOidcTokenClaims implements SdkJsonModel {
@@ -181,100 +212,135 @@ class CancelDeploymentResponseOidcTokenClaims implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? sub = sdkOmittedValue,
-  }) => CancelDeploymentResponseOidcTokenClaims(
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
-    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
-  );
+  }) =>
+      CancelDeploymentResponseOidcTokenClaims(
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+        mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue)
+            ? this.mfeGroupIds
+            : mfeGroupIds as List<String>?,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+      );
 
-  factory CancelDeploymentResponseOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseOidcTokenClaims(
-    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
-    customEnvironmentId: json['custom_environment_id'] as String?,
-    deploymentId: json['deployment_id'] as String?,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
-    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
-    plan: json['plan'] as String?,
-    project: sdkRequired<String>(json['project'] as String?, 'project'),
-    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
-  ), json);
+  factory CancelDeploymentResponseOidcTokenClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseOidcTokenClaims(
+            aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+            customEnvironmentId: json['custom_environment_id'] as String?,
+            deploymentId: json['deployment_id'] as String?,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+            mfeGroupIds: (json['mfe_group_ids'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId:
+                sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+            plan: json['plan'] as String?,
+            project: sdkRequired<String>(json['project'] as String?, 'project'),
+            projectId: sdkRequired<String>(
+                json['project_id'] as String?, 'project_id'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aud': aud,
-    if (customEnvironmentId case final value?) 'custom_environment_id': value,
-    if (deploymentId case final value?) 'deployment_id': value,
-    'environment': environment,
-    'iss': iss,
-    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
-    'owner': owner,
-    'owner_id': ownerId,
-    if (plan case final value?) 'plan': value,
-    'project': project,
-    'project_id': projectId,
-    'scope': scope,
-    'sub': sub,
-  };
+        'aud': aud,
+        if (customEnvironmentId case final value?)
+          'custom_environment_id': value,
+        if (deploymentId case final value?) 'deployment_id': value,
+        'environment': environment,
+        'iss': iss,
+        if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+        'owner': owner,
+        'owner_id': ownerId,
+        if (plan case final value?) 'plan': value,
+        'project': project,
+        'project_id': projectId,
+        'scope': scope,
+        'sub': sub,
+      };
 }
 
 /// The user on the external platform who triggered the deployment.
 class CancelDeploymentResponsePlatformCreator implements SdkJsonModel {
   /// URL of the platform user's avatar image.
   final String? avatar;
+
   /// Display name of the platform user.
   final String name;
 
-  const CancelDeploymentResponsePlatformCreator({this.avatar, required this.name});
+  const CancelDeploymentResponsePlatformCreator(
+      {this.avatar, required this.name});
 
-  CancelDeploymentResponsePlatformCreator Function({String? avatar, String name}) get copyWith => _copyWith;
+  CancelDeploymentResponsePlatformCreator Function(
+      {String? avatar, String name}) get copyWith => _copyWith;
 
   CancelDeploymentResponsePlatformCreator _copyWith({
     Object? avatar = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CancelDeploymentResponsePlatformCreator(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      CancelDeploymentResponsePlatformCreator(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory CancelDeploymentResponsePlatformCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponsePlatformCreator(
-    avatar: json['avatar'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CancelDeploymentResponsePlatformCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponsePlatformCreator(
+            avatar: json['avatar'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'name': name,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'name': name,
+      };
 }
 
 /// Reference back to the entity on the platform that initiated the deployment.
 class CancelDeploymentResponsePlatformOrigin implements SdkJsonModel {
   /// Whether the value is an opaque identifier or a URL.
   final CancelDeploymentResponsePlatformOriginType type;
+
   /// The identifier or URL pointing to the originating entity.
   final String value;
 
-  const CancelDeploymentResponsePlatformOrigin({required this.type, required this.value});
+  const CancelDeploymentResponsePlatformOrigin(
+      {required this.type, required this.value});
 
   CancelDeploymentResponsePlatformOrigin Function({
     CancelDeploymentResponsePlatformOriginType type,
@@ -284,25 +350,34 @@ class CancelDeploymentResponsePlatformOrigin implements SdkJsonModel {
   CancelDeploymentResponsePlatformOrigin _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponsePlatformOrigin(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponsePlatformOriginType,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      CancelDeploymentResponsePlatformOrigin(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponsePlatformOriginType,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory CancelDeploymentResponsePlatformOrigin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponsePlatformOrigin(
-    type: sdkRequired<CancelDeploymentResponsePlatformOriginType>(
-      json['type'] != null ? CancelDeploymentResponsePlatformOriginType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CancelDeploymentResponsePlatformOrigin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponsePlatformOrigin(
+            type: sdkRequired<CancelDeploymentResponsePlatformOriginType>(
+              json['type'] != null
+                  ? CancelDeploymentResponsePlatformOriginType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value,
-  };
+        'type': type.toJson(),
+        'value': value,
+      };
 }
 
 /// The external platform that created the deployment (e.g. its display name).
@@ -312,23 +387,27 @@ class CancelDeploymentResponsePlatformSource implements SdkJsonModel {
 
   const CancelDeploymentResponsePlatformSource({required this.name});
 
-  CancelDeploymentResponsePlatformSource Function({String name}) get copyWith => _copyWith;
+  CancelDeploymentResponsePlatformSource Function({String name}) get copyWith =>
+      _copyWith;
 
   CancelDeploymentResponsePlatformSource _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => CancelDeploymentResponsePlatformSource(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      CancelDeploymentResponsePlatformSource(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory CancelDeploymentResponsePlatformSource.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponsePlatformSource(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CancelDeploymentResponsePlatformSource.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponsePlatformSource(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// Metadata about the source platform that triggered the deployment. Allows us to map a deployment back to a platform
@@ -336,10 +415,13 @@ class CancelDeploymentResponsePlatformSource implements SdkJsonModel {
 class CancelDeploymentResponsePlatform implements SdkJsonModel {
   /// The user on the external platform who triggered the deployment.
   final CancelDeploymentResponsePlatformCreator creator;
+
   /// Arbitrary key-value metadata provided by the platform.
   final Map<String, String>? meta;
+
   /// Reference back to the entity on the platform that initiated the deployment.
   final CancelDeploymentResponsePlatformOrigin origin;
+
   /// The external platform that created the deployment (e.g. its display name).
   final CancelDeploymentResponsePlatformSource source;
 
@@ -362,45 +444,61 @@ class CancelDeploymentResponsePlatform implements SdkJsonModel {
     Object? meta = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => CancelDeploymentResponsePlatform(
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as CancelDeploymentResponsePlatformCreator,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as CancelDeploymentResponsePlatformOrigin,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CancelDeploymentResponsePlatformSource,
-  );
+  }) =>
+      CancelDeploymentResponsePlatform(
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as CancelDeploymentResponsePlatformCreator,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as CancelDeploymentResponsePlatformOrigin,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CancelDeploymentResponsePlatformSource,
+      );
 
-  factory CancelDeploymentResponsePlatform.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponsePlatform(
-    creator: sdkRequired<CancelDeploymentResponsePlatformCreator>(
-      json['creator'] != null
-        ? CancelDeploymentResponsePlatformCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    origin: sdkRequired<CancelDeploymentResponsePlatformOrigin>(
-      json['origin'] != null
-        ? CancelDeploymentResponsePlatformOrigin.fromJson(json['origin'] as Map<String, dynamic>)
-        : null,
-      'origin',
-    ),
-    source: sdkRequired<CancelDeploymentResponsePlatformSource>(
-      json['source'] != null
-        ? CancelDeploymentResponsePlatformSource.fromJson(json['source'] as Map<String, dynamic>)
-        : null,
-      'source',
-    ),
-  ), json);
+  factory CancelDeploymentResponsePlatform.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponsePlatform(
+            creator: sdkRequired<CancelDeploymentResponsePlatformCreator>(
+              json['creator'] != null
+                  ? CancelDeploymentResponsePlatformCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            origin: sdkRequired<CancelDeploymentResponsePlatformOrigin>(
+              json['origin'] != null
+                  ? CancelDeploymentResponsePlatformOrigin.fromJson(
+                      json['origin'] as Map<String, dynamic>)
+                  : null,
+              'origin',
+            ),
+            source: sdkRequired<CancelDeploymentResponsePlatformSource>(
+              json['source'] != null
+                  ? CancelDeploymentResponsePlatformSource.fromJson(
+                      json['source'] as Map<String, dynamic>)
+                  : null,
+              'source',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'creator': creator.toJson(),
-    if (meta case final value?) 'meta': value,
-    'origin': origin.toJson(),
-    'source': source.toJson(),
-  };
+        'creator': creator.toJson(),
+        if (meta case final value?) 'meta': value,
+        'origin': origin.toJson(),
+        'source': source.toJson(),
+      };
 }
 
 /// The public project information associated with the deployment.
@@ -409,31 +507,38 @@ class CancelDeploymentResponseProject implements SdkJsonModel {
   final String id;
   final String name;
 
-  const CancelDeploymentResponseProject({this.framework, required this.id, required this.name});
+  const CancelDeploymentResponseProject(
+      {this.framework, required this.id, required this.name});
 
-  CancelDeploymentResponseProject Function({String? framework, String id, String name}) get copyWith => _copyWith;
+  CancelDeploymentResponseProject Function(
+      {String? framework, String id, String name}) get copyWith => _copyWith;
 
   CancelDeploymentResponseProject _copyWith({
     Object? framework = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CancelDeploymentResponseProject(
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      CancelDeploymentResponseProject(
+        framework: identical(framework, sdkOmittedValue)
+            ? this.framework
+            : framework as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
   factory CancelDeploymentResponseProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseProject(
-    framework: json['framework'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+      sdkKeepRawJson(
+          CancelDeploymentResponseProject(
+            framework: json['framework'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value,
-    'id': id,
-    'name': name,
-  };
+        if (framework case final value?) 'framework': value,
+        'id': id,
+        'name': name,
+      };
 }

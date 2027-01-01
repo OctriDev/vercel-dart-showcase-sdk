@@ -24,7 +24,8 @@ Future<GetCertByIdResponse> getCertById(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCertById',
-          fromJsonRaw: (value) => GetCertByIdResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetCertByIdResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -65,7 +66,8 @@ Future<GetCertsResponse> getCerts(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCerts',
-          fromJsonRaw: (value) => GetCertsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetCertsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -88,7 +90,8 @@ Future<IssueCertResponse> issueCert(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'cns': SdkUtils.optional(cns)},
           operationId: 'issueCert',
-          fromJsonRaw: (value) => IssueCertResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              IssueCertResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -123,7 +126,8 @@ Future<UploadCertResponse> uploadCert(ClientConfig config,
             'skipValidation': SdkUtils.optional(skipValidation)
           },
           operationId: 'uploadCert',
-          fromJsonRaw: (value) => UploadCertResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UploadCertResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

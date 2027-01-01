@@ -7,13 +7,16 @@ part of 'inline.dart';
 class CreateRecordRequestBodySrv implements SdkJsonModel {
   /// Must be of type `SRV`.
   final CreateRecordRequestBodySrvType type;
+
   /// The TTL value. Must be a number between 60 and 2147483647. Default value is 60.
   final double? ttl;
   final CreateRecordRequestBodySrvSrv srv;
+
   /// A comment to add context on what this DNS record is for
   final String? comment;
 
-  const CreateRecordRequestBodySrv({required this.type, this.ttl, required this.srv, this.comment});
+  const CreateRecordRequestBodySrv(
+      {required this.type, this.ttl, required this.srv, this.comment});
 
   CreateRecordRequestBodySrv Function({
     CreateRecordRequestBodySrvType type,
@@ -27,46 +30,66 @@ class CreateRecordRequestBodySrv implements SdkJsonModel {
     Object? ttl = sdkOmittedValue,
     Object? srv = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => CreateRecordRequestBodySrv(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateRecordRequestBodySrvType,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    srv: identical(srv, sdkOmittedValue) ? this.srv : srv as CreateRecordRequestBodySrvSrv,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-  );
+  }) =>
+      CreateRecordRequestBodySrv(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateRecordRequestBodySrvType,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        srv: identical(srv, sdkOmittedValue)
+            ? this.srv
+            : srv as CreateRecordRequestBodySrvSrv,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+      );
 
-  factory CreateRecordRequestBodySrv.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateRecordRequestBodySrv(
-    type: sdkRequired<CreateRecordRequestBodySrvType>(
-      json['type'] != null ? CreateRecordRequestBodySrvType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    srv: sdkRequired<CreateRecordRequestBodySrvSrv>(
-      json['srv'] != null ? CreateRecordRequestBodySrvSrv.fromJson(json['srv'] as Map<String, dynamic>) : null,
-      'srv',
-    ),
-    comment: json['comment'] as String?,
-  ), json);
+  factory CreateRecordRequestBodySrv.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateRecordRequestBodySrv(
+            type: sdkRequired<CreateRecordRequestBodySrvType>(
+              json['type'] != null
+                  ? CreateRecordRequestBodySrvType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            srv: sdkRequired<CreateRecordRequestBodySrvSrv>(
+              json['srv'] != null
+                  ? CreateRecordRequestBodySrvSrv.fromJson(
+                      json['srv'] as Map<String, dynamic>)
+                  : null,
+              'srv',
+            ),
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    'srv': srv.toJson(),
-    if (comment case final value?) 'comment': value,
-  };
+        'type': type.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        'srv': srv.toJson(),
+        if (comment case final value?) 'comment': value,
+      };
 }
 
 class CreateRecordRequestBodyTxt implements SdkJsonModel {
   /// Must be of type `TXT`.
   final CreateRecordRequestBodyTxtType type;
+
   /// The TTL value. Must be a number between 60 and 2147483647. Default value is 60.
   final double? ttl;
+
   /// A TXT record containing arbitrary text.
   final String value;
+
   /// A comment to add context on what this DNS record is for
   final String? comment;
 
-  const CreateRecordRequestBodyTxt({required this.type, this.ttl, required this.value, this.comment});
+  const CreateRecordRequestBodyTxt(
+      {required this.type, this.ttl, required this.value, this.comment});
 
   CreateRecordRequestBodyTxt Function({
     CreateRecordRequestBodyTxtType type,
@@ -80,45 +103,65 @@ class CreateRecordRequestBodyTxt implements SdkJsonModel {
     Object? ttl = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => CreateRecordRequestBodyTxt(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateRecordRequestBodyTxtType,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-  );
+  }) =>
+      CreateRecordRequestBodyTxt(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateRecordRequestBodyTxtType,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+      );
 
-  factory CreateRecordRequestBodyTxt.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateRecordRequestBodyTxt(
-    type: sdkRequired<CreateRecordRequestBodyTxtType>(
-      json['type'] != null ? CreateRecordRequestBodyTxtType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    comment: json['comment'] as String?,
-  ), json);
+  factory CreateRecordRequestBodyTxt.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateRecordRequestBodyTxt(
+            type: sdkRequired<CreateRecordRequestBodyTxtType>(
+              json['type'] != null
+                  ? CreateRecordRequestBodyTxtType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    'value': value,
-    if (comment case final value?) 'comment': value,
-  };
+        'type': type.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        'value': value,
+        if (comment case final value?) 'comment': value,
+      };
 }
 
 class CreateRecordRequestBodyNs implements SdkJsonModel {
   /// A subdomain name.
   final String name;
+
   /// Must be of type `NS`.
   final CreateRecordRequestBodyNsType type;
+
   /// The TTL value. Must be a number between 60 and 2147483647. Default value is 60.
   final double? ttl;
+
   /// An NS domain value.
   final String? value;
+
   /// A comment to add context on what this DNS record is for
   final String? comment;
 
-  const CreateRecordRequestBodyNs({required this.name, required this.type, this.ttl, this.value, this.comment});
+  const CreateRecordRequestBodyNs(
+      {required this.name,
+      required this.type,
+      this.ttl,
+      this.value,
+      this.comment});
 
   CreateRecordRequestBodyNs Function({
     String name,
@@ -134,33 +177,45 @@ class CreateRecordRequestBodyNs implements SdkJsonModel {
     Object? ttl = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => CreateRecordRequestBodyNs(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateRecordRequestBodyNsType,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-  );
+  }) =>
+      CreateRecordRequestBodyNs(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateRecordRequestBodyNsType,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+      );
 
-  factory CreateRecordRequestBodyNs.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateRecordRequestBodyNs(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<CreateRecordRequestBodyNsType>(
-      json['type'] != null ? CreateRecordRequestBodyNsType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    value: json['value'] as String?,
-    comment: json['comment'] as String?,
-  ), json);
+  factory CreateRecordRequestBodyNs.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateRecordRequestBodyNs(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<CreateRecordRequestBodyNsType>(
+              json['type'] != null
+                  ? CreateRecordRequestBodyNsType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            value: json['value'] as String?,
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'type': type.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    if (value case final value?) 'value': value,
-    if (comment case final value?) 'comment': value,
-  };
+        'name': name,
+        'type': type.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        if (value case final value?) 'value': value,
+        if (comment case final value?) 'comment': value,
+      };
 }
 
 class CreateRecordRequestBodyHttpsHttps implements SdkJsonModel {
@@ -168,7 +223,8 @@ class CreateRecordRequestBodyHttpsHttps implements SdkJsonModel {
   final String target;
   final String? params;
 
-  const CreateRecordRequestBodyHttpsHttps({required this.priority, required this.target, this.params});
+  const CreateRecordRequestBodyHttpsHttps(
+      {required this.priority, required this.target, this.params});
 
   CreateRecordRequestBodyHttpsHttps Function({
     double? priority,
@@ -180,37 +236,49 @@ class CreateRecordRequestBodyHttpsHttps implements SdkJsonModel {
     Object? priority = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? params = sdkOmittedValue,
-  }) => CreateRecordRequestBodyHttpsHttps(
-    priority: identical(priority, sdkOmittedValue) ? this.priority : priority as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-    params: identical(params, sdkOmittedValue) ? this.params : params as String?,
-  );
+  }) =>
+      CreateRecordRequestBodyHttpsHttps(
+        priority: identical(priority, sdkOmittedValue)
+            ? this.priority
+            : priority as double?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+        params: identical(params, sdkOmittedValue)
+            ? this.params
+            : params as String?,
+      );
 
-  factory CreateRecordRequestBodyHttpsHttps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateRecordRequestBodyHttpsHttps(
-    priority: (json['priority'] as num?)?.toDouble(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-    params: json['params'] as String?,
-  ), json);
+  factory CreateRecordRequestBodyHttpsHttps.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateRecordRequestBodyHttpsHttps(
+            priority: (json['priority'] as num?)?.toDouble(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+            params: json['params'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'priority': priority,
-    'target': target,
-    if (params case final value?) 'params': value,
-  };
+        'priority': priority,
+        'target': target,
+        if (params case final value?) 'params': value,
+      };
 }
 
 class CreateRecordRequestBodyHttps implements SdkJsonModel {
   /// Must be of type `HTTPS`.
   final CreateRecordRequestBodyHttpsType type;
+
   /// The TTL value. Must be a number between 60 and 2147483647. Default value is 60.
   final double? ttl;
   final CreateRecordRequestBodyHttpsHttps https;
+
   /// A comment to add context on what this DNS record is for
   final String? comment;
 
-  const CreateRecordRequestBodyHttps({required this.type, this.ttl, required this.https, this.comment});
+  const CreateRecordRequestBodyHttps(
+      {required this.type, this.ttl, required this.https, this.comment});
 
   CreateRecordRequestBodyHttps Function({
     CreateRecordRequestBodyHttpsType type,
@@ -224,34 +292,49 @@ class CreateRecordRequestBodyHttps implements SdkJsonModel {
     Object? ttl = sdkOmittedValue,
     Object? https = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => CreateRecordRequestBodyHttps(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateRecordRequestBodyHttpsType,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    https: identical(https, sdkOmittedValue) ? this.https : https as CreateRecordRequestBodyHttpsHttps,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-  );
+  }) =>
+      CreateRecordRequestBodyHttps(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateRecordRequestBodyHttpsType,
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        https: identical(https, sdkOmittedValue)
+            ? this.https
+            : https as CreateRecordRequestBodyHttpsHttps,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+      );
 
   factory CreateRecordRequestBodyHttps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateRecordRequestBodyHttps(
-    type: sdkRequired<CreateRecordRequestBodyHttpsType>(
-      json['type'] != null ? CreateRecordRequestBodyHttpsType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    https: sdkRequired<CreateRecordRequestBodyHttpsHttps>(
-      json['https'] != null ? CreateRecordRequestBodyHttpsHttps.fromJson(json['https'] as Map<String, dynamic>) : null,
-      'https',
-    ),
-    comment: json['comment'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          CreateRecordRequestBodyHttps(
+            type: sdkRequired<CreateRecordRequestBodyHttpsType>(
+              json['type'] != null
+                  ? CreateRecordRequestBodyHttpsType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            https: sdkRequired<CreateRecordRequestBodyHttpsHttps>(
+              json['https'] != null
+                  ? CreateRecordRequestBodyHttpsHttps.fromJson(
+                      json['https'] as Map<String, dynamic>)
+                  : null,
+              'https',
+            ),
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    if (ttl case final value?) 'ttl': value,
-    'https': https.toJson(),
-    if (comment case final value?) 'comment': value,
-  };
+        'type': type.toJson(),
+        if (ttl case final value?) 'ttl': value,
+        'https': https.toJson(),
+        if (comment case final value?) 'comment': value,
+      };
 }
 
 class UpdateRecordRequestBodySrv implements SdkJsonModel {
@@ -279,33 +362,43 @@ class UpdateRecordRequestBodySrv implements SdkJsonModel {
     Object? weight = sdkOmittedValue,
     Object? port = sdkOmittedValue,
     Object? priority = sdkOmittedValue,
-  }) => UpdateRecordRequestBodySrv(
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    weight: identical(weight, sdkOmittedValue) ? this.weight : weight as int?,
-    port: identical(port, sdkOmittedValue) ? this.port : port as int?,
-    priority: identical(priority, sdkOmittedValue) ? this.priority : priority as int?,
-  );
+  }) =>
+      UpdateRecordRequestBodySrv(
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        weight:
+            identical(weight, sdkOmittedValue) ? this.weight : weight as int?,
+        port: identical(port, sdkOmittedValue) ? this.port : port as int?,
+        priority: identical(priority, sdkOmittedValue)
+            ? this.priority
+            : priority as int?,
+      );
 
-  factory UpdateRecordRequestBodySrv.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateRecordRequestBodySrv(
-    target: json['target'] as String?,
-    weight: (json['weight'] as num?)?.toInt(),
-    port: (json['port'] as num?)?.toInt(),
-    priority: (json['priority'] as num?)?.toInt(),
-  ), json);
+  factory UpdateRecordRequestBodySrv.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateRecordRequestBodySrv(
+            target: json['target'] as String?,
+            weight: (json['weight'] as num?)?.toInt(),
+            port: (json['port'] as num?)?.toInt(),
+            priority: (json['priority'] as num?)?.toInt(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target,
-    'weight': weight,
-    'port': port,
-    'priority': priority,
-  };
+        'target': target,
+        'weight': weight,
+        'port': port,
+        'priority': priority,
+      };
 }
 
 class UpdateRecordRequestBodyHttps implements SdkJsonModel {
   final int? priority;
   final String? target;
   final String? params;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -316,31 +409,43 @@ class UpdateRecordRequestBodyHttps implements SdkJsonModel {
     this.clear = const {},
   });
 
-  UpdateRecordRequestBodyHttps Function({int? priority, String? target, String? params}) get copyWith => _copyWith;
+  UpdateRecordRequestBodyHttps Function(
+      {int? priority,
+      String? target,
+      String? params}) get copyWith => _copyWith;
 
   UpdateRecordRequestBodyHttps _copyWith({
     Object? priority = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? params = sdkOmittedValue,
-  }) => UpdateRecordRequestBodyHttps(
-    priority: identical(priority, sdkOmittedValue) ? this.priority : priority as int?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    params: identical(params, sdkOmittedValue) ? this.params : params as String?,
-    clear: clear,
-  );
+  }) =>
+      UpdateRecordRequestBodyHttps(
+        priority: identical(priority, sdkOmittedValue)
+            ? this.priority
+            : priority as int?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        params: identical(params, sdkOmittedValue)
+            ? this.params
+            : params as String?,
+        clear: clear,
+      );
 
   factory UpdateRecordRequestBodyHttps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateRecordRequestBodyHttps(
-    priority: (json['priority'] as num?)?.toInt(),
-    target: json['target'] as String?,
-    params: json['params'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UpdateRecordRequestBodyHttps(
+            priority: (json['priority'] as num?)?.toInt(),
+            target: json['target'] as String?,
+            params: json['params'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'params'}),
-    'priority': priority,
-    'target': target,
-    if (params case final value?) 'params': value,
-  };
+        ...sdkClearedFields(clear, const {'params'}),
+        'priority': priority,
+        'target': target,
+        if (params case final value?) 'params': value,
+      };
 }

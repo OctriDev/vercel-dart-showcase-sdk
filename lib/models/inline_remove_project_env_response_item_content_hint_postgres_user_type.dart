@@ -7,16 +7,22 @@ part of 'inline.dart';
 enum RemoveProjectEnvResponseItemContentHintPostgresUserType {
   postgresUser;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresUserType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresUserType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-user': return RemoveProjectEnvResponseItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return RemoveProjectEnvResponseItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case RemoveProjectEnvResponseItemContentHintPostgresUserType.postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -27,16 +33,22 @@ enum RemoveProjectEnvResponseItemContentHintPostgresUserType {
 enum RemoveProjectEnvResponseItemContentHintPostgresHostType {
   postgresHost;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresHostType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresHostType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-host': return RemoveProjectEnvResponseItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return RemoveProjectEnvResponseItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case RemoveProjectEnvResponseItemContentHintPostgresHostType.postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -47,16 +59,23 @@ enum RemoveProjectEnvResponseItemContentHintPostgresHostType {
 enum RemoveProjectEnvResponseItemContentHintPostgresPasswordType {
   postgresPassword;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresPasswordType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresPasswordType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-password': return RemoveProjectEnvResponseItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresPasswordType: $value');
+      case 'postgres-password':
+        return RemoveProjectEnvResponseItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case RemoveProjectEnvResponseItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -67,16 +86,23 @@ enum RemoveProjectEnvResponseItemContentHintPostgresPasswordType {
 enum RemoveProjectEnvResponseItemContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresDatabaseType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresDatabaseType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-database': return RemoveProjectEnvResponseItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresDatabaseType: $value');
+      case 'postgres-database':
+        return RemoveProjectEnvResponseItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case RemoveProjectEnvResponseItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -87,16 +113,23 @@ enum RemoveProjectEnvResponseItemContentHintPostgresDatabaseType {
 enum RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType: $value');
+      case 'postgres-url-no-ssl':
+        return RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -107,16 +140,23 @@ enum RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslType {
 enum RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType: $value');
+      case 'integration-store-secret':
+        return RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -127,16 +167,23 @@ enum RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretType {
 enum RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType: $value');
+      case 'flags-connection-string':
+        return RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -147,16 +194,23 @@ enum RemoveProjectEnvResponseItemContentHintFlagsConnectionStringType {
 enum RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-rest-api-token': return RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType: $value');
+      case 'redis-rest-api-token':
+        return RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -167,18 +221,23 @@ enum RemoveProjectEnvResponseItemContentHintRedisRestApiTokenType {
 enum RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -189,16 +248,23 @@ enum RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenType {
 enum RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-read-write-token': return RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType: $value');
+      case 'blob-read-write-token':
+        return RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -209,16 +275,22 @@ enum RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenType {
 enum RemoveProjectEnvResponseItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static RemoveProjectEnvResponseItemContentHintBlobStoreIdType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintBlobStoreIdType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-store-id': return RemoveProjectEnvResponseItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintBlobStoreIdType: $value');
+      case 'blob-store-id':
+        return RemoveProjectEnvResponseItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case RemoveProjectEnvResponseItemContentHintBlobStoreIdType.blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -229,16 +301,23 @@ enum RemoveProjectEnvResponseItemContentHintBlobStoreIdType {
 enum RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType: $value');
+      case 'blob-webhook-public-key':
+        return RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 
@@ -249,16 +328,22 @@ enum RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyType {
 enum RemoveProjectEnvResponseItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresUrlType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url': return RemoveProjectEnvResponseItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresUrlType: $value');
+      case 'postgres-url':
+        return RemoveProjectEnvResponseItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case RemoveProjectEnvResponseItemContentHintPostgresUrlType.postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -269,16 +354,23 @@ enum RemoveProjectEnvResponseItemContentHintPostgresUrlType {
 enum RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType {
   postgresUrlNonPooling;
 
-  static RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType fromJson(String value) {
+  static RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError('Unknown RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType: $value');
+      case 'postgres-url-non-pooling':
+        return RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 

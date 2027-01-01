@@ -3,18 +3,21 @@
 
 part of 'drains_update.dart';
 
-class UpdateDrainResponseWithIntegrationConfigurationUri implements SdkJsonModel {
+class UpdateDrainResponseWithIntegrationConfigurationUri
+    implements SdkJsonModel {
   final double createdAt;
   final UpdateDrainResponseWithIntegrationConfigurationUriDelivery delivery;
   final double? disabledAt;
   final String? disabledBy;
-  final UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason? disabledReason;
+  final UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason?
+      disabledReason;
   final double? firstErrorTimestamp;
   final String id;
   final String name;
   final String ownerId;
   final List<String>? projectIds;
-  final List<UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem>? sampling;
+  final List<UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem>?
+      sampling;
   final UpdateDrainResponseWithIntegrationConfigurationUriSchemas schemas;
   final UpdateDrainResponseWithIntegrationConfigurationUriSource source;
   final UpdateDrainResponseWithIntegrationConfigurationUriStatus? status;
@@ -24,7 +27,8 @@ class UpdateDrainResponseWithIntegrationConfigurationUri implements SdkJsonModel
   final String? integrationConfigurationUri;
   final String? integrationIcon;
   final String? integrationWebsite;
-  final UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess? projectAccess;
+  final UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess?
+      projectAccess;
 
   const UpdateDrainResponseWithIntegrationConfigurationUri({
     required this.createdAt,
@@ -55,13 +59,15 @@ class UpdateDrainResponseWithIntegrationConfigurationUri implements SdkJsonModel
     UpdateDrainResponseWithIntegrationConfigurationUriDelivery delivery,
     double? disabledAt,
     String? disabledBy,
-    UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason? disabledReason,
+    UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason?
+        disabledReason,
     double? firstErrorTimestamp,
     String id,
     String name,
     String ownerId,
     List<String>? projectIds,
-    List<UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem>? sampling,
+    List<UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem>?
+        sampling,
     UpdateDrainResponseWithIntegrationConfigurationUriSchemas schemas,
     UpdateDrainResponseWithIntegrationConfigurationUriSource source,
     UpdateDrainResponseWithIntegrationConfigurationUriStatus? status,
@@ -71,7 +77,8 @@ class UpdateDrainResponseWithIntegrationConfigurationUri implements SdkJsonModel
     String? integrationConfigurationUri,
     String? integrationIcon,
     String? integrationWebsite,
-    UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess? projectAccess,
+    UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess?
+        projectAccess,
   }) get copyWith => _copyWith;
 
   UpdateDrainResponseWithIntegrationConfigurationUri _copyWith({
@@ -96,135 +103,206 @@ class UpdateDrainResponseWithIntegrationConfigurationUri implements SdkJsonModel
     Object? integrationIcon = sdkOmittedValue,
     Object? integrationWebsite = sdkOmittedValue,
     Object? projectAccess = sdkOmittedValue,
-  }) => UpdateDrainResponseWithIntegrationConfigurationUri(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    delivery: identical(
-      delivery,
-      sdkOmittedValue,
-    ) ? this.delivery : delivery as UpdateDrainResponseWithIntegrationConfigurationUriDelivery,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    disabledBy: identical(disabledBy, sdkOmittedValue) ? this.disabledBy : disabledBy as String?,
-    disabledReason: identical(
-      disabledReason,
-      sdkOmittedValue,
-    ) ? this.disabledReason : disabledReason as UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason?,
-    firstErrorTimestamp: identical(
-      firstErrorTimestamp,
-      sdkOmittedValue,
-    ) ? this.firstErrorTimestamp : firstErrorTimestamp as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    sampling: identical(
-      sampling,
-      sdkOmittedValue,
-    ) ? this.sampling : sampling as List<UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem>?,
-    schemas: identical(
-      schemas,
-      sdkOmittedValue,
-    ) ? this.schemas : schemas as UpdateDrainResponseWithIntegrationConfigurationUriSchemas,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as UpdateDrainResponseWithIntegrationConfigurationUriSource,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as UpdateDrainResponseWithIntegrationConfigurationUriStatus?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    filterV2: identical(
-      filterV2,
-      sdkOmittedValue,
-    ) ? this.filterV2 : filterV2 as UpdateDrainResponseWithIntegrationConfigurationUriFilterV2?,
-    integrationConfigurationUri: identical(
-      integrationConfigurationUri,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationUri : integrationConfigurationUri as String?,
-    integrationIcon: identical(integrationIcon, sdkOmittedValue) ? this.integrationIcon : integrationIcon as String?,
-    integrationWebsite: identical(
-      integrationWebsite,
-      sdkOmittedValue,
-    ) ? this.integrationWebsite : integrationWebsite as String?,
-    projectAccess: identical(
-      projectAccess,
-      sdkOmittedValue,
-    ) ? this.projectAccess : projectAccess as UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess?,
-  );
+  }) =>
+      UpdateDrainResponseWithIntegrationConfigurationUri(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        delivery: identical(
+          delivery,
+          sdkOmittedValue,
+        )
+            ? this.delivery
+            : delivery
+                as UpdateDrainResponseWithIntegrationConfigurationUriDelivery,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        disabledBy: identical(disabledBy, sdkOmittedValue)
+            ? this.disabledBy
+            : disabledBy as String?,
+        disabledReason: identical(
+          disabledReason,
+          sdkOmittedValue,
+        )
+            ? this.disabledReason
+            : disabledReason
+                as UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason?,
+        firstErrorTimestamp: identical(
+          firstErrorTimestamp,
+          sdkOmittedValue,
+        )
+            ? this.firstErrorTimestamp
+            : firstErrorTimestamp as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        sampling: identical(
+          sampling,
+          sdkOmittedValue,
+        )
+            ? this.sampling
+            : sampling as List<
+                UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem>?,
+        schemas: identical(
+          schemas,
+          sdkOmittedValue,
+        )
+            ? this.schemas
+            : schemas
+                as UpdateDrainResponseWithIntegrationConfigurationUriSchemas,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source
+                as UpdateDrainResponseWithIntegrationConfigurationUriSource,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as UpdateDrainResponseWithIntegrationConfigurationUriStatus?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        filterV2: identical(
+          filterV2,
+          sdkOmittedValue,
+        )
+            ? this.filterV2
+            : filterV2
+                as UpdateDrainResponseWithIntegrationConfigurationUriFilterV2?,
+        integrationConfigurationUri: identical(
+          integrationConfigurationUri,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationUri
+            : integrationConfigurationUri as String?,
+        integrationIcon: identical(integrationIcon, sdkOmittedValue)
+            ? this.integrationIcon
+            : integrationIcon as String?,
+        integrationWebsite: identical(
+          integrationWebsite,
+          sdkOmittedValue,
+        )
+            ? this.integrationWebsite
+            : integrationWebsite as String?,
+        projectAccess: identical(
+          projectAccess,
+          sdkOmittedValue,
+        )
+            ? this.projectAccess
+            : projectAccess
+                as UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess?,
+      );
 
-  factory UpdateDrainResponseWithIntegrationConfigurationUri.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithIntegrationConfigurationUri(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    delivery: sdkRequired<UpdateDrainResponseWithIntegrationConfigurationUriDelivery>(
-      json['delivery'] != null
-        ? UpdateDrainResponseWithIntegrationConfigurationUriDelivery.fromJson(json['delivery'])
-        : null,
-      'delivery',
-    ),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    disabledBy: json['disabledBy'] as String?,
-    disabledReason: json['disabledReason'] != null
-      ? UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason.fromJson(json['disabledReason'] as String)
-      : null,
-    firstErrorTimestamp: (json['firstErrorTimestamp'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    sampling: (json['sampling'] as List?)?.map(
-      (e) => UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    schemas: sdkRequired<UpdateDrainResponseWithIntegrationConfigurationUriSchemas>(
-      json['schemas'] != null
-        ? UpdateDrainResponseWithIntegrationConfigurationUriSchemas.fromJson(json['schemas'] as Map<String, dynamic>)
-        : null,
-      'schemas',
-    ),
-    source: sdkRequired<UpdateDrainResponseWithIntegrationConfigurationUriSource>(
-      json['source'] != null ? UpdateDrainResponseWithIntegrationConfigurationUriSource.fromJson(json['source']) : null,
-      'source',
-    ),
-    status: json['status'] != null
-      ? UpdateDrainResponseWithIntegrationConfigurationUriStatus.fromJson(json['status'] as String)
-      : null,
-    teamId: json['teamId'] as String?,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    filterV2: json['filterV2'] != null ? UpdateDrainResponseWithIntegrationConfigurationUriFilterV2.fromJson(
-      json['filterV2'] as Map<String, dynamic>
-    ) : null,
-    integrationConfigurationUri: json['integrationConfigurationUri'] as String?,
-    integrationIcon: json['integrationIcon'] as String?,
-    integrationWebsite: json['integrationWebsite'] as String?,
-    projectAccess: json['projectAccess'] != null
-      ? UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess.fromJson(json['projectAccess'])
-      : null,
-  ), json);
+  factory UpdateDrainResponseWithIntegrationConfigurationUri.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithIntegrationConfigurationUri(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            delivery: sdkRequired<
+                UpdateDrainResponseWithIntegrationConfigurationUriDelivery>(
+              json['delivery'] != null
+                  ? UpdateDrainResponseWithIntegrationConfigurationUriDelivery
+                      .fromJson(json['delivery'])
+                  : null,
+              'delivery',
+            ),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            disabledBy: json['disabledBy'] as String?,
+            disabledReason: json['disabledReason'] != null
+                ? UpdateDrainResponseWithIntegrationConfigurationUriDisabledReason
+                    .fromJson(json['disabledReason'] as String)
+                : null,
+            firstErrorTimestamp:
+                (json['firstErrorTimestamp'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            sampling: (json['sampling'] as List?)
+                ?.map((e) =>
+                    UpdateDrainResponseWithIntegrationConfigurationUriSamplingItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            schemas: sdkRequired<
+                UpdateDrainResponseWithIntegrationConfigurationUriSchemas>(
+              json['schemas'] != null
+                  ? UpdateDrainResponseWithIntegrationConfigurationUriSchemas
+                      .fromJson(json['schemas'] as Map<String, dynamic>)
+                  : null,
+              'schemas',
+            ),
+            source: sdkRequired<
+                UpdateDrainResponseWithIntegrationConfigurationUriSource>(
+              json['source'] != null
+                  ? UpdateDrainResponseWithIntegrationConfigurationUriSource
+                      .fromJson(json['source'])
+                  : null,
+              'source',
+            ),
+            status: json['status'] != null
+                ? UpdateDrainResponseWithIntegrationConfigurationUriStatus
+                    .fromJson(json['status'] as String)
+                : null,
+            teamId: json['teamId'] as String?,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            filterV2: json['filterV2'] != null
+                ? UpdateDrainResponseWithIntegrationConfigurationUriFilterV2
+                    .fromJson(json['filterV2'] as Map<String, dynamic>)
+                : null,
+            integrationConfigurationUri:
+                json['integrationConfigurationUri'] as String?,
+            integrationIcon: json['integrationIcon'] as String?,
+            integrationWebsite: json['integrationWebsite'] as String?,
+            projectAccess: json['projectAccess'] != null
+                ? UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess
+                    .fromJson(json['projectAccess'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'delivery': delivery.toJson(),
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (disabledBy case final value?) 'disabledBy': value,
-    if (disabledReason case final value?) 'disabledReason': value.toJson(),
-    if (firstErrorTimestamp case final value?) 'firstErrorTimestamp': value,
-    'id': id,
-    'name': name,
-    'ownerId': ownerId,
-    if (projectIds case final value?) 'projectIds': value,
-    if (sampling case final value?) 'sampling': value.map((item) => item.toJson()).toList(),
-    'schemas': schemas.toJson(),
-    'source': source.toJson(),
-    if (status case final value?) 'status': value.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    'updatedAt': updatedAt,
-    if (filterV2 case final value?) 'filterV2': value.toJson(),
-    if (integrationConfigurationUri case final value?) 'integrationConfigurationUri': value,
-    if (integrationIcon case final value?) 'integrationIcon': value,
-    if (integrationWebsite case final value?) 'integrationWebsite': value,
-    if (projectAccess case final value?) 'projectAccess': value.toJson(),
-  };
+        'createdAt': createdAt,
+        'delivery': delivery.toJson(),
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (disabledBy case final value?) 'disabledBy': value,
+        if (disabledReason case final value?) 'disabledReason': value.toJson(),
+        if (firstErrorTimestamp case final value?) 'firstErrorTimestamp': value,
+        'id': id,
+        'name': name,
+        'ownerId': ownerId,
+        if (projectIds case final value?) 'projectIds': value,
+        if (sampling case final value?)
+          'sampling': value.map((item) => item.toJson()).toList(),
+        'schemas': schemas.toJson(),
+        'source': source.toJson(),
+        if (status case final value?) 'status': value.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        'updatedAt': updatedAt,
+        if (filterV2 case final value?) 'filterV2': value.toJson(),
+        if (integrationConfigurationUri case final value?)
+          'integrationConfigurationUri': value,
+        if (integrationIcon case final value?) 'integrationIcon': value,
+        if (integrationWebsite case final value?) 'integrationWebsite': value,
+        if (projectAccess case final value?) 'projectAccess': value.toJson(),
+      };
 }
 
 sealed class UpdateDrainResponse extends SdkUnion {
@@ -233,26 +311,31 @@ sealed class UpdateDrainResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateDrainResponse>(json, [
         () => UpdateDrainResponseWithoutIntegrationConfigurationUriModel(
-          UpdateDrainResponseWithoutIntegrationConfigurationUri.fromJson(json)
-        ),
+            UpdateDrainResponseWithoutIntegrationConfigurationUri.fromJson(
+                json)),
         () => UpdateDrainResponseWithIntegrationConfigurationUriModel(
-          UpdateDrainResponseWithIntegrationConfigurationUri.fromJson(json)
-        ),
+            UpdateDrainResponseWithIntegrationConfigurationUri.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for UpdateDrainResponse");
   }
 }
 
-final class UpdateDrainResponseWithoutIntegrationConfigurationUriModel extends UpdateDrainResponse {
+final class UpdateDrainResponseWithoutIntegrationConfigurationUriModel
+    extends UpdateDrainResponse {
   final UpdateDrainResponseWithoutIntegrationConfigurationUri value;
   const UpdateDrainResponseWithoutIntegrationConfigurationUriModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDrainResponseWithIntegrationConfigurationUriModel extends UpdateDrainResponse {
+final class UpdateDrainResponseWithIntegrationConfigurationUriModel
+    extends UpdateDrainResponse {
   final UpdateDrainResponseWithIntegrationConfigurationUri value;
   const UpdateDrainResponseWithIntegrationConfigurationUriModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -9,7 +9,8 @@ class AdditionalContactInfoRequired implements SdkJsonModel {
   final AdditionalContactInfoRequiredCode code;
   final String message;
 
-  const AdditionalContactInfoRequired({required this.status, required this.code, required this.message});
+  const AdditionalContactInfoRequired(
+      {required this.status, required this.code, required this.message});
 
   AdditionalContactInfoRequired Function({
     AdditionalContactInfoRequiredStatus status,
@@ -21,29 +22,44 @@ class AdditionalContactInfoRequired implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => AdditionalContactInfoRequired(
-    status: identical(status, sdkOmittedValue) ? this.status : status as AdditionalContactInfoRequiredStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as AdditionalContactInfoRequiredCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      AdditionalContactInfoRequired(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as AdditionalContactInfoRequiredStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as AdditionalContactInfoRequiredCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
   factory AdditionalContactInfoRequired.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AdditionalContactInfoRequired(
-    status: sdkRequired<AdditionalContactInfoRequiredStatus>(
-      json['status'] != null ? AdditionalContactInfoRequiredStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<AdditionalContactInfoRequiredCode>(
-      json['code'] != null ? AdditionalContactInfoRequiredCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+      sdkKeepRawJson(
+          AdditionalContactInfoRequired(
+            status: sdkRequired<AdditionalContactInfoRequiredStatus>(
+              json['status'] != null
+                  ? AdditionalContactInfoRequiredStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<AdditionalContactInfoRequiredCode>(
+              json['code'] != null
+                  ? AdditionalContactInfoRequiredCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

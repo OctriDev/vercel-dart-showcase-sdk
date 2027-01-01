@@ -3,132 +3,179 @@
 
 part of 'projects_update_microfrontends.dart';
 
-class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget target;
-  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType type;
+class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+      target;
+  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+      type;
 
   const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem({
     required this.target,
     required this.type,
   });
 
-  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem Function({
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget target,
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType type,
+  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem
+      Function({
+    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+        target,
+    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem _copyWith({
+  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem
+      _copyWith({
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem(
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType,
+          );
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem(
-    target: sdkRequired<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget>(
-      json['target'] != null
-        ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem(
+            target: sdkRequired<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget>(
+              json['target'] != null
+                  ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom implements SdkJsonModel {
+class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom
+    implements SdkJsonModel {
   final String environmentId;
-  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType type;
+  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+      type;
 
   const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom({
     required this.environmentId,
     required this.type,
   });
 
-  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom Function({
+  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom
+      Function({
     String environmentId,
-    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType type,
+    UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom _copyWith({
+  UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom
+      _copyWith({
     Object? environmentId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom(
-    environmentId: identical(environmentId, sdkOmittedValue) ? this.environmentId : environmentId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom(
+            environmentId: identical(environmentId, sdkOmittedValue)
+                ? this.environmentId
+                : environmentId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType,
+          );
 
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom(
-    environmentId: sdkRequired<String>(json['environmentId'] as String?, 'environmentId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom(
+            environmentId: sdkRequired<String>(
+                json['environmentId'] as String?, 'environmentId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environmentId': environmentId,
-    'type': type.toJson(),
-  };
+        'environmentId': environmentId,
+        'type': type.toJson(),
+      };
 }
 
-sealed class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem();
-  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(Object? json) {
+  factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>(
-        json,
-        [
-          () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
-            UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json)
-          ),
-          () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
-            UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>(
+          json, [
+        () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
+            UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem
+                .fromJson(json)),
+        () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
+            UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem"
-    );
+        "No variant matched for UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem");
   }
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel
-  extends UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem {
-  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem value;
-  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem {
+  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem
+      value;
+  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel
-  extends UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem {
-  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom value;
-  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem {
+  final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom
+      value;
+  const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

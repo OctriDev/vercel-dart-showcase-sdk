@@ -6,48 +6,53 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether callers can request resource-specific app tokens.
 final class ConnectConnectorAppTokensSupportsResources {
-
   final bool value;
 
   const ConnectConnectorAppTokensSupportsResources._(this.value);
 
   factory ConnectConnectorAppTokensSupportsResources.fromJson(bool value) =>
-    ConnectConnectorAppTokensSupportsResources._(value);
+      ConnectConnectorAppTokensSupportsResources._(value);
 
   static const false_ = ConnectConnectorAppTokensSupportsResources._(false);
   static const true_ = ConnectConnectorAppTokensSupportsResources._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ConnectConnectorAppTokensSupportsResources && other.value == value;
+  bool operator ==(Object other) =>
+      other is ConnectConnectorAppTokensSupportsResources &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// How the connector row was originally created. New create paths stamp this explicitly; older rows may omit it.
 final class ConnectConnectorCreationMode {
-
   final String value;
 
   const ConnectConnectorCreationMode._(this.value);
 
-  factory ConnectConnectorCreationMode.fromJson(String value) => ConnectConnectorCreationMode._(value);
+  factory ConnectConnectorCreationMode.fromJson(String value) =>
+      ConnectConnectorCreationMode._(value);
 
   static const managed = ConnectConnectorCreationMode._('managed');
   static const manual = ConnectConnectorCreationMode._('manual');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorCreationMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorCreationMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the connector is known to have been edited since the app package it publishes to the provider was last
@@ -55,146 +60,163 @@ final class ConnectConnectorCreationMode {
 /// no such package. Derived on every read rather than marked at edit time, so reverting an edit clears it. Only
 /// reported by connector types that publish a package a user has to re-publish by hand — Microsoft Teams today.
 final class ConnectConnectorKnownStale {
-
   final bool value;
 
   const ConnectConnectorKnownStale._(this.value);
 
-  factory ConnectConnectorKnownStale.fromJson(bool value) => ConnectConnectorKnownStale._(value);
+  factory ConnectConnectorKnownStale.fromJson(bool value) =>
+      ConnectConnectorKnownStale._(value);
 
   static const false_ = ConnectConnectorKnownStale._(false);
   static const true_ = ConnectConnectorKnownStale._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorKnownStale && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorKnownStale && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether Vercel synchronizes provider-side configuration.
 final class ConnectConnectorManagedSync {
-
   final bool value;
 
   const ConnectConnectorManagedSync._(this.value);
 
-  factory ConnectConnectorManagedSync.fromJson(bool value) => ConnectConnectorManagedSync._(value);
+  factory ConnectConnectorManagedSync.fromJson(bool value) =>
+      ConnectConnectorManagedSync._(value);
 
   static const false_ = ConnectConnectorManagedSync._(false);
   static const true_ = ConnectConnectorManagedSync._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorManagedSync && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorManagedSync && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the connector supports an installation flow.
 final class ConnectConnectorSupportsInstallation {
-
   final bool value;
 
   const ConnectConnectorSupportsInstallation._(this.value);
 
-  factory ConnectConnectorSupportsInstallation.fromJson(bool value) => ConnectConnectorSupportsInstallation._(value);
+  factory ConnectConnectorSupportsInstallation.fromJson(bool value) =>
+      ConnectConnectorSupportsInstallation._(value);
 
   static const false_ = ConnectConnectorSupportsInstallation._(false);
   static const true_ = ConnectConnectorSupportsInstallation._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorSupportsInstallation && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorSupportsInstallation && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this managed connector can disconnect from its manager.
 final class ConnectConnectorSupportsManagedEjection {
-
   final bool value;
 
   const ConnectConnectorSupportsManagedEjection._(this.value);
 
   factory ConnectConnectorSupportsManagedEjection.fromJson(bool value) =>
-    ConnectConnectorSupportsManagedEjection._(value);
+      ConnectConnectorSupportsManagedEjection._(value);
 
   static const false_ = ConnectConnectorSupportsManagedEjection._(false);
   static const true_ = ConnectConnectorSupportsManagedEjection._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorSupportsManagedEjection && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorSupportsManagedEjection && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether Connect can revoke tokens for this connector.
 final class ConnectConnectorSupportsRevocation {
-
   final bool value;
 
   const ConnectConnectorSupportsRevocation._(this.value);
 
-  factory ConnectConnectorSupportsRevocation.fromJson(bool value) => ConnectConnectorSupportsRevocation._(value);
+  factory ConnectConnectorSupportsRevocation.fromJson(bool value) =>
+      ConnectConnectorSupportsRevocation._(value);
 
   static const false_ = ConnectConnectorSupportsRevocation._(false);
   static const true_ = ConnectConnectorSupportsRevocation._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorSupportsRevocation && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorSupportsRevocation && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this connector type supports trigger webhooks. Derived from the type definition; indicates that `triggers`
 /// and `triggerDestinations` may be meaningful for this connector.
 final class ConnectConnectorSupportsTriggers {
-
   final bool value;
 
   const ConnectConnectorSupportsTriggers._(this.value);
 
-  factory ConnectConnectorSupportsTriggers.fromJson(bool value) => ConnectConnectorSupportsTriggers._(value);
+  factory ConnectConnectorSupportsTriggers.fromJson(bool value) =>
+      ConnectConnectorSupportsTriggers._(value);
 
   static const false_ = ConnectConnectorSupportsTriggers._(false);
   static const true_ = ConnectConnectorSupportsTriggers._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorSupportsTriggers && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorSupportsTriggers && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Connector implementation type.
 final class ConnectConnectorType {
-
   final String value;
 
   const ConnectConnectorType._(this.value);
 
-  factory ConnectConnectorType.fromJson(String value) => ConnectConnectorType._(value);
+  factory ConnectConnectorType.fromJson(String value) =>
+      ConnectConnectorType._(value);
 
   static const apiKey = ConnectConnectorType._('api-key');
   static const awsAlpha = ConnectConnectorType._('aws-alpha');
@@ -216,81 +238,92 @@ final class ConnectConnectorType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether one user token can be used across installations.
 final class ConnectConnectorUserTokensCrossInstallation {
-
   final bool value;
 
   const ConnectConnectorUserTokensCrossInstallation._(this.value);
 
   factory ConnectConnectorUserTokensCrossInstallation.fromJson(bool value) =>
-    ConnectConnectorUserTokensCrossInstallation._(value);
+      ConnectConnectorUserTokensCrossInstallation._(value);
 
   static const false_ = ConnectConnectorUserTokensCrossInstallation._(false);
   static const true_ = ConnectConnectorUserTokensCrossInstallation._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ConnectConnectorUserTokensCrossInstallation && other.value == value;
+  bool operator ==(Object other) =>
+      other is ConnectConnectorUserTokensCrossInstallation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ConnectConnectorUserTokensIsStaticCredential {
-
   final bool value;
 
   const ConnectConnectorUserTokensIsStaticCredential._(this.value);
 
   factory ConnectConnectorUserTokensIsStaticCredential.fromJson(bool value) =>
-    ConnectConnectorUserTokensIsStaticCredential._(value);
+      ConnectConnectorUserTokensIsStaticCredential._(value);
 
   static const false_ = ConnectConnectorUserTokensIsStaticCredential._(false);
   static const true_ = ConnectConnectorUserTokensIsStaticCredential._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ConnectConnectorUserTokensIsStaticCredential && other.value == value;
+  bool operator ==(Object other) =>
+      other is ConnectConnectorUserTokensIsStaticCredential &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User authorization is completed by the Connect consent screen submitting a credential instead of an OAuth redirect.
 final class ConnectConnectorUserTokensManualCredentialInput {
-
   final bool value;
 
   const ConnectConnectorUserTokensManualCredentialInput._(this.value);
 
-  factory ConnectConnectorUserTokensManualCredentialInput.fromJson(bool value) =>
-    ConnectConnectorUserTokensManualCredentialInput._(value);
+  factory ConnectConnectorUserTokensManualCredentialInput.fromJson(
+          bool value) =>
+      ConnectConnectorUserTokensManualCredentialInput._(value);
 
-  static const false_ = ConnectConnectorUserTokensManualCredentialInput._(false);
+  static const false_ =
+      ConnectConnectorUserTokensManualCredentialInput._(false);
   static const true_ = ConnectConnectorUserTokensManualCredentialInput._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ConnectConnectorUserTokensManualCredentialInput && other.value == value;
+  bool operator ==(Object other) =>
+      other is ConnectConnectorUserTokensManualCredentialInput &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

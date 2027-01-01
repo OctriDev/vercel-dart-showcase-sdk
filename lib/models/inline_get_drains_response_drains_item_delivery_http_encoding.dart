@@ -5,26 +5,30 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetDrainsResponseDrainsItemDeliveryHttpEncoding {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryHttpEncoding._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryHttpEncoding.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryHttpEncoding._(value);
+  factory GetDrainsResponseDrainsItemDeliveryHttpEncoding.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryHttpEncoding._(value);
 
   static const json = GetDrainsResponseDrainsItemDeliveryHttpEncoding._('json');
-  static const ndjson = GetDrainsResponseDrainsItemDeliveryHttpEncoding._('ndjson');
+  static const ndjson =
+      GetDrainsResponseDrainsItemDeliveryHttpEncoding._('ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDrainsResponseDrainsItemDeliveryHttpEncoding && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDrainsResponseDrainsItemDeliveryHttpEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemDeliveryHttpType {
@@ -32,14 +36,18 @@ enum GetDrainsResponseDrainsItemDeliveryHttpType {
 
   static GetDrainsResponseDrainsItemDeliveryHttpType fromJson(String value) {
     switch (value) {
-      case 'http': return GetDrainsResponseDrainsItemDeliveryHttpType.http;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemDeliveryHttpType: $value');
+      case 'http':
+        return GetDrainsResponseDrainsItemDeliveryHttpType.http;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemDeliveryHttpType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemDeliveryHttpType.http: return 'http';
+      case GetDrainsResponseDrainsItemDeliveryHttpType.http:
+        return 'http';
     }
   }
 
@@ -48,42 +56,51 @@ enum GetDrainsResponseDrainsItemDeliveryHttpType {
 }
 
 final class GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._(value);
+  factory GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._(value);
 
-  static const json = GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._('json');
-  static const proto = GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._('proto');
+  static const json =
+      GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._('json');
+  static const proto =
+      GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding._('proto');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding && other.value == value;
+      other is GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemDeliveryOtlphttpType {
   otlphttp;
 
-  static GetDrainsResponseDrainsItemDeliveryOtlphttpType fromJson(String value) {
+  static GetDrainsResponseDrainsItemDeliveryOtlphttpType fromJson(
+      String value) {
     switch (value) {
-      case 'otlphttp': return GetDrainsResponseDrainsItemDeliveryOtlphttpType.otlphttp;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemDeliveryOtlphttpType: $value');
+      case 'otlphttp':
+        return GetDrainsResponseDrainsItemDeliveryOtlphttpType.otlphttp;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemDeliveryOtlphttpType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemDeliveryOtlphttpType.otlphttp: return 'otlphttp';
+      case GetDrainsResponseDrainsItemDeliveryOtlphttpType.otlphttp:
+        return 'otlphttp';
     }
   }
 
@@ -94,16 +111,21 @@ enum GetDrainsResponseDrainsItemDeliveryOtlphttpType {
 enum GetDrainsResponseDrainsItemDeliveryClickhouseType {
   clickhouse;
 
-  static GetDrainsResponseDrainsItemDeliveryClickhouseType fromJson(String value) {
+  static GetDrainsResponseDrainsItemDeliveryClickhouseType fromJson(
+      String value) {
     switch (value) {
-      case 'clickhouse': return GetDrainsResponseDrainsItemDeliveryClickhouseType.clickhouse;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemDeliveryClickhouseType: $value');
+      case 'clickhouse':
+        return GetDrainsResponseDrainsItemDeliveryClickhouseType.clickhouse;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemDeliveryClickhouseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemDeliveryClickhouseType.clickhouse: return 'clickhouse';
+      case GetDrainsResponseDrainsItemDeliveryClickhouseType.clickhouse:
+        return 'clickhouse';
     }
   }
 
@@ -112,123 +134,152 @@ enum GetDrainsResponseDrainsItemDeliveryClickhouseType {
 }
 
 final class GetDrainsResponseDrainsItemDeliveryS3Compression {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryS3Compression._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryS3Compression.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryS3Compression._(value);
+  factory GetDrainsResponseDrainsItemDeliveryS3Compression.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryS3Compression._(value);
 
-  static const none = GetDrainsResponseDrainsItemDeliveryS3Compression._('none');
+  static const none =
+      GetDrainsResponseDrainsItemDeliveryS3Compression._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDrainsResponseDrainsItemDeliveryS3Compression && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDrainsResponseDrainsItemDeliveryS3Compression &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDrainsResponseDrainsItemDeliveryS3Encoding {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryS3Encoding._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryS3Encoding.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryS3Encoding._(value);
+  factory GetDrainsResponseDrainsItemDeliveryS3Encoding.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryS3Encoding._(value);
 
   static const json = GetDrainsResponseDrainsItemDeliveryS3Encoding._('json');
-  static const ndjson = GetDrainsResponseDrainsItemDeliveryS3Encoding._('ndjson');
+  static const ndjson =
+      GetDrainsResponseDrainsItemDeliveryS3Encoding._('ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDrainsResponseDrainsItemDeliveryS3Encoding && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDrainsResponseDrainsItemDeliveryS3Encoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDrainsResponseDrainsItemDeliveryS3FileStructure {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryS3FileStructure._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryS3FileStructure.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryS3FileStructure._(value);
+  factory GetDrainsResponseDrainsItemDeliveryS3FileStructure.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryS3FileStructure._(value);
 
-  static const hive = GetDrainsResponseDrainsItemDeliveryS3FileStructure._('hive');
+  static const hive =
+      GetDrainsResponseDrainsItemDeliveryS3FileStructure._('hive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDrainsResponseDrainsItemDeliveryS3FileStructure && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDrainsResponseDrainsItemDeliveryS3FileStructure &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDrainsResponseDrainsItemDeliveryS3ObjectAcl {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryS3ObjectAcl.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._(value);
+  factory GetDrainsResponseDrainsItemDeliveryS3ObjectAcl.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._(value);
 
-  static const authenticatedRead = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('authenticated-read');
-  static const awsExecRead = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('aws-exec-read');
-  static const bucketOwnerFullControl = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('bucket-owner-full-control');
-  static const bucketOwnerRead = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('bucket-owner-read');
-  static const private = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('private');
-  static const publicRead = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('public-read');
-  static const publicReadWrite = GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('public-read-write');
+  static const authenticatedRead =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('authenticated-read');
+  static const awsExecRead =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('aws-exec-read');
+  static const bucketOwnerFullControl =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._(
+          'bucket-owner-full-control');
+  static const bucketOwnerRead =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('bucket-owner-read');
+  static const private =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('private');
+  static const publicRead =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('public-read');
+  static const publicReadWrite =
+      GetDrainsResponseDrainsItemDeliveryS3ObjectAcl._('public-read-write');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDrainsResponseDrainsItemDeliveryS3ObjectAcl && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDrainsResponseDrainsItemDeliveryS3ObjectAcl &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._(value);
+  factory GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._(value);
 
-  static const aes256 = GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._('AES256');
-  static const awsKms = GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._('aws:kms');
-  static const awsKmsDsse = GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._('aws:kms:dsse');
+  static const aes256 =
+      GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._('AES256');
+  static const awsKms =
+      GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._('aws:kms');
+  static const awsKmsDsse =
+      GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption._(
+          'aws:kms:dsse');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption && other.value == value;
+      other is GetDrainsResponseDrainsItemDeliveryS3ServerSideEncryption &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemDeliveryS3Type {
@@ -236,14 +287,18 @@ enum GetDrainsResponseDrainsItemDeliveryS3Type {
 
   static GetDrainsResponseDrainsItemDeliveryS3Type fromJson(String value) {
     switch (value) {
-      case 's3': return GetDrainsResponseDrainsItemDeliveryS3Type.s3;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemDeliveryS3Type: $value');
+      case 's3':
+        return GetDrainsResponseDrainsItemDeliveryS3Type.s3;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemDeliveryS3Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemDeliveryS3Type.s3: return 's3';
+      case GetDrainsResponseDrainsItemDeliveryS3Type.s3:
+        return 's3';
     }
   }
 
@@ -252,40 +307,50 @@ enum GetDrainsResponseDrainsItemDeliveryS3Type {
 }
 
 final class GetDrainsResponseDrainsItemDeliveryInternalTarget {
-
   final String value;
 
   const GetDrainsResponseDrainsItemDeliveryInternalTarget._(this.value);
 
-  factory GetDrainsResponseDrainsItemDeliveryInternalTarget.fromJson(String value) =>
-    GetDrainsResponseDrainsItemDeliveryInternalTarget._(value);
+  factory GetDrainsResponseDrainsItemDeliveryInternalTarget.fromJson(
+          String value) =>
+      GetDrainsResponseDrainsItemDeliveryInternalTarget._(value);
 
-  static const vercelOtelTracesDb = GetDrainsResponseDrainsItemDeliveryInternalTarget._('vercel-otel-traces-db');
+  static const vercelOtelTracesDb =
+      GetDrainsResponseDrainsItemDeliveryInternalTarget._(
+          'vercel-otel-traces-db');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDrainsResponseDrainsItemDeliveryInternalTarget && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDrainsResponseDrainsItemDeliveryInternalTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDrainsResponseDrainsItemDeliveryInternalType {
   internal;
 
-  static GetDrainsResponseDrainsItemDeliveryInternalType fromJson(String value) {
+  static GetDrainsResponseDrainsItemDeliveryInternalType fromJson(
+      String value) {
     switch (value) {
-      case 'internal': return GetDrainsResponseDrainsItemDeliveryInternalType.internal;
-      default: throw ArgumentError('Unknown GetDrainsResponseDrainsItemDeliveryInternalType: $value');
+      case 'internal':
+        return GetDrainsResponseDrainsItemDeliveryInternalType.internal;
+      default:
+        throw ArgumentError(
+            'Unknown GetDrainsResponseDrainsItemDeliveryInternalType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDrainsResponseDrainsItemDeliveryInternalType.internal: return 'internal';
+      case GetDrainsResponseDrainsItemDeliveryInternalType.internal:
+        return 'internal';
     }
   }
 

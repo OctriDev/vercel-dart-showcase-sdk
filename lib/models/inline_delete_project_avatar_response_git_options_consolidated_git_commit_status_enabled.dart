@@ -6,80 +6,104 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether consolidated commit status is enabled.
 final class DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(this.value);
+  const DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(value);
+  factory DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(false);
-  static const true_ = DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled && other.value == value;
+      other
+          is DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to propagate individual deployment failures to the consolidated status.
 final class DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(this.value);
+  const DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(bool value) =>
-    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(value);
+  factory DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(false);
-  static const true_ = DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should automatically create GitHub deployments
 /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should be
 /// used instead
 final class DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments {
-
   final String value;
 
-  const DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._(this.value);
+  const DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments.fromJson(String value) =>
-    DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._(value);
+  factory DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._(value);
 
-  static const disabled = DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._('disabled');
-  static const enabled = DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._('enabled');
+  static const disabled =
+      DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._(
+          'disabled');
+  static const enabled =
+      DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments._(
+          'enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments && other.value == value;
+      other is DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should not automatically create GitHub repository-dispatch events on deployment events.
@@ -87,248 +111,314 @@ final class DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments {
 /// events for this project (explicit override of the team setting). - `false`: enable repository-dispatch events for
 /// this project (explicit override of the team setting). - absent: inherit from `team.disableRepositoryDispatchEvents`.
 final class DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents._(this.value);
+  const DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(bool value) =>
-    DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents._(value);
+  factory DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents._(false);
-  static const true_ = DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents && other.value == value;
+      other
+          is DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether Vercel should post commit statuses for this project. When omitted, commit statuses remain enabled.
 final class DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(this.value);
+  const DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus.fromJson(bool value) =>
-    DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(value);
+  factory DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(value);
 
-  static const false_ = DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(false);
-  static const true_ = DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus && other.value == value;
+      other is DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the project requires commits to be signed & verified before deployments will be created. - `true`: require
 /// verified commits for this project (explicit override of the team setting). - `false`: do not require verified
 /// commits (explicit override of the team setting). - absent: inherit from `team.requireVerifiedCommits`.
 final class DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(this.value);
+  const DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits.fromJson(bool value) =>
-    DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(value);
+  factory DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(
+          value);
 
-  static const false_ = DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(false);
-  static const true_ = DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(
+          false);
+  static const true_ =
+      DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits && other.value == value;
+      other
+          is DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseHasActiveBranches {
-
   final bool value;
 
   const DeleteProjectAvatarResponseHasActiveBranches._(this.value);
 
   factory DeleteProjectAvatarResponseHasActiveBranches.fromJson(bool value) =>
-    DeleteProjectAvatarResponseHasActiveBranches._(value);
+      DeleteProjectAvatarResponseHasActiveBranches._(value);
 
   static const false_ = DeleteProjectAvatarResponseHasActiveBranches._(false);
   static const true_ = DeleteProjectAvatarResponseHasActiveBranches._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseHasActiveBranches && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseHasActiveBranches &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseHasDeployments {
-
   final bool value;
 
   const DeleteProjectAvatarResponseHasDeployments._(this.value);
 
   factory DeleteProjectAvatarResponseHasDeployments.fromJson(bool value) =>
-    DeleteProjectAvatarResponseHasDeployments._(value);
+      DeleteProjectAvatarResponseHasDeployments._(value);
 
   static const false_ = DeleteProjectAvatarResponseHasDeployments._(false);
   static const true_ = DeleteProjectAvatarResponseHasDeployments._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseHasDeployments && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseHasDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseIpBucketsItemDefault {
-
   final bool value;
 
   const DeleteProjectAvatarResponseIpBucketsItemDefault._(this.value);
 
-  factory DeleteProjectAvatarResponseIpBucketsItemDefault.fromJson(bool value) =>
-    DeleteProjectAvatarResponseIpBucketsItemDefault._(value);
+  factory DeleteProjectAvatarResponseIpBucketsItemDefault.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseIpBucketsItemDefault._(value);
 
-  static const false_ = DeleteProjectAvatarResponseIpBucketsItemDefault._(false);
+  static const false_ =
+      DeleteProjectAvatarResponseIpBucketsItemDefault._(false);
   static const true_ = DeleteProjectAvatarResponseIpBucketsItemDefault._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseIpBucketsItemDefault && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseIpBucketsItemDefault &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseLastAliasRequestJobStatus {
-
   final String value;
 
   const DeleteProjectAvatarResponseLastAliasRequestJobStatus._(this.value);
 
-  factory DeleteProjectAvatarResponseLastAliasRequestJobStatus.fromJson(String value) =>
-    DeleteProjectAvatarResponseLastAliasRequestJobStatus._(value);
+  factory DeleteProjectAvatarResponseLastAliasRequestJobStatus.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseLastAliasRequestJobStatus._(value);
 
-  static const failed = DeleteProjectAvatarResponseLastAliasRequestJobStatus._('failed');
-  static const inProgress = DeleteProjectAvatarResponseLastAliasRequestJobStatus._('in-progress');
-  static const pending = DeleteProjectAvatarResponseLastAliasRequestJobStatus._('pending');
-  static const skipped = DeleteProjectAvatarResponseLastAliasRequestJobStatus._('skipped');
-  static const succeeded = DeleteProjectAvatarResponseLastAliasRequestJobStatus._('succeeded');
+  static const failed =
+      DeleteProjectAvatarResponseLastAliasRequestJobStatus._('failed');
+  static const inProgress =
+      DeleteProjectAvatarResponseLastAliasRequestJobStatus._('in-progress');
+  static const pending =
+      DeleteProjectAvatarResponseLastAliasRequestJobStatus._('pending');
+  static const skipped =
+      DeleteProjectAvatarResponseLastAliasRequestJobStatus._('skipped');
+  static const succeeded =
+      DeleteProjectAvatarResponseLastAliasRequestJobStatus._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseLastAliasRequestJobStatus && other.value == value;
+      other is DeleteProjectAvatarResponseLastAliasRequestJobStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseLastAliasRequestType {
-
   final String value;
 
   const DeleteProjectAvatarResponseLastAliasRequestType._(this.value);
 
-  factory DeleteProjectAvatarResponseLastAliasRequestType.fromJson(String value) =>
-    DeleteProjectAvatarResponseLastAliasRequestType._(value);
+  factory DeleteProjectAvatarResponseLastAliasRequestType.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseLastAliasRequestType._(value);
 
-  static const promote = DeleteProjectAvatarResponseLastAliasRequestType._('promote');
-  static const rollback = DeleteProjectAvatarResponseLastAliasRequestType._('rollback');
+  static const promote =
+      DeleteProjectAvatarResponseLastAliasRequestType._('promote');
+  static const rollback =
+      DeleteProjectAvatarResponseLastAliasRequestType._('rollback');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseLastAliasRequestType && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseLastAliasRequestType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType {
-
   final String value;
 
-  const DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(this.value);
+  const DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType.fromJson(String value) =>
-    DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(value);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(
+          value);
 
-  static const endswith = DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._('endsWith');
-  static const equals = DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._('equals');
-  static const startswith = DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._('startsWith');
+  static const endswith =
+      DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(
+          'endsWith');
+  static const equals =
+      DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(
+          'equals');
+  static const startswith =
+      DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType && other.value == value;
+      other
+          is DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion {
-
   final String value;
 
-  const DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(this.value);
+  const DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion.fromJson(String value) =>
-    DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(value);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(value);
 
-  static const canceled = DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._('canceled');
-  static const failed = DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._('failed');
-  static const skipped = DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._('skipped');
-  static const succeeded = DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._('succeeded');
+  static const canceled =
+      DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(
+          'canceled');
+  static const failed =
+      DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(
+          'failed');
+  static const skipped =
+      DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(
+          'skipped');
+  static const succeeded =
+      DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion._(
+          'succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion && other.value == value;
+      other
+          is DeleteProjectAvatarResponseLatestDeploymentsItemChecksConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

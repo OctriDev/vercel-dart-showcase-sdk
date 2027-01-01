@@ -3,25 +3,35 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-sealed class GetDeploymentResponseLambdasGitSourceGithubRepoId extends SdkUnion {
+sealed class GetDeploymentResponseLambdasGitSourceGithubRepoId
+    extends SdkUnion {
   const GetDeploymentResponseLambdasGitSourceGithubRepoId();
-  factory GetDeploymentResponseLambdasGitSourceGithubRepoId.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentResponseLambdasGitSourceGithubRepoIdString(json); }
-    if (json is num) { return GetDeploymentResponseLambdasGitSourceGithubRepoIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasGitSourceGithubRepoId");
+  factory GetDeploymentResponseLambdasGitSourceGithubRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentResponseLambdasGitSourceGithubRepoIdString(json);
+    }
+    if (json is num) {
+      return GetDeploymentResponseLambdasGitSourceGithubRepoIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasGitSourceGithubRepoId");
   }
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubRepoIdString
-  extends GetDeploymentResponseLambdasGitSourceGithubRepoId {
+    extends GetDeploymentResponseLambdasGitSourceGithubRepoId {
   final String value;
   const GetDeploymentResponseLambdasGitSourceGithubRepoIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasGitSourceGithubRepoIdDouble
-  extends GetDeploymentResponseLambdasGitSourceGithubRepoId {
+    extends GetDeploymentResponseLambdasGitSourceGithubRepoId {
   final double value;
   const GetDeploymentResponseLambdasGitSourceGithubRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

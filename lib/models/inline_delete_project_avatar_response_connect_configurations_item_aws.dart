@@ -4,11 +4,13 @@
 part of 'inline.dart';
 
 // Inline operation models
-class DeleteProjectAvatarResponseConnectConfigurationsItemAws implements SdkJsonModel {
+class DeleteProjectAvatarResponseConnectConfigurationsItemAws
+    implements SdkJsonModel {
   final String? securityGroupId;
   final List<String> subnetIds;
 
-  const DeleteProjectAvatarResponseConnectConfigurationsItemAws({this.securityGroupId, required this.subnetIds});
+  const DeleteProjectAvatarResponseConnectConfigurationsItemAws(
+      {this.securityGroupId, required this.subnetIds});
 
   DeleteProjectAvatarResponseConnectConfigurationsItemAws Function({
     String? securityGroupId,
@@ -18,27 +20,39 @@ class DeleteProjectAvatarResponseConnectConfigurationsItemAws implements SdkJson
   DeleteProjectAvatarResponseConnectConfigurationsItemAws _copyWith({
     Object? securityGroupId = sdkOmittedValue,
     Object? subnetIds = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseConnectConfigurationsItemAws(
-    securityGroupId: identical(securityGroupId, sdkOmittedValue) ? this.securityGroupId : securityGroupId as String?,
-    subnetIds: identical(subnetIds, sdkOmittedValue) ? this.subnetIds : subnetIds as List<String>,
-  );
+  }) =>
+      DeleteProjectAvatarResponseConnectConfigurationsItemAws(
+        securityGroupId: identical(securityGroupId, sdkOmittedValue)
+            ? this.securityGroupId
+            : securityGroupId as String?,
+        subnetIds: identical(subnetIds, sdkOmittedValue)
+            ? this.subnetIds
+            : subnetIds as List<String>,
+      );
 
-  factory DeleteProjectAvatarResponseConnectConfigurationsItemAws.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseConnectConfigurationsItemAws(
-    securityGroupId: json['securityGroupId'] as String?,
-    subnetIds: sdkRequired<List<String>>((json['subnetIds'] as List?)?.map((e) => e as String).toList(), 'subnetIds'),
-  ), json);
+  factory DeleteProjectAvatarResponseConnectConfigurationsItemAws.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseConnectConfigurationsItemAws(
+            securityGroupId: json['securityGroupId'] as String?,
+            subnetIds: sdkRequired<List<String>>(
+                (json['subnetIds'] as List?)?.map((e) => e as String).toList(),
+                'subnetIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (securityGroupId case final value?) 'securityGroupId': value,
-    'subnetIds': subnetIds,
-  };
+        if (securityGroupId case final value?) 'securityGroupId': value,
+        'subnetIds': subnetIds,
+      };
 }
 
-class DeleteProjectAvatarResponseConnectConfigurationsItem implements SdkJsonModel {
+class DeleteProjectAvatarResponseConnectConfigurationsItem
+    implements SdkJsonModel {
   final DeleteProjectAvatarResponseConnectConfigurationsItemAws? aws;
-  final DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled buildsEnabled;
+  final DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled
+      buildsEnabled;
   final String connectConfigurationId;
   final double createdAt;
   final String? dc;
@@ -59,7 +73,8 @@ class DeleteProjectAvatarResponseConnectConfigurationsItem implements SdkJsonMod
 
   DeleteProjectAvatarResponseConnectConfigurationsItem Function({
     DeleteProjectAvatarResponseConnectConfigurationsItemAws? aws,
-    DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled buildsEnabled,
+    DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled
+        buildsEnabled,
     String connectConfigurationId,
     double createdAt,
     String? dc,
@@ -77,82 +92,120 @@ class DeleteProjectAvatarResponseConnectConfigurationsItem implements SdkJsonMod
     Object? envId = sdkOmittedValue,
     Object? passive = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseConnectConfigurationsItem(
-    aws: identical(aws, sdkOmittedValue) ? this.aws : aws as DeleteProjectAvatarResponseConnectConfigurationsItemAws?,
-    buildsEnabled: identical(
-      buildsEnabled,
-      sdkOmittedValue,
-    ) ? this.buildsEnabled : buildsEnabled as DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
-    envId: identical(
-      envId,
-      sdkOmittedValue,
-    ) ? this.envId : envId as DeleteProjectAvatarResponseConnectConfigurationsItemEnvId,
-    passive: identical(
-      passive,
-      sdkOmittedValue,
-    ) ? this.passive : passive as DeleteProjectAvatarResponseConnectConfigurationsItemPassive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      DeleteProjectAvatarResponseConnectConfigurationsItem(
+        aws: identical(aws, sdkOmittedValue)
+            ? this.aws
+            : aws as DeleteProjectAvatarResponseConnectConfigurationsItemAws?,
+        buildsEnabled: identical(
+          buildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.buildsEnabled
+            : buildsEnabled
+                as DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
+        envId: identical(
+          envId,
+          sdkOmittedValue,
+        )
+            ? this.envId
+            : envId
+                as DeleteProjectAvatarResponseConnectConfigurationsItemEnvId,
+        passive: identical(
+          passive,
+          sdkOmittedValue,
+        )
+            ? this.passive
+            : passive
+                as DeleteProjectAvatarResponseConnectConfigurationsItemPassive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory DeleteProjectAvatarResponseConnectConfigurationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseConnectConfigurationsItem(
-    aws: json['aws'] != null
-      ? DeleteProjectAvatarResponseConnectConfigurationsItemAws.fromJson(json['aws'] as Map<String, dynamic>)
-      : null,
-    buildsEnabled: sdkRequired<DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled>(
-      json['buildsEnabled'] != null
-        ? DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled.fromJson(json['buildsEnabled'] as bool)
-        : null,
-      'buildsEnabled',
-    ),
-    connectConfigurationId: sdkRequired<String>(json['connectConfigurationId'] as String?, 'connectConfigurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dc: json['dc'] as String?,
-    envId: sdkRequired<DeleteProjectAvatarResponseConnectConfigurationsItemEnvId>(
-      json['envId'] != null
-        ? DeleteProjectAvatarResponseConnectConfigurationsItemEnvId.fromJson(json['envId'] as String)
-        : null,
-      'envId',
-    ),
-    passive: sdkRequired<DeleteProjectAvatarResponseConnectConfigurationsItemPassive>(
-      json['passive'] != null
-        ? DeleteProjectAvatarResponseConnectConfigurationsItemPassive.fromJson(json['passive'] as bool)
-        : null,
-      'passive',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory DeleteProjectAvatarResponseConnectConfigurationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseConnectConfigurationsItem(
+            aws: json['aws'] != null
+                ? DeleteProjectAvatarResponseConnectConfigurationsItemAws
+                    .fromJson(json['aws'] as Map<String, dynamic>)
+                : null,
+            buildsEnabled: sdkRequired<
+                DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled>(
+              json['buildsEnabled'] != null
+                  ? DeleteProjectAvatarResponseConnectConfigurationsItemBuildsEnabled
+                      .fromJson(json['buildsEnabled'] as bool)
+                  : null,
+              'buildsEnabled',
+            ),
+            connectConfigurationId: sdkRequired<String>(
+                json['connectConfigurationId'] as String?,
+                'connectConfigurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            dc: json['dc'] as String?,
+            envId: sdkRequired<
+                DeleteProjectAvatarResponseConnectConfigurationsItemEnvId>(
+              json['envId'] != null
+                  ? DeleteProjectAvatarResponseConnectConfigurationsItemEnvId
+                      .fromJson(json['envId'] as String)
+                  : null,
+              'envId',
+            ),
+            passive: sdkRequired<
+                DeleteProjectAvatarResponseConnectConfigurationsItemPassive>(
+              json['passive'] != null
+                  ? DeleteProjectAvatarResponseConnectConfigurationsItemPassive
+                      .fromJson(json['passive'] as bool)
+                  : null,
+              'passive',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aws case final value?) 'aws': value.toJson(),
-    'buildsEnabled': buildsEnabled.toJson(),
-    'connectConfigurationId': connectConfigurationId,
-    'createdAt': createdAt,
-    if (dc case final value?) 'dc': value,
-    'envId': envId.toJson(),
-    'passive': passive.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (aws case final value?) 'aws': value.toJson(),
+        'buildsEnabled': buildsEnabled.toJson(),
+        'connectConfigurationId': connectConfigurationId,
+        'createdAt': createdAt,
+        if (dc case final value?) 'dc': value,
+        'envId': envId.toJson(),
+        'passive': passive.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class DeleteProjectAvatarResponseCronsDefinitionsItem implements SdkJsonModel {
   /// A human-readable description of what this cron job does.
   final String? description;
+
   /// The hostname that should be used.
   final String host;
+
   /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
-  final DeleteProjectAvatarResponseCronsDefinitionsItemHostInferred? hostInferred;
+  final DeleteProjectAvatarResponseCronsDefinitionsItemHostInferred?
+      hostInferred;
+
   /// The path that should be called for the cronjob.
   final String path;
+
   /// The cron expression.
   final String schedule;
+
   /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
   /// (vercel.json).
   final DeleteProjectAvatarResponseCronsDefinitionsItemSource? source;
@@ -182,52 +235,71 @@ class DeleteProjectAvatarResponseCronsDefinitionsItem implements SdkJsonModel {
     Object? path = sdkOmittedValue,
     Object? schedule = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCronsDefinitionsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    hostInferred: identical(
-      hostInferred,
-      sdkOmittedValue,
-    ) ? this.hostInferred : hostInferred as DeleteProjectAvatarResponseCronsDefinitionsItemHostInferred?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    schedule: identical(schedule, sdkOmittedValue) ? this.schedule : schedule as String,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as DeleteProjectAvatarResponseCronsDefinitionsItemSource?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCronsDefinitionsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        hostInferred: identical(
+          hostInferred,
+          sdkOmittedValue,
+        )
+            ? this.hostInferred
+            : hostInferred
+                as DeleteProjectAvatarResponseCronsDefinitionsItemHostInferred?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        schedule: identical(schedule, sdkOmittedValue)
+            ? this.schedule
+            : schedule as String,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source as DeleteProjectAvatarResponseCronsDefinitionsItemSource?,
+      );
 
-  factory DeleteProjectAvatarResponseCronsDefinitionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCronsDefinitionsItem(
-    description: json['description'] as String?,
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    hostInferred: json['hostInferred'] != null
-      ? DeleteProjectAvatarResponseCronsDefinitionsItemHostInferred.fromJson(json['hostInferred'] as bool)
-      : null,
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    schedule: sdkRequired<String>(json['schedule'] as String?, 'schedule'),
-    source: json['source'] != null
-      ? DeleteProjectAvatarResponseCronsDefinitionsItemSource.fromJson(json['source'] as String)
-      : null,
-  ), json);
+  factory DeleteProjectAvatarResponseCronsDefinitionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCronsDefinitionsItem(
+            description: json['description'] as String?,
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            hostInferred: json['hostInferred'] != null
+                ? DeleteProjectAvatarResponseCronsDefinitionsItemHostInferred
+                    .fromJson(json['hostInferred'] as bool)
+                : null,
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            schedule:
+                sdkRequired<String>(json['schedule'] as String?, 'schedule'),
+            source: json['source'] != null
+                ? DeleteProjectAvatarResponseCronsDefinitionsItemSource
+                    .fromJson(json['source'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'host': host,
-    if (hostInferred case final value?) 'hostInferred': value.toJson(),
-    'path': path,
-    'schedule': schedule,
-    if (source case final value?) 'source': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        'host': host,
+        if (hostInferred case final value?) 'hostInferred': value.toJson(),
+        'path': path,
+        'schedule': schedule,
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseCrons implements SdkJsonModel {
   final List<DeleteProjectAvatarResponseCronsDefinitionsItem> definitions;
+
   /// The ID of the Deployment from which the definitions originated.
   final String? deploymentId;
+
   /// The time the feature was disabled for this project.
   final double? disabledAt;
+
   /// The time the feature was enabled for this project. Note: It enables automatically with the first Deployment that
   /// outputs cronjobs.
   final double enabledAt;
@@ -255,49 +327,72 @@ class DeleteProjectAvatarResponseCrons implements SdkJsonModel {
     Object? disabledAt = sdkOmittedValue,
     Object? enabledAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCrons(
-    definitions: identical(
-      definitions,
-      sdkOmittedValue,
-    ) ? this.definitions : definitions as List<DeleteProjectAvatarResponseCronsDefinitionsItem>,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCrons(
+        definitions: identical(
+          definitions,
+          sdkOmittedValue,
+        )
+            ? this.definitions
+            : definitions
+                as List<DeleteProjectAvatarResponseCronsDefinitionsItem>,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory DeleteProjectAvatarResponseCrons.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCrons(
-    definitions: sdkRequired<List<DeleteProjectAvatarResponseCronsDefinitionsItem>>(
-      (json['definitions'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseCronsDefinitionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'definitions',
-    ),
-    deploymentId: json['deploymentId'] as String?,
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory DeleteProjectAvatarResponseCrons.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCrons(
+            definitions: sdkRequired<
+                List<DeleteProjectAvatarResponseCronsDefinitionsItem>>(
+              (json['definitions'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseCronsDefinitionsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'definitions',
+            ),
+            deploymentId: json['deploymentId'] as String?,
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definitions': definitions.map((item) => item.toJson()).toList(),
-    'deploymentId': deploymentId,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'updatedAt': updatedAt,
-  };
+        'definitions': definitions.map((item) => item.toJson()).toList(),
+        'deploymentId': deploymentId,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'updatedAt': updatedAt,
+      };
 }
 
 /// Configuration for matching git branches to this environment
-class DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher implements SdkJsonModel {
+class DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType type;
 
-  const DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher({required this.pattern, required this.type});
+  const DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
+      {required this.pattern, required this.type});
 
   DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher Function({
     String pattern,
@@ -307,37 +402,49 @@ class DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher implements 
   DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType,
+      );
 
-  factory DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem implements SdkJsonModel {
+class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -350,44 +457,57 @@ class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationIt
     required this.value,
   });
 
-  DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem Function({
+  DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem _copyWith({
+  DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 /// List of domains associated with this environment
-class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements SdkJsonModel {
+class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -395,16 +515,22 @@ class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements Sd
   final String name;
   final String projectId;
   final String? redirect;
-  final DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode;
+  final DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>? verification;
+  final List<
+          DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified verified;
+  final DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified
+      verified;
 
   const DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem({
     required this.apexName,
@@ -428,10 +554,13 @@ class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements Sd
     String name,
     String projectId,
     String? redirect,
-    DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode,
+    DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>? verification,
-    DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified verified,
+    List<DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?
+        verification,
+    DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified
+        verified,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem _copyWith({
@@ -446,73 +575,104 @@ class DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements Sd
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified,
-  );
+  }) =>
+      DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified,
+      );
 
-  factory DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified>(
-      json['verified'] != null
-        ? DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified>(
+              json['verified'] != null
+                  ? DeleteProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }

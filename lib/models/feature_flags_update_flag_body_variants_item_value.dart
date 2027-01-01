@@ -6,41 +6,64 @@ part of 'feature_flags_update.dart';
 sealed class UpdateFlagBodyVariantsItemValue extends SdkUnion {
   const UpdateFlagBodyVariantsItemValue();
   factory UpdateFlagBodyVariantsItemValue.fromJson(Object? json) {
-    if (json is String) { return UpdateFlagBodyVariantsItemValueString(json); }
-    if (json is num) { return UpdateFlagBodyVariantsItemValueDouble(json.toDouble()); }
-    if (json is bool) { return UpdateFlagBodyVariantsItemValueBool(json); }
-    if (json is List) { return UpdateFlagBodyVariantsItemValueList(json.map((item) => item).toList()); }
-    if (json is Map) { return UpdateFlagBodyVariantsItemValueMap(Map<String, Object?>.from(json)); }
-    throw FormatException("No variant matched for UpdateFlagBodyVariantsItemValue");
+    if (json is String) {
+      return UpdateFlagBodyVariantsItemValueString(json);
+    }
+    if (json is num) {
+      return UpdateFlagBodyVariantsItemValueDouble(json.toDouble());
+    }
+    if (json is bool) {
+      return UpdateFlagBodyVariantsItemValueBool(json);
+    }
+    if (json is List) {
+      return UpdateFlagBodyVariantsItemValueList(
+          json.map((item) => item).toList());
+    }
+    if (json is Map) {
+      return UpdateFlagBodyVariantsItemValueMap(
+          Map<String, Object?>.from(json));
+    }
+    throw FormatException(
+        "No variant matched for UpdateFlagBodyVariantsItemValue");
   }
 }
 
-final class UpdateFlagBodyVariantsItemValueString extends UpdateFlagBodyVariantsItemValue {
+final class UpdateFlagBodyVariantsItemValueString
+    extends UpdateFlagBodyVariantsItemValue {
   final String value;
   const UpdateFlagBodyVariantsItemValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagBodyVariantsItemValueDouble extends UpdateFlagBodyVariantsItemValue {
+final class UpdateFlagBodyVariantsItemValueDouble
+    extends UpdateFlagBodyVariantsItemValue {
   final double value;
   const UpdateFlagBodyVariantsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagBodyVariantsItemValueBool extends UpdateFlagBodyVariantsItemValue {
+final class UpdateFlagBodyVariantsItemValueBool
+    extends UpdateFlagBodyVariantsItemValue {
   final bool value;
   const UpdateFlagBodyVariantsItemValueBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagBodyVariantsItemValueMap extends UpdateFlagBodyVariantsItemValue {
+final class UpdateFlagBodyVariantsItemValueMap
+    extends UpdateFlagBodyVariantsItemValue {
   final Map<String, Object?> value;
   const UpdateFlagBodyVariantsItemValueMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagBodyVariantsItemValueList extends UpdateFlagBodyVariantsItemValue {
+final class UpdateFlagBodyVariantsItemValueList
+    extends UpdateFlagBodyVariantsItemValue {
   final List<dynamic> value;
   const UpdateFlagBodyVariantsItemValueList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

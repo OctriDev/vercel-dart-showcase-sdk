@@ -56,58 +56,89 @@ class TeamLimitedMembershipJoinedFrom implements SdkJsonModel {
     Object? repoPath = sdkOmittedValue,
     Object? ssoConnectedAt = sdkOmittedValue,
     Object? ssoUserId = sdkOmittedValue,
-  }) => TeamLimitedMembershipJoinedFrom(
-    commitId: identical(commitId, sdkOmittedValue) ? this.commitId : commitId as String?,
-    dsyncConnectedAt: identical(
-      dsyncConnectedAt,
-      sdkOmittedValue,
-    ) ? this.dsyncConnectedAt : dsyncConnectedAt as double?,
-    dsyncUserId: identical(dsyncUserId, sdkOmittedValue) ? this.dsyncUserId : dsyncUserId as String?,
-    gitUserId: identical(
-      gitUserId,
-      sdkOmittedValue,
-    ) ? this.gitUserId : gitUserId as TeamLimitedMembershipJoinedFromGitUserId?,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String?,
-    idpUserId: identical(idpUserId, sdkOmittedValue) ? this.idpUserId : idpUserId as String?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as TeamLimitedMembershipJoinedFromOrigin,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPath: identical(repoPath, sdkOmittedValue) ? this.repoPath : repoPath as String?,
-    ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue) ? this.ssoConnectedAt : ssoConnectedAt as double?,
-    ssoUserId: identical(ssoUserId, sdkOmittedValue) ? this.ssoUserId : ssoUserId as String?,
-  );
+  }) =>
+      TeamLimitedMembershipJoinedFrom(
+        commitId: identical(commitId, sdkOmittedValue)
+            ? this.commitId
+            : commitId as String?,
+        dsyncConnectedAt: identical(
+          dsyncConnectedAt,
+          sdkOmittedValue,
+        )
+            ? this.dsyncConnectedAt
+            : dsyncConnectedAt as double?,
+        dsyncUserId: identical(dsyncUserId, sdkOmittedValue)
+            ? this.dsyncUserId
+            : dsyncUserId as String?,
+        gitUserId: identical(
+          gitUserId,
+          sdkOmittedValue,
+        )
+            ? this.gitUserId
+            : gitUserId as TeamLimitedMembershipJoinedFromGitUserId?,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String?,
+        idpUserId: identical(idpUserId, sdkOmittedValue)
+            ? this.idpUserId
+            : idpUserId as String?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as TeamLimitedMembershipJoinedFromOrigin,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPath: identical(repoPath, sdkOmittedValue)
+            ? this.repoPath
+            : repoPath as String?,
+        ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue)
+            ? this.ssoConnectedAt
+            : ssoConnectedAt as double?,
+        ssoUserId: identical(ssoUserId, sdkOmittedValue)
+            ? this.ssoUserId
+            : ssoUserId as String?,
+      );
 
   factory TeamLimitedMembershipJoinedFrom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamLimitedMembershipJoinedFrom(
-    commitId: json['commitId'] as String?,
-    dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
-    dsyncUserId: json['dsyncUserId'] as String?,
-    gitUserId: json['gitUserId'] != null ? TeamLimitedMembershipJoinedFromGitUserId.fromJson(json['gitUserId']) : null,
-    gitUserLogin: json['gitUserLogin'] as String?,
-    idpUserId: json['idpUserId'] as String?,
-    origin: sdkRequired<TeamLimitedMembershipJoinedFromOrigin>(
-      json['origin'] != null ? TeamLimitedMembershipJoinedFromOrigin.fromJson(json['origin'] as String) : null,
-      'origin',
-    ),
-    repoId: json['repoId'] as String?,
-    repoPath: json['repoPath'] as String?,
-    ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
-    ssoUserId: json['ssoUserId'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          TeamLimitedMembershipJoinedFrom(
+            commitId: json['commitId'] as String?,
+            dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
+            dsyncUserId: json['dsyncUserId'] as String?,
+            gitUserId: json['gitUserId'] != null
+                ? TeamLimitedMembershipJoinedFromGitUserId.fromJson(
+                    json['gitUserId'])
+                : null,
+            gitUserLogin: json['gitUserLogin'] as String?,
+            idpUserId: json['idpUserId'] as String?,
+            origin: sdkRequired<TeamLimitedMembershipJoinedFromOrigin>(
+              json['origin'] != null
+                  ? TeamLimitedMembershipJoinedFromOrigin.fromJson(
+                      json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            repoId: json['repoId'] as String?,
+            repoPath: json['repoPath'] as String?,
+            ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
+            ssoUserId: json['ssoUserId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitId case final value?) 'commitId': value,
-    if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
-    if (dsyncUserId case final value?) 'dsyncUserId': value,
-    if (gitUserId case final value?) 'gitUserId': value.toJson(),
-    if (gitUserLogin case final value?) 'gitUserLogin': value,
-    if (idpUserId case final value?) 'idpUserId': value,
-    'origin': origin.toJson(),
-    if (repoId case final value?) 'repoId': value,
-    if (repoPath case final value?) 'repoPath': value,
-    if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
-    if (ssoUserId case final value?) 'ssoUserId': value,
-  };
+        if (commitId case final value?) 'commitId': value,
+        if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
+        if (dsyncUserId case final value?) 'dsyncUserId': value,
+        if (gitUserId case final value?) 'gitUserId': value.toJson(),
+        if (gitUserLogin case final value?) 'gitUserLogin': value,
+        if (idpUserId case final value?) 'idpUserId': value,
+        'origin': origin.toJson(),
+        if (repoId case final value?) 'repoId': value,
+        if (repoPath case final value?) 'repoPath': value,
+        if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
+        if (ssoUserId case final value?) 'ssoUserId': value,
+      };
 }
 
 class TeamLimitedMembershipEntitlementsItem implements SdkJsonModel {
@@ -115,23 +146,30 @@ class TeamLimitedMembershipEntitlementsItem implements SdkJsonModel {
 
   const TeamLimitedMembershipEntitlementsItem({required this.entitlement});
 
-  TeamLimitedMembershipEntitlementsItem Function({String entitlement}) get copyWith => _copyWith;
+  TeamLimitedMembershipEntitlementsItem Function({String entitlement})
+      get copyWith => _copyWith;
 
   TeamLimitedMembershipEntitlementsItem _copyWith(
-    {Object? entitlement = sdkOmittedValue}
-  ) => TeamLimitedMembershipEntitlementsItem(
-    entitlement: identical(entitlement, sdkOmittedValue) ? this.entitlement : entitlement as String,
-  );
+          {Object? entitlement = sdkOmittedValue}) =>
+      TeamLimitedMembershipEntitlementsItem(
+        entitlement: identical(entitlement, sdkOmittedValue)
+            ? this.entitlement
+            : entitlement as String,
+      );
 
-  factory TeamLimitedMembershipEntitlementsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamLimitedMembershipEntitlementsItem(
-    entitlement: sdkRequired<String>(json['entitlement'] as String?, 'entitlement'),
-  ), json);
+  factory TeamLimitedMembershipEntitlementsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamLimitedMembershipEntitlementsItem(
+            entitlement: sdkRequired<String>(
+                json['entitlement'] as String?, 'entitlement'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'entitlement': entitlement,
-  };
+        'entitlement': entitlement,
+      };
 }
 
 /// The membership of the authenticated User in relation to the Team.
@@ -141,7 +179,8 @@ class TeamLimitedMembership implements SdkJsonModel {
   final double created;
   final double createdAt;
   final List<TeamLimitedMembershipEntitlementsItem>? entitlements;
-  final TeamLimitedMembershipIsOrgBackingTeamMembership? isOrgBackingTeamMembership;
+  final TeamLimitedMembershipIsOrgBackingTeamMembership?
+      isOrgBackingTeamMembership;
   final TeamLimitedMembershipJoinedFrom? joinedFrom;
   final String? organizationId;
   final TeamLimitedMembershipRole role;
@@ -196,107 +235,156 @@ class TeamLimitedMembership implements SdkJsonModel {
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => TeamLimitedMembership(
-    accessRequestedAt: identical(
-      accessRequestedAt,
-      sdkOmittedValue,
-    ) ? this.accessRequestedAt : accessRequestedAt as double?,
-    confirmed: identical(confirmed, sdkOmittedValue) ? this.confirmed : confirmed as TeamLimitedMembershipConfirmed,
-    created: identical(created, sdkOmittedValue) ? this.created : created as double,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    entitlements: identical(
-      entitlements,
-      sdkOmittedValue,
-    ) ? this.entitlements : entitlements as List<TeamLimitedMembershipEntitlementsItem>?,
-    isOrgBackingTeamMembership: identical(
-      isOrgBackingTeamMembership,
-      sdkOmittedValue,
-    )
-      ? this.isOrgBackingTeamMembership
-      : isOrgBackingTeamMembership as TeamLimitedMembershipIsOrgBackingTeamMembership?,
-    joinedFrom: identical(
-      joinedFrom,
-      sdkOmittedValue,
-    ) ? this.joinedFrom : joinedFrom as TeamLimitedMembershipJoinedFrom?,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as TeamLimitedMembershipRole,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<TeamLimitedMembershipTeamPermissionsItem>?,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<TeamLimitedMembershipTeamRolesItem>?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-  );
+  }) =>
+      TeamLimitedMembership(
+        accessRequestedAt: identical(
+          accessRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.accessRequestedAt
+            : accessRequestedAt as double?,
+        confirmed: identical(confirmed, sdkOmittedValue)
+            ? this.confirmed
+            : confirmed as TeamLimitedMembershipConfirmed,
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as double,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        entitlements: identical(
+          entitlements,
+          sdkOmittedValue,
+        )
+            ? this.entitlements
+            : entitlements as List<TeamLimitedMembershipEntitlementsItem>?,
+        isOrgBackingTeamMembership: identical(
+          isOrgBackingTeamMembership,
+          sdkOmittedValue,
+        )
+            ? this.isOrgBackingTeamMembership
+            : isOrgBackingTeamMembership
+                as TeamLimitedMembershipIsOrgBackingTeamMembership?,
+        joinedFrom: identical(
+          joinedFrom,
+          sdkOmittedValue,
+        )
+            ? this.joinedFrom
+            : joinedFrom as TeamLimitedMembershipJoinedFrom?,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as TeamLimitedMembershipRole,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions
+                as List<TeamLimitedMembershipTeamPermissionsItem>?,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<TeamLimitedMembershipTeamRolesItem>?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+      );
 
-  factory TeamLimitedMembership.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamLimitedMembership(
-    accessRequestedAt: (json['accessRequestedAt'] as num?)?.toDouble(),
-    confirmed: sdkRequired<TeamLimitedMembershipConfirmed>(
-      json['confirmed'] != null ? TeamLimitedMembershipConfirmed.fromJson(json['confirmed'] as bool) : null,
-      'confirmed',
-    ),
-    created: sdkRequired<double>((json['created'] as num?)?.toDouble(), 'created'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    entitlements: (json['entitlements'] as List?)?.map(
-      (e) => TeamLimitedMembershipEntitlementsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    isOrgBackingTeamMembership: json['isOrgBackingTeamMembership'] != null
-      ? TeamLimitedMembershipIsOrgBackingTeamMembership.fromJson(
-      json['isOrgBackingTeamMembership'] as bool
-    ) : null,
-    joinedFrom: json['joinedFrom'] != null ? TeamLimitedMembershipJoinedFrom.fromJson(
-      json['joinedFrom'] as Map<String, dynamic>
-    ) : null,
-    organizationId: json['organizationId'] as String?,
-    role: sdkRequired<TeamLimitedMembershipRole>(
-      json['role'] != null ? TeamLimitedMembershipRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamId: json['teamId'] as String?,
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => TeamLimitedMembershipTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map(
-      (e) => TeamLimitedMembershipTeamRolesItem.fromJson(e as String)
-    ).toList(),
-    uid: json['uid'] as String?,
-  ), json);
+  factory TeamLimitedMembership.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamLimitedMembership(
+            accessRequestedAt: (json['accessRequestedAt'] as num?)?.toDouble(),
+            confirmed: sdkRequired<TeamLimitedMembershipConfirmed>(
+              json['confirmed'] != null
+                  ? TeamLimitedMembershipConfirmed.fromJson(
+                      json['confirmed'] as bool)
+                  : null,
+              'confirmed',
+            ),
+            created: sdkRequired<double>(
+                (json['created'] as num?)?.toDouble(), 'created'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            entitlements: (json['entitlements'] as List?)
+                ?.map((e) => TeamLimitedMembershipEntitlementsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            isOrgBackingTeamMembership:
+                json['isOrgBackingTeamMembership'] != null
+                    ? TeamLimitedMembershipIsOrgBackingTeamMembership.fromJson(
+                        json['isOrgBackingTeamMembership'] as bool)
+                    : null,
+            joinedFrom: json['joinedFrom'] != null
+                ? TeamLimitedMembershipJoinedFrom.fromJson(
+                    json['joinedFrom'] as Map<String, dynamic>)
+                : null,
+            organizationId: json['organizationId'] as String?,
+            role: sdkRequired<TeamLimitedMembershipRole>(
+              json['role'] != null
+                  ? TeamLimitedMembershipRole.fromJson(json['role'] as String)
+                  : null,
+              'role',
+            ),
+            teamId: json['teamId'] as String?,
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) => TeamLimitedMembershipTeamPermissionsItem.fromJson(
+                    e as String))
+                .toList(),
+            teamRoles: (json['teamRoles'] as List?)
+                ?.map((e) =>
+                    TeamLimitedMembershipTeamRolesItem.fromJson(e as String))
+                .toList(),
+            uid: json['uid'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accessRequestedAt case final value?) 'accessRequestedAt': value,
-    'confirmed': confirmed.toJson(),
-    'created': created,
-    'createdAt': createdAt,
-    if (entitlements case final value?) 'entitlements': value.map((item) => item.toJson()).toList(),
-    if (isOrgBackingTeamMembership case final value?) 'isOrgBackingTeamMembership': value.toJson(),
-    if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
-    if (organizationId case final value?) 'organizationId': value,
-    'role': role.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (teamRoles case final value?) 'teamRoles': value.map((item) => item.toJson()).toList(),
-    if (uid case final value?) 'uid': value,
-  };
+        if (accessRequestedAt case final value?) 'accessRequestedAt': value,
+        'confirmed': confirmed.toJson(),
+        'created': created,
+        'createdAt': createdAt,
+        if (entitlements case final value?)
+          'entitlements': value.map((item) => item.toJson()).toList(),
+        if (isOrgBackingTeamMembership case final value?)
+          'isOrgBackingTeamMembership': value.toJson(),
+        if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
+        if (organizationId case final value?) 'organizationId': value,
+        'role': role.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (teamRoles case final value?)
+          'teamRoles': value.map((item) => item.toJson()).toList(),
+        if (uid case final value?) 'uid': value,
+      };
 }
 
 /// Information for the SAML Single Sign-On configuration.
 class TeamLimitedSamlConnection implements SdkJsonModel {
   /// Timestamp (in milliseconds) of when the configuration was connected.
   final double connectedAt;
+
   /// Timestamp (in milliseconds) of when the last webhook event was received from WorkOS.
   final double? lastReceivedWebhookEvent;
+
   /// Timestamp (in milliseconds) of when the last directory sync was performed.
   final double? lastSyncedAt;
+
   /// Current state of the connection.
   final String state;
+
   /// Controls whether directory sync events are processed. - 'SETUP': Directory connected but role mappings not yet
   /// configured. Events are acknowledged but not processed. - 'ACTIVE': Fully configured. Events are processed
   /// normally. - undefined: Legacy directory (pre-feature), treat as 'ACTIVE' for backwards compatibility.
   final TeamLimitedSamlConnectionSyncState? syncState;
+
   /// The Identity Provider "type", for example Okta.
   final String type;
   final String status;
@@ -329,60 +417,82 @@ class TeamLimitedSamlConnection implements SdkJsonModel {
     Object? syncState = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => TeamLimitedSamlConnection(
-    connectedAt: identical(connectedAt, sdkOmittedValue) ? this.connectedAt : connectedAt as double,
-    lastReceivedWebhookEvent: identical(
-      lastReceivedWebhookEvent,
-      sdkOmittedValue,
-    ) ? this.lastReceivedWebhookEvent : lastReceivedWebhookEvent as double?,
-    lastSyncedAt: identical(lastSyncedAt, sdkOmittedValue) ? this.lastSyncedAt : lastSyncedAt as double?,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-    syncState: identical(
-      syncState,
-      sdkOmittedValue,
-    ) ? this.syncState : syncState as TeamLimitedSamlConnectionSyncState?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-  );
+  }) =>
+      TeamLimitedSamlConnection(
+        connectedAt: identical(connectedAt, sdkOmittedValue)
+            ? this.connectedAt
+            : connectedAt as double,
+        lastReceivedWebhookEvent: identical(
+          lastReceivedWebhookEvent,
+          sdkOmittedValue,
+        )
+            ? this.lastReceivedWebhookEvent
+            : lastReceivedWebhookEvent as double?,
+        lastSyncedAt: identical(lastSyncedAt, sdkOmittedValue)
+            ? this.lastSyncedAt
+            : lastSyncedAt as double?,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+        syncState: identical(
+          syncState,
+          sdkOmittedValue,
+        )
+            ? this.syncState
+            : syncState as TeamLimitedSamlConnectionSyncState?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+      );
 
-  factory TeamLimitedSamlConnection.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamLimitedSamlConnection(
-    connectedAt: sdkRequired<double>((json['connectedAt'] as num?)?.toDouble(), 'connectedAt'),
-    lastReceivedWebhookEvent: (json['lastReceivedWebhookEvent'] as num?)?.toDouble(),
-    lastSyncedAt: (json['lastSyncedAt'] as num?)?.toDouble(),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-    syncState: json['syncState'] != null
-      ? TeamLimitedSamlConnectionSyncState.fromJson(json['syncState'] as String)
-      : null,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-  ), json);
+  factory TeamLimitedSamlConnection.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamLimitedSamlConnection(
+            connectedAt: sdkRequired<double>(
+                (json['connectedAt'] as num?)?.toDouble(), 'connectedAt'),
+            lastReceivedWebhookEvent:
+                (json['lastReceivedWebhookEvent'] as num?)?.toDouble(),
+            lastSyncedAt: (json['lastSyncedAt'] as num?)?.toDouble(),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+            syncState: json['syncState'] != null
+                ? TeamLimitedSamlConnectionSyncState.fromJson(
+                    json['syncState'] as String)
+                : null,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectedAt': connectedAt,
-    if (lastReceivedWebhookEvent case final value?) 'lastReceivedWebhookEvent': value,
-    if (lastSyncedAt case final value?) 'lastSyncedAt': value,
-    'state': state,
-    if (syncState case final value?) 'syncState': value.toJson(),
-    'type': type,
-    'status': status,
-  };
+        'connectedAt': connectedAt,
+        if (lastReceivedWebhookEvent case final value?)
+          'lastReceivedWebhookEvent': value,
+        if (lastSyncedAt case final value?) 'lastSyncedAt': value,
+        'state': state,
+        if (syncState case final value?) 'syncState': value.toJson(),
+        'type': type,
+        'status': status,
+      };
 }
 
 /// Information for the Directory Sync configuration.
 class TeamLimitedSamlDirectory implements SdkJsonModel {
   /// Timestamp (in milliseconds) of when the configuration was connected.
   final double connectedAt;
+
   /// Timestamp (in milliseconds) of when the last webhook event was received from WorkOS.
   final double? lastReceivedWebhookEvent;
+
   /// Timestamp (in milliseconds) of when the last directory sync was performed.
   final double? lastSyncedAt;
+
   /// Current state of the connection.
   final String state;
+
   /// Controls whether directory sync events are processed. - 'SETUP': Directory connected but role mappings not yet
   /// configured. Events are acknowledged but not processed. - 'ACTIVE': Fully configured. Events are processed
   /// normally. - undefined: Legacy directory (pre-feature), treat as 'ACTIVE' for backwards compatibility.
   final TeamLimitedSamlDirectorySyncState? syncState;
+
   /// The Identity Provider "type", for example Okta.
   final String type;
 
@@ -411,38 +521,54 @@ class TeamLimitedSamlDirectory implements SdkJsonModel {
     Object? state = sdkOmittedValue,
     Object? syncState = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => TeamLimitedSamlDirectory(
-    connectedAt: identical(connectedAt, sdkOmittedValue) ? this.connectedAt : connectedAt as double,
-    lastReceivedWebhookEvent: identical(
-      lastReceivedWebhookEvent,
-      sdkOmittedValue,
-    ) ? this.lastReceivedWebhookEvent : lastReceivedWebhookEvent as double?,
-    lastSyncedAt: identical(lastSyncedAt, sdkOmittedValue) ? this.lastSyncedAt : lastSyncedAt as double?,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-    syncState: identical(syncState, sdkOmittedValue) ? this.syncState : syncState as TeamLimitedSamlDirectorySyncState?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      TeamLimitedSamlDirectory(
+        connectedAt: identical(connectedAt, sdkOmittedValue)
+            ? this.connectedAt
+            : connectedAt as double,
+        lastReceivedWebhookEvent: identical(
+          lastReceivedWebhookEvent,
+          sdkOmittedValue,
+        )
+            ? this.lastReceivedWebhookEvent
+            : lastReceivedWebhookEvent as double?,
+        lastSyncedAt: identical(lastSyncedAt, sdkOmittedValue)
+            ? this.lastSyncedAt
+            : lastSyncedAt as double?,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+        syncState: identical(syncState, sdkOmittedValue)
+            ? this.syncState
+            : syncState as TeamLimitedSamlDirectorySyncState?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory TeamLimitedSamlDirectory.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamLimitedSamlDirectory(
-    connectedAt: sdkRequired<double>((json['connectedAt'] as num?)?.toDouble(), 'connectedAt'),
-    lastReceivedWebhookEvent: (json['lastReceivedWebhookEvent'] as num?)?.toDouble(),
-    lastSyncedAt: (json['lastSyncedAt'] as num?)?.toDouble(),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-    syncState: json['syncState'] != null
-      ? TeamLimitedSamlDirectorySyncState.fromJson(json['syncState'] as String)
-      : null,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory TeamLimitedSamlDirectory.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamLimitedSamlDirectory(
+            connectedAt: sdkRequired<double>(
+                (json['connectedAt'] as num?)?.toDouble(), 'connectedAt'),
+            lastReceivedWebhookEvent:
+                (json['lastReceivedWebhookEvent'] as num?)?.toDouble(),
+            lastSyncedAt: (json['lastSyncedAt'] as num?)?.toDouble(),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+            syncState: json['syncState'] != null
+                ? TeamLimitedSamlDirectorySyncState.fromJson(
+                    json['syncState'] as String)
+                : null,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectedAt': connectedAt,
-    if (lastReceivedWebhookEvent case final value?) 'lastReceivedWebhookEvent': value,
-    if (lastSyncedAt case final value?) 'lastSyncedAt': value,
-    'state': state,
-    if (syncState case final value?) 'syncState': value.toJson(),
-    'type': type,
-  };
+        'connectedAt': connectedAt,
+        if (lastReceivedWebhookEvent case final value?)
+          'lastReceivedWebhookEvent': value,
+        if (lastSyncedAt case final value?) 'lastSyncedAt': value,
+        'state': state,
+        if (syncState case final value?) 'syncState': value.toJson(),
+        'type': type,
+      };
 }
 
 /// When "Single Sign-On (SAML)" is configured, this object contains information that allows the client-side to identify
@@ -450,13 +576,16 @@ class TeamLimitedSamlDirectory implements SdkJsonModel {
 class TeamLimitedSaml implements SdkJsonModel {
   /// Information for the SAML Single Sign-On configuration.
   final TeamLimitedSamlConnection? connection;
+
   /// Information for the Directory Sync configuration.
   final TeamLimitedSamlDirectory? directory;
+
   /// When `true`, interactions with the Team **must** be done with an authentication token that has been authenticated
   /// with the Team's SAML Single Sign-On provider.
   final TeamLimitedSamlEnforced enforced;
 
-  const TeamLimitedSaml({this.connection, this.directory, required this.enforced});
+  const TeamLimitedSaml(
+      {this.connection, this.directory, required this.enforced});
 
   TeamLimitedSaml Function({
     TeamLimitedSamlConnection? connection,
@@ -468,29 +597,42 @@ class TeamLimitedSaml implements SdkJsonModel {
     Object? connection = sdkOmittedValue,
     Object? directory = sdkOmittedValue,
     Object? enforced = sdkOmittedValue,
-  }) => TeamLimitedSaml(
-    connection: identical(connection, sdkOmittedValue) ? this.connection : connection as TeamLimitedSamlConnection?,
-    directory: identical(directory, sdkOmittedValue) ? this.directory : directory as TeamLimitedSamlDirectory?,
-    enforced: identical(enforced, sdkOmittedValue) ? this.enforced : enforced as TeamLimitedSamlEnforced,
-  );
+  }) =>
+      TeamLimitedSaml(
+        connection: identical(connection, sdkOmittedValue)
+            ? this.connection
+            : connection as TeamLimitedSamlConnection?,
+        directory: identical(directory, sdkOmittedValue)
+            ? this.directory
+            : directory as TeamLimitedSamlDirectory?,
+        enforced: identical(enforced, sdkOmittedValue)
+            ? this.enforced
+            : enforced as TeamLimitedSamlEnforced,
+      );
 
-  factory TeamLimitedSaml.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamLimitedSaml(
-    connection: json['connection'] != null ? TeamLimitedSamlConnection.fromJson(
-      json['connection'] as Map<String, dynamic>
-    ) : null,
-    directory: json['directory'] != null ? TeamLimitedSamlDirectory.fromJson(
-      json['directory'] as Map<String, dynamic>
-    ) : null,
-    enforced: sdkRequired<TeamLimitedSamlEnforced>(
-      json['enforced'] != null ? TeamLimitedSamlEnforced.fromJson(json['enforced'] as bool) : null,
-      'enforced',
-    ),
-  ), json);
+  factory TeamLimitedSaml.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TeamLimitedSaml(
+        connection: json['connection'] != null
+            ? TeamLimitedSamlConnection.fromJson(
+                json['connection'] as Map<String, dynamic>)
+            : null,
+        directory: json['directory'] != null
+            ? TeamLimitedSamlDirectory.fromJson(
+                json['directory'] as Map<String, dynamic>)
+            : null,
+        enforced: sdkRequired<TeamLimitedSamlEnforced>(
+          json['enforced'] != null
+              ? TeamLimitedSamlEnforced.fromJson(json['enforced'] as bool)
+              : null,
+          'enforced',
+        ),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (connection case final value?) 'connection': value.toJson(),
-    if (directory case final value?) 'directory': value.toJson(),
-    'enforced': enforced.toJson(),
-  };
+        if (connection case final value?) 'connection': value.toJson(),
+        if (directory case final value?) 'directory': value.toJson(),
+        'enforced': enforced.toJson(),
+      };
 }

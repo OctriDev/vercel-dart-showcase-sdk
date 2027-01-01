@@ -5,23 +5,32 @@ part of 'deployments_create_deployment_request.dart';
 
 sealed class CreateDeploymentRequestGitSourceGitlabProjectId extends SdkUnion {
   const CreateDeploymentRequestGitSourceGitlabProjectId();
-  factory CreateDeploymentRequestGitSourceGitlabProjectId.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentRequestGitSourceGitlabProjectIdString(json); }
-    if (json is num) { return CreateDeploymentRequestGitSourceGitlabProjectIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateDeploymentRequestGitSourceGitlabProjectId");
+  factory CreateDeploymentRequestGitSourceGitlabProjectId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentRequestGitSourceGitlabProjectIdString(json);
+    }
+    if (json is num) {
+      return CreateDeploymentRequestGitSourceGitlabProjectIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateDeploymentRequestGitSourceGitlabProjectId");
   }
 }
 
 final class CreateDeploymentRequestGitSourceGitlabProjectIdDouble
-  extends CreateDeploymentRequestGitSourceGitlabProjectId {
+    extends CreateDeploymentRequestGitSourceGitlabProjectId {
   final double value;
   const CreateDeploymentRequestGitSourceGitlabProjectIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentRequestGitSourceGitlabProjectIdString
-  extends CreateDeploymentRequestGitSourceGitlabProjectId {
+    extends CreateDeploymentRequestGitSourceGitlabProjectId {
   final String value;
   const CreateDeploymentRequestGitSourceGitlabProjectIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

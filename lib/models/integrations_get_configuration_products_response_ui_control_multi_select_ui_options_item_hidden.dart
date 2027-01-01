@@ -4,76 +4,86 @@
 part of 'integrations_get_configuration_products.dart';
 
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden
-  extends SdkUnion {
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden.fromJson(
+      Object? json) {
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObjectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetFalse(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithFalse.fromJson(json as bool)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetCreate(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithCreate.fromJson(json as String)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObjectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObject
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetFalse
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithFalse value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetFalse(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithFalse
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetFalse(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetCreate
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithCreate value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetCreate(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHidden {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithCreate
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetCreate(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

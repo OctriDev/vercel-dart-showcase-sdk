@@ -7,26 +7,37 @@ part of 'inline.dart';
 class TransferInDomainRequestBodyContactInformation implements SdkJsonModel {
   /// a non empty string
   final String firstName;
+
   /// a non empty string
   final String lastName;
+
   /// A valid RFC 5322 email address
   final String email;
+
   /// A valid E.164 phone number
   final String phone;
+
   /// a non empty string
   final String address1;
+
   /// a non empty string
   final String? address2;
+
   /// a non empty string
   final String city;
+
   /// a non empty string
   final String state;
+
   /// a non empty string
   final String zip;
+
   /// A valid ISO 3166-1 alpha-2 country code
   final String country;
+
   /// a non empty string
   final String? companyName;
+
   /// A valid E.164 phone number
   final String? fax;
 
@@ -73,62 +84,83 @@ class TransferInDomainRequestBodyContactInformation implements SdkJsonModel {
     Object? country = sdkOmittedValue,
     Object? companyName = sdkOmittedValue,
     Object? fax = sdkOmittedValue,
-  }) => TransferInDomainRequestBodyContactInformation(
-    firstName: identical(firstName, sdkOmittedValue) ? this.firstName : firstName as String,
-    lastName: identical(lastName, sdkOmittedValue) ? this.lastName : lastName as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
-    address1: identical(address1, sdkOmittedValue) ? this.address1 : address1 as String,
-    address2: identical(address2, sdkOmittedValue) ? this.address2 : address2 as String?,
-    city: identical(city, sdkOmittedValue) ? this.city : city as String,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-    zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String,
-    companyName: identical(companyName, sdkOmittedValue) ? this.companyName : companyName as String?,
-    fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
-  );
+  }) =>
+      TransferInDomainRequestBodyContactInformation(
+        firstName: identical(firstName, sdkOmittedValue)
+            ? this.firstName
+            : firstName as String,
+        lastName: identical(lastName, sdkOmittedValue)
+            ? this.lastName
+            : lastName as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
+        address1: identical(address1, sdkOmittedValue)
+            ? this.address1
+            : address1 as String,
+        address2: identical(address2, sdkOmittedValue)
+            ? this.address2
+            : address2 as String?,
+        city: identical(city, sdkOmittedValue) ? this.city : city as String,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+        zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String,
+        companyName: identical(companyName, sdkOmittedValue)
+            ? this.companyName
+            : companyName as String?,
+        fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
+      );
 
-  factory TransferInDomainRequestBodyContactInformation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TransferInDomainRequestBodyContactInformation(
-    firstName: sdkRequired<String>(json['firstName'] as String?, 'firstName'),
-    lastName: sdkRequired<String>(json['lastName'] as String?, 'lastName'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
-    address1: sdkRequired<String>(json['address1'] as String?, 'address1'),
-    address2: json['address2'] as String?,
-    city: sdkRequired<String>(json['city'] as String?, 'city'),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-    zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
-    country: sdkRequired<String>(json['country'] as String?, 'country'),
-    companyName: json['companyName'] as String?,
-    fax: json['fax'] as String?,
-  ), json);
+  factory TransferInDomainRequestBodyContactInformation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TransferInDomainRequestBodyContactInformation(
+            firstName:
+                sdkRequired<String>(json['firstName'] as String?, 'firstName'),
+            lastName:
+                sdkRequired<String>(json['lastName'] as String?, 'lastName'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
+            address1:
+                sdkRequired<String>(json['address1'] as String?, 'address1'),
+            address2: json['address2'] as String?,
+            city: sdkRequired<String>(json['city'] as String?, 'city'),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+            zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
+            country: sdkRequired<String>(json['country'] as String?, 'country'),
+            companyName: json['companyName'] as String?,
+            fax: json['fax'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'firstName': firstName,
-    'lastName': lastName,
-    'email': email,
-    'phone': phone,
-    'address1': address1,
-    if (address2 case final value?) 'address2': value,
-    'city': city,
-    'state': state,
-    'zip': zip,
-    'country': country,
-    if (companyName case final value?) 'companyName': value,
-    if (fax case final value?) 'fax': value,
-  };
+        'firstName': firstName,
+        'lastName': lastName,
+        'email': email,
+        'phone': phone,
+        'address1': address1,
+        if (address2 case final value?) 'address2': value,
+        'city': city,
+        'state': state,
+        'zip': zip,
+        'country': country,
+        if (companyName case final value?) 'companyName': value,
+        if (fax case final value?) 'fax': value,
+      };
 }
 
 class TransferInDomainRequestBody implements SdkJsonModel {
   /// The auth code for the domain. You must obtain this code from the losing registrar.
   final String authCode;
+
   /// Whether the domain should be auto-renewed before it expires. This can be configured later through the Vercel
   /// Dashboard or the [Update auto-renew for a
   /// domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/update-auto-renew-for-a-domain)
   /// endpoint.
   final bool autoRenew;
+
   /// The number of years to renew the domain for once it is transferred in. This must be a valid number of transfer
   /// years for the TLD.
   final double years;
@@ -157,45 +189,65 @@ class TransferInDomainRequestBody implements SdkJsonModel {
     Object? years = sdkOmittedValue,
     Object? expectedPrice = sdkOmittedValue,
     Object? contactInformation = sdkOmittedValue,
-  }) => TransferInDomainRequestBody(
-    authCode: identical(authCode, sdkOmittedValue) ? this.authCode : authCode as String,
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as bool,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    expectedPrice: identical(expectedPrice, sdkOmittedValue) ? this.expectedPrice : expectedPrice as double,
-    contactInformation: identical(
-      contactInformation,
-      sdkOmittedValue,
-    ) ? this.contactInformation : contactInformation as TransferInDomainRequestBodyContactInformation,
-  );
+  }) =>
+      TransferInDomainRequestBody(
+        authCode: identical(authCode, sdkOmittedValue)
+            ? this.authCode
+            : authCode as String,
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as bool,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        expectedPrice: identical(expectedPrice, sdkOmittedValue)
+            ? this.expectedPrice
+            : expectedPrice as double,
+        contactInformation: identical(
+          contactInformation,
+          sdkOmittedValue,
+        )
+            ? this.contactInformation
+            : contactInformation
+                as TransferInDomainRequestBodyContactInformation,
+      );
 
-  factory TransferInDomainRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TransferInDomainRequestBody(
-    authCode: sdkRequired<String>(json['authCode'] as String?, 'authCode'),
-    autoRenew: sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    expectedPrice: sdkRequired<double>((json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
-    contactInformation: sdkRequired<TransferInDomainRequestBodyContactInformation>(
-      json['contactInformation'] != null ? TransferInDomainRequestBodyContactInformation.fromJson(
-        json['contactInformation'] as Map<String, dynamic>
-      ) : null,
-      'contactInformation',
-    ),
-  ), json);
+  factory TransferInDomainRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TransferInDomainRequestBody(
+            authCode:
+                sdkRequired<String>(json['authCode'] as String?, 'authCode'),
+            autoRenew:
+                sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            expectedPrice: sdkRequired<double>(
+                (json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
+            contactInformation:
+                sdkRequired<TransferInDomainRequestBodyContactInformation>(
+              json['contactInformation'] != null
+                  ? TransferInDomainRequestBodyContactInformation.fromJson(
+                      json['contactInformation'] as Map<String, dynamic>)
+                  : null,
+              'contactInformation',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'authCode': authCode,
-    'autoRenew': autoRenew,
-    'years': years,
-    'expectedPrice': expectedPrice,
-    'contactInformation': contactInformation.toJson(),
-  };
+        'authCode': authCode,
+        'autoRenew': autoRenew,
+        'years': years,
+        'expectedPrice': expectedPrice,
+        'contactInformation': contactInformation.toJson(),
+      };
 }
 
 class TransferInDomainResponseLinksValue implements SdkJsonModel {
   final String href;
   final TransferInDomainResponseLinksValueMethod method;
 
-  const TransferInDomainResponseLinksValue({required this.href, required this.method});
+  const TransferInDomainResponseLinksValue(
+      {required this.href, required this.method});
 
   TransferInDomainResponseLinksValue Function({
     String href,
@@ -205,25 +257,34 @@ class TransferInDomainResponseLinksValue implements SdkJsonModel {
   TransferInDomainResponseLinksValue _copyWith({
     Object? href = sdkOmittedValue,
     Object? method = sdkOmittedValue,
-  }) => TransferInDomainResponseLinksValue(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String,
-    method: identical(method, sdkOmittedValue) ? this.method : method as TransferInDomainResponseLinksValueMethod,
-  );
+  }) =>
+      TransferInDomainResponseLinksValue(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String,
+        method: identical(method, sdkOmittedValue)
+            ? this.method
+            : method as TransferInDomainResponseLinksValueMethod,
+      );
 
-  factory TransferInDomainResponseLinksValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TransferInDomainResponseLinksValue(
-    href: sdkRequired<String>(json['href'] as String?, 'href'),
-    method: sdkRequired<TransferInDomainResponseLinksValueMethod>(
-      json['method'] != null ? TransferInDomainResponseLinksValueMethod.fromJson(json['method'] as String) : null,
-      'method',
-    ),
-  ), json);
+  factory TransferInDomainResponseLinksValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TransferInDomainResponseLinksValue(
+            href: sdkRequired<String>(json['href'] as String?, 'href'),
+            method: sdkRequired<TransferInDomainResponseLinksValueMethod>(
+              json['method'] != null
+                  ? TransferInDomainResponseLinksValueMethod.fromJson(
+                      json['method'] as String)
+                  : null,
+              'method',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'href': href,
-    'method': method.toJson(),
-  };
+        'href': href,
+        'method': method.toJson(),
+      };
 }
 
 class TransferInDomainResponse implements SdkJsonModel {
@@ -241,26 +302,38 @@ class TransferInDomainResponse implements SdkJsonModel {
   TransferInDomainResponse _copyWith({
     Object? orderId = sdkOmittedValue,
     Object? links = sdkOmittedValue,
-  }) => TransferInDomainResponse(
-    orderId: identical(orderId, sdkOmittedValue) ? this.orderId : orderId as String,
-    links: identical(links, sdkOmittedValue) ? this.links : links as Map<String, TransferInDomainResponseLinksValue>,
-  );
+  }) =>
+      TransferInDomainResponse(
+        orderId: identical(orderId, sdkOmittedValue)
+            ? this.orderId
+            : orderId as String,
+        links: identical(links, sdkOmittedValue)
+            ? this.links
+            : links as Map<String, TransferInDomainResponseLinksValue>,
+      );
 
-  factory TransferInDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TransferInDomainResponse(
-    orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
-    links: sdkRequired<Map<String, TransferInDomainResponseLinksValue>>(
-      json['_links'] == null ? null : Map<String, dynamic>.from(json['_links'] as Map).map(
-        (key, value) => MapEntry(key, TransferInDomainResponseLinksValue.fromJson(value as Map<String, dynamic>))
-      ),
-      '_links',
-    ),
-  ), json);
+  factory TransferInDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TransferInDomainResponse(
+            orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
+            links: sdkRequired<Map<String, TransferInDomainResponseLinksValue>>(
+              json['_links'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['_links'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          TransferInDomainResponseLinksValue.fromJson(
+                              value as Map<String, dynamic>))),
+              '_links',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'orderId': orderId,
-    '_links': links.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'orderId': orderId,
+        '_links': links.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class GetDomainTransferInResponse implements SdkJsonModel {
@@ -268,48 +341,69 @@ class GetDomainTransferInResponse implements SdkJsonModel {
 
   const GetDomainTransferInResponse({required this.status});
 
-  GetDomainTransferInResponse Function({GetDomainTransferInResponseStatus status}) get copyWith => _copyWith;
+  GetDomainTransferInResponse Function(
+      {GetDomainTransferInResponseStatus status}) get copyWith => _copyWith;
 
-  GetDomainTransferInResponse _copyWith({Object? status = sdkOmittedValue}) => GetDomainTransferInResponse(
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetDomainTransferInResponseStatus,
-  );
+  GetDomainTransferInResponse _copyWith({Object? status = sdkOmittedValue}) =>
+      GetDomainTransferInResponse(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetDomainTransferInResponseStatus,
+      );
 
-  factory GetDomainTransferInResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDomainTransferInResponse(
-    status: sdkRequired<GetDomainTransferInResponseStatus>(
-      json['status'] != null ? GetDomainTransferInResponseStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-  ), json);
+  factory GetDomainTransferInResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainTransferInResponse(
+            status: sdkRequired<GetDomainTransferInResponseStatus>(
+              json['status'] != null
+                  ? GetDomainTransferInResponseStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }
 
 class RenewDomainRequestBodyContactInformation implements SdkJsonModel {
   /// a non empty string
   final String firstName;
+
   /// a non empty string
   final String lastName;
+
   /// A valid RFC 5322 email address
   final String email;
+
   /// A valid E.164 phone number
   final String phone;
+
   /// a non empty string
   final String address1;
+
   /// a non empty string
   final String? address2;
+
   /// a non empty string
   final String city;
+
   /// a non empty string
   final String state;
+
   /// a non empty string
   final String zip;
+
   /// A valid ISO 3166-1 alpha-2 country code
   final String country;
+
   /// a non empty string
   final String? companyName;
+
   /// A valid E.164 phone number
   final String? fax;
 
@@ -356,50 +450,69 @@ class RenewDomainRequestBodyContactInformation implements SdkJsonModel {
     Object? country = sdkOmittedValue,
     Object? companyName = sdkOmittedValue,
     Object? fax = sdkOmittedValue,
-  }) => RenewDomainRequestBodyContactInformation(
-    firstName: identical(firstName, sdkOmittedValue) ? this.firstName : firstName as String,
-    lastName: identical(lastName, sdkOmittedValue) ? this.lastName : lastName as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
-    address1: identical(address1, sdkOmittedValue) ? this.address1 : address1 as String,
-    address2: identical(address2, sdkOmittedValue) ? this.address2 : address2 as String?,
-    city: identical(city, sdkOmittedValue) ? this.city : city as String,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-    zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String,
-    companyName: identical(companyName, sdkOmittedValue) ? this.companyName : companyName as String?,
-    fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
-  );
+  }) =>
+      RenewDomainRequestBodyContactInformation(
+        firstName: identical(firstName, sdkOmittedValue)
+            ? this.firstName
+            : firstName as String,
+        lastName: identical(lastName, sdkOmittedValue)
+            ? this.lastName
+            : lastName as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
+        address1: identical(address1, sdkOmittedValue)
+            ? this.address1
+            : address1 as String,
+        address2: identical(address2, sdkOmittedValue)
+            ? this.address2
+            : address2 as String?,
+        city: identical(city, sdkOmittedValue) ? this.city : city as String,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+        zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String,
+        companyName: identical(companyName, sdkOmittedValue)
+            ? this.companyName
+            : companyName as String?,
+        fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
+      );
 
-  factory RenewDomainRequestBodyContactInformation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RenewDomainRequestBodyContactInformation(
-    firstName: sdkRequired<String>(json['firstName'] as String?, 'firstName'),
-    lastName: sdkRequired<String>(json['lastName'] as String?, 'lastName'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
-    address1: sdkRequired<String>(json['address1'] as String?, 'address1'),
-    address2: json['address2'] as String?,
-    city: sdkRequired<String>(json['city'] as String?, 'city'),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-    zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
-    country: sdkRequired<String>(json['country'] as String?, 'country'),
-    companyName: json['companyName'] as String?,
-    fax: json['fax'] as String?,
-  ), json);
+  factory RenewDomainRequestBodyContactInformation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RenewDomainRequestBodyContactInformation(
+            firstName:
+                sdkRequired<String>(json['firstName'] as String?, 'firstName'),
+            lastName:
+                sdkRequired<String>(json['lastName'] as String?, 'lastName'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
+            address1:
+                sdkRequired<String>(json['address1'] as String?, 'address1'),
+            address2: json['address2'] as String?,
+            city: sdkRequired<String>(json['city'] as String?, 'city'),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+            zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
+            country: sdkRequired<String>(json['country'] as String?, 'country'),
+            companyName: json['companyName'] as String?,
+            fax: json['fax'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'firstName': firstName,
-    'lastName': lastName,
-    'email': email,
-    'phone': phone,
-    'address1': address1,
-    if (address2 case final value?) 'address2': value,
-    'city': city,
-    'state': state,
-    'zip': zip,
-    'country': country,
-    if (companyName case final value?) 'companyName': value,
-    if (fax case final value?) 'fax': value,
-  };
+        'firstName': firstName,
+        'lastName': lastName,
+        'email': email,
+        'phone': phone,
+        'address1': address1,
+        if (address2 case final value?) 'address2': value,
+        'city': city,
+        'state': state,
+        'zip': zip,
+        'country': country,
+        if (companyName case final value?) 'companyName': value,
+        if (fax case final value?) 'fax': value,
+      };
 }

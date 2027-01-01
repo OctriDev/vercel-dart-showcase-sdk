@@ -3,44 +3,57 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-class GetDeploymentResponseLambdasAtprotoWithEnabledFalse implements SdkJsonModel {
+class GetDeploymentResponseLambdasAtprotoWithEnabledFalse
+    implements SdkJsonModel {
   final GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled enabled;
 
-  const GetDeploymentResponseLambdasAtprotoWithEnabledFalse({required this.enabled});
+  const GetDeploymentResponseLambdasAtprotoWithEnabledFalse(
+      {required this.enabled});
 
-  GetDeploymentResponseLambdasAtprotoWithEnabledFalse Function({
-    GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled enabled
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasAtprotoWithEnabledFalse Function(
+          {GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled enabled})
+      get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasAtprotoWithEnabledFalse _copyWith(
-    {Object? enabled = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasAtprotoWithEnabledFalse(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled,
-  );
+          {Object? enabled = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasAtprotoWithEnabledFalse(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled,
+      );
 
-  factory GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasAtprotoWithEnabledFalse(
-    enabled: sdkRequired<GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled>(
-      json['enabled'] != null
-        ? GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasAtprotoWithEnabledFalse(
+            enabled: sdkRequired<
+                GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled>(
+              json['enabled'] != null
+                  ? GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-  };
+        'enabled': enabled.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription implements SdkJsonModel {
+class GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription
+    implements SdkJsonModel {
   final List<String> collections;
   final List<String>? dids;
-  final List<GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem>? kinds;
+  final List<
+          GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem>?
+      kinds;
   final String path;
 
   const GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription({
@@ -53,7 +66,8 @@ class GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription implements
   GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription Function({
     List<String> collections,
     List<String>? dids,
-    List<GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem>? kinds,
+    List<GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem>?
+        kinds,
     String path,
   }) get copyWith => _copyWith;
 
@@ -62,112 +76,150 @@ class GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription implements
     Object? dids = sdkOmittedValue,
     Object? kinds = sdkOmittedValue,
     Object? path = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription(
-    collections: identical(collections, sdkOmittedValue) ? this.collections : collections as List<String>,
-    dids: identical(dids, sdkOmittedValue) ? this.dids : dids as List<String>?,
-    kinds: identical(
-      kinds,
-      sdkOmittedValue,
-    ) ? this.kinds : kinds as List<GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem>?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription(
+        collections: identical(collections, sdkOmittedValue)
+            ? this.collections
+            : collections as List<String>,
+        dids: identical(dids, sdkOmittedValue)
+            ? this.dids
+            : dids as List<String>?,
+        kinds: identical(
+          kinds,
+          sdkOmittedValue,
+        )
+            ? this.kinds
+            : kinds as List<
+                GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem>?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+      );
 
-  factory GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription(
-    collections: sdkRequired<List<String>>(
-      (json['collections'] as List?)?.map((e) => e as String).toList(),
-      'collections',
-    ),
-    dids: (json['dids'] as List?)?.map((e) => e as String).toList(),
-    kinds: (json['kinds'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem.fromJson(e as String)
-    ).toList(),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-  ), json);
+  factory GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription(
+            collections: sdkRequired<List<String>>(
+              (json['collections'] as List?)?.map((e) => e as String).toList(),
+              'collections',
+            ),
+            dids: (json['dids'] as List?)?.map((e) => e as String).toList(),
+            kinds: (json['kinds'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscriptionKindsItem
+                        .fromJson(e as String))
+                .toList(),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'collections': collections,
-    if (dids case final value?) 'dids': value,
-    if (kinds case final value?) 'kinds': value.map((item) => item.toJson()).toList(),
-    'path': path,
-  };
+        'collections': collections,
+        if (dids case final value?) 'dids': value,
+        if (kinds case final value?)
+          'kinds': value.map((item) => item.toJson()).toList(),
+        'path': path,
+      };
 }
 
-class GetDeploymentResponseLambdasAtprotoWithSubscription implements SdkJsonModel {
+class GetDeploymentResponseLambdasAtprotoWithSubscription
+    implements SdkJsonModel {
   final GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled enabled;
-  final GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription subscription;
+  final GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription
+      subscription;
 
-  const GetDeploymentResponseLambdasAtprotoWithSubscription({required this.enabled, required this.subscription});
+  const GetDeploymentResponseLambdasAtprotoWithSubscription(
+      {required this.enabled, required this.subscription});
 
   GetDeploymentResponseLambdasAtprotoWithSubscription Function({
     GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled enabled,
-    GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription subscription,
+    GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription
+        subscription,
   }) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasAtprotoWithSubscription _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? subscription = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasAtprotoWithSubscription(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled,
-    subscription: identical(
-      subscription,
-      sdkOmittedValue,
-    ) ? this.subscription : subscription as GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription,
-  );
+  }) =>
+      GetDeploymentResponseLambdasAtprotoWithSubscription(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled,
+        subscription: identical(
+          subscription,
+          sdkOmittedValue,
+        )
+            ? this.subscription
+            : subscription
+                as GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription,
+      );
 
-  factory GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasAtprotoWithSubscription(
-    enabled: sdkRequired<GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled>(
-      json['enabled'] != null
-        ? GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    subscription: sdkRequired<GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription>(
-      json['subscription'] != null ? GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription.fromJson(
-        json['subscription'] as Map<String, dynamic>
-      ) : null,
-      'subscription',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasAtprotoWithSubscription(
+            enabled: sdkRequired<
+                GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled>(
+              json['enabled'] != null
+                  ? GetDeploymentResponseLambdasAtprotoWithSubscriptionEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            subscription: sdkRequired<
+                GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription>(
+              json['subscription'] != null
+                  ? GetDeploymentResponseLambdasAtprotoWithSubscriptionSubscription
+                      .fromJson(json['subscription'] as Map<String, dynamic>)
+                  : null,
+              'subscription',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'subscription': subscription.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'subscription': subscription.toJson(),
+      };
 }
 
 sealed class GetDeploymentResponseLambdasAtproto extends SdkUnion {
   const GetDeploymentResponseLambdasAtproto();
   factory GetDeploymentResponseLambdasAtproto.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDeploymentResponseLambdasAtproto>(json, [
+      final closest =
+          sdkClosestMember<GetDeploymentResponseLambdasAtproto>(json, [
         () => GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel(
-          GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json)),
         () => GetDeploymentResponseLambdasAtprotoWithSubscriptionModel(
-          GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasAtproto");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasAtproto");
   }
 }
 
-final class GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel extends GetDeploymentResponseLambdasAtproto {
+final class GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel
+    extends GetDeploymentResponseLambdasAtproto {
   final GetDeploymentResponseLambdasAtprotoWithEnabledFalse value;
   const GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDeploymentResponseLambdasAtprotoWithSubscriptionModel extends GetDeploymentResponseLambdasAtproto {
+final class GetDeploymentResponseLambdasAtprotoWithSubscriptionModel
+    extends GetDeploymentResponseLambdasAtproto {
   final GetDeploymentResponseLambdasAtprotoWithSubscription value;
   const GetDeploymentResponseLambdasAtprotoWithSubscriptionModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

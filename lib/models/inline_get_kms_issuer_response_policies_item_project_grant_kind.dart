@@ -7,16 +7,21 @@ part of 'inline.dart';
 enum GetKmsIssuerResponsePoliciesItemProjectGrantKind {
   projectGrant;
 
-  static GetKmsIssuerResponsePoliciesItemProjectGrantKind fromJson(String value) {
+  static GetKmsIssuerResponsePoliciesItemProjectGrantKind fromJson(
+      String value) {
     switch (value) {
-      case 'project-grant': return GetKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant;
-      default: throw ArgumentError('Unknown GetKmsIssuerResponsePoliciesItemProjectGrantKind: $value');
+      case 'project-grant':
+        return GetKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant;
+      default:
+        throw ArgumentError(
+            'Unknown GetKmsIssuerResponsePoliciesItemProjectGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant: return 'project-grant';
+      case GetKmsIssuerResponsePoliciesItemProjectGrantKind.projectGrant:
+        return 'project-grant';
     }
   }
 
@@ -27,16 +32,21 @@ enum GetKmsIssuerResponsePoliciesItemProjectGrantKind {
 enum GetKmsIssuerResponsePoliciesItemConnexGrantKind {
   connexGrant;
 
-  static GetKmsIssuerResponsePoliciesItemConnexGrantKind fromJson(String value) {
+  static GetKmsIssuerResponsePoliciesItemConnexGrantKind fromJson(
+      String value) {
     switch (value) {
-      case 'connex-grant': return GetKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant;
-      default: throw ArgumentError('Unknown GetKmsIssuerResponsePoliciesItemConnexGrantKind: $value');
+      case 'connex-grant':
+        return GetKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant;
+      default:
+        throw ArgumentError(
+            'Unknown GetKmsIssuerResponsePoliciesItemConnexGrantKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant: return 'connex-grant';
+      case GetKmsIssuerResponsePoliciesItemConnexGrantKind.connexGrant:
+        return 'connex-grant';
     }
   }
 
@@ -45,42 +55,56 @@ enum GetKmsIssuerResponsePoliciesItemConnexGrantKind {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType {
   user;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType fromJson(
+      String value) {
     switch (value) {
-      case 'user': return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType.user;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType: $value');
+      case 'user':
+        return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType.user;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType.user: return 'user';
+      case GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType.user:
+        return 'user';
     }
   }
 
@@ -91,16 +115,21 @@ enum GetMicrofrontendsInGroupResponseProjectsItemCreatorUserType {
 enum GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType {
   app;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType fromJson(
+      String value) {
     switch (value) {
-      case 'app': return GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType.app;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType: $value');
+      case 'app':
+        return GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType.app;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType.app: return 'app';
+      case GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType.app:
+        return 'app';
     }
   }
 
@@ -111,18 +140,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemCreatorAppType {
 enum GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType {
   integration;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType
+      fromJson(String value) {
     switch (value) {
-      case 'integration': return GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType.integration;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType: $value'
-      );
+      case 'integration':
+        return GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType.integration: return 'integration';
+      case GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType
+            .integration:
+        return 'integration';
     }
   }
 
@@ -133,16 +167,22 @@ enum GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationType {
 enum GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType {
   system;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType fromJson(
+      String value) {
     switch (value) {
-      case 'system': return GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType.system;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType: $value');
+      case 'system':
+        return GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType.system: return 'system';
+      case GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType.system:
+        return 'system';
     }
   }
 
@@ -153,16 +193,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemType {
 enum GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType {
   app;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType
+      fromJson(String value) {
     switch (value) {
-      case 'app': return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType.app;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType: $value');
+      case 'app':
+        return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType
+            .app;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType.app: return 'app';
+      case GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType
+            .app:
+        return 'app';
     }
   }
 
@@ -173,18 +220,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppType {
 enum GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType {
   integration;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType
+      fromJson(String value) {
     switch (value) {
-      case 'integration': return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType.integration;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType: $value'
-      );
+      case 'integration':
+        return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType.integration: return 'integration';
+      case GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType
+            .integration:
+        return 'integration';
     }
   }
 
@@ -193,46 +245,58 @@ enum GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationType {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType {
   system;
 
   static GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'system': return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -244,18 +308,22 @@ enum GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourc
   custom;
 
   static GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -264,46 +332,58 @@ enum GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourc
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
   system;
 
   static GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'system': return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 

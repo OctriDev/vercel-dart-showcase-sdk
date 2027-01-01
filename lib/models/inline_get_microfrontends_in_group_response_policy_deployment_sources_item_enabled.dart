@@ -5,28 +5,36 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Customer-configurable deployment sources. Every deploy classifies to exactly one. JSON schema in
@@ -41,299 +49,399 @@ final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeployme
 /// They're not in this union because they aren't customer-configurable; they bypass `checkDeploymentSources` entirely.
 /// v0 is intentionally NOT among them: like the CLI, it's a real product surface and is policy-controllable.
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._(value);
 
-  static const cli = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._('cli');
-  static const deployHook = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._('deploy-hook');
-  static const git = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._('git');
-  static const integration = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._('integration');
-  static const restApi = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._('rest-api');
-  static const v0 = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem._('v0');
+  static const cli =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('cli');
+  static const deployHook =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('deploy-hook');
+  static const git =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('git');
+  static const integration =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('integration');
+  static const restApi =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('rest-api');
+  static const v0 =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
+          ._('v0');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemDirectoryListing &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(
+          value);
 
-  static const accept = GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._('accept');
-  static const cancel = GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._('cancel');
-  static const delete = GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._('delete');
+  static const accept =
+      GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(
+          'accept');
+  static const cancel =
+      GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(
+          'cancel');
+  static const delete =
+      GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction._(
+          'delete');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemEnableAffectedProjectsDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemEnableExternalRewriteCaching &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(
+          value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(
+          false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(
+          value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(
+          false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType
+          ._(value);
 
-  static const flagsSecret = GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType._('flags-secret');
+  static const flagsSecret =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType
+          ._('flags-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemType {
-
   final String value;
 
   const GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._(this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemType.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemType.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._(value);
 
-  static const encrypted = GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('encrypted');
-  static const plain = GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('plain');
-  static const secret = GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('secret');
-  static const sensitive = GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('sensitive');
-  static const system = GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('system');
+  static const encrypted =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('encrypted');
+  static const plain =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('plain');
+  static const secret =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('secret');
+  static const sensitive =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('sensitive');
+  static const system =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemType._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemType && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._(value);
 
-  static const config = GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._('config');
-  static const secret = GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._('secret');
+  static const config =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._('config');
+  static const secret =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

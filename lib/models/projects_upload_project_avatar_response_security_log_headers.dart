@@ -7,26 +7,31 @@ sealed class UploadProjectAvatarResponseSecurityLogHeaders extends SdkUnion {
   const UploadProjectAvatarResponseSecurityLogHeaders();
   factory UploadProjectAvatarResponseSecurityLogHeaders.fromJson(Object? json) {
     if (json is List) {
-      return UploadProjectAvatarResponseSecurityLogHeadersList(json.map((item) => item as String).toList());
+      return UploadProjectAvatarResponseSecurityLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return UploadProjectAvatarResponseSecurityLogHeadersPresetModel(
-        UploadProjectAvatarResponseSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          UploadProjectAvatarResponseSecurityLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UploadProjectAvatarResponseSecurityLogHeaders");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseSecurityLogHeaders");
   }
 }
 
-final class UploadProjectAvatarResponseSecurityLogHeadersList extends UploadProjectAvatarResponseSecurityLogHeaders {
+final class UploadProjectAvatarResponseSecurityLogHeadersList
+    extends UploadProjectAvatarResponseSecurityLogHeaders {
   final List<String> value;
   const UploadProjectAvatarResponseSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UploadProjectAvatarResponseSecurityLogHeadersPresetModel
-  extends UploadProjectAvatarResponseSecurityLogHeaders {
+    extends UploadProjectAvatarResponseSecurityLogHeaders {
   final UploadProjectAvatarResponseSecurityLogHeadersPreset value;
   const UploadProjectAvatarResponseSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

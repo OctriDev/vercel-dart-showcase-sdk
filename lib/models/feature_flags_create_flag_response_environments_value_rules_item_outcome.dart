@@ -3,11 +3,13 @@
 
 part of 'feature_flags_create.dart';
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant
+    implements SdkJsonModel {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType type;
   final String variantId;
 
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant({required this.type, required this.variantId});
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant(
+      {required this.type, required this.variantId});
 
   CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant Function({
     CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType type,
@@ -17,33 +19,46 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant implements SdkJ
   CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant _copyWith({
     Object? type = sdkOmittedValue,
     Object? variantId = sdkOmittedValue,
-  }) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType,
-    variantId: identical(variantId, sdkOmittedValue) ? this.variantId : variantId as String,
-  );
+  }) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType,
+        variantId: identical(variantId, sdkOmittedValue)
+            ? this.variantId
+            : variantId as String,
+      );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant(
-    type: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType>(
-      json['type'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    variantId: sdkRequired<String>(json['variantId'] as String?, 'variantId'),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant(
+            type: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType>(
+              json['type'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            variantId:
+                sdkRequired<String>(json['variantId'] as String?, 'variantId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'variantId': variantId,
-  };
+        'type': type.toJson(),
+        'variantId': variantId,
+      };
 }
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase
+    implements SdkJsonModel {
   final String attribute;
   final String kind;
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType type;
@@ -64,36 +79,49 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase implements Sd
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType,
-  );
+  }) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase(
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType,
+      );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType>(
-      json['type'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType>(
+              json['type'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit
+    implements SdkJsonModel {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase base;
   final String defaultVariantId;
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType type;
@@ -118,52 +146,73 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit implements SdkJso
     Object? defaultVariantId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? weights = sdkOmittedValue,
-  }) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit(
-    base: identical(
-      base,
-      sdkOmittedValue,
-    ) ? this.base : base as CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase,
-    defaultVariantId: identical(defaultVariantId, sdkOmittedValue) ? this.defaultVariantId : defaultVariantId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType,
-    weights: identical(weights, sdkOmittedValue) ? this.weights : weights as Map<String, double>,
-  );
+  }) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit(
+        base: identical(
+          base,
+          sdkOmittedValue,
+        )
+            ? this.base
+            : base
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase,
+        defaultVariantId: identical(defaultVariantId, sdkOmittedValue)
+            ? this.defaultVariantId
+            : defaultVariantId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType,
+        weights: identical(weights, sdkOmittedValue)
+            ? this.weights
+            : weights as Map<String, double>,
+      );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit(
-    base: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase>(
-      json['base'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase.fromJson(json['base'] as Map<String, dynamic>)
-        : null,
-      'base',
-    ),
-    defaultVariantId: sdkRequired<String>(json['defaultVariantId'] as String?, 'defaultVariantId'),
-    type: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType>(
-      json['type'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    weights: sdkRequired<Map<String, double>>(
-      json['weights'] == null ? null : Map<String, dynamic>.from(json['weights'] as Map).map(
-        (key, value) => MapEntry(key, (value as num).toDouble())
-      ),
-      'weights',
-    ),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit(
+            base: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase>(
+              json['base'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitBase
+                      .fromJson(json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            defaultVariantId: sdkRequired<String>(
+                json['defaultVariantId'] as String?, 'defaultVariantId'),
+            type: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType>(
+              json['type'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            weights: sdkRequired<Map<String, double>>(
+              json['weights'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['weights'] as Map).map(
+                      (key, value) => MapEntry(key, (value as num).toDouble())),
+              'weights',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'base': base.toJson(),
-    'defaultVariantId': defaultVariantId,
-    'type': type.toJson(),
-    'weights': weights,
-  };
+        'base': base.toJson(),
+        'defaultVariantId': defaultVariantId,
+        'type': type.toJson(),
+        'weights': weights,
+      };
 }
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase
+    implements SdkJsonModel {
   final String attribute;
   final String kind;
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType type;
@@ -184,36 +233,49 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase implements 
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType,
-  );
+  }) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase(
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType,
+      );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType>(
-      json['type'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType>(
+              json['type'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem
+    implements SdkJsonModel {
   final double durationMs;
   final double promille;
 
@@ -227,34 +289,48 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem implem
     double promille,
   }) get copyWith => _copyWith;
 
-  CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem _copyWith({
+  CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem
+      _copyWith({
     Object? durationMs = sdkOmittedValue,
     Object? promille = sdkOmittedValue,
-  }) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem(
-    durationMs: identical(durationMs, sdkOmittedValue) ? this.durationMs : durationMs as double,
-    promille: identical(promille, sdkOmittedValue) ? this.promille : promille as double,
-  );
+  }) =>
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem(
+            durationMs: identical(durationMs, sdkOmittedValue)
+                ? this.durationMs
+                : durationMs as double,
+            promille: identical(promille, sdkOmittedValue)
+                ? this.promille
+                : promille as double,
+          );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem(
-    durationMs: sdkRequired<double>((json['durationMs'] as num?)?.toDouble(), 'durationMs'),
-    promille: sdkRequired<double>((json['promille'] as num?)?.toDouble(), 'promille'),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem(
+            durationMs: sdkRequired<double>(
+                (json['durationMs'] as num?)?.toDouble(), 'durationMs'),
+            promille: sdkRequired<double>(
+                (json['promille'] as num?)?.toDouble(), 'promille'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'durationMs': durationMs,
-    'promille': promille,
-  };
+        'durationMs': durationMs,
+        'promille': promille,
+      };
 }
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout
+    implements SdkJsonModel {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase base;
   final String defaultVariantId;
   final double? finalPromille;
   final String rollFromVariantId;
   final String rollToVariantId;
-  final List<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem> slots;
+  final List<
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem>
+      slots;
   final double startTimestamp;
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType type;
 
@@ -275,7 +351,8 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout implements SdkJ
     double? finalPromille,
     String rollFromVariantId,
     String rollToVariantId,
-    List<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem> slots,
+    List<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem>
+        slots,
     double startTimestamp,
     CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType type,
   }) get copyWith => _copyWith;
@@ -289,151 +366,212 @@ class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout implements SdkJ
     Object? slots = sdkOmittedValue,
     Object? startTimestamp = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout(
-    base: identical(
-      base,
-      sdkOmittedValue,
-    ) ? this.base : base as CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase,
-    defaultVariantId: identical(defaultVariantId, sdkOmittedValue) ? this.defaultVariantId : defaultVariantId as String,
-    finalPromille: identical(finalPromille, sdkOmittedValue) ? this.finalPromille : finalPromille as double?,
-    rollFromVariantId: identical(
-      rollFromVariantId,
-      sdkOmittedValue,
-    ) ? this.rollFromVariantId : rollFromVariantId as String,
-    rollToVariantId: identical(rollToVariantId, sdkOmittedValue) ? this.rollToVariantId : rollToVariantId as String,
-    slots: identical(
-      slots,
-      sdkOmittedValue,
-    ) ? this.slots : slots as List<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem>,
-    startTimestamp: identical(startTimestamp, sdkOmittedValue) ? this.startTimestamp : startTimestamp as double,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType,
-  );
+  }) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout(
+        base: identical(
+          base,
+          sdkOmittedValue,
+        )
+            ? this.base
+            : base
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase,
+        defaultVariantId: identical(defaultVariantId, sdkOmittedValue)
+            ? this.defaultVariantId
+            : defaultVariantId as String,
+        finalPromille: identical(finalPromille, sdkOmittedValue)
+            ? this.finalPromille
+            : finalPromille as double?,
+        rollFromVariantId: identical(
+          rollFromVariantId,
+          sdkOmittedValue,
+        )
+            ? this.rollFromVariantId
+            : rollFromVariantId as String,
+        rollToVariantId: identical(rollToVariantId, sdkOmittedValue)
+            ? this.rollToVariantId
+            : rollToVariantId as String,
+        slots: identical(
+          slots,
+          sdkOmittedValue,
+        )
+            ? this.slots
+            : slots as List<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem>,
+        startTimestamp: identical(startTimestamp, sdkOmittedValue)
+            ? this.startTimestamp
+            : startTimestamp as double,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType,
+      );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout(
-    base: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase>(
-      json['base'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase.fromJson(json['base'] as Map<String, dynamic>)
-        : null,
-      'base',
-    ),
-    defaultVariantId: sdkRequired<String>(json['defaultVariantId'] as String?, 'defaultVariantId'),
-    finalPromille: (json['finalPromille'] as num?)?.toDouble(),
-    rollFromVariantId: sdkRequired<String>(json['rollFromVariantId'] as String?, 'rollFromVariantId'),
-    rollToVariantId: sdkRequired<String>(json['rollToVariantId'] as String?, 'rollToVariantId'),
-    slots: sdkRequired<List<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem>>(
-      (json['slots'] as List?)?.map(
-        (e) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'slots',
-    ),
-    startTimestamp: sdkRequired<double>((json['startTimestamp'] as num?)?.toDouble(), 'startTimestamp'),
-    type: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType>(
-      json['type'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout(
+            base: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase>(
+              json['base'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBase
+                      .fromJson(json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            defaultVariantId: sdkRequired<String>(
+                json['defaultVariantId'] as String?, 'defaultVariantId'),
+            finalPromille: (json['finalPromille'] as num?)?.toDouble(),
+            rollFromVariantId: sdkRequired<String>(
+                json['rollFromVariantId'] as String?, 'rollFromVariantId'),
+            rollToVariantId: sdkRequired<String>(
+                json['rollToVariantId'] as String?, 'rollToVariantId'),
+            slots: sdkRequired<
+                List<
+                    CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem>>(
+              (json['slots'] as List?)
+                  ?.map((e) =>
+                      CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutSlotsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'slots',
+            ),
+            startTimestamp: sdkRequired<double>(
+                (json['startTimestamp'] as num?)?.toDouble(), 'startTimestamp'),
+            type: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType>(
+              json['type'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'base': base.toJson(),
-    'defaultVariantId': defaultVariantId,
-    if (finalPromille case final value?) 'finalPromille': value,
-    'rollFromVariantId': rollFromVariantId,
-    'rollToVariantId': rollToVariantId,
-    'slots': slots.map((item) => item.toJson()).toList(),
-    'startTimestamp': startTimestamp,
-    'type': type.toJson(),
-  };
+        'base': base.toJson(),
+        'defaultVariantId': defaultVariantId,
+        if (finalPromille case final value?) 'finalPromille': value,
+        'rollFromVariantId': rollFromVariantId,
+        'rollToVariantId': rollToVariantId,
+        'slots': slots.map((item) => item.toJson()).toList(),
+        'startTimestamp': startTimestamp,
+        'type': type.toJson(),
+      };
 }
 
-class CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment implements SdkJsonModel {
+class CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment
+    implements SdkJsonModel {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType type;
 
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment({required this.type});
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment(
+      {required this.type});
 
-  CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment Function({
-    CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType type
-  }) get copyWith => _copyWith;
+  CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment Function(
+      {CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+          type}) get copyWith => _copyWith;
 
   CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType,
+      );
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment(
-    type: sdkRequired<CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType>(
-      json['type'] != null
-        ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment(
+            type: sdkRequired<
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType>(
+              json['type'] != null
+                  ? CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
-sealed class CreateFlagResponseEnvironmentsValueRulesItemOutcome extends SdkUnion {
+sealed class CreateFlagResponseEnvironmentsValueRulesItemOutcome
+    extends SdkUnion {
   const CreateFlagResponseEnvironmentsValueRulesItemOutcome();
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcome.fromJson(Object? json) {
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcome.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateFlagResponseEnvironmentsValueRulesItemOutcome>(json, [
+      final closest =
+          sdkClosestMember<CreateFlagResponseEnvironmentsValueRulesItemOutcome>(
+              json, [
         () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel(
-          CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(json)
-        ),
+            CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(
+                json)),
         () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel(
-          CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(json)
-        ),
+            CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(
+                json)),
         () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel(
-          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(json)
-        ),
-        () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(
-          CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json)
-        ),
+            CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(
+                json)),
+        () =>
+            CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(
+                CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateFlagResponseEnvironmentsValueRulesItemOutcome");
+    throw FormatException(
+        "No variant matched for CreateFlagResponseEnvironmentsValueRulesItemOutcome");
   }
 }
 
 final class CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel
-  extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
+    extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant value;
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel
-  extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
+    extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit value;
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel
-  extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
+    extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout value;
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel
-  extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
+    extends CreateFlagResponseEnvironmentsValueRulesItemOutcome {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment value;
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

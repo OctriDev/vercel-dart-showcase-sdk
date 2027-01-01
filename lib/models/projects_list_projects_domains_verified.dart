@@ -5,22 +5,25 @@ part of 'projects_list_projects_domains.dart';
 
 /// Filters domains based on their verification status.
 final class ListProjectsDomainsVerified {
-
   final String value;
 
   const ListProjectsDomainsVerified._(this.value);
 
-  factory ListProjectsDomainsVerified.fromJson(String value) => ListProjectsDomainsVerified._(value);
+  factory ListProjectsDomainsVerified.fromJson(String value) =>
+      ListProjectsDomainsVerified._(value);
 
   static const true_ = ListProjectsDomainsVerified._('true');
   static const false_ = ListProjectsDomainsVerified._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsDomainsVerified && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsDomainsVerified && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

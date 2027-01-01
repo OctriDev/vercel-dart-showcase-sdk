@@ -3,13 +3,19 @@
 
 part of 'security_create.dart';
 
-class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue implements SdkJsonModel {
-  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction action;
+class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue
+    implements SdkJsonModel {
+  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction
+      action;
   final String? actionDuration;
-  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem? bypassSystem;
-  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders? logHeaders;
-  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit? rateLimit;
-  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect? redirect;
+  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem?
+      bypassSystem;
+  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders?
+      logHeaders;
+  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit?
+      rateLimit;
+  final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect?
+      redirect;
 
   const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue({
     required this.action,
@@ -20,117 +26,147 @@ class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectM
     this.redirect,
   });
 
-  CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue Function({
-    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction action,
+  CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue
+      Function({
+    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction
+        action,
     String? actionDuration,
-    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem? bypassSystem,
-    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders? logHeaders,
-    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit? rateLimit,
-    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect? redirect,
+    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem?
+        bypassSystem,
+    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders?
+        logHeaders,
+    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit?
+        rateLimit,
+    CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect?
+        redirect,
   }) get copyWith => _copyWith;
 
-  CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue _copyWith({
+  CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? actionDuration = sdkOmittedValue,
     Object? bypassSystem = sdkOmittedValue,
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    )
-      ? this.bypassSystem
-      : bypassSystem as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    )
-      ? this.rateLimit
-      : rateLimit as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    )
-      ? this.redirect
-      : redirect as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect?,
-  );
+  }) =>
+          CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction,
+            actionDuration: identical(actionDuration, sdkOmittedValue)
+                ? this.actionDuration
+                : actionDuration as String?,
+            bypassSystem: identical(
+              bypassSystem,
+              sdkOmittedValue,
+            )
+                ? this.bypassSystem
+                : bypassSystem
+                    as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders?,
+            rateLimit: identical(
+              rateLimit,
+              sdkOmittedValue,
+            )
+                ? this.rateLimit
+                : rateLimit
+                    as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit?,
+            redirect: identical(
+              redirect,
+              sdkOmittedValue,
+            )
+                ? this.redirect
+                : redirect
+                    as CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect?,
+          );
 
-  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue(
-    action: sdkRequired<CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction>(
-      json['action'] != null
-        ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null
-      ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null
-      ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValue(
+            action: sdkRequired<
+                CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction>(
+              json['action'] != null
+                  ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
-sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets extends SdkUnion {
+sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets
+    extends SdkUnion {
   const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets();
-  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets.fromJson(Object? json) {
+  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets.fromJson(
+      Object? json) {
     if (json is List) {
       return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsList(
-        json.map((item) => item as Map<String, dynamic>).toList()
-      );
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     if (json is Map) {
       return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsMap(
-        json.map((key, value) => MapEntry(key as String, value as Map<String, dynamic>))
-      );
+          json.map((key, value) =>
+              MapEntry(key as String, value as Map<String, dynamic>)));
     }
-    throw FormatException("No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets");
+    throw FormatException(
+        "No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets");
   }
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsList
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets {
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets {
   final List<Map<String, dynamic>> value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsList(this.value);
-  @override Object? toJson() => value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsMap
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets {
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesets {
   final Map<String, Map<String, dynamic>> value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsMap(this.value);
-  @override Object? toJson() => value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsMap(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

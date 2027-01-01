@@ -4,76 +4,86 @@
 part of 'integrations_create_integration_store.dart';
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled();
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled.fromJson(
+      Object? json) {
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObjectModel(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetFalse(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithFalse.fromJson(json as bool)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPreset(
-        CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithCreate.fromJson(json as String)
-      );
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetFalse
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithFalse value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetFalse(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithFalse
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetFalse(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPreset
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithCreate value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPreset(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabled {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPresetWithCreate
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabelDisabledPreset(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

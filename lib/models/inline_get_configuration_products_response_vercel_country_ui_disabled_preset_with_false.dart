@@ -5,326 +5,430 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate
+          ._(value);
 
-  static const create = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate._('create');
-  static const update = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate._('update');
+  static const create =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate
+          ._('create');
+  static const update =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate
+          ._(value);
 
-  static const create = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate._('create');
-  static const update = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate._('update');
+  static const create =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate
+          ._('create');
+  static const update =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate
+          ._(value);
 
-  static const create = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate._('create');
-  static const update = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate._('update');
+  static const create =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate
+          ._('create');
+  static const update =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelDisabledPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate
+          ._(value);
 
-  static const create = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate._('create');
-  static const update = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate._('update');
+  static const create =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate
+          ._('create');
+  static const update =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate
+          ._(value);
 
-  static const create = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate._('create');
-  static const update = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate._('update');
+  static const create =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate
+          ._('create');
+  static const update =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelDisabledPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate
+          ._(value);
 
-  static const create = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate._('create');
-  static const update = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate._('update');
+  static const create =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate
+          ._('create');
+  static const update =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithoutLabelHiddenPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse {
-
   final bool value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse.fromJson(bool value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse.fromJson(
+          bool value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse
+          ._(value);
 
-  static const false_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse._(false);
-  static const true_ = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse._(true);
+  static const false_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse
+          ._(false);
+  static const true_ =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

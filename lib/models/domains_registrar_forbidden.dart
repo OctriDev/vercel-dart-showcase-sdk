@@ -8,36 +8,53 @@ class Forbidden implements SdkJsonModel {
   final ForbiddenCode code;
   final String message;
 
-  const Forbidden({required this.status, required this.code, required this.message});
+  const Forbidden(
+      {required this.status, required this.code, required this.message});
 
-  Forbidden Function({ForbiddenStatus status, ForbiddenCode code, String message}) get copyWith => _copyWith;
+  Forbidden Function(
+      {ForbiddenStatus status,
+      ForbiddenCode code,
+      String message}) get copyWith => _copyWith;
 
   Forbidden _copyWith({
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => Forbidden(
-    status: identical(status, sdkOmittedValue) ? this.status : status as ForbiddenStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as ForbiddenCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      Forbidden(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as ForbiddenStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as ForbiddenCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory Forbidden.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Forbidden(
-    status: sdkRequired<ForbiddenStatus>(
-      json['status'] != null ? ForbiddenStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<ForbiddenCode>(
-      json['code'] != null ? ForbiddenCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory Forbidden.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Forbidden(
+        status: sdkRequired<ForbiddenStatus>(
+          json['status'] != null
+              ? ForbiddenStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<ForbiddenCode>(
+          json['code'] != null
+              ? ForbiddenCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

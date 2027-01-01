@@ -3,21 +3,28 @@
 
 part of 'projects_create.dart';
 
-class CreateProjectResponseMicrofrontendsWithIsDefaultApp implements SdkJsonModel {
+class CreateProjectResponseMicrofrontendsWithIsDefaultApp
+    implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
   final String? defaultRoute;
+
   /// Whether microfrontends are enabled for this project.
   final CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled enabled;
+
   /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
   /// only set when the team is upgraded to a paid plan and we are backfilling the subscription status. We cap the
   /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
   /// charged for and we do not call any billing APIs for this project.
-  final CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
+  final CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?
+      freeProjectForLegacyLimits;
+
   /// The group IDs of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp isDefaultApp;
+  final CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp
+      isDefaultApp;
+
   /// Timestamp when the microfrontends settings were last updated.
   final double updatedAt;
 
@@ -33,9 +40,11 @@ class CreateProjectResponseMicrofrontendsWithIsDefaultApp implements SdkJsonMode
   CreateProjectResponseMicrofrontendsWithIsDefaultApp Function({
     String? defaultRoute,
     CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled enabled,
-    CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits? freeProjectForLegacyLimits,
+    CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?
+        freeProjectForLegacyLimits,
     List<String> groupIds,
-    CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp isDefaultApp,
+    CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp
+        isDefaultApp,
     double updatedAt,
   }) get copyWith => _copyWith;
 
@@ -46,80 +55,118 @@ class CreateProjectResponseMicrofrontendsWithIsDefaultApp implements SdkJsonMode
     Object? groupIds = sdkOmittedValue,
     Object? isDefaultApp = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateProjectResponseMicrofrontendsWithIsDefaultApp(
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled,
-    freeProjectForLegacyLimits: identical(
-      freeProjectForLegacyLimits,
-      sdkOmittedValue,
-    )
-      ? this.freeProjectForLegacyLimits
-      : freeProjectForLegacyLimits as CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    ) ? this.isDefaultApp : isDefaultApp as CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      CreateProjectResponseMicrofrontendsWithIsDefaultApp(
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled,
+        freeProjectForLegacyLimits: identical(
+          freeProjectForLegacyLimits,
+          sdkOmittedValue,
+        )
+            ? this.freeProjectForLegacyLimits
+            : freeProjectForLegacyLimits
+                as CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<String>,
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp
+                as CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory CreateProjectResponseMicrofrontendsWithIsDefaultApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseMicrofrontendsWithIsDefaultApp(
-    defaultRoute: json['defaultRoute'] as String?,
-    enabled: sdkRequired<CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled>(
-      json['enabled'] != null
-        ? CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] != null
-      ? CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(
-      json['freeProjectForLegacyLimits'] as bool
-    ) : null,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: sdkRequired<CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp>(
-      json['isDefaultApp'] != null
-        ? CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-        : null,
-      'isDefaultApp',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CreateProjectResponseMicrofrontendsWithIsDefaultApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseMicrofrontendsWithIsDefaultApp(
+            defaultRoute: json['defaultRoute'] as String?,
+            enabled: sdkRequired<
+                CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled>(
+              json['enabled'] != null
+                  ? CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] !=
+                    null
+                ? CreateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+                    .fromJson(json['freeProjectForLegacyLimits'] as bool)
+                : null,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: sdkRequired<
+                CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp>(
+              json['isDefaultApp'] != null
+                  ? CreateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp
+                      .fromJson(json['isDefaultApp'] as bool)
+                  : null,
+              'isDefaultApp',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    'enabled': enabled.toJson(),
-    if (freeProjectForLegacyLimits case final value?) 'freeProjectForLegacyLimits': value.toJson(),
-    'groupIds': groupIds,
-    'isDefaultApp': isDefaultApp.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        'enabled': enabled.toJson(),
+        if (freeProjectForLegacyLimits case final value?)
+          'freeProjectForLegacyLimits': value.toJson(),
+        'groupIds': groupIds,
+        'isDefaultApp': isDefaultApp.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
-class CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting implements SdkJsonModel {
+class CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+    implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
   final String? defaultRoute;
+
   /// Whether to add microfrontends routing to aliases. This means domains in this project will route as a
   /// microfrontend.
-  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting? doNotRouteWithMicrofrontendsRouting;
+  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?
+      doNotRouteWithMicrofrontendsRouting;
+
   /// Whether microfrontends are enabled for this project.
-  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled enabled;
+  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+      enabled;
+
   /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
   /// only set when the team is upgraded to a paid plan and we are backfilling the subscription status. We cap the
   /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
   /// charged for and we do not call any billing APIs for this project.
-  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
+  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?
+      freeProjectForLegacyLimits;
+
   /// The group IDs of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp? isDefaultApp;
+  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?
+      isDefaultApp;
+
   /// Whether observability data should be routed to this microfrontend project or a root project.
-  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject? routeObservabilityToThisProject;
+  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?
+      routeObservabilityToThisProject;
+
   /// Timestamp when the microfrontends settings were last updated.
   final double updatedAt;
 
@@ -134,18 +181,25 @@ class CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
     required this.updatedAt,
   });
 
-  CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting Function({
+  CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+      Function({
     String? defaultRoute,
-    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting? doNotRouteWithMicrofrontendsRouting,
-    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled enabled,
-    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits? freeProjectForLegacyLimits,
+    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?
+        doNotRouteWithMicrofrontendsRouting,
+    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+        enabled,
+    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?
+        freeProjectForLegacyLimits,
     List<String> groupIds,
-    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp? isDefaultApp,
-    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject? routeObservabilityToThisProject,
+    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?
+        isDefaultApp,
+    CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?
+        routeObservabilityToThisProject,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting _copyWith({
+  CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+      _copyWith({
     Object? defaultRoute = sdkOmittedValue,
     Object? doNotRouteWithMicrofrontendsRouting = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
@@ -154,84 +208,118 @@ class CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
     Object? isDefaultApp = sdkOmittedValue,
     Object? routeObservabilityToThisProject = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    doNotRouteWithMicrofrontendsRouting: identical(
-      doNotRouteWithMicrofrontendsRouting,
-      sdkOmittedValue,
-    )
-      ? this.doNotRouteWithMicrofrontendsRouting
-      : doNotRouteWithMicrofrontendsRouting as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled,
-    freeProjectForLegacyLimits: identical(
-      freeProjectForLegacyLimits,
-      sdkOmittedValue,
-    )
-      ? this.freeProjectForLegacyLimits
-      : freeProjectForLegacyLimits as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    )
-      ? this.isDefaultApp
-      : isDefaultApp as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?,
-    routeObservabilityToThisProject: identical(
-      routeObservabilityToThisProject,
-      sdkOmittedValue,
-    )
-      ? this.routeObservabilityToThisProject
-      : routeObservabilityToThisProject as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
+            defaultRoute: identical(defaultRoute, sdkOmittedValue)
+                ? this.defaultRoute
+                : defaultRoute as String?,
+            doNotRouteWithMicrofrontendsRouting: identical(
+              doNotRouteWithMicrofrontendsRouting,
+              sdkOmittedValue,
+            )
+                ? this.doNotRouteWithMicrofrontendsRouting
+                : doNotRouteWithMicrofrontendsRouting
+                    as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting?,
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled,
+            freeProjectForLegacyLimits: identical(
+              freeProjectForLegacyLimits,
+              sdkOmittedValue,
+            )
+                ? this.freeProjectForLegacyLimits
+                : freeProjectForLegacyLimits
+                    as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits?,
+            groupIds: identical(groupIds, sdkOmittedValue)
+                ? this.groupIds
+                : groupIds as List<String>,
+            isDefaultApp: identical(
+              isDefaultApp,
+              sdkOmittedValue,
+            )
+                ? this.isDefaultApp
+                : isDefaultApp
+                    as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp?,
+            routeObservabilityToThisProject: identical(
+              routeObservabilityToThisProject,
+              sdkOmittedValue,
+            )
+                ? this.routeObservabilityToThisProject
+                : routeObservabilityToThisProject
+                    as CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
-    defaultRoute: json['defaultRoute'] as String?,
-    doNotRouteWithMicrofrontendsRouting: json['doNotRouteWithMicrofrontendsRouting'] != null
-      ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(
-      json['doNotRouteWithMicrofrontendsRouting'] as bool
-    ) : null,
-    enabled: sdkRequired<CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled>(
-      json['enabled'] != null
-        ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] != null
-      ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(
-      json['freeProjectForLegacyLimits'] as bool
-    ) : null,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: json['isDefaultApp'] != null
-      ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-    routeObservabilityToThisProject: json['routeObservabilityToThisProject'] != null
-      ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(
-      json['routeObservabilityToThisProject'] as bool
-    ) : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting(
+            defaultRoute: json['defaultRoute'] as String?,
+            doNotRouteWithMicrofrontendsRouting: json[
+                        'doNotRouteWithMicrofrontendsRouting'] !=
+                    null
+                ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+                    .fromJson(
+                        json['doNotRouteWithMicrofrontendsRouting'] as bool)
+                : null,
+            enabled: sdkRequired<
+                CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled>(
+              json['enabled'] != null
+                  ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] !=
+                    null
+                ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+                    .fromJson(json['freeProjectForLegacyLimits'] as bool)
+                : null,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: json['isDefaultApp'] != null
+                ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+                    .fromJson(json['isDefaultApp'] as bool)
+                : null,
+            routeObservabilityToThisProject: json[
+                        'routeObservabilityToThisProject'] !=
+                    null
+                ? CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+                    .fromJson(json['routeObservabilityToThisProject'] as bool)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    if (doNotRouteWithMicrofrontendsRouting case final value?) 'doNotRouteWithMicrofrontendsRouting': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (freeProjectForLegacyLimits case final value?) 'freeProjectForLegacyLimits': value.toJson(),
-    'groupIds': groupIds,
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-    if (routeObservabilityToThisProject case final value?) 'routeObservabilityToThisProject': value.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        if (doNotRouteWithMicrofrontendsRouting case final value?)
+          'doNotRouteWithMicrofrontendsRouting': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (freeProjectForLegacyLimits case final value?)
+          'freeProjectForLegacyLimits': value.toJson(),
+        'groupIds': groupIds,
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+        if (routeObservabilityToThisProject case final value?)
+          'routeObservabilityToThisProject': value.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
-class CreateProjectResponseMicrofrontendsWithEnabledFalse implements SdkJsonModel {
+class CreateProjectResponseMicrofrontendsWithEnabledFalse
+    implements SdkJsonModel {
   final CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled enabled;
-  final CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
+  final CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?
+      freeProjectForLegacyLimits;
   final List<dynamic> groupIds;
   final double updatedAt;
 
@@ -244,7 +332,8 @@ class CreateProjectResponseMicrofrontendsWithEnabledFalse implements SdkJsonMode
 
   CreateProjectResponseMicrofrontendsWithEnabledFalse Function({
     CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled enabled,
-    CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits? freeProjectForLegacyLimits,
+    CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?
+        freeProjectForLegacyLimits,
     List<dynamic> groupIds,
     double updatedAt,
   }) get copyWith => _copyWith;
@@ -254,81 +343,110 @@ class CreateProjectResponseMicrofrontendsWithEnabledFalse implements SdkJsonMode
     Object? freeProjectForLegacyLimits = sdkOmittedValue,
     Object? groupIds = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateProjectResponseMicrofrontendsWithEnabledFalse(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled,
-    freeProjectForLegacyLimits: identical(
-      freeProjectForLegacyLimits,
-      sdkOmittedValue,
-    )
-      ? this.freeProjectForLegacyLimits
-      : freeProjectForLegacyLimits as CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<dynamic>,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      CreateProjectResponseMicrofrontendsWithEnabledFalse(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled,
+        freeProjectForLegacyLimits: identical(
+          freeProjectForLegacyLimits,
+          sdkOmittedValue,
+        )
+            ? this.freeProjectForLegacyLimits
+            : freeProjectForLegacyLimits
+                as CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<dynamic>,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory CreateProjectResponseMicrofrontendsWithEnabledFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseMicrofrontendsWithEnabledFalse(
-    enabled: sdkRequired<CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled>(
-      json['enabled'] != null
-        ? CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] != null
-      ? CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(
-      json['freeProjectForLegacyLimits'] as bool
-    ) : null,
-    groupIds: sdkRequired<List<dynamic>>((json['groupIds'] as List?)?.map((e) => e).toList(), 'groupIds'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CreateProjectResponseMicrofrontendsWithEnabledFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseMicrofrontendsWithEnabledFalse(
+            enabled: sdkRequired<
+                CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled>(
+              json['enabled'] != null
+                  ? CreateProjectResponseMicrofrontendsWithEnabledFalseEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            freeProjectForLegacyLimits: json['freeProjectForLegacyLimits'] !=
+                    null
+                ? CreateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+                    .fromJson(json['freeProjectForLegacyLimits'] as bool)
+                : null,
+            groupIds: sdkRequired<List<dynamic>>(
+                (json['groupIds'] as List?)?.map((e) => e).toList(),
+                'groupIds'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    if (freeProjectForLegacyLimits case final value?) 'freeProjectForLegacyLimits': value.toJson(),
-    'groupIds': groupIds,
-    'updatedAt': updatedAt,
-  };
+        'enabled': enabled.toJson(),
+        if (freeProjectForLegacyLimits case final value?)
+          'freeProjectForLegacyLimits': value.toJson(),
+        'groupIds': groupIds,
+        'updatedAt': updatedAt,
+      };
 }
 
 sealed class CreateProjectResponseMicrofrontends extends SdkUnion {
   const CreateProjectResponseMicrofrontends();
   factory CreateProjectResponseMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateProjectResponseMicrofrontends>(json, [
+      final closest =
+          sdkClosestMember<CreateProjectResponseMicrofrontends>(json, [
         () => CreateProjectResponseMicrofrontendsWithIsDefaultAppModel(
-          CreateProjectResponseMicrofrontendsWithIsDefaultApp.fromJson(json)
-        ),
+            CreateProjectResponseMicrofrontendsWithIsDefaultApp.fromJson(json)),
         () => CreateProjectResponseMicrofrontendsWithDoNotRouteWithRouting(
-          CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json)
-        ),
+            CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+                .fromJson(json)),
         () => CreateProjectResponseMicrofrontendsWithEnabledFalseModel(
-          CreateProjectResponseMicrofrontendsWithEnabledFalse.fromJson(json)
-        ),
+            CreateProjectResponseMicrofrontendsWithEnabledFalse.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateProjectResponseMicrofrontends");
+    throw FormatException(
+        "No variant matched for CreateProjectResponseMicrofrontends");
   }
 }
 
-final class CreateProjectResponseMicrofrontendsWithIsDefaultAppModel extends CreateProjectResponseMicrofrontends {
+final class CreateProjectResponseMicrofrontendsWithIsDefaultAppModel
+    extends CreateProjectResponseMicrofrontends {
   final CreateProjectResponseMicrofrontendsWithIsDefaultApp value;
   const CreateProjectResponseMicrofrontendsWithIsDefaultAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseMicrofrontendsWithDoNotRouteWithRouting extends CreateProjectResponseMicrofrontends {
-  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting value;
-  const CreateProjectResponseMicrofrontendsWithDoNotRouteWithRouting(this.value);
-  @override Object? toJson() => value.toJson();
+final class CreateProjectResponseMicrofrontendsWithDoNotRouteWithRouting
+    extends CreateProjectResponseMicrofrontends {
+  final CreateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
+      value;
+  const CreateProjectResponseMicrofrontendsWithDoNotRouteWithRouting(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseMicrofrontendsWithEnabledFalseModel extends CreateProjectResponseMicrofrontends {
+final class CreateProjectResponseMicrofrontendsWithEnabledFalseModel
+    extends CreateProjectResponseMicrofrontends {
   final CreateProjectResponseMicrofrontendsWithEnabledFalse value;
   const CreateProjectResponseMicrofrontendsWithEnabledFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -15,11 +15,13 @@ class AiGatewayBudget implements SdkJsonModel {
   final String? name;
   final String quotaEntityId;
   final AiGatewayBudgetRefreshPeriod refreshPeriod;
+
   /// The native Vercel id of the scoped entity. Team/project ids already carry their prefix, so this equals
   /// `quotaEntityId` (`team_…` / `prj_…`); for the api-key scope it is the api key id (the `api_key_id_` prefix
   /// stripped).
   final String scopeId;
   final AiGatewayBudgetScopeType scopeType;
+
   /// Set when the row is inherited from the team's budget default.
   final AiGatewayBudgetSource? source;
   final double updatedAt;
@@ -76,84 +78,135 @@ class AiGatewayBudget implements SdkJsonModel {
     Object? scopeType = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => AiGatewayBudget(
-    active: identical(active, sdkOmittedValue) ? this.active : active as AiGatewayBudgetActive,
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<double>?,
-    archived: identical(archived, sdkOmittedValue) ? this.archived : archived as AiGatewayBudgetArchived,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    currentByokSpend: identical(currentByokSpend, sdkOmittedValue) ? this.currentByokSpend : currentByokSpend as double,
-    currentSpend: identical(currentSpend, sdkOmittedValue) ? this.currentSpend : currentSpend as double,
-    includeByokInQuota: identical(
-      includeByokInQuota,
-      sdkOmittedValue,
-    ) ? this.includeByokInQuota : includeByokInQuota as AiGatewayBudgetIncludeByokInQuota,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    quotaEntityId: identical(quotaEntityId, sdkOmittedValue) ? this.quotaEntityId : quotaEntityId as String,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as AiGatewayBudgetRefreshPeriod,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String,
-    scopeType: identical(scopeType, sdkOmittedValue) ? this.scopeType : scopeType as AiGatewayBudgetScopeType,
-    source: identical(source, sdkOmittedValue) ? this.source : source as AiGatewayBudgetSource?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      AiGatewayBudget(
+        active: identical(active, sdkOmittedValue)
+            ? this.active
+            : active as AiGatewayBudgetActive,
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<double>?,
+        archived: identical(archived, sdkOmittedValue)
+            ? this.archived
+            : archived as AiGatewayBudgetArchived,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        currentByokSpend: identical(currentByokSpend, sdkOmittedValue)
+            ? this.currentByokSpend
+            : currentByokSpend as double,
+        currentSpend: identical(currentSpend, sdkOmittedValue)
+            ? this.currentSpend
+            : currentSpend as double,
+        includeByokInQuota: identical(
+          includeByokInQuota,
+          sdkOmittedValue,
+        )
+            ? this.includeByokInQuota
+            : includeByokInQuota as AiGatewayBudgetIncludeByokInQuota,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        quotaEntityId: identical(quotaEntityId, sdkOmittedValue)
+            ? this.quotaEntityId
+            : quotaEntityId as String,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod as AiGatewayBudgetRefreshPeriod,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String,
+        scopeType: identical(scopeType, sdkOmittedValue)
+            ? this.scopeType
+            : scopeType as AiGatewayBudgetScopeType,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as AiGatewayBudgetSource?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory AiGatewayBudget.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayBudget(
-    active: sdkRequired<AiGatewayBudgetActive>(
-      json['active'] != null ? AiGatewayBudgetActive.fromJson(json['active'] as bool) : null,
-      'active',
-    ),
-    alertThresholds: (json['alertThresholds'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    archived: sdkRequired<AiGatewayBudgetArchived>(
-      json['archived'] != null ? AiGatewayBudgetArchived.fromJson(json['archived'] as bool) : null,
-      'archived',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    currentByokSpend: sdkRequired<double>((json['currentByokSpend'] as num?)?.toDouble(), 'currentByokSpend'),
-    currentSpend: sdkRequired<double>((json['currentSpend'] as num?)?.toDouble(), 'currentSpend'),
-    includeByokInQuota: sdkRequired<AiGatewayBudgetIncludeByokInQuota>(
-      json['includeByokInQuota'] != null
-        ? AiGatewayBudgetIncludeByokInQuota.fromJson(json['includeByokInQuota'] as bool)
-        : null,
-      'includeByokInQuota',
-    ),
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    name: json['name'] as String?,
-    quotaEntityId: sdkRequired<String>(json['quotaEntityId'] as String?, 'quotaEntityId'),
-    refreshPeriod: sdkRequired<AiGatewayBudgetRefreshPeriod>(
-      json['refreshPeriod'] != null ? AiGatewayBudgetRefreshPeriod.fromJson(json['refreshPeriod'] as String) : null,
-      'refreshPeriod',
-    ),
-    scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
-    scopeType: sdkRequired<AiGatewayBudgetScopeType>(
-      json['scopeType'] != null ? AiGatewayBudgetScopeType.fromJson(json['scopeType'] as String) : null,
-      'scopeType',
-    ),
-    source: json['source'] != null ? AiGatewayBudgetSource.fromJson(json['source'] as String) : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory AiGatewayBudget.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      AiGatewayBudget(
+        active: sdkRequired<AiGatewayBudgetActive>(
+          json['active'] != null
+              ? AiGatewayBudgetActive.fromJson(json['active'] as bool)
+              : null,
+          'active',
+        ),
+        alertThresholds: (json['alertThresholds'] as List?)
+            ?.map((e) => (e as num).toDouble())
+            .toList(),
+        archived: sdkRequired<AiGatewayBudgetArchived>(
+          json['archived'] != null
+              ? AiGatewayBudgetArchived.fromJson(json['archived'] as bool)
+              : null,
+          'archived',
+        ),
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        currentByokSpend: sdkRequired<double>(
+            (json['currentByokSpend'] as num?)?.toDouble(), 'currentByokSpend'),
+        currentSpend: sdkRequired<double>(
+            (json['currentSpend'] as num?)?.toDouble(), 'currentSpend'),
+        includeByokInQuota: sdkRequired<AiGatewayBudgetIncludeByokInQuota>(
+          json['includeByokInQuota'] != null
+              ? AiGatewayBudgetIncludeByokInQuota.fromJson(
+                  json['includeByokInQuota'] as bool)
+              : null,
+          'includeByokInQuota',
+        ),
+        limitAmount: sdkRequired<double>(
+            (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+        name: json['name'] as String?,
+        quotaEntityId: sdkRequired<String>(
+            json['quotaEntityId'] as String?, 'quotaEntityId'),
+        refreshPeriod: sdkRequired<AiGatewayBudgetRefreshPeriod>(
+          json['refreshPeriod'] != null
+              ? AiGatewayBudgetRefreshPeriod.fromJson(
+                  json['refreshPeriod'] as String)
+              : null,
+          'refreshPeriod',
+        ),
+        scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
+        scopeType: sdkRequired<AiGatewayBudgetScopeType>(
+          json['scopeType'] != null
+              ? AiGatewayBudgetScopeType.fromJson(json['scopeType'] as String)
+              : null,
+          'scopeType',
+        ),
+        source: json['source'] != null
+            ? AiGatewayBudgetSource.fromJson(json['source'] as String)
+            : null,
+        updatedAt: sdkRequired<double>(
+            (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'active': active.toJson(),
-    if (alertThresholds case final value?) 'alertThresholds': value,
-    'archived': archived.toJson(),
-    'createdAt': createdAt,
-    'currentByokSpend': currentByokSpend,
-    'currentSpend': currentSpend,
-    'includeByokInQuota': includeByokInQuota.toJson(),
-    'limitAmount': limitAmount,
-    if (name case final value?) 'name': value,
-    'quotaEntityId': quotaEntityId,
-    'refreshPeriod': refreshPeriod.toJson(),
-    'scopeId': scopeId,
-    'scopeType': scopeType.toJson(),
-    if (source case final value?) 'source': value.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'active': active.toJson(),
+        if (alertThresholds case final value?) 'alertThresholds': value,
+        'archived': archived.toJson(),
+        'createdAt': createdAt,
+        'currentByokSpend': currentByokSpend,
+        'currentSpend': currentSpend,
+        'includeByokInQuota': includeByokInQuota.toJson(),
+        'limitAmount': limitAmount,
+        if (name case final value?) 'name': value,
+        'quotaEntityId': quotaEntityId,
+        'refreshPeriod': refreshPeriod.toJson(),
+        'scopeId': scopeId,
+        'scopeType': scopeType.toJson(),
+        if (source case final value?) 'source': value.toJson(),
+        'updatedAt': updatedAt,
+      };
 }

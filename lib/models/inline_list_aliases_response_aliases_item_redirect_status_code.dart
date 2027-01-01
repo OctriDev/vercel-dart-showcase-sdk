@@ -6,13 +6,13 @@ part of 'inline.dart';
 // Inline operation models
 /// Status code to be used on redirect
 final class ListAliasesResponseAliasesItemRedirectStatusCode {
-
   final double value;
 
   const ListAliasesResponseAliasesItemRedirectStatusCode._(this.value);
 
-  factory ListAliasesResponseAliasesItemRedirectStatusCode.fromJson(double value) =>
-    ListAliasesResponseAliasesItemRedirectStatusCode._(value);
+  factory ListAliasesResponseAliasesItemRedirectStatusCode.fromJson(
+          double value) =>
+      ListAliasesResponseAliasesItemRedirectStatusCode._(value);
 
   static const v301 = ListAliasesResponseAliasesItemRedirectStatusCode._(301);
   static const v302 = ListAliasesResponseAliasesItemRedirectStatusCode._(302);
@@ -21,23 +21,26 @@ final class ListAliasesResponseAliasesItemRedirectStatusCode {
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListAliasesResponseAliasesItemRedirectStatusCode && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListAliasesResponseAliasesItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Status code to be used on redirect
 final class GetAliasResponseRedirectStatusCode {
-
   final double value;
 
   const GetAliasResponseRedirectStatusCode._(this.value);
 
-  factory GetAliasResponseRedirectStatusCode.fromJson(double value) => GetAliasResponseRedirectStatusCode._(value);
+  factory GetAliasResponseRedirectStatusCode.fromJson(double value) =>
+      GetAliasResponseRedirectStatusCode._(value);
 
   static const v301 = GetAliasResponseRedirectStatusCode._(301);
   static const v302 = GetAliasResponseRedirectStatusCode._(302);
@@ -46,46 +49,51 @@ final class GetAliasResponseRedirectStatusCode {
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetAliasResponseRedirectStatusCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetAliasResponseRedirectStatusCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must
 /// match the source. ARM64 creation requires API v3 or v4 without runtime and team access.
 final class CreateSandboxesV4RequestBodyArchitecture {
-
   final String value;
 
   const CreateSandboxesV4RequestBodyArchitecture._(this.value);
 
   factory CreateSandboxesV4RequestBodyArchitecture.fromJson(String value) =>
-    CreateSandboxesV4RequestBodyArchitecture._(value);
+      CreateSandboxesV4RequestBodyArchitecture._(value);
 
   static const amd64 = CreateSandboxesV4RequestBodyArchitecture._('amd64');
   static const arm64 = CreateSandboxesV4RequestBodyArchitecture._('arm64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV4RequestBodyArchitecture && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV4RequestBodyArchitecture && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesV4RequestBodyFailoverRegionsItem {
-
   final String value;
 
   const CreateSandboxesV4RequestBodyFailoverRegionsItem._(this.value);
 
-  factory CreateSandboxesV4RequestBodyFailoverRegionsItem.fromJson(String value) =>
-    CreateSandboxesV4RequestBodyFailoverRegionsItem._(value);
+  factory CreateSandboxesV4RequestBodyFailoverRegionsItem.fromJson(
+          String value) =>
+      CreateSandboxesV4RequestBodyFailoverRegionsItem._(value);
 
   static const iad1 = CreateSandboxesV4RequestBodyFailoverRegionsItem._('iad1');
   static const sfo1 = CreateSandboxesV4RequestBodyFailoverRegionsItem._('sfo1');
@@ -109,68 +117,77 @@ final class CreateSandboxesV4RequestBodyFailoverRegionsItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesV4RequestBodyFailoverRegionsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV4RequestBodyFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
 final class CreateSandboxesV4RequestBodyMountsValueMode {
-
   final String value;
 
   const CreateSandboxesV4RequestBodyMountsValueMode._(this.value);
 
   factory CreateSandboxesV4RequestBodyMountsValueMode.fromJson(String value) =>
-    CreateSandboxesV4RequestBodyMountsValueMode._(value);
+      CreateSandboxesV4RequestBodyMountsValueMode._(value);
 
-  static const snapshot = CreateSandboxesV4RequestBodyMountsValueMode._('snapshot');
-  static const readWrite = CreateSandboxesV4RequestBodyMountsValueMode._('read-write');
+  static const snapshot =
+      CreateSandboxesV4RequestBodyMountsValueMode._('snapshot');
+  static const readWrite =
+      CreateSandboxesV4RequestBodyMountsValueMode._('read-write');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesV4RequestBodyMountsValueMode && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV4RequestBodyMountsValueMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesV4RequestBodyPortsItem {
-
   final double value;
 
   const CreateSandboxesV4RequestBodyPortsItem._(this.value);
 
   factory CreateSandboxesV4RequestBodyPortsItem.fromJson(double value) =>
-    CreateSandboxesV4RequestBodyPortsItem._(value);
+      CreateSandboxesV4RequestBodyPortsItem._(value);
 
   static const v23456 = CreateSandboxesV4RequestBodyPortsItem._(23456);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV4RequestBodyPortsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV4RequestBodyPortsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The Vercel region in which to create the sandbox.
 final class CreateSandboxesV4RequestBodyRegion {
-
   final String value;
 
   const CreateSandboxesV4RequestBodyRegion._(this.value);
 
-  factory CreateSandboxesV4RequestBodyRegion.fromJson(String value) => CreateSandboxesV4RequestBodyRegion._(value);
+  factory CreateSandboxesV4RequestBodyRegion.fromJson(String value) =>
+      CreateSandboxesV4RequestBodyRegion._(value);
 
   static const iad1 = CreateSandboxesV4RequestBodyRegion._('iad1');
   static const sfo1 = CreateSandboxesV4RequestBodyRegion._('sfo1');
@@ -194,48 +211,54 @@ final class CreateSandboxesV4RequestBodyRegion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV4RequestBodyRegion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV4RequestBodyRegion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListDomainsResponseDomainsItemCreatorIsDomainReseller {
-
   final bool value;
 
   const ListDomainsResponseDomainsItemCreatorIsDomainReseller._(this.value);
 
-  factory ListDomainsResponseDomainsItemCreatorIsDomainReseller.fromJson(bool value) =>
-    ListDomainsResponseDomainsItemCreatorIsDomainReseller._(value);
+  factory ListDomainsResponseDomainsItemCreatorIsDomainReseller.fromJson(
+          bool value) =>
+      ListDomainsResponseDomainsItemCreatorIsDomainReseller._(value);
 
-  static const false_ = ListDomainsResponseDomainsItemCreatorIsDomainReseller._(false);
-  static const true_ = ListDomainsResponseDomainsItemCreatorIsDomainReseller._(true);
+  static const false_ =
+      ListDomainsResponseDomainsItemCreatorIsDomainReseller._(false);
+  static const true_ =
+      ListDomainsResponseDomainsItemCreatorIsDomainReseller._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListDomainsResponseDomainsItemCreatorIsDomainReseller && other.value == value;
+      other is ListDomainsResponseDomainsItemCreatorIsDomainReseller &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the domain is enrolled in Encrypted Client Hello. `auto` leaves the decision to Vercel, `enabled` always
 /// enrolls, and `disabled` never enrolls and opts out of automatic enrollment.
 final class ListDomainsResponseDomainsItemEchMode {
-
   final String value;
 
   const ListDomainsResponseDomainsItemEchMode._(this.value);
 
   factory ListDomainsResponseDomainsItemEchMode.fromJson(String value) =>
-    ListDomainsResponseDomainsItemEchMode._(value);
+      ListDomainsResponseDomainsItemEchMode._(value);
 
   static const auto = ListDomainsResponseDomainsItemEchMode._('auto');
   static const disabled = ListDomainsResponseDomainsItemEchMode._('disabled');
@@ -243,58 +266,68 @@ final class ListDomainsResponseDomainsItemEchMode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListDomainsResponseDomainsItemEchMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListDomainsResponseDomainsItemEchMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Indicates whether the domain is set to automatically renew.
 final class ListDomainsResponseDomainsItemRenew {
-
   final bool value;
 
   const ListDomainsResponseDomainsItemRenew._(this.value);
 
-  factory ListDomainsResponseDomainsItemRenew.fromJson(bool value) => ListDomainsResponseDomainsItemRenew._(value);
+  factory ListDomainsResponseDomainsItemRenew.fromJson(bool value) =>
+      ListDomainsResponseDomainsItemRenew._(value);
 
   static const false_ = ListDomainsResponseDomainsItemRenew._(false);
   static const true_ = ListDomainsResponseDomainsItemRenew._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListDomainsResponseDomainsItemRenew && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListDomainsResponseDomainsItemRenew && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of service the domain is handled by. `external` if the DNS is externally handled, `zeit.world` if handled
 /// with Vercel, or `na` if the service is not available.
 final class ListDomainsResponseDomainsItemServiceType {
-
   final String value;
 
   const ListDomainsResponseDomainsItemServiceType._(this.value);
 
   factory ListDomainsResponseDomainsItemServiceType.fromJson(String value) =>
-    ListDomainsResponseDomainsItemServiceType._(value);
+      ListDomainsResponseDomainsItemServiceType._(value);
 
-  static const external_ = ListDomainsResponseDomainsItemServiceType._('external');
+  static const external_ =
+      ListDomainsResponseDomainsItemServiceType._('external');
   static const na = ListDomainsResponseDomainsItemServiceType._('na');
-  static const zeitWorld = ListDomainsResponseDomainsItemServiceType._('zeit.world');
+  static const zeitWorld =
+      ListDomainsResponseDomainsItemServiceType._('zeit.world');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListDomainsResponseDomainsItemServiceType && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListDomainsResponseDomainsItemServiceType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

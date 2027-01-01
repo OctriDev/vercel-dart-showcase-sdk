@@ -3,11 +3,13 @@
 
 part of 'vercel_ci_update.dart';
 
-class UpdateVercelCiRepositorySettingsInternalServerErrorError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsInternalServerErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const UpdateVercelCiRepositorySettingsInternalServerErrorError({required this.code, required this.message});
+  const UpdateVercelCiRepositorySettingsInternalServerErrorError(
+      {required this.code, required this.message});
 
   UpdateVercelCiRepositorySettingsInternalServerErrorError Function({
     String code,
@@ -17,63 +19,80 @@ class UpdateVercelCiRepositorySettingsInternalServerErrorError implements SdkJso
   UpdateVercelCiRepositorySettingsInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => UpdateVercelCiRepositorySettingsInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      UpdateVercelCiRepositorySettingsInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory UpdateVercelCiRepositorySettingsInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class UpdateVercelCiRepositorySettingsInternalServerError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsInternalServerError
+    implements SdkJsonModel {
   final UpdateVercelCiRepositorySettingsInternalServerErrorError error;
 
-  const UpdateVercelCiRepositorySettingsInternalServerError({required this.error});
+  const UpdateVercelCiRepositorySettingsInternalServerError(
+      {required this.error});
 
-  UpdateVercelCiRepositorySettingsInternalServerError Function({
-    UpdateVercelCiRepositorySettingsInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  UpdateVercelCiRepositorySettingsInternalServerError Function(
+          {UpdateVercelCiRepositorySettingsInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   UpdateVercelCiRepositorySettingsInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => UpdateVercelCiRepositorySettingsInternalServerError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as UpdateVercelCiRepositorySettingsInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      UpdateVercelCiRepositorySettingsInternalServerError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as UpdateVercelCiRepositorySettingsInternalServerErrorError,
+      );
 
-  factory UpdateVercelCiRepositorySettingsInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsInternalServerError(
-    error: sdkRequired<UpdateVercelCiRepositorySettingsInternalServerErrorError>(
-      json['error'] != null
-        ? UpdateVercelCiRepositorySettingsInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsInternalServerError(
+            error: sdkRequired<
+                UpdateVercelCiRepositorySettingsInternalServerErrorError>(
+              json['error'] != null
+                  ? UpdateVercelCiRepositorySettingsInternalServerErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class UpdateVercelCiRepositorySettingsPermissionDeniedErrorError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsPermissionDeniedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const UpdateVercelCiRepositorySettingsPermissionDeniedErrorError({required this.code, required this.message});
+  const UpdateVercelCiRepositorySettingsPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
   UpdateVercelCiRepositorySettingsPermissionDeniedErrorError Function({
     String code,
@@ -83,84 +102,105 @@ class UpdateVercelCiRepositorySettingsPermissionDeniedErrorError implements SdkJ
   UpdateVercelCiRepositorySettingsPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => UpdateVercelCiRepositorySettingsPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      UpdateVercelCiRepositorySettingsPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory UpdateVercelCiRepositorySettingsPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class UpdateVercelCiRepositorySettingsPermissionDeniedError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsPermissionDeniedError
+    implements SdkJsonModel {
   final UpdateVercelCiRepositorySettingsPermissionDeniedErrorError error;
 
-  const UpdateVercelCiRepositorySettingsPermissionDeniedError({required this.error});
+  const UpdateVercelCiRepositorySettingsPermissionDeniedError(
+      {required this.error});
 
-  UpdateVercelCiRepositorySettingsPermissionDeniedError Function({
-    UpdateVercelCiRepositorySettingsPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  UpdateVercelCiRepositorySettingsPermissionDeniedError Function(
+          {UpdateVercelCiRepositorySettingsPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   UpdateVercelCiRepositorySettingsPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => UpdateVercelCiRepositorySettingsPermissionDeniedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as UpdateVercelCiRepositorySettingsPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      UpdateVercelCiRepositorySettingsPermissionDeniedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error
+                as UpdateVercelCiRepositorySettingsPermissionDeniedErrorError,
+      );
 
-  factory UpdateVercelCiRepositorySettingsPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsPermissionDeniedError(
-    error: sdkRequired<UpdateVercelCiRepositorySettingsPermissionDeniedErrorError>(
-      json['error'] != null
-        ? UpdateVercelCiRepositorySettingsPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsPermissionDeniedError(
+            error: sdkRequired<
+                UpdateVercelCiRepositorySettingsPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? UpdateVercelCiRepositorySettingsPermissionDeniedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 final class UpdateVercelCiRepositorySettingsProvider {
-
   final String value;
 
   const UpdateVercelCiRepositorySettingsProvider._(this.value);
 
   factory UpdateVercelCiRepositorySettingsProvider.fromJson(String value) =>
-    UpdateVercelCiRepositorySettingsProvider._(value);
+      UpdateVercelCiRepositorySettingsProvider._(value);
 
-  static const bitbucket = UpdateVercelCiRepositorySettingsProvider._('bitbucket');
-  static const cursorOrigin = UpdateVercelCiRepositorySettingsProvider._('cursor-origin');
+  static const bitbucket =
+      UpdateVercelCiRepositorySettingsProvider._('bitbucket');
+  static const cursorOrigin =
+      UpdateVercelCiRepositorySettingsProvider._('cursor-origin');
   static const github = UpdateVercelCiRepositorySettingsProvider._('github');
   static const gitlab = UpdateVercelCiRepositorySettingsProvider._('gitlab');
   static const vercel = UpdateVercelCiRepositorySettingsProvider._('vercel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateVercelCiRepositorySettingsProvider && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateVercelCiRepositorySettingsProvider && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
-class UpdateVercelCiRepositorySettingsRateLimitErrorError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsRateLimitErrorError
+    implements SdkJsonModel {
   final String code;
   final String name;
   final String message;
@@ -185,28 +225,35 @@ class UpdateVercelCiRepositorySettingsRateLimitErrorError implements SdkJsonMode
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => UpdateVercelCiRepositorySettingsRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      UpdateVercelCiRepositorySettingsRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory UpdateVercelCiRepositorySettingsRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 class UpdateVercelCiRepositorySettingsRateLimitError implements SdkJsonModel {
@@ -214,40 +261,49 @@ class UpdateVercelCiRepositorySettingsRateLimitError implements SdkJsonModel {
 
   const UpdateVercelCiRepositorySettingsRateLimitError({required this.error});
 
-  UpdateVercelCiRepositorySettingsRateLimitError Function({
-    UpdateVercelCiRepositorySettingsRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  UpdateVercelCiRepositorySettingsRateLimitError Function(
+          {UpdateVercelCiRepositorySettingsRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   UpdateVercelCiRepositorySettingsRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => UpdateVercelCiRepositorySettingsRateLimitError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as UpdateVercelCiRepositorySettingsRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      UpdateVercelCiRepositorySettingsRateLimitError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as UpdateVercelCiRepositorySettingsRateLimitErrorError,
+      );
 
-  factory UpdateVercelCiRepositorySettingsRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsRateLimitError(
-    error: sdkRequired<UpdateVercelCiRepositorySettingsRateLimitErrorError>(
-      json['error'] != null
-        ? UpdateVercelCiRepositorySettingsRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsRateLimitError(
+            error: sdkRequired<
+                UpdateVercelCiRepositorySettingsRateLimitErrorError>(
+              json['error'] != null
+                  ? UpdateVercelCiRepositorySettingsRateLimitErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class UpdateVercelCiRepositorySettingsUnauthorizedErrorError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsUnauthorizedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const UpdateVercelCiRepositorySettingsUnauthorizedErrorError({required this.code, required this.message});
+  const UpdateVercelCiRepositorySettingsUnauthorizedErrorError(
+      {required this.code, required this.message});
 
   UpdateVercelCiRepositorySettingsUnauthorizedErrorError Function({
     String code,
@@ -257,54 +313,69 @@ class UpdateVercelCiRepositorySettingsUnauthorizedErrorError implements SdkJsonM
   UpdateVercelCiRepositorySettingsUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => UpdateVercelCiRepositorySettingsUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      UpdateVercelCiRepositorySettingsUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory UpdateVercelCiRepositorySettingsUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class UpdateVercelCiRepositorySettingsUnauthorizedError implements SdkJsonModel {
+class UpdateVercelCiRepositorySettingsUnauthorizedError
+    implements SdkJsonModel {
   final UpdateVercelCiRepositorySettingsUnauthorizedErrorError error;
 
-  const UpdateVercelCiRepositorySettingsUnauthorizedError({required this.error});
+  const UpdateVercelCiRepositorySettingsUnauthorizedError(
+      {required this.error});
 
-  UpdateVercelCiRepositorySettingsUnauthorizedError Function({
-    UpdateVercelCiRepositorySettingsUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  UpdateVercelCiRepositorySettingsUnauthorizedError Function(
+          {UpdateVercelCiRepositorySettingsUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   UpdateVercelCiRepositorySettingsUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => UpdateVercelCiRepositorySettingsUnauthorizedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as UpdateVercelCiRepositorySettingsUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      UpdateVercelCiRepositorySettingsUnauthorizedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as UpdateVercelCiRepositorySettingsUnauthorizedErrorError,
+      );
 
-  factory UpdateVercelCiRepositorySettingsUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateVercelCiRepositorySettingsUnauthorizedError(
-    error: sdkRequired<UpdateVercelCiRepositorySettingsUnauthorizedErrorError>(
-      json['error'] != null
-        ? UpdateVercelCiRepositorySettingsUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory UpdateVercelCiRepositorySettingsUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateVercelCiRepositorySettingsUnauthorizedError(
+            error: sdkRequired<
+                UpdateVercelCiRepositorySettingsUnauthorizedErrorError>(
+              json['error'] != null
+                  ? UpdateVercelCiRepositorySettingsUnauthorizedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

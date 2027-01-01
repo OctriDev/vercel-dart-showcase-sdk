@@ -5,10 +5,15 @@ part of 'inline.dart';
 
 // Inline operation models
 /// `enabled: true` with empty `sources` is deny-all.
-class GetProjectsResponseDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
+class GetProjectsResponseDeploymentPolicyDeploymentSourcesItem
+    implements SdkJsonModel {
   final GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  final List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
+  final List<
+          GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
+  final List<
+          GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+      sources;
 
   const GetProjectsResponseDeploymentPolicyDeploymentSourcesItem({
     required this.enabled,
@@ -18,66 +23,92 @@ class GetProjectsResponseDeploymentPolicyDeploymentSourcesItem implements SdkJso
 
   GetProjectsResponseDeploymentPolicyDeploymentSourcesItem Function({
     GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
-    List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
+    List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
+    List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>
+        sources,
   }) get copyWith => _copyWith;
 
   GetProjectsResponseDeploymentPolicyDeploymentSourcesItem _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => GetProjectsResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+      GetProjectsResponseDeploymentPolicyDeploymentSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+      );
 
-  factory GetProjectsResponseDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory GetProjectsResponseDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseDeploymentPolicyDeploymentSourcesItem(
+            enabled: sdkRequired<
+                GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      GetProjectsResponseDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
-class GetProjectsResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel {
+class GetProjectsResponseDeploymentPolicyGitSourcesItem
+    implements SdkJsonModel {
   final GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled enabled;
-  final List<GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  final List<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem> sources;
+  final List<GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+      environments;
+  final List<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>
+      sources;
 
   const GetProjectsResponseDeploymentPolicyGitSourcesItem({
     required this.enabled,
@@ -87,7 +118,8 @@ class GetProjectsResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel 
 
   GetProjectsResponseDeploymentPolicyGitSourcesItem Function({
     GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled enabled,
-    List<GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem> environments,
+    List<GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>
+        environments,
     List<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem> sources,
   }) get copyWith => _copyWith;
 
@@ -95,94 +127,136 @@ class GetProjectsResponseDeploymentPolicyGitSourcesItem implements SdkJsonModel 
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => GetProjectsResponseDeploymentPolicyGitSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as List<GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      GetProjectsResponseDeploymentPolicyGitSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>,
+      );
 
-  factory GetProjectsResponseDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null
-        ? GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory GetProjectsResponseDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<
+                GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? GetProjectsResponseDeploymentPolicyGitSourcesItemEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<
+                    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem
+                          .fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
 /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
 /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by accident.
 class GetProjectsResponseDeploymentPolicy implements SdkJsonModel {
-  final List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
+  final List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItem>?
+      deploymentSources;
   final List<GetProjectsResponseDeploymentPolicyGitSourcesItem>? gitSources;
 
-  const GetProjectsResponseDeploymentPolicy({this.deploymentSources, this.gitSources});
+  const GetProjectsResponseDeploymentPolicy(
+      {this.deploymentSources, this.gitSources});
 
   GetProjectsResponseDeploymentPolicy Function({
-    List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItem>? deploymentSources,
+    List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItem>?
+        deploymentSources,
     List<GetProjectsResponseDeploymentPolicyGitSourcesItem>? gitSources,
   }) get copyWith => _copyWith;
 
   GetProjectsResponseDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => GetProjectsResponseDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    ) ? this.deploymentSources : deploymentSources as List<GetProjectsResponseDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as List<GetProjectsResponseDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      GetProjectsResponseDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources as List<
+                GetProjectsResponseDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources
+                as List<GetProjectsResponseDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory GetProjectsResponseDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => GetProjectsResponseDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => GetProjectsResponseDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory GetProjectsResponseDeploymentPolicy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) =>
+                    GetProjectsResponseDeploymentPolicyDeploymentSourcesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) =>
+                    GetProjectsResponseDeploymentPolicyGitSourcesItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetProjectsResponseDismissedToastsItem implements SdkJsonModel {
@@ -210,31 +284,48 @@ class GetProjectsResponseDismissedToastsItem implements SdkJsonModel {
     Object? dismissedAt = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetProjectsResponseDismissedToastsItem(
-    action: identical(action, sdkOmittedValue) ? this.action : action as GetProjectsResponseDismissedToastsItemAction,
-    dismissedAt: identical(dismissedAt, sdkOmittedValue) ? this.dismissedAt : dismissedAt as double,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as GetProjectsResponseDismissedToastsItemValue?,
-  );
+  }) =>
+      GetProjectsResponseDismissedToastsItem(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as GetProjectsResponseDismissedToastsItemAction,
+        dismissedAt: identical(dismissedAt, sdkOmittedValue)
+            ? this.dismissedAt
+            : dismissedAt as double,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as GetProjectsResponseDismissedToastsItemValue?,
+      );
 
-  factory GetProjectsResponseDismissedToastsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseDismissedToastsItem(
-    action: sdkRequired<GetProjectsResponseDismissedToastsItemAction>(
-      json['action'] != null ? GetProjectsResponseDismissedToastsItemAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    dismissedAt: sdkRequired<double>((json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'] != null ? GetProjectsResponseDismissedToastsItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory GetProjectsResponseDismissedToastsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseDismissedToastsItem(
+            action: sdkRequired<GetProjectsResponseDismissedToastsItemAction>(
+              json['action'] != null
+                  ? GetProjectsResponseDismissedToastsItemAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            dismissedAt: sdkRequired<double>(
+                (json['dismissedAt'] as num?)?.toDouble(), 'dismissedAt'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'] != null
+                ? GetProjectsResponseDismissedToastsItemValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'dismissedAt': dismissedAt,
-    'key': key,
-    'value': value?.toJson(),
-  };
+        'action': action.toJson(),
+        'dismissedAt': dismissedAt,
+        'key': key,
+        'value': value?.toJson(),
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
@@ -244,7 +335,8 @@ class GetProjectsResponseEnvItemInternalContentHint implements SdkJsonModel {
   final String encryptedValue;
   final GetProjectsResponseEnvItemInternalContentHintType type;
 
-  const GetProjectsResponseEnvItemInternalContentHint({required this.encryptedValue, required this.type});
+  const GetProjectsResponseEnvItemInternalContentHint(
+      {required this.encryptedValue, required this.type});
 
   GetProjectsResponseEnvItemInternalContentHint Function({
     String encryptedValue,
@@ -254,25 +346,38 @@ class GetProjectsResponseEnvItemInternalContentHint implements SdkJsonModel {
   GetProjectsResponseEnvItemInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectsResponseEnvItemInternalContentHintType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectsResponseEnvItemInternalContentHintType,
+      );
 
-  factory GetProjectsResponseEnvItemInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<GetProjectsResponseEnvItemInternalContentHintType>(
-      json['type'] != null ? GetProjectsResponseEnvItemInternalContentHintType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type:
+                sdkRequired<GetProjectsResponseEnvItemInternalContentHintType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemInternalContentHintType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }
 
 class GetProjectsResponseEnvItem implements SdkJsonModel {
@@ -287,11 +392,14 @@ class GetProjectsResponseEnvItem implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
   final GetProjectsResponseEnvItemInternalContentHint? internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final GetProjectsResponseEnvItemTarget? target;
@@ -299,6 +407,7 @@ class GetProjectsResponseEnvItem implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final GetProjectsResponseEnvItemVisibility? visibility;
@@ -377,110 +486,166 @@ class GetProjectsResponseEnvItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as GetProjectsResponseEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as GetProjectsResponseEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as GetProjectsResponseEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as GetProjectsResponseEnvItemTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectsResponseEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as GetProjectsResponseEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+      GetProjectsResponseEnvItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as GetProjectsResponseEnvItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as GetProjectsResponseEnvItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as GetProjectsResponseEnvItemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as GetProjectsResponseEnvItemTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectsResponseEnvItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as GetProjectsResponseEnvItemVisibility?,
+        vsmValue: identical(vsmValue, sdkOmittedValue)
+            ? this.vsmValue
+            : vsmValue as String?,
+      );
 
-  factory GetProjectsResponseEnvItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetProjectsResponseEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? GetProjectsResponseEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? GetProjectsResponseEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null ? GetProjectsResponseEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? GetProjectsResponseEnvItemTarget.fromJson(json['target']) : null,
-    type: sdkRequired<GetProjectsResponseEnvItemType>(
-      json['type'] != null ? GetProjectsResponseEnvItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? GetProjectsResponseEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+  factory GetProjectsResponseEnvItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? GetProjectsResponseEnvItemContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? GetProjectsResponseEnvItemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? GetProjectsResponseEnvItemInternalContentHint.fromJson(
+                    json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? GetProjectsResponseEnvItemTarget.fromJson(json['target'])
+                : null,
+            type: sdkRequired<GetProjectsResponseEnvItemType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? GetProjectsResponseEnvItemVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
 class GetProjectsResponseFeatures implements SdkJsonModel {
@@ -488,25 +653,33 @@ class GetProjectsResponseFeatures implements SdkJsonModel {
 
   const GetProjectsResponseFeatures({this.webAnalytics});
 
-  GetProjectsResponseFeatures Function({
-    GetProjectsResponseFeaturesWebAnalytics? webAnalytics
-  }) get copyWith => _copyWith;
+  GetProjectsResponseFeatures Function(
+          {GetProjectsResponseFeaturesWebAnalytics? webAnalytics})
+      get copyWith => _copyWith;
 
-  GetProjectsResponseFeatures _copyWith({Object? webAnalytics = sdkOmittedValue}) => GetProjectsResponseFeatures(
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as GetProjectsResponseFeaturesWebAnalytics?,
-  );
+  GetProjectsResponseFeatures _copyWith(
+          {Object? webAnalytics = sdkOmittedValue}) =>
+      GetProjectsResponseFeatures(
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as GetProjectsResponseFeaturesWebAnalytics?,
+      );
 
-  factory GetProjectsResponseFeatures.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetProjectsResponseFeatures(
-    webAnalytics: json['webAnalytics'] != null
-      ? GetProjectsResponseFeaturesWebAnalytics.fromJson(json['webAnalytics'] as bool)
-      : null,
-  ), json);
+  factory GetProjectsResponseFeatures.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseFeatures(
+            webAnalytics: json['webAnalytics'] != null
+                ? GetProjectsResponseFeaturesWebAnalytics.fromJson(
+                    json['webAnalytics'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

@@ -9,9 +9,12 @@ sealed class GetTldBadRequestError extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetTldBadRequestError>(json, [
         () => GetTldBadRequestErrorNotSupported(TldNotSupported.fromJson(json)),
-        () => GetTldBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+        () => GetTldBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for GetTldBadRequestError");
   }
@@ -20,11 +23,13 @@ sealed class GetTldBadRequestError extends SdkUnion {
 final class GetTldBadRequestErrorNotSupported extends GetTldBadRequestError {
   final TldNotSupported value;
   const GetTldBadRequestErrorNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetTldBadRequestErrorHttpApiDecode extends GetTldBadRequestError {
   final HttpApiDecodeError value;
   const GetTldBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,12 +7,15 @@ part of 'connect.dart';
 class ConnectServiceSyncError implements SdkJsonModel {
   /// Connector fields that caused the synchronization error.
   final List<String>? fields;
+
   /// Human-readable provider synchronization error.
   final String message;
+
   /// Provider-specific error details that are safe to expose.
   final Map<String, Object?>? vendor;
 
-  const ConnectServiceSyncError({this.fields, required this.message, this.vendor});
+  const ConnectServiceSyncError(
+      {this.fields, required this.message, this.vendor});
 
   ConnectServiceSyncError Function({
     List<String>? fields,
@@ -24,24 +27,35 @@ class ConnectServiceSyncError implements SdkJsonModel {
     Object? fields = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? vendor = sdkOmittedValue,
-  }) => ConnectServiceSyncError(
-    fields: identical(fields, sdkOmittedValue) ? this.fields : fields as List<String>?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    vendor: identical(vendor, sdkOmittedValue) ? this.vendor : vendor as Map<String, Object?>?,
-  );
+  }) =>
+      ConnectServiceSyncError(
+        fields: identical(fields, sdkOmittedValue)
+            ? this.fields
+            : fields as List<String>?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        vendor: identical(vendor, sdkOmittedValue)
+            ? this.vendor
+            : vendor as Map<String, Object?>?,
+      );
 
-  factory ConnectServiceSyncError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectServiceSyncError(
-    fields: (json['fields'] as List?)?.map((e) => e as String).toList(),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    vendor: json['vendor'] == null
-      ? null
-      : Map<String, dynamic>.from(json['vendor'] as Map).map((key, value) => MapEntry(key, value)),
-  ), json);
+  factory ConnectServiceSyncError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectServiceSyncError(
+            fields: (json['fields'] as List?)?.map((e) => e as String).toList(),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            vendor: json['vendor'] == null
+                ? null
+                : Map<String, dynamic>.from(json['vendor'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (fields case final value?) 'fields': value,
-    'message': message,
-    if (vendor case final value?) 'vendor': value,
-  };
+        if (fields case final value?) 'fields': value,
+        'message': message,
+        if (vendor case final value?) 'vendor': value,
+      };
 }

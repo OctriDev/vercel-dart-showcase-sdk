@@ -75,6 +75,7 @@ const _piiKeys = <String>{
   "request_body",
   "requestbody",
 };
+
 /// Word runs matched anywhere inside a key (`billingEmail`, `stripe_secret_key`).
 const _piiSegments = <String>[
   "_password_",
@@ -156,7 +157,6 @@ dynamic sanitizeTelemetry(dynamic value, bool enabled) {
 }
 
 class ClientAuthConfig {
-
   String? bearerToken;
 
   OAuth2Auth? oauth2;
@@ -207,7 +207,8 @@ class OAuth2TokenRequest {
   final String refreshUrl;
   final List<String> scopes;
 
-  const OAuth2TokenRequest(this.scheme, this.tokenUrl, this.refreshUrl, this.scopes);
+  const OAuth2TokenRequest(
+      this.scheme, this.tokenUrl, this.refreshUrl, this.scopes);
 }
 
 /// Supplies access tokens for any OAuth 2 flow the application runs.
@@ -233,6 +234,7 @@ class LoggingConfig {
   String? release;
   Map<String, dynamic>? user;
   Map<String, dynamic>? tags;
+
   /// Redact common credentials and direct identifiers before telemetry (default true).
   bool filterPii;
 
@@ -318,6 +320,7 @@ class SdkRequest {
   String url;
   Map<String, String> headers;
   String? body;
+
   /// Raw request body bytes (e.g. application/octet-stream). When set, it is
   /// sent verbatim and takes precedence over [body].
   List<int>? bodyBytes;
@@ -336,8 +339,8 @@ class SdkRequest {
     this.operationId = "",
     this.attempt = 1,
     Map<String, Object?>? meta,
-  }) : headers = headers ?? <String, String>{},
-       meta = meta ?? <String, Object?>{};
+  })  : headers = headers ?? <String, String>{},
+        meta = meta ?? <String, Object?>{};
 }
 
 /// Raw response visible to middleware. [bodyBytes] is never text-decoded.
@@ -372,7 +375,8 @@ typedef SdkNext = Future<SdkRawResponse> Function(SdkRequest request);
 /// User-supplied request interceptor. Runs once per HTTP attempt — retries
 /// pass through the chain N times. Compose logging, tracing, caching, etc.
 /// without forking the generator.
-typedef Middleware = Future<SdkRawResponse> Function(SdkRequest request, SdkNext next);
+typedef Middleware = Future<SdkRawResponse> Function(
+    SdkRequest request, SdkNext next);
 
 class ClientConfig {
   String? baseUrl;
@@ -387,8 +391,8 @@ class ClientConfig {
     String requestId,
     Duration latency,
     int attempt,
-  )?
-  onResponse;
+  )? onResponse;
+
   /// User middleware chain. Replaced wholesale on configure(); to extend,
   /// read the current value and pass a list including the previous entries.
   List<Middleware> middleware;
@@ -402,7 +406,6 @@ class ClientConfig {
     this.timeout,
     this.onResponse,
     List<Middleware>? middleware,
-
   }) : middleware = middleware ?? <Middleware>[];
 }
 

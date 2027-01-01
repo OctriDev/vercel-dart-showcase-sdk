@@ -5,46 +5,58 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDismissedToastsItemValueObjectPreviousValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType {
   redisUrl;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-url': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType: $value'
-      );
+      case 'redis-url':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlType
+            .redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -56,18 +68,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   redisRestApiUrl;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType: $value'
-      );
+      case 'redis-rest-api-url':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -79,18 +95,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   postgresUser;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType: $value'
-      );
+      case 'postgres-user':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -102,18 +122,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   postgresHost;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-host': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType: $value'
-      );
+      case 'postgres-host':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -125,18 +149,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   postgresPassword;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType: $value'
-      );
+      case 'postgres-password':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -148,18 +176,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   postgresDatabase;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType: $value'
-      );
+      case 'postgres-database':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -171,18 +203,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   postgresUrlNoSsl;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType: $value'
-      );
+      case 'postgres-url-no-ssl':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -194,18 +230,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   integrationStoreSecret;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -217,18 +257,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   flagsConnectionString;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -240,18 +284,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   redisRestApiToken;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -263,18 +311,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   redisRestApiReadOnlyToken;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -286,18 +338,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   blobReadWriteToken;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -309,18 +365,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvIte
   blobStoreId;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'blob-store-id': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType: $value'
-      );
+      case 'blob-store-id':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 

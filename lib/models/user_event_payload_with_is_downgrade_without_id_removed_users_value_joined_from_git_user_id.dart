@@ -3,31 +3,38 @@
 
 part of 'user.dart';
 
-sealed class UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId extends SdkUnion {
+sealed class UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId
+    extends SdkUnion {
   const UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId();
-  factory UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId.fromJson(Object? json) {
+  factory UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId.fromJson(
+      Object? json) {
     if (json is String) {
-      return UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdString(json);
+      return UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdString(
+          json);
     }
     if (json is num) {
-      return UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdDouble(json.toDouble());
+      return UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId"
-    );
+        "No variant matched for UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId");
   }
 }
 
 final class UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdString
-  extends UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId {
+    extends UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId {
   final String value;
-  const UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdDouble
-  extends UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId {
+    extends UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserId {
   final double value;
-  const UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithIsDowngradeWithoutActorIdRemovedUsersValueJoinedFromGitUserIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

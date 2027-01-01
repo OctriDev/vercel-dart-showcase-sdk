@@ -7,29 +7,37 @@ class GetVercelCiJobRunInternalServerErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetVercelCiJobRunInternalServerErrorError({required this.code, required this.message});
+  const GetVercelCiJobRunInternalServerErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiJobRunInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiJobRunInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiJobRunInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiJobRunInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiJobRunInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiJobRunInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiJobRunInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class GetVercelCiJobRunInternalServerError implements SdkJsonModel {
@@ -37,28 +45,34 @@ class GetVercelCiJobRunInternalServerError implements SdkJsonModel {
 
   const GetVercelCiJobRunInternalServerError({required this.error});
 
-  GetVercelCiJobRunInternalServerError Function({
-    GetVercelCiJobRunInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiJobRunInternalServerError Function(
+          {GetVercelCiJobRunInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiJobRunInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiJobRunInternalServerError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiJobRunInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiJobRunInternalServerError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiJobRunInternalServerErrorError,
+      );
 
-  factory GetVercelCiJobRunInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunInternalServerError(
-    error: sdkRequired<GetVercelCiJobRunInternalServerErrorError>(
-      json['error'] != null
-        ? GetVercelCiJobRunInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiJobRunInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunInternalServerError(
+            error: sdkRequired<GetVercelCiJobRunInternalServerErrorError>(
+              json['error'] != null
+                  ? GetVercelCiJobRunInternalServerErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

@@ -8,23 +8,30 @@ class PostTeamDsyncRolesBodyRolesValueObject implements SdkJsonModel {
 
   const PostTeamDsyncRolesBodyRolesValueObject({required this.accessGroupId});
 
-  PostTeamDsyncRolesBodyRolesValueObject Function({String accessGroupId}) get copyWith => _copyWith;
+  PostTeamDsyncRolesBodyRolesValueObject Function({String accessGroupId})
+      get copyWith => _copyWith;
 
   PostTeamDsyncRolesBodyRolesValueObject _copyWith(
-    {Object? accessGroupId = sdkOmittedValue}
-  ) => PostTeamDsyncRolesBodyRolesValueObject(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-  );
+          {Object? accessGroupId = sdkOmittedValue}) =>
+      PostTeamDsyncRolesBodyRolesValueObject(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+      );
 
-  factory PostTeamDsyncRolesBodyRolesValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PostTeamDsyncRolesBodyRolesValueObject(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-  ), json);
+  factory PostTeamDsyncRolesBodyRolesValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PostTeamDsyncRolesBodyRolesValueObject(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-  };
+        'accessGroupId': accessGroupId,
+      };
 }
 
 sealed class PostTeamDsyncRolesBodyRolesValue extends SdkUnion {
@@ -32,26 +39,30 @@ sealed class PostTeamDsyncRolesBodyRolesValue extends SdkUnion {
   factory PostTeamDsyncRolesBodyRolesValue.fromJson(Object? json) {
     try {
       return PostTeamDsyncRolesBodyRolesValuePresetModel(
-        PostTeamDsyncRolesBodyRolesValuePreset.fromJson(json as String)
-      );
+          PostTeamDsyncRolesBodyRolesValuePreset.fromJson(json as String));
     } catch (_) {}
     try {
       return PostTeamDsyncRolesBodyRolesValueObjectModel(
-        PostTeamDsyncRolesBodyRolesValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          PostTeamDsyncRolesBodyRolesValueObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for PostTeamDsyncRolesBodyRolesValue");
+    throw FormatException(
+        "No variant matched for PostTeamDsyncRolesBodyRolesValue");
   }
 }
 
-final class PostTeamDsyncRolesBodyRolesValuePresetModel extends PostTeamDsyncRolesBodyRolesValue {
+final class PostTeamDsyncRolesBodyRolesValuePresetModel
+    extends PostTeamDsyncRolesBodyRolesValue {
   final PostTeamDsyncRolesBodyRolesValuePreset value;
   const PostTeamDsyncRolesBodyRolesValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class PostTeamDsyncRolesBodyRolesValueObjectModel extends PostTeamDsyncRolesBodyRolesValue {
+final class PostTeamDsyncRolesBodyRolesValueObjectModel
+    extends PostTeamDsyncRolesBodyRolesValue {
   final PostTeamDsyncRolesBodyRolesValueObject value;
   const PostTeamDsyncRolesBodyRolesValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

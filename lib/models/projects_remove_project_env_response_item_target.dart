@@ -7,27 +7,32 @@ sealed class RemoveProjectEnvResponseItemTarget extends SdkUnion {
   const RemoveProjectEnvResponseItemTarget();
   factory RemoveProjectEnvResponseItemTarget.fromJson(Object? json) {
     if (json is List) {
-      return RemoveProjectEnvResponseItemTargetList(
-        json.map((item) => RemoveProjectEnvResponseItemTargetItem.fromJson(item as String)).toList()
-      );
+      return RemoveProjectEnvResponseItemTargetList(json
+          .map((item) =>
+              RemoveProjectEnvResponseItemTargetItem.fromJson(item as String))
+          .toList());
     }
     try {
       return RemoveProjectEnvResponseItemTargetPresetModel(
-        RemoveProjectEnvResponseItemTargetPreset.fromJson(json as String)
-      );
+          RemoveProjectEnvResponseItemTargetPreset.fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for RemoveProjectEnvResponseItemTarget");
+    throw FormatException(
+        "No variant matched for RemoveProjectEnvResponseItemTarget");
   }
 }
 
-final class RemoveProjectEnvResponseItemTargetList extends RemoveProjectEnvResponseItemTarget {
+final class RemoveProjectEnvResponseItemTargetList
+    extends RemoveProjectEnvResponseItemTarget {
   final List<RemoveProjectEnvResponseItemTargetItem> value;
   const RemoveProjectEnvResponseItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class RemoveProjectEnvResponseItemTargetPresetModel extends RemoveProjectEnvResponseItemTarget {
+final class RemoveProjectEnvResponseItemTargetPresetModel
+    extends RemoveProjectEnvResponseItemTarget {
   final RemoveProjectEnvResponseItemTargetPreset value;
   const RemoveProjectEnvResponseItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

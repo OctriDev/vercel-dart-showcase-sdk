@@ -4,66 +4,84 @@
 part of 'deployments_get_deployment_response.dart';
 
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost
-  implements SdkJsonModel {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType type;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue value;
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType
+      type;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue
+      value;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost({
     required this.type,
     required this.value,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost Function({
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType type,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue value,
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost
+      Function({
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType
+        type,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue
+        value,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost(
-    type: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue>(
-      json['value'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue.fromJson(json['value'])
-        : null,
-      'value',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost(
+            type: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue>(
+              json['value'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostValue
+                      .fromJson(json['value'])
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String key;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType type;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue? value;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType
+      type;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue?
+      value;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey({
     required this.key,
@@ -71,87 +89,108 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWi
     this.value,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey
+      Function({
     String key,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType type,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue? value,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType
+        type,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue?
+        value,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    type: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKeyValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        'key': key,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem
-  extends SdkUnion {
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>(
-        json,
-        [
-          () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostModel(
-            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost.fromJson(json)
-          ),
-          () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemKey(
-            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>(
+          json, [
+        () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostModel(
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost
+                .fromJson(json)),
+        () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemKey(
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHost
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemKey
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemKey(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemWithKey
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItemKey(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

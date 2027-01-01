@@ -5,11 +5,13 @@ part of 'user.dart';
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser implements SdkJsonModel {
+class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser
+    implements SdkJsonModel {
   final String? avatar;
   final String id;
   final String? name;
-  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType type;
+  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType
+      type;
   final String username;
 
   const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser({
@@ -20,62 +22,82 @@ class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser 
     required this.username,
   });
 
-  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser Function({
+  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser
+      Function({
     String? avatar,
     String id,
     String? name,
-    UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType type,
+    UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType
+        type,
     String username,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser _copyWith({
+  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser
+      _copyWith({
     Object? avatar = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+          UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(
+            avatar: identical(avatar, sdkOmittedValue)
+                ? this.avatar
+                : avatar as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name:
+                identical(name, sdkOmittedValue) ? this.name : name as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType,
+            username: identical(username, sdkOmittedValue)
+                ? this.username
+                : username as String,
+          );
 
-  factory UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    type: sdkRequired<UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType>(
-      json['type'] != null
-        ? UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            type: sdkRequired<
+                UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType>(
+              json['type'] != null
+                  ? UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    'type': type.toJson(),
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        'type': type.toJson(),
+        'username': username,
+      };
 }
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp implements SdkJsonModel {
+class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp
+    implements SdkJsonModel {
   final String? avatar;
   final String id;
   final String name;
-  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType type;
+  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType
+      type;
 
   const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp({
     this.avatar,
@@ -84,80 +106,105 @@ class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp i
     required this.type,
   });
 
-  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp Function({
+  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp
+      Function({
     String? avatar,
     String id,
     String name,
-    UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType type,
+    UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType
+        type,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp _copyWith({
+  UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp
+      _copyWith({
     Object? avatar = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType,
-  );
+  }) =>
+          UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp(
+            avatar: identical(avatar, sdkOmittedValue)
+                ? this.avatar
+                : avatar as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType,
+          );
 
-  factory UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType>(
-      json['type'] != null
-        ? UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<
+                UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType>(
+              json['type'] != null
+                  ? UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    'name': name,
-    'type': type.toJson(),
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
-sealed class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal extends SdkUnion {
+sealed class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal
+    extends SdkUnion {
   const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal();
-  factory UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal.fromJson(Object? json) {
+  factory UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal>(json, [
+      final closest = sdkClosestMember<
+              UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal>(
+          json, [
         () => UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(
-          UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser.fromJson(json)
-        ),
+            UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser
+                .fromJson(json)),
         () => UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppModel(
-          UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp.fromJson(json)
-        ),
+            UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal"
-    );
+        "No variant matched for UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal");
   }
 }
 
 final class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser
-  extends UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal {
-  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser value;
-  const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal {
+  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser
+      value;
+  const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalUser(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppModel
-  extends UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal {
-  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp value;
-  const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipal {
+  final UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalApp
+      value;
+  const UserEventPayloadWithApplyToAllCustomEnvironmentsLastEditedByPrincipalAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

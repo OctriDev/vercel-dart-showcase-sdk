@@ -3,7 +3,8 @@
 
 part of 'global_config.dart';
 
-class GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue implements SdkJsonModel {
+class GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue
+    implements SdkJsonModel {
   final double createdAt;
   final String? description;
   final double updatedAt;
@@ -28,33 +29,52 @@ class GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue implements Sdk
     Object? description = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    value: identical(value, sdkOmittedValue) ? this.value : value as GlobalConfigItemValue?,
-  );
+  }) =>
+      GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as GlobalConfigItemValue?,
+      );
 
-  factory GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    description: json['description'] as String?,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    value: json['value'] != null ? GlobalConfigItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            description: json['description'] as String?,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            value: json['value'] != null
+                ? GlobalConfigItemValue.fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (description case final value?) 'description': value,
-    'updatedAt': updatedAt,
-    'value': value?.toJson(),
-  };
+        'createdAt': createdAt,
+        if (description case final value?) 'description': value,
+        'updatedAt': updatedAt,
+        'value': value?.toJson(),
+      };
 }
 
-class GetEdgeConfigBackupResponseWithOptionalUserBackup implements SdkJsonModel {
+class GetEdgeConfigBackupResponseWithOptionalUserBackup
+    implements SdkJsonModel {
   final String digest;
-  final Map<String, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue> items;
+  final Map<String, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue>
+      items;
+
   /// Name for the Global Config Names are not unique. Must start with an alphabetic character and can contain only
   /// alphanumeric characters and underscores).
   final String slug;
@@ -69,7 +89,8 @@ class GetEdgeConfigBackupResponseWithOptionalUserBackup implements SdkJsonModel 
 
   GetEdgeConfigBackupResponseWithOptionalUserBackup Function({
     String digest,
-    Map<String, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue> items,
+    Map<String, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue>
+        items,
     String slug,
     double updatedAt,
   }) get copyWith => _copyWith;
@@ -79,42 +100,58 @@ class GetEdgeConfigBackupResponseWithOptionalUserBackup implements SdkJsonModel 
     Object? items = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithOptionalUserBackup(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    items: identical(
-      items,
-      sdkOmittedValue,
-    ) ? this.items : items as Map<String, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue>,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
-
-  factory GetEdgeConfigBackupResponseWithOptionalUserBackup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithOptionalUserBackup(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    items: sdkRequired<Map<String, GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue>>(
-      json['items'] == null ? null : Map<String, dynamic>.from(json['items'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue.fromJson(value as Map<String, dynamic>),
+  }) =>
+      GetEdgeConfigBackupResponseWithOptionalUserBackup(
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        items: identical(
+          items,
+          sdkOmittedValue,
         )
-      ),
-      'items',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+            ? this.items
+            : items as Map<String,
+                GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue>,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
+
+  factory GetEdgeConfigBackupResponseWithOptionalUserBackup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithOptionalUserBackup(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            items: sdkRequired<
+                Map<String,
+                    GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue>>(
+              json['items'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['items'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'items',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'items': items.map((key, value) => MapEntry(key, value.toJson())),
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
+        'digest': digest,
+        'items': items.map((key, value) => MapEntry(key, value.toJson())),
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
-class GetEdgeConfigBackupResponseWithOptionalUserMetadata implements SdkJsonModel {
+class GetEdgeConfigBackupResponseWithOptionalUserMetadata
+    implements SdkJsonModel {
   final double? itemsBytes;
   final double? itemsCount;
   final String? updatedAt;
@@ -139,28 +176,40 @@ class GetEdgeConfigBackupResponseWithOptionalUserMetadata implements SdkJsonMode
     Object? itemsCount = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithOptionalUserMetadata(
-    itemsBytes: identical(itemsBytes, sdkOmittedValue) ? this.itemsBytes : itemsBytes as double?,
-    itemsCount: identical(itemsCount, sdkOmittedValue) ? this.itemsCount : itemsCount as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-  );
+  }) =>
+      GetEdgeConfigBackupResponseWithOptionalUserMetadata(
+        itemsBytes: identical(itemsBytes, sdkOmittedValue)
+            ? this.itemsBytes
+            : itemsBytes as double?,
+        itemsCount: identical(itemsCount, sdkOmittedValue)
+            ? this.itemsCount
+            : itemsCount as double?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+      );
 
-  factory GetEdgeConfigBackupResponseWithOptionalUserMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithOptionalUserMetadata(
-    itemsBytes: (json['itemsBytes'] as num?)?.toDouble(),
-    itemsCount: (json['itemsCount'] as num?)?.toDouble(),
-    updatedAt: json['updatedAt'] as String?,
-    updatedBy: json['updatedBy'] as String?,
-  ), json);
+  factory GetEdgeConfigBackupResponseWithOptionalUserMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithOptionalUserMetadata(
+            itemsBytes: (json['itemsBytes'] as num?)?.toDouble(),
+            itemsCount: (json['itemsCount'] as num?)?.toDouble(),
+            updatedAt: json['updatedAt'] as String?,
+            updatedBy: json['updatedBy'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (itemsBytes case final value?) 'itemsBytes': value,
-    if (itemsCount case final value?) 'itemsCount': value,
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-  };
+        if (itemsBytes case final value?) 'itemsBytes': value,
+        if (itemsCount case final value?) 'itemsCount': value,
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+      };
 }
 
 class GetEdgeConfigBackupResponseWithOptionalUserUser implements SdkJsonModel {
@@ -192,31 +241,40 @@ class GetEdgeConfigBackupResponseWithOptionalUserUser implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithOptionalUserUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      GetEdgeConfigBackupResponseWithOptionalUserUser(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory GetEdgeConfigBackupResponseWithOptionalUserUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithOptionalUserUser(
-    avatar: json['avatar'] as String?,
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory GetEdgeConfigBackupResponseWithOptionalUserUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithOptionalUserUser(
+            avatar: json['avatar'] as String?,
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'email': email,
-    'id': id,
-    if (name case final value?) 'name': value,
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'email': email,
+        'id': id,
+        if (name case final value?) 'name': value,
+        'username': username,
+      };
 }
 
 /// The object the API responds with when requesting a Global Config backup
@@ -249,52 +307,71 @@ class GetEdgeConfigBackupResponseWithOptionalUser implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? metadata = sdkOmittedValue,
     Object? user = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithOptionalUser(
-    backup: identical(
-      backup,
-      sdkOmittedValue,
-    ) ? this.backup : backup as GetEdgeConfigBackupResponseWithOptionalUserBackup,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    metadata: identical(
-      metadata,
-      sdkOmittedValue,
-    ) ? this.metadata : metadata as GetEdgeConfigBackupResponseWithOptionalUserMetadata,
-    user: identical(user, sdkOmittedValue) ? this.user : user as GetEdgeConfigBackupResponseWithOptionalUserUser?,
-  );
+  }) =>
+      GetEdgeConfigBackupResponseWithOptionalUser(
+        backup: identical(
+          backup,
+          sdkOmittedValue,
+        )
+            ? this.backup
+            : backup as GetEdgeConfigBackupResponseWithOptionalUserBackup,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        metadata: identical(
+          metadata,
+          sdkOmittedValue,
+        )
+            ? this.metadata
+            : metadata as GetEdgeConfigBackupResponseWithOptionalUserMetadata,
+        user: identical(user, sdkOmittedValue)
+            ? this.user
+            : user as GetEdgeConfigBackupResponseWithOptionalUserUser?,
+      );
 
-  factory GetEdgeConfigBackupResponseWithOptionalUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithOptionalUser(
-    backup: sdkRequired<GetEdgeConfigBackupResponseWithOptionalUserBackup>(
-      json['backup'] != null
-        ? GetEdgeConfigBackupResponseWithOptionalUserBackup.fromJson(json['backup'] as Map<String, dynamic>)
-        : null,
-      'backup',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    metadata: sdkRequired<GetEdgeConfigBackupResponseWithOptionalUserMetadata>(
-      json['metadata'] != null ? GetEdgeConfigBackupResponseWithOptionalUserMetadata.fromJson(
-        json['metadata'] as Map<String, dynamic>
-      ) : null,
-      'metadata',
-    ),
-    user: json['user'] != null
-      ? GetEdgeConfigBackupResponseWithOptionalUserUser.fromJson(json['user'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GetEdgeConfigBackupResponseWithOptionalUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithOptionalUser(
+            backup:
+                sdkRequired<GetEdgeConfigBackupResponseWithOptionalUserBackup>(
+              json['backup'] != null
+                  ? GetEdgeConfigBackupResponseWithOptionalUserBackup.fromJson(
+                      json['backup'] as Map<String, dynamic>)
+                  : null,
+              'backup',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            metadata: sdkRequired<
+                GetEdgeConfigBackupResponseWithOptionalUserMetadata>(
+              json['metadata'] != null
+                  ? GetEdgeConfigBackupResponseWithOptionalUserMetadata
+                      .fromJson(json['metadata'] as Map<String, dynamic>)
+                  : null,
+              'metadata',
+            ),
+            user: json['user'] != null
+                ? GetEdgeConfigBackupResponseWithOptionalUserUser.fromJson(
+                    json['user'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'backup': backup.toJson(),
-    'id': id,
-    'lastModified': lastModified,
-    'metadata': metadata.toJson(),
-    if (user case final value?) 'user': value.toJson(),
-  };
+        'backup': backup.toJson(),
+        'id': id,
+        'lastModified': lastModified,
+        'metadata': metadata.toJson(),
+        if (user case final value?) 'user': value.toJson(),
+      };
 }
 
-class GetEdgeConfigBackupResponseWithUserBackupItemsValue implements SdkJsonModel {
+class GetEdgeConfigBackupResponseWithUserBackupItemsValue
+    implements SdkJsonModel {
   final double createdAt;
   final String? description;
   final double updatedAt;
@@ -319,33 +396,50 @@ class GetEdgeConfigBackupResponseWithUserBackupItemsValue implements SdkJsonMode
     Object? description = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithUserBackupItemsValue(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    value: identical(value, sdkOmittedValue) ? this.value : value as GlobalConfigItemValue?,
-  );
+  }) =>
+      GetEdgeConfigBackupResponseWithUserBackupItemsValue(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as GlobalConfigItemValue?,
+      );
 
-  factory GetEdgeConfigBackupResponseWithUserBackupItemsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithUserBackupItemsValue(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    description: json['description'] as String?,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    value: json['value'] != null ? GlobalConfigItemValue.fromJson(json['value']) : null,
-  ), json);
+  factory GetEdgeConfigBackupResponseWithUserBackupItemsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithUserBackupItemsValue(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            description: json['description'] as String?,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            value: json['value'] != null
+                ? GlobalConfigItemValue.fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (description case final value?) 'description': value,
-    'updatedAt': updatedAt,
-    'value': value?.toJson(),
-  };
+        'createdAt': createdAt,
+        if (description case final value?) 'description': value,
+        'updatedAt': updatedAt,
+        'value': value?.toJson(),
+      };
 }
 
 class GetEdgeConfigBackupResponseWithUserBackup implements SdkJsonModel {
   final String digest;
   final Map<String, GetEdgeConfigBackupResponseWithUserBackupItemsValue> items;
+
   /// Name for the Global Config Names are not unique. Must start with an alphabetic character and can contain only
   /// alphanumeric characters and underscores).
   final String slug;
@@ -370,39 +464,54 @@ class GetEdgeConfigBackupResponseWithUserBackup implements SdkJsonModel {
     Object? items = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithUserBackup(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    items: identical(
-      items,
-      sdkOmittedValue,
-    ) ? this.items : items as Map<String, GetEdgeConfigBackupResponseWithUserBackupItemsValue>,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
-
-  factory GetEdgeConfigBackupResponseWithUserBackup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithUserBackup(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    items: sdkRequired<Map<String, GetEdgeConfigBackupResponseWithUserBackupItemsValue>>(
-      json['items'] == null ? null : Map<String, dynamic>.from(json['items'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          GetEdgeConfigBackupResponseWithUserBackupItemsValue.fromJson(value as Map<String, dynamic>),
+  }) =>
+      GetEdgeConfigBackupResponseWithUserBackup(
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        items: identical(
+          items,
+          sdkOmittedValue,
         )
-      ),
-      'items',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+            ? this.items
+            : items as Map<String,
+                GetEdgeConfigBackupResponseWithUserBackupItemsValue>,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
+
+  factory GetEdgeConfigBackupResponseWithUserBackup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithUserBackup(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            items: sdkRequired<
+                Map<String,
+                    GetEdgeConfigBackupResponseWithUserBackupItemsValue>>(
+              json['items'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['items'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            GetEdgeConfigBackupResponseWithUserBackupItemsValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'items',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'items': items.map((key, value) => MapEntry(key, value.toJson())),
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
+        'digest': digest,
+        'items': items.map((key, value) => MapEntry(key, value.toJson())),
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
 class GetEdgeConfigBackupResponseWithUserMetadata implements SdkJsonModel {
@@ -411,7 +520,8 @@ class GetEdgeConfigBackupResponseWithUserMetadata implements SdkJsonModel {
   final String? updatedAt;
   final String? updatedBy;
 
-  const GetEdgeConfigBackupResponseWithUserMetadata({this.itemsBytes, this.itemsCount, this.updatedAt, this.updatedBy});
+  const GetEdgeConfigBackupResponseWithUserMetadata(
+      {this.itemsBytes, this.itemsCount, this.updatedAt, this.updatedBy});
 
   GetEdgeConfigBackupResponseWithUserMetadata Function({
     double? itemsBytes,
@@ -425,26 +535,38 @@ class GetEdgeConfigBackupResponseWithUserMetadata implements SdkJsonModel {
     Object? itemsCount = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
-  }) => GetEdgeConfigBackupResponseWithUserMetadata(
-    itemsBytes: identical(itemsBytes, sdkOmittedValue) ? this.itemsBytes : itemsBytes as double?,
-    itemsCount: identical(itemsCount, sdkOmittedValue) ? this.itemsCount : itemsCount as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-  );
+  }) =>
+      GetEdgeConfigBackupResponseWithUserMetadata(
+        itemsBytes: identical(itemsBytes, sdkOmittedValue)
+            ? this.itemsBytes
+            : itemsBytes as double?,
+        itemsCount: identical(itemsCount, sdkOmittedValue)
+            ? this.itemsCount
+            : itemsCount as double?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+      );
 
-  factory GetEdgeConfigBackupResponseWithUserMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupResponseWithUserMetadata(
-    itemsBytes: (json['itemsBytes'] as num?)?.toDouble(),
-    itemsCount: (json['itemsCount'] as num?)?.toDouble(),
-    updatedAt: json['updatedAt'] as String?,
-    updatedBy: json['updatedBy'] as String?,
-  ), json);
+  factory GetEdgeConfigBackupResponseWithUserMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupResponseWithUserMetadata(
+            itemsBytes: (json['itemsBytes'] as num?)?.toDouble(),
+            itemsCount: (json['itemsCount'] as num?)?.toDouble(),
+            updatedAt: json['updatedAt'] as String?,
+            updatedBy: json['updatedBy'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (itemsBytes case final value?) 'itemsBytes': value,
-    if (itemsCount case final value?) 'itemsCount': value,
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-  };
+        if (itemsBytes case final value?) 'itemsBytes': value,
+        if (itemsCount case final value?) 'itemsCount': value,
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+      };
 }

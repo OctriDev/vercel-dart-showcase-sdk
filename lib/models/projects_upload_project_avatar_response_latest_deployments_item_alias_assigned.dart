@@ -3,29 +3,40 @@
 
 part of 'projects_upload.dart';
 
-sealed class UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned extends SdkUnion {
+sealed class UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned
+    extends SdkUnion {
   const UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned();
-  factory UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(json.toDouble()); }
+  factory UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel(
-        UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned");
   }
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble
-  extends UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
+    extends UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
   final double value;
-  const UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel
-  extends UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
-  final UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset value;
-  const UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
+  final UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset
+      value;
+  const UploadProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

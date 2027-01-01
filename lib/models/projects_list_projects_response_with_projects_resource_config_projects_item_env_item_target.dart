@@ -3,37 +3,45 @@
 
 part of 'projects_list_projects_response.dart';
 
-sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetList(
-        json.map(
-          (item) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetItem.fromJson(item as String)
-        ).toList()
-      );
+      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetList(json
+          .map((item) =>
+              ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPresetModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPreset.fromJson(json as String)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetList
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget {
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetItem> value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget {
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetItem>
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPresetModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPreset value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPreset
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

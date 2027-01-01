@@ -3,11 +3,15 @@
 
 part of 'security_create.dart';
 
-class CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent implements SdkJsonModel {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType type;
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp op;
+class CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent
+    implements SdkJsonModel {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType
+      type;
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp
+      op;
   final String value;
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey? key;
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey?
+      key;
 
   const CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent({
     required this.type,
@@ -16,65 +20,92 @@ class CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent im
     this.key,
   });
 
-  CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent Function({
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType type,
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp op,
+  CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent
+      Function({
+    CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType
+        type,
+    CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp
+        op,
     String value,
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey? key,
+    CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey?
+        key,
   }) get copyWith => _copyWith;
 
-  CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent _copyWith({
+  CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? key = sdkOmittedValue,
-  }) => CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey?,
-  );
+  }) =>
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey?,
+          );
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent(
-    type: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType>(
-      json['type'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    op: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp>(
-      json['op'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    key: json['key'] != null
-      ? CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey.fromJson(json['key'] as String)
-      : null,
-  ), json);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent(
+            type: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType>(
+              json['type'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            op: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp>(
+              json['op'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            key: json['key'] != null
+                ? CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentKey
+                    .fromJson(json['key'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'op': op.toJson(),
-    'value': value,
-    if (key case final value?) 'key': value.toJson(),
-  };
+        'type': type.toJson(),
+        'op': op.toJson(),
+        'value': value,
+        if (key case final value?) 'key': value.toJson(),
+      };
 }
 
-class CreateConditionalBypassRequestConditionGroupItemConditionsItemPath implements SdkJsonModel {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType type;
+class CreateConditionalBypassRequestConditionGroupItemConditionsItemPath
+    implements SdkJsonModel {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType
+      type;
   final CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp op;
   final String value;
 
@@ -94,46 +125,63 @@ class CreateConditionalBypassRequestConditionGroupItemConditionsItemPath impleme
     Object? type = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateConditionalBypassRequestConditionGroupItemConditionsItemPath(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      CreateConditionalBypassRequestConditionGroupItemConditionsItemPath(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType,
+        op: identical(
+          op,
+          sdkOmittedValue,
+        )
+            ? this.op
+            : op
+                as CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemPath.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassRequestConditionGroupItemConditionsItemPath(
-    type: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType>(
-      json['type'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    op: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp>(
-      json['op'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemPath.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemPath(
+            type: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType>(
+              json['type'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemPathType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            op: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp>(
+              json['op'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemPathOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'op': op.toJson(),
-    'value': value,
-  };
+        'type': type.toJson(),
+        'op': op.toJson(),
+        'value': value,
+      };
 }
 
-class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader implements SdkJsonModel {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType type;
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp op;
+class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader
+    implements SdkJsonModel {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType
+      type;
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp
+      op;
   final String key;
   final String value;
 
@@ -144,61 +192,83 @@ class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader imple
     required this.value,
   });
 
-  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader Function({
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType type,
+  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader
+      Function({
+    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType
+        type,
     CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp op,
     String key,
     String value,
   }) get copyWith => _copyWith;
 
-  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader _copyWith({
+  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp,
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader(
-    type: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType>(
-      json['type'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    op: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp>(
-      json['op'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader(
+            type: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType>(
+              json['type'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            op: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp>(
+              json['op'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'op': op.toJson(),
-    'key': key,
-    'value': value,
-  };
+        'type': type.toJson(),
+        'op': op.toJson(),
+        'key': key,
+        'value': value,
+      };
 }
 
-class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx implements SdkJsonModel {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType type;
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp op;
+class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx
+    implements SdkJsonModel {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType
+      type;
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp
+      op;
   final String key;
 
   const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx({
@@ -207,142 +277,187 @@ class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOp
     required this.key,
   });
 
-  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx Function({
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType type,
-    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp op,
+  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx
+      Function({
+    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType
+        type,
+    CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp
+        op,
     String key,
   }) get copyWith => _copyWith;
 
-  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx _copyWith({
+  CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? key = sdkOmittedValue,
-  }) => CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-  );
+  }) =>
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp,
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+          );
 
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx(
-    type: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType>(
-      json['type'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    op: sdkRequired<CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp>(
-      json['op'] != null
-        ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-  ), json);
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx(
+            type: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType>(
+              json['type'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            op: sdkRequired<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp>(
+              json['op'] != null
+                  ? CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'op': op.toJson(),
-    'key': key,
-  };
+        'type': type.toJson(),
+        'op': op.toJson(),
+        'key': key,
+      };
 }
 
-sealed class CreateConditionalBypassRequestConditionGroupItemConditionsItem extends SdkUnion {
+sealed class CreateConditionalBypassRequestConditionGroupItemConditionsItem
+    extends SdkUnion {
   const CreateConditionalBypassRequestConditionGroupItemConditionsItem();
-  factory CreateConditionalBypassRequestConditionGroupItemConditionsItem.fromJson(Object? json) {
+  factory CreateConditionalBypassRequestConditionGroupItemConditionsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateConditionalBypassRequestConditionGroupItemConditionsItem>(json, [
+      final closest = sdkClosestMember<
+              CreateConditionalBypassRequestConditionGroupItemConditionsItem>(
+          json, [
         () => CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel(
-          CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent.fromJson(json)
-        ),
+            CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent
+                .fromJson(json)),
         () => CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel(
-          CreateConditionalBypassRequestConditionGroupItemConditionsItemPath.fromJson(json)
-        ),
+            CreateConditionalBypassRequestConditionGroupItemConditionsItemPath
+                .fromJson(json)),
         () => CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel(
-          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader.fromJson(json)
-        ),
+            CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader
+                .fromJson(json)),
         () => CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel(
-          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx.fromJson(json)
-        ),
+            CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateConditionalBypassRequestConditionGroupItemConditionsItem");
+    throw FormatException(
+        "No variant matched for CreateConditionalBypassRequestConditionGroupItemConditionsItem");
   }
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel
-  extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent value;
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent
+      value;
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel
-  extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemPath value;
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemPath
+      value;
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel
-  extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader value;
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader
+      value;
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel
-  extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
-  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx value;
-  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateConditionalBypassRequestConditionGroupItemConditionsItem {
+  final CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx
+      value;
+  const CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue extends SdkUnion {
+sealed class CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue
+    extends SdkUnion {
   const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue();
-  factory CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueString(json);
+      return CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue");
   }
 }
 
 final class CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueString
-  extends CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue {
+    extends CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue {
   final String value;
-  const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueDouble
-  extends CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue {
+    extends CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue {
   final double value;
-  const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueList
-  extends CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue {
+    extends CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

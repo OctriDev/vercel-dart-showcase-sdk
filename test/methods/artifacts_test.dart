@@ -5,7 +5,8 @@ import 'dart:convert';
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/artifacts.dart' as artifacts_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -24,7 +25,10 @@ void main() {
       final example = MethodExample('artifactQuery');
       final actual = await artifacts_methods.artifactQuery(
         config,
-        hashes: ['12HKQaOmR5t5Uy6vdcQsNIiZgHGB', '34HKQaOmR5t5Uy6vasdasdasdasd'],
+        hashes: [
+          '12HKQaOmR5t5Uy6vdcQsNIiZgHGB',
+          '34HKQaOmR5t5Uy6vasdasdasdasd'
+        ],
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
@@ -57,9 +61,10 @@ void main() {
       final example = MethodExample('recordEvents');
       await artifacts_methods.recordEvents(
         config,
-        body: (example.argument('body') as List).map(
-          (element) => RecordEventsRequestBodyItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        body: (example.argument('body') as List)
+            .map((element) => RecordEventsRequestBodyItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         xArtifactClientCi: 'VERCEL',

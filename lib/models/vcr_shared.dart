@@ -7,15 +7,20 @@ part of 'vcr.dart';
 class VcrRepository implements SdkJsonModel {
   /// ISO 8601 timestamp of when the repository was created.
   final String createdAt;
+
   /// Unique identifier of the repository.
   final String id;
+
   /// Name of the repository.
   final String name;
+
   /// Identifier of the project the repository belongs to.
   final String projectId;
+
   /// Whether the repository is public. Images in public repositories can be pulled by anyone. Defaults to `false`
   /// (private).
   final VcrRepositoryPublic public;
+
   /// ISO 8601 timestamp of when the repository was last updated.
   final String updatedAt;
 
@@ -44,46 +49,65 @@ class VcrRepository implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? public = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => VcrRepository(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    public: identical(public, sdkOmittedValue) ? this.public : public as VcrRepositoryPublic,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      VcrRepository(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        public: identical(public, sdkOmittedValue)
+            ? this.public
+            : public as VcrRepositoryPublic,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory VcrRepository.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrRepository(
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    public: sdkRequired<VcrRepositoryPublic>(
-      json['public'] != null ? VcrRepositoryPublic.fromJson(json['public'] as bool) : null,
-      'public',
-    ),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory VcrRepository.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      VcrRepository(
+        createdAt:
+            sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        name: sdkRequired<String>(json['name'] as String?, 'name'),
+        projectId:
+            sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+        public: sdkRequired<VcrRepositoryPublic>(
+          json['public'] != null
+              ? VcrRepositoryPublic.fromJson(json['public'] as bool)
+              : null,
+          'public',
+        ),
+        updatedAt:
+            sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'id': id,
-    'name': name,
-    'projectId': projectId,
-    'public': public.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        'id': id,
+        'name': name,
+        'projectId': projectId,
+        'public': public.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 /// A team's access grant to a Vercel Container Registry repository.
 class VcrRepositoryPermission implements SdkJsonModel {
   /// ISO 8601 timestamp of when the permission was created.
   final String createdAt;
+
   /// Identifier of the repository the permission grants access to.
   final String repositoryId;
+
   /// Identifier of the team that is granted access to the repository.
   final String teamId;
+
   /// Slug of the team that is granted access to the repository.
   final String teamSlug;
 
@@ -106,25 +130,39 @@ class VcrRepositoryPermission implements SdkJsonModel {
     Object? repositoryId = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => VcrRepositoryPermission(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    repositoryId: identical(repositoryId, sdkOmittedValue) ? this.repositoryId : repositoryId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String,
-  );
+  }) =>
+      VcrRepositoryPermission(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        repositoryId: identical(repositoryId, sdkOmittedValue)
+            ? this.repositoryId
+            : repositoryId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String,
+      );
 
-  factory VcrRepositoryPermission.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrRepositoryPermission(
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    repositoryId: sdkRequired<String>(json['repositoryId'] as String?, 'repositoryId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamSlug: sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
-  ), json);
+  factory VcrRepositoryPermission.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrRepositoryPermission(
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            repositoryId: sdkRequired<String>(
+                json['repositoryId'] as String?, 'repositoryId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamSlug:
+                sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'repositoryId': repositoryId,
-    'teamId': teamId,
-    'teamSlug': teamSlug,
-  };
+        'createdAt': createdAt,
+        'repositoryId': repositoryId,
+        'teamId': teamId,
+        'teamSlug': teamSlug,
+      };
 }

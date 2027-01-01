@@ -5,314 +5,416 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType {
-
   final String value;
 
   const GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType._(this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType._(value);
 
-  static const host = GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType._('host');
+  static const host =
+      GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType && other.value == value;
+      other is GetRoutesResponseWithLimitRoutesItemRouteHasItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._(value);
 
-  static const cookie = GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._('cookie');
-  static const header = GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._('header');
-  static const query = GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._('query');
+  static const cookie =
+      GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._('cookie');
+  static const header =
+      GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._('header');
+  static const query =
+      GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType && other.value == value;
+      other is GetRoutesResponseWithLimitRoutesItemRouteHasItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType._(value);
 
-  static const host = GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType._('host');
+  static const host =
+      GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType && other.value == value;
+      other is GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(value);
 
-  static const cookie = GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._('cookie');
-  static const header = GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._('header');
-  static const query = GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._('query');
+  static const cookie =
+      GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(
+          'cookie');
+  static const header =
+      GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(
+          'header');
+  static const query =
+      GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType._(
+          'query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType && other.value == value;
+      other
+          is GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(
+          value);
 
-  static const append = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._('append');
-  static const delete = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._('delete');
-  static const set = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._('set');
+  static const append =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(
+          'append');
+  static const delete =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(
+          'delete');
+  static const set =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp._(
+          'set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp && other.value == value;
+      other
+          is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(
+          value);
 
-  static const requestHeaders = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._('request.headers');
-  static const requestQuery = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._('request.query');
-  static const responseHeaders = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._('response.headers');
+  static const requestHeaders =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(
+          'request.headers');
+  static const requestQuery =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(
+          'request.query');
+  static const responseHeaders =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType._(
+          'response.headers');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType && other.value == value;
+      other
+          is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp._(
+          value);
 
-  static const set = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp._('set');
+  static const set =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp._(
+          'set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp && other.value == value;
+      other
+          is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType {
-
   final String value;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType._(this.value);
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType._(
+      this.value);
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType.fromJson(String value) =>
-    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType._(value);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType.fromJson(
+          String value) =>
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType._(
+          value);
 
-  static const requestPath = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType._('request.path');
+  static const requestPath =
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType._(
+          'request.path');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType && other.value == value;
+      other
+          is GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no longer
 /// required.
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType {
-
   final String value;
 
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType._(this.value);
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType._(
+      this.value);
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType.fromJson(String value) =>
-    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType._(value);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType.fromJson(
+          String value) =>
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType
+          ._(value);
 
-  static const service = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType._('service');
+  static const service =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType
+          ._('service');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType && other.value == value;
+      other
+          is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteDestinationServiceType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType {
-
   final String value;
 
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType._(this.value);
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType._(
+      this.value);
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType.fromJson(String value) =>
-    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType._(value);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType.fromJson(
+          String value) =>
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType._(
+          value);
 
-  static const host = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType._('host');
+  static const host =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType._(
+          'host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType && other.value == value;
+      other
+          is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType {
-
   final String value;
 
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType._(this.value);
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType._(
+      this.value);
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType.fromJson(String value) =>
-    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType._(value);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType.fromJson(
+          String value) =>
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType
+          ._(value);
 
-  static const cookie = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType._('cookie');
-  static const header = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType._('header');
-  static const query = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType._('query');
+  static const cookie =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType
+          ._('cookie');
+  static const header =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType
+          ._('header');
+  static const query =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType
+          ._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType && other.value == value;
+      other
+          is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType {
-
   final String value;
 
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType._(this.value);
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType._(
+      this.value);
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType.fromJson(String value) =>
-    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType._(value);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType.fromJson(
+          String value) =>
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType
+          ._(value);
 
-  static const host = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType._('host');
+  static const host =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType
+          ._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType && other.value == value;
+      other
+          is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType {
-
   final String value;
 
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType._(this.value);
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType._(
+      this.value);
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType.fromJson(String value) =>
-    GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType._(value);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType.fromJson(
+          String value) =>
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType
+          ._(value);
 
-  static const cookie = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType._('cookie');
-  static const header = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType._('header');
-  static const query = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType._('query');
+  static const cookie =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType
+          ._('cookie');
+  static const header =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType
+          ._('header');
+  static const query =
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType
+          ._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType && other.value == value;
+      other
+          is GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

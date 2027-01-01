@@ -7,32 +7,41 @@ class ListProjectsResponseItemCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
-  const ListProjectsResponseItemCreatorUserViaAppApp({this.clientId, required this.id});
+  const ListProjectsResponseItemCreatorUserViaAppApp(
+      {this.clientId, required this.id});
 
-  ListProjectsResponseItemCreatorUserViaAppApp Function({String? clientId, String id}) get copyWith => _copyWith;
+  ListProjectsResponseItemCreatorUserViaAppApp Function(
+      {String? clientId, String id}) get copyWith => _copyWith;
 
   ListProjectsResponseItemCreatorUserViaAppApp _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => ListProjectsResponseItemCreatorUserViaAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      ListProjectsResponseItemCreatorUserViaAppApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory ListProjectsResponseItemCreatorUserViaAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemCreatorUserViaAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory ListProjectsResponseItemCreatorUserViaAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemCreatorUserViaAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
@@ -42,7 +51,8 @@ class ListProjectsResponseItemCreatorUserViaApp implements SdkJsonModel {
   final ListProjectsResponseItemCreatorUserViaAppApp app;
   final ListProjectsResponseItemCreatorUserViaAppType type;
 
-  const ListProjectsResponseItemCreatorUserViaApp({required this.app, required this.type});
+  const ListProjectsResponseItemCreatorUserViaApp(
+      {required this.app, required this.type});
 
   ListProjectsResponseItemCreatorUserViaApp Function({
     ListProjectsResponseItemCreatorUserViaAppApp app,
@@ -52,33 +62,46 @@ class ListProjectsResponseItemCreatorUserViaApp implements SdkJsonModel {
   ListProjectsResponseItemCreatorUserViaApp _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseItemCreatorUserViaApp(
-    app: identical(app, sdkOmittedValue) ? this.app : app as ListProjectsResponseItemCreatorUserViaAppApp,
-    type: identical(type, sdkOmittedValue) ? this.type : type as ListProjectsResponseItemCreatorUserViaAppType,
-  );
+  }) =>
+      ListProjectsResponseItemCreatorUserViaApp(
+        app: identical(app, sdkOmittedValue)
+            ? this.app
+            : app as ListProjectsResponseItemCreatorUserViaAppApp,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ListProjectsResponseItemCreatorUserViaAppType,
+      );
 
-  factory ListProjectsResponseItemCreatorUserViaApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemCreatorUserViaApp(
-    app: sdkRequired<ListProjectsResponseItemCreatorUserViaAppApp>(
-      json['app'] != null
-        ? ListProjectsResponseItemCreatorUserViaAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<ListProjectsResponseItemCreatorUserViaAppType>(
-      json['type'] != null ? ListProjectsResponseItemCreatorUserViaAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseItemCreatorUserViaApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemCreatorUserViaApp(
+            app: sdkRequired<ListProjectsResponseItemCreatorUserViaAppApp>(
+              json['app'] != null
+                  ? ListProjectsResponseItemCreatorUserViaAppApp.fromJson(
+                      json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<ListProjectsResponseItemCreatorUserViaAppType>(
+              json['type'] != null
+                  ? ListProjectsResponseItemCreatorUserViaAppType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class ListProjectsResponseItemCreatorUserViaIntegrationIntegration implements SdkJsonModel {
+class ListProjectsResponseItemCreatorUserViaIntegrationIntegration
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -95,32 +118,45 @@ class ListProjectsResponseItemCreatorUserViaIntegrationIntegration implements Sd
   ListProjectsResponseItemCreatorUserViaIntegrationIntegration _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => ListProjectsResponseItemCreatorUserViaIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+      ListProjectsResponseItemCreatorUserViaIntegrationIntegration(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+      );
 
-  factory ListProjectsResponseItemCreatorUserViaIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemCreatorUserViaIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory ListProjectsResponseItemCreatorUserViaIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemCreatorUserViaIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
-class ListProjectsResponseItemCreatorUserViaIntegration implements SdkJsonModel {
-  final ListProjectsResponseItemCreatorUserViaIntegrationIntegration integration;
+class ListProjectsResponseItemCreatorUserViaIntegration
+    implements SdkJsonModel {
+  final ListProjectsResponseItemCreatorUserViaIntegrationIntegration
+      integration;
   final ListProjectsResponseItemCreatorUserViaIntegrationType type;
 
-  const ListProjectsResponseItemCreatorUserViaIntegration({required this.integration, required this.type});
+  const ListProjectsResponseItemCreatorUserViaIntegration(
+      {required this.integration, required this.type});
 
   ListProjectsResponseItemCreatorUserViaIntegration Function({
     ListProjectsResponseItemCreatorUserViaIntegrationIntegration integration,
@@ -130,61 +166,82 @@ class ListProjectsResponseItemCreatorUserViaIntegration implements SdkJsonModel 
   ListProjectsResponseItemCreatorUserViaIntegration _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseItemCreatorUserViaIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    ) ? this.integration : integration as ListProjectsResponseItemCreatorUserViaIntegrationIntegration,
-    type: identical(type, sdkOmittedValue) ? this.type : type as ListProjectsResponseItemCreatorUserViaIntegrationType,
-  );
+  }) =>
+      ListProjectsResponseItemCreatorUserViaIntegration(
+        integration: identical(
+          integration,
+          sdkOmittedValue,
+        )
+            ? this.integration
+            : integration
+                as ListProjectsResponseItemCreatorUserViaIntegrationIntegration,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ListProjectsResponseItemCreatorUserViaIntegrationType,
+      );
 
-  factory ListProjectsResponseItemCreatorUserViaIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemCreatorUserViaIntegration(
-    integration: sdkRequired<ListProjectsResponseItemCreatorUserViaIntegrationIntegration>(
-      json['integration'] != null ? ListProjectsResponseItemCreatorUserViaIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<ListProjectsResponseItemCreatorUserViaIntegrationType>(
-      json['type'] != null
-        ? ListProjectsResponseItemCreatorUserViaIntegrationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseItemCreatorUserViaIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemCreatorUserViaIntegration(
+            integration: sdkRequired<
+                ListProjectsResponseItemCreatorUserViaIntegrationIntegration>(
+              json['integration'] != null
+                  ? ListProjectsResponseItemCreatorUserViaIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseItemCreatorUserViaIntegrationType>(
+              json['type'] != null
+                  ? ListProjectsResponseItemCreatorUserViaIntegrationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 sealed class ListProjectsResponseItemCreatorUserVia extends SdkUnion {
   const ListProjectsResponseItemCreatorUserVia();
   factory ListProjectsResponseItemCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseItemCreatorUserVia>(json, [
-        () => ListProjectsResponseItemCreatorUserViaAppModel(ListProjectsResponseItemCreatorUserViaApp.fromJson(json)),
+      final closest =
+          sdkClosestMember<ListProjectsResponseItemCreatorUserVia>(json, [
+        () => ListProjectsResponseItemCreatorUserViaAppModel(
+            ListProjectsResponseItemCreatorUserViaApp.fromJson(json)),
         () => ListProjectsResponseItemCreatorUserViaIntegrationModel(
-          ListProjectsResponseItemCreatorUserViaIntegration.fromJson(json)
-        ),
+            ListProjectsResponseItemCreatorUserViaIntegration.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListProjectsResponseItemCreatorUserVia");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemCreatorUserVia");
   }
 }
 
-final class ListProjectsResponseItemCreatorUserViaAppModel extends ListProjectsResponseItemCreatorUserVia {
+final class ListProjectsResponseItemCreatorUserViaAppModel
+    extends ListProjectsResponseItemCreatorUserVia {
   final ListProjectsResponseItemCreatorUserViaApp value;
   const ListProjectsResponseItemCreatorUserViaAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemCreatorUserViaIntegrationModel extends ListProjectsResponseItemCreatorUserVia {
+final class ListProjectsResponseItemCreatorUserViaIntegrationModel
+    extends ListProjectsResponseItemCreatorUserVia {
   final ListProjectsResponseItemCreatorUserViaIntegration value;
   const ListProjectsResponseItemCreatorUserViaIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

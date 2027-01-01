@@ -5,8 +5,10 @@ part of 'projects_list_projects_response.dart';
 
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
-class ListProjectsResponseItemResourceConfigElasticBuildMachine implements SdkJsonModel {
+class ListProjectsResponseItemResourceConfigElasticBuildMachine
+    implements SdkJsonModel {
   final double cores;
+
   /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
   /// normalized to standard before an elastic decision becomes effective.
   final ListProjectsResponseItemResourceConfigElasticBuildMachineLabel label;
@@ -28,53 +30,75 @@ class ListProjectsResponseItemResourceConfigElasticBuildMachine implements SdkJs
     Object? cores = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => ListProjectsResponseItemResourceConfigElasticBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
-    label: identical(
-      label,
-      sdkOmittedValue,
-    ) ? this.label : label as ListProjectsResponseItemResourceConfigElasticBuildMachineLabel,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double,
-  );
+  }) =>
+      ListProjectsResponseItemResourceConfigElasticBuildMachine(
+        cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
+        label: identical(
+          label,
+          sdkOmittedValue,
+        )
+            ? this.label
+            : label
+                as ListProjectsResponseItemResourceConfigElasticBuildMachineLabel,
+        memory:
+            identical(memory, sdkOmittedValue) ? this.memory : memory as double,
+      );
 
-  factory ListProjectsResponseItemResourceConfigElasticBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemResourceConfigElasticBuildMachine(
-    cores: sdkRequired<double>((json['cores'] as num?)?.toDouble(), 'cores'),
-    label: sdkRequired<ListProjectsResponseItemResourceConfigElasticBuildMachineLabel>(
-      json['label'] != null
-        ? ListProjectsResponseItemResourceConfigElasticBuildMachineLabel.fromJson(json['label'] as String)
-        : null,
-      'label',
-    ),
-    memory: sdkRequired<double>((json['memory'] as num?)?.toDouble(), 'memory'),
-  ), json);
+  factory ListProjectsResponseItemResourceConfigElasticBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemResourceConfigElasticBuildMachine(
+            cores: sdkRequired<double>(
+                (json['cores'] as num?)?.toDouble(), 'cores'),
+            label: sdkRequired<
+                ListProjectsResponseItemResourceConfigElasticBuildMachineLabel>(
+              json['label'] != null
+                  ? ListProjectsResponseItemResourceConfigElasticBuildMachineLabel
+                      .fromJson(json['label'] as String)
+                  : null,
+              'label',
+            ),
+            memory: sdkRequired<double>(
+                (json['memory'] as num?)?.toDouble(), 'memory'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cores': cores,
-    'label': label.toJson(),
-    'memory': memory,
-  };
+        'cores': cores,
+        'label': label.toJson(),
+        'memory': memory,
+      };
 }
 
 class ListProjectsResponseItemResourceConfig implements SdkJsonModel {
   final double? buildMachineElasticLastUpdated;
-  final ListProjectsResponseItemResourceConfigBuildMachineElasticReason? buildMachineElasticReason;
-  final ListProjectsResponseItemResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition;
-  final ListProjectsResponseItemResourceConfigBuildMachineSelection? buildMachineSelection;
-  final ListProjectsResponseItemResourceConfigBuildMachineType? buildMachineType;
+  final ListProjectsResponseItemResourceConfigBuildMachineElasticReason?
+      buildMachineElasticReason;
+  final ListProjectsResponseItemResourceConfigBuildMachineElasticTransition?
+      buildMachineElasticTransition;
+  final ListProjectsResponseItemResourceConfigBuildMachineSelection?
+      buildMachineSelection;
+  final ListProjectsResponseItemResourceConfigBuildMachineType?
+      buildMachineType;
   final ListProjectsResponseItemResourceConfigBuildQueue? buildQueue;
-  final ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled;
-  final ListProjectsResponseItemResourceConfigEnableFunctionsBeta? enableFunctionsBeta;
+  final ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled?
+      elasticConcurrencyEnabled;
+  final ListProjectsResponseItemResourceConfigEnableFunctionsBeta?
+      enableFunctionsBeta;
   final ListProjectsResponseItemResourceConfigFluid? fluid;
-  final ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType;
+  final ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType?
+      functionDefaultMemoryType;
   final List<String> functionDefaultRegions;
   final double? functionDefaultTimeout;
-  final ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover;
+  final ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover?
+      functionZeroConfigFailover;
   final ListProjectsResponseItemResourceConfigIsNSNBDisabled? isNsnbDisabled;
+
   /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
   /// measured in MiB.
-  final ListProjectsResponseItemResourceConfigElasticBuildMachine? elasticBuildMachine;
+  final ListProjectsResponseItemResourceConfigElasticBuildMachine?
+      elasticBuildMachine;
 
   const ListProjectsResponseItemResourceConfig({
     this.buildMachineElasticLastUpdated,
@@ -96,20 +120,28 @@ class ListProjectsResponseItemResourceConfig implements SdkJsonModel {
 
   ListProjectsResponseItemResourceConfig Function({
     double? buildMachineElasticLastUpdated,
-    ListProjectsResponseItemResourceConfigBuildMachineElasticReason? buildMachineElasticReason,
-    ListProjectsResponseItemResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition,
-    ListProjectsResponseItemResourceConfigBuildMachineSelection? buildMachineSelection,
+    ListProjectsResponseItemResourceConfigBuildMachineElasticReason?
+        buildMachineElasticReason,
+    ListProjectsResponseItemResourceConfigBuildMachineElasticTransition?
+        buildMachineElasticTransition,
+    ListProjectsResponseItemResourceConfigBuildMachineSelection?
+        buildMachineSelection,
     ListProjectsResponseItemResourceConfigBuildMachineType? buildMachineType,
     ListProjectsResponseItemResourceConfigBuildQueue? buildQueue,
-    ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled,
-    ListProjectsResponseItemResourceConfigEnableFunctionsBeta? enableFunctionsBeta,
+    ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled?
+        elasticConcurrencyEnabled,
+    ListProjectsResponseItemResourceConfigEnableFunctionsBeta?
+        enableFunctionsBeta,
     ListProjectsResponseItemResourceConfigFluid? fluid,
-    ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType,
+    ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType?
+        functionDefaultMemoryType,
     List<String> functionDefaultRegions,
     double? functionDefaultTimeout,
-    ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover,
+    ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover?
+        functionZeroConfigFailover,
     ListProjectsResponseItemResourceConfigIsNSNBDisabled? isNsnbDisabled,
-    ListProjectsResponseItemResourceConfigElasticBuildMachine? elasticBuildMachine,
+    ListProjectsResponseItemResourceConfigElasticBuildMachine?
+        elasticBuildMachine,
   }) get copyWith => _copyWith;
 
   ListProjectsResponseItemResourceConfig _copyWith({
@@ -128,163 +160,228 @@ class ListProjectsResponseItemResourceConfig implements SdkJsonModel {
     Object? functionZeroConfigFailover = sdkOmittedValue,
     Object? isNsnbDisabled = sdkOmittedValue,
     Object? elasticBuildMachine = sdkOmittedValue,
-  }) => ListProjectsResponseItemResourceConfig(
-    buildMachineElasticLastUpdated: identical(
-      buildMachineElasticLastUpdated,
-      sdkOmittedValue,
-    ) ? this.buildMachineElasticLastUpdated : buildMachineElasticLastUpdated as double?,
-    buildMachineElasticReason: identical(
-      buildMachineElasticReason,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticReason
-      : buildMachineElasticReason as ListProjectsResponseItemResourceConfigBuildMachineElasticReason?,
-    buildMachineElasticTransition: identical(
-      buildMachineElasticTransition,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticTransition
-      : buildMachineElasticTransition as ListProjectsResponseItemResourceConfigBuildMachineElasticTransition?,
-    buildMachineSelection: identical(
-      buildMachineSelection,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineSelection
-      : buildMachineSelection as ListProjectsResponseItemResourceConfigBuildMachineSelection?,
-    buildMachineType: identical(
-      buildMachineType,
-      sdkOmittedValue,
-    ) ? this.buildMachineType : buildMachineType as ListProjectsResponseItemResourceConfigBuildMachineType?,
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as ListProjectsResponseItemResourceConfigBuildQueue?,
-    elasticConcurrencyEnabled: identical(
-      elasticConcurrencyEnabled,
-      sdkOmittedValue,
-    )
-      ? this.elasticConcurrencyEnabled
-      : elasticConcurrencyEnabled as ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled?,
-    enableFunctionsBeta: identical(
-      enableFunctionsBeta,
-      sdkOmittedValue,
-    ) ? this.enableFunctionsBeta : enableFunctionsBeta as ListProjectsResponseItemResourceConfigEnableFunctionsBeta?,
-    fluid: identical(fluid, sdkOmittedValue) ? this.fluid : fluid as ListProjectsResponseItemResourceConfigFluid?,
-    functionDefaultMemoryType: identical(
-      functionDefaultMemoryType,
-      sdkOmittedValue,
-    )
-      ? this.functionDefaultMemoryType
-      : functionDefaultMemoryType as ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType?,
-    functionDefaultRegions: identical(
-      functionDefaultRegions,
-      sdkOmittedValue,
-    ) ? this.functionDefaultRegions : functionDefaultRegions as List<String>,
-    functionDefaultTimeout: identical(
-      functionDefaultTimeout,
-      sdkOmittedValue,
-    ) ? this.functionDefaultTimeout : functionDefaultTimeout as double?,
-    functionZeroConfigFailover: identical(
-      functionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.functionZeroConfigFailover
-      : functionZeroConfigFailover as ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover?,
-    isNsnbDisabled: identical(
-      isNsnbDisabled,
-      sdkOmittedValue,
-    ) ? this.isNsnbDisabled : isNsnbDisabled as ListProjectsResponseItemResourceConfigIsNSNBDisabled?,
-    elasticBuildMachine: identical(
-      elasticBuildMachine,
-      sdkOmittedValue,
-    ) ? this.elasticBuildMachine : elasticBuildMachine as ListProjectsResponseItemResourceConfigElasticBuildMachine?,
-  );
+  }) =>
+      ListProjectsResponseItemResourceConfig(
+        buildMachineElasticLastUpdated: identical(
+          buildMachineElasticLastUpdated,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticLastUpdated
+            : buildMachineElasticLastUpdated as double?,
+        buildMachineElasticReason: identical(
+          buildMachineElasticReason,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticReason
+            : buildMachineElasticReason
+                as ListProjectsResponseItemResourceConfigBuildMachineElasticReason?,
+        buildMachineElasticTransition: identical(
+          buildMachineElasticTransition,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticTransition
+            : buildMachineElasticTransition
+                as ListProjectsResponseItemResourceConfigBuildMachineElasticTransition?,
+        buildMachineSelection: identical(
+          buildMachineSelection,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineSelection
+            : buildMachineSelection
+                as ListProjectsResponseItemResourceConfigBuildMachineSelection?,
+        buildMachineType: identical(
+          buildMachineType,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineType
+            : buildMachineType
+                as ListProjectsResponseItemResourceConfigBuildMachineType?,
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue as ListProjectsResponseItemResourceConfigBuildQueue?,
+        elasticConcurrencyEnabled: identical(
+          elasticConcurrencyEnabled,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrencyEnabled
+            : elasticConcurrencyEnabled
+                as ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled?,
+        enableFunctionsBeta: identical(
+          enableFunctionsBeta,
+          sdkOmittedValue,
+        )
+            ? this.enableFunctionsBeta
+            : enableFunctionsBeta
+                as ListProjectsResponseItemResourceConfigEnableFunctionsBeta?,
+        fluid: identical(fluid, sdkOmittedValue)
+            ? this.fluid
+            : fluid as ListProjectsResponseItemResourceConfigFluid?,
+        functionDefaultMemoryType: identical(
+          functionDefaultMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultMemoryType
+            : functionDefaultMemoryType
+                as ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType?,
+        functionDefaultRegions: identical(
+          functionDefaultRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultRegions
+            : functionDefaultRegions as List<String>,
+        functionDefaultTimeout: identical(
+          functionDefaultTimeout,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultTimeout
+            : functionDefaultTimeout as double?,
+        functionZeroConfigFailover: identical(
+          functionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.functionZeroConfigFailover
+            : functionZeroConfigFailover
+                as ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover?,
+        isNsnbDisabled: identical(
+          isNsnbDisabled,
+          sdkOmittedValue,
+        )
+            ? this.isNsnbDisabled
+            : isNsnbDisabled
+                as ListProjectsResponseItemResourceConfigIsNSNBDisabled?,
+        elasticBuildMachine: identical(
+          elasticBuildMachine,
+          sdkOmittedValue,
+        )
+            ? this.elasticBuildMachine
+            : elasticBuildMachine
+                as ListProjectsResponseItemResourceConfigElasticBuildMachine?,
+      );
 
-  factory ListProjectsResponseItemResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemResourceConfig(
-    buildMachineElasticLastUpdated: (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
-    buildMachineElasticReason: json['buildMachineElasticReason'] != null
-      ? ListProjectsResponseItemResourceConfigBuildMachineElasticReason.fromJson(
-      json['buildMachineElasticReason'] as String
-    ) : null,
-    buildMachineElasticTransition: json['buildMachineElasticTransition'] != null
-      ? ListProjectsResponseItemResourceConfigBuildMachineElasticTransition.fromJson(
-      json['buildMachineElasticTransition'] as Map<String, dynamic>
-    ) : null,
-    buildMachineSelection: json['buildMachineSelection'] != null
-      ? ListProjectsResponseItemResourceConfigBuildMachineSelection.fromJson(json['buildMachineSelection'] as String)
-      : null,
-    buildMachineType: json['buildMachineType'] != null
-      ? ListProjectsResponseItemResourceConfigBuildMachineType.fromJson(json['buildMachineType'] as String)
-      : null,
-    buildQueue: json['buildQueue'] != null ? ListProjectsResponseItemResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
-      ? ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled.fromJson(
-      json['elasticConcurrencyEnabled'] as bool
-    ) : null,
-    enableFunctionsBeta: json['enableFunctionsBeta'] != null
-      ? ListProjectsResponseItemResourceConfigEnableFunctionsBeta.fromJson(json['enableFunctionsBeta'] as bool)
-      : null,
-    fluid: json['fluid'] != null ? ListProjectsResponseItemResourceConfigFluid.fromJson(json['fluid'] as bool) : null,
-    functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
-      ? ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType.fromJson(
-      json['functionDefaultMemoryType'] as String
-    ) : null,
-    functionDefaultRegions: sdkRequired<List<String>>(
-      (json['functionDefaultRegions'] as List?)?.map((e) => e as String).toList(),
-      'functionDefaultRegions',
-    ),
-    functionDefaultTimeout: (json['functionDefaultTimeout'] as num?)?.toDouble(),
-    functionZeroConfigFailover: json['functionZeroConfigFailover'] != null
-      ? ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover.fromJson(
-      json['functionZeroConfigFailover'] as bool
-    ) : null,
-    isNsnbDisabled: json['isNSNBDisabled'] != null
-      ? ListProjectsResponseItemResourceConfigIsNSNBDisabled.fromJson(json['isNSNBDisabled'] as bool)
-      : null,
-    elasticBuildMachine: json['elasticBuildMachine'] != null
-      ? ListProjectsResponseItemResourceConfigElasticBuildMachine.fromJson(
-      json['elasticBuildMachine'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ListProjectsResponseItemResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemResourceConfig(
+            buildMachineElasticLastUpdated:
+                (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
+            buildMachineElasticReason: json['buildMachineElasticReason'] != null
+                ? ListProjectsResponseItemResourceConfigBuildMachineElasticReason
+                    .fromJson(json['buildMachineElasticReason'] as String)
+                : null,
+            buildMachineElasticTransition: json[
+                        'buildMachineElasticTransition'] !=
+                    null
+                ? ListProjectsResponseItemResourceConfigBuildMachineElasticTransition
+                    .fromJson(json['buildMachineElasticTransition']
+                        as Map<String, dynamic>)
+                : null,
+            buildMachineSelection: json['buildMachineSelection'] != null
+                ? ListProjectsResponseItemResourceConfigBuildMachineSelection
+                    .fromJson(json['buildMachineSelection'] as String)
+                : null,
+            buildMachineType: json['buildMachineType'] != null
+                ? ListProjectsResponseItemResourceConfigBuildMachineType
+                    .fromJson(json['buildMachineType'] as String)
+                : null,
+            buildQueue: json['buildQueue'] != null
+                ? ListProjectsResponseItemResourceConfigBuildQueue.fromJson(
+                    json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
+                ? ListProjectsResponseItemResourceConfigElasticConcurrencyEnabled
+                    .fromJson(json['elasticConcurrencyEnabled'] as bool)
+                : null,
+            enableFunctionsBeta: json['enableFunctionsBeta'] != null
+                ? ListProjectsResponseItemResourceConfigEnableFunctionsBeta
+                    .fromJson(json['enableFunctionsBeta'] as bool)
+                : null,
+            fluid: json['fluid'] != null
+                ? ListProjectsResponseItemResourceConfigFluid.fromJson(
+                    json['fluid'] as bool)
+                : null,
+            functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
+                ? ListProjectsResponseItemResourceConfigFunctionDefaultMemoryType
+                    .fromJson(json['functionDefaultMemoryType'] as String)
+                : null,
+            functionDefaultRegions: sdkRequired<List<String>>(
+              (json['functionDefaultRegions'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'functionDefaultRegions',
+            ),
+            functionDefaultTimeout:
+                (json['functionDefaultTimeout'] as num?)?.toDouble(),
+            functionZeroConfigFailover: json['functionZeroConfigFailover'] !=
+                    null
+                ? ListProjectsResponseItemResourceConfigFunctionZeroConfigFailover
+                    .fromJson(json['functionZeroConfigFailover'] as bool)
+                : null,
+            isNsnbDisabled: json['isNSNBDisabled'] != null
+                ? ListProjectsResponseItemResourceConfigIsNSNBDisabled.fromJson(
+                    json['isNSNBDisabled'] as bool)
+                : null,
+            elasticBuildMachine: json['elasticBuildMachine'] != null
+                ? ListProjectsResponseItemResourceConfigElasticBuildMachine
+                    .fromJson(
+                        json['elasticBuildMachine'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildMachineElasticLastUpdated case final value?) 'buildMachineElasticLastUpdated': value,
-    if (buildMachineElasticReason case final value?) 'buildMachineElasticReason': value.toJson(),
-    if (buildMachineElasticTransition case final value?) 'buildMachineElasticTransition': value.toJson(),
-    if (buildMachineSelection case final value?) 'buildMachineSelection': value.toJson(),
-    if (buildMachineType case final value?) 'buildMachineType': value.toJson(),
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (elasticConcurrencyEnabled case final value?) 'elasticConcurrencyEnabled': value.toJson(),
-    if (enableFunctionsBeta case final value?) 'enableFunctionsBeta': value.toJson(),
-    if (fluid case final value?) 'fluid': value.toJson(),
-    if (functionDefaultMemoryType case final value?) 'functionDefaultMemoryType': value.toJson(),
-    'functionDefaultRegions': functionDefaultRegions,
-    if (functionDefaultTimeout case final value?) 'functionDefaultTimeout': value,
-    if (functionZeroConfigFailover case final value?) 'functionZeroConfigFailover': value.toJson(),
-    if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
-    if (elasticBuildMachine case final value?) 'elasticBuildMachine': value.toJson(),
-  };
+        if (buildMachineElasticLastUpdated case final value?)
+          'buildMachineElasticLastUpdated': value,
+        if (buildMachineElasticReason case final value?)
+          'buildMachineElasticReason': value.toJson(),
+        if (buildMachineElasticTransition case final value?)
+          'buildMachineElasticTransition': value.toJson(),
+        if (buildMachineSelection case final value?)
+          'buildMachineSelection': value.toJson(),
+        if (buildMachineType case final value?)
+          'buildMachineType': value.toJson(),
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (elasticConcurrencyEnabled case final value?)
+          'elasticConcurrencyEnabled': value.toJson(),
+        if (enableFunctionsBeta case final value?)
+          'enableFunctionsBeta': value.toJson(),
+        if (fluid case final value?) 'fluid': value.toJson(),
+        if (functionDefaultMemoryType case final value?)
+          'functionDefaultMemoryType': value.toJson(),
+        'functionDefaultRegions': functionDefaultRegions,
+        if (functionDefaultTimeout case final value?)
+          'functionDefaultTimeout': value,
+        if (functionZeroConfigFailover case final value?)
+          'functionZeroConfigFailover': value.toJson(),
+        if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
+        if (elasticBuildMachine case final value?)
+          'elasticBuildMachine': value.toJson(),
+      };
 }
 
 /// The checks to evaluate. An empty array means nothing is evaluated.
-class ListProjectsResponseItemRollingReleaseGateChecksItem implements SdkJsonModel {
+class ListProjectsResponseItemRollingReleaseGateChecksItem
+    implements SdkJsonModel {
   /// Request paths to ignore entirely — dropped from both the numerator (errors) and the denominator (total requests).
   /// Matched exactly against the request path with any query string removed; no prefix or glob matching. Defaults to
   /// `[]` when omitted.
   final List<String>? excludePaths;
+
   /// Response status codes to ignore entirely — dropped from both the numerator (errors) and the denominator (total
   /// requests). Defaults to `[]` when omitted.
   final List<double>? excludeStatusCodes;
+
   /// Seconds of ingest lag to allow for: the query's upper bound is `now() - this value`, so the check never reads a
   /// window that is still filling. Defaults to `30` when omitted.
   final double? ingestWatermarkSeconds;
+
   /// A run fails only when the canary's error rate is higher and its one-sided Fisher p-value is below this
   /// significance level. Defaults to `0.05`; lower values require stronger evidence.
   final double? significanceLevel;
+
   /// The metric this check evaluates.
   final ListProjectsResponseItemRollingReleaseGateChecksItemType type;
 
@@ -310,48 +407,70 @@ class ListProjectsResponseItemRollingReleaseGateChecksItem implements SdkJsonMod
     Object? ingestWatermarkSeconds = sdkOmittedValue,
     Object? significanceLevel = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseItemRollingReleaseGateChecksItem(
-    excludePaths: identical(excludePaths, sdkOmittedValue) ? this.excludePaths : excludePaths as List<String>?,
-    excludeStatusCodes: identical(
-      excludeStatusCodes,
-      sdkOmittedValue,
-    ) ? this.excludeStatusCodes : excludeStatusCodes as List<double>?,
-    ingestWatermarkSeconds: identical(
-      ingestWatermarkSeconds,
-      sdkOmittedValue,
-    ) ? this.ingestWatermarkSeconds : ingestWatermarkSeconds as double?,
-    significanceLevel: identical(
-      significanceLevel,
-      sdkOmittedValue,
-    ) ? this.significanceLevel : significanceLevel as double?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseItemRollingReleaseGateChecksItemType,
-  );
+  }) =>
+      ListProjectsResponseItemRollingReleaseGateChecksItem(
+        excludePaths: identical(excludePaths, sdkOmittedValue)
+            ? this.excludePaths
+            : excludePaths as List<String>?,
+        excludeStatusCodes: identical(
+          excludeStatusCodes,
+          sdkOmittedValue,
+        )
+            ? this.excludeStatusCodes
+            : excludeStatusCodes as List<double>?,
+        ingestWatermarkSeconds: identical(
+          ingestWatermarkSeconds,
+          sdkOmittedValue,
+        )
+            ? this.ingestWatermarkSeconds
+            : ingestWatermarkSeconds as double?,
+        significanceLevel: identical(
+          significanceLevel,
+          sdkOmittedValue,
+        )
+            ? this.significanceLevel
+            : significanceLevel as double?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as ListProjectsResponseItemRollingReleaseGateChecksItemType,
+      );
 
-  factory ListProjectsResponseItemRollingReleaseGateChecksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemRollingReleaseGateChecksItem(
-    excludePaths: (json['excludePaths'] as List?)?.map((e) => e as String).toList(),
-    excludeStatusCodes: (json['excludeStatusCodes'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    ingestWatermarkSeconds: (json['ingestWatermarkSeconds'] as num?)?.toDouble(),
-    significanceLevel: (json['significanceLevel'] as num?)?.toDouble(),
-    type: sdkRequired<ListProjectsResponseItemRollingReleaseGateChecksItemType>(
-      json['type'] != null
-        ? ListProjectsResponseItemRollingReleaseGateChecksItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseItemRollingReleaseGateChecksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemRollingReleaseGateChecksItem(
+            excludePaths: (json['excludePaths'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            excludeStatusCodes: (json['excludeStatusCodes'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            ingestWatermarkSeconds:
+                (json['ingestWatermarkSeconds'] as num?)?.toDouble(),
+            significanceLevel: (json['significanceLevel'] as num?)?.toDouble(),
+            type: sdkRequired<
+                ListProjectsResponseItemRollingReleaseGateChecksItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseItemRollingReleaseGateChecksItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (excludePaths case final value?) 'excludePaths': value,
-    if (excludeStatusCodes case final value?) 'excludeStatusCodes': value,
-    if (ingestWatermarkSeconds case final value?) 'ingestWatermarkSeconds': value,
-    if (significanceLevel case final value?) 'significanceLevel': value,
-    'type': type.toJson(),
-  };
+        if (excludePaths case final value?) 'excludePaths': value,
+        if (excludeStatusCodes case final value?) 'excludeStatusCodes': value,
+        if (ingestWatermarkSeconds case final value?)
+          'ingestWatermarkSeconds': value,
+        if (significanceLevel case final value?) 'significanceLevel': value,
+        'type': type.toJson(),
+      };
 }
 
 /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
@@ -359,14 +478,19 @@ class ListProjectsResponseItemRollingReleaseGateChecksItem implements SdkJsonMod
 class ListProjectsResponseItemRollingReleaseGate implements SdkJsonModel {
   /// What to do when the gate trips: pause the rollout, or roll it back.
   final ListProjectsResponseItemRollingReleaseGateAction action;
+
   /// The checks to evaluate. An empty array means nothing is evaluated.
   final List<ListProjectsResponseItemRollingReleaseGateChecksItem> checks;
+
   /// When true, a tripped gate is only reported — {@link action} is not taken.
   final ListProjectsResponseItemRollingReleaseGateDryRun dryRun;
+
   /// Whether automated gating is enabled for this project's rollouts.
   final ListProjectsResponseItemRollingReleaseGateEnabled enabled;
+
   /// How many failing evaluations within {@link windowSize} trip the gate. Defaults to `3` when omitted.
   final double? failureThreshold;
+
   /// How many of the most recent evaluations {@link failureThreshold} is counted against. Defaults to `5` when omitted.
   final double? windowSize;
 
@@ -395,67 +519,95 @@ class ListProjectsResponseItemRollingReleaseGate implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? failureThreshold = sdkOmittedValue,
     Object? windowSize = sdkOmittedValue,
-  }) => ListProjectsResponseItemRollingReleaseGate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemRollingReleaseGateAction,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    ) ? this.checks : checks as List<ListProjectsResponseItemRollingReleaseGateChecksItem>,
-    dryRun: identical(
-      dryRun,
-      sdkOmittedValue,
-    ) ? this.dryRun : dryRun as ListProjectsResponseItemRollingReleaseGateDryRun,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as ListProjectsResponseItemRollingReleaseGateEnabled,
-    failureThreshold: identical(
-      failureThreshold,
-      sdkOmittedValue,
-    ) ? this.failureThreshold : failureThreshold as double?,
-    windowSize: identical(windowSize, sdkOmittedValue) ? this.windowSize : windowSize as double?,
-  );
+  }) =>
+      ListProjectsResponseItemRollingReleaseGate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as ListProjectsResponseItemRollingReleaseGateAction,
+        checks: identical(
+          checks,
+          sdkOmittedValue,
+        )
+            ? this.checks
+            : checks
+                as List<ListProjectsResponseItemRollingReleaseGateChecksItem>,
+        dryRun: identical(
+          dryRun,
+          sdkOmittedValue,
+        )
+            ? this.dryRun
+            : dryRun as ListProjectsResponseItemRollingReleaseGateDryRun,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as ListProjectsResponseItemRollingReleaseGateEnabled,
+        failureThreshold: identical(
+          failureThreshold,
+          sdkOmittedValue,
+        )
+            ? this.failureThreshold
+            : failureThreshold as double?,
+        windowSize: identical(windowSize, sdkOmittedValue)
+            ? this.windowSize
+            : windowSize as double?,
+      );
 
-  factory ListProjectsResponseItemRollingReleaseGate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemRollingReleaseGate(
-    action: sdkRequired<ListProjectsResponseItemRollingReleaseGateAction>(
-      json['action'] != null
-        ? ListProjectsResponseItemRollingReleaseGateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    checks: sdkRequired<List<ListProjectsResponseItemRollingReleaseGateChecksItem>>(
-      (json['checks'] as List?)?.map(
-        (e) => ListProjectsResponseItemRollingReleaseGateChecksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'checks',
-    ),
-    dryRun: sdkRequired<ListProjectsResponseItemRollingReleaseGateDryRun>(
-      json['dryRun'] != null ? ListProjectsResponseItemRollingReleaseGateDryRun.fromJson(json['dryRun'] as bool) : null,
-      'dryRun',
-    ),
-    enabled: sdkRequired<ListProjectsResponseItemRollingReleaseGateEnabled>(
-      json['enabled'] != null
-        ? ListProjectsResponseItemRollingReleaseGateEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
-    windowSize: (json['windowSize'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseItemRollingReleaseGate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemRollingReleaseGate(
+            action:
+                sdkRequired<ListProjectsResponseItemRollingReleaseGateAction>(
+              json['action'] != null
+                  ? ListProjectsResponseItemRollingReleaseGateAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            checks: sdkRequired<
+                List<ListProjectsResponseItemRollingReleaseGateChecksItem>>(
+              (json['checks'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseItemRollingReleaseGateChecksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'checks',
+            ),
+            dryRun:
+                sdkRequired<ListProjectsResponseItemRollingReleaseGateDryRun>(
+              json['dryRun'] != null
+                  ? ListProjectsResponseItemRollingReleaseGateDryRun.fromJson(
+                      json['dryRun'] as bool)
+                  : null,
+              'dryRun',
+            ),
+            enabled:
+                sdkRequired<ListProjectsResponseItemRollingReleaseGateEnabled>(
+              json['enabled'] != null
+                  ? ListProjectsResponseItemRollingReleaseGateEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
+            windowSize: (json['windowSize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'checks': checks.map((item) => item.toJson()).toList(),
-    'dryRun': dryRun.toJson(),
-    'enabled': enabled.toJson(),
-    if (failureThreshold case final value?) 'failureThreshold': value,
-    if (windowSize case final value?) 'windowSize': value,
-  };
+        'action': action.toJson(),
+        'checks': checks.map((item) => item.toJson()).toList(),
+        'dryRun': dryRun.toJson(),
+        'enabled': enabled.toJson(),
+        if (failureThreshold case final value?) 'failureThreshold': value,
+        if (windowSize case final value?) 'windowSize': value,
+      };
 }
 
 /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
@@ -463,10 +615,15 @@ class ListProjectsResponseItemRollingReleaseGate implements SdkJsonModel {
 class ListProjectsResponseItemRollingReleaseStagesItem implements SdkJsonModel {
   /// Duration in minutes for automatic advancement to the next stage
   final double? duration;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final ListProjectsResponseItemRollingReleaseStagesItemLinearShift? linearShift;
+  final ListProjectsResponseItemRollingReleaseStagesItemLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final ListProjectsResponseItemRollingReleaseStagesItemRequireApproval? requireApproval;
+  final ListProjectsResponseItemRollingReleaseStagesItemRequireApproval?
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -480,7 +637,8 @@ class ListProjectsResponseItemRollingReleaseStagesItem implements SdkJsonModel {
   ListProjectsResponseItemRollingReleaseStagesItem Function({
     double? duration,
     ListProjectsResponseItemRollingReleaseStagesItemLinearShift? linearShift,
-    ListProjectsResponseItemRollingReleaseStagesItemRequireApproval? requireApproval,
+    ListProjectsResponseItemRollingReleaseStagesItemRequireApproval?
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -489,51 +647,74 @@ class ListProjectsResponseItemRollingReleaseStagesItem implements SdkJsonModel {
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => ListProjectsResponseItemRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as ListProjectsResponseItemRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as ListProjectsResponseItemRollingReleaseStagesItemRequireApproval?,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      ListProjectsResponseItemRollingReleaseStagesItem(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as ListProjectsResponseItemRollingReleaseStagesItemLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as ListProjectsResponseItemRollingReleaseStagesItemRequireApproval?,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory ListProjectsResponseItemRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    linearShift: json['linearShift'] != null
-      ? ListProjectsResponseItemRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: json['requireApproval'] != null
-      ? ListProjectsResponseItemRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-      : null,
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory ListProjectsResponseItemRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            linearShift: json['linearShift'] != null
+                ? ListProjectsResponseItemRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: json['requireApproval'] != null
+                ? ListProjectsResponseItemRollingReleaseStagesItemRequireApproval
+                    .fromJson(json['requireApproval'] as bool)
+                : null,
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (duration case final value?) 'duration': value,
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    if (requireApproval case final value?) 'requireApproval': value.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        if (duration case final value?) 'duration': value,
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        if (requireApproval case final value?)
+          'requireApproval': value.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
 class ListProjectsResponseItemRollingRelease implements SdkJsonModel {
   /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults
   /// to `false` when omitted.
-  final ListProjectsResponseItemRollingReleaseCanaryResponseHeader? canaryResponseHeader;
+  final ListProjectsResponseItemRollingReleaseCanaryResponseHeader?
+      canaryResponseHeader;
+
   /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
   /// `enabled: false`.
   final ListProjectsResponseItemRollingReleaseGate? gate;
+
   /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
   /// advancement rules. The final stage must always have targetPercentage: 100.
   final List<ListProjectsResponseItemRollingReleaseStagesItem>? stages;
+
   /// The environment that the release targets, currently only supports production. Adding in case we want to configure
   /// with alias groups or custom environments.
   final String target;
@@ -546,7 +727,8 @@ class ListProjectsResponseItemRollingRelease implements SdkJsonModel {
   });
 
   ListProjectsResponseItemRollingRelease Function({
-    ListProjectsResponseItemRollingReleaseCanaryResponseHeader? canaryResponseHeader,
+    ListProjectsResponseItemRollingReleaseCanaryResponseHeader?
+        canaryResponseHeader,
     ListProjectsResponseItemRollingReleaseGate? gate,
     List<ListProjectsResponseItemRollingReleaseStagesItem>? stages,
     String target,
@@ -557,38 +739,56 @@ class ListProjectsResponseItemRollingRelease implements SdkJsonModel {
     Object? gate = sdkOmittedValue,
     Object? stages = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => ListProjectsResponseItemRollingRelease(
-    canaryResponseHeader: identical(
-      canaryResponseHeader,
-      sdkOmittedValue,
-    ) ? this.canaryResponseHeader : canaryResponseHeader as ListProjectsResponseItemRollingReleaseCanaryResponseHeader?,
-    gate: identical(gate, sdkOmittedValue) ? this.gate : gate as ListProjectsResponseItemRollingReleaseGate?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<ListProjectsResponseItemRollingReleaseStagesItem>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      ListProjectsResponseItemRollingRelease(
+        canaryResponseHeader: identical(
+          canaryResponseHeader,
+          sdkOmittedValue,
+        )
+            ? this.canaryResponseHeader
+            : canaryResponseHeader
+                as ListProjectsResponseItemRollingReleaseCanaryResponseHeader?,
+        gate: identical(gate, sdkOmittedValue)
+            ? this.gate
+            : gate as ListProjectsResponseItemRollingReleaseGate?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages as List<ListProjectsResponseItemRollingReleaseStagesItem>?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory ListProjectsResponseItemRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemRollingRelease(
-    canaryResponseHeader: json['canaryResponseHeader'] != null
-      ? ListProjectsResponseItemRollingReleaseCanaryResponseHeader.fromJson(json['canaryResponseHeader'] as bool)
-      : null,
-    gate: json['gate'] != null
-      ? ListProjectsResponseItemRollingReleaseGate.fromJson(json['gate'] as Map<String, dynamic>)
-      : null,
-    stages: (json['stages'] as List?)?.map(
-      (e) => ListProjectsResponseItemRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory ListProjectsResponseItemRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemRollingRelease(
+            canaryResponseHeader: json['canaryResponseHeader'] != null
+                ? ListProjectsResponseItemRollingReleaseCanaryResponseHeader
+                    .fromJson(json['canaryResponseHeader'] as bool)
+                : null,
+            gate: json['gate'] != null
+                ? ListProjectsResponseItemRollingReleaseGate.fromJson(
+                    json['gate'] as Map<String, dynamic>)
+                : null,
+            stages: (json['stages'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseItemRollingReleaseStagesItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canaryResponseHeader case final value?) 'canaryResponseHeader': value.toJson(),
-    if (gate case final value?) 'gate': value.toJson(),
-    if (stages case final value?) 'stages': value.map((item) => item.toJson()).toList(),
-    'target': target,
-  };
+        if (canaryResponseHeader case final value?)
+          'canaryResponseHeader': value.toJson(),
+        if (gate case final value?) 'gate': value.toJson(),
+        if (stages case final value?)
+          'stages': value.map((item) => item.toJson()).toList(),
+        'target': target,
+      };
 }

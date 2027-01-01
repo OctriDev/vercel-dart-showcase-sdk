@@ -10,13 +10,17 @@ import '../types.dart';
 /// records rather than update one record individually. The response returns the identifiers of the records involved.
 ///
 /// [domain] The domain name
-Future<ReplaceDomainsByDomainRecordsResponse> replaceDomainsByDomainRecords(ClientConfig config,
-    {required String domain, RequestOptions? requestOptions}) async {
+Future<ReplaceDomainsByDomainRecordsResponse> replaceDomainsByDomainRecords(
+    ClientConfig config,
+    {required String domain,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<ReplaceDomainsByDomainRecordsResponse>(
           'PUT', '/domains/${SdkUtils.pathSegment('domain', domain)}/records',
           config: config,
           operationId: 'replaceDomainsByDomainRecords',
-          fromJsonRaw: (value) => ReplaceDomainsByDomainRecordsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ReplaceDomainsByDomainRecordsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -25,13 +29,16 @@ Future<ReplaceDomainsByDomainRecordsResponse> replaceDomainsByDomainRecords(Clie
 /// value, and other available properties. The response contains the requested record.
 ///
 /// [recordId] The unique ID of the DNS record
-Future<GetDomainsRecordsByRecordIdResponse> getDomainsRecordsByRecordId(ClientConfig config,
-    {required String recordId, RequestOptions? requestOptions}) async {
+Future<GetDomainsRecordsByRecordIdResponse> getDomainsRecordsByRecordId(
+    ClientConfig config,
+    {required String recordId,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainsRecordsByRecordIdResponse>('GET',
           '/domains/records/${SdkUtils.pathSegment('recordId', recordId)}',
           config: config,
           operationId: 'getDomainsRecordsByRecordId',
-          fromJsonRaw: (value) => GetDomainsRecordsByRecordIdResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainsRecordsByRecordIdResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -69,7 +76,8 @@ Future<GetDomainConfigResponse> getDomainConfig(ClientConfig config,
             'slug': slug
           },
           operationId: 'getDomainConfig',
-          fromJsonRaw: (value) => GetDomainConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDomainConfigResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -85,18 +93,19 @@ Future<GetDomainConfigResponse> getDomainConfig(ClientConfig config,
 /// [domain] The domain name to get the verification record for
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetDomainVerificationRecordResponse>
-    getDomainVerificationRecord(ClientConfig config,
-        {required String domain,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetDomainVerificationRecordResponse> getDomainVerificationRecord(
+    ClientConfig config,
+    {required String domain,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainVerificationRecordResponse>('GET',
           '/v9/domains/${SdkUtils.pathSegment('domain', domain)}/verification',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDomainVerificationRecord',
-          fromJsonRaw: (value) => GetDomainVerificationRecordResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainVerificationRecordResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -123,7 +132,8 @@ Future<ClaimDomainOwnershipResponse> claimDomainOwnership(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'claimDomainOwnership',
-          fromJsonRaw: (value) => ClaimDomainOwnershipResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ClaimDomainOwnershipResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -140,16 +150,17 @@ Future<ClaimDomainOwnershipResponse> claimDomainOwnership(ClientConfig config,
 /// [until] Get project domains created before this JavaScript timestamp.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetDomainProjectDomainsResponse>
-    getDomainProjectDomains(ClientConfig config,
-        {required String domain,
-        double? limit,
-        double? since,
-        double? until,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDomainProjectDomainsResponse>('GET',
+Future<GetDomainProjectDomainsResponse> getDomainProjectDomains(
+    ClientConfig config,
+    {required String domain,
+    double? limit,
+    double? since,
+    double? until,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetDomainProjectDomainsResponse>(
+          'GET',
           '/v1/domains/${SdkUtils.pathSegment('domain', domain)}'
               '/project-domains',
           config: config,
@@ -161,7 +172,8 @@ Future<GetDomainProjectDomainsResponse>
             'slug': slug
           },
           operationId: 'getDomainProjectDomains',
-          fromJsonRaw: (value) => GetDomainProjectDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDomainProjectDomainsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -184,7 +196,8 @@ Future<GetDomainsResponse> getDomains(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDomains',
-          fromJsonRaw: (value) => GetDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDomainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -217,7 +230,8 @@ Future<ListDomainsResponse> listDomains(ClientConfig config,
             'slug': slug
           },
           operationId: 'listDomains',
-          fromJsonRaw: (value) => ListDomainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListDomainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -235,19 +249,20 @@ Future<ListDomainsResponse> listDomains(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 /// [method] The domain operation to perform. It can be either `add` or
 ///   `move-in`.
-Future<CreateOrTransferDomainResponse>
-    createOrTransferDomain(ClientConfig config,
-        {String? teamId,
-        String? slug,
-        String? method,
-        RequestOptions? requestOptions}) async {
+Future<CreateOrTransferDomainResponse> createOrTransferDomain(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    String? method,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateOrTransferDomainResponse>(
           'POST', '/v7/domains',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'method': SdkUtils.optional(method)},
           operationId: 'createOrTransferDomain',
-          fromJsonRaw: (value) => CreateOrTransferDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateOrTransferDomainResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -300,7 +315,8 @@ Future<DeleteDomainResponse> deleteDomain(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteDomain',
-          fromJsonRaw: (value) => DeleteDomainResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteDomainResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

@@ -3,15 +3,19 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-class GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService implements SdkJsonModel {
+class GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService
+    implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;
   final String service;
+
   /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no
   /// longer required.
-  final GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceType? type;
+  final GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceType?
+      type;
 
-  const GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService({this.path, required this.service, this.type});
+  const GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService(
+      {this.path, required this.service, this.type});
 
   GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService Function({
     String? path,
@@ -23,55 +27,75 @@ class GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService implements
     Object? path = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceType?,
-  );
+  }) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService(
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        service: identical(service, sdkOmittedValue)
+            ? this.service
+            : service as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceType?,
+      );
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService(
-    path: json['path'] as String?,
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService(
+            path: json['path'] as String?,
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceType
+                    .fromJson(json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value,
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        if (path case final value?) 'path': value,
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteDestination extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteDestination
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteDestination();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteDestination.fromJson(Object? json) {
-    if (json is String) { return GetRoutesResponseWithDiffCountRoutesItemRouteDestinationString(json); }
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteDestination.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetRoutesResponseWithDiffCountRoutesItemRouteDestinationString(
+          json);
+    }
     try {
       return GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceModel(
-        GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService.fromJson(json as Map<String, dynamic>)
-      );
+          GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteDestination");
+    throw FormatException(
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteDestination");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteDestinationString
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteDestination {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteDestination {
   final String value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteDestinationString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteDestinationString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceModel
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteDestination {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteDestination {
   final GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetRoutesResponseWithDiffCountRoutesItemRouteDestinationServiceModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -3,33 +3,40 @@
 
 part of 'sandboxes_create.dart';
 
-sealed class CreateSandboxesV3RequestNetworkPolicyWithAllowAllow extends SdkUnion {
+sealed class CreateSandboxesV3RequestNetworkPolicyWithAllowAllow
+    extends SdkUnion {
   const CreateSandboxesV3RequestNetworkPolicyWithAllowAllow();
-  factory CreateSandboxesV3RequestNetworkPolicyWithAllowAllow.fromJson(Object? json) {
+  factory CreateSandboxesV3RequestNetworkPolicyWithAllowAllow.fromJson(
+      Object? json) {
     if (json is List) {
-      return CreateSandboxesV3RequestNetworkPolicyWithAllowAllowList(json.map((item) => item as String).toList());
+      return CreateSandboxesV3RequestNetworkPolicyWithAllowAllowList(
+          json.map((item) => item as String).toList());
     }
     if (json is Map) {
-      return CreateSandboxesV3RequestNetworkPolicyWithAllowAllowMap(
-        json.map(
-          (key, value) => MapEntry(key as String, (value as List).map((item) => item as Map<String, dynamic>).toList())
-        )
-      );
+      return CreateSandboxesV3RequestNetworkPolicyWithAllowAllowMap(json.map(
+          (key, value) => MapEntry(
+              key as String,
+              (value as List)
+                  .map((item) => item as Map<String, dynamic>)
+                  .toList())));
     }
-    throw FormatException("No variant matched for CreateSandboxesV3RequestNetworkPolicyWithAllowAllow");
+    throw FormatException(
+        "No variant matched for CreateSandboxesV3RequestNetworkPolicyWithAllowAllow");
   }
 }
 
 final class CreateSandboxesV3RequestNetworkPolicyWithAllowAllowList
-  extends CreateSandboxesV3RequestNetworkPolicyWithAllowAllow {
+    extends CreateSandboxesV3RequestNetworkPolicyWithAllowAllow {
   final List<String> value;
   const CreateSandboxesV3RequestNetworkPolicyWithAllowAllowList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSandboxesV3RequestNetworkPolicyWithAllowAllowMap
-  extends CreateSandboxesV3RequestNetworkPolicyWithAllowAllow {
+    extends CreateSandboxesV3RequestNetworkPolicyWithAllowAllow {
   final Map<String, List<Map<String, dynamic>>> value;
   const CreateSandboxesV3RequestNetworkPolicyWithAllowAllowMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

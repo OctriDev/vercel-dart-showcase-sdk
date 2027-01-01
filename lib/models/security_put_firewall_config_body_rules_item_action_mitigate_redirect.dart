@@ -3,11 +3,13 @@
 
 part of 'security_put.dart';
 
-class PutFirewallConfigBodyRulesItemActionMitigateRedirectObject implements SdkJsonModel {
+class PutFirewallConfigBodyRulesItemActionMitigateRedirectObject
+    implements SdkJsonModel {
   final String location;
   final bool permanent;
 
-  const PutFirewallConfigBodyRulesItemActionMitigateRedirectObject({required this.location, required this.permanent});
+  const PutFirewallConfigBodyRulesItemActionMitigateRedirectObject(
+      {required this.location, required this.permanent});
 
   PutFirewallConfigBodyRulesItemActionMitigateRedirectObject Function({
     String location,
@@ -17,39 +19,54 @@ class PutFirewallConfigBodyRulesItemActionMitigateRedirectObject implements SdkJ
   PutFirewallConfigBodyRulesItemActionMitigateRedirectObject _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => PutFirewallConfigBodyRulesItemActionMitigateRedirectObject(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(permanent, sdkOmittedValue) ? this.permanent : permanent as bool,
-  );
+  }) =>
+      PutFirewallConfigBodyRulesItemActionMitigateRedirectObject(
+        location: identical(location, sdkOmittedValue)
+            ? this.location
+            : location as String,
+        permanent: identical(permanent, sdkOmittedValue)
+            ? this.permanent
+            : permanent as bool,
+      );
 
-  factory PutFirewallConfigBodyRulesItemActionMitigateRedirectObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesItemActionMitigateRedirectObject(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<bool>(json['permanent'] as bool?, 'permanent'),
-  ), json);
+  factory PutFirewallConfigBodyRulesItemActionMitigateRedirectObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesItemActionMitigateRedirectObject(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent:
+                sdkRequired<bool>(json['permanent'] as bool?, 'permanent'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent,
-  };
+        'location': location,
+        'permanent': permanent,
+      };
 }
 
-sealed class PutFirewallConfigBodyRulesItemActionMitigateRedirect extends SdkUnion {
+sealed class PutFirewallConfigBodyRulesItemActionMitigateRedirect
+    extends SdkUnion {
   const PutFirewallConfigBodyRulesItemActionMitigateRedirect();
-  factory PutFirewallConfigBodyRulesItemActionMitigateRedirect.fromJson(Object? json) {
+  factory PutFirewallConfigBodyRulesItemActionMitigateRedirect.fromJson(
+      Object? json) {
     try {
       return PutFirewallConfigBodyRulesItemActionMitigateRedirectObjectModel(
-        PutFirewallConfigBodyRulesItemActionMitigateRedirectObject.fromJson(json as Map<String, dynamic>)
-      );
+          PutFirewallConfigBodyRulesItemActionMitigateRedirectObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for PutFirewallConfigBodyRulesItemActionMitigateRedirect");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigBodyRulesItemActionMitigateRedirect");
   }
 }
 
 final class PutFirewallConfigBodyRulesItemActionMitigateRedirectObjectModel
-  extends PutFirewallConfigBodyRulesItemActionMitigateRedirect {
+    extends PutFirewallConfigBodyRulesItemActionMitigateRedirect {
   final PutFirewallConfigBodyRulesItemActionMitigateRedirectObject value;
-  const PutFirewallConfigBodyRulesItemActionMitigateRedirectObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const PutFirewallConfigBodyRulesItemActionMitigateRedirectObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

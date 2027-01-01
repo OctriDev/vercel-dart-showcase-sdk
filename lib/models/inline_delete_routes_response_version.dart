@@ -8,18 +8,25 @@ part of 'inline.dart';
 class DeleteRoutesResponseVersion implements SdkJsonModel {
   /// The staging alias for previewing this version.
   final String? alias;
+
   /// The user who created this version.
   final String createdBy;
+
   /// Unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final DeleteRoutesResponseVersionIsLive? isLive;
+
   /// Whether this version is staged and not yet promoted to production.
   final DeleteRoutesResponseVersionIsStaging? isStaging;
+
   /// Timestamp of when this version was last modified.
   final double lastModified;
+
   /// The number of routing rules in this version.
   final double? ruleCount;
+
   /// The S3 key where the routing rules are stored.
   final String s3Key;
 
@@ -54,76 +61,113 @@ class DeleteRoutesResponseVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? ruleCount = sdkOmittedValue,
     Object? s3Key = sdkOmittedValue,
-  }) => DeleteRoutesResponseVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as DeleteRoutesResponseVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as DeleteRoutesResponseVersionIsStaging?,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    ruleCount: identical(ruleCount, sdkOmittedValue) ? this.ruleCount : ruleCount as double?,
-    s3Key: identical(s3Key, sdkOmittedValue) ? this.s3Key : s3Key as String,
-  );
+  }) =>
+      DeleteRoutesResponseVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as DeleteRoutesResponseVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as DeleteRoutesResponseVersionIsStaging?,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        ruleCount: identical(ruleCount, sdkOmittedValue)
+            ? this.ruleCount
+            : ruleCount as double?,
+        s3Key: identical(s3Key, sdkOmittedValue) ? this.s3Key : s3Key as String,
+      );
 
-  factory DeleteRoutesResponseVersion.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteRoutesResponseVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null ? DeleteRoutesResponseVersionIsLive.fromJson(json['isLive'] as bool) : null,
-    isStaging: json['isStaging'] != null
-      ? DeleteRoutesResponseVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    ruleCount: (json['ruleCount'] as num?)?.toDouble(),
-    s3Key: sdkRequired<String>(json['s3Key'] as String?, 's3Key'),
-  ), json);
+  factory DeleteRoutesResponseVersion.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRoutesResponseVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? DeleteRoutesResponseVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? DeleteRoutesResponseVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            ruleCount: (json['ruleCount'] as num?)?.toDouble(),
+            s3Key: sdkRequired<String>(json['s3Key'] as String?, 's3Key'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'lastModified': lastModified,
-    if (ruleCount case final value?) 'ruleCount': value,
-    's3Key': s3Key,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'lastModified': lastModified,
+        if (ruleCount case final value?) 'ruleCount': value,
+        's3Key': s3Key,
+      };
 }
 
 class DeleteRoutesResponse implements SdkJsonModel {
   final double deletedCount;
+
   /// A version of routing rules stored in S3.
   final DeleteRoutesResponseVersion version;
 
-  const DeleteRoutesResponse({required this.deletedCount, required this.version});
+  const DeleteRoutesResponse(
+      {required this.deletedCount, required this.version});
 
-  DeleteRoutesResponse Function({double deletedCount, DeleteRoutesResponseVersion version}) get copyWith => _copyWith;
+  DeleteRoutesResponse Function(
+      {double deletedCount,
+      DeleteRoutesResponseVersion version}) get copyWith => _copyWith;
 
   DeleteRoutesResponse _copyWith({
     Object? deletedCount = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => DeleteRoutesResponse(
-    deletedCount: identical(deletedCount, sdkOmittedValue) ? this.deletedCount : deletedCount as double,
-    version: identical(version, sdkOmittedValue) ? this.version : version as DeleteRoutesResponseVersion,
-  );
+  }) =>
+      DeleteRoutesResponse(
+        deletedCount: identical(deletedCount, sdkOmittedValue)
+            ? this.deletedCount
+            : deletedCount as double,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as DeleteRoutesResponseVersion,
+      );
 
-  factory DeleteRoutesResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteRoutesResponse(
-    deletedCount: sdkRequired<double>((json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
-    version: sdkRequired<DeleteRoutesResponseVersion>(
-      json['version'] != null ? DeleteRoutesResponseVersion.fromJson(json['version'] as Map<String, dynamic>) : null,
-      'version',
-    ),
-  ), json);
+  factory DeleteRoutesResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRoutesResponse(
+            deletedCount: sdkRequired<double>(
+                (json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
+            version: sdkRequired<DeleteRoutesResponseVersion>(
+              json['version'] != null
+                  ? DeleteRoutesResponseVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deletedCount': deletedCount,
-    'version': version.toJson(),
-  };
+        'deletedCount': deletedCount,
+        'version': version.toJson(),
+      };
 }
 
 class EditRouteRequestBodyRouteRouteHasItem implements SdkJsonModel {
@@ -131,7 +175,8 @@ class EditRouteRequestBodyRouteRouteHasItem implements SdkJsonModel {
   final String? key;
   final String? value;
 
-  const EditRouteRequestBodyRouteRouteHasItem({this.type, this.key, this.value});
+  const EditRouteRequestBodyRouteRouteHasItem(
+      {this.type, this.key, this.value});
 
   EditRouteRequestBodyRouteRouteHasItem Function({
     EditRouteRequestBodyRouteRouteHasItemType? type,
@@ -143,25 +188,35 @@ class EditRouteRequestBodyRouteRouteHasItem implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => EditRouteRequestBodyRouteRouteHasItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditRouteRequestBodyRouteRouteHasItemType?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      EditRouteRequestBodyRouteRouteHasItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditRouteRequestBodyRouteRouteHasItemType?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory EditRouteRequestBodyRouteRouteHasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteRequestBodyRouteRouteHasItem(
-    type: json['type'] != null ? EditRouteRequestBodyRouteRouteHasItemType.fromJson(json['type'] as String) : null,
-    key: json['key'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory EditRouteRequestBodyRouteRouteHasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteRequestBodyRouteRouteHasItem(
+            type: json['type'] != null
+                ? EditRouteRequestBodyRouteRouteHasItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            key: json['key'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value.toJson(),
-    if (key case final value?) 'key': value,
-    if (value case final value?) 'value': value,
-  };
+        if (type case final value?) 'type': value.toJson(),
+        if (key case final value?) 'key': value,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class EditRouteRequestBodyRouteRouteMissingItem implements SdkJsonModel {
@@ -169,7 +224,8 @@ class EditRouteRequestBodyRouteRouteMissingItem implements SdkJsonModel {
   final String? key;
   final String? value;
 
-  const EditRouteRequestBodyRouteRouteMissingItem({this.type, this.key, this.value});
+  const EditRouteRequestBodyRouteRouteMissingItem(
+      {this.type, this.key, this.value});
 
   EditRouteRequestBodyRouteRouteMissingItem Function({
     EditRouteRequestBodyRouteRouteMissingItemType? type,
@@ -181,25 +237,35 @@ class EditRouteRequestBodyRouteRouteMissingItem implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => EditRouteRequestBodyRouteRouteMissingItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditRouteRequestBodyRouteRouteMissingItemType?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      EditRouteRequestBodyRouteRouteMissingItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditRouteRequestBodyRouteRouteMissingItemType?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory EditRouteRequestBodyRouteRouteMissingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteRequestBodyRouteRouteMissingItem(
-    type: json['type'] != null ? EditRouteRequestBodyRouteRouteMissingItemType.fromJson(json['type'] as String) : null,
-    key: json['key'] as String?,
-    value: json['value'] as String?,
-  ), json);
+  factory EditRouteRequestBodyRouteRouteMissingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteRequestBodyRouteRouteMissingItem(
+            type: json['type'] != null
+                ? EditRouteRequestBodyRouteRouteMissingItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            key: json['key'] as String?,
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value.toJson(),
-    if (key case final value?) 'key': value,
-    if (value case final value?) 'value': value,
-  };
+        if (type case final value?) 'type': value.toJson(),
+        if (key case final value?) 'key': value,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class EditRouteRequestBodyRouteRouteTransformsItem implements SdkJsonModel {
@@ -209,7 +275,8 @@ class EditRouteRequestBodyRouteRouteTransformsItem implements SdkJsonModel {
   final dynamic args;
   final List<String>? env;
 
-  const EditRouteRequestBodyRouteRouteTransformsItem({this.type, this.op, this.target, this.args, this.env});
+  const EditRouteRequestBodyRouteRouteTransformsItem(
+      {this.type, this.op, this.target, this.args, this.env});
 
   EditRouteRequestBodyRouteRouteTransformsItem Function({
     EditRouteRequestBodyRouteRouteTransformsItemType? type,
@@ -225,33 +292,49 @@ class EditRouteRequestBodyRouteRouteTransformsItem implements SdkJsonModel {
     Object? target = sdkOmittedValue,
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
-  }) => EditRouteRequestBodyRouteRouteTransformsItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditRouteRequestBodyRouteRouteTransformsItemType?,
-    op: identical(op, sdkOmittedValue) ? this.op : op as EditRouteRequestBodyRouteRouteTransformsItemOp?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as Map<String, dynamic>?,
-    args: identical(args, sdkOmittedValue) ? this.args : args as dynamic,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-  );
+  }) =>
+      EditRouteRequestBodyRouteRouteTransformsItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditRouteRequestBodyRouteRouteTransformsItemType?,
+        op: identical(op, sdkOmittedValue)
+            ? this.op
+            : op as EditRouteRequestBodyRouteRouteTransformsItemOp?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as Map<String, dynamic>?,
+        args: identical(args, sdkOmittedValue) ? this.args : args as dynamic,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
+      );
 
-  factory EditRouteRequestBodyRouteRouteTransformsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteRequestBodyRouteRouteTransformsItem(
-    type: json['type'] != null
-      ? EditRouteRequestBodyRouteRouteTransformsItemType.fromJson(json['type'] as String)
-      : null,
-    op: json['op'] != null ? EditRouteRequestBodyRouteRouteTransformsItemOp.fromJson(json['op'] as String) : null,
-    target: json['target'] == null ? null : json['target'] as Map<String, dynamic>,
-    args: json['args'],
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory EditRouteRequestBodyRouteRouteTransformsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteRequestBodyRouteRouteTransformsItem(
+            type: json['type'] != null
+                ? EditRouteRequestBodyRouteRouteTransformsItemType.fromJson(
+                    json['type'] as String)
+                : null,
+            op: json['op'] != null
+                ? EditRouteRequestBodyRouteRouteTransformsItemOp.fromJson(
+                    json['op'] as String)
+                : null,
+            target: json['target'] == null
+                ? null
+                : json['target'] as Map<String, dynamic>,
+            args: json['args'],
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (type case final value?) 'type': value.toJson(),
-    if (op case final value?) 'op': value.toJson(),
-    if (target case final value?) 'target': value,
-    if (args case final value?) 'args': value,
-    if (env case final value?) 'env': value,
-  };
+        if (type case final value?) 'type': value.toJson(),
+        if (op case final value?) 'op': value.toJson(),
+        if (target case final value?) 'target': value,
+        if (args case final value?) 'args': value,
+        if (env case final value?) 'env': value,
+      };
 }
 
 class EditRouteRequestBodyRouteRoute implements SdkJsonModel {
@@ -299,58 +382,85 @@ class EditRouteRequestBodyRouteRoute implements SdkJsonModel {
     Object? missing = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
     Object? respectOriginCacheControl = sdkOmittedValue,
-  }) => EditRouteRequestBodyRouteRoute(
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, dynamic>?,
-    caseSensitive: identical(caseSensitive, sdkOmittedValue) ? this.caseSensitive : caseSensitive as bool?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as int?,
-    has: identical(has, sdkOmittedValue) ? this.has : has as List<EditRouteRequestBodyRouteRouteHasItem>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    ) ? this.missing : missing as List<EditRouteRequestBodyRouteRouteMissingItem>?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    ) ? this.transforms : transforms as List<EditRouteRequestBodyRouteRouteTransformsItem>?,
-    respectOriginCacheControl: identical(
-      respectOriginCacheControl,
-      sdkOmittedValue,
-    ) ? this.respectOriginCacheControl : respectOriginCacheControl as bool?,
-  );
+  }) =>
+      EditRouteRequestBodyRouteRoute(
+        src: identical(src, sdkOmittedValue) ? this.src : src as String,
+        dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, dynamic>?,
+        caseSensitive: identical(caseSensitive, sdkOmittedValue)
+            ? this.caseSensitive
+            : caseSensitive as bool?,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as int?,
+        has: identical(has, sdkOmittedValue)
+            ? this.has
+            : has as List<EditRouteRequestBodyRouteRouteHasItem>?,
+        missing: identical(
+          missing,
+          sdkOmittedValue,
+        )
+            ? this.missing
+            : missing as List<EditRouteRequestBodyRouteRouteMissingItem>?,
+        transforms: identical(
+          transforms,
+          sdkOmittedValue,
+        )
+            ? this.transforms
+            : transforms as List<EditRouteRequestBodyRouteRouteTransformsItem>?,
+        respectOriginCacheControl: identical(
+          respectOriginCacheControl,
+          sdkOmittedValue,
+        )
+            ? this.respectOriginCacheControl
+            : respectOriginCacheControl as bool?,
+      );
 
   factory EditRouteRequestBodyRouteRoute.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteRequestBodyRouteRoute(
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    dest: json['dest'] as String?,
-    headers: json['headers'] == null ? null : json['headers'] as Map<String, dynamic>,
-    caseSensitive: json['caseSensitive'] as bool?,
-    status: (json['status'] as num?)?.toInt(),
-    has: (json['has'] as List?)?.map(
-      (e) => EditRouteRequestBodyRouteRouteHasItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    missing: (json['missing'] as List?)?.map(
-      (e) => EditRouteRequestBodyRouteRouteMissingItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => EditRouteRequestBodyRouteRouteTransformsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    respectOriginCacheControl: json['respectOriginCacheControl'] as bool?,
-  ), json);
+      sdkKeepRawJson(
+          EditRouteRequestBodyRouteRoute(
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            dest: json['dest'] as String?,
+            headers: json['headers'] == null
+                ? null
+                : json['headers'] as Map<String, dynamic>,
+            caseSensitive: json['caseSensitive'] as bool?,
+            status: (json['status'] as num?)?.toInt(),
+            has: (json['has'] as List?)
+                ?.map((e) => EditRouteRequestBodyRouteRouteHasItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) => EditRouteRequestBodyRouteRouteMissingItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) =>
+                    EditRouteRequestBodyRouteRouteTransformsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            respectOriginCacheControl:
+                json['respectOriginCacheControl'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'src': src,
-    if (dest case final value?) 'dest': value,
-    if (headers case final value?) 'headers': value,
-    if (caseSensitive case final value?) 'caseSensitive': value,
-    if (status case final value?) 'status': value,
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-    if (respectOriginCacheControl case final value?) 'respectOriginCacheControl': value,
-  };
+        'src': src,
+        if (dest case final value?) 'dest': value,
+        if (headers case final value?) 'headers': value,
+        if (caseSensitive case final value?) 'caseSensitive': value,
+        if (status case final value?) 'status': value,
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+        if (respectOriginCacheControl case final value?)
+          'respectOriginCacheControl': value,
+      };
 }
 
 /// The full route object to replace the existing route with
@@ -358,6 +468,7 @@ class EditRouteRequestBodyRoute implements SdkJsonModel {
   final String name;
   final String? description;
   final bool? enabled;
+
   /// Pattern syntax type. If not provided, inferred from pattern.
   final EditRouteRequestBodyRouteSrcSyntax? srcSyntax;
   final EditRouteRequestBodyRouteRoute route;
@@ -384,36 +495,52 @@ class EditRouteRequestBodyRoute implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? srcSyntax = sdkOmittedValue,
     Object? route = sdkOmittedValue,
-  }) => EditRouteRequestBodyRoute(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool?,
-    srcSyntax: identical(
-      srcSyntax,
-      sdkOmittedValue,
-    ) ? this.srcSyntax : srcSyntax as EditRouteRequestBodyRouteSrcSyntax?,
-    route: identical(route, sdkOmittedValue) ? this.route : route as EditRouteRequestBodyRouteRoute,
-  );
+  }) =>
+      EditRouteRequestBodyRoute(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool?,
+        srcSyntax: identical(
+          srcSyntax,
+          sdkOmittedValue,
+        )
+            ? this.srcSyntax
+            : srcSyntax as EditRouteRequestBodyRouteSrcSyntax?,
+        route: identical(route, sdkOmittedValue)
+            ? this.route
+            : route as EditRouteRequestBodyRouteRoute,
+      );
 
-  factory EditRouteRequestBodyRoute.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditRouteRequestBodyRoute(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    description: json['description'] as String?,
-    enabled: json['enabled'] as bool?,
-    srcSyntax: json['srcSyntax'] != null
-      ? EditRouteRequestBodyRouteSrcSyntax.fromJson(json['srcSyntax'] as String)
-      : null,
-    route: sdkRequired<EditRouteRequestBodyRouteRoute>(
-      json['route'] != null ? EditRouteRequestBodyRouteRoute.fromJson(json['route'] as Map<String, dynamic>) : null,
-      'route',
-    ),
-  ), json);
+  factory EditRouteRequestBodyRoute.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteRequestBodyRoute(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            description: json['description'] as String?,
+            enabled: json['enabled'] as bool?,
+            srcSyntax: json['srcSyntax'] != null
+                ? EditRouteRequestBodyRouteSrcSyntax.fromJson(
+                    json['srcSyntax'] as String)
+                : null,
+            route: sdkRequired<EditRouteRequestBodyRouteRoute>(
+              json['route'] != null
+                  ? EditRouteRequestBodyRouteRoute.fromJson(
+                      json['route'] as Map<String, dynamic>)
+                  : null,
+              'route',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    if (description case final value?) 'description': value,
-    if (enabled case final value?) 'enabled': value,
-    if (srcSyntax case final value?) 'srcSyntax': value.toJson(),
-    'route': route.toJson(),
-  };
+        'name': name,
+        if (description case final value?) 'description': value,
+        if (enabled case final value?) 'enabled': value,
+        if (srcSyntax case final value?) 'srcSyntax': value.toJson(),
+        'route': route.toJson(),
+      };
 }

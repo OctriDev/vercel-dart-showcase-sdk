@@ -4,7 +4,8 @@
 part of 'user.dart';
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId implements SdkJsonModel {
+class UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId
+    implements SdkJsonModel {
   final String? projectId;
   final String projectName;
 
@@ -18,25 +19,35 @@ class UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId implem
     String projectName,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId _copyWith({
+  UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId
+      _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId(
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String?,
+            projectName: identical(projectName, sdkOmittedValue)
+                ? this.projectName
+                : projectName as String,
+          );
 
-  factory UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId(
-    projectId: json['projectId'] as String?,
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId(
+            projectId: json['projectId'] as String?,
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (projectId case final value?) 'projectId': value,
-    'projectName': projectName,
-  };
+        if (projectId case final value?) 'projectId': value,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -44,28 +55,39 @@ class UserEventPayloadWithAvatar implements SdkJsonModel {
   final String? avatar;
   final String organizationId;
 
-  const UserEventPayloadWithAvatar({required this.avatar, required this.organizationId});
+  const UserEventPayloadWithAvatar(
+      {required this.avatar, required this.organizationId});
 
-  UserEventPayloadWithAvatar Function({String? avatar, String organizationId}) get copyWith => _copyWith;
+  UserEventPayloadWithAvatar Function({String? avatar, String organizationId})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithAvatar _copyWith({
     Object? avatar = sdkOmittedValue,
     Object? organizationId = sdkOmittedValue,
-  }) => UserEventPayloadWithAvatar(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-  );
+  }) =>
+      UserEventPayloadWithAvatar(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+      );
 
-  factory UserEventPayloadWithAvatar.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithAvatar(
-    avatar: json['avatar'] as String?,
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-  ), json);
+  factory UserEventPayloadWithAvatar.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAvatar(
+            avatar: json['avatar'] as String?,
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'avatar': avatar,
-    'organizationId': organizationId,
-  };
+        'avatar': avatar,
+        'organizationId': organizationId,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -94,36 +116,47 @@ class UserEventPayloadWithRootTeamId implements SdkJsonModel {
     Object? organizationId = sdkOmittedValue,
     Object? rootTeamId = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => UserEventPayloadWithRootTeamId(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    rootTeamId: identical(rootTeamId, sdkOmittedValue) ? this.rootTeamId : rootTeamId as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      UserEventPayloadWithRootTeamId(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        rootTeamId: identical(rootTeamId, sdkOmittedValue)
+            ? this.rootTeamId
+            : rootTeamId as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
   factory UserEventPayloadWithRootTeamId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRootTeamId(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    rootTeamId: sdkRequired<String>(json['rootTeamId'] as String?, 'rootTeamId'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithRootTeamId(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            rootTeamId: sdkRequired<String>(
+                json['rootTeamId'] as String?, 'rootTeamId'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'organizationId': organizationId,
-    'rootTeamId': rootTeamId,
-    'slug': slug,
-  };
+        'name': name,
+        'organizationId': organizationId,
+        'rootTeamId': rootTeamId,
+        'slug': slug,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyDirectoryIdAndOrganizationId implements SdkJsonModel {
+class UserEventPayloadWithOnlyDirectoryIdAndOrganizationId
+    implements SdkJsonModel {
   final String directoryId;
   final String organizationId;
 
-  const UserEventPayloadWithOnlyDirectoryIdAndOrganizationId({required this.directoryId, required this.organizationId});
+  const UserEventPayloadWithOnlyDirectoryIdAndOrganizationId(
+      {required this.directoryId, required this.organizationId});
 
   UserEventPayloadWithOnlyDirectoryIdAndOrganizationId Function({
     String directoryId,
@@ -133,60 +166,81 @@ class UserEventPayloadWithOnlyDirectoryIdAndOrganizationId implements SdkJsonMod
   UserEventPayloadWithOnlyDirectoryIdAndOrganizationId _copyWith({
     Object? directoryId = sdkOmittedValue,
     Object? organizationId = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyDirectoryIdAndOrganizationId(
-    directoryId: identical(directoryId, sdkOmittedValue) ? this.directoryId : directoryId as String,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyDirectoryIdAndOrganizationId(
+        directoryId: identical(directoryId, sdkOmittedValue)
+            ? this.directoryId
+            : directoryId as String,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+      );
 
-  factory UserEventPayloadWithOnlyDirectoryIdAndOrganizationId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyDirectoryIdAndOrganizationId(
-    directoryId: sdkRequired<String>(json['directoryId'] as String?, 'directoryId'),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-  ), json);
+  factory UserEventPayloadWithOnlyDirectoryIdAndOrganizationId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyDirectoryIdAndOrganizationId(
+            directoryId: sdkRequired<String>(
+                json['directoryId'] as String?, 'directoryId'),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'directoryId': directoryId,
-    'organizationId': organizationId,
-  };
+        'directoryId': directoryId,
+        'organizationId': organizationId,
+      };
 }
 
 class UserEventPayloadWithGroupNameNextTeamsValue implements SdkJsonModel {
-  final List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem> teamRoles;
+  final List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem>
+      teamRoles;
 
   const UserEventPayloadWithGroupNameNextTeamsValue({required this.teamRoles});
 
-  UserEventPayloadWithGroupNameNextTeamsValue Function({
-    List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem> teamRoles
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithGroupNameNextTeamsValue Function(
+      {List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem>
+          teamRoles}) get copyWith => _copyWith;
 
   UserEventPayloadWithGroupNameNextTeamsValue _copyWith(
-    {Object? teamRoles = sdkOmittedValue}
-  ) => UserEventPayloadWithGroupNameNextTeamsValue(
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem>,
-  );
+          {Object? teamRoles = sdkOmittedValue}) =>
+      UserEventPayloadWithGroupNameNextTeamsValue(
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<
+                UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem>,
+      );
 
-  factory UserEventPayloadWithGroupNameNextTeamsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGroupNameNextTeamsValue(
-    teamRoles: sdkRequired<List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem>>(
-      (json['teamRoles'] as List?)?.map(
-        (e) => UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem.fromJson(e as String)
-      ).toList(),
-      'teamRoles',
-    ),
-  ), json);
+  factory UserEventPayloadWithGroupNameNextTeamsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithGroupNameNextTeamsValue(
+            teamRoles: sdkRequired<
+                List<UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem>>(
+              (json['teamRoles'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithGroupNameNextTeamsValueTeamRolesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'teamRoles',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
-  };
+        'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UserEventPayloadWithGroupNameNext implements SdkJsonModel {
-  final List<UserEventPayloadWithGroupNameNextOrganizationPermissionsItem> organizationPermissions;
+  final List<UserEventPayloadWithGroupNameNextOrganizationPermissionsItem>
+      organizationPermissions;
   final List<UserEventPayloadWithGroupNameNextTeamRolesItem> teamRoles;
   final Map<String, UserEventPayloadWithGroupNameNextTeamsValue> teams;
 
@@ -197,7 +251,8 @@ class UserEventPayloadWithGroupNameNext implements SdkJsonModel {
   });
 
   UserEventPayloadWithGroupNameNext Function({
-    List<UserEventPayloadWithGroupNameNextOrganizationPermissionsItem> organizationPermissions,
+    List<UserEventPayloadWithGroupNameNextOrganizationPermissionsItem>
+        organizationPermissions,
     List<UserEventPayloadWithGroupNameNextTeamRolesItem> teamRoles,
     Map<String, UserEventPayloadWithGroupNameNextTeamsValue> teams,
   }) get copyWith => _copyWith;
@@ -206,54 +261,74 @@ class UserEventPayloadWithGroupNameNext implements SdkJsonModel {
     Object? organizationPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? teams = sdkOmittedValue,
-  }) => UserEventPayloadWithGroupNameNext(
-    organizationPermissions: identical(
-      organizationPermissions,
-      sdkOmittedValue,
-    )
-      ? this.organizationPermissions
-      : organizationPermissions as List<UserEventPayloadWithGroupNameNextOrganizationPermissionsItem>,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<UserEventPayloadWithGroupNameNextTeamRolesItem>,
-    teams: identical(
-      teams,
-      sdkOmittedValue,
-    ) ? this.teams : teams as Map<String, UserEventPayloadWithGroupNameNextTeamsValue>,
-  );
-
-  factory UserEventPayloadWithGroupNameNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGroupNameNext(
-    organizationPermissions: sdkRequired<List<UserEventPayloadWithGroupNameNextOrganizationPermissionsItem>>(
-      (json['organizationPermissions'] as List?)?.map(
-        (e) => UserEventPayloadWithGroupNameNextOrganizationPermissionsItem.fromJson(e as String)
-      ).toList(),
-      'organizationPermissions',
-    ),
-    teamRoles: sdkRequired<List<UserEventPayloadWithGroupNameNextTeamRolesItem>>(
-      (json['teamRoles'] as List?)?.map(
-        (e) => UserEventPayloadWithGroupNameNextTeamRolesItem.fromJson(e as String)
-      ).toList(),
-      'teamRoles',
-    ),
-    teams: sdkRequired<Map<String, UserEventPayloadWithGroupNameNextTeamsValue>>(
-      json['teams'] == null ? null : Map<String, dynamic>.from(json['teams'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          UserEventPayloadWithGroupNameNextTeamsValue.fromJson(value as Map<String, dynamic>),
+  }) =>
+      UserEventPayloadWithGroupNameNext(
+        organizationPermissions: identical(
+          organizationPermissions,
+          sdkOmittedValue,
         )
-      ),
-      'teams',
-    ),
-  ), json);
+            ? this.organizationPermissions
+            : organizationPermissions as List<
+                UserEventPayloadWithGroupNameNextOrganizationPermissionsItem>,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<UserEventPayloadWithGroupNameNextTeamRolesItem>,
+        teams: identical(
+          teams,
+          sdkOmittedValue,
+        )
+            ? this.teams
+            : teams as Map<String, UserEventPayloadWithGroupNameNextTeamsValue>,
+      );
+
+  factory UserEventPayloadWithGroupNameNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithGroupNameNext(
+            organizationPermissions: sdkRequired<
+                List<
+                    UserEventPayloadWithGroupNameNextOrganizationPermissionsItem>>(
+              (json['organizationPermissions'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithGroupNameNextOrganizationPermissionsItem
+                          .fromJson(e as String))
+                  .toList(),
+              'organizationPermissions',
+            ),
+            teamRoles: sdkRequired<
+                List<UserEventPayloadWithGroupNameNextTeamRolesItem>>(
+              (json['teamRoles'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithGroupNameNextTeamRolesItem.fromJson(
+                          e as String))
+                  .toList(),
+              'teamRoles',
+            ),
+            teams: sdkRequired<
+                Map<String, UserEventPayloadWithGroupNameNextTeamsValue>>(
+              json['teams'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['teams'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            UserEventPayloadWithGroupNameNextTeamsValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'teams',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'organizationPermissions': organizationPermissions.map((item) => item.toJson()).toList(),
-    'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
-    'teams': teams.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'organizationPermissions':
+            organizationPermissions.map((item) => item.toJson()).toList(),
+        'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
+        'teams': teams.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -286,38 +361,59 @@ class UserEventPayloadWithGroupName implements SdkJsonModel {
     Object? groupName = sdkOmittedValue,
     Object? next = sdkOmittedValue,
     Object? organizationId = sdkOmittedValue,
-  }) => UserEventPayloadWithGroupName(
-    directoryGroupId: identical(directoryGroupId, sdkOmittedValue) ? this.directoryGroupId : directoryGroupId as String,
-    directoryId: identical(directoryId, sdkOmittedValue) ? this.directoryId : directoryId as String,
-    groupName: identical(groupName, sdkOmittedValue) ? this.groupName : groupName as String,
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithGroupNameNext,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-  );
+  }) =>
+      UserEventPayloadWithGroupName(
+        directoryGroupId: identical(directoryGroupId, sdkOmittedValue)
+            ? this.directoryGroupId
+            : directoryGroupId as String,
+        directoryId: identical(directoryId, sdkOmittedValue)
+            ? this.directoryId
+            : directoryId as String,
+        groupName: identical(groupName, sdkOmittedValue)
+            ? this.groupName
+            : groupName as String,
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithGroupNameNext,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+      );
 
   factory UserEventPayloadWithGroupName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGroupName(
-    directoryGroupId: sdkRequired<String>(json['directoryGroupId'] as String?, 'directoryGroupId'),
-    directoryId: sdkRequired<String>(json['directoryId'] as String?, 'directoryId'),
-    groupName: sdkRequired<String>(json['groupName'] as String?, 'groupName'),
-    next: sdkRequired<UserEventPayloadWithGroupNameNext>(
-      json['next'] != null ? UserEventPayloadWithGroupNameNext.fromJson(json['next'] as Map<String, dynamic>) : null,
-      'next',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithGroupName(
+            directoryGroupId: sdkRequired<String>(
+                json['directoryGroupId'] as String?, 'directoryGroupId'),
+            directoryId: sdkRequired<String>(
+                json['directoryId'] as String?, 'directoryId'),
+            groupName:
+                sdkRequired<String>(json['groupName'] as String?, 'groupName'),
+            next: sdkRequired<UserEventPayloadWithGroupNameNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithGroupNameNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'directoryGroupId': directoryGroupId,
-    'directoryId': directoryId,
-    'groupName': groupName,
-    'next': next.toJson(),
-    'organizationId': organizationId,
-  };
+        'directoryGroupId': directoryGroupId,
+        'directoryId': directoryId,
+        'groupName': groupName,
+        'next': next.toJson(),
+        'organizationId': organizationId,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithDirectoryGroupIdWithoutGroupName implements SdkJsonModel {
+class UserEventPayloadWithDirectoryGroupIdWithoutGroupName
+    implements SdkJsonModel {
   final String directoryGroupId;
   final String directoryId;
   final String organizationId;
@@ -338,31 +434,45 @@ class UserEventPayloadWithDirectoryGroupIdWithoutGroupName implements SdkJsonMod
     Object? directoryGroupId = sdkOmittedValue,
     Object? directoryId = sdkOmittedValue,
     Object? organizationId = sdkOmittedValue,
-  }) => UserEventPayloadWithDirectoryGroupIdWithoutGroupName(
-    directoryGroupId: identical(directoryGroupId, sdkOmittedValue) ? this.directoryGroupId : directoryGroupId as String,
-    directoryId: identical(directoryId, sdkOmittedValue) ? this.directoryId : directoryId as String,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-  );
+  }) =>
+      UserEventPayloadWithDirectoryGroupIdWithoutGroupName(
+        directoryGroupId: identical(directoryGroupId, sdkOmittedValue)
+            ? this.directoryGroupId
+            : directoryGroupId as String,
+        directoryId: identical(directoryId, sdkOmittedValue)
+            ? this.directoryId
+            : directoryId as String,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+      );
 
-  factory UserEventPayloadWithDirectoryGroupIdWithoutGroupName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithDirectoryGroupIdWithoutGroupName(
-    directoryGroupId: sdkRequired<String>(json['directoryGroupId'] as String?, 'directoryGroupId'),
-    directoryId: sdkRequired<String>(json['directoryId'] as String?, 'directoryId'),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-  ), json);
+  factory UserEventPayloadWithDirectoryGroupIdWithoutGroupName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithDirectoryGroupIdWithoutGroupName(
+            directoryGroupId: sdkRequired<String>(
+                json['directoryGroupId'] as String?, 'directoryGroupId'),
+            directoryId: sdkRequired<String>(
+                json['directoryId'] as String?, 'directoryId'),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'directoryGroupId': directoryGroupId,
-    'directoryId': directoryId,
-    'organizationId': organizationId,
-  };
+        'directoryGroupId': directoryGroupId,
+        'directoryId': directoryId,
+        'organizationId': organizationId,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithCopiedDomains implements SdkJsonModel {
   final List<String> copiedDomains;
-  final UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu enabledOrganizationEmu;
+  final UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu
+      enabledOrganizationEmu;
   final List<String> enabledTeamIds;
   final String organizationId;
   final String teamId;
@@ -379,7 +489,8 @@ class UserEventPayloadWithCopiedDomains implements SdkJsonModel {
 
   UserEventPayloadWithCopiedDomains Function({
     List<String> copiedDomains,
-    UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu enabledOrganizationEmu,
+    UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu
+        enabledOrganizationEmu,
     List<String> enabledTeamIds,
     String organizationId,
     String teamId,
@@ -393,46 +504,70 @@ class UserEventPayloadWithCopiedDomains implements SdkJsonModel {
     Object? organizationId = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithCopiedDomains(
-    copiedDomains: identical(copiedDomains, sdkOmittedValue) ? this.copiedDomains : copiedDomains as List<String>,
-    enabledOrganizationEmu: identical(
-      enabledOrganizationEmu,
-      sdkOmittedValue,
-    ) ? this.enabledOrganizationEmu : enabledOrganizationEmu as UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu,
-    enabledTeamIds: identical(enabledTeamIds, sdkOmittedValue) ? this.enabledTeamIds : enabledTeamIds as List<String>,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithCopiedDomains(
+        copiedDomains: identical(copiedDomains, sdkOmittedValue)
+            ? this.copiedDomains
+            : copiedDomains as List<String>,
+        enabledOrganizationEmu: identical(
+          enabledOrganizationEmu,
+          sdkOmittedValue,
+        )
+            ? this.enabledOrganizationEmu
+            : enabledOrganizationEmu
+                as UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu,
+        enabledTeamIds: identical(enabledTeamIds, sdkOmittedValue)
+            ? this.enabledTeamIds
+            : enabledTeamIds as List<String>,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String,
+      );
 
-  factory UserEventPayloadWithCopiedDomains.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCopiedDomains(
-    copiedDomains: sdkRequired<List<String>>(
-      (json['copiedDomains'] as List?)?.map((e) => e as String).toList(),
-      'copiedDomains',
-    ),
-    enabledOrganizationEmu: sdkRequired<UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu>(
-      json['enabledOrganizationEmu'] != null
-        ? UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu.fromJson(json['enabledOrganizationEmu'] as bool)
-        : null,
-      'enabledOrganizationEmu',
-    ),
-    enabledTeamIds: sdkRequired<List<String>>(
-      (json['enabledTeamIds'] as List?)?.map((e) => e as String).toList(),
-      'enabledTeamIds',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamSlug: sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
-  ), json);
+  factory UserEventPayloadWithCopiedDomains.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCopiedDomains(
+            copiedDomains: sdkRequired<List<String>>(
+              (json['copiedDomains'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'copiedDomains',
+            ),
+            enabledOrganizationEmu: sdkRequired<
+                UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu>(
+              json['enabledOrganizationEmu'] != null
+                  ? UserEventPayloadWithCopiedDomainsEnabledOrganizationEmu
+                      .fromJson(json['enabledOrganizationEmu'] as bool)
+                  : null,
+              'enabledOrganizationEmu',
+            ),
+            enabledTeamIds: sdkRequired<List<String>>(
+              (json['enabledTeamIds'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'enabledTeamIds',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamSlug:
+                sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'copiedDomains': copiedDomains,
-    'enabledOrganizationEmu': enabledOrganizationEmu.toJson(),
-    'enabledTeamIds': enabledTeamIds,
-    'organizationId': organizationId,
-    'teamId': teamId,
-    'teamSlug': teamSlug,
-  };
+        'copiedDomains': copiedDomains,
+        'enabledOrganizationEmu': enabledOrganizationEmu.toJson(),
+        'enabledTeamIds': enabledTeamIds,
+        'organizationId': organizationId,
+        'teamId': teamId,
+        'teamSlug': teamSlug,
+      };
 }

@@ -4,43 +4,50 @@
 part of 'security_get_conditional.dart';
 
 sealed class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue();
-  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueString(json);
+      return GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueString
-  extends GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue {
+    extends GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue {
   final String value;
-  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueDouble
-  extends GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue {
+    extends GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue {
   final double value;
-  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueList
-  extends GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue {
+    extends GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

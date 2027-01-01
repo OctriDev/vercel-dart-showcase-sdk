@@ -33,7 +33,8 @@ Future<void> recordEvents(ClientConfig config,
     validateLength('x-artifact-client-ci', xArtifactClientCi, max: 50);
   }
   if (xArtifactClientInteractive != null) {
-    validateRange('x-artifact-client-interactive', xArtifactClientInteractive, min: 0, max: 1);
+    validateRange('x-artifact-client-interactive', xArtifactClientInteractive,
+        min: 0, max: 1);
   }
 
   return (await sdkRequest<void>('POST', '/v8/artifacts/events',
@@ -107,7 +108,8 @@ Future<UploadArtifactResponse> uploadArtifact(ClientConfig config,
     validateLength('x-artifact-client-ci', xArtifactClientCi, max: 50);
   }
   if (xArtifactClientInteractive != null) {
-    validateRange('x-artifact-client-interactive', xArtifactClientInteractive, min: 0, max: 1);
+    validateRange('x-artifact-client-interactive', xArtifactClientInteractive,
+        min: 0, max: 1);
   }
   if (xArtifactTag != null) {
     validateLength('x-artifact-tag', xArtifactTag, max: 600);
@@ -134,7 +136,8 @@ Future<UploadArtifactResponse> uploadArtifact(ClientConfig config,
             'x-artifact-dirty-hash': xArtifactDirtyHash,
           }),
           operationId: 'uploadArtifact',
-          fromJsonRaw: (value) => UploadArtifactResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UploadArtifactResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -164,7 +167,8 @@ Future<List<int>> downloadArtifact(ClientConfig config,
     validateLength('x-artifact-client-ci', xArtifactClientCi, max: 50);
   }
   if (xArtifactClientInteractive != null) {
-    validateRange('x-artifact-client-interactive', xArtifactClientInteractive, min: 0, max: 1);
+    validateRange('x-artifact-client-interactive', xArtifactClientInteractive,
+        min: 0, max: 1);
   }
 
   return (await sdkRequest<List<int>>(
@@ -214,12 +218,12 @@ Future<void> artifactExists(ClientConfig config,
 /// [hashes] artifact hashes
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<Map<String, ArtifactQueryResponseValue?>>
-    artifactQuery(ClientConfig config,
-        {required List<String> hashes,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<Map<String, ArtifactQueryResponseValue?>> artifactQuery(
+    ClientConfig config,
+    {required List<String> hashes,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, ArtifactQueryResponseValue?>>(
           'POST', '/v8/artifacts',
           config: config,
@@ -227,8 +231,11 @@ Future<Map<String, ArtifactQueryResponseValue?>>
           body: {'hashes': hashes},
           operationId: 'artifactQuery',
           fromJsonRaw: (value) => Map<String, dynamic>.from(value as Map).map(
-            (key, value) => MapEntry(key, value == null ? null : ArtifactQueryResponseValue.fromJson(value))
-          ),
+              (key, value) => MapEntry(
+                  key,
+                  value == null
+                      ? null
+                      : ArtifactQueryResponseValue.fromJson(value))),
           options: requestOptions))
       .data;
 }
@@ -248,7 +255,8 @@ Future<DeleteAllArtifactsResponse> deleteAllArtifacts(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteAllArtifacts',
-          fromJsonRaw: (value) => DeleteAllArtifactsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => DeleteAllArtifactsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

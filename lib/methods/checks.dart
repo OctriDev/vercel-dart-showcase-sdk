@@ -25,7 +25,8 @@ import '../types.dart';
 ///   rerun if it fails
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-@Deprecated('This operation is deprecated and may be removed in a future release.')
+@Deprecated(
+    'This operation is deprecated and may be removed in a future release.')
 Future<CreateCheckResponse> createCheck(ClientConfig config,
     {required String deploymentId,
     required String name,
@@ -42,7 +43,8 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
     validateLength('path', path, max: 255);
   }
 
-  return (await sdkRequest<CreateCheckResponse>('POST',
+  return (await sdkRequest<CreateCheckResponse>(
+          'POST',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
           config: config,
@@ -56,7 +58,8 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
             'rerequestable': SdkUtils.optional(rerequestable)
           },
           operationId: 'createCheck',
-          fromJsonRaw: (value) => CreateCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -71,19 +74,22 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-@Deprecated('This operation is deprecated and may be removed in a future release.')
+@Deprecated(
+    'This operation is deprecated and may be removed in a future release.')
 Future<ListChecksResponse> listChecks(ClientConfig config,
     {required String deploymentId,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListChecksResponse>('GET',
+  return (await sdkRequest<ListChecksResponse>(
+          'GET',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listChecks',
-          fromJsonRaw: (value) => ListChecksResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListChecksResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -100,21 +106,24 @@ Future<ListChecksResponse> listChecks(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-@Deprecated('This operation is deprecated and may be removed in a future release.')
+@Deprecated(
+    'This operation is deprecated and may be removed in a future release.')
 Future<GetCheckResponse> getCheck(ClientConfig config,
     {required String deploymentId,
     required String checkId,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetCheckResponse>('GET',
+  return (await sdkRequest<GetCheckResponse>(
+          'GET',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
               '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCheck',
-          fromJsonRaw: (value) => GetCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -138,7 +147,8 @@ Future<GetCheckResponse> getCheck(ClientConfig config,
 /// [externalId] An identifier that can be used as an external reference
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-@Deprecated('This operation is deprecated and may be removed in a future release.')
+@Deprecated(
+    'This operation is deprecated and may be removed in a future release.')
 Future<UpdateCheckResponse> updateCheck(ClientConfig config,
     {required String deploymentId,
     required String checkId,
@@ -159,7 +169,8 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
     validateLength('path', path, max: 255);
   }
 
-  return (await sdkRequest<UpdateCheckResponse>('PATCH',
+  return (await sdkRequest<UpdateCheckResponse>(
+          'PATCH',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
               '/${SdkUtils.pathSegment('checkId', checkId)}',
@@ -175,7 +186,8 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
             'externalId': SdkUtils.optional(externalId)
           },
           operationId: 'updateCheck',
-          fromJsonRaw: (value) => UpdateCheckResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateCheckResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -193,7 +205,8 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-@Deprecated('This operation is deprecated and may be removed in a future release.')
+@Deprecated(
+    'This operation is deprecated and may be removed in a future release.')
 Future<Map<String, dynamic>> rerequestCheck(ClientConfig config,
     {required String deploymentId,
     required String checkId,
@@ -201,7 +214,8 @@ Future<Map<String, dynamic>> rerequestCheck(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('POST',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'POST',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
               '/${SdkUtils.pathSegment('checkId', checkId)}/rerequest',

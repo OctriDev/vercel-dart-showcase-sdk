@@ -5,288 +5,370 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp {
-
   final String value;
 
-  const UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(this.value);
+  const UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+      this.value);
 
-  factory UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp.fromJson(String value) =>
-    UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(value);
+  factory UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(value);
 
-  static const eq = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('eq');
-  static const eq2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!eq');
-  static const oneof = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('oneOf');
-  static const oneof2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!oneOf');
-  static const containsallof = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('containsNoneOf');
-  static const startswith = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('startsWith');
-  static const startswith2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!startsWith');
-  static const endswith = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('endsWith');
-  static const endswith2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!endsWith');
-  static const contains = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('contains');
-  static const contains2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!contains');
-  static const ex = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('ex');
-  static const ex2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!ex');
-  static const gt = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gt');
-  static const gte = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gte');
-  static const lt = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lt');
-  static const lte = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lte');
-  static const regex = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('regex');
-  static const regex2 = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!regex');
-  static const before = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('before');
-  static const after = UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('after');
+  static const eq =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('eq');
+  static const eq2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!eq');
+  static const oneof =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('oneOf');
+  static const oneof2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!oneOf');
+  static const containsallof =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'containsAllOf');
+  static const containsanyof =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'containsAnyOf');
+  static const containsnoneof =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'containsNoneOf');
+  static const startswith =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          'startsWith');
+  static const startswith2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._(
+          '!startsWith');
+  static const endswith =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('endsWith');
+  static const endswith2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!endsWith');
+  static const contains =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('contains');
+  static const contains2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!contains');
+  static const ex =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('ex');
+  static const ex2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!ex');
+  static const gt =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gt');
+  static const gte =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('gte');
+  static const lt =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lt');
+  static const lte =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('lte');
+  static const regex =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('regex');
+  static const regex2 =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('!regex');
+  static const before =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('before');
+  static const after =
+      UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp._('after');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp && other.value == value;
+      other is UpdateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentRequestBodyOperationsItemAction {
-
   final String value;
 
   const UpdateFlagSegmentRequestBodyOperationsItemAction._(this.value);
 
-  factory UpdateFlagSegmentRequestBodyOperationsItemAction.fromJson(String value) =>
-    UpdateFlagSegmentRequestBodyOperationsItemAction._(value);
+  factory UpdateFlagSegmentRequestBodyOperationsItemAction.fromJson(
+          String value) =>
+      UpdateFlagSegmentRequestBodyOperationsItemAction._(value);
 
   static const add = UpdateFlagSegmentRequestBodyOperationsItemAction._('add');
-  static const remove = UpdateFlagSegmentRequestBodyOperationsItemAction._('remove');
+  static const remove =
+      UpdateFlagSegmentRequestBodyOperationsItemAction._('remove');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateFlagSegmentRequestBodyOperationsItemAction && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateFlagSegmentRequestBodyOperationsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentRequestBodyOperationsItemField {
-
   final String value;
 
   const UpdateFlagSegmentRequestBodyOperationsItemField._(this.value);
 
-  factory UpdateFlagSegmentRequestBodyOperationsItemField.fromJson(String value) =>
-    UpdateFlagSegmentRequestBodyOperationsItemField._(value);
+  factory UpdateFlagSegmentRequestBodyOperationsItemField.fromJson(
+          String value) =>
+      UpdateFlagSegmentRequestBodyOperationsItemField._(value);
 
-  static const include = UpdateFlagSegmentRequestBodyOperationsItemField._('include');
-  static const exclude = UpdateFlagSegmentRequestBodyOperationsItemField._('exclude');
+  static const include =
+      UpdateFlagSegmentRequestBodyOperationsItemField._('include');
+  static const exclude =
+      UpdateFlagSegmentRequestBodyOperationsItemField._('exclude');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateFlagSegmentRequestBodyOperationsItemField && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateFlagSegmentRequestBodyOperationsItemField &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFlagSettingsResponseEnabled {
-
   final bool value;
 
   const GetFlagSettingsResponseEnabled._(this.value);
 
-  factory GetFlagSettingsResponseEnabled.fromJson(bool value) => GetFlagSettingsResponseEnabled._(value);
+  factory GetFlagSettingsResponseEnabled.fromJson(bool value) =>
+      GetFlagSettingsResponseEnabled._(value);
 
   static const false_ = GetFlagSettingsResponseEnabled._(false);
   static const true_ = GetFlagSettingsResponseEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetFlagSettingsResponseEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetFlagSettingsResponseEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFlagSettingsResponseTypeName {
-
   final String value;
 
   const GetFlagSettingsResponseTypeName._(this.value);
 
-  factory GetFlagSettingsResponseTypeName.fromJson(String value) => GetFlagSettingsResponseTypeName._(value);
+  factory GetFlagSettingsResponseTypeName.fromJson(String value) =>
+      GetFlagSettingsResponseTypeName._(value);
 
   static const settings = GetFlagSettingsResponseTypeName._('settings');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetFlagSettingsResponseTypeName && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetFlagSettingsResponseTypeName && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSettingsResponseEnabled {
-
   final bool value;
 
   const UpdateFlagSettingsResponseEnabled._(this.value);
 
-  factory UpdateFlagSettingsResponseEnabled.fromJson(bool value) => UpdateFlagSettingsResponseEnabled._(value);
+  factory UpdateFlagSettingsResponseEnabled.fromJson(bool value) =>
+      UpdateFlagSettingsResponseEnabled._(value);
 
   static const false_ = UpdateFlagSettingsResponseEnabled._(false);
   static const true_ = UpdateFlagSettingsResponseEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagSettingsResponseEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagSettingsResponseEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSettingsResponseTypeName {
-
   final String value;
 
   const UpdateFlagSettingsResponseTypeName._(this.value);
 
-  factory UpdateFlagSettingsResponseTypeName.fromJson(String value) => UpdateFlagSettingsResponseTypeName._(value);
+  factory UpdateFlagSettingsResponseTypeName.fromJson(String value) =>
+      UpdateFlagSettingsResponseTypeName._(value);
 
   static const settings = UpdateFlagSettingsResponseTypeName._('settings');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagSettingsResponseTypeName && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagSettingsResponseTypeName && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSettingsResponseEnabledValue {
-
   final bool value;
 
   const UpdateFlagSettingsResponseEnabledValue._(this.value);
 
   factory UpdateFlagSettingsResponseEnabledValue.fromJson(bool value) =>
-    UpdateFlagSettingsResponseEnabledValue._(value);
+      UpdateFlagSettingsResponseEnabledValue._(value);
 
   static const false_ = UpdateFlagSettingsResponseEnabledValue._(false);
   static const true_ = UpdateFlagSettingsResponseEnabledValue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagSettingsResponseEnabledValue && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagSettingsResponseEnabledValue && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSettingsResponseTypeNameValue {
-
   final String value;
 
   const UpdateFlagSettingsResponseTypeNameValue._(this.value);
 
   factory UpdateFlagSettingsResponseTypeNameValue.fromJson(String value) =>
-    UpdateFlagSettingsResponseTypeNameValue._(value);
+      UpdateFlagSettingsResponseTypeNameValue._(value);
 
   static const settings = UpdateFlagSettingsResponseTypeNameValue._('settings');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateFlagSettingsResponseTypeNameValue && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateFlagSettingsResponseTypeNameValue && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AggregateEventsResponseQueryGroupByItem {
-
   final String value;
 
   const AggregateEventsResponseQueryGroupByItem._(this.value);
 
   factory AggregateEventsResponseQueryGroupByItem.fromJson(String value) =>
-    AggregateEventsResponseQueryGroupByItem._(value);
+      AggregateEventsResponseQueryGroupByItem._(value);
 
-  static const browsername = AggregateEventsResponseQueryGroupByItem._('browserName');
+  static const browsername =
+      AggregateEventsResponseQueryGroupByItem._('browserName');
   static const country = AggregateEventsResponseQueryGroupByItem._('country');
-  static const devicetype = AggregateEventsResponseQueryGroupByItem._('deviceType');
-  static const environment = AggregateEventsResponseQueryGroupByItem._('environment');
-  static const eventdata = AggregateEventsResponseQueryGroupByItem._('eventData');
-  static const eventname = AggregateEventsResponseQueryGroupByItem._('eventName');
+  static const devicetype =
+      AggregateEventsResponseQueryGroupByItem._('deviceType');
+  static const environment =
+      AggregateEventsResponseQueryGroupByItem._('environment');
+  static const eventdata =
+      AggregateEventsResponseQueryGroupByItem._('eventData');
+  static const eventname =
+      AggregateEventsResponseQueryGroupByItem._('eventName');
   static const flags = AggregateEventsResponseQueryGroupByItem._('flags');
   static const osname = AggregateEventsResponseQueryGroupByItem._('osName');
-  static const referrerhostname = AggregateEventsResponseQueryGroupByItem._('referrerHostname');
-  static const requestpath = AggregateEventsResponseQueryGroupByItem._('requestPath');
+  static const referrerhostname =
+      AggregateEventsResponseQueryGroupByItem._('referrerHostname');
+  static const requestpath =
+      AggregateEventsResponseQueryGroupByItem._('requestPath');
   static const route = AggregateEventsResponseQueryGroupByItem._('route');
-  static const utmcampaign = AggregateEventsResponseQueryGroupByItem._('utmCampaign');
-  static const utmcontent = AggregateEventsResponseQueryGroupByItem._('utmContent');
-  static const utmmedium = AggregateEventsResponseQueryGroupByItem._('utmMedium');
-  static const utmsource = AggregateEventsResponseQueryGroupByItem._('utmSource');
+  static const utmcampaign =
+      AggregateEventsResponseQueryGroupByItem._('utmCampaign');
+  static const utmcontent =
+      AggregateEventsResponseQueryGroupByItem._('utmContent');
+  static const utmmedium =
+      AggregateEventsResponseQueryGroupByItem._('utmMedium');
+  static const utmsource =
+      AggregateEventsResponseQueryGroupByItem._('utmSource');
   static const utmterm = AggregateEventsResponseQueryGroupByItem._('utmTerm');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AggregateEventsResponseQueryGroupByItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AggregateEventsResponseQueryGroupByItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AggregatePageviewsResponseQueryGroupByItem {
-
   final String value;
 
   const AggregatePageviewsResponseQueryGroupByItem._(this.value);
 
   factory AggregatePageviewsResponseQueryGroupByItem.fromJson(String value) =>
-    AggregatePageviewsResponseQueryGroupByItem._(value);
+      AggregatePageviewsResponseQueryGroupByItem._(value);
 
-  static const browsername = AggregatePageviewsResponseQueryGroupByItem._('browserName');
-  static const country = AggregatePageviewsResponseQueryGroupByItem._('country');
-  static const devicetype = AggregatePageviewsResponseQueryGroupByItem._('deviceType');
-  static const environment = AggregatePageviewsResponseQueryGroupByItem._('environment');
+  static const browsername =
+      AggregatePageviewsResponseQueryGroupByItem._('browserName');
+  static const country =
+      AggregatePageviewsResponseQueryGroupByItem._('country');
+  static const devicetype =
+      AggregatePageviewsResponseQueryGroupByItem._('deviceType');
+  static const environment =
+      AggregatePageviewsResponseQueryGroupByItem._('environment');
   static const flags = AggregatePageviewsResponseQueryGroupByItem._('flags');
   static const osname = AggregatePageviewsResponseQueryGroupByItem._('osName');
-  static const referrerhostname = AggregatePageviewsResponseQueryGroupByItem._('referrerHostname');
-  static const requestpath = AggregatePageviewsResponseQueryGroupByItem._('requestPath');
+  static const referrerhostname =
+      AggregatePageviewsResponseQueryGroupByItem._('referrerHostname');
+  static const requestpath =
+      AggregatePageviewsResponseQueryGroupByItem._('requestPath');
   static const route = AggregatePageviewsResponseQueryGroupByItem._('route');
-  static const utmcampaign = AggregatePageviewsResponseQueryGroupByItem._('utmCampaign');
-  static const utmcontent = AggregatePageviewsResponseQueryGroupByItem._('utmContent');
-  static const utmmedium = AggregatePageviewsResponseQueryGroupByItem._('utmMedium');
-  static const utmsource = AggregatePageviewsResponseQueryGroupByItem._('utmSource');
-  static const utmterm = AggregatePageviewsResponseQueryGroupByItem._('utmTerm');
+  static const utmcampaign =
+      AggregatePageviewsResponseQueryGroupByItem._('utmCampaign');
+  static const utmcontent =
+      AggregatePageviewsResponseQueryGroupByItem._('utmContent');
+  static const utmmedium =
+      AggregatePageviewsResponseQueryGroupByItem._('utmMedium');
+  static const utmsource =
+      AggregatePageviewsResponseQueryGroupByItem._('utmSource');
+  static const utmterm =
+      AggregatePageviewsResponseQueryGroupByItem._('utmTerm');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AggregatePageviewsResponseQueryGroupByItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is AggregatePageviewsResponseQueryGroupByItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

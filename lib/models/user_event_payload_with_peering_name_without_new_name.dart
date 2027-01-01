@@ -5,7 +5,8 @@ part of 'user.dart';
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPeeringNameWithoutNewName implements SdkJsonModel {
-  final UserEventPayloadWithPeeringNameWithoutNewNameConfiguration configuration;
+  final UserEventPayloadWithPeeringNameWithoutNewNameConfiguration
+      configuration;
   final UserEventPayloadWithPeeringNameWithoutNewNamePeering peering;
   final UserEventPayloadWithPeeringNameWithoutNewNameTeam team;
 
@@ -25,133 +26,168 @@ class UserEventPayloadWithPeeringNameWithoutNewName implements SdkJsonModel {
     Object? configuration = sdkOmittedValue,
     Object? peering = sdkOmittedValue,
     Object? team = sdkOmittedValue,
-  }) => UserEventPayloadWithPeeringNameWithoutNewName(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as UserEventPayloadWithPeeringNameWithoutNewNameConfiguration,
-    peering: identical(
-      peering,
-      sdkOmittedValue,
-    ) ? this.peering : peering as UserEventPayloadWithPeeringNameWithoutNewNamePeering,
-    team: identical(team, sdkOmittedValue) ? this.team : team as UserEventPayloadWithPeeringNameWithoutNewNameTeam,
-  );
+  }) =>
+      UserEventPayloadWithPeeringNameWithoutNewName(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as UserEventPayloadWithPeeringNameWithoutNewNameConfiguration,
+        peering: identical(
+          peering,
+          sdkOmittedValue,
+        )
+            ? this.peering
+            : peering as UserEventPayloadWithPeeringNameWithoutNewNamePeering,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as UserEventPayloadWithPeeringNameWithoutNewNameTeam,
+      );
 
-  factory UserEventPayloadWithPeeringNameWithoutNewName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPeeringNameWithoutNewName(
-    configuration: sdkRequired<UserEventPayloadWithPeeringNameWithoutNewNameConfiguration>(
-      json['configuration'] != null ? UserEventPayloadWithPeeringNameWithoutNewNameConfiguration.fromJson(
-        json['configuration'] as Map<String, dynamic>
-      ) : null,
-      'configuration',
-    ),
-    peering: sdkRequired<UserEventPayloadWithPeeringNameWithoutNewNamePeering>(
-      json['peering'] != null
-        ? UserEventPayloadWithPeeringNameWithoutNewNamePeering.fromJson(json['peering'] as Map<String, dynamic>)
-        : null,
-      'peering',
-    ),
-    team: sdkRequired<UserEventPayloadWithPeeringNameWithoutNewNameTeam>(
-      json['team'] != null
-        ? UserEventPayloadWithPeeringNameWithoutNewNameTeam.fromJson(json['team'] as Map<String, dynamic>)
-        : null,
-      'team',
-    ),
-  ), json);
+  factory UserEventPayloadWithPeeringNameWithoutNewName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPeeringNameWithoutNewName(
+            configuration: sdkRequired<
+                UserEventPayloadWithPeeringNameWithoutNewNameConfiguration>(
+              json['configuration'] != null
+                  ? UserEventPayloadWithPeeringNameWithoutNewNameConfiguration
+                      .fromJson(json['configuration'] as Map<String, dynamic>)
+                  : null,
+              'configuration',
+            ),
+            peering: sdkRequired<
+                UserEventPayloadWithPeeringNameWithoutNewNamePeering>(
+              json['peering'] != null
+                  ? UserEventPayloadWithPeeringNameWithoutNewNamePeering
+                      .fromJson(json['peering'] as Map<String, dynamic>)
+                  : null,
+              'peering',
+            ),
+            team:
+                sdkRequired<UserEventPayloadWithPeeringNameWithoutNewNameTeam>(
+              json['team'] != null
+                  ? UserEventPayloadWithPeeringNameWithoutNewNameTeam.fromJson(
+                      json['team'] as Map<String, dynamic>)
+                  : null,
+              'team',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configuration': configuration.toJson(),
-    'peering': peering.toJson(),
-    'team': team.toJson(),
-  };
+        'configuration': configuration.toJson(),
+        'peering': peering.toJson(),
+        'team': team.toJson(),
+      };
 }
 
 class UserEventPayloadWithOptionalNewNameConfiguration implements SdkJsonModel {
   final String id;
   final String? name;
 
-  const UserEventPayloadWithOptionalNewNameConfiguration({required this.id, this.name});
+  const UserEventPayloadWithOptionalNewNameConfiguration(
+      {required this.id, this.name});
 
-  UserEventPayloadWithOptionalNewNameConfiguration Function({String id, String? name}) get copyWith => _copyWith;
+  UserEventPayloadWithOptionalNewNameConfiguration Function(
+      {String id, String? name}) get copyWith => _copyWith;
 
   UserEventPayloadWithOptionalNewNameConfiguration _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalNewNameConfiguration(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalNewNameConfiguration(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithOptionalNewNameConfiguration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalNewNameConfiguration(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalNewNameConfiguration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalNewNameConfiguration(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 class UserEventPayloadWithOptionalNewNamePeering implements SdkJsonModel {
   final String id;
   final String? name;
 
-  const UserEventPayloadWithOptionalNewNamePeering({required this.id, this.name});
+  const UserEventPayloadWithOptionalNewNamePeering(
+      {required this.id, this.name});
 
-  UserEventPayloadWithOptionalNewNamePeering Function({String id, String? name}) get copyWith => _copyWith;
+  UserEventPayloadWithOptionalNewNamePeering Function({String id, String? name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOptionalNewNamePeering _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalNewNamePeering(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalNewNamePeering(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithOptionalNewNamePeering.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalNewNamePeering(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalNewNamePeering.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalNewNamePeering(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 class UserEventPayloadWithOptionalNewNameTeam implements SdkJsonModel {
   final String id;
   final String name;
 
-  const UserEventPayloadWithOptionalNewNameTeam({required this.id, required this.name});
+  const UserEventPayloadWithOptionalNewNameTeam(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithOptionalNewNameTeam Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithOptionalNewNameTeam Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOptionalNewNameTeam _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalNewNameTeam(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithOptionalNewNameTeam(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithOptionalNewNameTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalNewNameTeam(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithOptionalNewNameTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalNewNameTeam(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -180,46 +216,62 @@ class UserEventPayloadWithOptionalNewName implements SdkJsonModel {
     Object? newName = sdkOmittedValue,
     Object? peering = sdkOmittedValue,
     Object? team = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalNewName(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as UserEventPayloadWithOptionalNewNameConfiguration,
-    newName: identical(newName, sdkOmittedValue) ? this.newName : newName as String?,
-    peering: identical(peering, sdkOmittedValue) ? this.peering : peering as UserEventPayloadWithOptionalNewNamePeering,
-    team: identical(team, sdkOmittedValue) ? this.team : team as UserEventPayloadWithOptionalNewNameTeam,
-  );
+  }) =>
+      UserEventPayloadWithOptionalNewName(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration as UserEventPayloadWithOptionalNewNameConfiguration,
+        newName: identical(newName, sdkOmittedValue)
+            ? this.newName
+            : newName as String?,
+        peering: identical(peering, sdkOmittedValue)
+            ? this.peering
+            : peering as UserEventPayloadWithOptionalNewNamePeering,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as UserEventPayloadWithOptionalNewNameTeam,
+      );
 
-  factory UserEventPayloadWithOptionalNewName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalNewName(
-    configuration: sdkRequired<UserEventPayloadWithOptionalNewNameConfiguration>(
-      json['configuration'] != null ? UserEventPayloadWithOptionalNewNameConfiguration.fromJson(
-        json['configuration'] as Map<String, dynamic>
-      ) : null,
-      'configuration',
-    ),
-    newName: json['newName'] as String?,
-    peering: sdkRequired<UserEventPayloadWithOptionalNewNamePeering>(
-      json['peering'] != null
-        ? UserEventPayloadWithOptionalNewNamePeering.fromJson(json['peering'] as Map<String, dynamic>)
-        : null,
-      'peering',
-    ),
-    team: sdkRequired<UserEventPayloadWithOptionalNewNameTeam>(
-      json['team'] != null
-        ? UserEventPayloadWithOptionalNewNameTeam.fromJson(json['team'] as Map<String, dynamic>)
-        : null,
-      'team',
-    ),
-  ), json);
+  factory UserEventPayloadWithOptionalNewName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalNewName(
+            configuration:
+                sdkRequired<UserEventPayloadWithOptionalNewNameConfiguration>(
+              json['configuration'] != null
+                  ? UserEventPayloadWithOptionalNewNameConfiguration.fromJson(
+                      json['configuration'] as Map<String, dynamic>)
+                  : null,
+              'configuration',
+            ),
+            newName: json['newName'] as String?,
+            peering: sdkRequired<UserEventPayloadWithOptionalNewNamePeering>(
+              json['peering'] != null
+                  ? UserEventPayloadWithOptionalNewNamePeering.fromJson(
+                      json['peering'] as Map<String, dynamic>)
+                  : null,
+              'peering',
+            ),
+            team: sdkRequired<UserEventPayloadWithOptionalNewNameTeam>(
+              json['team'] != null
+                  ? UserEventPayloadWithOptionalNewNameTeam.fromJson(
+                      json['team'] as Map<String, dynamic>)
+                  : null,
+              'team',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configuration': configuration.toJson(),
-    if (newName case final value?) 'newName': value,
-    'peering': peering.toJson(),
-    'team': team.toJson(),
-  };
+        'configuration': configuration.toJson(),
+        if (newName case final value?) 'newName': value,
+        'peering': peering.toJson(),
+        'team': team.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -228,23 +280,33 @@ class UserEventPayloadWithTier implements SdkJsonModel {
 
   const UserEventPayloadWithTier({required this.tier});
 
-  UserEventPayloadWithTier Function({UserEventPayloadWithTierTier tier}) get copyWith => _copyWith;
+  UserEventPayloadWithTier Function({UserEventPayloadWithTierTier tier})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithTier _copyWith({Object? tier = sdkOmittedValue}) => UserEventPayloadWithTier(
-    tier: identical(tier, sdkOmittedValue) ? this.tier : tier as UserEventPayloadWithTierTier,
-  );
+  UserEventPayloadWithTier _copyWith({Object? tier = sdkOmittedValue}) =>
+      UserEventPayloadWithTier(
+        tier: identical(tier, sdkOmittedValue)
+            ? this.tier
+            : tier as UserEventPayloadWithTierTier,
+      );
 
-  factory UserEventPayloadWithTier.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithTier(
-    tier: sdkRequired<UserEventPayloadWithTierTier>(
-      json['tier'] != null ? UserEventPayloadWithTierTier.fromJson(json['tier'] as String) : null,
-      'tier',
-    ),
-  ), json);
+  factory UserEventPayloadWithTier.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithTier(
+            tier: sdkRequired<UserEventPayloadWithTierTier>(
+              json['tier'] != null
+                  ? UserEventPayloadWithTierTier.fromJson(
+                      json['tier'] as String)
+                  : null,
+              'tier',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'tier': tier.toJson(),
-  };
+        'tier': tier.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -254,27 +316,32 @@ class UserEventPayloadWithOnlyIdAndUrl implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyIdAndUrl({required this.id, required this.url});
 
-  UserEventPayloadWithOnlyIdAndUrl Function({String id, String url}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyIdAndUrl Function({String id, String url})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyIdAndUrl _copyWith({
     Object? id = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyIdAndUrl(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyIdAndUrl(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadWithOnlyIdAndUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyIdAndUrl(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadWithOnlyIdAndUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyIdAndUrl(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'url': url,
-  };
+        'id': id,
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -282,29 +349,38 @@ class UserEventPayloadWithOnlyChatIdAndChatTitle implements SdkJsonModel {
   final String chatId;
   final String? chatTitle;
 
-  const UserEventPayloadWithOnlyChatIdAndChatTitle({required this.chatId, this.chatTitle});
+  const UserEventPayloadWithOnlyChatIdAndChatTitle(
+      {required this.chatId, this.chatTitle});
 
-  UserEventPayloadWithOnlyChatIdAndChatTitle Function({String chatId, String? chatTitle}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyChatIdAndChatTitle Function(
+      {String chatId, String? chatTitle}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyChatIdAndChatTitle _copyWith({
     Object? chatId = sdkOmittedValue,
     Object? chatTitle = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyChatIdAndChatTitle(
-    chatId: identical(chatId, sdkOmittedValue) ? this.chatId : chatId as String,
-    chatTitle: identical(chatTitle, sdkOmittedValue) ? this.chatTitle : chatTitle as String?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyChatIdAndChatTitle(
+        chatId:
+            identical(chatId, sdkOmittedValue) ? this.chatId : chatId as String,
+        chatTitle: identical(chatTitle, sdkOmittedValue)
+            ? this.chatTitle
+            : chatTitle as String?,
+      );
 
-  factory UserEventPayloadWithOnlyChatIdAndChatTitle.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyChatIdAndChatTitle(
-    chatId: sdkRequired<String>(json['chatId'] as String?, 'chatId'),
-    chatTitle: json['chatTitle'] as String?,
-  ), json);
+  factory UserEventPayloadWithOnlyChatIdAndChatTitle.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyChatIdAndChatTitle(
+            chatId: sdkRequired<String>(json['chatId'] as String?, 'chatId'),
+            chatTitle: json['chatTitle'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'chatId': chatId,
-    if (chatTitle case final value?) 'chatTitle': value,
-  };
+        'chatId': chatId,
+        if (chatTitle case final value?) 'chatTitle': value,
+      };
 }
 
 class UserEventPayloadWithEventsEventsItem implements SdkJsonModel {
@@ -348,50 +424,74 @@ class UserEventPayloadWithEventsEventsItem implements SdkJsonModel {
     Object? outputTokens = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
     Object? totalTokens = sdkOmittedValue,
-  }) => UserEventPayloadWithEventsEventsItem(
-    cacheCreationInputTokens: identical(
-      cacheCreationInputTokens,
-      sdkOmittedValue,
-    ) ? this.cacheCreationInputTokens : cacheCreationInputTokens as double,
-    cacheReadInputTokens: identical(
-      cacheReadInputTokens,
-      sdkOmittedValue,
-    ) ? this.cacheReadInputTokens : cacheReadInputTokens as double,
-    eventId: identical(eventId, sdkOmittedValue) ? this.eventId : eventId as String,
-    inputTokens: identical(inputTokens, sdkOmittedValue) ? this.inputTokens : inputTokens as double,
-    modelId: identical(modelId, sdkOmittedValue) ? this.modelId : modelId as String,
-    outputTokens: identical(outputTokens, sdkOmittedValue) ? this.outputTokens : outputTokens as double,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as String,
-    totalTokens: identical(totalTokens, sdkOmittedValue) ? this.totalTokens : totalTokens as double,
-  );
+  }) =>
+      UserEventPayloadWithEventsEventsItem(
+        cacheCreationInputTokens: identical(
+          cacheCreationInputTokens,
+          sdkOmittedValue,
+        )
+            ? this.cacheCreationInputTokens
+            : cacheCreationInputTokens as double,
+        cacheReadInputTokens: identical(
+          cacheReadInputTokens,
+          sdkOmittedValue,
+        )
+            ? this.cacheReadInputTokens
+            : cacheReadInputTokens as double,
+        eventId: identical(eventId, sdkOmittedValue)
+            ? this.eventId
+            : eventId as String,
+        inputTokens: identical(inputTokens, sdkOmittedValue)
+            ? this.inputTokens
+            : inputTokens as double,
+        modelId: identical(modelId, sdkOmittedValue)
+            ? this.modelId
+            : modelId as String,
+        outputTokens: identical(outputTokens, sdkOmittedValue)
+            ? this.outputTokens
+            : outputTokens as double,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as String,
+        totalTokens: identical(totalTokens, sdkOmittedValue)
+            ? this.totalTokens
+            : totalTokens as double,
+      );
 
-  factory UserEventPayloadWithEventsEventsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEventsEventsItem(
-    cacheCreationInputTokens: sdkRequired<double>(
-      (json['cacheCreationInputTokens'] as num?)?.toDouble(),
-      'cacheCreationInputTokens',
-    ),
-    cacheReadInputTokens: sdkRequired<double>(
-      (json['cacheReadInputTokens'] as num?)?.toDouble(),
-      'cacheReadInputTokens',
-    ),
-    eventId: sdkRequired<String>(json['eventId'] as String?, 'eventId'),
-    inputTokens: sdkRequired<double>((json['inputTokens'] as num?)?.toDouble(), 'inputTokens'),
-    modelId: sdkRequired<String>(json['modelId'] as String?, 'modelId'),
-    outputTokens: sdkRequired<double>((json['outputTokens'] as num?)?.toDouble(), 'outputTokens'),
-    timestamp: sdkRequired<String>(json['timestamp'] as String?, 'timestamp'),
-    totalTokens: sdkRequired<double>((json['totalTokens'] as num?)?.toDouble(), 'totalTokens'),
-  ), json);
+  factory UserEventPayloadWithEventsEventsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEventsEventsItem(
+            cacheCreationInputTokens: sdkRequired<double>(
+              (json['cacheCreationInputTokens'] as num?)?.toDouble(),
+              'cacheCreationInputTokens',
+            ),
+            cacheReadInputTokens: sdkRequired<double>(
+              (json['cacheReadInputTokens'] as num?)?.toDouble(),
+              'cacheReadInputTokens',
+            ),
+            eventId: sdkRequired<String>(json['eventId'] as String?, 'eventId'),
+            inputTokens: sdkRequired<double>(
+                (json['inputTokens'] as num?)?.toDouble(), 'inputTokens'),
+            modelId: sdkRequired<String>(json['modelId'] as String?, 'modelId'),
+            outputTokens: sdkRequired<double>(
+                (json['outputTokens'] as num?)?.toDouble(), 'outputTokens'),
+            timestamp:
+                sdkRequired<String>(json['timestamp'] as String?, 'timestamp'),
+            totalTokens: sdkRequired<double>(
+                (json['totalTokens'] as num?)?.toDouble(), 'totalTokens'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cacheCreationInputTokens': cacheCreationInputTokens,
-    'cacheReadInputTokens': cacheReadInputTokens,
-    'eventId': eventId,
-    'inputTokens': inputTokens,
-    'modelId': modelId,
-    'outputTokens': outputTokens,
-    'timestamp': timestamp,
-    'totalTokens': totalTokens,
-  };
+        'cacheCreationInputTokens': cacheCreationInputTokens,
+        'cacheReadInputTokens': cacheReadInputTokens,
+        'eventId': eventId,
+        'inputTokens': inputTokens,
+        'modelId': modelId,
+        'outputTokens': outputTokens,
+        'timestamp': timestamp,
+        'totalTokens': totalTokens,
+      };
 }

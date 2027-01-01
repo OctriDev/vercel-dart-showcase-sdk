@@ -28,28 +28,35 @@ class GetVercelCiJobRunRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => GetVercelCiJobRunRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      GetVercelCiJobRunRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory GetVercelCiJobRunRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory GetVercelCiJobRunRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 class GetVercelCiJobRunRateLimitError implements SdkJsonModel {
@@ -57,24 +64,32 @@ class GetVercelCiJobRunRateLimitError implements SdkJsonModel {
 
   const GetVercelCiJobRunRateLimitError({required this.error});
 
-  GetVercelCiJobRunRateLimitError Function({GetVercelCiJobRunRateLimitErrorError error}) get copyWith => _copyWith;
+  GetVercelCiJobRunRateLimitError Function(
+      {GetVercelCiJobRunRateLimitErrorError error}) get copyWith => _copyWith;
 
-  GetVercelCiJobRunRateLimitError _copyWith({Object? error = sdkOmittedValue}) => GetVercelCiJobRunRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiJobRunRateLimitErrorError,
-  );
+  GetVercelCiJobRunRateLimitError _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiJobRunRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiJobRunRateLimitErrorError,
+      );
 
   factory GetVercelCiJobRunRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunRateLimitError(
-    error: sdkRequired<GetVercelCiJobRunRateLimitErrorError>(
-      json['error'] != null
-        ? GetVercelCiJobRunRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetVercelCiJobRunRateLimitError(
+            error: sdkRequired<GetVercelCiJobRunRateLimitErrorError>(
+              json['error'] != null
+                  ? GetVercelCiJobRunRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

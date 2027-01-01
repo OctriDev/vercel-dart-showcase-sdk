@@ -8,71 +8,92 @@ sealed class UpdateMicrofrontendsResponseLink extends SdkUnion {
   factory UpdateMicrofrontendsResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateMicrofrontendsResponseLink>(json, [
-        () => UpdateMicrofrontendsResponseLinkGithubModel(UpdateMicrofrontendsResponseLinkGithub.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkGithubModel(
+            UpdateMicrofrontendsResponseLinkGithub.fromJson(json)),
         () => UpdateMicrofrontendsResponseLinkGithubLimitedModel(
-          UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json)),
         () => UpdateMicrofrontendsResponseLinkGithubCustomHostModel(
-          UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseLinkGitlabModel(UpdateMicrofrontendsResponseLinkGitlab.fromJson(json)),
-        () => UpdateMicrofrontendsResponseLinkBitbucketModel(UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json)),
-        () => UpdateMicrofrontendsResponseLinkVercelModel(UpdateMicrofrontendsResponseLinkVercel.fromJson(json)),
-        () => UpdateMicrofrontendsResponseLinkV0Model(UpdateMicrofrontendsResponseLinkV0.fromJson(json)),
+            UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkGitlabModel(
+            UpdateMicrofrontendsResponseLinkGitlab.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkBitbucketModel(
+            UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkVercelModel(
+            UpdateMicrofrontendsResponseLinkVercel.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkV0Model(
+            UpdateMicrofrontendsResponseLinkV0.fromJson(json)),
         () => UpdateMicrofrontendsResponseLinkCursorOriginModel(
-          UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseLink");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseLink");
   }
 }
 
-final class UpdateMicrofrontendsResponseLinkGithubModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGithubModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGithub value;
   const UpdateMicrofrontendsResponseLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkGithubLimitedModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGithubLimitedModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGithubLimited value;
   const UpdateMicrofrontendsResponseLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkGithubCustomHostModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGithubCustomHostModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGithubCustomHost value;
   const UpdateMicrofrontendsResponseLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkGitlabModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkGitlabModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkGitlab value;
   const UpdateMicrofrontendsResponseLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkBitbucketModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkBitbucketModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkBitbucket value;
   const UpdateMicrofrontendsResponseLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkVercelModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkVercelModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkVercel value;
   const UpdateMicrofrontendsResponseLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkV0Model extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkV0Model
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkV0 value;
   const UpdateMicrofrontendsResponseLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseLinkCursorOriginModel extends UpdateMicrofrontendsResponseLink {
+final class UpdateMicrofrontendsResponseLinkCursorOriginModel
+    extends UpdateMicrofrontendsResponseLink {
   final UpdateMicrofrontendsResponseLinkCursorOrigin value;
   const UpdateMicrofrontendsResponseLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

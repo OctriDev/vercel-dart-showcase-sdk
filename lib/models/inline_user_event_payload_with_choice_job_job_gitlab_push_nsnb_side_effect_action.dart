@@ -5,74 +5,87 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._(this.value);
+  const UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._(value);
 
   static const autoApprovedMember =
-    UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._('auto-approved-member');
+      UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._(
+          'auto-approved-member');
   static const autoApprovedPendingInvite =
-    UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._('auto-approved-pending-invite');
+      UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction._(
+          'auto-approved-pending-invite');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabPushProvider {
-
   final String value;
 
   const UserEventPayloadWithChoiceJobJobGitlabPushProvider._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushProvider.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobGitlabPushProvider._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushProvider._(value);
 
-  static const gitlab = UserEventPayloadWithChoiceJobJobGitlabPushProvider._('gitlab');
+  static const gitlab =
+      UserEventPayloadWithChoiceJobJobGitlabPushProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithChoiceJobJobGitlabPushProvider && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithChoiceJobJobGitlabPushProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabPushSilent {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobGitlabPushSilent._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushSilent.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobGitlabPushSilent._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushSilent.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushSilent._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobGitlabPushSilent._(false);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobGitlabPushSilent._(false);
   static const true_ = UserEventPayloadWithChoiceJobJobGitlabPushSilent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithChoiceJobJobGitlabPushSilent && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithChoiceJobJobGitlabPushSilent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UserEventPayloadWithChoiceJobJobGitlabPushType {
@@ -80,14 +93,18 @@ enum UserEventPayloadWithChoiceJobJobGitlabPushType {
 
   static UserEventPayloadWithChoiceJobJobGitlabPushType fromJson(String value) {
     switch (value) {
-      case 'gitlab-push': return UserEventPayloadWithChoiceJobJobGitlabPushType.gitlabPush;
-      default: throw ArgumentError('Unknown UserEventPayloadWithChoiceJobJobGitlabPushType: $value');
+      case 'gitlab-push':
+        return UserEventPayloadWithChoiceJobJobGitlabPushType.gitlabPush;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithChoiceJobJobGitlabPushType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithChoiceJobJobGitlabPushType.gitlabPush: return 'gitlab-push';
+      case UserEventPayloadWithChoiceJobJobGitlabPushType.gitlabPush:
+        return 'gitlab-push';
     }
   }
 
@@ -96,137 +113,173 @@ enum UserEventPayloadWithChoiceJobJobGitlabPushType {
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabPushWithCache {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabPushWithCache.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabPushWithCache.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobGitlabPushWithCache._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobGitlabPushWithCache && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobGitlabPushWithCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobGitlabNowCommentEventful &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(this.value);
+  const UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(
+          value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(
+          false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest._(this.value);
+  const UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest
+          ._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobGitlabNowCommentGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider {
-
   final String value;
 
   const UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider._(value);
+  factory UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider._(value);
 
-  static const gitlab = UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider._('gitlab');
+  static const gitlab =
+      UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobGitlabNowCommentProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UserEventPayloadWithChoiceJobJobGitlabNowCommentType {
   gitlabNowComment;
 
-  static UserEventPayloadWithChoiceJobJobGitlabNowCommentType fromJson(String value) {
+  static UserEventPayloadWithChoiceJobJobGitlabNowCommentType fromJson(
+      String value) {
     switch (value) {
-      case 'gitlab-now-comment': return UserEventPayloadWithChoiceJobJobGitlabNowCommentType.gitlabNowComment;
-      default: throw ArgumentError('Unknown UserEventPayloadWithChoiceJobJobGitlabNowCommentType: $value');
+      case 'gitlab-now-comment':
+        return UserEventPayloadWithChoiceJobJobGitlabNowCommentType
+            .gitlabNowComment;
+      default:
+        throw ArgumentError(
+            'Unknown UserEventPayloadWithChoiceJobJobGitlabNowCommentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UserEventPayloadWithChoiceJobJobGitlabNowCommentType.gitlabNowComment: return 'gitlab-now-comment';
+      case UserEventPayloadWithChoiceJobJobGitlabNowCommentType
+            .gitlabNowComment:
+        return 'gitlab-now-comment';
     }
   }
 
@@ -235,76 +288,93 @@ enum UserEventPayloadWithChoiceJobJobGitlabNowCommentType {
 }
 
 final class UserEventPayloadWithChoiceJobJobVercelPushAuthorized {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushAuthorized.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(value);
+  factory UserEventPayloadWithChoiceJobJobVercelPushAuthorized.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobVercelPushAuthorized._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobVercelPushAuthorized && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobVercelPushAuthorized &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Since 6 Nov 2025 The verification status of the commit. - 'verified' if the commit is verified - 'unverified' if the
 /// commit is not verified - 'unknown' if the commit verification status is unknown or not supported
 final class UserEventPayloadWithChoiceJobJobVercelPushCommitVerification {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._(this.value);
+  const UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushCommitVerification.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._(value);
+  factory UserEventPayloadWithChoiceJobJobVercelPushCommitVerification.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._(value);
 
-  static const unknown = UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._('unknown');
-  static const unverified = UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._('unverified');
-  static const verified = UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._('verified');
+  static const unknown =
+      UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._('unknown');
+  static const unverified =
+      UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._(
+          'unverified');
+  static const verified =
+      UserEventPayloadWithChoiceJobJobVercelPushCommitVerification._(
+          'verified');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobVercelPushCommitVerification && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobVercelPushCommitVerification &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(this.value);
+  const UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(value);
+  factory UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobVercelPushGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

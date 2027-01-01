@@ -5,327 +5,426 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateProjectResponseSecurityRulesetsValueLogHeadersPreset {
-
   final String value;
 
-  const CreateProjectResponseSecurityRulesetsValueLogHeadersPreset._(this.value);
+  const CreateProjectResponseSecurityRulesetsValueLogHeadersPreset._(
+      this.value);
 
-  factory CreateProjectResponseSecurityRulesetsValueLogHeadersPreset.fromJson(String value) =>
-    CreateProjectResponseSecurityRulesetsValueLogHeadersPreset._(value);
+  factory CreateProjectResponseSecurityRulesetsValueLogHeadersPreset.fromJson(
+          String value) =>
+      CreateProjectResponseSecurityRulesetsValueLogHeadersPreset._(value);
 
-  static const unknown = CreateProjectResponseSecurityRulesetsValueLogHeadersPreset._('*');
+  static const unknown =
+      CreateProjectResponseSecurityRulesetsValueLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseSecurityRulesetsValueLogHeadersPreset && other.value == value;
+      other is CreateProjectResponseSecurityRulesetsValueLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTargetsValueAliasAssignedPreset {
-
   final bool value;
 
   const CreateProjectResponseTargetsValueAliasAssignedPreset._(this.value);
 
-  factory CreateProjectResponseTargetsValueAliasAssignedPreset.fromJson(bool value) =>
-    CreateProjectResponseTargetsValueAliasAssignedPreset._(value);
+  factory CreateProjectResponseTargetsValueAliasAssignedPreset.fromJson(
+          bool value) =>
+      CreateProjectResponseTargetsValueAliasAssignedPreset._(value);
 
-  static const false_ = CreateProjectResponseTargetsValueAliasAssignedPreset._(false);
-  static const true_ = CreateProjectResponseTargetsValueAliasAssignedPreset._(true);
+  static const false_ =
+      CreateProjectResponseTargetsValueAliasAssignedPreset._(false);
+  static const true_ =
+      CreateProjectResponseTargetsValueAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTargetsValueAliasAssignedPreset && other.value == value;
+      other is CreateProjectResponseTargetsValueAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedIpsWithAddressesDeploymentType {
-
   final String value;
 
-  const CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(this.value);
+  const CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+      this.value);
 
-  factory CreateProjectResponseTrustedIpsWithAddressesDeploymentType.fromJson(String value) =>
-    CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(value);
+  factory CreateProjectResponseTrustedIpsWithAddressesDeploymentType.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(value);
 
-  static const all = CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('all');
+  static const all =
+      CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('all');
   static const allExceptCustomDomains =
-    CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('all_except_custom_domains');
-  static const preview = CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('preview');
+      CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = CreateProjectResponseTrustedIpsWithAddressesDeploymentType._('production');
+      CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      CreateProjectResponseTrustedIpsWithAddressesDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedIpsWithAddressesDeploymentType && other.value == value;
+      other is CreateProjectResponseTrustedIpsWithAddressesDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedIpsWithAddressesProtectionMode {
-
   final String value;
 
-  const CreateProjectResponseTrustedIpsWithAddressesProtectionMode._(this.value);
+  const CreateProjectResponseTrustedIpsWithAddressesProtectionMode._(
+      this.value);
 
-  factory CreateProjectResponseTrustedIpsWithAddressesProtectionMode.fromJson(String value) =>
-    CreateProjectResponseTrustedIpsWithAddressesProtectionMode._(value);
+  factory CreateProjectResponseTrustedIpsWithAddressesProtectionMode.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedIpsWithAddressesProtectionMode._(value);
 
-  static const additional = CreateProjectResponseTrustedIpsWithAddressesProtectionMode._('additional');
-  static const exclusive = CreateProjectResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
+  static const additional =
+      CreateProjectResponseTrustedIpsWithAddressesProtectionMode._(
+          'additional');
+  static const exclusive =
+      CreateProjectResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedIpsWithAddressesProtectionMode && other.value == value;
+      other is CreateProjectResponseTrustedIpsWithAddressesProtectionMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType {
-
   final String value;
 
-  const CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(this.value);
+  const CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+      this.value);
 
-  factory CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(String value) =>
-    CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(value);
+  factory CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          value);
 
-  static const all = CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all');
+  static const all =
+      CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'all');
   static const allExceptCustomDomains =
-    CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all_except_custom_domains');
-  static const preview = CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('preview');
+      CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('production');
+      CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType && other.value == value;
+      other
+          is CreateProjectResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset {
-
   final String value;
 
-  const CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(this.value);
+  const CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(
+      this.value);
 
-  factory CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(String value) =>
-    CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(value);
+  factory CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset && other.value == value;
+      other
+          is CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is CreateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset && other.value == value;
+      other
+          is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset && other.value == value;
+      other
+          is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset && other.value == value;
+      other
+          is CreateProjectResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The network access policy mode. Use \"allow-all\" to permit all outbound traffic. Use \"deny-all\" to block all
 /// outbound traffic. Use \"custom\" to specify explicit allow/deny rules.
 final class CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode {
-
   final String value;
 
-  const CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(this.value);
+  const CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(
+      this.value);
 
-  factory CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode.fromJson(String value) =>
-    CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(value);
+  factory CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode.fromJson(
+          String value) =>
+      CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(value);
 
-  static const allowAll = CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('allow-all');
-  static const denyAll = CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('deny-all');
-  static const custom = CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('custom');
-  static const defaultAllow = CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('default-allow');
-  static const defaultDeny = CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('default-deny');
+  static const allowAll =
+      CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(
+          'allow-all');
+  static const denyAll =
+      CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('deny-all');
+  static const custom =
+      CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._('custom');
+  static const defaultAllow =
+      CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(
+          'default-allow');
+  static const defaultDeny =
+      CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode._(
+          'default-deny');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode && other.value == value;
+      other is CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The network access policy mode. Use \"allow-all\" to permit all outbound traffic. Use \"deny-all\" to block all
 /// outbound traffic. Use \"custom\" to specify explicit allow/deny rules.
 final class CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode {
-
   final String value;
 
-  const CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(this.value);
+  const CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(
+      this.value);
 
-  factory CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode.fromJson(String value) =>
-    CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(value);
+  factory CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode.fromJson(
+          String value) =>
+      CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(value);
 
-  static const allowAll = CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('allow-all');
-  static const denyAll = CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('deny-all');
-  static const custom = CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('custom');
-  static const defaultAllow = CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('default-allow');
-  static const defaultDeny = CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('default-deny');
+  static const allowAll =
+      CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(
+          'allow-all');
+  static const denyAll =
+      CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('deny-all');
+  static const custom =
+      CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._('custom');
+  static const defaultAllow =
+      CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(
+          'default-allow');
+  static const defaultDeny =
+      CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode._(
+          'default-deny');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode && other.value == value;
+      other is CreateSandboxesByNameForkV3RequestNetworkPolicyWithModeMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

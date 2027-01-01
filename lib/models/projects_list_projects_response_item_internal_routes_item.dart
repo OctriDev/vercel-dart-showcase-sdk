@@ -3,12 +3,14 @@
 
 part of 'projects_list_projects_response.dart';
 
-class ListProjectsResponseItemInternalRoutesItemWithStatus implements SdkJsonModel {
+class ListProjectsResponseItemInternalRoutesItemWithStatus
+    implements SdkJsonModel {
   final double? expiry;
   final String src;
   final double status;
 
-  const ListProjectsResponseItemInternalRoutesItemWithStatus({this.expiry, required this.src, required this.status});
+  const ListProjectsResponseItemInternalRoutesItemWithStatus(
+      {this.expiry, required this.src, required this.status});
 
   ListProjectsResponseItemInternalRoutesItemWithStatus Function({
     double? expiry,
@@ -20,67 +22,87 @@ class ListProjectsResponseItemInternalRoutesItemWithStatus implements SdkJsonMod
     Object? expiry = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => ListProjectsResponseItemInternalRoutesItemWithStatus(
-    expiry: identical(expiry, sdkOmittedValue) ? this.expiry : expiry as double?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double,
-  );
+  }) =>
+      ListProjectsResponseItemInternalRoutesItemWithStatus(
+        expiry: identical(expiry, sdkOmittedValue)
+            ? this.expiry
+            : expiry as double?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as double,
+      );
 
-  factory ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemInternalRoutesItemWithStatus(
-    expiry: (json['expiry'] as num?)?.toDouble(),
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: sdkRequired<double>((json['status'] as num?)?.toDouble(), 'status'),
-  ), json);
+  factory ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemInternalRoutesItemWithStatus(
+            expiry: (json['expiry'] as num?)?.toDouble(),
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: sdkRequired<double>(
+                (json['status'] as num?)?.toDouble(), 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (expiry case final value?) 'expiry': value,
-    'src': src,
-    'status': status,
-  };
+        if (expiry case final value?) 'expiry': value,
+        'src': src,
+        'status': status,
+      };
 }
 
-class ListProjectsResponseItemInternalRoutesItemWithHasMitigate implements SdkJsonModel {
+class ListProjectsResponseItemInternalRoutesItemWithHasMitigate
+    implements SdkJsonModel {
   final ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction action;
 
-  const ListProjectsResponseItemInternalRoutesItemWithHasMitigate({required this.action});
+  const ListProjectsResponseItemInternalRoutesItemWithHasMitigate(
+      {required this.action});
 
-  ListProjectsResponseItemInternalRoutesItemWithHasMitigate Function({
-    ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction action
-  }) get copyWith => _copyWith;
+  ListProjectsResponseItemInternalRoutesItemWithHasMitigate Function(
+      {ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction
+          action}) get copyWith => _copyWith;
 
   ListProjectsResponseItemInternalRoutesItemWithHasMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => ListProjectsResponseItemInternalRoutesItemWithHasMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      ListProjectsResponseItemInternalRoutesItemWithHasMitigate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction,
+      );
 
-  factory ListProjectsResponseItemInternalRoutesItemWithHasMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemInternalRoutesItemWithHasMitigate(
-    action: sdkRequired<ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction>(
-      json['action'] != null
-        ? ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory ListProjectsResponseItemInternalRoutesItemWithHasMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemInternalRoutesItemWithHasMitigate(
+            action: sdkRequired<
+                ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction>(
+              json['action'] != null
+                  ? ListProjectsResponseItemInternalRoutesItemWithHasMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
-class ListProjectsResponseItemInternalRoutesItemWithHas implements SdkJsonModel {
+class ListProjectsResponseItemInternalRoutesItemWithHas
+    implements SdkJsonModel {
   final List<ListProjectsResponseItemInternalRoutesItemWithHasHasItem> has;
   final ListProjectsResponseItemInternalRoutesItemWithHasMitigate mitigate;
   final String? src;
 
-  const ListProjectsResponseItemInternalRoutesItemWithHas({required this.has, required this.mitigate, this.src});
+  const ListProjectsResponseItemInternalRoutesItemWithHas(
+      {required this.has, required this.mitigate, this.src});
 
   ListProjectsResponseItemInternalRoutesItemWithHas Function({
     List<ListProjectsResponseItemInternalRoutesItemWithHasHasItem> has,
@@ -92,68 +114,91 @@ class ListProjectsResponseItemInternalRoutesItemWithHas implements SdkJsonModel 
     Object? has = sdkOmittedValue,
     Object? mitigate = sdkOmittedValue,
     Object? src = sdkOmittedValue,
-  }) => ListProjectsResponseItemInternalRoutesItemWithHas(
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<ListProjectsResponseItemInternalRoutesItemWithHasHasItem>,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as ListProjectsResponseItemInternalRoutesItemWithHasMitigate,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-  );
+  }) =>
+      ListProjectsResponseItemInternalRoutesItemWithHas(
+        has: identical(
+          has,
+          sdkOmittedValue,
+        )
+            ? this.has
+            : has as List<
+                ListProjectsResponseItemInternalRoutesItemWithHasHasItem>,
+        mitigate: identical(
+          mitigate,
+          sdkOmittedValue,
+        )
+            ? this.mitigate
+            : mitigate
+                as ListProjectsResponseItemInternalRoutesItemWithHasMitigate,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+      );
 
-  factory ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemInternalRoutesItemWithHas(
-    has: sdkRequired<List<ListProjectsResponseItemInternalRoutesItemWithHasHasItem>>(
-      (json['has'] as List?)?.map((e) => ListProjectsResponseItemInternalRoutesItemWithHasHasItem.fromJson(e)).toList(),
-      'has',
-    ),
-    mitigate: sdkRequired<ListProjectsResponseItemInternalRoutesItemWithHasMitigate>(
-      json['mitigate'] != null ? ListProjectsResponseItemInternalRoutesItemWithHasMitigate.fromJson(
-        json['mitigate'] as Map<String, dynamic>
-      ) : null,
-      'mitigate',
-    ),
-    src: json['src'] as String?,
-  ), json);
+  factory ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemInternalRoutesItemWithHas(
+            has: sdkRequired<
+                List<ListProjectsResponseItemInternalRoutesItemWithHasHasItem>>(
+              (json['has'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseItemInternalRoutesItemWithHasHasItem
+                          .fromJson(e))
+                  .toList(),
+              'has',
+            ),
+            mitigate: sdkRequired<
+                ListProjectsResponseItemInternalRoutesItemWithHasMitigate>(
+              json['mitigate'] != null
+                  ? ListProjectsResponseItemInternalRoutesItemWithHasMitigate
+                      .fromJson(json['mitigate'] as Map<String, dynamic>)
+                  : null,
+              'mitigate',
+            ),
+            src: json['src'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'has': has.map((item) => item.toJson()).toList(),
-    'mitigate': mitigate.toJson(),
-    if (src case final value?) 'src': value,
-  };
+        'has': has.map((item) => item.toJson()).toList(),
+        'mitigate': mitigate.toJson(),
+        if (src case final value?) 'src': value,
+      };
 }
 
 sealed class ListProjectsResponseItemInternalRoutesItem extends SdkUnion {
   const ListProjectsResponseItemInternalRoutesItem();
   factory ListProjectsResponseItemInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseItemInternalRoutesItem>(json, [
+      final closest =
+          sdkClosestMember<ListProjectsResponseItemInternalRoutesItem>(json, [
         () => ListProjectsResponseItemInternalRoutesItemWithStatusModel(
-          ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(json)
-        ),
+            ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(
+                json)),
         () => ListProjectsResponseItemInternalRoutesItemWithHasModel(
-          ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(json)
-        ),
+            ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListProjectsResponseItemInternalRoutesItem");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemInternalRoutesItem");
   }
 }
 
 final class ListProjectsResponseItemInternalRoutesItemWithStatusModel
-  extends ListProjectsResponseItemInternalRoutesItem {
+    extends ListProjectsResponseItemInternalRoutesItem {
   final ListProjectsResponseItemInternalRoutesItemWithStatus value;
   const ListProjectsResponseItemInternalRoutesItemWithStatusModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemInternalRoutesItemWithHasModel extends ListProjectsResponseItemInternalRoutesItem {
+final class ListProjectsResponseItemInternalRoutesItemWithHasModel
+    extends ListProjectsResponseItemInternalRoutesItem {
   final ListProjectsResponseItemInternalRoutesItemWithHas value;
   const ListProjectsResponseItemInternalRoutesItemWithHasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,8 +7,10 @@ class GetProjectMembersResponseObjectPagination implements SdkJsonModel {
   /// Amount of items in the current page.
   final double count;
   final GetProjectMembersResponseObjectPaginationHasNext hasNext;
+
   /// Timestamp that must be used to request the next page.
   final double? next;
+
   /// Timestamp that must be used to request the previous page.
   final double? prev;
 
@@ -31,55 +33,73 @@ class GetProjectMembersResponseObjectPagination implements SdkJsonModel {
     Object? hasNext = sdkOmittedValue,
     Object? next = sdkOmittedValue,
     Object? prev = sdkOmittedValue,
-  }) => GetProjectMembersResponseObjectPagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    hasNext: identical(
-      hasNext,
-      sdkOmittedValue,
-    ) ? this.hasNext : hasNext as GetProjectMembersResponseObjectPaginationHasNext,
-    next: identical(next, sdkOmittedValue) ? this.next : next as double?,
-    prev: identical(prev, sdkOmittedValue) ? this.prev : prev as double?,
-  );
+  }) =>
+      GetProjectMembersResponseObjectPagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        hasNext: identical(
+          hasNext,
+          sdkOmittedValue,
+        )
+            ? this.hasNext
+            : hasNext as GetProjectMembersResponseObjectPaginationHasNext,
+        next: identical(next, sdkOmittedValue) ? this.next : next as double?,
+        prev: identical(prev, sdkOmittedValue) ? this.prev : prev as double?,
+      );
 
-  factory GetProjectMembersResponseObjectPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectMembersResponseObjectPagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    hasNext: sdkRequired<GetProjectMembersResponseObjectPaginationHasNext>(
-      json['hasNext'] != null
-        ? GetProjectMembersResponseObjectPaginationHasNext.fromJson(json['hasNext'] as bool)
-        : null,
-      'hasNext',
-    ),
-    next: (json['next'] as num?)?.toDouble(),
-    prev: (json['prev'] as num?)?.toDouble(),
-  ), json);
+  factory GetProjectMembersResponseObjectPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectMembersResponseObjectPagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            hasNext:
+                sdkRequired<GetProjectMembersResponseObjectPaginationHasNext>(
+              json['hasNext'] != null
+                  ? GetProjectMembersResponseObjectPaginationHasNext.fromJson(
+                      json['hasNext'] as bool)
+                  : null,
+              'hasNext',
+            ),
+            next: (json['next'] as num?)?.toDouble(),
+            prev: (json['prev'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'hasNext': hasNext.toJson(),
-    'next': next,
-    'prev': prev,
-  };
+        'count': count,
+        'hasNext': hasNext.toJson(),
+        'next': next,
+        'prev': prev,
+      };
 }
 
 class GetProjectMembersResponseObjectMembersItem implements SdkJsonModel {
   /// ID of the file for the Avatar of this member.
   final String? avatar;
+
   /// Role of this user in the project.
-  final GetProjectMembersResponseObjectMembersItemComputedProjectRole computedProjectRole;
+  final GetProjectMembersResponseObjectMembersItemComputedProjectRole
+      computedProjectRole;
+
   /// Timestamp in milliseconds when this member was added.
   final double createdAt;
+
   /// The email of this member.
   final String email;
+
   /// The name of this user.
   final String? name;
+
   /// Role of this user in the project.
   final GetProjectMembersResponseObjectMembersItemRole role;
+
   /// The role of this user in the team.
   final GetProjectMembersResponseObjectMembersItemTeamRole teamRole;
+
   /// The ID of this user.
   final String uid;
+
   /// The unique username of this user.
   final String username;
 
@@ -97,7 +117,8 @@ class GetProjectMembersResponseObjectMembersItem implements SdkJsonModel {
 
   GetProjectMembersResponseObjectMembersItem Function({
     String? avatar,
-    GetProjectMembersResponseObjectMembersItemComputedProjectRole computedProjectRole,
+    GetProjectMembersResponseObjectMembersItemComputedProjectRole
+        computedProjectRole,
     double createdAt,
     String email,
     String? name,
@@ -117,62 +138,88 @@ class GetProjectMembersResponseObjectMembersItem implements SdkJsonModel {
     Object? teamRole = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetProjectMembersResponseObjectMembersItem(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    computedProjectRole: identical(
-      computedProjectRole,
-      sdkOmittedValue,
-    ) ? this.computedProjectRole : computedProjectRole as GetProjectMembersResponseObjectMembersItemComputedProjectRole,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as GetProjectMembersResponseObjectMembersItemRole,
-    teamRole: identical(
-      teamRole,
-      sdkOmittedValue,
-    ) ? this.teamRole : teamRole as GetProjectMembersResponseObjectMembersItemTeamRole,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      GetProjectMembersResponseObjectMembersItem(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        computedProjectRole: identical(
+          computedProjectRole,
+          sdkOmittedValue,
+        )
+            ? this.computedProjectRole
+            : computedProjectRole
+                as GetProjectMembersResponseObjectMembersItemComputedProjectRole,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as GetProjectMembersResponseObjectMembersItemRole,
+        teamRole: identical(
+          teamRole,
+          sdkOmittedValue,
+        )
+            ? this.teamRole
+            : teamRole as GetProjectMembersResponseObjectMembersItemTeamRole,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory GetProjectMembersResponseObjectMembersItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectMembersResponseObjectMembersItem(
-    avatar: json['avatar'] as String?,
-    computedProjectRole: sdkRequired<GetProjectMembersResponseObjectMembersItemComputedProjectRole>(
-      json['computedProjectRole'] != null
-        ? GetProjectMembersResponseObjectMembersItemComputedProjectRole.fromJson(json['computedProjectRole'] as String)
-        : null,
-      'computedProjectRole',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: json['name'] as String?,
-    role: sdkRequired<GetProjectMembersResponseObjectMembersItemRole>(
-      json['role'] != null ? GetProjectMembersResponseObjectMembersItemRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamRole: sdkRequired<GetProjectMembersResponseObjectMembersItemTeamRole>(
-      json['teamRole'] != null
-        ? GetProjectMembersResponseObjectMembersItemTeamRole.fromJson(json['teamRole'] as String)
-        : null,
-      'teamRole',
-    ),
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory GetProjectMembersResponseObjectMembersItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectMembersResponseObjectMembersItem(
+            avatar: json['avatar'] as String?,
+            computedProjectRole: sdkRequired<
+                GetProjectMembersResponseObjectMembersItemComputedProjectRole>(
+              json['computedProjectRole'] != null
+                  ? GetProjectMembersResponseObjectMembersItemComputedProjectRole
+                      .fromJson(json['computedProjectRole'] as String)
+                  : null,
+              'computedProjectRole',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: json['name'] as String?,
+            role: sdkRequired<GetProjectMembersResponseObjectMembersItemRole>(
+              json['role'] != null
+                  ? GetProjectMembersResponseObjectMembersItemRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+            teamRole:
+                sdkRequired<GetProjectMembersResponseObjectMembersItemTeamRole>(
+              json['teamRole'] != null
+                  ? GetProjectMembersResponseObjectMembersItemTeamRole.fromJson(
+                      json['teamRole'] as String)
+                  : null,
+              'teamRole',
+            ),
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'computedProjectRole': computedProjectRole.toJson(),
-    'createdAt': createdAt,
-    'email': email,
-    if (name case final value?) 'name': value,
-    'role': role.toJson(),
-    'teamRole': teamRole.toJson(),
-    'uid': uid,
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'computedProjectRole': computedProjectRole.toJson(),
+        'createdAt': createdAt,
+        'email': email,
+        if (name case final value?) 'name': value,
+        'role': role.toJson(),
+        'teamRole': teamRole.toJson(),
+        'uid': uid,
+        'username': username,
+      };
 }
 
 /// Paginated list of members for the project.
@@ -180,7 +227,8 @@ class GetProjectMembersResponseObject implements SdkJsonModel {
   final List<GetProjectMembersResponseObjectMembersItem> members;
   final GetProjectMembersResponseObjectPagination pagination;
 
-  const GetProjectMembersResponseObject({required this.members, required this.pagination});
+  const GetProjectMembersResponseObject(
+      {required this.members, required this.pagination});
 
   GetProjectMembersResponseObject Function({
     List<GetProjectMembersResponseObjectMembersItem> members,
@@ -190,38 +238,49 @@ class GetProjectMembersResponseObject implements SdkJsonModel {
   GetProjectMembersResponseObject _copyWith({
     Object? members = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => GetProjectMembersResponseObject(
-    members: identical(
-      members,
-      sdkOmittedValue,
-    ) ? this.members : members as List<GetProjectMembersResponseObjectMembersItem>,
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as GetProjectMembersResponseObjectPagination,
-  );
+  }) =>
+      GetProjectMembersResponseObject(
+        members: identical(
+          members,
+          sdkOmittedValue,
+        )
+            ? this.members
+            : members as List<GetProjectMembersResponseObjectMembersItem>,
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as GetProjectMembersResponseObjectPagination,
+      );
 
   factory GetProjectMembersResponseObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectMembersResponseObject(
-    members: sdkRequired<List<GetProjectMembersResponseObjectMembersItem>>(
-      (json['members'] as List?)?.map(
-        (e) => GetProjectMembersResponseObjectMembersItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'members',
-    ),
-    pagination: sdkRequired<GetProjectMembersResponseObjectPagination>(
-      json['pagination'] != null ? GetProjectMembersResponseObjectPagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetProjectMembersResponseObject(
+            members:
+                sdkRequired<List<GetProjectMembersResponseObjectMembersItem>>(
+              (json['members'] as List?)
+                  ?.map((e) =>
+                      GetProjectMembersResponseObjectMembersItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'members',
+            ),
+            pagination: sdkRequired<GetProjectMembersResponseObjectPagination>(
+              json['pagination'] != null
+                  ? GetProjectMembersResponseObjectPagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'members': members.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'members': members.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 sealed class GetProjectMembersResponse extends SdkUnion {
@@ -230,14 +289,18 @@ sealed class GetProjectMembersResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = GetProjectMembersResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectMembersResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return GetProjectMembersResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return GetProjectMembersResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return GetProjectMembersResponseMap(Map<String, Object?>.from(json));
+    }
     try {
       return GetProjectMembersResponseObjectModel(
-        GetProjectMembersResponseObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetProjectMembersResponseObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for GetProjectMembersResponse");
   }
@@ -246,11 +309,14 @@ sealed class GetProjectMembersResponse extends SdkUnion {
 final class GetProjectMembersResponseMap extends GetProjectMembersResponse {
   final Map<String, Object?> value;
   const GetProjectMembersResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetProjectMembersResponseObjectModel extends GetProjectMembersResponse {
+final class GetProjectMembersResponseObjectModel
+    extends GetProjectMembersResponse {
   final GetProjectMembersResponseObject value;
   const GetProjectMembersResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

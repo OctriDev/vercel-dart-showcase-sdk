@@ -5,23 +5,31 @@ part of 'inline.dart';
 
 // Inline operation models
 /// The canary deployment being rolled out
-class GetRollingReleaseResponseRollingReleaseCanaryDeployment implements SdkJsonModel {
+class GetRollingReleaseResponseRollingReleaseCanaryDeployment
+    implements SdkJsonModel {
   /// A number containing the date when the deployment was created in milliseconds
   final double createdAt;
+
   /// A string holding the unique ID of the deployment
   final String id;
+
   /// The name of the project associated with the deployment at the time that the deployment was created
   final String name;
+
   /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state
-  final GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState readyState;
+  final GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState
+      readyState;
   final double? readyStateAt;
+
   /// Where was the deployment created from. Best-effort guess for metrics only — not authoritative; do not gate
   /// behavior on it.
   final GetRollingReleaseResponseRollingReleaseCanaryDeploymentSource? source;
+
   /// If defined, either `staging` if a staging alias in the format `&lt;project&gt;.&lt;team&gt;.now.sh` was assigned
   /// upon creation, or `production` if the aliases from `alias` were assigned. `null` value indicates the "preview"
   /// deployment.
   final GetRollingReleaseResponseRollingReleaseCanaryDeploymentTarget? target;
+
   /// A string with the unique URL of the deployment
   final String url;
 
@@ -40,7 +48,8 @@ class GetRollingReleaseResponseRollingReleaseCanaryDeployment implements SdkJson
     double createdAt,
     String id,
     String name,
-    GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState readyState,
+    GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState
+        readyState,
     double? readyStateAt,
     GetRollingReleaseResponseRollingReleaseCanaryDeploymentSource? source,
     GetRollingReleaseResponseRollingReleaseCanaryDeploymentTarget? target,
@@ -56,78 +65,108 @@ class GetRollingReleaseResponseRollingReleaseCanaryDeployment implements SdkJson
     Object? source = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetRollingReleaseResponseRollingReleaseCanaryDeployment(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState,
-    readyStateAt: identical(readyStateAt, sdkOmittedValue) ? this.readyStateAt : readyStateAt as double?,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as GetRollingReleaseResponseRollingReleaseCanaryDeploymentSource?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetRollingReleaseResponseRollingReleaseCanaryDeploymentTarget?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      GetRollingReleaseResponseRollingReleaseCanaryDeployment(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState
+                as GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState,
+        readyStateAt: identical(readyStateAt, sdkOmittedValue)
+            ? this.readyStateAt
+            : readyStateAt as double?,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source
+                as GetRollingReleaseResponseRollingReleaseCanaryDeploymentSource?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as GetRollingReleaseResponseRollingReleaseCanaryDeploymentTarget?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory GetRollingReleaseResponseRollingReleaseCanaryDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseResponseRollingReleaseCanaryDeployment(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    readyState: sdkRequired<GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState>(
-      json['readyState'] != null
-        ? GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readyStateAt: (json['readyStateAt'] as num?)?.toDouble(),
-    source: json['source'] != null
-      ? GetRollingReleaseResponseRollingReleaseCanaryDeploymentSource.fromJson(json['source'] as String)
-      : null,
-    target: json['target'] != null
-      ? GetRollingReleaseResponseRollingReleaseCanaryDeploymentTarget.fromJson(json['target'] as String)
-      : null,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetRollingReleaseResponseRollingReleaseCanaryDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseResponseRollingReleaseCanaryDeployment(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            readyState: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState>(
+              json['readyState'] != null
+                  ? GetRollingReleaseResponseRollingReleaseCanaryDeploymentReadyState
+                      .fromJson(json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readyStateAt: (json['readyStateAt'] as num?)?.toDouble(),
+            source: json['source'] != null
+                ? GetRollingReleaseResponseRollingReleaseCanaryDeploymentSource
+                    .fromJson(json['source'] as String)
+                : null,
+            target: json['target'] != null
+                ? GetRollingReleaseResponseRollingReleaseCanaryDeploymentTarget
+                    .fromJson(json['target'] as String)
+                : null,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'id': id,
-    'name': name,
-    'readyState': readyState.toJson(),
-    if (readyStateAt case final value?) 'readyStateAt': value,
-    if (source case final value?) 'source': value.toJson(),
-    if (target case final value?) 'target': value.toJson(),
-    'url': url,
-  };
+        'createdAt': createdAt,
+        'id': id,
+        'name': name,
+        'readyState': readyState.toJson(),
+        if (readyStateAt case final value?) 'readyStateAt': value,
+        if (source case final value?) 'source': value.toJson(),
+        if (target case final value?) 'target': value.toJson(),
+        'url': url,
+      };
 }
 
 /// The current deployment receiving production traffic
-class GetRollingReleaseResponseRollingReleaseCurrentDeployment implements SdkJsonModel {
+class GetRollingReleaseResponseRollingReleaseCurrentDeployment
+    implements SdkJsonModel {
   /// A number containing the date when the deployment was created in milliseconds
   final double createdAt;
+
   /// A string holding the unique ID of the deployment
   final String id;
+
   /// The name of the project associated with the deployment at the time that the deployment was created
   final String name;
+
   /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state
-  final GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState readyState;
+  final GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState
+      readyState;
   final double? readyStateAt;
+
   /// Where was the deployment created from. Best-effort guess for metrics only — not authoritative; do not gate
   /// behavior on it.
   final GetRollingReleaseResponseRollingReleaseCurrentDeploymentSource? source;
+
   /// If defined, either `staging` if a staging alias in the format `&lt;project&gt;.&lt;team&gt;.now.sh` was assigned
   /// upon creation, or `production` if the aliases from `alias` were assigned. `null` value indicates the "preview"
   /// deployment.
   final GetRollingReleaseResponseRollingReleaseCurrentDeploymentTarget? target;
+
   /// A string with the unique URL of the deployment
   final String url;
 
@@ -146,7 +185,8 @@ class GetRollingReleaseResponseRollingReleaseCurrentDeployment implements SdkJso
     double createdAt,
     String id,
     String name,
-    GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState readyState,
+    GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState
+        readyState,
     double? readyStateAt,
     GetRollingReleaseResponseRollingReleaseCurrentDeploymentSource? source,
     GetRollingReleaseResponseRollingReleaseCurrentDeploymentTarget? target,
@@ -162,72 +202,102 @@ class GetRollingReleaseResponseRollingReleaseCurrentDeployment implements SdkJso
     Object? source = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetRollingReleaseResponseRollingReleaseCurrentDeployment(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState,
-    readyStateAt: identical(readyStateAt, sdkOmittedValue) ? this.readyStateAt : readyStateAt as double?,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as GetRollingReleaseResponseRollingReleaseCurrentDeploymentSource?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetRollingReleaseResponseRollingReleaseCurrentDeploymentTarget?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      GetRollingReleaseResponseRollingReleaseCurrentDeployment(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState
+                as GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState,
+        readyStateAt: identical(readyStateAt, sdkOmittedValue)
+            ? this.readyStateAt
+            : readyStateAt as double?,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source
+                as GetRollingReleaseResponseRollingReleaseCurrentDeploymentSource?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as GetRollingReleaseResponseRollingReleaseCurrentDeploymentTarget?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory GetRollingReleaseResponseRollingReleaseCurrentDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseResponseRollingReleaseCurrentDeployment(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    readyState: sdkRequired<GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState>(
-      json['readyState'] != null
-        ? GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readyStateAt: (json['readyStateAt'] as num?)?.toDouble(),
-    source: json['source'] != null
-      ? GetRollingReleaseResponseRollingReleaseCurrentDeploymentSource.fromJson(json['source'] as String)
-      : null,
-    target: json['target'] != null
-      ? GetRollingReleaseResponseRollingReleaseCurrentDeploymentTarget.fromJson(json['target'] as String)
-      : null,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetRollingReleaseResponseRollingReleaseCurrentDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseResponseRollingReleaseCurrentDeployment(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            readyState: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState>(
+              json['readyState'] != null
+                  ? GetRollingReleaseResponseRollingReleaseCurrentDeploymentReadyState
+                      .fromJson(json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readyStateAt: (json['readyStateAt'] as num?)?.toDouble(),
+            source: json['source'] != null
+                ? GetRollingReleaseResponseRollingReleaseCurrentDeploymentSource
+                    .fromJson(json['source'] as String)
+                : null,
+            target: json['target'] != null
+                ? GetRollingReleaseResponseRollingReleaseCurrentDeploymentTarget
+                    .fromJson(json['target'] as String)
+                : null,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'id': id,
-    'name': name,
-    'readyState': readyState.toJson(),
-    if (readyStateAt case final value?) 'readyStateAt': value,
-    if (source case final value?) 'source': value.toJson(),
-    if (target case final value?) 'target': value.toJson(),
-    'url': url,
-  };
+        'createdAt': createdAt,
+        'id': id,
+        'name': name,
+        'readyState': readyState.toJson(),
+        if (readyStateAt case final value?) 'readyStateAt': value,
+        if (source case final value?) 'source': value.toJson(),
+        if (target case final value?) 'target': value.toJson(),
+        'url': url,
+      };
 }
 
 /// The next stage to be activated, null if not in ACTIVE state
 class GetRollingReleaseResponseRollingReleaseNextStage implements SdkJsonModel {
   /// Duration in seconds for automatic advancement, null for manual stages or the final stage
   final double? duration;
+
   /// The zero-based index of the stage
   final double index;
+
   /// Whether or not this stage is the final stage (targetPercentage === 100)
-  final GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage isFinalStage;
+  final GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage
+      isFinalStage;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final GetRollingReleaseResponseRollingReleaseNextStageLinearShift? linearShift;
+  final GetRollingReleaseResponseRollingReleaseNextStageLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final GetRollingReleaseResponseRollingReleaseNextStageRequireApproval requireApproval;
+  final GetRollingReleaseResponseRollingReleaseNextStageRequireApproval
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -245,7 +315,8 @@ class GetRollingReleaseResponseRollingReleaseNextStage implements SdkJsonModel {
     double index,
     GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage isFinalStage,
     GetRollingReleaseResponseRollingReleaseNextStageLinearShift? linearShift,
-    GetRollingReleaseResponseRollingReleaseNextStageRequireApproval requireApproval,
+    GetRollingReleaseResponseRollingReleaseNextStageRequireApproval
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -256,69 +327,103 @@ class GetRollingReleaseResponseRollingReleaseNextStage implements SdkJsonModel {
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => GetRollingReleaseResponseRollingReleaseNextStage(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    index: identical(index, sdkOmittedValue) ? this.index : index as double,
-    isFinalStage: identical(
-      isFinalStage,
-      sdkOmittedValue,
-    ) ? this.isFinalStage : isFinalStage as GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as GetRollingReleaseResponseRollingReleaseNextStageLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as GetRollingReleaseResponseRollingReleaseNextStageRequireApproval,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      GetRollingReleaseResponseRollingReleaseNextStage(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        index: identical(index, sdkOmittedValue) ? this.index : index as double,
+        isFinalStage: identical(
+          isFinalStage,
+          sdkOmittedValue,
+        )
+            ? this.isFinalStage
+            : isFinalStage
+                as GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as GetRollingReleaseResponseRollingReleaseNextStageLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as GetRollingReleaseResponseRollingReleaseNextStageRequireApproval,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory GetRollingReleaseResponseRollingReleaseNextStage.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseResponseRollingReleaseNextStage(
-    duration: (json['duration'] as num?)?.toDouble(),
-    index: sdkRequired<double>((json['index'] as num?)?.toDouble(), 'index'),
-    isFinalStage: sdkRequired<GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage>(
-      json['isFinalStage'] != null
-        ? GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage.fromJson(json['isFinalStage'] as bool)
-        : null,
-      'isFinalStage',
-    ),
-    linearShift: json['linearShift'] != null
-      ? GetRollingReleaseResponseRollingReleaseNextStageLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: sdkRequired<GetRollingReleaseResponseRollingReleaseNextStageRequireApproval>(
-      json['requireApproval'] != null
-        ? GetRollingReleaseResponseRollingReleaseNextStageRequireApproval.fromJson(json['requireApproval'] as bool)
-        : null,
-      'requireApproval',
-    ),
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory GetRollingReleaseResponseRollingReleaseNextStage.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseResponseRollingReleaseNextStage(
+            duration: (json['duration'] as num?)?.toDouble(),
+            index: sdkRequired<double>(
+                (json['index'] as num?)?.toDouble(), 'index'),
+            isFinalStage: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage>(
+              json['isFinalStage'] != null
+                  ? GetRollingReleaseResponseRollingReleaseNextStageIsFinalStage
+                      .fromJson(json['isFinalStage'] as bool)
+                  : null,
+              'isFinalStage',
+            ),
+            linearShift: json['linearShift'] != null
+                ? GetRollingReleaseResponseRollingReleaseNextStageLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseNextStageRequireApproval>(
+              json['requireApproval'] != null
+                  ? GetRollingReleaseResponseRollingReleaseNextStageRequireApproval
+                      .fromJson(json['requireApproval'] as bool)
+                  : null,
+              'requireApproval',
+            ),
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'duration': duration,
-    'index': index,
-    'isFinalStage': isFinalStage.toJson(),
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    'requireApproval': requireApproval.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        'duration': duration,
+        'index': index,
+        'isFinalStage': isFinalStage.toJson(),
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        'requireApproval': requireApproval.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// All stages configured for this rolling release
-class GetRollingReleaseResponseRollingReleaseStagesItem implements SdkJsonModel {
+class GetRollingReleaseResponseRollingReleaseStagesItem
+    implements SdkJsonModel {
   /// Duration in seconds for automatic advancement, null for manual stages or the final stage
   final double? duration;
+
   /// The zero-based index of the stage
   final double index;
+
   /// Whether or not this stage is the final stage (targetPercentage === 100)
-  final GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage isFinalStage;
+  final GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage
+      isFinalStage;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final GetRollingReleaseResponseRollingReleaseStagesItemLinearShift? linearShift;
+  final GetRollingReleaseResponseRollingReleaseStagesItemLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval requireApproval;
+  final GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -336,7 +441,8 @@ class GetRollingReleaseResponseRollingReleaseStagesItem implements SdkJsonModel 
     double index,
     GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage isFinalStage,
     GetRollingReleaseResponseRollingReleaseStagesItemLinearShift? linearShift,
-    GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval requireApproval,
+    GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
@@ -347,82 +453,120 @@ class GetRollingReleaseResponseRollingReleaseStagesItem implements SdkJsonModel 
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => GetRollingReleaseResponseRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    index: identical(index, sdkOmittedValue) ? this.index : index as double,
-    isFinalStage: identical(
-      isFinalStage,
-      sdkOmittedValue,
-    ) ? this.isFinalStage : isFinalStage as GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    ) ? this.linearShift : linearShift as GetRollingReleaseResponseRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    ) ? this.requireApproval : requireApproval as GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+      GetRollingReleaseResponseRollingReleaseStagesItem(
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+        index: identical(index, sdkOmittedValue) ? this.index : index as double,
+        isFinalStage: identical(
+          isFinalStage,
+          sdkOmittedValue,
+        )
+            ? this.isFinalStage
+            : isFinalStage
+                as GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage,
+        linearShift: identical(
+          linearShift,
+          sdkOmittedValue,
+        )
+            ? this.linearShift
+            : linearShift
+                as GetRollingReleaseResponseRollingReleaseStagesItemLinearShift?,
+        requireApproval: identical(
+          requireApproval,
+          sdkOmittedValue,
+        )
+            ? this.requireApproval
+            : requireApproval
+                as GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval,
+        targetPercentage: identical(targetPercentage, sdkOmittedValue)
+            ? this.targetPercentage
+            : targetPercentage as double,
+      );
 
-  factory GetRollingReleaseResponseRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseResponseRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    index: sdkRequired<double>((json['index'] as num?)?.toDouble(), 'index'),
-    isFinalStage: sdkRequired<GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage>(
-      json['isFinalStage'] != null
-        ? GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage.fromJson(json['isFinalStage'] as bool)
-        : null,
-      'isFinalStage',
-    ),
-    linearShift: json['linearShift'] != null
-      ? GetRollingReleaseResponseRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: sdkRequired<GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval>(
-      json['requireApproval'] != null
-        ? GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-        : null,
-      'requireApproval',
-    ),
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory GetRollingReleaseResponseRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseResponseRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            index: sdkRequired<double>(
+                (json['index'] as num?)?.toDouble(), 'index'),
+            isFinalStage: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage>(
+              json['isFinalStage'] != null
+                  ? GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage
+                      .fromJson(json['isFinalStage'] as bool)
+                  : null,
+              'isFinalStage',
+            ),
+            linearShift: json['linearShift'] != null
+                ? GetRollingReleaseResponseRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval>(
+              json['requireApproval'] != null
+                  ? GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval
+                      .fromJson(json['requireApproval'] as bool)
+                  : null,
+              'requireApproval',
+            ),
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'duration': duration,
-    'index': index,
-    'isFinalStage': isFinalStage.toJson(),
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    'requireApproval': requireApproval.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        'duration': duration,
+        'index': index,
+        'isFinalStage': isFinalStage.toJson(),
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        'requireApproval': requireApproval.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Rolling release information including configuration and document details, or null if no rolling release exists
 class GetRollingReleaseResponseRollingRelease implements SdkJsonModel {
   /// The currently active stage, null if the rollout is aborted
   final GetRollingReleaseResponseRollingReleaseActiveStage? activeStage;
+
   /// The advancement type of the rolling release
   final GetRollingReleaseResponseRollingReleaseAdvancementType advancementType;
+
   /// The canary deployment being rolled out
-  final GetRollingReleaseResponseRollingReleaseCanaryDeployment? canaryDeployment;
+  final GetRollingReleaseResponseRollingReleaseCanaryDeployment?
+      canaryDeployment;
+
   /// When set (for example while {@link substate} is `PAUSED`), the canary traffic percentage persisted on the rollout
   /// document — use for dashboard display when linear shift is active.
   final double? currentCanaryPercentage;
+
   /// The current deployment receiving production traffic
-  final GetRollingReleaseResponseRollingReleaseCurrentDeployment? currentDeployment;
+  final GetRollingReleaseResponseRollingReleaseCurrentDeployment?
+      currentDeployment;
+
   /// The next stage to be activated, null if not in ACTIVE state
   final GetRollingReleaseResponseRollingReleaseNextStage? nextStage;
+
   /// The ID of a deployment queued for the next rolling release
   final String? queuedDeploymentId;
+
   /// All stages configured for this rolling release
   final List<GetRollingReleaseResponseRollingReleaseStagesItem> stages;
+
   /// Unix timestamp in milliseconds when the rolling release started
   final double startedAt;
+
   /// The current state of the rolling release
   final GetRollingReleaseResponseRollingReleaseState state;
+
   /// When set to `PAUSED`, the rollout is frozen at the current percentage until continued.
   final GetRollingReleaseResponseRollingReleaseSubstate? substate;
+
   /// Unix timestamp in milliseconds when the rolling release was last updated
   final double updatedAt;
 
@@ -469,102 +613,148 @@ class GetRollingReleaseResponseRollingRelease implements SdkJsonModel {
     Object? state = sdkOmittedValue,
     Object? substate = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetRollingReleaseResponseRollingRelease(
-    activeStage: identical(
-      activeStage,
-      sdkOmittedValue,
-    ) ? this.activeStage : activeStage as GetRollingReleaseResponseRollingReleaseActiveStage?,
-    advancementType: identical(
-      advancementType,
-      sdkOmittedValue,
-    ) ? this.advancementType : advancementType as GetRollingReleaseResponseRollingReleaseAdvancementType,
-    canaryDeployment: identical(
-      canaryDeployment,
-      sdkOmittedValue,
-    ) ? this.canaryDeployment : canaryDeployment as GetRollingReleaseResponseRollingReleaseCanaryDeployment?,
-    currentCanaryPercentage: identical(
-      currentCanaryPercentage,
-      sdkOmittedValue,
-    ) ? this.currentCanaryPercentage : currentCanaryPercentage as double?,
-    currentDeployment: identical(
-      currentDeployment,
-      sdkOmittedValue,
-    ) ? this.currentDeployment : currentDeployment as GetRollingReleaseResponseRollingReleaseCurrentDeployment?,
-    nextStage: identical(
-      nextStage,
-      sdkOmittedValue,
-    ) ? this.nextStage : nextStage as GetRollingReleaseResponseRollingReleaseNextStage?,
-    queuedDeploymentId: identical(
-      queuedDeploymentId,
-      sdkOmittedValue,
-    ) ? this.queuedDeploymentId : queuedDeploymentId as String?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<GetRollingReleaseResponseRollingReleaseStagesItem>,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double,
-    state: identical(state, sdkOmittedValue) ? this.state : state as GetRollingReleaseResponseRollingReleaseState,
-    substate: identical(
-      substate,
-      sdkOmittedValue,
-    ) ? this.substate : substate as GetRollingReleaseResponseRollingReleaseSubstate?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      GetRollingReleaseResponseRollingRelease(
+        activeStage: identical(
+          activeStage,
+          sdkOmittedValue,
+        )
+            ? this.activeStage
+            : activeStage
+                as GetRollingReleaseResponseRollingReleaseActiveStage?,
+        advancementType: identical(
+          advancementType,
+          sdkOmittedValue,
+        )
+            ? this.advancementType
+            : advancementType
+                as GetRollingReleaseResponseRollingReleaseAdvancementType,
+        canaryDeployment: identical(
+          canaryDeployment,
+          sdkOmittedValue,
+        )
+            ? this.canaryDeployment
+            : canaryDeployment
+                as GetRollingReleaseResponseRollingReleaseCanaryDeployment?,
+        currentCanaryPercentage: identical(
+          currentCanaryPercentage,
+          sdkOmittedValue,
+        )
+            ? this.currentCanaryPercentage
+            : currentCanaryPercentage as double?,
+        currentDeployment: identical(
+          currentDeployment,
+          sdkOmittedValue,
+        )
+            ? this.currentDeployment
+            : currentDeployment
+                as GetRollingReleaseResponseRollingReleaseCurrentDeployment?,
+        nextStage: identical(
+          nextStage,
+          sdkOmittedValue,
+        )
+            ? this.nextStage
+            : nextStage as GetRollingReleaseResponseRollingReleaseNextStage?,
+        queuedDeploymentId: identical(
+          queuedDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.queuedDeploymentId
+            : queuedDeploymentId as String?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages as List<GetRollingReleaseResponseRollingReleaseStagesItem>,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double,
+        state: identical(state, sdkOmittedValue)
+            ? this.state
+            : state as GetRollingReleaseResponseRollingReleaseState,
+        substate: identical(
+          substate,
+          sdkOmittedValue,
+        )
+            ? this.substate
+            : substate as GetRollingReleaseResponseRollingReleaseSubstate?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory GetRollingReleaseResponseRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseResponseRollingRelease(
-    activeStage: json['activeStage'] != null ? GetRollingReleaseResponseRollingReleaseActiveStage.fromJson(
-      json['activeStage'] as Map<String, dynamic>
-    ) : null,
-    advancementType: sdkRequired<GetRollingReleaseResponseRollingReleaseAdvancementType>(
-      json['advancementType'] != null
-        ? GetRollingReleaseResponseRollingReleaseAdvancementType.fromJson(json['advancementType'] as String)
-        : null,
-      'advancementType',
-    ),
-    canaryDeployment: json['canaryDeployment'] != null
-      ? GetRollingReleaseResponseRollingReleaseCanaryDeployment.fromJson(
-      json['canaryDeployment'] as Map<String, dynamic>
-    ) : null,
-    currentCanaryPercentage: (json['currentCanaryPercentage'] as num?)?.toDouble(),
-    currentDeployment: json['currentDeployment'] != null
-      ? GetRollingReleaseResponseRollingReleaseCurrentDeployment.fromJson(
-      json['currentDeployment'] as Map<String, dynamic>
-    ) : null,
-    nextStage: json['nextStage'] != null ? GetRollingReleaseResponseRollingReleaseNextStage.fromJson(
-      json['nextStage'] as Map<String, dynamic>
-    ) : null,
-    queuedDeploymentId: json['queuedDeploymentId'] as String?,
-    stages: sdkRequired<List<GetRollingReleaseResponseRollingReleaseStagesItem>>(
-      (json['stages'] as List?)?.map(
-        (e) => GetRollingReleaseResponseRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'stages',
-    ),
-    startedAt: sdkRequired<double>((json['startedAt'] as num?)?.toDouble(), 'startedAt'),
-    state: sdkRequired<GetRollingReleaseResponseRollingReleaseState>(
-      json['state'] != null ? GetRollingReleaseResponseRollingReleaseState.fromJson(json['state'] as String) : null,
-      'state',
-    ),
-    substate: json['substate'] != null
-      ? GetRollingReleaseResponseRollingReleaseSubstate.fromJson(json['substate'] as String)
-      : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetRollingReleaseResponseRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseResponseRollingRelease(
+            activeStage: json['activeStage'] != null
+                ? GetRollingReleaseResponseRollingReleaseActiveStage.fromJson(
+                    json['activeStage'] as Map<String, dynamic>)
+                : null,
+            advancementType: sdkRequired<
+                GetRollingReleaseResponseRollingReleaseAdvancementType>(
+              json['advancementType'] != null
+                  ? GetRollingReleaseResponseRollingReleaseAdvancementType
+                      .fromJson(json['advancementType'] as String)
+                  : null,
+              'advancementType',
+            ),
+            canaryDeployment: json['canaryDeployment'] != null
+                ? GetRollingReleaseResponseRollingReleaseCanaryDeployment
+                    .fromJson(json['canaryDeployment'] as Map<String, dynamic>)
+                : null,
+            currentCanaryPercentage:
+                (json['currentCanaryPercentage'] as num?)?.toDouble(),
+            currentDeployment: json['currentDeployment'] != null
+                ? GetRollingReleaseResponseRollingReleaseCurrentDeployment
+                    .fromJson(json['currentDeployment'] as Map<String, dynamic>)
+                : null,
+            nextStage: json['nextStage'] != null
+                ? GetRollingReleaseResponseRollingReleaseNextStage.fromJson(
+                    json['nextStage'] as Map<String, dynamic>)
+                : null,
+            queuedDeploymentId: json['queuedDeploymentId'] as String?,
+            stages: sdkRequired<
+                List<GetRollingReleaseResponseRollingReleaseStagesItem>>(
+              (json['stages'] as List?)
+                  ?.map((e) => GetRollingReleaseResponseRollingReleaseStagesItem
+                      .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'stages',
+            ),
+            startedAt: sdkRequired<double>(
+                (json['startedAt'] as num?)?.toDouble(), 'startedAt'),
+            state: sdkRequired<GetRollingReleaseResponseRollingReleaseState>(
+              json['state'] != null
+                  ? GetRollingReleaseResponseRollingReleaseState.fromJson(
+                      json['state'] as String)
+                  : null,
+              'state',
+            ),
+            substate: json['substate'] != null
+                ? GetRollingReleaseResponseRollingReleaseSubstate.fromJson(
+                    json['substate'] as String)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'activeStage': activeStage?.toJson(),
-    'advancementType': advancementType.toJson(),
-    'canaryDeployment': canaryDeployment?.toJson(),
-    if (currentCanaryPercentage case final value?) 'currentCanaryPercentage': value,
-    'currentDeployment': currentDeployment?.toJson(),
-    'nextStage': nextStage?.toJson(),
-    'queuedDeploymentId': queuedDeploymentId,
-    'stages': stages.map((item) => item.toJson()).toList(),
-    'startedAt': startedAt,
-    'state': state.toJson(),
-    'substate': substate?.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'activeStage': activeStage?.toJson(),
+        'advancementType': advancementType.toJson(),
+        'canaryDeployment': canaryDeployment?.toJson(),
+        if (currentCanaryPercentage case final value?)
+          'currentCanaryPercentage': value,
+        'currentDeployment': currentDeployment?.toJson(),
+        'nextStage': nextStage?.toJson(),
+        'queuedDeploymentId': queuedDeploymentId,
+        'stages': stages.map((item) => item.toJson()).toList(),
+        'startedAt': startedAt,
+        'state': state.toJson(),
+        'substate': substate?.toJson(),
+        'updatedAt': updatedAt,
+      };
 }

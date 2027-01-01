@@ -3,71 +3,87 @@
 
 part of 'user.dart';
 
-class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject implements SdkJsonModel {
-  final UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType deploymentType;
+class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject
+    implements SdkJsonModel {
+  final UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+      deploymentType;
 
-  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject({required this.deploymentType});
+  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject(
+      {required this.deploymentType});
 
-  UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject Function({
-    UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject Function(
+      {UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType,
-  );
+  UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject
+      _copyWith({Object? deploymentType = sdkOmittedValue}) =>
+          UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject(
+            deploymentType: identical(
+              deploymentType,
+              sdkOmittedValue,
+            )
+                ? this.deploymentType
+                : deploymentType
+                    as UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType,
+          );
 
-  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject(
-    deploymentType: sdkRequired<UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType>(
-      json['deploymentType'] != null
-        ? UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject(
+            deploymentType: sdkRequired<
+                UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType>(
+              json['deploymentType'] != null
+                  ? UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
-sealed class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection extends SdkUnion {
+sealed class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection
+    extends SdkUnion {
   const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection();
-  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection.fromJson(Object? json) {
+  factory UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection.fromJson(
+      Object? json) {
     try {
       return UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectModel(
-        UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPresetModel(
-        UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset.fromJson(json as String)
-      );
+          UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection"
-    );
+        "No variant matched for UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection");
   }
 }
 
 final class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectModel
-  extends UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection {
-  final UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject value;
-  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection {
+  final UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObject
+      value;
+  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPresetModel
-  extends UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection {
-  final UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset value;
-  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtection {
+  final UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPreset
+      value;
+  const UserEventPayloadWithChoiceOldPasswordProtectionOldPasswordProtectionPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

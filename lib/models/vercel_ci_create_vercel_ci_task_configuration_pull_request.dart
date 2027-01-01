@@ -3,11 +3,13 @@
 
 part of 'vercel_ci_create.dart';
 
-class CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError implements SdkJsonModel {
+class CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError({required this.code, required this.message});
+  const CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError(
+      {required this.code, required this.message});
 
   CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError Function({
     String code,
@@ -17,59 +19,77 @@ class CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError impleme
   CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestInternalServerError implements SdkJsonModel {
-  final CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError error;
+class CreateVercelCiTaskConfigurationPullRequestInternalServerError
+    implements SdkJsonModel {
+  final CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError
+      error;
 
-  const CreateVercelCiTaskConfigurationPullRequestInternalServerError({required this.error});
+  const CreateVercelCiTaskConfigurationPullRequestInternalServerError(
+      {required this.error});
 
-  CreateVercelCiTaskConfigurationPullRequestInternalServerError Function({
-    CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  CreateVercelCiTaskConfigurationPullRequestInternalServerError Function(
+      {CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError
+          error}) get copyWith => _copyWith;
 
   CreateVercelCiTaskConfigurationPullRequestInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => CreateVercelCiTaskConfigurationPullRequestInternalServerError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      CreateVercelCiTaskConfigurationPullRequestInternalServerError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error
+                as CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestInternalServerError(
-    error: sdkRequired<CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError>(
-      json['error'] != null
-        ? CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestInternalServerError(
+            error: sdkRequired<
+                CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError>(
+              json['error'] != null
+                  ? CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError implements SdkJsonModel {
+class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
@@ -78,67 +98,87 @@ class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError imple
     required this.message,
   });
 
-  CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError Function({
+  CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError
+      Function({
     String code,
     String message,
   }) get copyWith => _copyWith;
 
-  CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError _copyWith({
+  CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError
+      _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+          CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError(
+            code: identical(code, sdkOmittedValue) ? this.code : code as String,
+            message: identical(message, sdkOmittedValue)
+                ? this.message
+                : message as String,
+          );
 
-  factory CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError implements SdkJsonModel {
-  final CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError error;
+class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError
+    implements SdkJsonModel {
+  final CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError
+      error;
 
-  const CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError({required this.error});
+  const CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError(
+      {required this.error});
 
-  CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError Function({
-    CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError Function(
+      {CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError
+          error}) get copyWith => _copyWith;
 
   CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error
+                as CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError(
-    error: sdkRequired<CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError>(
-      json['error'] != null
-        ? CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError(
+            error: sdkRequired<
+                CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError implements SdkJsonModel {
+class CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError
+    implements SdkJsonModel {
   final String code;
   final String name;
   final String message;
@@ -163,69 +203,88 @@ class CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError implements S
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestRateLimitError implements SdkJsonModel {
+class CreateVercelCiTaskConfigurationPullRequestRateLimitError
+    implements SdkJsonModel {
   final CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError error;
 
-  const CreateVercelCiTaskConfigurationPullRequestRateLimitError({required this.error});
+  const CreateVercelCiTaskConfigurationPullRequestRateLimitError(
+      {required this.error});
 
-  CreateVercelCiTaskConfigurationPullRequestRateLimitError Function({
-    CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  CreateVercelCiTaskConfigurationPullRequestRateLimitError Function(
+          {CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   CreateVercelCiTaskConfigurationPullRequestRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => CreateVercelCiTaskConfigurationPullRequestRateLimitError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      CreateVercelCiTaskConfigurationPullRequestRateLimitError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error
+                as CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestRateLimitError(
-    error: sdkRequired<CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError>(
-      json['error'] != null
-        ? CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestRateLimitError(
+            error: sdkRequired<
+                CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError>(
+              json['error'] != null
+                  ? CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError implements SdkJsonModel {
+class CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError({required this.code, required this.message});
+  const CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError(
+      {required this.code, required this.message});
 
   CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError Function({
     String code,
@@ -235,54 +294,70 @@ class CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError implement
   CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class CreateVercelCiTaskConfigurationPullRequestUnauthorizedError implements SdkJsonModel {
+class CreateVercelCiTaskConfigurationPullRequestUnauthorizedError
+    implements SdkJsonModel {
   final CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError error;
 
-  const CreateVercelCiTaskConfigurationPullRequestUnauthorizedError({required this.error});
+  const CreateVercelCiTaskConfigurationPullRequestUnauthorizedError(
+      {required this.error});
 
-  CreateVercelCiTaskConfigurationPullRequestUnauthorizedError Function({
-    CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  CreateVercelCiTaskConfigurationPullRequestUnauthorizedError Function(
+      {CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError
+          error}) get copyWith => _copyWith;
 
   CreateVercelCiTaskConfigurationPullRequestUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => CreateVercelCiTaskConfigurationPullRequestUnauthorizedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      CreateVercelCiTaskConfigurationPullRequestUnauthorizedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error
+                as CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError,
+      );
 
-  factory CreateVercelCiTaskConfigurationPullRequestUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateVercelCiTaskConfigurationPullRequestUnauthorizedError(
-    error: sdkRequired<CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError>(
-      json['error'] != null
-        ? CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory CreateVercelCiTaskConfigurationPullRequestUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateVercelCiTaskConfigurationPullRequestUnauthorizedError(
+            error: sdkRequired<
+                CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError>(
+              json['error'] != null
+                  ? CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

@@ -3,42 +3,54 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-class GetVercelCiInvocationTreeResponseInvocationSourceVercelCi implements SdkJsonModel {
+class GetVercelCiInvocationTreeResponseInvocationSourceVercelCi
+    implements SdkJsonModel {
   final GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType type;
 
-  const GetVercelCiInvocationTreeResponseInvocationSourceVercelCi({required this.type});
+  const GetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
+      {required this.type});
 
-  GetVercelCiInvocationTreeResponseInvocationSourceVercelCi Function({
-    GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType type
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationTreeResponseInvocationSourceVercelCi Function(
+          {GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType type})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationTreeResponseInvocationSourceVercelCi _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => GetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      GetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType,
+      );
 
-  factory GetVercelCiInvocationTreeResponseInvocationSourceVercelCi.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
-    type: sdkRequired<GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType>(
-      json['type'] != null
-        ? GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetVercelCiInvocationTreeResponseInvocationSourceVercelCi.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
+            type: sdkRequired<
+                GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType>(
+              json['type'] != null
+                  ? GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
-class GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks implements SdkJsonModel {
-  final GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType type;
+class GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks
+    implements SdkJsonModel {
+  final GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType
+      type;
   final String deploymentId;
   final String projectId;
   final String deploymentTargetSlug;
@@ -51,80 +63,114 @@ class GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks implem
   });
 
   GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks Function({
-    GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType type,
+    GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType
+        type,
     String deploymentId,
     String projectId,
     String deploymentTargetSlug,
   }) get copyWith => _copyWith;
 
-  GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks _copyWith({
+  GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? deploymentId = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? deploymentTargetSlug = sdkOmittedValue,
-  }) => GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    deploymentTargetSlug: identical(
-      deploymentTargetSlug,
-      sdkOmittedValue,
-    ) ? this.deploymentTargetSlug : deploymentTargetSlug as String,
-  );
+  }) =>
+          GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType,
+            deploymentId: identical(deploymentId, sdkOmittedValue)
+                ? this.deploymentId
+                : deploymentId as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            deploymentTargetSlug: identical(
+              deploymentTargetSlug,
+              sdkOmittedValue,
+            )
+                ? this.deploymentTargetSlug
+                : deploymentTargetSlug as String,
+          );
 
-  factory GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks(
-    type: sdkRequired<GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType>(
-      json['type'] != null
-        ? GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    deploymentTargetSlug: sdkRequired<String>(json['deploymentTargetSlug'] as String?, 'deploymentTargetSlug'),
-  ), json);
+  factory GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks(
+            type: sdkRequired<
+                GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType>(
+              json['type'] != null
+                  ? GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecksType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            deploymentTargetSlug: sdkRequired<String>(
+                json['deploymentTargetSlug'] as String?,
+                'deploymentTargetSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'deploymentId': deploymentId,
-    'projectId': projectId,
-    'deploymentTargetSlug': deploymentTargetSlug,
-  };
+        'type': type.toJson(),
+        'deploymentId': deploymentId,
+        'projectId': projectId,
+        'deploymentTargetSlug': deploymentTargetSlug,
+      };
 }
 
-sealed class GetVercelCiInvocationTreeResponseInvocationSource extends SdkUnion {
+sealed class GetVercelCiInvocationTreeResponseInvocationSource
+    extends SdkUnion {
   const GetVercelCiInvocationTreeResponseInvocationSource();
-  factory GetVercelCiInvocationTreeResponseInvocationSource.fromJson(Object? json) {
+  factory GetVercelCiInvocationTreeResponseInvocationSource.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetVercelCiInvocationTreeResponseInvocationSource>(json, [
-        () => GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
-          GetVercelCiInvocationTreeResponseInvocationSourceVercelCi.fromJson(json)
-        ),
+      final closest =
+          sdkClosestMember<GetVercelCiInvocationTreeResponseInvocationSource>(
+              json, [
+        () =>
+            GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
+                GetVercelCiInvocationTreeResponseInvocationSourceVercelCi
+                    .fromJson(json)),
         () => GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks(
-          GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks.fromJson(json)
-        ),
+            GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetVercelCiInvocationTreeResponseInvocationSource");
+    throw FormatException(
+        "No variant matched for GetVercelCiInvocationTreeResponseInvocationSource");
   }
 }
 
 final class GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi
-  extends GetVercelCiInvocationTreeResponseInvocationSource {
+    extends GetVercelCiInvocationTreeResponseInvocationSource {
   final GetVercelCiInvocationTreeResponseInvocationSourceVercelCi value;
-  const GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks
-  extends GetVercelCiInvocationTreeResponseInvocationSource {
-  final GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks value;
-  const GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetVercelCiInvocationTreeResponseInvocationSource {
+  final GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks
+      value;
+  const GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,15 +7,19 @@ class ListProjectsResponseItem implements SdkJsonModel {
   final String accountId;
   final List<ListProjectsResponseItemAliasItem> alias;
   final ListProjectsResponseItemAnalytics? analytics;
-  final ListProjectsResponseItemAppliedCve55182Migration? appliedCve55182Migration;
-  final ListProjectsResponseItemAutoAssignCustomDomains? autoAssignCustomDomains;
+  final ListProjectsResponseItemAppliedCve55182Migration?
+      appliedCve55182Migration;
+  final ListProjectsResponseItemAutoAssignCustomDomains?
+      autoAssignCustomDomains;
   final String? autoAssignCustomDomainsUpdatedBy;
   final ListProjectsResponseItemAutoExposeSystemEnvs? autoExposeSystemEnvs;
   final String? buildCommand;
   final String? commandForIgnoringBuildStep;
   final double? createdAt;
   final ListProjectsResponseItemCreator? creator;
-  final ListProjectsResponseItemCustomerSupportCodeVisibility? customerSupportCodeVisibility;
+  final ListProjectsResponseItemCustomerSupportCodeVisibility?
+      customerSupportCodeVisibility;
+
   /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
   /// this at the team level as a default policy that gets applied to new projects.
   final ListProjectsResponseItemDeploymentExpiration deploymentExpiration;
@@ -42,14 +46,18 @@ class ListProjectsResponseItem implements SdkJsonModel {
   final Map<String, dynamic>? passwordProtection;
   final ListProjectsResponseItemPaused? paused;
   final ListProjectsResponseItemResourceConfig resourceConfig;
+
   /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
   final ListProjectsResponseItemRollingRelease? rollingRelease;
   final String? rootDirectory;
   final ListProjectsResponseItemSecurity? security;
   final String serverlessFunctionRegion;
-  final ListProjectsResponseItemServerlessFunctionZeroConfigFailover? serverlessFunctionZeroConfigFailover;
-  final ListProjectsResponseItemSkipGitConnectDuringLink? skipGitConnectDuringLink;
-  final ListProjectsResponseItemSourceFilesOutsideRootDirectory? sourceFilesOutsideRootDirectory;
+  final ListProjectsResponseItemServerlessFunctionZeroConfigFailover?
+      serverlessFunctionZeroConfigFailover;
+  final ListProjectsResponseItemSkipGitConnectDuringLink?
+      skipGitConnectDuringLink;
+  final ListProjectsResponseItemSourceFilesOutsideRootDirectory?
+      sourceFilesOutsideRootDirectory;
   final ListProjectsResponseItemSpeedInsights? speedInsights;
   final ListProjectsResponseItemSsoProtection? ssoProtection;
   final Map<String, ListProjectsResponseItemTargetsValue?>? targets;
@@ -131,7 +139,8 @@ class ListProjectsResponseItem implements SdkJsonModel {
     String? commandForIgnoringBuildStep,
     double? createdAt,
     ListProjectsResponseItemCreator? creator,
-    ListProjectsResponseItemCustomerSupportCodeVisibility? customerSupportCodeVisibility,
+    ListProjectsResponseItemCustomerSupportCodeVisibility?
+        customerSupportCodeVisibility,
     ListProjectsResponseItemDeploymentExpiration deploymentExpiration,
     String? devCommand,
     ListProjectsResponseItemDirectoryListing directoryListing,
@@ -160,9 +169,11 @@ class ListProjectsResponseItem implements SdkJsonModel {
     String? rootDirectory,
     ListProjectsResponseItemSecurity? security,
     String serverlessFunctionRegion,
-    ListProjectsResponseItemServerlessFunctionZeroConfigFailover? serverlessFunctionZeroConfigFailover,
+    ListProjectsResponseItemServerlessFunctionZeroConfigFailover?
+        serverlessFunctionZeroConfigFailover,
     ListProjectsResponseItemSkipGitConnectDuringLink? skipGitConnectDuringLink,
-    ListProjectsResponseItemSourceFilesOutsideRootDirectory? sourceFilesOutsideRootDirectory,
+    ListProjectsResponseItemSourceFilesOutsideRootDirectory?
+        sourceFilesOutsideRootDirectory,
     ListProjectsResponseItemSpeedInsights? speedInsights,
     ListProjectsResponseItemSsoProtection? ssoProtection,
     Map<String, ListProjectsResponseItemTargetsValue?>? targets,
@@ -231,371 +242,561 @@ class ListProjectsResponseItem implements SdkJsonModel {
     Object? trustedSources = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? webAnalytics = sdkOmittedValue,
-  }) => ListProjectsResponseItem(
-    accountId: identical(accountId, sdkOmittedValue) ? this.accountId : accountId as String,
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<ListProjectsResponseItemAliasItem>,
-    analytics: identical(analytics, sdkOmittedValue) ? this.analytics : analytics as ListProjectsResponseItemAnalytics?,
-    appliedCve55182Migration: identical(
-      appliedCve55182Migration,
-      sdkOmittedValue,
-    ) ? this.appliedCve55182Migration : appliedCve55182Migration as ListProjectsResponseItemAppliedCve55182Migration?,
-    autoAssignCustomDomains: identical(
-      autoAssignCustomDomains,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomains : autoAssignCustomDomains as ListProjectsResponseItemAutoAssignCustomDomains?,
-    autoAssignCustomDomainsUpdatedBy: identical(
-      autoAssignCustomDomainsUpdatedBy,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomainsUpdatedBy : autoAssignCustomDomainsUpdatedBy as String?,
-    autoExposeSystemEnvs: identical(
-      autoExposeSystemEnvs,
-      sdkOmittedValue,
-    ) ? this.autoExposeSystemEnvs : autoExposeSystemEnvs as ListProjectsResponseItemAutoExposeSystemEnvs?,
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    commandForIgnoringBuildStep: identical(
-      commandForIgnoringBuildStep,
-      sdkOmittedValue,
-    ) ? this.commandForIgnoringBuildStep : commandForIgnoringBuildStep as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as ListProjectsResponseItemCreator?,
-    customerSupportCodeVisibility: identical(
-      customerSupportCodeVisibility,
-      sdkOmittedValue,
-    )
-      ? this.customerSupportCodeVisibility
-      : customerSupportCodeVisibility as ListProjectsResponseItemCustomerSupportCodeVisibility?,
-    deploymentExpiration: identical(
-      deploymentExpiration,
-      sdkOmittedValue,
-    ) ? this.deploymentExpiration : deploymentExpiration as ListProjectsResponseItemDeploymentExpiration,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    directoryListing: identical(
-      directoryListing,
-      sdkOmittedValue,
-    ) ? this.directoryListing : directoryListing as ListProjectsResponseItemDirectoryListing,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<ListProjectsResponseItemEnvItem>?,
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as ListProjectsResponseItemFramework?,
-    gitComments: identical(
-      gitComments,
-      sdkOmittedValue,
-    ) ? this.gitComments : gitComments as ListProjectsResponseItemGitComments?,
-    gitForkProtection: identical(
-      gitForkProtection,
-      sdkOmittedValue,
-    ) ? this.gitForkProtection : gitForkProtection as ListProjectsResponseItemGitForkProtection?,
-    gitProviderOptions: identical(
-      gitProviderOptions,
-      sdkOmittedValue,
-    ) ? this.gitProviderOptions : gitProviderOptions as ListProjectsResponseItemGitProviderOptions?,
-    hasActiveBranches: identical(
-      hasActiveBranches,
-      sdkOmittedValue,
-    ) ? this.hasActiveBranches : hasActiveBranches as ListProjectsResponseItemHasActiveBranches?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    internalRoutes: identical(
-      internalRoutes,
-      sdkOmittedValue,
-    ) ? this.internalRoutes : internalRoutes as List<ListProjectsResponseItemInternalRoutesItem>?,
-    ipBuckets: identical(
-      ipBuckets,
-      sdkOmittedValue,
-    ) ? this.ipBuckets : ipBuckets as List<ListProjectsResponseItemIpBucketsItem>?,
-    latestDeployments: identical(
-      latestDeployments,
-      sdkOmittedValue,
-    ) ? this.latestDeployments : latestDeployments as List<ListProjectsResponseItemLatestDeploymentsItem>?,
-    link: identical(link, sdkOmittedValue) ? this.link : link as ListProjectsResponseItemLink?,
-    live: identical(live, sdkOmittedValue) ? this.live : live as ListProjectsResponseItemLive?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as ListProjectsResponseItemNodeVersion,
-    oidcTokenConfig: identical(
-      oidcTokenConfig,
-      sdkOmittedValue,
-    ) ? this.oidcTokenConfig : oidcTokenConfig as ListProjectsResponseItemOidcTokenConfig?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    passport: identical(passport, sdkOmittedValue) ? this.passport : passport as ListProjectsResponseItemPassport?,
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as Map<String, dynamic>?,
-    paused: identical(paused, sdkOmittedValue) ? this.paused : paused as ListProjectsResponseItemPaused?,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as ListProjectsResponseItemResourceConfig,
-    rollingRelease: identical(
-      rollingRelease,
-      sdkOmittedValue,
-    ) ? this.rollingRelease : rollingRelease as ListProjectsResponseItemRollingRelease?,
-    rootDirectory: identical(rootDirectory, sdkOmittedValue) ? this.rootDirectory : rootDirectory as String?,
-    security: identical(security, sdkOmittedValue) ? this.security : security as ListProjectsResponseItemSecurity?,
-    serverlessFunctionRegion: identical(
-      serverlessFunctionRegion,
-      sdkOmittedValue,
-    ) ? this.serverlessFunctionRegion : serverlessFunctionRegion as String,
-    serverlessFunctionZeroConfigFailover: identical(
-      serverlessFunctionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.serverlessFunctionZeroConfigFailover
-      : serverlessFunctionZeroConfigFailover as ListProjectsResponseItemServerlessFunctionZeroConfigFailover?,
-    skipGitConnectDuringLink: identical(
-      skipGitConnectDuringLink,
-      sdkOmittedValue,
-    ) ? this.skipGitConnectDuringLink : skipGitConnectDuringLink as ListProjectsResponseItemSkipGitConnectDuringLink?,
-    sourceFilesOutsideRootDirectory: identical(
-      sourceFilesOutsideRootDirectory,
-      sdkOmittedValue,
-    )
-      ? this.sourceFilesOutsideRootDirectory
-      : sourceFilesOutsideRootDirectory as ListProjectsResponseItemSourceFilesOutsideRootDirectory?,
-    speedInsights: identical(
-      speedInsights,
-      sdkOmittedValue,
-    ) ? this.speedInsights : speedInsights as ListProjectsResponseItemSpeedInsights?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as ListProjectsResponseItemSsoProtection?,
-    targets: identical(
-      targets,
-      sdkOmittedValue,
-    ) ? this.targets : targets as Map<String, ListProjectsResponseItemTargetsValue?>?,
-    tier: identical(tier, sdkOmittedValue) ? this.tier : tier as ListProjectsResponseItemTier?,
-    transferCompletedAt: identical(
-      transferCompletedAt,
-      sdkOmittedValue,
-    ) ? this.transferCompletedAt : transferCompletedAt as double?,
-    transferredFromAccountId: identical(
-      transferredFromAccountId,
-      sdkOmittedValue,
-    ) ? this.transferredFromAccountId : transferredFromAccountId as String?,
-    transferStartedAt: identical(
-      transferStartedAt,
-      sdkOmittedValue,
-    ) ? this.transferStartedAt : transferStartedAt as double?,
-    transferToAccountId: identical(
-      transferToAccountId,
-      sdkOmittedValue,
-    ) ? this.transferToAccountId : transferToAccountId as String?,
-    trustedSources: identical(
-      trustedSources,
-      sdkOmittedValue,
-    ) ? this.trustedSources : trustedSources as ListProjectsResponseItemTrustedSources?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as ListProjectsResponseItemWebAnalytics?,
-  );
+  }) =>
+      ListProjectsResponseItem(
+        accountId: identical(accountId, sdkOmittedValue)
+            ? this.accountId
+            : accountId as String,
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<ListProjectsResponseItemAliasItem>,
+        analytics: identical(analytics, sdkOmittedValue)
+            ? this.analytics
+            : analytics as ListProjectsResponseItemAnalytics?,
+        appliedCve55182Migration: identical(
+          appliedCve55182Migration,
+          sdkOmittedValue,
+        )
+            ? this.appliedCve55182Migration
+            : appliedCve55182Migration
+                as ListProjectsResponseItemAppliedCve55182Migration?,
+        autoAssignCustomDomains: identical(
+          autoAssignCustomDomains,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomains
+            : autoAssignCustomDomains
+                as ListProjectsResponseItemAutoAssignCustomDomains?,
+        autoAssignCustomDomainsUpdatedBy: identical(
+          autoAssignCustomDomainsUpdatedBy,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomainsUpdatedBy
+            : autoAssignCustomDomainsUpdatedBy as String?,
+        autoExposeSystemEnvs: identical(
+          autoExposeSystemEnvs,
+          sdkOmittedValue,
+        )
+            ? this.autoExposeSystemEnvs
+            : autoExposeSystemEnvs
+                as ListProjectsResponseItemAutoExposeSystemEnvs?,
+        buildCommand: identical(buildCommand, sdkOmittedValue)
+            ? this.buildCommand
+            : buildCommand as String?,
+        commandForIgnoringBuildStep: identical(
+          commandForIgnoringBuildStep,
+          sdkOmittedValue,
+        )
+            ? this.commandForIgnoringBuildStep
+            : commandForIgnoringBuildStep as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as ListProjectsResponseItemCreator?,
+        customerSupportCodeVisibility: identical(
+          customerSupportCodeVisibility,
+          sdkOmittedValue,
+        )
+            ? this.customerSupportCodeVisibility
+            : customerSupportCodeVisibility
+                as ListProjectsResponseItemCustomerSupportCodeVisibility?,
+        deploymentExpiration: identical(
+          deploymentExpiration,
+          sdkOmittedValue,
+        )
+            ? this.deploymentExpiration
+            : deploymentExpiration
+                as ListProjectsResponseItemDeploymentExpiration,
+        devCommand: identical(devCommand, sdkOmittedValue)
+            ? this.devCommand
+            : devCommand as String?,
+        directoryListing: identical(
+          directoryListing,
+          sdkOmittedValue,
+        )
+            ? this.directoryListing
+            : directoryListing as ListProjectsResponseItemDirectoryListing,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as List<ListProjectsResponseItemEnvItem>?,
+        framework: identical(framework, sdkOmittedValue)
+            ? this.framework
+            : framework as ListProjectsResponseItemFramework?,
+        gitComments: identical(
+          gitComments,
+          sdkOmittedValue,
+        )
+            ? this.gitComments
+            : gitComments as ListProjectsResponseItemGitComments?,
+        gitForkProtection: identical(
+          gitForkProtection,
+          sdkOmittedValue,
+        )
+            ? this.gitForkProtection
+            : gitForkProtection as ListProjectsResponseItemGitForkProtection?,
+        gitProviderOptions: identical(
+          gitProviderOptions,
+          sdkOmittedValue,
+        )
+            ? this.gitProviderOptions
+            : gitProviderOptions as ListProjectsResponseItemGitProviderOptions?,
+        hasActiveBranches: identical(
+          hasActiveBranches,
+          sdkOmittedValue,
+        )
+            ? this.hasActiveBranches
+            : hasActiveBranches as ListProjectsResponseItemHasActiveBranches?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        installCommand: identical(installCommand, sdkOmittedValue)
+            ? this.installCommand
+            : installCommand as String?,
+        internalRoutes: identical(
+          internalRoutes,
+          sdkOmittedValue,
+        )
+            ? this.internalRoutes
+            : internalRoutes
+                as List<ListProjectsResponseItemInternalRoutesItem>?,
+        ipBuckets: identical(
+          ipBuckets,
+          sdkOmittedValue,
+        )
+            ? this.ipBuckets
+            : ipBuckets as List<ListProjectsResponseItemIpBucketsItem>?,
+        latestDeployments: identical(
+          latestDeployments,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployments
+            : latestDeployments
+                as List<ListProjectsResponseItemLatestDeploymentsItem>?,
+        link: identical(link, sdkOmittedValue)
+            ? this.link
+            : link as ListProjectsResponseItemLink?,
+        live: identical(live, sdkOmittedValue)
+            ? this.live
+            : live as ListProjectsResponseItemLive?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion as ListProjectsResponseItemNodeVersion,
+        oidcTokenConfig: identical(
+          oidcTokenConfig,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenConfig
+            : oidcTokenConfig as ListProjectsResponseItemOidcTokenConfig?,
+        outputDirectory: identical(outputDirectory, sdkOmittedValue)
+            ? this.outputDirectory
+            : outputDirectory as String?,
+        passport: identical(passport, sdkOmittedValue)
+            ? this.passport
+            : passport as ListProjectsResponseItemPassport?,
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection as Map<String, dynamic>?,
+        paused: identical(paused, sdkOmittedValue)
+            ? this.paused
+            : paused as ListProjectsResponseItemPaused?,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig as ListProjectsResponseItemResourceConfig,
+        rollingRelease: identical(
+          rollingRelease,
+          sdkOmittedValue,
+        )
+            ? this.rollingRelease
+            : rollingRelease as ListProjectsResponseItemRollingRelease?,
+        rootDirectory: identical(rootDirectory, sdkOmittedValue)
+            ? this.rootDirectory
+            : rootDirectory as String?,
+        security: identical(security, sdkOmittedValue)
+            ? this.security
+            : security as ListProjectsResponseItemSecurity?,
+        serverlessFunctionRegion: identical(
+          serverlessFunctionRegion,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionRegion
+            : serverlessFunctionRegion as String,
+        serverlessFunctionZeroConfigFailover: identical(
+          serverlessFunctionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionZeroConfigFailover
+            : serverlessFunctionZeroConfigFailover
+                as ListProjectsResponseItemServerlessFunctionZeroConfigFailover?,
+        skipGitConnectDuringLink: identical(
+          skipGitConnectDuringLink,
+          sdkOmittedValue,
+        )
+            ? this.skipGitConnectDuringLink
+            : skipGitConnectDuringLink
+                as ListProjectsResponseItemSkipGitConnectDuringLink?,
+        sourceFilesOutsideRootDirectory: identical(
+          sourceFilesOutsideRootDirectory,
+          sdkOmittedValue,
+        )
+            ? this.sourceFilesOutsideRootDirectory
+            : sourceFilesOutsideRootDirectory
+                as ListProjectsResponseItemSourceFilesOutsideRootDirectory?,
+        speedInsights: identical(
+          speedInsights,
+          sdkOmittedValue,
+        )
+            ? this.speedInsights
+            : speedInsights as ListProjectsResponseItemSpeedInsights?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection as ListProjectsResponseItemSsoProtection?,
+        targets: identical(
+          targets,
+          sdkOmittedValue,
+        )
+            ? this.targets
+            : targets as Map<String, ListProjectsResponseItemTargetsValue?>?,
+        tier: identical(tier, sdkOmittedValue)
+            ? this.tier
+            : tier as ListProjectsResponseItemTier?,
+        transferCompletedAt: identical(
+          transferCompletedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferCompletedAt
+            : transferCompletedAt as double?,
+        transferredFromAccountId: identical(
+          transferredFromAccountId,
+          sdkOmittedValue,
+        )
+            ? this.transferredFromAccountId
+            : transferredFromAccountId as String?,
+        transferStartedAt: identical(
+          transferStartedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferStartedAt
+            : transferStartedAt as double?,
+        transferToAccountId: identical(
+          transferToAccountId,
+          sdkOmittedValue,
+        )
+            ? this.transferToAccountId
+            : transferToAccountId as String?,
+        trustedSources: identical(
+          trustedSources,
+          sdkOmittedValue,
+        )
+            ? this.trustedSources
+            : trustedSources as ListProjectsResponseItemTrustedSources?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as ListProjectsResponseItemWebAnalytics?,
+      );
 
-  factory ListProjectsResponseItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListProjectsResponseItem(
-    accountId: sdkRequired<String>(json['accountId'] as String?, 'accountId'),
-    alias: sdkRequired<List<ListProjectsResponseItemAliasItem>>(
-      (json['alias'] as List?)?.map(
-        (e) => ListProjectsResponseItemAliasItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'alias',
-    ),
-    analytics: json['analytics'] != null ? ListProjectsResponseItemAnalytics.fromJson(
-      json['analytics'] as Map<String, dynamic>
-    ) : null,
-    appliedCve55182Migration: json['appliedCve55182Migration'] != null
-      ? ListProjectsResponseItemAppliedCve55182Migration.fromJson(
-      json['appliedCve55182Migration'] as bool
-    ) : null,
-    autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
-      ? ListProjectsResponseItemAutoAssignCustomDomains.fromJson(json['autoAssignCustomDomains'] as bool)
-      : null,
-    autoAssignCustomDomainsUpdatedBy: json['autoAssignCustomDomainsUpdatedBy'] as String?,
-    autoExposeSystemEnvs: json['autoExposeSystemEnvs'] != null
-      ? ListProjectsResponseItemAutoExposeSystemEnvs.fromJson(json['autoExposeSystemEnvs'] as bool)
-      : null,
-    buildCommand: json['buildCommand'] as String?,
-    commandForIgnoringBuildStep: json['commandForIgnoringBuildStep'] as String?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: json['creator'] != null ? ListProjectsResponseItemCreator.fromJson(json['creator']) : null,
-    customerSupportCodeVisibility: json['customerSupportCodeVisibility'] != null
-      ? ListProjectsResponseItemCustomerSupportCodeVisibility.fromJson(
-      json['customerSupportCodeVisibility'] as bool
-    ) : null,
-    deploymentExpiration: sdkRequired<ListProjectsResponseItemDeploymentExpiration>(
-      json['deploymentExpiration'] != null ? ListProjectsResponseItemDeploymentExpiration.fromJson(
-        json['deploymentExpiration'] as Map<String, dynamic>
-      ) : null,
-      'deploymentExpiration',
-    ),
-    devCommand: json['devCommand'] as String?,
-    directoryListing: sdkRequired<ListProjectsResponseItemDirectoryListing>(
-      json['directoryListing'] != null
-        ? ListProjectsResponseItemDirectoryListing.fromJson(json['directoryListing'] as bool)
-        : null,
-      'directoryListing',
-    ),
-    env: (json['env'] as List?)?.map(
-      (e) => ListProjectsResponseItemEnvItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    framework: json['framework'] != null
-      ? ListProjectsResponseItemFramework.fromJson(json['framework'] as String)
-      : null,
-    gitComments: json['gitComments'] != null ? ListProjectsResponseItemGitComments.fromJson(
-      json['gitComments'] as Map<String, dynamic>
-    ) : null,
-    gitForkProtection: json['gitForkProtection'] != null
-      ? ListProjectsResponseItemGitForkProtection.fromJson(json['gitForkProtection'] as bool)
-      : null,
-    gitProviderOptions: json['gitProviderOptions'] != null ? ListProjectsResponseItemGitProviderOptions.fromJson(
-      json['gitProviderOptions'] as Map<String, dynamic>
-    ) : null,
-    hasActiveBranches: json['hasActiveBranches'] != null
-      ? ListProjectsResponseItemHasActiveBranches.fromJson(json['hasActiveBranches'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    installCommand: json['installCommand'] as String?,
-    internalRoutes: (json['internalRoutes'] as List?)?.map(
-      (e) => ListProjectsResponseItemInternalRoutesItem.fromJson(e)
-    ).toList(),
-    ipBuckets: (json['ipBuckets'] as List?)?.map(
-      (e) => ListProjectsResponseItemIpBucketsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    latestDeployments: (json['latestDeployments'] as List?)?.map(
-      (e) => ListProjectsResponseItemLatestDeploymentsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    link: json['link'] != null ? ListProjectsResponseItemLink.fromJson(json['link']) : null,
-    live: json['live'] != null ? ListProjectsResponseItemLive.fromJson(json['live'] as bool) : null,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nodeVersion: sdkRequired<ListProjectsResponseItemNodeVersion>(
-      json['nodeVersion'] != null ? ListProjectsResponseItemNodeVersion.fromJson(json['nodeVersion'] as String) : null,
-      'nodeVersion',
-    ),
-    oidcTokenConfig: json['oidcTokenConfig'] != null ? ListProjectsResponseItemOidcTokenConfig.fromJson(
-      json['oidcTokenConfig'] as Map<String, dynamic>
-    ) : null,
-    outputDirectory: json['outputDirectory'] as String?,
-    passport: json['passport'] != null ? ListProjectsResponseItemPassport.fromJson(
-      json['passport'] as Map<String, dynamic>
-    ) : null,
-    passwordProtection: json['passwordProtection'] == null ? null : json['passwordProtection'] as Map<String, dynamic>,
-    paused: json['paused'] != null ? ListProjectsResponseItemPaused.fromJson(json['paused'] as bool) : null,
-    resourceConfig: sdkRequired<ListProjectsResponseItemResourceConfig>(
-      json['resourceConfig'] != null ? ListProjectsResponseItemResourceConfig.fromJson(
-        json['resourceConfig'] as Map<String, dynamic>
-      ) : null,
-      'resourceConfig',
-    ),
-    rollingRelease: json['rollingRelease'] != null ? ListProjectsResponseItemRollingRelease.fromJson(
-      json['rollingRelease'] as Map<String, dynamic>
-    ) : null,
-    rootDirectory: json['rootDirectory'] as String?,
-    security: json['security'] != null ? ListProjectsResponseItemSecurity.fromJson(
-      json['security'] as Map<String, dynamic>
-    ) : null,
-    serverlessFunctionRegion: sdkRequired<String>(
-      json['serverlessFunctionRegion'] as String?,
-      'serverlessFunctionRegion',
-    ),
-    serverlessFunctionZeroConfigFailover: json['serverlessFunctionZeroConfigFailover'] != null
-      ? ListProjectsResponseItemServerlessFunctionZeroConfigFailover.fromJson(
-      json['serverlessFunctionZeroConfigFailover'] as bool
-    ) : null,
-    skipGitConnectDuringLink: json['skipGitConnectDuringLink'] != null
-      ? ListProjectsResponseItemSkipGitConnectDuringLink.fromJson(
-      json['skipGitConnectDuringLink'] as bool
-    ) : null,
-    sourceFilesOutsideRootDirectory: json['sourceFilesOutsideRootDirectory'] != null
-      ? ListProjectsResponseItemSourceFilesOutsideRootDirectory.fromJson(
-      json['sourceFilesOutsideRootDirectory'] as bool
-    ) : null,
-    speedInsights: json['speedInsights'] != null ? ListProjectsResponseItemSpeedInsights.fromJson(
-      json['speedInsights'] as Map<String, dynamic>
-    ) : null,
-    ssoProtection: json['ssoProtection'] != null ? ListProjectsResponseItemSsoProtection.fromJson(
-      json['ssoProtection'] as Map<String, dynamic>
-    ) : null,
-    targets: json['targets'] == null ? null : Map<String, dynamic>.from(json['targets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        value == null ? null : ListProjectsResponseItemTargetsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    tier: json['tier'] != null ? ListProjectsResponseItemTier.fromJson(json['tier'] as String) : null,
-    transferCompletedAt: (json['transferCompletedAt'] as num?)?.toDouble(),
-    transferredFromAccountId: json['transferredFromAccountId'] as String?,
-    transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
-    transferToAccountId: json['transferToAccountId'] as String?,
-    trustedSources: json['trustedSources'] != null ? ListProjectsResponseItemTrustedSources.fromJson(
-      json['trustedSources'] as Map<String, dynamic>
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    webAnalytics: json['webAnalytics'] != null ? ListProjectsResponseItemWebAnalytics.fromJson(
-      json['webAnalytics'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ListProjectsResponseItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItem(
+            accountId:
+                sdkRequired<String>(json['accountId'] as String?, 'accountId'),
+            alias: sdkRequired<List<ListProjectsResponseItemAliasItem>>(
+              (json['alias'] as List?)
+                  ?.map((e) => ListProjectsResponseItemAliasItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'alias',
+            ),
+            analytics: json['analytics'] != null
+                ? ListProjectsResponseItemAnalytics.fromJson(
+                    json['analytics'] as Map<String, dynamic>)
+                : null,
+            appliedCve55182Migration: json['appliedCve55182Migration'] != null
+                ? ListProjectsResponseItemAppliedCve55182Migration.fromJson(
+                    json['appliedCve55182Migration'] as bool)
+                : null,
+            autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
+                ? ListProjectsResponseItemAutoAssignCustomDomains.fromJson(
+                    json['autoAssignCustomDomains'] as bool)
+                : null,
+            autoAssignCustomDomainsUpdatedBy:
+                json['autoAssignCustomDomainsUpdatedBy'] as String?,
+            autoExposeSystemEnvs: json['autoExposeSystemEnvs'] != null
+                ? ListProjectsResponseItemAutoExposeSystemEnvs.fromJson(
+                    json['autoExposeSystemEnvs'] as bool)
+                : null,
+            buildCommand: json['buildCommand'] as String?,
+            commandForIgnoringBuildStep:
+                json['commandForIgnoringBuildStep'] as String?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: json['creator'] != null
+                ? ListProjectsResponseItemCreator.fromJson(json['creator'])
+                : null,
+            customerSupportCodeVisibility:
+                json['customerSupportCodeVisibility'] != null
+                    ? ListProjectsResponseItemCustomerSupportCodeVisibility
+                        .fromJson(json['customerSupportCodeVisibility'] as bool)
+                    : null,
+            deploymentExpiration:
+                sdkRequired<ListProjectsResponseItemDeploymentExpiration>(
+              json['deploymentExpiration'] != null
+                  ? ListProjectsResponseItemDeploymentExpiration.fromJson(
+                      json['deploymentExpiration'] as Map<String, dynamic>)
+                  : null,
+              'deploymentExpiration',
+            ),
+            devCommand: json['devCommand'] as String?,
+            directoryListing:
+                sdkRequired<ListProjectsResponseItemDirectoryListing>(
+              json['directoryListing'] != null
+                  ? ListProjectsResponseItemDirectoryListing.fromJson(
+                      json['directoryListing'] as bool)
+                  : null,
+              'directoryListing',
+            ),
+            env: (json['env'] as List?)
+                ?.map((e) => ListProjectsResponseItemEnvItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            framework: json['framework'] != null
+                ? ListProjectsResponseItemFramework.fromJson(
+                    json['framework'] as String)
+                : null,
+            gitComments: json['gitComments'] != null
+                ? ListProjectsResponseItemGitComments.fromJson(
+                    json['gitComments'] as Map<String, dynamic>)
+                : null,
+            gitForkProtection: json['gitForkProtection'] != null
+                ? ListProjectsResponseItemGitForkProtection.fromJson(
+                    json['gitForkProtection'] as bool)
+                : null,
+            gitProviderOptions: json['gitProviderOptions'] != null
+                ? ListProjectsResponseItemGitProviderOptions.fromJson(
+                    json['gitProviderOptions'] as Map<String, dynamic>)
+                : null,
+            hasActiveBranches: json['hasActiveBranches'] != null
+                ? ListProjectsResponseItemHasActiveBranches.fromJson(
+                    json['hasActiveBranches'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            installCommand: json['installCommand'] as String?,
+            internalRoutes: (json['internalRoutes'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseItemInternalRoutesItem.fromJson(e))
+                .toList(),
+            ipBuckets: (json['ipBuckets'] as List?)
+                ?.map((e) => ListProjectsResponseItemIpBucketsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            latestDeployments: (json['latestDeployments'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseItemLatestDeploymentsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            link: json['link'] != null
+                ? ListProjectsResponseItemLink.fromJson(json['link'])
+                : null,
+            live: json['live'] != null
+                ? ListProjectsResponseItemLive.fromJson(json['live'] as bool)
+                : null,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nodeVersion: sdkRequired<ListProjectsResponseItemNodeVersion>(
+              json['nodeVersion'] != null
+                  ? ListProjectsResponseItemNodeVersion.fromJson(
+                      json['nodeVersion'] as String)
+                  : null,
+              'nodeVersion',
+            ),
+            oidcTokenConfig: json['oidcTokenConfig'] != null
+                ? ListProjectsResponseItemOidcTokenConfig.fromJson(
+                    json['oidcTokenConfig'] as Map<String, dynamic>)
+                : null,
+            outputDirectory: json['outputDirectory'] as String?,
+            passport: json['passport'] != null
+                ? ListProjectsResponseItemPassport.fromJson(
+                    json['passport'] as Map<String, dynamic>)
+                : null,
+            passwordProtection: json['passwordProtection'] == null
+                ? null
+                : json['passwordProtection'] as Map<String, dynamic>,
+            paused: json['paused'] != null
+                ? ListProjectsResponseItemPaused.fromJson(
+                    json['paused'] as bool)
+                : null,
+            resourceConfig: sdkRequired<ListProjectsResponseItemResourceConfig>(
+              json['resourceConfig'] != null
+                  ? ListProjectsResponseItemResourceConfig.fromJson(
+                      json['resourceConfig'] as Map<String, dynamic>)
+                  : null,
+              'resourceConfig',
+            ),
+            rollingRelease: json['rollingRelease'] != null
+                ? ListProjectsResponseItemRollingRelease.fromJson(
+                    json['rollingRelease'] as Map<String, dynamic>)
+                : null,
+            rootDirectory: json['rootDirectory'] as String?,
+            security: json['security'] != null
+                ? ListProjectsResponseItemSecurity.fromJson(
+                    json['security'] as Map<String, dynamic>)
+                : null,
+            serverlessFunctionRegion: sdkRequired<String>(
+              json['serverlessFunctionRegion'] as String?,
+              'serverlessFunctionRegion',
+            ),
+            serverlessFunctionZeroConfigFailover: json[
+                        'serverlessFunctionZeroConfigFailover'] !=
+                    null
+                ? ListProjectsResponseItemServerlessFunctionZeroConfigFailover
+                    .fromJson(
+                        json['serverlessFunctionZeroConfigFailover'] as bool)
+                : null,
+            skipGitConnectDuringLink: json['skipGitConnectDuringLink'] != null
+                ? ListProjectsResponseItemSkipGitConnectDuringLink.fromJson(
+                    json['skipGitConnectDuringLink'] as bool)
+                : null,
+            sourceFilesOutsideRootDirectory:
+                json['sourceFilesOutsideRootDirectory'] != null
+                    ? ListProjectsResponseItemSourceFilesOutsideRootDirectory
+                        .fromJson(
+                            json['sourceFilesOutsideRootDirectory'] as bool)
+                    : null,
+            speedInsights: json['speedInsights'] != null
+                ? ListProjectsResponseItemSpeedInsights.fromJson(
+                    json['speedInsights'] as Map<String, dynamic>)
+                : null,
+            ssoProtection: json['ssoProtection'] != null
+                ? ListProjectsResponseItemSsoProtection.fromJson(
+                    json['ssoProtection'] as Map<String, dynamic>)
+                : null,
+            targets: json['targets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['targets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          value == null
+                              ? null
+                              : ListProjectsResponseItemTargetsValue.fromJson(
+                                  value as Map<String, dynamic>),
+                        )),
+            tier: json['tier'] != null
+                ? ListProjectsResponseItemTier.fromJson(json['tier'] as String)
+                : null,
+            transferCompletedAt:
+                (json['transferCompletedAt'] as num?)?.toDouble(),
+            transferredFromAccountId:
+                json['transferredFromAccountId'] as String?,
+            transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
+            transferToAccountId: json['transferToAccountId'] as String?,
+            trustedSources: json['trustedSources'] != null
+                ? ListProjectsResponseItemTrustedSources.fromJson(
+                    json['trustedSources'] as Map<String, dynamic>)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            webAnalytics: json['webAnalytics'] != null
+                ? ListProjectsResponseItemWebAnalytics.fromJson(
+                    json['webAnalytics'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accountId': accountId,
-    'alias': alias.map((item) => item.toJson()).toList(),
-    if (analytics case final value?) 'analytics': value.toJson(),
-    if (appliedCve55182Migration case final value?) 'appliedCve55182Migration': value.toJson(),
-    if (autoAssignCustomDomains case final value?) 'autoAssignCustomDomains': value.toJson(),
-    if (autoAssignCustomDomainsUpdatedBy case final value?) 'autoAssignCustomDomainsUpdatedBy': value,
-    if (autoExposeSystemEnvs case final value?) 'autoExposeSystemEnvs': value.toJson(),
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (commandForIgnoringBuildStep case final value?) 'commandForIgnoringBuildStep': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (creator case final value?) 'creator': value.toJson(),
-    if (customerSupportCodeVisibility case final value?) 'customerSupportCodeVisibility': value.toJson(),
-    'deploymentExpiration': deploymentExpiration.toJson(),
-    if (devCommand case final value?) 'devCommand': value,
-    'directoryListing': directoryListing.toJson(),
-    if (env case final value?) 'env': value.map((item) => item.toJson()).toList(),
-    if (framework case final value?) 'framework': value.toJson(),
-    if (gitComments case final value?) 'gitComments': value.toJson(),
-    if (gitForkProtection case final value?) 'gitForkProtection': value.toJson(),
-    if (gitProviderOptions case final value?) 'gitProviderOptions': value.toJson(),
-    if (hasActiveBranches case final value?) 'hasActiveBranches': value.toJson(),
-    'id': id,
-    if (installCommand case final value?) 'installCommand': value,
-    if (internalRoutes case final value?) 'internalRoutes': value.map((item) => item.toJson()).toList(),
-    if (ipBuckets case final value?) 'ipBuckets': value.map((item) => item.toJson()).toList(),
-    if (latestDeployments case final value?) 'latestDeployments': value.map((item) => item.toJson()).toList(),
-    if (link case final value?) 'link': value.toJson(),
-    if (live case final value?) 'live': value.toJson(),
-    'name': name,
-    'nodeVersion': nodeVersion.toJson(),
-    if (oidcTokenConfig case final value?) 'oidcTokenConfig': value.toJson(),
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (passport case final value?) 'passport': value.toJson(),
-    if (passwordProtection case final value?) 'passwordProtection': value,
-    if (paused case final value?) 'paused': value.toJson(),
-    'resourceConfig': resourceConfig.toJson(),
-    if (rollingRelease case final value?) 'rollingRelease': value.toJson(),
-    if (rootDirectory case final value?) 'rootDirectory': value,
-    if (security case final value?) 'security': value.toJson(),
-    'serverlessFunctionRegion': serverlessFunctionRegion,
-    if (serverlessFunctionZeroConfigFailover case final value?) 'serverlessFunctionZeroConfigFailover': value.toJson(),
-    if (skipGitConnectDuringLink case final value?) 'skipGitConnectDuringLink': value.toJson(),
-    if (sourceFilesOutsideRootDirectory case final value?) 'sourceFilesOutsideRootDirectory': value.toJson(),
-    if (speedInsights case final value?) 'speedInsights': value.toJson(),
-    if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
-    if (targets case final value?) 'targets': value.map((key, value) => MapEntry(key, value?.toJson())),
-    if (tier case final value?) 'tier': value.toJson(),
-    if (transferCompletedAt case final value?) 'transferCompletedAt': value,
-    if (transferredFromAccountId case final value?) 'transferredFromAccountId': value,
-    if (transferStartedAt case final value?) 'transferStartedAt': value,
-    if (transferToAccountId case final value?) 'transferToAccountId': value,
-    if (trustedSources case final value?) 'trustedSources': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        'accountId': accountId,
+        'alias': alias.map((item) => item.toJson()).toList(),
+        if (analytics case final value?) 'analytics': value.toJson(),
+        if (appliedCve55182Migration case final value?)
+          'appliedCve55182Migration': value.toJson(),
+        if (autoAssignCustomDomains case final value?)
+          'autoAssignCustomDomains': value.toJson(),
+        if (autoAssignCustomDomainsUpdatedBy case final value?)
+          'autoAssignCustomDomainsUpdatedBy': value,
+        if (autoExposeSystemEnvs case final value?)
+          'autoExposeSystemEnvs': value.toJson(),
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (commandForIgnoringBuildStep case final value?)
+          'commandForIgnoringBuildStep': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (creator case final value?) 'creator': value.toJson(),
+        if (customerSupportCodeVisibility case final value?)
+          'customerSupportCodeVisibility': value.toJson(),
+        'deploymentExpiration': deploymentExpiration.toJson(),
+        if (devCommand case final value?) 'devCommand': value,
+        'directoryListing': directoryListing.toJson(),
+        if (env case final value?)
+          'env': value.map((item) => item.toJson()).toList(),
+        if (framework case final value?) 'framework': value.toJson(),
+        if (gitComments case final value?) 'gitComments': value.toJson(),
+        if (gitForkProtection case final value?)
+          'gitForkProtection': value.toJson(),
+        if (gitProviderOptions case final value?)
+          'gitProviderOptions': value.toJson(),
+        if (hasActiveBranches case final value?)
+          'hasActiveBranches': value.toJson(),
+        'id': id,
+        if (installCommand case final value?) 'installCommand': value,
+        if (internalRoutes case final value?)
+          'internalRoutes': value.map((item) => item.toJson()).toList(),
+        if (ipBuckets case final value?)
+          'ipBuckets': value.map((item) => item.toJson()).toList(),
+        if (latestDeployments case final value?)
+          'latestDeployments': value.map((item) => item.toJson()).toList(),
+        if (link case final value?) 'link': value.toJson(),
+        if (live case final value?) 'live': value.toJson(),
+        'name': name,
+        'nodeVersion': nodeVersion.toJson(),
+        if (oidcTokenConfig case final value?)
+          'oidcTokenConfig': value.toJson(),
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (passport case final value?) 'passport': value.toJson(),
+        if (passwordProtection case final value?) 'passwordProtection': value,
+        if (paused case final value?) 'paused': value.toJson(),
+        'resourceConfig': resourceConfig.toJson(),
+        if (rollingRelease case final value?) 'rollingRelease': value.toJson(),
+        if (rootDirectory case final value?) 'rootDirectory': value,
+        if (security case final value?) 'security': value.toJson(),
+        'serverlessFunctionRegion': serverlessFunctionRegion,
+        if (serverlessFunctionZeroConfigFailover case final value?)
+          'serverlessFunctionZeroConfigFailover': value.toJson(),
+        if (skipGitConnectDuringLink case final value?)
+          'skipGitConnectDuringLink': value.toJson(),
+        if (sourceFilesOutsideRootDirectory case final value?)
+          'sourceFilesOutsideRootDirectory': value.toJson(),
+        if (speedInsights case final value?) 'speedInsights': value.toJson(),
+        if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
+        if (targets case final value?)
+          'targets': value.map((key, value) => MapEntry(key, value?.toJson())),
+        if (tier case final value?) 'tier': value.toJson(),
+        if (transferCompletedAt case final value?) 'transferCompletedAt': value,
+        if (transferredFromAccountId case final value?)
+          'transferredFromAccountId': value,
+        if (transferStartedAt case final value?) 'transferStartedAt': value,
+        if (transferToAccountId case final value?) 'transferToAccountId': value,
+        if (trustedSources case final value?) 'trustedSources': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics
+    implements SdkJsonModel {
   final double? canceledAt;
   final double disabledAt;
   final double enabledAt;
@@ -614,7 +815,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAn
     this.spendLimitInDollars,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics
+      Function({
     double? canceledAt,
     double disabledAt,
     double enabledAt,
@@ -624,7 +826,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAn
     double? spendLimitInDollars,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics
+      _copyWith({
     Object? canceledAt = sdkOmittedValue,
     Object? disabledAt = sdkOmittedValue,
     Object? enabledAt = sdkOmittedValue,
@@ -632,41 +835,60 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAn
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics(
+            canceledAt: identical(canceledAt, sdkOmittedValue)
+                ? this.canceledAt
+                : canceledAt as double?,
+            disabledAt: identical(disabledAt, sdkOmittedValue)
+                ? this.disabledAt
+                : disabledAt as double,
+            enabledAt: identical(enabledAt, sdkOmittedValue)
+                ? this.enabledAt
+                : enabledAt as double,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            paidAt: identical(paidAt, sdkOmittedValue)
+                ? this.paidAt
+                : paidAt as double?,
+            sampleRatePercent: identical(
+              sampleRatePercent,
+              sdkOmittedValue,
+            )
+                ? this.sampleRatePercent
+                : sampleRatePercent as double?,
+            spendLimitInDollars: identical(
+              spendLimitInDollars,
+              sdkOmittedValue,
+            )
+                ? this.spendLimitInDollars
+                : spendLimitInDollars as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }

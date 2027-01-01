@@ -4,8 +4,9 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject
-  implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq? eq;
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq?
+      eq;
   final double? gt;
   final double? gte;
   final List<String>? inc;
@@ -31,8 +32,10 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissi
     this.suf,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq? eq,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject
+      Function({
+    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq?
+        eq,
     double? gt,
     double? gte,
     List<String>? inc,
@@ -45,7 +48,8 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissi
     String? suf,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject
+      _copyWith({
     Object? eq = sdkOmittedValue,
     Object? gt = sdkOmittedValue,
     Object? gte = sdkOmittedValue,
@@ -57,86 +61,102 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissi
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject(
-    eq: identical(
-      eq,
-      sdkOmittedValue,
-    )
-      ? this.eq
-      : eq as CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject(
+            eq: identical(
+              eq,
+              sdkOmittedValue,
+            )
+                ? this.eq
+                : eq
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq?,
+            gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+            gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+            inc: identical(inc, sdkOmittedValue)
+                ? this.inc
+                : inc as List<String>?,
+            lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+            lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+            neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+            ninc: identical(ninc, sdkOmittedValue)
+                ? this.ninc
+                : ninc as List<String>?,
+            pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+            re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+            suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject(
-    eq: json['eq'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq.fromJson(json['eq'])
-      : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject(
+            eq: json['eq'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueString(json);
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueString(
+          json);
     }
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectModel
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObject
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemHostValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,67 +5,84 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled {
-
   final bool value;
 
   const GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled._(this.value);
 
-  factory GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(bool value) =>
-    GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled._(value);
+  factory GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(
+          bool value) =>
+      GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled._(value);
 
-  static const false_ = GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled._(false);
+  static const false_ =
+      GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled && other.value == value;
+      other is GetProjectsResponseMicrofrontendsWithEnabledFalseEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(this.value);
+  const GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(bool value) =>
-    GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(value);
+  factory GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(false);
-  static const true_ = GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits && other.value == value;
+      other
+          is GetProjectsResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope {
   integrationAutomationBypass;
 
-  static GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope fromJson(String value) {
+  static GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope
+      fromJson(String value) {
     switch (value) {
-      case 'integration-automation-bypass': return GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass;
-      default: throw ArgumentError(
-        'Unknown GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope: $value'
-      );
+      case 'integration-automation-bypass':
+        return GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass: return 'integration-automation-bypass';
+      case GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass:
+        return 'integration-automation-bypass';
     }
   }
 
@@ -78,42 +95,55 @@ enum GetProjectsResponseProtectionBypassValueIntegrationAutomationBypassScope {
 /// field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one must be the
 /// env var.
 final class GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar {
-
   final bool value;
 
-  const GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(this.value);
+  const GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+      this.value);
 
-  factory GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(bool value) =>
-    GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(value);
+  factory GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(
+          bool value) =>
+      GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(value);
 
-  static const false_ = GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(false);
-  static const true_ = GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(true);
+  static const false_ =
+      GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(false);
+  static const true_ =
+      GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar && other.value == value;
+      other
+          is GetProjectsResponseProtectionBypassValueAutomationBypassIsEnvVar &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetProjectsResponseProtectionBypassValueAutomationBypassScope {
   automationBypass;
 
-  static GetProjectsResponseProtectionBypassValueAutomationBypassScope fromJson(String value) {
+  static GetProjectsResponseProtectionBypassValueAutomationBypassScope fromJson(
+      String value) {
     switch (value) {
-      case 'automation-bypass': return GetProjectsResponseProtectionBypassValueAutomationBypassScope.automationBypass;
-      default: throw ArgumentError('Unknown GetProjectsResponseProtectionBypassValueAutomationBypassScope: $value');
+      case 'automation-bypass':
+        return GetProjectsResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseProtectionBypassValueAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseProtectionBypassValueAutomationBypassScope.automationBypass: return 'automation-bypass';
+      case GetProjectsResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass:
+        return 'automation-bypass';
     }
   }
 
@@ -122,197 +152,245 @@ enum GetProjectsResponseProtectionBypassValueAutomationBypassScope {
 }
 
 final class GetProjectsResponseSecurityLogHeadersPreset {
-
   final String value;
 
   const GetProjectsResponseSecurityLogHeadersPreset._(this.value);
 
   factory GetProjectsResponseSecurityLogHeadersPreset.fromJson(String value) =>
-    GetProjectsResponseSecurityLogHeadersPreset._(value);
+      GetProjectsResponseSecurityLogHeadersPreset._(value);
 
   static const unknown = GetProjectsResponseSecurityLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseSecurityLogHeadersPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseSecurityLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseSecurityRulesetsValueLogHeadersPreset {
-
   final String value;
 
   const GetProjectsResponseSecurityRulesetsValueLogHeadersPreset._(this.value);
 
-  factory GetProjectsResponseSecurityRulesetsValueLogHeadersPreset.fromJson(String value) =>
-    GetProjectsResponseSecurityRulesetsValueLogHeadersPreset._(value);
+  factory GetProjectsResponseSecurityRulesetsValueLogHeadersPreset.fromJson(
+          String value) =>
+      GetProjectsResponseSecurityRulesetsValueLogHeadersPreset._(value);
 
-  static const unknown = GetProjectsResponseSecurityRulesetsValueLogHeadersPreset._('*');
+  static const unknown =
+      GetProjectsResponseSecurityRulesetsValueLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseSecurityRulesetsValueLogHeadersPreset && other.value == value;
+      other is GetProjectsResponseSecurityRulesetsValueLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueAliasAssignedPreset {
-
   final bool value;
 
   const GetProjectsResponseTargetsValueAliasAssignedPreset._(this.value);
 
-  factory GetProjectsResponseTargetsValueAliasAssignedPreset.fromJson(bool value) =>
-    GetProjectsResponseTargetsValueAliasAssignedPreset._(value);
+  factory GetProjectsResponseTargetsValueAliasAssignedPreset.fromJson(
+          bool value) =>
+      GetProjectsResponseTargetsValueAliasAssignedPreset._(value);
 
-  static const false_ = GetProjectsResponseTargetsValueAliasAssignedPreset._(false);
-  static const true_ = GetProjectsResponseTargetsValueAliasAssignedPreset._(true);
+  static const false_ =
+      GetProjectsResponseTargetsValueAliasAssignedPreset._(false);
+  static const true_ =
+      GetProjectsResponseTargetsValueAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTargetsValueAliasAssignedPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedIpsWithAddressesDeploymentType {
-
   final String value;
 
   const GetProjectsResponseTrustedIpsWithAddressesDeploymentType._(this.value);
 
-  factory GetProjectsResponseTrustedIpsWithAddressesDeploymentType.fromJson(String value) =>
-    GetProjectsResponseTrustedIpsWithAddressesDeploymentType._(value);
+  factory GetProjectsResponseTrustedIpsWithAddressesDeploymentType.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedIpsWithAddressesDeploymentType._(value);
 
-  static const all = GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('all');
+  static const all =
+      GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('all');
   static const allExceptCustomDomains =
-    GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('all_except_custom_domains');
-  static const preview = GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('preview');
+      GetProjectsResponseTrustedIpsWithAddressesDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('production');
+      GetProjectsResponseTrustedIpsWithAddressesDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      GetProjectsResponseTrustedIpsWithAddressesDeploymentType._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedIpsWithAddressesDeploymentType && other.value == value;
+      other is GetProjectsResponseTrustedIpsWithAddressesDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedIpsWithAddressesProtectionMode {
-
   final String value;
 
   const GetProjectsResponseTrustedIpsWithAddressesProtectionMode._(this.value);
 
-  factory GetProjectsResponseTrustedIpsWithAddressesProtectionMode.fromJson(String value) =>
-    GetProjectsResponseTrustedIpsWithAddressesProtectionMode._(value);
+  factory GetProjectsResponseTrustedIpsWithAddressesProtectionMode.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedIpsWithAddressesProtectionMode._(value);
 
-  static const additional = GetProjectsResponseTrustedIpsWithAddressesProtectionMode._('additional');
-  static const exclusive = GetProjectsResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
+  static const additional =
+      GetProjectsResponseTrustedIpsWithAddressesProtectionMode._('additional');
+  static const exclusive =
+      GetProjectsResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedIpsWithAddressesProtectionMode && other.value == value;
+      other is GetProjectsResponseTrustedIpsWithAddressesProtectionMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType {
-
   final String value;
 
-  const GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(this.value);
+  const GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+      this.value);
 
-  factory GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(String value) =>
-    GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(value);
+  factory GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          value);
 
-  static const all = GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all');
+  static const all =
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'all');
   static const allExceptCustomDomains =
-    GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all_except_custom_domains');
-  static const preview = GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('preview');
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('production');
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType && other.value == value;
+      other
+          is GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset {
-
   final String value;
 
-  const GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(this.value);
+  const GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(String value) =>
-    GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(value);
+  factory GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset && other.value == value;
+      other
+          is GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is GetProjectsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

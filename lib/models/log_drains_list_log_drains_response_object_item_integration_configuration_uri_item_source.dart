@@ -4,65 +4,81 @@
 part of 'log_drains.dart';
 
 class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor? defaultFor;
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind kind;
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor?
+      defaultFor;
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind
+      kind;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed({
     this.defaultFor,
     required this.kind,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor? defaultFor,
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind kind,
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor?
+        defaultFor,
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind
+        kind,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed
+      _copyWith({
     Object? defaultFor = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed(
-    defaultFor: identical(
-      defaultFor,
-      sdkOmittedValue,
-    )
-      ? this.defaultFor
-      : defaultFor as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor?,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    )
-      ? this.kind
-      : kind as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed(
+            defaultFor: identical(
+              defaultFor,
+              sdkOmittedValue,
+            )
+                ? this.defaultFor
+                : defaultFor
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor?,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed(
-    defaultFor: json['defaultFor'] != null
-      ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor.fromJson(json['defaultFor'] as String)
-      : null,
-    kind: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind>(
-      json['kind'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed(
+            defaultFor: json['defaultFor'] != null
+                ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor
+                    .fromJson(json['defaultFor'] as String)
+                : null,
+            kind: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind>(
+              json['kind'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultFor case final value?) 'defaultFor': value.toJson(),
-    'kind': kind.toJson(),
-  };
+        if (defaultFor case final value?) 'defaultFor': value.toJson(),
+        'kind': kind.toJson(),
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
   final String integrationId;
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind kind;
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind
+      kind;
   final String? resourceId;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration({
@@ -73,98 +89,126 @@ class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfiguratio
     this.resourceId,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration Function({
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration
+      Function({
     String? externalResourceId,
     String integrationConfigurationId,
     String integrationId,
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind kind,
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind
+        kind,
     String? resourceId,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration
+      _copyWith({
     Object? externalResourceId = sdkOmittedValue,
     Object? integrationConfigurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String?,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    )
-      ? this.kind
-      : kind as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
+            externalResourceId: identical(
+              externalResourceId,
+              sdkOmittedValue,
+            )
+                ? this.externalResourceId
+                : externalResourceId as String?,
+            integrationConfigurationId: identical(
+              integrationConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.integrationConfigurationId
+                : integrationConfigurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind,
+            resourceId: identical(resourceId, sdkOmittedValue)
+                ? this.resourceId
+                : resourceId as String?,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
-    externalResourceId: json['externalResourceId'] as String?,
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    kind: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind>(
-      json['kind'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    resourceId: json['resourceId'] as String?,
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
+            externalResourceId: json['externalResourceId'] as String?,
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            kind: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind>(
+              json['kind'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegrationKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            resourceId: json['resourceId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalResourceId case final value?) 'externalResourceId': value,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'kind': kind.toJson(),
-    if (resourceId case final value?) 'resourceId': value,
-  };
+        if (externalResourceId case final value?) 'externalResourceId': value,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'kind': kind.toJson(),
+        if (resourceId case final value?) 'resourceId': value,
+      };
 }
 
-sealed class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource extends SdkUnion {
+sealed class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource
+    extends SdkUnion {
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource();
-  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource.fromJson(Object? json) {
+  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource>(
-        json,
-        [
-          () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(
-            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed.fromJson(json)
-          ),
-          () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
-            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource>(
+          json, [
+        () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed
+                .fromJson(json)),
+        () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
+            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource"
-    );
+        "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource");
   }
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource {
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource {
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration
-  extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource {
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource {
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -22,7 +22,8 @@ Future<void> updateInstallation(ClientConfig config,
     UpdateInstallationRequestBodyBillingPlan? billingPlan,
     UpdateInstallationRequestNotification? notification,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('PATCH',
+  return (await sdkRequest<void>(
+          'PATCH',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}',
           config: config,
@@ -46,13 +47,15 @@ Future<void> updateInstallation(ClientConfig config,
 Future<GetAccountInfoResponse> getAccountInfo(ClientConfig config,
     {required String integrationConfigurationId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetAccountInfoResponse>('GET',
+  return (await sdkRequest<GetAccountInfoResponse>(
+          'GET',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/account',
           config: config,
           operationId: 'getAccountInfo',
-          fromJsonRaw: (value) => GetAccountInfoResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetAccountInfoResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -65,13 +68,15 @@ Future<GetMemberResponse> getMember(ClientConfig config,
     {required String integrationConfigurationId,
     required String memberId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetMemberResponse>('GET',
+  return (await sdkRequest<GetMemberResponse>(
+          'GET',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/member/${SdkUtils.pathSegment('memberId', memberId)}',
           config: config,
           operationId: 'getMember',
-          fromJsonRaw: (value) => GetMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetMemberResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -86,15 +91,16 @@ Future<GetMemberResponse> getMember(ClientConfig config,
 /// attacker take over the installation and lock the partner out. The previous credential intentionally stays valid so
 /// in-flight requests keep working. Retiring it is a separate, explicit operation — a partner is never left
 /// mid-rotation without a working credential.
-Future<RotateInstallationCredentialResponse>
-    rotateInstallationCredential(ClientConfig config,
-        {required String integrationConfigurationId,
-        required String clientSecret,
-        String? clientId,
-        RequestOptions? requestOptions}) async {
+Future<RotateInstallationCredentialResponse> rotateInstallationCredential(
+    ClientConfig config,
+    {required String integrationConfigurationId,
+    required String clientSecret,
+    String? clientId,
+    RequestOptions? requestOptions}) async {
   validateLength('client_secret', clientSecret, max: 512);
 
-  return (await sdkRequest<RotateInstallationCredentialResponse>('POST',
+  return (await sdkRequest<RotateInstallationCredentialResponse>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/credentials/rotate',
@@ -104,7 +110,8 @@ Future<RotateInstallationCredentialResponse>
             'client_id': SdkUtils.optional(clientId)
           },
           operationId: 'rotateInstallationCredential',
-          fromJsonRaw: (value) => RotateInstallationCredentialResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RotateInstallationCredentialResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -120,17 +127,18 @@ Future<RotateInstallationCredentialResponse>
 /// authenticate with the replacement and revoke the old one. Refuses to retire an installation's last live credential.
 /// Rotation exists so remediation is not customer-visible; revoking the only credential would undo that and leave the
 /// install needing a reinstall.
-Future<RevokeInstallationCredentialResponse>
-    revokeInstallationCredential(ClientConfig config,
-        {required String integrationConfigurationId,
-        required String token,
-        required String clientSecret,
-        String? clientId,
-        RequestOptions? requestOptions}) async {
+Future<RevokeInstallationCredentialResponse> revokeInstallationCredential(
+    ClientConfig config,
+    {required String integrationConfigurationId,
+    required String token,
+    required String clientSecret,
+    String? clientId,
+    RequestOptions? requestOptions}) async {
   validateLength('token', token, max: 512);
   validateLength('client_secret', clientSecret, max: 512);
 
-  return (await sdkRequest<RevokeInstallationCredentialResponse>('POST',
+  return (await sdkRequest<RevokeInstallationCredentialResponse>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/credentials/revoke',
@@ -141,7 +149,8 @@ Future<RevokeInstallationCredentialResponse>
             'client_id': SdkUtils.optional(clientId)
           },
           operationId: 'revokeInstallationCredential',
-          fromJsonRaw: (value) => RevokeInstallationCredentialResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RevokeInstallationCredentialResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -162,7 +171,8 @@ Future<void> createEvent(ClientConfig config,
     {required String integrationConfigurationId,
     required CreateEventRequestEvent event,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/events',
@@ -178,17 +188,19 @@ Future<void> createEvent(ClientConfig config,
 /// resources, including each resource's partner and product identifiers and its name.
 ///
 /// Get all resources for a given installation ID.
-Future<GetIntegrationResourcesResponse>
-    getIntegrationResources(ClientConfig config,
-        {required String integrationConfigurationId,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetIntegrationResourcesResponse>('GET',
+Future<GetIntegrationResourcesResponse> getIntegrationResources(
+    ClientConfig config,
+    {required String integrationConfigurationId,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetIntegrationResourcesResponse>(
+          'GET',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources',
           config: config,
           operationId: 'getIntegrationResources',
-          fromJsonRaw: (value) => GetIntegrationResourcesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetIntegrationResourcesResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -202,18 +214,20 @@ Future<GetIntegrationResourcesResponse>
 ///   (installation) the resource belongs to
 /// [resourceId] The ID provided by the 3rd party provider for the given
 ///   resource
-Future<GetIntegrationResourceResponse>
-    getIntegrationResource(ClientConfig config,
-        {required String integrationConfigurationId,
-        required String resourceId,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetIntegrationResourceResponse>('GET',
+Future<GetIntegrationResourceResponse> getIntegrationResource(
+    ClientConfig config,
+    {required String integrationConfigurationId,
+    required String resourceId,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetIntegrationResourceResponse>(
+          'GET',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}',
           config: config,
           operationId: 'getIntegrationResource',
-          fromJsonRaw: (value) => GetIntegrationResourceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetIntegrationResourceResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -226,7 +240,8 @@ Future<void> deleteIntegrationResource(ClientConfig config,
     {required String integrationConfigurationId,
     required String resourceId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}',
@@ -264,7 +279,8 @@ Future<ImportResourceResponse> importResource(ClientConfig config,
     List<ImportResourceRequestBodySecretsItem>? secrets,
     ImportResourceRequestBodyCustomClaims? customClaims,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ImportResourceResponse>('PUT',
+  return (await sdkRequest<ImportResourceResponse>(
+          'PUT',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}',
@@ -282,7 +298,8 @@ Future<ImportResourceResponse> importResource(ClientConfig config,
             'customClaims': SdkUtils.optional(customClaims)
           },
           operationId: 'importResource',
-          fromJsonRaw: (value) => ImportResourceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ImportResourceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -308,7 +325,8 @@ Future<UpdateResourceResponse> updateResource(ClientConfig config,
     UpdateResourceBodySecrets? secrets,
     UpdateResourceRequestBodyCustomClaims? customClaims,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateResourceResponse>('PATCH',
+  return (await sdkRequest<UpdateResourceResponse>(
+          'PATCH',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}',
@@ -325,7 +343,8 @@ Future<UpdateResourceResponse> updateResource(ClientConfig config,
             'customClaims': SdkUtils.optional(customClaims)
           },
           operationId: 'updateResource',
-          fromJsonRaw: (value) => UpdateResourceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateResourceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -359,7 +378,8 @@ Future<void> submitBillingData(ClientConfig config,
   sdkValidateDateTime('timestamp', timestamp);
   sdkValidateDateTime('eod', eod);
 
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/billing',
@@ -412,7 +432,8 @@ Future<SubmitInvoiceResponse> submitInvoice(ClientConfig config,
     RequestOptions? requestOptions}) async {
   sdkValidateDateTime('invoiceDate', invoiceDate);
 
-  return (await sdkRequest<SubmitInvoiceResponse>('POST',
+  return (await sdkRequest<SubmitInvoiceResponse>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/billing/invoices',
@@ -428,7 +449,8 @@ Future<SubmitInvoiceResponse> submitInvoice(ClientConfig config,
             'test': SdkUtils.optional(test)
           },
           operationId: 'submitInvoice',
-          fromJsonRaw: (value) => SubmitInvoiceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              SubmitInvoiceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -444,7 +466,8 @@ Future<SubmitInvoiceResponse> submitInvoice(ClientConfig config,
 Future<void> finalizeInstallation(ClientConfig config,
     {required String integrationConfigurationId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/billing/finalize',
@@ -466,13 +489,15 @@ Future<GetInvoiceResponse> getInvoice(ClientConfig config,
     {required String integrationConfigurationId,
     required String invoiceId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetInvoiceResponse>('GET',
+  return (await sdkRequest<GetInvoiceResponse>(
+          'GET',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/billing/invoices/${SdkUtils.pathSegment('invoiceId', invoiceId)}',
           config: config,
           operationId: 'getInvoice',
-          fromJsonRaw: (value) => GetInvoiceResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetInvoiceResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -495,7 +520,8 @@ Future<void> updateInvoice(ClientConfig config,
     RequestOptions? requestOptions}) async {
   sdkValidatePattern('total', total, '^[0-9]+(\\.[0-9]+)?\$');
 
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/billing/invoices/${SdkUtils.pathSegment('invoiceId', invoiceId)}'
@@ -525,7 +551,8 @@ Future<void> submitPrepaymentBalances(ClientConfig config,
     RequestOptions? requestOptions}) async {
   sdkValidateDateTime('timestamp', timestamp);
 
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/billing/balance',
@@ -553,7 +580,8 @@ Future<void> submitPrepaymentBalances(ClientConfig config,
 /// [partial] If true, will only update the provided secrets
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-@Deprecated('This operation is deprecated and may be removed in a future release.')
+@Deprecated(
+    'This operation is deprecated and may be removed in a future release.')
 Future<void> updateResourceSecrets(ClientConfig config,
     {required String integrationConfigurationId,
     required String integrationProductIdOrSlug,
@@ -561,7 +589,8 @@ Future<void> updateResourceSecrets(ClientConfig config,
     required List<UpdateResourceSecretsRequestBodySecretsItem> secrets,
     bool? partial,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('PUT',
+  return (await sdkRequest<void>(
+          'PUT',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/products'
@@ -594,7 +623,8 @@ Future<void> updateResourceSecretsById(ClientConfig config,
     required List<UpdateResourceSecretsByIdRequestBodySecretsItem> secrets,
     bool? partial,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('PUT',
+  return (await sdkRequest<void>(
+          'PUT',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}/secrets',
@@ -611,14 +641,18 @@ Future<void> updateResourceSecretsById(ClientConfig config,
 ///
 /// Create one or multiple experimentation items
 Future<void>
-    createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(ClientConfig config,
+    createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(
+        ClientConfig config,
         {required String integrationConfigurationId,
         required String resourceId,
-        required List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem> items,
+        required List<
+                CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>
+            items,
         RequestOptions? requestOptions}) async {
   validateItems('items', items, max: 50);
 
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
@@ -626,7 +660,8 @@ Future<void>
           config: config,
           body: {'items': items},
           decoder: SdkResponseDecoder.empty,
-          operationId: 'createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems',
+          operationId:
+              'createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems',
           options: requestOptions))
       .data;
 }
@@ -637,49 +672,52 @@ Future<void>
 /// Patch an existing experimentation item
 Future<void>
     updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
-      ClientConfig config,
-          {required String integrationConfigurationId,
-          required String resourceId,
-          required String itemId,
-          required String slug,
-          required String origin,
-          String? name,
-          UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory? category,
-          String? description,
-          bool? isArchived,
-          double? createdAt,
-          double? updatedAt,
-          RequestOptions? requestOptions}) async {
-    validateLength('slug', slug, max: 1024);
-    validateLength('origin', origin, max: 2048);
-    if (name != null) {
-      validateLength('name', name, max: 1024);
-    }
-    if (description != null) {
-      validateLength('description', description, max: 1024);
-    }
-
-    return (await sdkRequest<void>('PATCH',
-            '/v1/installations'
-                '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-                '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
-                '/experimentation/items/${SdkUtils.pathSegment('itemId', itemId)}',
-            config: config,
-            body: {
-              'slug': slug,
-              'origin': origin,
-              'name': SdkUtils.optional(name),
-              'category': SdkUtils.optional(category),
-              'description': SdkUtils.optional(description),
-              'isArchived': SdkUtils.optional(isArchived),
-              'createdAt': SdkUtils.optional(createdAt),
-              'updatedAt': SdkUtils.optional(updatedAt)
-            },
-            decoder: SdkResponseDecoder.empty,
-            operationId: 'updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId',
-            options: requestOptions))
-        .data;
+        ClientConfig config,
+        {required String integrationConfigurationId,
+        required String resourceId,
+        required String itemId,
+        required String slug,
+        required String origin,
+        String? name,
+        UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory?
+            category,
+        String? description,
+        bool? isArchived,
+        double? createdAt,
+        double? updatedAt,
+        RequestOptions? requestOptions}) async {
+  validateLength('slug', slug, max: 1024);
+  validateLength('origin', origin, max: 2048);
+  if (name != null) {
+    validateLength('name', name, max: 1024);
   }
+  if (description != null) {
+    validateLength('description', description, max: 1024);
+  }
+
+  return (await sdkRequest<void>(
+          'PATCH',
+          '/v1/installations'
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
+              '/experimentation/items/${SdkUtils.pathSegment('itemId', itemId)}',
+          config: config,
+          body: {
+            'slug': slug,
+            'origin': origin,
+            'name': SdkUtils.optional(name),
+            'category': SdkUtils.optional(category),
+            'description': SdkUtils.optional(description),
+            'isArchived': SdkUtils.optional(isArchived),
+            'createdAt': SdkUtils.optional(createdAt),
+            'updatedAt': SdkUtils.optional(updatedAt)
+          },
+          decoder: SdkResponseDecoder.empty,
+          operationId:
+              'updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId',
+          options: requestOptions))
+      .data;
+}
 
 /// Deletes an experimentation item from an integration resource. Use `integrationConfigurationId`, `resourceId`, and
 /// `itemId` to identify the item to remove.
@@ -687,22 +725,24 @@ Future<void>
 /// Delete an existing experimentation item
 Future<void>
     deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
-      ClientConfig config,
-          {required String integrationConfigurationId,
-          required String resourceId,
-          required String itemId,
-          RequestOptions? requestOptions}) async {
-    return (await sdkRequest<void>('DELETE',
-            '/v1/installations'
-                '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-                '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
-                '/experimentation/items/${SdkUtils.pathSegment('itemId', itemId)}',
-            config: config,
-            decoder: SdkResponseDecoder.empty,
-            operationId: 'deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId',
-            options: requestOptions))
-        .data;
-  }
+        ClientConfig config,
+        {required String integrationConfigurationId,
+        required String resourceId,
+        required String itemId,
+        RequestOptions? requestOptions}) async {
+  return (await sdkRequest<void>(
+          'DELETE',
+          '/v1/installations'
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
+              '/experimentation/items/${SdkUtils.pathSegment('itemId', itemId)}',
+          config: config,
+          decoder: SdkResponseDecoder.empty,
+          operationId:
+              'deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId',
+          options: requestOptions))
+      .data;
+}
 
 /// Checks whether the user-provided Global Config associated with an integration resource is available. Use this
 /// operation when the user has enabled Global Config syncing to check the configuration; the documented response schema
@@ -711,18 +751,21 @@ Future<void>
 /// When the user enabled Global Config syncing, then this endpoint can be used by the partner to fetch the contents of
 /// the Global Config.
 Future<void>
-    headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(ClientConfig config,
+    headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+        ClientConfig config,
         {required String integrationConfigurationId,
         required String resourceId,
         RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('HEAD',
+  return (await sdkRequest<void>(
+          'HEAD',
           '/v1/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
               '/experimentation/global-config',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
+          operationId:
+              'headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
           options: requestOptions))
       .data;
 }
@@ -734,20 +777,25 @@ Future<void>
 /// When the user enabled Global Config syncing, then this endpoint can be used by the partner to fetch the contents of
 /// the Global Config.
 Future<GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse>
-    getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(ClientConfig config,
+    getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+        ClientConfig config,
         {required String integrationConfigurationId,
         required String resourceId,
         RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse>(
-    'GET',
-            '/v1/installations'
-                '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-                '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
-                '/experimentation/global-config',
-            config: config,
-            operationId: 'getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
-            fromJsonRaw: (value) => GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(value as Map<String, dynamic>),
-            options: requestOptions))
+  return (await sdkRequest<
+              GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse>(
+          'GET',
+          '/v1/installations'
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
+              '/experimentation/global-config',
+          config: config,
+          operationId:
+              'getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
+          fromJsonRaw: (value) =>
+              GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+                  .fromJson(value as Map<String, dynamic>),
+          options: requestOptions))
       .data;
 }
 
@@ -759,21 +807,25 @@ Future<GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperime
 /// configuration data into the relevant Global Config.
 Future<ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse>
     replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
-      ClientConfig config,
-          {required String integrationConfigurationId,
-          required String resourceId,
-          required Map<String, dynamic> data,
-          RequestOptions? requestOptions}) async {
-    return (await sdkRequest<ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse>(
-      'PUT',
-            '/v1/installations'
-                '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-                '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
-                '/experimentation/global-config',
-            config: config,
-            body: {'data': data},
-            operationId: 'replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
-            fromJsonRaw: (value) => ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(value as Map<String, dynamic>),
-            options: requestOptions))
-        .data;
-  }
+        ClientConfig config,
+        {required String integrationConfigurationId,
+        required String resourceId,
+        required Map<String, dynamic> data,
+        RequestOptions? requestOptions}) async {
+  return (await sdkRequest<
+              ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse>(
+          'PUT',
+          '/v1/installations'
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
+              '/experimentation/global-config',
+          config: config,
+          body: {'data': data},
+          operationId:
+              'replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
+          fromJsonRaw: (value) =>
+              ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+                  .fromJson(value as Map<String, dynamic>),
+          options: requestOptions))
+      .data;
+}

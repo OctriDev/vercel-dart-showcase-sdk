@@ -9,7 +9,8 @@ class UpdateFirewallConfigBodyWithStringListValue implements SdkJsonModel {
   final String? id;
   final List<String> value;
 
-  const UpdateFirewallConfigBodyWithStringListValue({required this.action, this.id, required this.value});
+  const UpdateFirewallConfigBodyWithStringListValue(
+      {required this.action, this.id, required this.value});
 
   UpdateFirewallConfigBodyWithStringListValue Function({
     String action,
@@ -21,25 +22,34 @@ class UpdateFirewallConfigBodyWithStringListValue implements SdkJsonModel {
     Object? action = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithStringListValue(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as List<String>,
-  );
+  }) =>
+      UpdateFirewallConfigBodyWithStringListValue(
+        action:
+            identical(action, sdkOmittedValue) ? this.action : action as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as List<String>,
+      );
 
-  factory UpdateFirewallConfigBodyWithStringListValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithStringListValue(
-    action: sdkRequired<String>(json['action'] as String?, 'action'),
-    id: json['id'] as String?,
-    value: sdkRequired<List<String>>((json['value'] as List?)?.map((e) => e as String).toList(), 'value'),
-  ), json);
+  factory UpdateFirewallConfigBodyWithStringListValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithStringListValue(
+            action: sdkRequired<String>(json['action'] as String?, 'action'),
+            id: json['id'] as String?,
+            value: sdkRequired<List<String>>(
+                (json['value'] as List?)?.map((e) => e as String).toList(),
+                'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action,
-    if (id case final value?) 'id': value,
-    'value': value,
-  };
+        'action': action,
+        if (id case final value?) 'id': value,
+        'value': value,
+      };
 }
 
 sealed class UpdateFirewallConfigBody extends SdkUnion {
@@ -47,46 +57,58 @@ sealed class UpdateFirewallConfigBody extends SdkUnion {
   factory UpdateFirewallConfigBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateFirewallConfigBody>(json, [
-        () => UpdateFirewallConfigBodyEnabled(UpdateFirewallConfigBodyFirewallEnabled.fromJson(json)),
-        () => UpdateFirewallConfigBodyRulesInsertModel(UpdateFirewallConfigBodyRulesInsert.fromJson(json)),
-        () => UpdateFirewallConfigBodyRules(UpdateFirewallConfigBodyRulesUpdate.fromJson(json)),
-        () => UpdateFirewallConfigBodyRulesRemoveModel(UpdateFirewallConfigBodyRulesRemove.fromJson(json)),
-        () => UpdateFirewallConfigBodyRulesPriorityModel(UpdateFirewallConfigBodyRulesPriority.fromJson(json)),
-        () => UpdateFirewallConfigBodyCrs(UpdateFirewallConfigBodyCrsUpdate.fromJson(json)),
-        () => UpdateFirewallConfigBodyCrsDisableModel(UpdateFirewallConfigBodyCrsDisable.fromJson(json)),
-        () => UpdateFirewallConfigBodyIpInsertModel(UpdateFirewallConfigBodyIpInsert.fromJson(json)),
-        () => UpdateFirewallConfigBodyIp(UpdateFirewallConfigBodyIpUpdate.fromJson(json)),
-        () => UpdateFirewallConfigBodyIpRemoveModel(UpdateFirewallConfigBodyIpRemove.fromJson(json)),
-        () => UpdateFirewallConfigBodyManagedRules(UpdateFirewallConfigBodyManagedRulesUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyEnabled(
+            UpdateFirewallConfigBodyFirewallEnabled.fromJson(json)),
+        () => UpdateFirewallConfigBodyRulesInsertModel(
+            UpdateFirewallConfigBodyRulesInsert.fromJson(json)),
+        () => UpdateFirewallConfigBodyRules(
+            UpdateFirewallConfigBodyRulesUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyRulesRemoveModel(
+            UpdateFirewallConfigBodyRulesRemove.fromJson(json)),
+        () => UpdateFirewallConfigBodyRulesPriorityModel(
+            UpdateFirewallConfigBodyRulesPriority.fromJson(json)),
+        () => UpdateFirewallConfigBodyCrs(
+            UpdateFirewallConfigBodyCrsUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyCrsDisableModel(
+            UpdateFirewallConfigBodyCrsDisable.fromJson(json)),
+        () => UpdateFirewallConfigBodyIpInsertModel(
+            UpdateFirewallConfigBodyIpInsert.fromJson(json)),
+        () => UpdateFirewallConfigBodyIp(
+            UpdateFirewallConfigBodyIpUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyIpRemoveModel(
+            UpdateFirewallConfigBodyIpRemove.fromJson(json)),
+        () => UpdateFirewallConfigBodyManagedRules(
+            UpdateFirewallConfigBodyManagedRulesUpdate.fromJson(json)),
         () => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel(
-          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(json)
-        ),
+            UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(
+                json)),
         () => UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel(
-          UpdateFirewallConfigBodyWithStringValueAndStringActionAndId.fromJson(json)
-        ),
-        () => UpdateFirewallConfigBodyWithNumberValueModel(UpdateFirewallConfigBodyWithNumberValue.fromJson(json)),
-        () => UpdateFirewallConfigBodyWithIdSdModel(UpdateFirewallConfigBodyWithIdSd.fromJson(json)),
+            UpdateFirewallConfigBodyWithStringValueAndStringActionAndId
+                .fromJson(json)),
+        () => UpdateFirewallConfigBodyWithNumberValueModel(
+            UpdateFirewallConfigBodyWithNumberValue.fromJson(json)),
+        () => UpdateFirewallConfigBodyWithIdSdModel(
+            UpdateFirewallConfigBodyWithIdSd.fromJson(json)),
         () => UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel(
-          UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(json)
-        ),
+            UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(
+                json)),
         () => UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel(
-          UpdateFirewallConfigBodyWithValueHostnameAndOptionalId.fromJson(json)
-        ),
+            UpdateFirewallConfigBodyWithValueHostnameAndOptionalId.fromJson(
+                json)),
         () => UpdateFirewallConfigBodyWithValueHostnameAndIdModel(
-          UpdateFirewallConfigBodyWithValueHostnameAndId.fromJson(json)
-        ),
+            UpdateFirewallConfigBodyWithValueHostnameAndId.fromJson(json)),
         () => UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel(
-          UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue.fromJson(json)
-        ),
+            UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue.fromJson(json)),
         () => UpdateFirewallConfigBodyWithObjectMapValueModel(
-          UpdateFirewallConfigBodyWithObjectMapValue.fromJson(json)
-        ),
-        () => UpdateFirewallConfigBodyWithBooleanValueModel(UpdateFirewallConfigBodyWithBooleanValue.fromJson(json)),
+            UpdateFirewallConfigBodyWithObjectMapValue.fromJson(json)),
+        () => UpdateFirewallConfigBodyWithBooleanValueModel(
+            UpdateFirewallConfigBodyWithBooleanValue.fromJson(json)),
         () => UpdateFirewallConfigBodyWithStringListValueModel(
-          UpdateFirewallConfigBodyWithStringListValue.fromJson(json)
-        ),
+            UpdateFirewallConfigBodyWithStringListValue.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for UpdateFirewallConfigBody");
   }
@@ -95,131 +117,173 @@ sealed class UpdateFirewallConfigBody extends SdkUnion {
 final class UpdateFirewallConfigBodyEnabled extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyFirewallEnabled value;
   const UpdateFirewallConfigBodyEnabled(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyRulesInsertModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyRulesInsertModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyRulesInsert value;
   const UpdateFirewallConfigBodyRulesInsertModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFirewallConfigBodyRules extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyRulesUpdate value;
   const UpdateFirewallConfigBodyRules(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyRulesRemoveModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyRulesRemoveModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyRulesRemove value;
   const UpdateFirewallConfigBodyRulesRemoveModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyRulesPriorityModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyRulesPriorityModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyRulesPriority value;
   const UpdateFirewallConfigBodyRulesPriorityModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFirewallConfigBodyCrs extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyCrsUpdate value;
   const UpdateFirewallConfigBodyCrs(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyCrsDisableModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyCrsDisableModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyCrsDisable value;
   const UpdateFirewallConfigBodyCrsDisableModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyIpInsertModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyIpInsertModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyIpInsert value;
   const UpdateFirewallConfigBodyIpInsertModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFirewallConfigBodyIp extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyIpUpdate value;
   const UpdateFirewallConfigBodyIp(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyIpRemoveModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyIpRemoveModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyIpRemove value;
   const UpdateFirewallConfigBodyIpRemoveModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyManagedRules extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyManagedRules
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyManagedRulesUpdate value;
   const UpdateFirewallConfigBodyManagedRules(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId value;
-  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithStringValueAndStringActionAndId value;
-  const UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithNumberValueModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithNumberValueModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithNumberValue value;
   const UpdateFirewallConfigBodyWithNumberValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithIdSdModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithIdSdModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithIdSd value;
   const UpdateFirewallConfigBodyWithIdSdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithStringValueAndOptionalId value;
   const UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithValueHostnameAndOptionalId value;
   const UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithValueHostnameAndIdModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithValueHostnameAndIdModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithValueHostnameAndId value;
   const UpdateFirewallConfigBodyWithValueHostnameAndIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue value;
   const UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithObjectMapValueModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithObjectMapValueModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithObjectMapValue value;
   const UpdateFirewallConfigBodyWithObjectMapValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithBooleanValueModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithBooleanValueModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithBooleanValue value;
   const UpdateFirewallConfigBodyWithBooleanValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateFirewallConfigBodyWithStringListValueModel extends UpdateFirewallConfigBody {
+final class UpdateFirewallConfigBodyWithStringListValueModel
+    extends UpdateFirewallConfigBody {
   final UpdateFirewallConfigBodyWithStringListValue value;
   const UpdateFirewallConfigBodyWithStringListValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

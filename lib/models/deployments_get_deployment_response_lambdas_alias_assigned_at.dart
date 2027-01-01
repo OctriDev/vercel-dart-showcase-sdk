@@ -6,24 +6,31 @@ part of 'deployments_get_deployment_response.dart';
 sealed class GetDeploymentResponseLambdasAliasAssignedAt extends SdkUnion {
   const GetDeploymentResponseLambdasAliasAssignedAt();
   factory GetDeploymentResponseLambdasAliasAssignedAt.fromJson(Object? json) {
-    if (json is num) { return GetDeploymentResponseLambdasAliasAssignedAtDouble(json.toDouble()); }
+    if (json is num) {
+      return GetDeploymentResponseLambdasAliasAssignedAtDouble(json.toDouble());
+    }
     try {
       return GetDeploymentResponseLambdasAliasAssignedAtPresetModel(
-        GetDeploymentResponseLambdasAliasAssignedAtPreset.fromJson(json as bool)
-      );
+          GetDeploymentResponseLambdasAliasAssignedAtPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasAliasAssignedAt");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasAliasAssignedAt");
   }
 }
 
-final class GetDeploymentResponseLambdasAliasAssignedAtDouble extends GetDeploymentResponseLambdasAliasAssignedAt {
+final class GetDeploymentResponseLambdasAliasAssignedAtDouble
+    extends GetDeploymentResponseLambdasAliasAssignedAt {
   final double value;
   const GetDeploymentResponseLambdasAliasAssignedAtDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetDeploymentResponseLambdasAliasAssignedAtPresetModel extends GetDeploymentResponseLambdasAliasAssignedAt {
+final class GetDeploymentResponseLambdasAliasAssignedAtPresetModel
+    extends GetDeploymentResponseLambdasAliasAssignedAt {
   final GetDeploymentResponseLambdasAliasAssignedAtPreset value;
   const GetDeploymentResponseLambdasAliasAssignedAtPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,20 +6,29 @@ part of 'bulk_redirects.dart';
 sealed class StageRedirectsBodyRedirectsItemStatusCode extends SdkUnion {
   const StageRedirectsBodyRedirectsItemStatusCode();
   factory StageRedirectsBodyRedirectsItemStatusCode.fromJson(Object? json) {
-    if (json is String) { return StageRedirectsBodyRedirectsItemStatusCodeString(json); }
-    if (json is num) { return StageRedirectsBodyRedirectsItemStatusCodeDouble(json.toDouble()); }
-    throw FormatException("No variant matched for StageRedirectsBodyRedirectsItemStatusCode");
+    if (json is String) {
+      return StageRedirectsBodyRedirectsItemStatusCodeString(json);
+    }
+    if (json is num) {
+      return StageRedirectsBodyRedirectsItemStatusCodeDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for StageRedirectsBodyRedirectsItemStatusCode");
   }
 }
 
-final class StageRedirectsBodyRedirectsItemStatusCodeDouble extends StageRedirectsBodyRedirectsItemStatusCode {
+final class StageRedirectsBodyRedirectsItemStatusCodeDouble
+    extends StageRedirectsBodyRedirectsItemStatusCode {
   final double value;
   const StageRedirectsBodyRedirectsItemStatusCodeDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class StageRedirectsBodyRedirectsItemStatusCodeString extends StageRedirectsBodyRedirectsItemStatusCode {
+final class StageRedirectsBodyRedirectsItemStatusCodeString
+    extends StageRedirectsBodyRedirectsItemStatusCode {
   final String value;
   const StageRedirectsBodyRedirectsItemStatusCodeString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

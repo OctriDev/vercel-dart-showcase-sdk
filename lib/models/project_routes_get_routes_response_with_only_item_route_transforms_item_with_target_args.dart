@@ -3,33 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs extends SdkUnion {
+sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs
+    extends SdkUnion {
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs();
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs.fromJson(Object? json) {
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsString(json);
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsString(
+          json);
     }
     if (json is List) {
       return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs"
-    );
+        "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs");
   }
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsString
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs {
   final String value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsList
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgs {
   final List<String> value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetArgsList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

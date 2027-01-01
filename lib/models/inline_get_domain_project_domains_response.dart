@@ -10,7 +10,8 @@ class GetDomainProjectDomainsResponse implements SdkJsonModel {
   final Pagination pagination;
   final List<GetDomainProjectDomainsResponseProjectDomainsItem> projectDomains;
 
-  const GetDomainProjectDomainsResponse({required this.pagination, required this.projectDomains});
+  const GetDomainProjectDomainsResponse(
+      {required this.pagination, required this.projectDomains});
 
   GetDomainProjectDomainsResponse Function({
     Pagination pagination,
@@ -20,33 +21,46 @@ class GetDomainProjectDomainsResponse implements SdkJsonModel {
   GetDomainProjectDomainsResponse _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? projectDomains = sdkOmittedValue,
-  }) => GetDomainProjectDomainsResponse(
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Pagination,
-    projectDomains: identical(
-      projectDomains,
-      sdkOmittedValue,
-    ) ? this.projectDomains : projectDomains as List<GetDomainProjectDomainsResponseProjectDomainsItem>,
-  );
+  }) =>
+      GetDomainProjectDomainsResponse(
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Pagination,
+        projectDomains: identical(
+          projectDomains,
+          sdkOmittedValue,
+        )
+            ? this.projectDomains
+            : projectDomains
+                as List<GetDomainProjectDomainsResponseProjectDomainsItem>,
+      );
 
   factory GetDomainProjectDomainsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainProjectDomainsResponse(
-    pagination: sdkRequired<Pagination>(
-      json['pagination'] != null ? Pagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-    projectDomains: sdkRequired<List<GetDomainProjectDomainsResponseProjectDomainsItem>>(
-      (json['projectDomains'] as List?)?.map(
-        (e) => GetDomainProjectDomainsResponseProjectDomainsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'projectDomains',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetDomainProjectDomainsResponse(
+            pagination: sdkRequired<Pagination>(
+              json['pagination'] != null
+                  ? Pagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            projectDomains: sdkRequired<
+                List<GetDomainProjectDomainsResponseProjectDomainsItem>>(
+              (json['projectDomains'] as List?)
+                  ?.map((e) => GetDomainProjectDomainsResponseProjectDomainsItem
+                      .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'projectDomains',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'projectDomains': projectDomains.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'projectDomains': projectDomains.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// An object containing information of the domain creator, including the user's id, username, and email.
@@ -79,73 +93,100 @@ class GetDomainsResponseDomainCreator implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? isDomainReseller = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetDomainsResponseDomainCreator(
-    customerId: identical(customerId, sdkOmittedValue) ? this.customerId : customerId as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isDomainReseller: identical(
-      isDomainReseller,
-      sdkOmittedValue,
-    ) ? this.isDomainReseller : isDomainReseller as GetDomainsResponseDomainCreatorIsDomainReseller?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      GetDomainsResponseDomainCreator(
+        customerId: identical(customerId, sdkOmittedValue)
+            ? this.customerId
+            : customerId as String?,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isDomainReseller: identical(
+          isDomainReseller,
+          sdkOmittedValue,
+        )
+            ? this.isDomainReseller
+            : isDomainReseller
+                as GetDomainsResponseDomainCreatorIsDomainReseller?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
   factory GetDomainsResponseDomainCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainsResponseDomainCreator(
-    customerId: json['customerId'] as String?,
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isDomainReseller: json['isDomainReseller'] != null
-      ? GetDomainsResponseDomainCreatorIsDomainReseller.fromJson(json['isDomainReseller'] as bool)
-      : null,
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+      sdkKeepRawJson(
+          GetDomainsResponseDomainCreator(
+            customerId: json['customerId'] as String?,
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isDomainReseller: json['isDomainReseller'] != null
+                ? GetDomainsResponseDomainCreatorIsDomainReseller.fromJson(
+                    json['isDomainReseller'] as bool)
+                : null,
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customerId case final value?) 'customerId': value,
-    'email': email,
-    'id': id,
-    if (isDomainReseller case final value?) 'isDomainReseller': value.toJson(),
-    'username': username,
-  };
+        if (customerId case final value?) 'customerId': value,
+        'email': email,
+        'id': id,
+        if (isDomainReseller case final value?)
+          'isDomainReseller': value.toJson(),
+        'username': username,
+      };
 }
 
 class GetDomainsResponseDomain implements SdkJsonModel {
   /// If it was purchased through Vercel, the timestamp in milliseconds when it was purchased.
   final double? boughtAt;
+
   /// Timestamp in milliseconds when the domain was created in the registry.
   final double createdAt;
+
   /// An object containing information of the domain creator, including the user's id, username, and email.
   final GetDomainsResponseDomainCreator creator;
+
   /// A list of custom nameservers for the domain to point to. Only applies to domains purchased with Vercel.
   final List<String>? customNameservers;
+
   /// Whether the domain is enrolled in Encrypted Client Hello. `auto` leaves the decision to Vercel, `enabled` always
   /// enrolls, and `disabled` never enrolls and opts out of automatic enrollment.
   final GetDomainsResponseDomainEchMode echMode;
+
   /// Timestamp in milliseconds at which the domain is set to expire. null if not bought with Vercel.
   final double? expiresAt;
+
   /// The unique identifier of the domain.
   final String id;
+
   /// A list of the intended nameservers for the domain to point to Vercel DNS.
   final List<String> intendedNameservers;
+
   /// The domain name.
   final String name;
+
   /// A list of the current nameservers of the domain.
   final List<String> nameservers;
+
   /// Indicates whether the domain is set to automatically renew.
   final GetDomainsResponseDomainRenew? renew;
+
   /// The type of service the domain is handled by. `external` if the DNS is externally handled, `zeit.world` if handled
   /// with Vercel, or `na` if the service is not available.
   final GetDomainsResponseDomainServiceType serviceType;
   final GetDomainsResponseDomainSuffix suffix;
   final String? teamId;
+
   /// Timestamp in milliseconds at which the domain was successfully transferred into Vercel. `null` if the transfer is
   /// still processing or was never transferred in.
   final double? transferredAt;
+
   /// If transferred into Vercel, timestamp in milliseconds when the domain transfer was initiated.
   final double? transferStartedAt;
   final String userId;
+
   /// If the domain has the ownership verified.
   final GetDomainsResponseDomainVerified verified;
 
@@ -210,104 +251,159 @@ class GetDomainsResponseDomain implements SdkJsonModel {
     Object? transferStartedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => GetDomainsResponseDomain(
-    boughtAt: identical(boughtAt, sdkOmittedValue) ? this.boughtAt : boughtAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as GetDomainsResponseDomainCreator,
-    customNameservers: identical(
-      customNameservers,
-      sdkOmittedValue,
-    ) ? this.customNameservers : customNameservers as List<String>?,
-    echMode: identical(echMode, sdkOmittedValue) ? this.echMode : echMode as GetDomainsResponseDomainEchMode,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    intendedNameservers: identical(
-      intendedNameservers,
-      sdkOmittedValue,
-    ) ? this.intendedNameservers : intendedNameservers as List<String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nameservers: identical(nameservers, sdkOmittedValue) ? this.nameservers : nameservers as List<String>,
-    renew: identical(renew, sdkOmittedValue) ? this.renew : renew as GetDomainsResponseDomainRenew?,
-    serviceType: identical(
-      serviceType,
-      sdkOmittedValue,
-    ) ? this.serviceType : serviceType as GetDomainsResponseDomainServiceType,
-    suffix: identical(suffix, sdkOmittedValue) ? this.suffix : suffix as GetDomainsResponseDomainSuffix,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    transferredAt: identical(transferredAt, sdkOmittedValue) ? this.transferredAt : transferredAt as double?,
-    transferStartedAt: identical(
-      transferStartedAt,
-      sdkOmittedValue,
-    ) ? this.transferStartedAt : transferStartedAt as double?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
-    verified: identical(verified, sdkOmittedValue) ? this.verified : verified as GetDomainsResponseDomainVerified,
-  );
+  }) =>
+      GetDomainsResponseDomain(
+        boughtAt: identical(boughtAt, sdkOmittedValue)
+            ? this.boughtAt
+            : boughtAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as GetDomainsResponseDomainCreator,
+        customNameservers: identical(
+          customNameservers,
+          sdkOmittedValue,
+        )
+            ? this.customNameservers
+            : customNameservers as List<String>?,
+        echMode: identical(echMode, sdkOmittedValue)
+            ? this.echMode
+            : echMode as GetDomainsResponseDomainEchMode,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        intendedNameservers: identical(
+          intendedNameservers,
+          sdkOmittedValue,
+        )
+            ? this.intendedNameservers
+            : intendedNameservers as List<String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nameservers: identical(nameservers, sdkOmittedValue)
+            ? this.nameservers
+            : nameservers as List<String>,
+        renew: identical(renew, sdkOmittedValue)
+            ? this.renew
+            : renew as GetDomainsResponseDomainRenew?,
+        serviceType: identical(
+          serviceType,
+          sdkOmittedValue,
+        )
+            ? this.serviceType
+            : serviceType as GetDomainsResponseDomainServiceType,
+        suffix: identical(suffix, sdkOmittedValue)
+            ? this.suffix
+            : suffix as GetDomainsResponseDomainSuffix,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        transferredAt: identical(transferredAt, sdkOmittedValue)
+            ? this.transferredAt
+            : transferredAt as double?,
+        transferStartedAt: identical(
+          transferStartedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferStartedAt
+            : transferStartedAt as double?,
+        userId:
+            identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+        verified: identical(verified, sdkOmittedValue)
+            ? this.verified
+            : verified as GetDomainsResponseDomainVerified,
+      );
 
-  factory GetDomainsResponseDomain.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDomainsResponseDomain(
-    boughtAt: (json['boughtAt'] as num?)?.toDouble(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    creator: sdkRequired<GetDomainsResponseDomainCreator>(
-      json['creator'] != null
-        ? GetDomainsResponseDomainCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    customNameservers: (json['customNameservers'] as List?)?.map((e) => e as String).toList(),
-    echMode: sdkRequired<GetDomainsResponseDomainEchMode>(
-      json['echMode'] != null ? GetDomainsResponseDomainEchMode.fromJson(json['echMode'] as String) : null,
-      'echMode',
-    ),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    intendedNameservers: sdkRequired<List<String>>(
-      (json['intendedNameservers'] as List?)?.map((e) => e as String).toList(),
-      'intendedNameservers',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nameservers: sdkRequired<List<String>>(
-      (json['nameservers'] as List?)?.map((e) => e as String).toList(),
-      'nameservers',
-    ),
-    renew: json['renew'] != null ? GetDomainsResponseDomainRenew.fromJson(json['renew'] as bool) : null,
-    serviceType: sdkRequired<GetDomainsResponseDomainServiceType>(
-      json['serviceType'] != null ? GetDomainsResponseDomainServiceType.fromJson(json['serviceType'] as String) : null,
-      'serviceType',
-    ),
-    suffix: sdkRequired<GetDomainsResponseDomainSuffix>(
-      json['suffix'] != null ? GetDomainsResponseDomainSuffix.fromJson(json['suffix'] as bool) : null,
-      'suffix',
-    ),
-    teamId: json['teamId'] as String?,
-    transferredAt: (json['transferredAt'] as num?)?.toDouble(),
-    transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
-    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
-    verified: sdkRequired<GetDomainsResponseDomainVerified>(
-      json['verified'] != null ? GetDomainsResponseDomainVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory GetDomainsResponseDomain.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainsResponseDomain(
+            boughtAt: (json['boughtAt'] as num?)?.toDouble(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            creator: sdkRequired<GetDomainsResponseDomainCreator>(
+              json['creator'] != null
+                  ? GetDomainsResponseDomainCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            customNameservers: (json['customNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            echMode: sdkRequired<GetDomainsResponseDomainEchMode>(
+              json['echMode'] != null
+                  ? GetDomainsResponseDomainEchMode.fromJson(
+                      json['echMode'] as String)
+                  : null,
+              'echMode',
+            ),
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            intendedNameservers: sdkRequired<List<String>>(
+              (json['intendedNameservers'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'intendedNameservers',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nameservers: sdkRequired<List<String>>(
+              (json['nameservers'] as List?)?.map((e) => e as String).toList(),
+              'nameservers',
+            ),
+            renew: json['renew'] != null
+                ? GetDomainsResponseDomainRenew.fromJson(json['renew'] as bool)
+                : null,
+            serviceType: sdkRequired<GetDomainsResponseDomainServiceType>(
+              json['serviceType'] != null
+                  ? GetDomainsResponseDomainServiceType.fromJson(
+                      json['serviceType'] as String)
+                  : null,
+              'serviceType',
+            ),
+            suffix: sdkRequired<GetDomainsResponseDomainSuffix>(
+              json['suffix'] != null
+                  ? GetDomainsResponseDomainSuffix.fromJson(
+                      json['suffix'] as bool)
+                  : null,
+              'suffix',
+            ),
+            teamId: json['teamId'] as String?,
+            transferredAt: (json['transferredAt'] as num?)?.toDouble(),
+            transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
+            userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+            verified: sdkRequired<GetDomainsResponseDomainVerified>(
+              json['verified'] != null
+                  ? GetDomainsResponseDomainVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'boughtAt': boughtAt,
-    'createdAt': createdAt,
-    'creator': creator.toJson(),
-    if (customNameservers case final value?) 'customNameservers': value,
-    'echMode': echMode.toJson(),
-    'expiresAt': expiresAt,
-    'id': id,
-    'intendedNameservers': intendedNameservers,
-    'name': name,
-    'nameservers': nameservers,
-    if (renew case final value?) 'renew': value.toJson(),
-    'serviceType': serviceType.toJson(),
-    'suffix': suffix.toJson(),
-    'teamId': teamId,
-    if (transferredAt case final value?) 'transferredAt': value,
-    if (transferStartedAt case final value?) 'transferStartedAt': value,
-    'userId': userId,
-    'verified': verified.toJson(),
-  };
+        'boughtAt': boughtAt,
+        'createdAt': createdAt,
+        'creator': creator.toJson(),
+        if (customNameservers case final value?) 'customNameservers': value,
+        'echMode': echMode.toJson(),
+        'expiresAt': expiresAt,
+        'id': id,
+        'intendedNameservers': intendedNameservers,
+        'name': name,
+        'nameservers': nameservers,
+        if (renew case final value?) 'renew': value.toJson(),
+        'serviceType': serviceType.toJson(),
+        'suffix': suffix.toJson(),
+        'teamId': teamId,
+        if (transferredAt case final value?) 'transferredAt': value,
+        if (transferStartedAt case final value?) 'transferStartedAt': value,
+        'userId': userId,
+        'verified': verified.toJson(),
+      };
 }
 
 class GetDomainsResponse implements SdkJsonModel {
@@ -315,23 +411,33 @@ class GetDomainsResponse implements SdkJsonModel {
 
   const GetDomainsResponse({required this.domain});
 
-  GetDomainsResponse Function({GetDomainsResponseDomain domain}) get copyWith => _copyWith;
+  GetDomainsResponse Function({GetDomainsResponseDomain domain}) get copyWith =>
+      _copyWith;
 
-  GetDomainsResponse _copyWith({Object? domain = sdkOmittedValue}) => GetDomainsResponse(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as GetDomainsResponseDomain,
-  );
+  GetDomainsResponse _copyWith({Object? domain = sdkOmittedValue}) =>
+      GetDomainsResponse(
+        domain: identical(domain, sdkOmittedValue)
+            ? this.domain
+            : domain as GetDomainsResponseDomain,
+      );
 
-  factory GetDomainsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetDomainsResponse(
-    domain: sdkRequired<GetDomainsResponseDomain>(
-      json['domain'] != null ? GetDomainsResponseDomain.fromJson(json['domain'] as Map<String, dynamic>) : null,
-      'domain',
-    ),
-  ), json);
+  factory GetDomainsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDomainsResponse(
+            domain: sdkRequired<GetDomainsResponseDomain>(
+              json['domain'] != null
+                  ? GetDomainsResponseDomain.fromJson(
+                      json['domain'] as Map<String, dynamic>)
+                  : null,
+              'domain',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain.toJson(),
-  };
+        'domain': domain.toJson(),
+      };
 }
 
 /// An object containing information of the domain creator, including the user's id, username, and email.
@@ -364,34 +470,48 @@ class ListDomainsResponseDomainsItemCreator implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? isDomainReseller = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => ListDomainsResponseDomainsItemCreator(
-    customerId: identical(customerId, sdkOmittedValue) ? this.customerId : customerId as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isDomainReseller: identical(
-      isDomainReseller,
-      sdkOmittedValue,
-    ) ? this.isDomainReseller : isDomainReseller as ListDomainsResponseDomainsItemCreatorIsDomainReseller?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      ListDomainsResponseDomainsItemCreator(
+        customerId: identical(customerId, sdkOmittedValue)
+            ? this.customerId
+            : customerId as String?,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isDomainReseller: identical(
+          isDomainReseller,
+          sdkOmittedValue,
+        )
+            ? this.isDomainReseller
+            : isDomainReseller
+                as ListDomainsResponseDomainsItemCreatorIsDomainReseller?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory ListDomainsResponseDomainsItemCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListDomainsResponseDomainsItemCreator(
-    customerId: json['customerId'] as String?,
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isDomainReseller: json['isDomainReseller'] != null
-      ? ListDomainsResponseDomainsItemCreatorIsDomainReseller.fromJson(json['isDomainReseller'] as bool)
-      : null,
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory ListDomainsResponseDomainsItemCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListDomainsResponseDomainsItemCreator(
+            customerId: json['customerId'] as String?,
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isDomainReseller: json['isDomainReseller'] != null
+                ? ListDomainsResponseDomainsItemCreatorIsDomainReseller
+                    .fromJson(json['isDomainReseller'] as bool)
+                : null,
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customerId case final value?) 'customerId': value,
-    'email': email,
-    'id': id,
-    if (isDomainReseller case final value?) 'isDomainReseller': value.toJson(),
-    'username': username,
-  };
+        if (customerId case final value?) 'customerId': value,
+        'email': email,
+        'id': id,
+        if (isDomainReseller case final value?)
+          'isDomainReseller': value.toJson(),
+        'username': username,
+      };
 }

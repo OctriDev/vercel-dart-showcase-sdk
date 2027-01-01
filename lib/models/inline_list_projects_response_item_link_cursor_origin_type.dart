@@ -9,14 +9,18 @@ enum ListProjectsResponseItemLinkCursorOriginType {
 
   static ListProjectsResponseItemLinkCursorOriginType fromJson(String value) {
     switch (value) {
-      case 'cursor-origin': return ListProjectsResponseItemLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown ListProjectsResponseItemLinkCursorOriginType: $value');
+      case 'cursor-origin':
+        return ListProjectsResponseItemLinkCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseItemLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseItemLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case ListProjectsResponseItemLinkCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -25,279 +29,349 @@ enum ListProjectsResponseItemLinkCursorOriginType {
 }
 
 final class ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset {
-
   final String value;
 
-  const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset._(this.value);
+  const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset.fromJson(String value) =>
-    ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset._(value);
+  factory ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset
+          ._(value);
 
-  static const unknown = ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset._('*');
+  static const unknown =
+      ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset
+          ._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset && other.value == value;
+      other
+          is ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemSecurityLogHeadersPreset {
-
   final String value;
 
   const ListProjectsResponseItemSecurityLogHeadersPreset._(this.value);
 
-  factory ListProjectsResponseItemSecurityLogHeadersPreset.fromJson(String value) =>
-    ListProjectsResponseItemSecurityLogHeadersPreset._(value);
+  factory ListProjectsResponseItemSecurityLogHeadersPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemSecurityLogHeadersPreset._(value);
 
-  static const unknown = ListProjectsResponseItemSecurityLogHeadersPreset._('*');
+  static const unknown =
+      ListProjectsResponseItemSecurityLogHeadersPreset._('*');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemSecurityLogHeadersPreset && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset {
-
-  final String value;
-
-  const ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset._(this.value);
-
-  factory ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset.fromJson(String value) =>
-    ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset._(value);
-
-  static const unknown = ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset._('*');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset && other.value == value;
+      other is ListProjectsResponseItemSecurityLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset {
+  final String value;
+
+  const ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset._(
+      this.value);
+
+  factory ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset._(value);
+
+  static const unknown =
+      ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset._('*');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTargetsValueAliasAssignedPreset {
-
   final bool value;
 
   const ListProjectsResponseItemTargetsValueAliasAssignedPreset._(this.value);
 
-  factory ListProjectsResponseItemTargetsValueAliasAssignedPreset.fromJson(bool value) =>
-    ListProjectsResponseItemTargetsValueAliasAssignedPreset._(value);
+  factory ListProjectsResponseItemTargetsValueAliasAssignedPreset.fromJson(
+          bool value) =>
+      ListProjectsResponseItemTargetsValueAliasAssignedPreset._(value);
 
-  static const false_ = ListProjectsResponseItemTargetsValueAliasAssignedPreset._(false);
-  static const true_ = ListProjectsResponseItemTargetsValueAliasAssignedPreset._(true);
+  static const false_ =
+      ListProjectsResponseItemTargetsValueAliasAssignedPreset._(false);
+  static const true_ =
+      ListProjectsResponseItemTargetsValueAliasAssignedPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTargetsValueAliasAssignedPreset && other.value == value;
+      other is ListProjectsResponseItemTargetsValueAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset {
-
   final String value;
 
-  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(this.value);
+  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(String value) =>
-    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(value);
+  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset && other.value == value;
+      other
+          is ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
-      && other.value == value;
+      other
+          is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
-      && other.value == value;
+      other
+          is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
-      && other.value == value;
+      other
+          is ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeploymentAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType {
   user;
 
-  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType fromJson(String value) {
+  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType
+      fromJson(String value) {
     switch (value) {
-      case 'user': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType.user;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType: $value'
-      );
+      case 'user':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType
+            .user;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType.user: return 'user';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserType
+            .user:
+        return 'user';
     }
   }
 
@@ -308,18 +382,23 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreato
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType {
   app;
 
-  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType fromJson(String value) {
+  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType
+      fromJson(String value) {
     switch (value) {
-      case 'app': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType.app;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType: $value'
-      );
+      case 'app':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType
+            .app;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType.app: return 'app';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorAppType
+            .app:
+        return 'app';
     }
   }
 

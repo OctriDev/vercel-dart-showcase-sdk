@@ -11,29 +11,37 @@ class AiGatewayVirtualModelConfigModelsItemWithSlug implements SdkJsonModel {
   final double? intelligence;
   final String slug;
 
-  const AiGatewayVirtualModelConfigModelsItemWithSlug({this.intelligence, required this.slug});
+  const AiGatewayVirtualModelConfigModelsItemWithSlug(
+      {this.intelligence, required this.slug});
 
-  AiGatewayVirtualModelConfigModelsItemWithSlug Function({double? intelligence, String slug}) get copyWith => _copyWith;
+  AiGatewayVirtualModelConfigModelsItemWithSlug Function(
+      {double? intelligence, String slug}) get copyWith => _copyWith;
 
   AiGatewayVirtualModelConfigModelsItemWithSlug _copyWith({
     Object? intelligence = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => AiGatewayVirtualModelConfigModelsItemWithSlug(
-    intelligence: identical(intelligence, sdkOmittedValue) ? this.intelligence : intelligence as double?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      AiGatewayVirtualModelConfigModelsItemWithSlug(
+        intelligence: identical(intelligence, sdkOmittedValue)
+            ? this.intelligence
+            : intelligence as double?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayVirtualModelConfigModelsItemWithSlug(
-    intelligence: (json['intelligence'] as num?)?.toDouble(),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayVirtualModelConfigModelsItemWithSlug(
+            intelligence: (json['intelligence'] as num?)?.toDouble(),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (intelligence case final value?) 'intelligence': value,
-    'slug': slug,
-  };
+        if (intelligence case final value?) 'intelligence': value,
+        'slug': slug,
+      };
 }
 
 /// For kind=router: ordered candidates, bare slugs/references or `{ slug, ...attributes }`. For kind=alias: ordered
@@ -43,7 +51,8 @@ class AiGatewayVirtualModelConfigModelsItemWithModel implements SdkJsonModel {
   final String model;
   final AiGatewayEvaluationFallbackCondition when;
 
-  const AiGatewayVirtualModelConfigModelsItemWithModel({required this.model, required this.when});
+  const AiGatewayVirtualModelConfigModelsItemWithModel(
+      {required this.model, required this.when});
 
   AiGatewayVirtualModelConfigModelsItemWithModel Function({
     String model,
@@ -53,58 +62,78 @@ class AiGatewayVirtualModelConfigModelsItemWithModel implements SdkJsonModel {
   AiGatewayVirtualModelConfigModelsItemWithModel _copyWith({
     Object? model = sdkOmittedValue,
     Object? when = sdkOmittedValue,
-  }) => AiGatewayVirtualModelConfigModelsItemWithModel(
-    model: identical(model, sdkOmittedValue) ? this.model : model as String,
-    when: identical(when, sdkOmittedValue) ? this.when : when as AiGatewayEvaluationFallbackCondition,
-  );
+  }) =>
+      AiGatewayVirtualModelConfigModelsItemWithModel(
+        model: identical(model, sdkOmittedValue) ? this.model : model as String,
+        when: identical(when, sdkOmittedValue)
+            ? this.when
+            : when as AiGatewayEvaluationFallbackCondition,
+      );
 
-  factory AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayVirtualModelConfigModelsItemWithModel(
-    model: sdkRequired<String>(json['model'] as String?, 'model'),
-    when: sdkRequired<AiGatewayEvaluationFallbackCondition>(
-      json['when'] != null ? AiGatewayEvaluationFallbackCondition.fromJson(json['when']) : null,
-      'when',
-    ),
-  ), json);
+  factory AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayVirtualModelConfigModelsItemWithModel(
+            model: sdkRequired<String>(json['model'] as String?, 'model'),
+            when: sdkRequired<AiGatewayEvaluationFallbackCondition>(
+              json['when'] != null
+                  ? AiGatewayEvaluationFallbackCondition.fromJson(json['when'])
+                  : null,
+              'when',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'model': model,
-    'when': when.toJson(),
-  };
+        'model': model,
+        'when': when.toJson(),
+      };
 }
 
 sealed class AiGatewayVirtualModelConfigModelsItem extends SdkUnion {
   const AiGatewayVirtualModelConfigModelsItem();
   factory AiGatewayVirtualModelConfigModelsItem.fromJson(Object? json) {
-    if (json is String) { return AiGatewayVirtualModelConfigModelsItemString(json); }
-    if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<AiGatewayVirtualModelConfigModelsItem>(json, [
-        () => AiGatewayVirtualModelConfigModelsItemWithSlugModel(
-          AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(json)
-        ),
-        () => AiGatewayVirtualModelConfigModelsItemWith(AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(json)),
-      ]);
-      if (closest != null) { return closest; }
+    if (json is String) {
+      return AiGatewayVirtualModelConfigModelsItemString(json);
     }
-    throw FormatException("No variant matched for AiGatewayVirtualModelConfigModelsItem");
+    if (json is Map<String, dynamic>) {
+      final closest =
+          sdkClosestMember<AiGatewayVirtualModelConfigModelsItem>(json, [
+        () => AiGatewayVirtualModelConfigModelsItemWithSlugModel(
+            AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(json)),
+        () => AiGatewayVirtualModelConfigModelsItemWith(
+            AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
+    }
+    throw FormatException(
+        "No variant matched for AiGatewayVirtualModelConfigModelsItem");
   }
 }
 
-final class AiGatewayVirtualModelConfigModelsItemString extends AiGatewayVirtualModelConfigModelsItem {
+final class AiGatewayVirtualModelConfigModelsItemString
+    extends AiGatewayVirtualModelConfigModelsItem {
   final String value;
   const AiGatewayVirtualModelConfigModelsItemString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class AiGatewayVirtualModelConfigModelsItemWithSlugModel extends AiGatewayVirtualModelConfigModelsItem {
+final class AiGatewayVirtualModelConfigModelsItemWithSlugModel
+    extends AiGatewayVirtualModelConfigModelsItem {
   final AiGatewayVirtualModelConfigModelsItemWithSlug value;
   const AiGatewayVirtualModelConfigModelsItemWithSlugModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class AiGatewayVirtualModelConfigModelsItemWith extends AiGatewayVirtualModelConfigModelsItem {
+final class AiGatewayVirtualModelConfigModelsItemWith
+    extends AiGatewayVirtualModelConfigModelsItem {
   final AiGatewayVirtualModelConfigModelsItemWithModel value;
   const AiGatewayVirtualModelConfigModelsItemWith(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

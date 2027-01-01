@@ -4,8 +4,11 @@
 part of 'projects_delete.dart';
 
 /// The source envs on the trusted project that are allowed to access `to`.
-class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs implements SdkJsonModel {
-  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset;
+class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
@@ -15,42 +18,58 @@ class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromW
     required this.slugs,
   });
 
-  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs Function({
-    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset,
+  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      Function({
+    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs _copyWith({
+  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
-    preset: json['preset'] != null
-      ? DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
+            preset: json['preset'] != null
+                ? DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The source envs on the trusted project that are allowed to access `to`.
-class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset implements SdkJsonModel {
-  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset preset;
+class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -60,74 +79,95 @@ class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromW
     this.slugs,
   });
 
-  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset Function({
-    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset preset,
+  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      Function({
+    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset _copyWith({
+  DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
-    preset: sdkRequired<DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset>(
-      json['preset'] != null
-        ? DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
+            preset: sdkRequired<
+                DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset>(
+              json['preset'] != null
+                  ? DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom extends SdkUnion {
+sealed class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom
+    extends SdkUnion {
   const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom();
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
-        json,
-        [
-          () => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
-            DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json)
-          ),
-          () => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
-            DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
+          json, [
+        () => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
+            DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+                .fromJson(json)),
+        () => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
+            DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom"
-    );
+        "No variant matched for DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom");
   }
 }
 
 final class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel
-  extends DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
-  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs value;
-  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
+  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      value;
+  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel
-  extends DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
-  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset value;
-  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
+  final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      value;
+  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

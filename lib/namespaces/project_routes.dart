@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ProjectRoutesNamespace {
   final ClientConfig _config;
   ProjectRoutesNamespace(ClientConfig config) : _config = config;
+
   /// Lists routing rules for a project, with options to search, filter by route type, or compare staged changes with
   /// production. Use `q` to search by name, ID, or pattern, and `filter` to select a route type. Set `diff` to compare
   /// changes; the response can include a diff count and version information.
@@ -198,5 +199,4 @@ class ProjectRoutesNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

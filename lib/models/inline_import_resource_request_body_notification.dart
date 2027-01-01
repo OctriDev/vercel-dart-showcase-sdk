@@ -10,7 +10,8 @@ class ImportResourceRequestBodyNotification implements SdkJsonModel {
   final String? message;
   final String? href;
 
-  const ImportResourceRequestBodyNotification({required this.level, required this.title, this.message, this.href});
+  const ImportResourceRequestBodyNotification(
+      {required this.level, required this.title, this.message, this.href});
 
   ImportResourceRequestBodyNotification Function({
     ImportResourceRequestBodyNotificationLevel level,
@@ -24,45 +25,60 @@ class ImportResourceRequestBodyNotification implements SdkJsonModel {
     Object? title = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? href = sdkOmittedValue,
-  }) => ImportResourceRequestBodyNotification(
-    level: identical(level, sdkOmittedValue) ? this.level : level as ImportResourceRequestBodyNotificationLevel,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    href: identical(href, sdkOmittedValue) ? this.href : href as String?,
-  );
+  }) =>
+      ImportResourceRequestBodyNotification(
+        level: identical(level, sdkOmittedValue)
+            ? this.level
+            : level as ImportResourceRequestBodyNotificationLevel,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        href: identical(href, sdkOmittedValue) ? this.href : href as String?,
+      );
 
-  factory ImportResourceRequestBodyNotification.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ImportResourceRequestBodyNotification(
-    level: sdkRequired<ImportResourceRequestBodyNotificationLevel>(
-      json['level'] != null ? ImportResourceRequestBodyNotificationLevel.fromJson(json['level'] as String) : null,
-      'level',
-    ),
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-    message: json['message'] as String?,
-    href: json['href'] as String?,
-  ), json);
+  factory ImportResourceRequestBodyNotification.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBodyNotification(
+            level: sdkRequired<ImportResourceRequestBodyNotificationLevel>(
+              json['level'] != null
+                  ? ImportResourceRequestBodyNotificationLevel.fromJson(
+                      json['level'] as String)
+                  : null,
+              'level',
+            ),
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+            message: json['message'] as String?,
+            href: json['href'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'level': level.toJson(),
-    'title': title,
-    if (message case final value?) 'message': value,
-    if (href case final value?) 'href': value,
-  };
+        'level': level.toJson(),
+        'title': title,
+        if (message case final value?) 'message': value,
+        if (href case final value?) 'href': value,
+      };
 }
 
 /// A map of environments to override values for the secret, used for setting different values across deployments in
 /// production, preview, and development environments. Note: the same value will be used for all deployments in the
 /// given environment.
-class ImportResourceRequestBodySecretsItemEnvironmentOverrides implements SdkJsonModel {
+class ImportResourceRequestBodySecretsItemEnvironmentOverrides
+    implements SdkJsonModel {
   /// Value used for development environment.
   final String? development;
+
   /// Value used for preview environment.
   final String? preview;
+
   /// Value used for production environment.
   final String? production;
 
-  const ImportResourceRequestBodySecretsItemEnvironmentOverrides({this.development, this.preview, this.production});
+  const ImportResourceRequestBodySecretsItemEnvironmentOverrides(
+      {this.development, this.preview, this.production});
 
   ImportResourceRequestBodySecretsItemEnvironmentOverrides Function({
     String? development,
@@ -74,35 +90,47 @@ class ImportResourceRequestBodySecretsItemEnvironmentOverrides implements SdkJso
     Object? development = sdkOmittedValue,
     Object? preview = sdkOmittedValue,
     Object? production = sdkOmittedValue,
-  }) => ImportResourceRequestBodySecretsItemEnvironmentOverrides(
-    development: identical(development, sdkOmittedValue) ? this.development : development as String?,
-    preview: identical(preview, sdkOmittedValue) ? this.preview : preview as String?,
-    production: identical(production, sdkOmittedValue) ? this.production : production as String?,
-  );
+  }) =>
+      ImportResourceRequestBodySecretsItemEnvironmentOverrides(
+        development: identical(development, sdkOmittedValue)
+            ? this.development
+            : development as String?,
+        preview: identical(preview, sdkOmittedValue)
+            ? this.preview
+            : preview as String?,
+        production: identical(production, sdkOmittedValue)
+            ? this.production
+            : production as String?,
+      );
 
-  factory ImportResourceRequestBodySecretsItemEnvironmentOverrides.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ImportResourceRequestBodySecretsItemEnvironmentOverrides(
-    development: json['development'] as String?,
-    preview: json['preview'] as String?,
-    production: json['production'] as String?,
-  ), json);
+  factory ImportResourceRequestBodySecretsItemEnvironmentOverrides.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBodySecretsItemEnvironmentOverrides(
+            development: json['development'] as String?,
+            preview: json['preview'] as String?,
+            production: json['production'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (development case final value?) 'development': value,
-    if (preview case final value?) 'preview': value,
-    if (production case final value?) 'production': value,
-  };
+        if (development case final value?) 'development': value,
+        if (preview case final value?) 'preview': value,
+        if (production case final value?) 'production': value,
+      };
 }
 
 class ImportResourceRequestBodySecretsItem implements SdkJsonModel {
   final String name;
   final String value;
   final String? prefix;
+
   /// A map of environments to override values for the secret, used for setting different values across deployments in
   /// production, preview, and development environments. Note: the same value will be used for all deployments in the
   /// given environment.
-  final ImportResourceRequestBodySecretsItemEnvironmentOverrides? environmentOverrides;
+  final ImportResourceRequestBodySecretsItemEnvironmentOverrides?
+      environmentOverrides;
 
   const ImportResourceRequestBodySecretsItem({
     required this.name,
@@ -115,7 +143,8 @@ class ImportResourceRequestBodySecretsItem implements SdkJsonModel {
     String name,
     String value,
     String? prefix,
-    ImportResourceRequestBodySecretsItemEnvironmentOverrides? environmentOverrides,
+    ImportResourceRequestBodySecretsItemEnvironmentOverrides?
+        environmentOverrides,
   }) get copyWith => _copyWith;
 
   ImportResourceRequestBodySecretsItem _copyWith({
@@ -123,44 +152,58 @@ class ImportResourceRequestBodySecretsItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? prefix = sdkOmittedValue,
     Object? environmentOverrides = sdkOmittedValue,
-  }) => ImportResourceRequestBodySecretsItem(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    prefix: identical(prefix, sdkOmittedValue) ? this.prefix : prefix as String?,
-    environmentOverrides: identical(
-      environmentOverrides,
-      sdkOmittedValue,
-    ) ? this.environmentOverrides : environmentOverrides as ImportResourceRequestBodySecretsItemEnvironmentOverrides?,
-  );
+  }) =>
+      ImportResourceRequestBodySecretsItem(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        prefix: identical(prefix, sdkOmittedValue)
+            ? this.prefix
+            : prefix as String?,
+        environmentOverrides: identical(
+          environmentOverrides,
+          sdkOmittedValue,
+        )
+            ? this.environmentOverrides
+            : environmentOverrides
+                as ImportResourceRequestBodySecretsItemEnvironmentOverrides?,
+      );
 
-  factory ImportResourceRequestBodySecretsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ImportResourceRequestBodySecretsItem(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    prefix: json['prefix'] as String?,
-    environmentOverrides: json['environmentOverrides'] != null
-      ? ImportResourceRequestBodySecretsItemEnvironmentOverrides.fromJson(
-      json['environmentOverrides'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ImportResourceRequestBodySecretsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBodySecretsItem(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            prefix: json['prefix'] as String?,
+            environmentOverrides: json['environmentOverrides'] != null
+                ? ImportResourceRequestBodySecretsItemEnvironmentOverrides
+                    .fromJson(
+                        json['environmentOverrides'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'value': value,
-    if (prefix case final value?) 'prefix': value,
-    if (environmentOverrides case final value?) 'environmentOverrides': value.toJson(),
-  };
+        'name': name,
+        'value': value,
+        if (prefix case final value?) 'prefix': value,
+        if (environmentOverrides case final value?)
+          'environmentOverrides': value.toJson(),
+      };
 }
 
-class ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen implements SdkJsonModel {
+class ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen
+    implements SdkJsonModel {
   /// Applies only when the token is minted for one of these roles.
   final List<String>? role;
+
   /// Applies only when the token is minted for one of these environments: `production`, `preview`, `development`, or a
   /// custom environment slug. A custom environment also matches `preview`.
   final List<String>? environment;
 
-  const ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen({this.role, this.environment});
+  const ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen(
+      {this.role, this.environment});
 
   ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen Function({
     List<String>? role,
@@ -170,85 +213,119 @@ class ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen implements SdkJson
   ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen _copyWith({
     Object? role = sdkOmittedValue,
     Object? environment = sdkOmittedValue,
-  }) => ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen(
-    role: identical(role, sdkOmittedValue) ? this.role : role as List<String>?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as List<String>?,
-  );
+  }) =>
+      ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen(
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as List<String>?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as List<String>?,
+      );
 
-  factory ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen(
-    role: (json['role'] as List?)?.map((e) => e as String).toList(),
-    environment: (json['environment'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen(
+            role: (json['role'] as List?)?.map((e) => e as String).toList(),
+            environment: (json['environment'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (role case final value?) 'role': value,
-    if (environment case final value?) 'environment': value,
-  };
+        if (role case final value?) 'role': value,
+        if (environment case final value?) 'environment': value,
+      };
 }
 
-class ImportResourceRequestBodyCustomClaimsClaimRulesItem implements SdkJsonModel {
+class ImportResourceRequestBodyCustomClaimsClaimRulesItem
+    implements SdkJsonModel {
   final ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen? when;
+
   /// Claims to set (string, number, boolean, or array of strings), shallow-merged over earlier rules and over the
   /// default claims. `null` removes a claim. Reserved claims cannot be set; `aud` and `sub` can be overridden with a
   /// string but not removed.
-  final Map<String, ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?> claims;
+  final Map<String, ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?>
+      claims;
 
-  const ImportResourceRequestBodyCustomClaimsClaimRulesItem({this.when, required this.claims});
+  const ImportResourceRequestBodyCustomClaimsClaimRulesItem(
+      {this.when, required this.claims});
 
   ImportResourceRequestBodyCustomClaimsClaimRulesItem Function({
     ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen? when,
-    Map<String, ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?> claims,
+    Map<String, ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?>
+        claims,
   }) get copyWith => _copyWith;
 
   ImportResourceRequestBodyCustomClaimsClaimRulesItem _copyWith({
     Object? when = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
-  }) => ImportResourceRequestBodyCustomClaimsClaimRulesItem(
-    when: identical(
-      when,
-      sdkOmittedValue,
-    ) ? this.when : when as ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen?,
-    claims: identical(
-      claims,
-      sdkOmittedValue,
-    ) ? this.claims : claims as Map<String, ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?>,
-  );
-
-  factory ImportResourceRequestBodyCustomClaimsClaimRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ImportResourceRequestBodyCustomClaimsClaimRulesItem(
-    when: json['when'] != null
-      ? ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen.fromJson(json['when'] as Map<String, dynamic>)
-      : null,
-    claims: sdkRequired<Map<String, ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          value == null ? null : ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue.fromJson(value),
+  }) =>
+      ImportResourceRequestBodyCustomClaimsClaimRulesItem(
+        when: identical(
+          when,
+          sdkOmittedValue,
         )
-      ),
-      'claims',
-    ),
-  ), json);
+            ? this.when
+            : when as ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen?,
+        claims: identical(
+          claims,
+          sdkOmittedValue,
+        )
+            ? this.claims
+            : claims as Map<String,
+                ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?>,
+      );
+
+  factory ImportResourceRequestBodyCustomClaimsClaimRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBodyCustomClaimsClaimRulesItem(
+            when: json['when'] != null
+                ? ImportResourceRequestBodyCustomClaimsClaimRulesItemWhen
+                    .fromJson(json['when'] as Map<String, dynamic>)
+                : null,
+            claims: sdkRequired<
+                Map<String,
+                    ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue?>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            value == null
+                                ? null
+                                : ImportResourceBodyCustomClaimsClaimRulesItemClaimsValue
+                                    .fromJson(value),
+                          )),
+              'claims',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (when case final value?) 'when': value.toJson(),
-    'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
-  };
+        if (when case final value?) 'when': value.toJson(),
+        'claims': claims.map((key, value) => MapEntry(key, value?.toJson())),
+      };
 }
 
 /// Custom claims embedded in the resource tokens Vercel mints for this resource.
 class ImportResourceRequestBodyCustomClaims implements SdkJsonModel {
   /// Roles a deployment may request when minting a token. The selected role becomes the `sub` claim.
   final List<String>? roles;
+
   /// Role used when the deployment does not request one. Required when `roles` is set.
   final String? defaultRole;
+
   /// Ordered rules resolved at mint time. Later rules win and shallow-merge over earlier ones.
   final List<ImportResourceRequestBodyCustomClaimsClaimRulesItem>? claimRules;
 
-  const ImportResourceRequestBodyCustomClaims({this.roles, this.defaultRole, this.claimRules});
+  const ImportResourceRequestBodyCustomClaims(
+      {this.roles, this.defaultRole, this.claimRules});
 
   ImportResourceRequestBodyCustomClaims Function({
     List<String>? roles,
@@ -260,30 +337,43 @@ class ImportResourceRequestBodyCustomClaims implements SdkJsonModel {
     Object? roles = sdkOmittedValue,
     Object? defaultRole = sdkOmittedValue,
     Object? claimRules = sdkOmittedValue,
-  }) => ImportResourceRequestBodyCustomClaims(
-    roles: identical(roles, sdkOmittedValue) ? this.roles : roles as List<String>?,
-    defaultRole: identical(defaultRole, sdkOmittedValue) ? this.defaultRole : defaultRole as String?,
-    claimRules: identical(
-      claimRules,
-      sdkOmittedValue,
-    ) ? this.claimRules : claimRules as List<ImportResourceRequestBodyCustomClaimsClaimRulesItem>?,
-  );
+  }) =>
+      ImportResourceRequestBodyCustomClaims(
+        roles: identical(roles, sdkOmittedValue)
+            ? this.roles
+            : roles as List<String>?,
+        defaultRole: identical(defaultRole, sdkOmittedValue)
+            ? this.defaultRole
+            : defaultRole as String?,
+        claimRules: identical(
+          claimRules,
+          sdkOmittedValue,
+        )
+            ? this.claimRules
+            : claimRules
+                as List<ImportResourceRequestBodyCustomClaimsClaimRulesItem>?,
+      );
 
-  factory ImportResourceRequestBodyCustomClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ImportResourceRequestBodyCustomClaims(
-    roles: (json['roles'] as List?)?.map((e) => e as String).toList(),
-    defaultRole: json['defaultRole'] as String?,
-    claimRules: (json['claimRules'] as List?)?.map(
-      (e) => ImportResourceRequestBodyCustomClaimsClaimRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory ImportResourceRequestBodyCustomClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBodyCustomClaims(
+            roles: (json['roles'] as List?)?.map((e) => e as String).toList(),
+            defaultRole: json['defaultRole'] as String?,
+            claimRules: (json['claimRules'] as List?)
+                ?.map((e) => ImportResourceRequestBodyCustomClaimsClaimRulesItem
+                    .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (roles case final value?) 'roles': value,
-    if (defaultRole case final value?) 'defaultRole': value,
-    if (claimRules case final value?) 'claimRules': value.map((item) => item.toJson()).toList(),
-  };
+        if (roles case final value?) 'roles': value,
+        if (defaultRole case final value?) 'defaultRole': value,
+        if (claimRules case final value?)
+          'claimRules': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class ImportResourceRequestBody implements SdkJsonModel {
@@ -296,6 +386,7 @@ class ImportResourceRequestBody implements SdkJsonModel {
   final ImportResourceRequestBodyNotification? notification;
   final Map<String, Object?>? extras;
   final List<ImportResourceRequestBodySecretsItem>? secrets;
+
   /// Custom claims embedded in the resource tokens Vercel mints for this resource.
   final ImportResourceRequestBodyCustomClaims? customClaims;
 
@@ -336,77 +427,111 @@ class ImportResourceRequestBody implements SdkJsonModel {
     Object? extras = sdkOmittedValue,
     Object? secrets = sdkOmittedValue,
     Object? customClaims = sdkOmittedValue,
-  }) => ImportResourceRequestBody(
-    ownership: identical(
-      ownership,
-      sdkOmittedValue,
-    ) ? this.ownership : ownership as ImportResourceRequestBodyOwnership?,
-    productId: identical(productId, sdkOmittedValue) ? this.productId : productId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as ImportResourceRequestBodyStatus,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, Object?>?,
-    billingPlan: identical(
-      billingPlan,
-      sdkOmittedValue,
-    ) ? this.billingPlan : billingPlan as ImportResourceRequestBodyBillingPlan?,
-    notification: identical(
-      notification,
-      sdkOmittedValue,
-    ) ? this.notification : notification as ImportResourceRequestBodyNotification?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, Object?>?,
-    secrets: identical(
-      secrets,
-      sdkOmittedValue,
-    ) ? this.secrets : secrets as List<ImportResourceRequestBodySecretsItem>?,
-    customClaims: identical(
-      customClaims,
-      sdkOmittedValue,
-    ) ? this.customClaims : customClaims as ImportResourceRequestBodyCustomClaims?,
-  );
+  }) =>
+      ImportResourceRequestBody(
+        ownership: identical(
+          ownership,
+          sdkOmittedValue,
+        )
+            ? this.ownership
+            : ownership as ImportResourceRequestBodyOwnership?,
+        productId: identical(productId, sdkOmittedValue)
+            ? this.productId
+            : productId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as ImportResourceRequestBodyStatus,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, Object?>?,
+        billingPlan: identical(
+          billingPlan,
+          sdkOmittedValue,
+        )
+            ? this.billingPlan
+            : billingPlan as ImportResourceRequestBodyBillingPlan?,
+        notification: identical(
+          notification,
+          sdkOmittedValue,
+        )
+            ? this.notification
+            : notification as ImportResourceRequestBodyNotification?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, Object?>?,
+        secrets: identical(
+          secrets,
+          sdkOmittedValue,
+        )
+            ? this.secrets
+            : secrets as List<ImportResourceRequestBodySecretsItem>?,
+        customClaims: identical(
+          customClaims,
+          sdkOmittedValue,
+        )
+            ? this.customClaims
+            : customClaims as ImportResourceRequestBodyCustomClaims?,
+      );
 
-  factory ImportResourceRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ImportResourceRequestBody(
-    ownership: json['ownership'] != null
-      ? ImportResourceRequestBodyOwnership.fromJson(json['ownership'] as String)
-      : null,
-    productId: sdkRequired<String>(json['productId'] as String?, 'productId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    status: sdkRequired<ImportResourceRequestBodyStatus>(
-      json['status'] != null ? ImportResourceRequestBodyStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    metadata: json['metadata'] == null
-      ? null
-      : Map<String, dynamic>.from(json['metadata'] as Map).map((key, value) => MapEntry(key, value)),
-    billingPlan: json['billingPlan'] != null ? ImportResourceRequestBodyBillingPlan.fromJson(
-      json['billingPlan'] as Map<String, dynamic>
-    ) : null,
-    notification: json['notification'] != null ? ImportResourceRequestBodyNotification.fromJson(
-      json['notification'] as Map<String, dynamic>
-    ) : null,
-    extras: json['extras'] == null
-      ? null
-      : Map<String, dynamic>.from(json['extras'] as Map).map((key, value) => MapEntry(key, value)),
-    secrets: (json['secrets'] as List?)?.map(
-      (e) => ImportResourceRequestBodySecretsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    customClaims: json['customClaims'] != null ? ImportResourceRequestBodyCustomClaims.fromJson(
-      json['customClaims'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ImportResourceRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceRequestBody(
+            ownership: json['ownership'] != null
+                ? ImportResourceRequestBodyOwnership.fromJson(
+                    json['ownership'] as String)
+                : null,
+            productId:
+                sdkRequired<String>(json['productId'] as String?, 'productId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            status: sdkRequired<ImportResourceRequestBodyStatus>(
+              json['status'] != null
+                  ? ImportResourceRequestBodyStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            billingPlan: json['billingPlan'] != null
+                ? ImportResourceRequestBodyBillingPlan.fromJson(
+                    json['billingPlan'] as Map<String, dynamic>)
+                : null,
+            notification: json['notification'] != null
+                ? ImportResourceRequestBodyNotification.fromJson(
+                    json['notification'] as Map<String, dynamic>)
+                : null,
+            extras: json['extras'] == null
+                ? null
+                : Map<String, dynamic>.from(json['extras'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            secrets: (json['secrets'] as List?)
+                ?.map((e) => ImportResourceRequestBodySecretsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            customClaims: json['customClaims'] != null
+                ? ImportResourceRequestBodyCustomClaims.fromJson(
+                    json['customClaims'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ownership case final value?) 'ownership': value.toJson(),
-    'productId': productId,
-    'name': name,
-    'status': status.toJson(),
-    if (metadata case final value?) 'metadata': value,
-    if (billingPlan case final value?) 'billingPlan': value.toJson(),
-    if (notification case final value?) 'notification': value.toJson(),
-    if (extras case final value?) 'extras': value,
-    if (secrets case final value?) 'secrets': value.map((item) => item.toJson()).toList(),
-    if (customClaims case final value?) 'customClaims': value.toJson(),
-  };
+        if (ownership case final value?) 'ownership': value.toJson(),
+        'productId': productId,
+        'name': name,
+        'status': status.toJson(),
+        if (metadata case final value?) 'metadata': value,
+        if (billingPlan case final value?) 'billingPlan': value.toJson(),
+        if (notification case final value?) 'notification': value.toJson(),
+        if (extras case final value?) 'extras': value,
+        if (secrets case final value?)
+          'secrets': value.map((item) => item.toJson()).toList(),
+        if (customClaims case final value?) 'customClaims': value.toJson(),
+      };
 }
 
 class ImportResourceResponse implements SdkJsonModel {
@@ -416,45 +541,56 @@ class ImportResourceResponse implements SdkJsonModel {
 
   ImportResourceResponse Function({String name}) get copyWith => _copyWith;
 
-  ImportResourceResponse _copyWith({Object? name = sdkOmittedValue}) => ImportResourceResponse(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  ImportResourceResponse _copyWith({Object? name = sdkOmittedValue}) =>
+      ImportResourceResponse(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory ImportResourceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ImportResourceResponse(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory ImportResourceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ImportResourceResponse(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 class UpdateResourceRequestBodyBillingPlanDetailsItem implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const UpdateResourceRequestBodyBillingPlanDetailsItem({required this.label, this.value});
+  const UpdateResourceRequestBodyBillingPlanDetailsItem(
+      {required this.label, this.value});
 
-  UpdateResourceRequestBodyBillingPlanDetailsItem Function({String label, String? value}) get copyWith => _copyWith;
+  UpdateResourceRequestBodyBillingPlanDetailsItem Function(
+      {String label, String? value}) get copyWith => _copyWith;
 
   UpdateResourceRequestBodyBillingPlanDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateResourceRequestBodyBillingPlanDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      UpdateResourceRequestBodyBillingPlanDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory UpdateResourceRequestBodyBillingPlanDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestBodyBillingPlanDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory UpdateResourceRequestBodyBillingPlanDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestBodyBillingPlanDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }

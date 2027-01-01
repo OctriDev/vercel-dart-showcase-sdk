@@ -8,12 +8,16 @@ part of 'deployments_create_deployment_request.dart';
 class CreateDeploymentRequestGitSourceCursorOrigin implements SdkJsonModel {
   /// The Origin workspace slug. Optional because Vercel resolves it from the linked project.
   final String? owner;
+
   /// The branch or Git reference to deploy.
   final String ref;
+
   /// The Origin repository name. Optional because Vercel resolves it from the linked project.
   final String? repo;
+
   /// The stable Origin repository ID. Read it from the `link.repoId` field returned by the project API.
   final String repoId;
+
   /// The commit SHA to deploy. When omitted, Vercel resolves the latest commit on `ref`.
   final String? sha;
   final CreateDeploymentRequestGitSourceCursorOriginType type;
@@ -43,37 +47,48 @@ class CreateDeploymentRequestGitSourceCursorOrigin implements SdkJsonModel {
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceCursorOrigin(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceCursorOriginType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceCursorOrigin(
+        owner:
+            identical(owner, sdkOmittedValue) ? this.owner : owner as String?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceCursorOriginType,
+      );
 
-  factory CreateDeploymentRequestGitSourceCursorOrigin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceCursorOrigin(
-    owner: json['owner'] as String?,
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: json['repo'] as String?,
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceCursorOriginType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceCursorOriginType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceCursorOrigin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceCursorOrigin(
+            owner: json['owner'] as String?,
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: json['repo'] as String?,
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            sha: json['sha'] as String?,
+            type: sdkRequired<CreateDeploymentRequestGitSourceCursorOriginType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceCursorOriginType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (owner case final value?) 'owner': value,
-    'ref': ref,
-    if (repo case final value?) 'repo': value,
-    'repoId': repoId,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        if (owner case final value?) 'owner': value,
+        'ref': ref,
+        if (repo case final value?) 'repo': value,
+        'repoId': repoId,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }
 
 sealed class CreateDeploymentRequestGitSource extends SdkUnion {
@@ -81,82 +96,103 @@ sealed class CreateDeploymentRequestGitSource extends SdkUnion {
   factory CreateDeploymentRequestGitSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<CreateDeploymentRequestGitSource>(json, [
-        () => CreateDeploymentRequestGitSourceVercelModel(CreateDeploymentRequestGitSourceVercel.fromJson(json)),
-        () => CreateDeploymentRequestGitSourceGithubModel(CreateDeploymentRequestGitSourceGithub.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceVercelModel(
+            CreateDeploymentRequestGitSourceVercel.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceGithubModel(
+            CreateDeploymentRequestGitSourceGithub.fromJson(json)),
         () => CreateDeploymentRequestGitSourceGithubWithOrgModel(
-          CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(json)
-        ),
+            CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(json)),
         () => CreateDeploymentRequestGitSourceGithubLimitedModel(
-          CreateDeploymentRequestGitSourceGithubLimited.fromJson(json)
-        ),
+            CreateDeploymentRequestGitSourceGithubLimited.fromJson(json)),
         () => CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel(
-          CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(json)
-        ),
-        () => CreateDeploymentRequestGitSourceGitlabModel(CreateDeploymentRequestGitSourceGitlab.fromJson(json)),
-        () => CreateDeploymentRequestGitSourceBitbucketModel(CreateDeploymentRequestGitSourceBitbucket.fromJson(json)),
+            CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(
+                json)),
+        () => CreateDeploymentRequestGitSourceGitlabModel(
+            CreateDeploymentRequestGitSourceGitlab.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceBitbucketModel(
+            CreateDeploymentRequestGitSourceBitbucket.fromJson(json)),
         () => CreateDeploymentRequestGitSourceBitbucketWithOwnerModel(
-          CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(json)
-        ),
+            CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(json)),
         () => CreateDeploymentRequestGitSourceCursorOriginModel(
-          CreateDeploymentRequestGitSourceCursorOrigin.fromJson(json)
-        ),
+            CreateDeploymentRequestGitSourceCursorOrigin.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateDeploymentRequestGitSource");
+    throw FormatException(
+        "No variant matched for CreateDeploymentRequestGitSource");
   }
 }
 
-final class CreateDeploymentRequestGitSourceVercelModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceVercelModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceVercel value;
   const CreateDeploymentRequestGitSourceVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceGithubModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceGithubModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceGithub value;
   const CreateDeploymentRequestGitSourceGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceGithubWithOrgModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceGithubWithOrgModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceGithubWithOrg value;
   const CreateDeploymentRequestGitSourceGithubWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceGithubLimitedModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceGithubLimitedModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceGithubLimited value;
   const CreateDeploymentRequestGitSourceGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceGithubLimitedWithOrg value;
   const CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceGitlabModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceGitlabModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceGitlab value;
   const CreateDeploymentRequestGitSourceGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceBitbucketModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceBitbucketModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceBitbucket value;
   const CreateDeploymentRequestGitSourceBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceBitbucketWithOwnerModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceBitbucketWithOwnerModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceBitbucketWithOwner value;
   const CreateDeploymentRequestGitSourceBitbucketWithOwnerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestGitSourceCursorOriginModel extends CreateDeploymentRequestGitSource {
+final class CreateDeploymentRequestGitSourceCursorOriginModel
+    extends CreateDeploymentRequestGitSource {
   final CreateDeploymentRequestGitSourceCursorOrigin value;
   const CreateDeploymentRequestGitSourceCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

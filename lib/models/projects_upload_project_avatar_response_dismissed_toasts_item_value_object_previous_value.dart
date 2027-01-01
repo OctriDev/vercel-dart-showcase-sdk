@@ -3,41 +3,53 @@
 
 part of 'projects_upload.dart';
 
-sealed class UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
+sealed class UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue
+    extends SdkUnion {
   const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue();
-  factory UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {
-    if (json is String) { return UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueString(json); }
+  factory UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueString(
+          json);
+    }
     if (json is num) {
-      return UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueDouble(json.toDouble());
+      return UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueDouble(
+          json.toDouble());
     }
     try {
       return UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePresetModel(
-        UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(json as bool)
-      );
+          UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue"
-    );
+        "No variant matched for UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue");
   }
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueString
-  extends UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue {
+    extends UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue {
   final String value;
-  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueString(this.value);
-  @override Object? toJson() => value;
+  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueDouble
-  extends UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue {
+    extends UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue {
   final double value;
-  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueDouble(this.value);
-  @override Object? toJson() => value;
+  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePresetModel
-  extends UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue {
-  final UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset value;
-  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue {
+  final UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+      value;
+  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

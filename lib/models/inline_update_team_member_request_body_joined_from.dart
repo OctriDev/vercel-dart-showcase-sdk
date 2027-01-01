@@ -6,44 +6,59 @@ part of 'inline.dart';
 // Inline operation models
 class UpdateTeamMemberRequestBodyJoinedFrom implements SdkJsonModel {
   final dynamic ssoUserId;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
-  const UpdateTeamMemberRequestBodyJoinedFrom({this.ssoUserId, this.clear = const {}});
+  const UpdateTeamMemberRequestBodyJoinedFrom(
+      {this.ssoUserId, this.clear = const {}});
 
-  UpdateTeamMemberRequestBodyJoinedFrom Function({dynamic ssoUserId}) get copyWith => _copyWith;
+  UpdateTeamMemberRequestBodyJoinedFrom Function({dynamic ssoUserId})
+      get copyWith => _copyWith;
 
   UpdateTeamMemberRequestBodyJoinedFrom _copyWith(
-    {Object? ssoUserId = sdkOmittedValue}
-  ) => UpdateTeamMemberRequestBodyJoinedFrom(
-    ssoUserId: identical(ssoUserId, sdkOmittedValue) ? this.ssoUserId : ssoUserId as dynamic,
-    clear: clear,
-  );
+          {Object? ssoUserId = sdkOmittedValue}) =>
+      UpdateTeamMemberRequestBodyJoinedFrom(
+        ssoUserId: identical(ssoUserId, sdkOmittedValue)
+            ? this.ssoUserId
+            : ssoUserId as dynamic,
+        clear: clear,
+      );
 
-  factory UpdateTeamMemberRequestBodyJoinedFrom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamMemberRequestBodyJoinedFrom(
-    ssoUserId: json['ssoUserId'],
-  ), json);
+  factory UpdateTeamMemberRequestBodyJoinedFrom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamMemberRequestBodyJoinedFrom(
+            ssoUserId: json['ssoUserId'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'ssoUserId'}),
-    if (ssoUserId case final value?) 'ssoUserId': value,
-  };
+        ...sdkClearedFields(clear, const {'ssoUserId'}),
+        if (ssoUserId case final value?) 'ssoUserId': value,
+      };
 }
 
 class UpdateTeamMemberRequestBody implements SdkJsonModel {
   /// Accept a user who requested access to the team.
   final UpdateTeamMemberRequestBodyConfirmed? confirmed;
+
   /// The role in the team of the member.
   final String? role;
+
   /// The team permissions to set for the member. Permissions must be compatible with the team roles assigned to the
   /// member.
   final List<UpdateTeamMemberRequestBodyTeamPermissionsItem>? teamPermissions;
   final List<UpdateTeamMemberRequestBodyProjectsItem>? projects;
   final UpdateTeamMemberRequestBodyJoinedFrom? joinedFrom;
 
-  const UpdateTeamMemberRequestBody({this.confirmed, this.role, this.teamPermissions, this.projects, this.joinedFrom});
+  const UpdateTeamMemberRequestBody(
+      {this.confirmed,
+      this.role,
+      this.teamPermissions,
+      this.projects,
+      this.joinedFrom});
 
   UpdateTeamMemberRequestBody Function({
     UpdateTeamMemberRequestBodyConfirmed? confirmed,
@@ -59,50 +74,70 @@ class UpdateTeamMemberRequestBody implements SdkJsonModel {
     Object? teamPermissions = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
     Object? joinedFrom = sdkOmittedValue,
-  }) => UpdateTeamMemberRequestBody(
-    confirmed: identical(
-      confirmed,
-      sdkOmittedValue,
-    ) ? this.confirmed : confirmed as UpdateTeamMemberRequestBodyConfirmed?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as String?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<UpdateTeamMemberRequestBodyTeamPermissionsItem>?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as List<UpdateTeamMemberRequestBodyProjectsItem>?,
-    joinedFrom: identical(
-      joinedFrom,
-      sdkOmittedValue,
-    ) ? this.joinedFrom : joinedFrom as UpdateTeamMemberRequestBodyJoinedFrom?,
-  );
+  }) =>
+      UpdateTeamMemberRequestBody(
+        confirmed: identical(
+          confirmed,
+          sdkOmittedValue,
+        )
+            ? this.confirmed
+            : confirmed as UpdateTeamMemberRequestBodyConfirmed?,
+        role: identical(role, sdkOmittedValue) ? this.role : role as String?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions
+                as List<UpdateTeamMemberRequestBodyTeamPermissionsItem>?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as List<UpdateTeamMemberRequestBodyProjectsItem>?,
+        joinedFrom: identical(
+          joinedFrom,
+          sdkOmittedValue,
+        )
+            ? this.joinedFrom
+            : joinedFrom as UpdateTeamMemberRequestBodyJoinedFrom?,
+      );
 
-  factory UpdateTeamMemberRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateTeamMemberRequestBody(
-    confirmed: json['confirmed'] != null
-      ? UpdateTeamMemberRequestBodyConfirmed.fromJson(json['confirmed'] as bool)
-      : null,
-    role: json['role'] as String?,
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => UpdateTeamMemberRequestBodyTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    projects: (json['projects'] as List?)?.map(
-      (e) => UpdateTeamMemberRequestBodyProjectsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    joinedFrom: json['joinedFrom'] != null ? UpdateTeamMemberRequestBodyJoinedFrom.fromJson(
-      json['joinedFrom'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateTeamMemberRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamMemberRequestBody(
+            confirmed: json['confirmed'] != null
+                ? UpdateTeamMemberRequestBodyConfirmed.fromJson(
+                    json['confirmed'] as bool)
+                : null,
+            role: json['role'] as String?,
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) =>
+                    UpdateTeamMemberRequestBodyTeamPermissionsItem.fromJson(
+                        e as String))
+                .toList(),
+            projects: (json['projects'] as List?)
+                ?.map((e) => UpdateTeamMemberRequestBodyProjectsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            joinedFrom: json['joinedFrom'] != null
+                ? UpdateTeamMemberRequestBodyJoinedFrom.fromJson(
+                    json['joinedFrom'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (confirmed case final value?) 'confirmed': value.toJson(),
-    if (role case final value?) 'role': value,
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (projects case final value?) 'projects': value.map((item) => item.toJson()).toList(),
-    if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
-  };
+        if (confirmed case final value?) 'confirmed': value.toJson(),
+        if (role case final value?) 'role': value,
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (projects case final value?)
+          'projects': value.map((item) => item.toJson()).toList(),
+        if (joinedFrom case final value?) 'joinedFrom': value.toJson(),
+      };
 }
 
 class UpdateTeamMemberResponse implements SdkJsonModel {
@@ -113,18 +148,22 @@ class UpdateTeamMemberResponse implements SdkJsonModel {
 
   UpdateTeamMemberResponse Function({String id}) get copyWith => _copyWith;
 
-  UpdateTeamMemberResponse _copyWith({Object? id = sdkOmittedValue}) => UpdateTeamMemberResponse(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  UpdateTeamMemberResponse _copyWith({Object? id = sdkOmittedValue}) =>
+      UpdateTeamMemberResponse(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateTeamMemberResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateTeamMemberResponse(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateTeamMemberResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamMemberResponse(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class RemoveTeamMemberResponse implements SdkJsonModel {
@@ -135,23 +174,28 @@ class RemoveTeamMemberResponse implements SdkJsonModel {
 
   RemoveTeamMemberResponse Function({String id}) get copyWith => _copyWith;
 
-  RemoveTeamMemberResponse _copyWith({Object? id = sdkOmittedValue}) => RemoveTeamMemberResponse(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  RemoveTeamMemberResponse _copyWith({Object? id = sdkOmittedValue}) =>
+      RemoveTeamMemberResponse(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory RemoveTeamMemberResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RemoveTeamMemberResponse(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory RemoveTeamMemberResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RemoveTeamMemberResponse(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class UpdateTeamRequestBodySaml implements SdkJsonModel {
   /// Require that members of the team use SAML Single Sign-On.
   final bool? enforced;
+
   /// Directory groups to role or access group mappings.
   final Map<String, UpdateTeamBodySamlRolesValue>? roles;
 
@@ -165,23 +209,34 @@ class UpdateTeamRequestBodySaml implements SdkJsonModel {
   UpdateTeamRequestBodySaml _copyWith({
     Object? enforced = sdkOmittedValue,
     Object? roles = sdkOmittedValue,
-  }) => UpdateTeamRequestBodySaml(
-    enforced: identical(enforced, sdkOmittedValue) ? this.enforced : enforced as bool?,
-    roles: identical(roles, sdkOmittedValue) ? this.roles : roles as Map<String, UpdateTeamBodySamlRolesValue>?,
-  );
+  }) =>
+      UpdateTeamRequestBodySaml(
+        enforced: identical(enforced, sdkOmittedValue)
+            ? this.enforced
+            : enforced as bool?,
+        roles: identical(roles, sdkOmittedValue)
+            ? this.roles
+            : roles as Map<String, UpdateTeamBodySamlRolesValue>?,
+      );
 
-  factory UpdateTeamRequestBodySaml.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateTeamRequestBodySaml(
-    enforced: json['enforced'] as bool?,
-    roles: json['roles'] == null ? null : Map<String, dynamic>.from(json['roles'] as Map).map(
-      (key, value) => MapEntry(key, UpdateTeamBodySamlRolesValue.fromJson(value))
-    ),
-  ), json);
+  factory UpdateTeamRequestBodySaml.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestBodySaml(
+            enforced: json['enforced'] as bool?,
+            roles: json['roles'] == null
+                ? null
+                : Map<String, dynamic>.from(json['roles'] as Map).map(
+                    (key, value) => MapEntry(
+                        key, UpdateTeamBodySamlRolesValue.fromJson(value))),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enforced case final value?) 'enforced': value,
-    if (roles case final value?) 'roles': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (enforced case final value?) 'enforced': value,
+        if (roles case final value?)
+          'roles': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 /// Whether or not remote caching is enabled for the team
@@ -191,31 +246,41 @@ class UpdateTeamRequestBodyRemoteCaching implements SdkJsonModel {
 
   const UpdateTeamRequestBodyRemoteCaching({this.enabled});
 
-  UpdateTeamRequestBodyRemoteCaching Function({bool? enabled}) get copyWith => _copyWith;
+  UpdateTeamRequestBodyRemoteCaching Function({bool? enabled}) get copyWith =>
+      _copyWith;
 
   UpdateTeamRequestBodyRemoteCaching _copyWith(
-    {Object? enabled = sdkOmittedValue}
-  ) => UpdateTeamRequestBodyRemoteCaching(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as bool?,
-  );
+          {Object? enabled = sdkOmittedValue}) =>
+      UpdateTeamRequestBodyRemoteCaching(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as bool?,
+      );
 
-  factory UpdateTeamRequestBodyRemoteCaching.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestBodyRemoteCaching(
-    enabled: json['enabled'] as bool?,
-  ), json);
+  factory UpdateTeamRequestBodyRemoteCaching.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestBodyRemoteCaching(
+            enabled: json['enabled'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value,
-  };
+        if (enabled case final value?) 'enabled': value,
+      };
 }
 
 /// Allows to protect project deployments with a password
-class UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection implements SdkJsonModel {
+class UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection
+    implements SdkJsonModel {
   /// Specify if the password will apply to every Deployment Target or just Preview
-  final UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType deploymentType;
+  final UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType
+      deploymentType;
+
   /// The password that will be used to protect Project Deployments
   final String? password;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -226,88 +291,111 @@ class UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection impleme
   });
 
   UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection Function({
-    UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType deploymentType,
+    UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType
+        deploymentType,
     String? password,
   }) get copyWith => _copyWith;
 
   UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection _copyWith({
     Object? deploymentType = sdkOmittedValue,
     Object? password = sdkOmittedValue,
-  }) => UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType,
-    password: identical(password, sdkOmittedValue) ? this.password : password as String?,
-    clear: clear,
-  );
+  }) =>
+      UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType,
+        password: identical(password, sdkOmittedValue)
+            ? this.password
+            : password as String?,
+        clear: clear,
+      );
 
-  factory UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection(
-    deploymentType: sdkRequired<UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-    password: json['password'] as String?,
-  ), json);
+  factory UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection(
+            deploymentType: sdkRequired<
+                UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+            password: json['password'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'password'}),
-    'deploymentType': deploymentType.toJson(),
-    if (password case final value?) 'password': value,
-  };
+        ...sdkClearedFields(clear, const {'password'}),
+        'deploymentType': deploymentType.toJson(),
+        if (password case final value?) 'password': value,
+      };
 }
 
 /// Ensures visitors to your Preview Deployments are logged into Vercel and have a minimum of Viewer access on your team
-class UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection implements SdkJsonModel {
+class UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection
+    implements SdkJsonModel {
   /// Specify if the Vercel Authentication (SSO Protection) will apply to every Deployment Target or just Preview
-  final UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType deploymentType;
+  final UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType
+      deploymentType;
 
-  const UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection({required this.deploymentType});
+  const UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection(
+      {required this.deploymentType});
 
-  UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection Function({
-    UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection Function(
+      {UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType,
-  );
+  UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType,
+      );
 
-  factory UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection(
-    deploymentType: sdkRequired<UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection(
+            deploymentType: sdkRequired<
+                UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Default deployment protection settings for new projects.
 class UpdateTeamRequestBodyDefaultDeploymentProtection implements SdkJsonModel {
   /// Allows to protect project deployments with a password
-  final UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection? passwordProtection;
+  final UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection?
+      passwordProtection;
+
   /// Ensures visitors to your Preview Deployments are logged into Vercel and have a minimum of Viewer access on your
   /// team
-  final UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection? ssoProtection;
+  final UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection?
+      ssoProtection;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -318,45 +406,58 @@ class UpdateTeamRequestBodyDefaultDeploymentProtection implements SdkJsonModel {
   });
 
   UpdateTeamRequestBodyDefaultDeploymentProtection Function({
-    UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection? passwordProtection,
-    UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection? ssoProtection,
+    UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection?
+        passwordProtection,
+    UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection?
+        ssoProtection,
   }) get copyWith => _copyWith;
 
   UpdateTeamRequestBodyDefaultDeploymentProtection _copyWith({
     Object? passwordProtection = sdkOmittedValue,
     Object? ssoProtection = sdkOmittedValue,
-  }) => UpdateTeamRequestBodyDefaultDeploymentProtection(
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    )
-      ? this.passwordProtection
-      : passwordProtection as UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection?,
-    clear: clear,
-  );
+  }) =>
+      UpdateTeamRequestBodyDefaultDeploymentProtection(
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection
+                as UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection
+                as UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection?,
+        clear: clear,
+      );
 
-  factory UpdateTeamRequestBodyDefaultDeploymentProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestBodyDefaultDeploymentProtection(
-    passwordProtection: json['passwordProtection'] != null
-      ? UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection.fromJson(
-      json['passwordProtection'] as Map<String, dynamic>
-    ) : null,
-    ssoProtection: json['ssoProtection'] != null
-      ? UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection.fromJson(
-      json['ssoProtection'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateTeamRequestBodyDefaultDeploymentProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestBodyDefaultDeploymentProtection(
+            passwordProtection: json['passwordProtection'] != null
+                ? UpdateTeamRequestBodyDefaultDeploymentProtectionPasswordProtection
+                    .fromJson(
+                        json['passwordProtection'] as Map<String, dynamic>)
+                : null,
+            ssoProtection: json['ssoProtection'] != null
+                ? UpdateTeamRequestBodyDefaultDeploymentProtectionSsoProtection
+                    .fromJson(json['ssoProtection'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'passwordProtection', 'ssoProtection'}),
-    if (passwordProtection case final value?) 'passwordProtection': value.toJson(),
-    if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
-  };
+        ...sdkClearedFields(
+            clear, const {'passwordProtection', 'ssoProtection'}),
+        if (passwordProtection case final value?)
+          'passwordProtection': value.toJson(),
+        if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
+      };
 }
 
 /// Default Passport configuration for new projects.
@@ -364,7 +465,8 @@ class UpdateTeamRequestBodyDefaultPassport implements SdkJsonModel {
   final String connectorId;
   final UpdateTeamRequestBodyDefaultPassportDeploymentType? deploymentType;
 
-  const UpdateTeamRequestBodyDefaultPassport({required this.connectorId, this.deploymentType});
+  const UpdateTeamRequestBodyDefaultPassport(
+      {required this.connectorId, this.deploymentType});
 
   UpdateTeamRequestBodyDefaultPassport Function({
     String connectorId,
@@ -374,25 +476,36 @@ class UpdateTeamRequestBodyDefaultPassport implements SdkJsonModel {
   UpdateTeamRequestBodyDefaultPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UpdateTeamRequestBodyDefaultPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UpdateTeamRequestBodyDefaultPassportDeploymentType?,
-  );
+  }) =>
+      UpdateTeamRequestBodyDefaultPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateTeamRequestBodyDefaultPassportDeploymentType?,
+      );
 
-  factory UpdateTeamRequestBodyDefaultPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestBodyDefaultPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: json['deploymentType'] != null
-      ? UpdateTeamRequestBodyDefaultPassportDeploymentType.fromJson(json['deploymentType'] as String)
-      : null,
-  ), json);
+  factory UpdateTeamRequestBodyDefaultPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestBodyDefaultPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: json['deploymentType'] != null
+                ? UpdateTeamRequestBodyDefaultPassportDeploymentType.fromJson(
+                    json['deploymentType'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    if (deploymentType case final value?) 'deploymentType': value.toJson(),
-  };
+        'connectorId': connectorId,
+        if (deploymentType case final value?) 'deploymentType': value.toJson(),
+      };
 }

@@ -11,6 +11,7 @@ class GetDeploymentResponseLambdasConfig implements SdkJsonModel {
   final double? functionTimeout;
   final GetDeploymentResponseLambdasConfigFunctionType functionType;
   final GetDeploymentResponseLambdasConfigIsUsingActiveCPU? isUsingActiveCpu;
+
   /// Build resource configuration snapshot for this deployment.
   final GetDeploymentResponseLambdasConfigResourceConfig? resourceConfig;
   final String? secureComputeFallbackRegion;
@@ -48,86 +49,122 @@ class GetDeploymentResponseLambdasConfig implements SdkJsonModel {
     Object? secureComputeFallbackRegion = sdkOmittedValue,
     Object? secureComputePrimaryRegion = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasConfig(
-    functionMemoryType: identical(
-      functionMemoryType,
-      sdkOmittedValue,
-    ) ? this.functionMemoryType : functionMemoryType as GetDeploymentResponseLambdasConfigFunctionMemoryType,
-    functionTimeout: identical(functionTimeout, sdkOmittedValue) ? this.functionTimeout : functionTimeout as double?,
-    functionType: identical(
-      functionType,
-      sdkOmittedValue,
-    ) ? this.functionType : functionType as GetDeploymentResponseLambdasConfigFunctionType,
-    isUsingActiveCpu: identical(
-      isUsingActiveCpu,
-      sdkOmittedValue,
-    ) ? this.isUsingActiveCpu : isUsingActiveCpu as GetDeploymentResponseLambdasConfigIsUsingActiveCPU?,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as GetDeploymentResponseLambdasConfigResourceConfig?,
-    secureComputeFallbackRegion: identical(
-      secureComputeFallbackRegion,
-      sdkOmittedValue,
-    ) ? this.secureComputeFallbackRegion : secureComputeFallbackRegion as String?,
-    secureComputePrimaryRegion: identical(
-      secureComputePrimaryRegion,
-      sdkOmittedValue,
-    ) ? this.secureComputePrimaryRegion : secureComputePrimaryRegion as String?,
-    version: identical(version, sdkOmittedValue) ? this.version : version as double?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasConfig(
+        functionMemoryType: identical(
+          functionMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionMemoryType
+            : functionMemoryType
+                as GetDeploymentResponseLambdasConfigFunctionMemoryType,
+        functionTimeout: identical(functionTimeout, sdkOmittedValue)
+            ? this.functionTimeout
+            : functionTimeout as double?,
+        functionType: identical(
+          functionType,
+          sdkOmittedValue,
+        )
+            ? this.functionType
+            : functionType as GetDeploymentResponseLambdasConfigFunctionType,
+        isUsingActiveCpu: identical(
+          isUsingActiveCpu,
+          sdkOmittedValue,
+        )
+            ? this.isUsingActiveCpu
+            : isUsingActiveCpu
+                as GetDeploymentResponseLambdasConfigIsUsingActiveCPU?,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig
+                as GetDeploymentResponseLambdasConfigResourceConfig?,
+        secureComputeFallbackRegion: identical(
+          secureComputeFallbackRegion,
+          sdkOmittedValue,
+        )
+            ? this.secureComputeFallbackRegion
+            : secureComputeFallbackRegion as String?,
+        secureComputePrimaryRegion: identical(
+          secureComputePrimaryRegion,
+          sdkOmittedValue,
+        )
+            ? this.secureComputePrimaryRegion
+            : secureComputePrimaryRegion as String?,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as double?,
+      );
 
-  factory GetDeploymentResponseLambdasConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasConfig(
-    functionMemoryType: sdkRequired<GetDeploymentResponseLambdasConfigFunctionMemoryType>(
-      json['functionMemoryType'] != null
-        ? GetDeploymentResponseLambdasConfigFunctionMemoryType.fromJson(json['functionMemoryType'] as String)
-        : null,
-      'functionMemoryType',
-    ),
-    functionTimeout: (json['functionTimeout'] as num?)?.toDouble(),
-    functionType: sdkRequired<GetDeploymentResponseLambdasConfigFunctionType>(
-      json['functionType'] != null
-        ? GetDeploymentResponseLambdasConfigFunctionType.fromJson(json['functionType'] as String)
-        : null,
-      'functionType',
-    ),
-    isUsingActiveCpu: json['isUsingActiveCPU'] != null
-      ? GetDeploymentResponseLambdasConfigIsUsingActiveCPU.fromJson(json['isUsingActiveCPU'] as bool)
-      : null,
-    resourceConfig: json['resourceConfig'] != null ? GetDeploymentResponseLambdasConfigResourceConfig.fromJson(
-      json['resourceConfig'] as Map<String, dynamic>
-    ) : null,
-    secureComputeFallbackRegion: json['secureComputeFallbackRegion'] as String?,
-    secureComputePrimaryRegion: json['secureComputePrimaryRegion'] as String?,
-    version: (json['version'] as num?)?.toDouble(),
-  ), json);
+  factory GetDeploymentResponseLambdasConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasConfig(
+            functionMemoryType: sdkRequired<
+                GetDeploymentResponseLambdasConfigFunctionMemoryType>(
+              json['functionMemoryType'] != null
+                  ? GetDeploymentResponseLambdasConfigFunctionMemoryType
+                      .fromJson(json['functionMemoryType'] as String)
+                  : null,
+              'functionMemoryType',
+            ),
+            functionTimeout: (json['functionTimeout'] as num?)?.toDouble(),
+            functionType:
+                sdkRequired<GetDeploymentResponseLambdasConfigFunctionType>(
+              json['functionType'] != null
+                  ? GetDeploymentResponseLambdasConfigFunctionType.fromJson(
+                      json['functionType'] as String)
+                  : null,
+              'functionType',
+            ),
+            isUsingActiveCpu: json['isUsingActiveCPU'] != null
+                ? GetDeploymentResponseLambdasConfigIsUsingActiveCPU.fromJson(
+                    json['isUsingActiveCPU'] as bool)
+                : null,
+            resourceConfig: json['resourceConfig'] != null
+                ? GetDeploymentResponseLambdasConfigResourceConfig.fromJson(
+                    json['resourceConfig'] as Map<String, dynamic>)
+                : null,
+            secureComputeFallbackRegion:
+                json['secureComputeFallbackRegion'] as String?,
+            secureComputePrimaryRegion:
+                json['secureComputePrimaryRegion'] as String?,
+            version: (json['version'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionMemoryType': functionMemoryType.toJson(),
-    'functionTimeout': functionTimeout,
-    'functionType': functionType.toJson(),
-    if (isUsingActiveCpu case final value?) 'isUsingActiveCPU': value.toJson(),
-    if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
-    'secureComputeFallbackRegion': secureComputeFallbackRegion,
-    'secureComputePrimaryRegion': secureComputePrimaryRegion,
-    if (version case final value?) 'version': value,
-  };
+        'functionMemoryType': functionMemoryType.toJson(),
+        'functionTimeout': functionTimeout,
+        'functionType': functionType.toJson(),
+        if (isUsingActiveCpu case final value?)
+          'isUsingActiveCPU': value.toJson(),
+        if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
+        'secureComputeFallbackRegion': secureComputeFallbackRegion,
+        'secureComputePrimaryRegion': secureComputePrimaryRegion,
+        if (version case final value?) 'version': value,
+      };
 }
 
 /// Information about the deployment creator
 class GetDeploymentResponseLambdasCreator implements SdkJsonModel {
   /// The avatar of the user that created the deployment
   final String? avatar;
+
   /// Principal type of the deployment creator.
   final GetDeploymentResponseLambdasCreatorType? type;
+
   /// Stable creator id across principal types (user id, app id, integration configuration id, or `system`).
   final String uid;
+
   /// The username of the user that created the deployment
   final String? username;
 
-  const GetDeploymentResponseLambdasCreator({this.avatar, this.type, required this.uid, this.username});
+  const GetDeploymentResponseLambdasCreator(
+      {this.avatar, this.type, required this.uid, this.username});
 
   GetDeploymentResponseLambdasCreator Function({
     String? avatar,
@@ -141,44 +178,63 @@ class GetDeploymentResponseLambdasCreator implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasCreator(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasCreatorType?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasCreator(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasCreatorType?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory GetDeploymentResponseLambdasCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasCreator(
-    avatar: json['avatar'] as String?,
-    type: json['type'] != null ? GetDeploymentResponseLambdasCreatorType.fromJson(json['type'] as String) : null,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: json['username'] as String?,
-  ), json);
+  factory GetDeploymentResponseLambdasCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasCreator(
+            avatar: json['avatar'] as String?,
+            type: json['type'] != null
+                ? GetDeploymentResponseLambdasCreatorType.fromJson(
+                    json['type'] as String)
+                : null,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    if (type case final value?) 'type': value.toJson(),
-    'uid': uid,
-    if (username case final value?) 'username': value,
-  };
+        if (avatar case final value?) 'avatar': value,
+        if (type case final value?) 'type': value.toJson(),
+        'uid': uid,
+        if (username case final value?) 'username': value,
+      };
 }
 
 class GetDeploymentResponseLambdasDuration implements SdkJsonModel {
   /// Unix timestamp in milliseconds when the build container exited.
   final double? endTime;
+
   /// Build-container exit Unix timestamp in milliseconds, capped at 45 minutes after `startTime`.
   final double? endTimeCapped;
+
   /// Unix timestamp in milliseconds when the deployment entered BUILDING.
   final double? startTime;
+
   /// Billable build-container duration in milliseconds, capped at 45 minutes, rounded up to a whole minute, with a
   /// one-minute minimum.
   final double? timeForBilling;
+
   /// Milliseconds from entering BUILDING until the build container exited, without the billing cap.
   final double? timeToContainerExit;
+
   /// Build-container duration in milliseconds, capped at 45 minutes and without billing rounding.
   final double? timeToContainerExitCapped;
+
   /// Milliseconds from entering BUILDING until the deployment reached its current ready state.
   final double? timeToReady;
 
@@ -210,81 +266,113 @@ class GetDeploymentResponseLambdasDuration implements SdkJsonModel {
     Object? timeToContainerExit = sdkOmittedValue,
     Object? timeToContainerExitCapped = sdkOmittedValue,
     Object? timeToReady = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasDuration(
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as double?,
-    endTimeCapped: identical(endTimeCapped, sdkOmittedValue) ? this.endTimeCapped : endTimeCapped as double?,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as double?,
-    timeForBilling: identical(timeForBilling, sdkOmittedValue) ? this.timeForBilling : timeForBilling as double?,
-    timeToContainerExit: identical(
-      timeToContainerExit,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExit : timeToContainerExit as double?,
-    timeToContainerExitCapped: identical(
-      timeToContainerExitCapped,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExitCapped : timeToContainerExitCapped as double?,
-    timeToReady: identical(timeToReady, sdkOmittedValue) ? this.timeToReady : timeToReady as double?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasDuration(
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as double?,
+        endTimeCapped: identical(endTimeCapped, sdkOmittedValue)
+            ? this.endTimeCapped
+            : endTimeCapped as double?,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as double?,
+        timeForBilling: identical(timeForBilling, sdkOmittedValue)
+            ? this.timeForBilling
+            : timeForBilling as double?,
+        timeToContainerExit: identical(
+          timeToContainerExit,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExit
+            : timeToContainerExit as double?,
+        timeToContainerExitCapped: identical(
+          timeToContainerExitCapped,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExitCapped
+            : timeToContainerExitCapped as double?,
+        timeToReady: identical(timeToReady, sdkOmittedValue)
+            ? this.timeToReady
+            : timeToReady as double?,
+      );
 
-  factory GetDeploymentResponseLambdasDuration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasDuration(
-    endTime: (json['endTime'] as num?)?.toDouble(),
-    endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
-    startTime: (json['startTime'] as num?)?.toDouble(),
-    timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
-    timeToContainerExit: (json['timeToContainerExit'] as num?)?.toDouble(),
-    timeToContainerExitCapped: (json['timeToContainerExitCapped'] as num?)?.toDouble(),
-    timeToReady: (json['timeToReady'] as num?)?.toDouble(),
-  ), json);
+  factory GetDeploymentResponseLambdasDuration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasDuration(
+            endTime: (json['endTime'] as num?)?.toDouble(),
+            endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
+            startTime: (json['startTime'] as num?)?.toDouble(),
+            timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
+            timeToContainerExit:
+                (json['timeToContainerExit'] as num?)?.toDouble(),
+            timeToContainerExitCapped:
+                (json['timeToContainerExitCapped'] as num?)?.toDouble(),
+            timeToReady: (json['timeToReady'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (endTime case final value?) 'endTime': value,
-    if (endTimeCapped case final value?) 'endTimeCapped': value,
-    if (startTime case final value?) 'startTime': value,
-    if (timeForBilling case final value?) 'timeForBilling': value,
-    if (timeToContainerExit case final value?) 'timeToContainerExit': value,
-    if (timeToContainerExitCapped case final value?) 'timeToContainerExitCapped': value,
-    if (timeToReady case final value?) 'timeToReady': value,
-  };
+        if (endTime case final value?) 'endTime': value,
+        if (endTimeCapped case final value?) 'endTimeCapped': value,
+        if (startTime case final value?) 'startTime': value,
+        if (timeForBilling case final value?) 'timeForBilling': value,
+        if (timeToContainerExit case final value?) 'timeToContainerExit': value,
+        if (timeToContainerExitCapped case final value?)
+          'timeToContainerExitCapped': value,
+        if (timeToReady case final value?) 'timeToReady': value,
+      };
 }
 
-class GetDeploymentResponseLambdasFunctionsValueAffinity implements SdkJsonModel {
+class GetDeploymentResponseLambdasFunctionsValueAffinity
+    implements SdkJsonModel {
   final GetDeploymentResponseLambdasFunctionsValueAffinityMode mode;
 
-  const GetDeploymentResponseLambdasFunctionsValueAffinity({required this.mode});
+  const GetDeploymentResponseLambdasFunctionsValueAffinity(
+      {required this.mode});
 
-  GetDeploymentResponseLambdasFunctionsValueAffinity Function({
-    GetDeploymentResponseLambdasFunctionsValueAffinityMode mode
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasFunctionsValueAffinity Function(
+          {GetDeploymentResponseLambdasFunctionsValueAffinityMode mode})
+      get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasFunctionsValueAffinity _copyWith(
-    {Object? mode = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasFunctionsValueAffinity(
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as GetDeploymentResponseLambdasFunctionsValueAffinityMode,
-  );
+          {Object? mode = sdkOmittedValue}) =>
+      GetDeploymentResponseLambdasFunctionsValueAffinity(
+        mode: identical(mode, sdkOmittedValue)
+            ? this.mode
+            : mode as GetDeploymentResponseLambdasFunctionsValueAffinityMode,
+      );
 
-  factory GetDeploymentResponseLambdasFunctionsValueAffinity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasFunctionsValueAffinity(
-    mode: sdkRequired<GetDeploymentResponseLambdasFunctionsValueAffinityMode>(
-      json['mode'] != null
-        ? GetDeploymentResponseLambdasFunctionsValueAffinityMode.fromJson(json['mode'] as String)
-        : null,
-      'mode',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasFunctionsValueAffinity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasFunctionsValueAffinity(
+            mode: sdkRequired<
+                GetDeploymentResponseLambdasFunctionsValueAffinityMode>(
+              json['mode'] != null
+                  ? GetDeploymentResponseLambdasFunctionsValueAffinityMode
+                      .fromJson(json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-  };
+        'mode': mode.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasFunctionsValue implements SdkJsonModel {
   final GetDeploymentResponseLambdasFunctionsValueAffinity? affinity;
   final GetDeploymentResponseLambdasFunctionsValueArchitecture? architecture;
   final String? excludeFiles;
-  final List<GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>? experimentalTriggers;
+  final List<
+          GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>?
+      experimentalTriggers;
   final List<String>? functionFailoverRegions;
   final String? includeFiles;
   final double? maxConcurrency;
@@ -292,7 +380,8 @@ class GetDeploymentResponseLambdasFunctionsValue implements SdkJsonModel {
   final double? memory;
   final List<String>? regions;
   final String? runtime;
-  final GetDeploymentResponseLambdasFunctionsValueSupportsCancellation? supportsCancellation;
+  final GetDeploymentResponseLambdasFunctionsValueSupportsCancellation?
+      supportsCancellation;
 
   const GetDeploymentResponseLambdasFunctionsValue({
     this.affinity,
@@ -313,7 +402,8 @@ class GetDeploymentResponseLambdasFunctionsValue implements SdkJsonModel {
     GetDeploymentResponseLambdasFunctionsValueAffinity? affinity,
     GetDeploymentResponseLambdasFunctionsValueArchitecture? architecture,
     String? excludeFiles,
-    List<GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>? experimentalTriggers,
+    List<GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>?
+        experimentalTriggers,
     List<String>? functionFailoverRegions,
     String? includeFiles,
     double? maxConcurrency,
@@ -321,7 +411,8 @@ class GetDeploymentResponseLambdasFunctionsValue implements SdkJsonModel {
     double? memory,
     List<String>? regions,
     String? runtime,
-    GetDeploymentResponseLambdasFunctionsValueSupportsCancellation? supportsCancellation,
+    GetDeploymentResponseLambdasFunctionsValueSupportsCancellation?
+        supportsCancellation,
   }) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasFunctionsValue _copyWith({
@@ -337,94 +428,137 @@ class GetDeploymentResponseLambdasFunctionsValue implements SdkJsonModel {
     Object? regions = sdkOmittedValue,
     Object? runtime = sdkOmittedValue,
     Object? supportsCancellation = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasFunctionsValue(
-    affinity: identical(
-      affinity,
-      sdkOmittedValue,
-    ) ? this.affinity : affinity as GetDeploymentResponseLambdasFunctionsValueAffinity?,
-    architecture: identical(
-      architecture,
-      sdkOmittedValue,
-    ) ? this.architecture : architecture as GetDeploymentResponseLambdasFunctionsValueArchitecture?,
-    excludeFiles: identical(excludeFiles, sdkOmittedValue) ? this.excludeFiles : excludeFiles as String?,
-    experimentalTriggers: identical(
-      experimentalTriggers,
-      sdkOmittedValue,
-    )
-      ? this.experimentalTriggers
-      : experimentalTriggers as List<GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>?,
-    functionFailoverRegions: identical(
-      functionFailoverRegions,
-      sdkOmittedValue,
-    ) ? this.functionFailoverRegions : functionFailoverRegions as List<String>?,
-    includeFiles: identical(includeFiles, sdkOmittedValue) ? this.includeFiles : includeFiles as String?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDuration: identical(
-      maxDuration,
-      sdkOmittedValue,
-    ) ? this.maxDuration : maxDuration as GetDeploymentResponseLambdasFunctionsValueMaxDuration?,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as String?,
-    supportsCancellation: identical(
-      supportsCancellation,
-      sdkOmittedValue,
-    )
-      ? this.supportsCancellation
-      : supportsCancellation as GetDeploymentResponseLambdasFunctionsValueSupportsCancellation?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasFunctionsValue(
+        affinity: identical(
+          affinity,
+          sdkOmittedValue,
+        )
+            ? this.affinity
+            : affinity as GetDeploymentResponseLambdasFunctionsValueAffinity?,
+        architecture: identical(
+          architecture,
+          sdkOmittedValue,
+        )
+            ? this.architecture
+            : architecture
+                as GetDeploymentResponseLambdasFunctionsValueArchitecture?,
+        excludeFiles: identical(excludeFiles, sdkOmittedValue)
+            ? this.excludeFiles
+            : excludeFiles as String?,
+        experimentalTriggers: identical(
+          experimentalTriggers,
+          sdkOmittedValue,
+        )
+            ? this.experimentalTriggers
+            : experimentalTriggers as List<
+                GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>?,
+        functionFailoverRegions: identical(
+          functionFailoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionFailoverRegions
+            : functionFailoverRegions as List<String>?,
+        includeFiles: identical(includeFiles, sdkOmittedValue)
+            ? this.includeFiles
+            : includeFiles as String?,
+        maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+            ? this.maxConcurrency
+            : maxConcurrency as double?,
+        maxDuration: identical(
+          maxDuration,
+          sdkOmittedValue,
+        )
+            ? this.maxDuration
+            : maxDuration
+                as GetDeploymentResponseLambdasFunctionsValueMaxDuration?,
+        memory: identical(memory, sdkOmittedValue)
+            ? this.memory
+            : memory as double?,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as String?,
+        supportsCancellation: identical(
+          supportsCancellation,
+          sdkOmittedValue,
+        )
+            ? this.supportsCancellation
+            : supportsCancellation
+                as GetDeploymentResponseLambdasFunctionsValueSupportsCancellation?,
+      );
 
-  factory GetDeploymentResponseLambdasFunctionsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasFunctionsValue(
-    affinity: json['affinity'] != null ? GetDeploymentResponseLambdasFunctionsValueAffinity.fromJson(
-      json['affinity'] as Map<String, dynamic>
-    ) : null,
-    architecture: json['architecture'] != null
-      ? GetDeploymentResponseLambdasFunctionsValueArchitecture.fromJson(json['architecture'] as String)
-      : null,
-    excludeFiles: json['excludeFiles'] as String?,
-    experimentalTriggers: (json['experimentalTriggers'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem.fromJson(e)
-    ).toList(),
-    functionFailoverRegions: (json['functionFailoverRegions'] as List?)?.map((e) => e as String).toList(),
-    includeFiles: json['includeFiles'] as String?,
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDuration: json['maxDuration'] != null
-      ? GetDeploymentResponseLambdasFunctionsValueMaxDuration.fromJson(json['maxDuration'])
-      : null,
-    memory: (json['memory'] as num?)?.toDouble(),
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-    runtime: json['runtime'] as String?,
-    supportsCancellation: json['supportsCancellation'] != null
-      ? GetDeploymentResponseLambdasFunctionsValueSupportsCancellation.fromJson(json['supportsCancellation'] as bool)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasFunctionsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasFunctionsValue(
+            affinity: json['affinity'] != null
+                ? GetDeploymentResponseLambdasFunctionsValueAffinity.fromJson(
+                    json['affinity'] as Map<String, dynamic>)
+                : null,
+            architecture: json['architecture'] != null
+                ? GetDeploymentResponseLambdasFunctionsValueArchitecture
+                    .fromJson(json['architecture'] as String)
+                : null,
+            excludeFiles: json['excludeFiles'] as String?,
+            experimentalTriggers: (json['experimentalTriggers'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem
+                        .fromJson(e))
+                .toList(),
+            functionFailoverRegions: (json['functionFailoverRegions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            includeFiles: json['includeFiles'] as String?,
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDuration: json['maxDuration'] != null
+                ? GetDeploymentResponseLambdasFunctionsValueMaxDuration
+                    .fromJson(json['maxDuration'])
+                : null,
+            memory: (json['memory'] as num?)?.toDouble(),
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+            runtime: json['runtime'] as String?,
+            supportsCancellation: json['supportsCancellation'] != null
+                ? GetDeploymentResponseLambdasFunctionsValueSupportsCancellation
+                    .fromJson(json['supportsCancellation'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (affinity case final value?) 'affinity': value.toJson(),
-    if (architecture case final value?) 'architecture': value.toJson(),
-    if (excludeFiles case final value?) 'excludeFiles': value,
-    if (experimentalTriggers case final value?) 'experimentalTriggers': value.map((item) => item.toJson()).toList(),
-    if (functionFailoverRegions case final value?) 'functionFailoverRegions': value,
-    if (includeFiles case final value?) 'includeFiles': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDuration case final value?) 'maxDuration': value.toJson(),
-    if (memory case final value?) 'memory': value,
-    if (regions case final value?) 'regions': value,
-    if (runtime case final value?) 'runtime': value,
-    if (supportsCancellation case final value?) 'supportsCancellation': value.toJson(),
-  };
+        if (affinity case final value?) 'affinity': value.toJson(),
+        if (architecture case final value?) 'architecture': value.toJson(),
+        if (excludeFiles case final value?) 'excludeFiles': value,
+        if (experimentalTriggers case final value?)
+          'experimentalTriggers': value.map((item) => item.toJson()).toList(),
+        if (functionFailoverRegions case final value?)
+          'functionFailoverRegions': value,
+        if (includeFiles case final value?) 'includeFiles': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDuration case final value?) 'maxDuration': value.toJson(),
+        if (memory case final value?) 'memory': value,
+        if (regions case final value?) 'regions': value,
+        if (runtime case final value?) 'runtime': value,
+        if (supportsCancellation case final value?)
+          'supportsCancellation': value.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasImagesLocalPatternsItem implements SdkJsonModel {
+class GetDeploymentResponseLambdasImagesLocalPatternsItem
+    implements SdkJsonModel {
   /// Can be literal or wildcard. Single `*` matches a single path segment. Double `**` matches any number of path
   /// segments.
   final String? pathname;
+
   /// Can be literal query string such as `?v=1` or empty string meaning no query string.
   final String? search;
 
-  const GetDeploymentResponseLambdasImagesLocalPatternsItem({this.pathname, this.search});
+  const GetDeploymentResponseLambdasImagesLocalPatternsItem(
+      {this.pathname, this.search});
 
   GetDeploymentResponseLambdasImagesLocalPatternsItem Function({
     String? pathname,
@@ -434,20 +568,28 @@ class GetDeploymentResponseLambdasImagesLocalPatternsItem implements SdkJsonMode
   GetDeploymentResponseLambdasImagesLocalPatternsItem _copyWith({
     Object? pathname = sdkOmittedValue,
     Object? search = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasImagesLocalPatternsItem(
-    pathname: identical(pathname, sdkOmittedValue) ? this.pathname : pathname as String?,
-    search: identical(search, sdkOmittedValue) ? this.search : search as String?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasImagesLocalPatternsItem(
+        pathname: identical(pathname, sdkOmittedValue)
+            ? this.pathname
+            : pathname as String?,
+        search: identical(search, sdkOmittedValue)
+            ? this.search
+            : search as String?,
+      );
 
-  factory GetDeploymentResponseLambdasImagesLocalPatternsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasImagesLocalPatternsItem(
-    pathname: json['pathname'] as String?,
-    search: json['search'] as String?,
-  ), json);
+  factory GetDeploymentResponseLambdasImagesLocalPatternsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasImagesLocalPatternsItem(
+            pathname: json['pathname'] as String?,
+            search: json['search'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (pathname case final value?) 'pathname': value,
-    if (search case final value?) 'search': value,
-  };
+        if (pathname case final value?) 'pathname': value,
+        if (search case final value?) 'search': value,
+      };
 }

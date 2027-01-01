@@ -4,43 +4,50 @@
 part of 'security_get_security.dart';
 
 sealed class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue();
-  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueString(json);
+      return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueString
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final String value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final double value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueList
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesetsObjectListItemConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

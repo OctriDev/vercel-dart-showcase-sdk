@@ -4,8 +4,11 @@
 part of 'projects_update_project.dart';
 
 /// The source envs on the trusted project that are allowed to access `to`.
-class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs implements SdkJsonModel {
-  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset;
+class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+    implements SdkJsonModel {
+  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
@@ -15,40 +18,58 @@ class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlu
     required this.slugs,
   });
 
-  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs Function({
-    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset,
+  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      Function({
+    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs _copyWith({
+  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
-    preset: json['preset'] != null
-      ? UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs(
+            preset: json['preset'] != null
+                ? UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The source envs on the trusted project that are allowed to access `to`.
-class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset implements SdkJsonModel {
-  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset preset;
+class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+    implements SdkJsonModel {
+  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -58,68 +79,95 @@ class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPre
     this.slugs,
   });
 
-  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset Function({
-    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset preset,
+  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      Function({
+    UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset _copyWith({
+  UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
-    preset: sdkRequired<UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset>(
-      json['preset'] != null
-        ? UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset(
+            preset: sdkRequired<
+                UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset>(
+              json['preset'] != null
+                  ? UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom extends SdkUnion {
+sealed class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom
+    extends SdkUnion {
   const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom();
-  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
+  factory UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(json, [
+      final closest = sdkClosestMember<
+              UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
+          json, [
         () => UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
-          UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json)
-        ),
+            UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+                .fromJson(json)),
         () => UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
-          UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json)
-        ),
+            UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom");
+    throw FormatException(
+        "No variant matched for UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom");
   }
 }
 
 final class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel
-  extends UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
-  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs value;
-  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
+  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
+      value;
+  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel
-  extends UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
-  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset value;
-  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFrom {
+  final UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset
+      value;
+  const UpdateProjectResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -3,36 +3,44 @@
 
 part of 'projects_delete.dart';
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
+class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue
+    implements SdkJsonModel {
   final String eq;
 
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue({required this.eq});
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue(
+      {required this.eq});
 
-  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue Function(
-    {String eq}
-  ) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader implements SdkJsonModel {
-  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey key;
-  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType type;
-  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue value;
+class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey
+      key;
+  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType
+      type;
+  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue
+      value;
 
   const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader({
     required this.key,
@@ -43,87 +51,117 @@ class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader implemen
   DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader Function({
     DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey key,
     DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType type,
-    DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue value,
+    DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue
+        value,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue,
-  );
+  }) =>
+      DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader(
+        key: identical(
+          key,
+          sdkOmittedValue,
+        )
+            ? this.key
+            : key
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue,
+      );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader(
-    key: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey>(
-      json['key'] != null
-        ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey.fromJson(json['key'] as String)
-        : null,
-      'key',
-    ),
-    type: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue>(
-      json['value'] != null
-        ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader(
+            key: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey>(
+              json['key'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderKey
+                      .fromJson(json['key'] as String)
+                  : null,
+              'key',
+            ),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue>(
+              json['value'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'key': key.toJson(),
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue implements SdkJsonModel {
+class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue
+    implements SdkJsonModel {
   final String eq;
 
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue({required this.eq});
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue(
+      {required this.eq});
 
-  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue Function({String eq}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue Function(
+      {String eq}) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
-class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost implements SdkJsonModel {
-  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType type;
-  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue value;
+class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType
+      type;
+  final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue
+      value;
 
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost({required this.type, required this.value});
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost(
+      {required this.type, required this.value});
 
   DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost Function({
     DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType type,
@@ -133,68 +171,94 @@ class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost implements
   DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue,
-  );
+  }) =>
+      DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue,
+      );
 
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost(
-    type: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue>(
-      json['value'] != null
-        ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost(
+            type: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue>(
+              json['value'] != null
+                  ? DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-sealed class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem extends SdkUnion {
+sealed class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem
+    extends SdkUnion {
   const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem();
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>(json, [
-        () => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
-          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
-        ),
-        () => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
-          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
-        ),
+      final closest = sdkClosestMember<
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>(json, [
+        () =>
+            DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader
+                    .fromJson(json)),
+        () =>
+            DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
+                DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem");
   }
 }
 
 final class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel
-  extends DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem {
+    extends DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem {
   final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader value;
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel
-  extends DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem {
+    extends DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem {
   final DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost value;
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

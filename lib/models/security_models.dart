@@ -40,45 +40,60 @@ class AddBypassIpResponseWithPaginationResultItem implements SdkJsonModel {
     Object? note = sdkOmittedValue,
     Object? ownerId = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => AddBypassIpResponseWithPaginationResultItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String?,
-    isProjectRule: identical(
-      isProjectRule,
-      sdkOmittedValue,
-    ) ? this.isProjectRule : isProjectRule as AddBypassIpResponseWithPaginationResultItemIsProjectRule,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      AddBypassIpResponseWithPaginationResultItem(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String?,
+        isProjectRule: identical(
+          isProjectRule,
+          sdkOmittedValue,
+        )
+            ? this.isProjectRule
+            : isProjectRule
+                as AddBypassIpResponseWithPaginationResultItemIsProjectRule,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory AddBypassIpResponseWithPaginationResultItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddBypassIpResponseWithPaginationResultItem(
-    domain: sdkRequired<String>(json['Domain'] as String?, 'Domain'),
-    id: sdkRequired<String>(json['Id'] as String?, 'Id'),
-    ip: json['Ip'] as String?,
-    isProjectRule: sdkRequired<AddBypassIpResponseWithPaginationResultItemIsProjectRule>(
-      json['IsProjectRule'] != null
-        ? AddBypassIpResponseWithPaginationResultItemIsProjectRule.fromJson(json['IsProjectRule'] as bool)
-        : null,
-      'IsProjectRule',
-    ),
-    note: sdkRequired<String>(json['Note'] as String?, 'Note'),
-    ownerId: sdkRequired<String>(json['OwnerId'] as String?, 'OwnerId'),
-    projectId: sdkRequired<String>(json['ProjectId'] as String?, 'ProjectId'),
-  ), json);
+  factory AddBypassIpResponseWithPaginationResultItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddBypassIpResponseWithPaginationResultItem(
+            domain: sdkRequired<String>(json['Domain'] as String?, 'Domain'),
+            id: sdkRequired<String>(json['Id'] as String?, 'Id'),
+            ip: json['Ip'] as String?,
+            isProjectRule: sdkRequired<
+                AddBypassIpResponseWithPaginationResultItemIsProjectRule>(
+              json['IsProjectRule'] != null
+                  ? AddBypassIpResponseWithPaginationResultItemIsProjectRule
+                      .fromJson(json['IsProjectRule'] as bool)
+                  : null,
+              'IsProjectRule',
+            ),
+            note: sdkRequired<String>(json['Note'] as String?, 'Note'),
+            ownerId: sdkRequired<String>(json['OwnerId'] as String?, 'OwnerId'),
+            projectId:
+                sdkRequired<String>(json['ProjectId'] as String?, 'ProjectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'Domain': domain,
-    'Id': id,
-    if (ip case final value?) 'Ip': value,
-    'IsProjectRule': isProjectRule.toJson(),
-    'Note': note,
-    'OwnerId': ownerId,
-    'ProjectId': projectId,
-  };
+        'Domain': domain,
+        'Id': id,
+        if (ip case final value?) 'Ip': value,
+        'IsProjectRule': isProjectRule.toJson(),
+        'Note': note,
+        'OwnerId': ownerId,
+        'ProjectId': projectId,
+      };
 }
 
 class AddBypassIpResponseWithPagination implements SdkJsonModel {
@@ -86,7 +101,8 @@ class AddBypassIpResponseWithPagination implements SdkJsonModel {
   final dynamic pagination;
   final List<AddBypassIpResponseWithPaginationResultItem> result;
 
-  const AddBypassIpResponseWithPagination({required this.ok, required this.pagination, required this.result});
+  const AddBypassIpResponseWithPagination(
+      {required this.ok, required this.pagination, required this.result});
 
   AddBypassIpResponseWithPagination Function({
     AddBypassIpResponseWithPaginationOk ok,
@@ -98,36 +114,52 @@ class AddBypassIpResponseWithPagination implements SdkJsonModel {
     Object? ok = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
     Object? result = sdkOmittedValue,
-  }) => AddBypassIpResponseWithPagination(
-    ok: identical(ok, sdkOmittedValue) ? this.ok : ok as AddBypassIpResponseWithPaginationOk,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as dynamic,
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as List<AddBypassIpResponseWithPaginationResultItem>,
-  );
+  }) =>
+      AddBypassIpResponseWithPagination(
+        ok: identical(ok, sdkOmittedValue)
+            ? this.ok
+            : ok as AddBypassIpResponseWithPaginationOk,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as dynamic,
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result as List<AddBypassIpResponseWithPaginationResultItem>,
+      );
 
-  factory AddBypassIpResponseWithPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddBypassIpResponseWithPagination(
-    ok: sdkRequired<AddBypassIpResponseWithPaginationOk>(
-      json['ok'] != null ? AddBypassIpResponseWithPaginationOk.fromJson(json['ok'] as bool) : null,
-      'ok',
-    ),
-    pagination: json['pagination'],
-    result: sdkRequired<List<AddBypassIpResponseWithPaginationResultItem>>(
-      (json['result'] as List?)?.map(
-        (e) => AddBypassIpResponseWithPaginationResultItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'result',
-    ),
-  ), json);
+  factory AddBypassIpResponseWithPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddBypassIpResponseWithPagination(
+            ok: sdkRequired<AddBypassIpResponseWithPaginationOk>(
+              json['ok'] != null
+                  ? AddBypassIpResponseWithPaginationOk.fromJson(
+                      json['ok'] as bool)
+                  : null,
+              'ok',
+            ),
+            pagination: json['pagination'],
+            result:
+                sdkRequired<List<AddBypassIpResponseWithPaginationResultItem>>(
+              (json['result'] as List?)
+                  ?.map((e) =>
+                      AddBypassIpResponseWithPaginationResultItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ok': ok.toJson(),
-    'pagination': pagination,
-    'result': result.map((item) => item.toJson()).toList(),
-  };
+        'ok': ok.toJson(),
+        'pagination': pagination,
+        'result': result.map((item) => item.toJson()).toList(),
+      };
 }
 
 class AddBypassIpResponseWithOnlyOkAndResultResultItem implements SdkJsonModel {
@@ -139,7 +171,8 @@ class AddBypassIpResponseWithOnlyOkAndResultResultItem implements SdkJsonModel {
   final double? expiresAt;
   final String id;
   final String ip;
-  final AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule? isProjectRule;
+  final AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule?
+      isProjectRule;
   final String? note;
   final String ownerId;
   final String? projectId;
@@ -172,7 +205,8 @@ class AddBypassIpResponseWithOnlyOkAndResultResultItem implements SdkJsonModel {
     double? expiresAt,
     String id,
     String ip,
-    AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule? isProjectRule,
+    AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule?
+        isProjectRule,
     String? note,
     String ownerId,
     String? projectId,
@@ -195,68 +229,99 @@ class AddBypassIpResponseWithOnlyOkAndResultResultItem implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? updatedAtHour = sdkOmittedValue,
-  }) => AddBypassIpResponseWithOnlyOkAndResultResultItem(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as AddBypassIpResponseWithOnlyOkAndResultResultItemAction?,
-    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as String?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String,
-    isProjectRule: identical(
-      isProjectRule,
-      sdkOmittedValue,
-    ) ? this.isProjectRule : isProjectRule as AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-    updatedAtHour: identical(updatedAtHour, sdkOmittedValue) ? this.updatedAtHour : updatedAtHour as String,
-  );
+  }) =>
+      AddBypassIpResponseWithOnlyOkAndResultResultItem(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as AddBypassIpResponseWithOnlyOkAndResultResultItemAction?,
+        actorId: identical(actorId, sdkOmittedValue)
+            ? this.actorId
+            : actorId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as String?,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String,
+        isProjectRule: identical(
+          isProjectRule,
+          sdkOmittedValue,
+        )
+            ? this.isProjectRule
+            : isProjectRule
+                as AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+        updatedAtHour: identical(updatedAtHour, sdkOmittedValue)
+            ? this.updatedAtHour
+            : updatedAtHour as String,
+      );
 
-  factory AddBypassIpResponseWithOnlyOkAndResultResultItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddBypassIpResponseWithOnlyOkAndResultResultItem(
-    action: json['Action'] != null
-      ? AddBypassIpResponseWithOnlyOkAndResultResultItemAction.fromJson(json['Action'] as String)
-      : null,
-    actorId: json['ActorId'] as String?,
-    createdAt: sdkRequired<String>(json['CreatedAt'] as String?, 'CreatedAt'),
-    deletedAt: json['DeletedAt'] as String?,
-    domain: sdkRequired<String>(json['Domain'] as String?, 'Domain'),
-    expiresAt: (json['ExpiresAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['Id'] as String?, 'Id'),
-    ip: sdkRequired<String>(json['Ip'] as String?, 'Ip'),
-    isProjectRule: json['IsProjectRule'] != null
-      ? AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule.fromJson(json['IsProjectRule'] as bool)
-      : null,
-    note: json['Note'] as String?,
-    ownerId: sdkRequired<String>(json['OwnerId'] as String?, 'OwnerId'),
-    projectId: json['ProjectId'] as String?,
-    updatedAt: sdkRequired<String>(json['UpdatedAt'] as String?, 'UpdatedAt'),
-    updatedAtHour: sdkRequired<String>(json['UpdatedAtHour'] as String?, 'UpdatedAtHour'),
-  ), json);
+  factory AddBypassIpResponseWithOnlyOkAndResultResultItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddBypassIpResponseWithOnlyOkAndResultResultItem(
+            action: json['Action'] != null
+                ? AddBypassIpResponseWithOnlyOkAndResultResultItemAction
+                    .fromJson(json['Action'] as String)
+                : null,
+            actorId: json['ActorId'] as String?,
+            createdAt:
+                sdkRequired<String>(json['CreatedAt'] as String?, 'CreatedAt'),
+            deletedAt: json['DeletedAt'] as String?,
+            domain: sdkRequired<String>(json['Domain'] as String?, 'Domain'),
+            expiresAt: (json['ExpiresAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['Id'] as String?, 'Id'),
+            ip: sdkRequired<String>(json['Ip'] as String?, 'Ip'),
+            isProjectRule: json['IsProjectRule'] != null
+                ? AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule
+                    .fromJson(json['IsProjectRule'] as bool)
+                : null,
+            note: json['Note'] as String?,
+            ownerId: sdkRequired<String>(json['OwnerId'] as String?, 'OwnerId'),
+            projectId: json['ProjectId'] as String?,
+            updatedAt:
+                sdkRequired<String>(json['UpdatedAt'] as String?, 'UpdatedAt'),
+            updatedAtHour: sdkRequired<String>(
+                json['UpdatedAtHour'] as String?, 'UpdatedAtHour'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'Action': value.toJson(),
-    if (actorId case final value?) 'ActorId': value,
-    'CreatedAt': createdAt,
-    if (deletedAt case final value?) 'DeletedAt': value,
-    'Domain': domain,
-    if (expiresAt case final value?) 'ExpiresAt': value,
-    'Id': id,
-    'Ip': ip,
-    if (isProjectRule case final value?) 'IsProjectRule': value.toJson(),
-    if (note case final value?) 'Note': value,
-    'OwnerId': ownerId,
-    if (projectId case final value?) 'ProjectId': value,
-    'UpdatedAt': updatedAt,
-    'UpdatedAtHour': updatedAtHour,
-  };
+        if (action case final value?) 'Action': value.toJson(),
+        if (actorId case final value?) 'ActorId': value,
+        'CreatedAt': createdAt,
+        if (deletedAt case final value?) 'DeletedAt': value,
+        'Domain': domain,
+        if (expiresAt case final value?) 'ExpiresAt': value,
+        'Id': id,
+        'Ip': ip,
+        if (isProjectRule case final value?) 'IsProjectRule': value.toJson(),
+        if (note case final value?) 'Note': value,
+        'OwnerId': ownerId,
+        if (projectId case final value?) 'ProjectId': value,
+        'UpdatedAt': updatedAt,
+        'UpdatedAtHour': updatedAtHour,
+      };
 }
 
 class AddBypassIpResponseWithOnlyOkAndResult implements SdkJsonModel {
@@ -273,30 +338,44 @@ class AddBypassIpResponseWithOnlyOkAndResult implements SdkJsonModel {
   AddBypassIpResponseWithOnlyOkAndResult _copyWith({
     Object? ok = sdkOmittedValue,
     Object? result = sdkOmittedValue,
-  }) => AddBypassIpResponseWithOnlyOkAndResult(
-    ok: identical(ok, sdkOmittedValue) ? this.ok : ok as AddBypassIpResponseWithOnlyOkAndResultOk,
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as List<AddBypassIpResponseWithOnlyOkAndResultResultItem>?,
-  );
+  }) =>
+      AddBypassIpResponseWithOnlyOkAndResult(
+        ok: identical(ok, sdkOmittedValue)
+            ? this.ok
+            : ok as AddBypassIpResponseWithOnlyOkAndResultOk,
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result as List<AddBypassIpResponseWithOnlyOkAndResultResultItem>?,
+      );
 
-  factory AddBypassIpResponseWithOnlyOkAndResult.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AddBypassIpResponseWithOnlyOkAndResult(
-    ok: sdkRequired<AddBypassIpResponseWithOnlyOkAndResultOk>(
-      json['ok'] != null ? AddBypassIpResponseWithOnlyOkAndResultOk.fromJson(json['ok'] as bool) : null,
-      'ok',
-    ),
-    result: (json['result'] as List?)?.map(
-      (e) => AddBypassIpResponseWithOnlyOkAndResultResultItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory AddBypassIpResponseWithOnlyOkAndResult.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AddBypassIpResponseWithOnlyOkAndResult(
+            ok: sdkRequired<AddBypassIpResponseWithOnlyOkAndResultOk>(
+              json['ok'] != null
+                  ? AddBypassIpResponseWithOnlyOkAndResultOk.fromJson(
+                      json['ok'] as bool)
+                  : null,
+              'ok',
+            ),
+            result: (json['result'] as List?)
+                ?.map((e) =>
+                    AddBypassIpResponseWithOnlyOkAndResultResultItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ok': ok.toJson(),
-    if (result case final value?) 'result': value.map((item) => item.toJson()).toList(),
-  };
+        'ok': ok.toJson(),
+        if (result case final value?)
+          'result': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class AddBypassIpResponse extends SdkUnion {
@@ -304,10 +383,14 @@ sealed class AddBypassIpResponse extends SdkUnion {
   factory AddBypassIpResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<AddBypassIpResponse>(json, [
-        () => AddBypassIpResponseWithPaginationModel(AddBypassIpResponseWithPagination.fromJson(json)),
-        () => AddBypassIpResponseWithOnlyOkAndResultModel(AddBypassIpResponseWithOnlyOkAndResult.fromJson(json)),
+        () => AddBypassIpResponseWithPaginationModel(
+            AddBypassIpResponseWithPagination.fromJson(json)),
+        () => AddBypassIpResponseWithOnlyOkAndResultModel(
+            AddBypassIpResponseWithOnlyOkAndResult.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for AddBypassIpResponse");
   }
@@ -316,50 +399,63 @@ sealed class AddBypassIpResponse extends SdkUnion {
 final class AddBypassIpResponseWithPaginationModel extends AddBypassIpResponse {
   final AddBypassIpResponseWithPagination value;
   const AddBypassIpResponseWithPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class AddBypassIpResponseWithOnlyOkAndResultModel extends AddBypassIpResponse {
+final class AddBypassIpResponseWithOnlyOkAndResultModel
+    extends AddBypassIpResponse {
   final AddBypassIpResponseWithOnlyOkAndResult value;
   const AddBypassIpResponseWithOnlyOkAndResultModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue extends SdkUnion {
+sealed class GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue
+    extends SdkUnion {
   const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue();
-  factory GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue.fromJson(Object? json) {
-    if (json is String) { return GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueString(json); }
+  factory GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueString(
+          json);
+    }
     if (json is num) {
-      return GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueString
-  extends GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue {
+    extends GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue {
   final String value;
-  const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueDouble
-  extends GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue {
+    extends GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue {
   final double value;
-  const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueList
-  extends GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue {
+    extends GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GenerateFirewallRuleResponseRuleConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

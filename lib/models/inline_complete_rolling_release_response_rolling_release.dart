@@ -8,27 +8,41 @@ part of 'inline.dart';
 class CompleteRollingReleaseResponseRollingRelease implements SdkJsonModel {
   /// The currently active stage, null if the rollout is aborted
   final CompleteRollingReleaseResponseRollingReleaseActiveStage? activeStage;
+
   /// The advancement type of the rolling release
-  final CompleteRollingReleaseResponseRollingReleaseAdvancementType advancementType;
+  final CompleteRollingReleaseResponseRollingReleaseAdvancementType
+      advancementType;
+
   /// The canary deployment being rolled out
-  final CompleteRollingReleaseResponseRollingReleaseCanaryDeployment? canaryDeployment;
+  final CompleteRollingReleaseResponseRollingReleaseCanaryDeployment?
+      canaryDeployment;
+
   /// When set (for example while {@link substate} is `PAUSED`), the canary traffic percentage persisted on the rollout
   /// document — use for dashboard display when linear shift is active.
   final double? currentCanaryPercentage;
+
   /// The current deployment receiving production traffic
-  final CompleteRollingReleaseResponseRollingReleaseCurrentDeployment? currentDeployment;
+  final CompleteRollingReleaseResponseRollingReleaseCurrentDeployment?
+      currentDeployment;
+
   /// The next stage to be activated, null if not in ACTIVE state
   final CompleteRollingReleaseResponseRollingReleaseNextStage? nextStage;
+
   /// The ID of a deployment queued for the next rolling release
   final String? queuedDeploymentId;
+
   /// All stages configured for this rolling release
   final List<CompleteRollingReleaseResponseRollingReleaseStagesItem> stages;
+
   /// Unix timestamp in milliseconds when the rolling release started
   final double startedAt;
+
   /// The current state of the rolling release
   final CompleteRollingReleaseResponseRollingReleaseState state;
+
   /// When set to `PAUSED`, the rollout is frozen at the current percentage until continued.
   final CompleteRollingReleaseResponseRollingReleaseSubstate? substate;
+
   /// Unix timestamp in milliseconds when the rolling release was last updated
   final double updatedAt;
 
@@ -50,9 +64,11 @@ class CompleteRollingReleaseResponseRollingRelease implements SdkJsonModel {
   CompleteRollingReleaseResponseRollingRelease Function({
     CompleteRollingReleaseResponseRollingReleaseActiveStage? activeStage,
     CompleteRollingReleaseResponseRollingReleaseAdvancementType advancementType,
-    CompleteRollingReleaseResponseRollingReleaseCanaryDeployment? canaryDeployment,
+    CompleteRollingReleaseResponseRollingReleaseCanaryDeployment?
+        canaryDeployment,
     double? currentCanaryPercentage,
-    CompleteRollingReleaseResponseRollingReleaseCurrentDeployment? currentDeployment,
+    CompleteRollingReleaseResponseRollingReleaseCurrentDeployment?
+        currentDeployment,
     CompleteRollingReleaseResponseRollingReleaseNextStage? nextStage,
     String? queuedDeploymentId,
     List<CompleteRollingReleaseResponseRollingReleaseStagesItem> stages,
@@ -75,106 +91,154 @@ class CompleteRollingReleaseResponseRollingRelease implements SdkJsonModel {
     Object? state = sdkOmittedValue,
     Object? substate = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CompleteRollingReleaseResponseRollingRelease(
-    activeStage: identical(
-      activeStage,
-      sdkOmittedValue,
-    ) ? this.activeStage : activeStage as CompleteRollingReleaseResponseRollingReleaseActiveStage?,
-    advancementType: identical(
-      advancementType,
-      sdkOmittedValue,
-    ) ? this.advancementType : advancementType as CompleteRollingReleaseResponseRollingReleaseAdvancementType,
-    canaryDeployment: identical(
-      canaryDeployment,
-      sdkOmittedValue,
-    ) ? this.canaryDeployment : canaryDeployment as CompleteRollingReleaseResponseRollingReleaseCanaryDeployment?,
-    currentCanaryPercentage: identical(
-      currentCanaryPercentage,
-      sdkOmittedValue,
-    ) ? this.currentCanaryPercentage : currentCanaryPercentage as double?,
-    currentDeployment: identical(
-      currentDeployment,
-      sdkOmittedValue,
-    ) ? this.currentDeployment : currentDeployment as CompleteRollingReleaseResponseRollingReleaseCurrentDeployment?,
-    nextStage: identical(
-      nextStage,
-      sdkOmittedValue,
-    ) ? this.nextStage : nextStage as CompleteRollingReleaseResponseRollingReleaseNextStage?,
-    queuedDeploymentId: identical(
-      queuedDeploymentId,
-      sdkOmittedValue,
-    ) ? this.queuedDeploymentId : queuedDeploymentId as String?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    ) ? this.stages : stages as List<CompleteRollingReleaseResponseRollingReleaseStagesItem>,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double,
-    state: identical(state, sdkOmittedValue) ? this.state : state as CompleteRollingReleaseResponseRollingReleaseState,
-    substate: identical(
-      substate,
-      sdkOmittedValue,
-    ) ? this.substate : substate as CompleteRollingReleaseResponseRollingReleaseSubstate?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      CompleteRollingReleaseResponseRollingRelease(
+        activeStage: identical(
+          activeStage,
+          sdkOmittedValue,
+        )
+            ? this.activeStage
+            : activeStage
+                as CompleteRollingReleaseResponseRollingReleaseActiveStage?,
+        advancementType: identical(
+          advancementType,
+          sdkOmittedValue,
+        )
+            ? this.advancementType
+            : advancementType
+                as CompleteRollingReleaseResponseRollingReleaseAdvancementType,
+        canaryDeployment: identical(
+          canaryDeployment,
+          sdkOmittedValue,
+        )
+            ? this.canaryDeployment
+            : canaryDeployment
+                as CompleteRollingReleaseResponseRollingReleaseCanaryDeployment?,
+        currentCanaryPercentage: identical(
+          currentCanaryPercentage,
+          sdkOmittedValue,
+        )
+            ? this.currentCanaryPercentage
+            : currentCanaryPercentage as double?,
+        currentDeployment: identical(
+          currentDeployment,
+          sdkOmittedValue,
+        )
+            ? this.currentDeployment
+            : currentDeployment
+                as CompleteRollingReleaseResponseRollingReleaseCurrentDeployment?,
+        nextStage: identical(
+          nextStage,
+          sdkOmittedValue,
+        )
+            ? this.nextStage
+            : nextStage
+                as CompleteRollingReleaseResponseRollingReleaseNextStage?,
+        queuedDeploymentId: identical(
+          queuedDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.queuedDeploymentId
+            : queuedDeploymentId as String?,
+        stages: identical(
+          stages,
+          sdkOmittedValue,
+        )
+            ? this.stages
+            : stages
+                as List<CompleteRollingReleaseResponseRollingReleaseStagesItem>,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double,
+        state: identical(state, sdkOmittedValue)
+            ? this.state
+            : state as CompleteRollingReleaseResponseRollingReleaseState,
+        substate: identical(
+          substate,
+          sdkOmittedValue,
+        )
+            ? this.substate
+            : substate as CompleteRollingReleaseResponseRollingReleaseSubstate?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory CompleteRollingReleaseResponseRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CompleteRollingReleaseResponseRollingRelease(
-    activeStage: json['activeStage'] != null ? CompleteRollingReleaseResponseRollingReleaseActiveStage.fromJson(
-      json['activeStage'] as Map<String, dynamic>
-    ) : null,
-    advancementType: sdkRequired<CompleteRollingReleaseResponseRollingReleaseAdvancementType>(
-      json['advancementType'] != null
-        ? CompleteRollingReleaseResponseRollingReleaseAdvancementType.fromJson(json['advancementType'] as String)
-        : null,
-      'advancementType',
-    ),
-    canaryDeployment: json['canaryDeployment'] != null
-      ? CompleteRollingReleaseResponseRollingReleaseCanaryDeployment.fromJson(
-      json['canaryDeployment'] as Map<String, dynamic>
-    ) : null,
-    currentCanaryPercentage: (json['currentCanaryPercentage'] as num?)?.toDouble(),
-    currentDeployment: json['currentDeployment'] != null
-      ? CompleteRollingReleaseResponseRollingReleaseCurrentDeployment.fromJson(
-      json['currentDeployment'] as Map<String, dynamic>
-    ) : null,
-    nextStage: json['nextStage'] != null ? CompleteRollingReleaseResponseRollingReleaseNextStage.fromJson(
-      json['nextStage'] as Map<String, dynamic>
-    ) : null,
-    queuedDeploymentId: json['queuedDeploymentId'] as String?,
-    stages: sdkRequired<List<CompleteRollingReleaseResponseRollingReleaseStagesItem>>(
-      (json['stages'] as List?)?.map(
-        (e) => CompleteRollingReleaseResponseRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'stages',
-    ),
-    startedAt: sdkRequired<double>((json['startedAt'] as num?)?.toDouble(), 'startedAt'),
-    state: sdkRequired<CompleteRollingReleaseResponseRollingReleaseState>(
-      json['state'] != null
-        ? CompleteRollingReleaseResponseRollingReleaseState.fromJson(json['state'] as String)
-        : null,
-      'state',
-    ),
-    substate: json['substate'] != null
-      ? CompleteRollingReleaseResponseRollingReleaseSubstate.fromJson(json['substate'] as String)
-      : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory CompleteRollingReleaseResponseRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CompleteRollingReleaseResponseRollingRelease(
+            activeStage: json['activeStage'] != null
+                ? CompleteRollingReleaseResponseRollingReleaseActiveStage
+                    .fromJson(json['activeStage'] as Map<String, dynamic>)
+                : null,
+            advancementType: sdkRequired<
+                CompleteRollingReleaseResponseRollingReleaseAdvancementType>(
+              json['advancementType'] != null
+                  ? CompleteRollingReleaseResponseRollingReleaseAdvancementType
+                      .fromJson(json['advancementType'] as String)
+                  : null,
+              'advancementType',
+            ),
+            canaryDeployment: json['canaryDeployment'] != null
+                ? CompleteRollingReleaseResponseRollingReleaseCanaryDeployment
+                    .fromJson(json['canaryDeployment'] as Map<String, dynamic>)
+                : null,
+            currentCanaryPercentage:
+                (json['currentCanaryPercentage'] as num?)?.toDouble(),
+            currentDeployment: json['currentDeployment'] != null
+                ? CompleteRollingReleaseResponseRollingReleaseCurrentDeployment
+                    .fromJson(json['currentDeployment'] as Map<String, dynamic>)
+                : null,
+            nextStage: json['nextStage'] != null
+                ? CompleteRollingReleaseResponseRollingReleaseNextStage
+                    .fromJson(json['nextStage'] as Map<String, dynamic>)
+                : null,
+            queuedDeploymentId: json['queuedDeploymentId'] as String?,
+            stages: sdkRequired<
+                List<CompleteRollingReleaseResponseRollingReleaseStagesItem>>(
+              (json['stages'] as List?)
+                  ?.map((e) =>
+                      CompleteRollingReleaseResponseRollingReleaseStagesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'stages',
+            ),
+            startedAt: sdkRequired<double>(
+                (json['startedAt'] as num?)?.toDouble(), 'startedAt'),
+            state:
+                sdkRequired<CompleteRollingReleaseResponseRollingReleaseState>(
+              json['state'] != null
+                  ? CompleteRollingReleaseResponseRollingReleaseState.fromJson(
+                      json['state'] as String)
+                  : null,
+              'state',
+            ),
+            substate: json['substate'] != null
+                ? CompleteRollingReleaseResponseRollingReleaseSubstate.fromJson(
+                    json['substate'] as String)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'activeStage': activeStage?.toJson(),
-    'advancementType': advancementType.toJson(),
-    'canaryDeployment': canaryDeployment?.toJson(),
-    if (currentCanaryPercentage case final value?) 'currentCanaryPercentage': value,
-    'currentDeployment': currentDeployment?.toJson(),
-    'nextStage': nextStage?.toJson(),
-    'queuedDeploymentId': queuedDeploymentId,
-    'stages': stages.map((item) => item.toJson()).toList(),
-    'startedAt': startedAt,
-    'state': state.toJson(),
-    'substate': substate?.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'activeStage': activeStage?.toJson(),
+        'advancementType': advancementType.toJson(),
+        'canaryDeployment': canaryDeployment?.toJson(),
+        if (currentCanaryPercentage case final value?)
+          'currentCanaryPercentage': value,
+        'currentDeployment': currentDeployment?.toJson(),
+        'nextStage': nextStage?.toJson(),
+        'queuedDeploymentId': queuedDeploymentId,
+        'stages': stages.map((item) => item.toJson()).toList(),
+        'startedAt': startedAt,
+        'state': state.toJson(),
+        'substate': substate?.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 /// The response format for rolling release endpoints that return rolling release information
@@ -184,66 +248,79 @@ class CompleteRollingReleaseResponse implements SdkJsonModel {
 
   const CompleteRollingReleaseResponse({required this.rollingRelease});
 
-  CompleteRollingReleaseResponse Function({
-    CompleteRollingReleaseResponseRollingRelease? rollingRelease
-  }) get copyWith => _copyWith;
+  CompleteRollingReleaseResponse Function(
+          {CompleteRollingReleaseResponseRollingRelease? rollingRelease})
+      get copyWith => _copyWith;
 
-  CompleteRollingReleaseResponse _copyWith({
-    Object? rollingRelease = sdkOmittedValue
-  }) => CompleteRollingReleaseResponse(
-    rollingRelease: identical(
-      rollingRelease,
-      sdkOmittedValue,
-    ) ? this.rollingRelease : rollingRelease as CompleteRollingReleaseResponseRollingRelease?,
-  );
+  CompleteRollingReleaseResponse _copyWith(
+          {Object? rollingRelease = sdkOmittedValue}) =>
+      CompleteRollingReleaseResponse(
+        rollingRelease: identical(
+          rollingRelease,
+          sdkOmittedValue,
+        )
+            ? this.rollingRelease
+            : rollingRelease as CompleteRollingReleaseResponseRollingRelease?,
+      );
 
   factory CompleteRollingReleaseResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CompleteRollingReleaseResponse(
-    rollingRelease: json['rollingRelease'] != null ? CompleteRollingReleaseResponseRollingRelease.fromJson(
-      json['rollingRelease'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          CompleteRollingReleaseResponse(
+            rollingRelease: json['rollingRelease'] != null
+                ? CompleteRollingReleaseResponseRollingRelease.fromJson(
+                    json['rollingRelease'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'rollingRelease': rollingRelease?.toJson(),
-  };
+        'rollingRelease': rollingRelease?.toJson(),
+      };
 }
 
 class ListNamedSandboxesResponsePagination implements SdkJsonModel {
   final double count;
   final String? next;
 
-  const ListNamedSandboxesResponsePagination({required this.count, required this.next});
+  const ListNamedSandboxesResponsePagination(
+      {required this.count, required this.next});
 
-  ListNamedSandboxesResponsePagination Function({double count, String? next}) get copyWith => _copyWith;
+  ListNamedSandboxesResponsePagination Function({double count, String? next})
+      get copyWith => _copyWith;
 
   ListNamedSandboxesResponsePagination _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListNamedSandboxesResponsePagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      ListNamedSandboxesResponsePagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory ListNamedSandboxesResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListNamedSandboxesResponsePagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+  factory ListNamedSandboxesResponsePagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListNamedSandboxesResponsePagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
 class ListNamedSandboxesResponse implements SdkJsonModel {
   final ListNamedSandboxesResponsePagination pagination;
   final List<NamedSandbox> sandboxes;
 
-  const ListNamedSandboxesResponse({required this.pagination, required this.sandboxes});
+  const ListNamedSandboxesResponse(
+      {required this.pagination, required this.sandboxes});
 
   ListNamedSandboxesResponse Function({
     ListNamedSandboxesResponsePagination pagination,
@@ -253,73 +330,93 @@ class ListNamedSandboxesResponse implements SdkJsonModel {
   ListNamedSandboxesResponse _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? sandboxes = sdkOmittedValue,
-  }) => ListNamedSandboxesResponse(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListNamedSandboxesResponsePagination,
-    sandboxes: identical(sandboxes, sdkOmittedValue) ? this.sandboxes : sandboxes as List<NamedSandbox>,
-  );
+  }) =>
+      ListNamedSandboxesResponse(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as ListNamedSandboxesResponsePagination,
+        sandboxes: identical(sandboxes, sdkOmittedValue)
+            ? this.sandboxes
+            : sandboxes as List<NamedSandbox>,
+      );
 
-  factory ListNamedSandboxesResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ListNamedSandboxesResponse(
-    pagination: sdkRequired<ListNamedSandboxesResponsePagination>(
-      json['pagination'] != null ? ListNamedSandboxesResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    sandboxes: sdkRequired<List<NamedSandbox>>(
-      (json['sandboxes'] as List?)?.map((e) => NamedSandbox.fromJson(e as Map<String, dynamic>)).toList(),
-      'sandboxes',
-    ),
-  ), json);
+  factory ListNamedSandboxesResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListNamedSandboxesResponse(
+            pagination: sdkRequired<ListNamedSandboxesResponsePagination>(
+              json['pagination'] != null
+                  ? ListNamedSandboxesResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            sandboxes: sdkRequired<List<NamedSandbox>>(
+              (json['sandboxes'] as List?)
+                  ?.map((e) => NamedSandbox.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'sandboxes',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'sandboxes': sandboxes.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'sandboxes': sandboxes.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Resources to define the VM
 class CreateSandboxesV2RequestBodyResources implements SdkJsonModel {
   /// The number of virtual CPUs to allocate to the sandbox. Must be 1, or an even number.
   final int? vcpus;
+
   /// The amount of memory in megabytes to allocate to the sandbox. Must equal vcpus * 2048.
   final int? memory;
 
   const CreateSandboxesV2RequestBodyResources({this.vcpus, this.memory});
 
-  CreateSandboxesV2RequestBodyResources Function({int? vcpus, int? memory}) get copyWith => _copyWith;
+  CreateSandboxesV2RequestBodyResources Function({int? vcpus, int? memory})
+      get copyWith => _copyWith;
 
   CreateSandboxesV2RequestBodyResources _copyWith({
     Object? vcpus = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestBodyResources(
-    vcpus: identical(vcpus, sdkOmittedValue) ? this.vcpus : vcpus as int?,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as int?,
-  );
+  }) =>
+      CreateSandboxesV2RequestBodyResources(
+        vcpus: identical(vcpus, sdkOmittedValue) ? this.vcpus : vcpus as int?,
+        memory:
+            identical(memory, sdkOmittedValue) ? this.memory : memory as int?,
+      );
 
-  factory CreateSandboxesV2RequestBodyResources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestBodyResources(
-    vcpus: (json['vcpus'] as num?)?.toInt(),
-    memory: (json['memory'] as num?)?.toInt(),
-  ), json);
+  factory CreateSandboxesV2RequestBodyResources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestBodyResources(
+            vcpus: (json['vcpus'] as num?)?.toInt(),
+            memory: (json['memory'] as num?)?.toInt(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (vcpus case final value?) 'vcpus': value,
-    if (memory case final value?) 'memory': value,
-  };
+        if (vcpus case final value?) 'vcpus': value,
+        if (memory case final value?) 'memory': value,
+      };
 }
 
 class CreateSandboxesV2RequestBodyMountsValue implements SdkJsonModel {
   /// Name of the drive to mount. The drive must already exist.
   final String drive;
+
   /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
   final CreateSandboxesV2RequestBodyMountsValueMode? mode;
 
-  const CreateSandboxesV2RequestBodyMountsValue({required this.drive, this.mode});
+  const CreateSandboxesV2RequestBodyMountsValue(
+      {required this.drive, this.mode});
 
   CreateSandboxesV2RequestBodyMountsValue Function({
     String drive,
@@ -329,32 +426,44 @@ class CreateSandboxesV2RequestBodyMountsValue implements SdkJsonModel {
   CreateSandboxesV2RequestBodyMountsValue _copyWith({
     Object? drive = sdkOmittedValue,
     Object? mode = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestBodyMountsValue(
-    drive: identical(drive, sdkOmittedValue) ? this.drive : drive as String,
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as CreateSandboxesV2RequestBodyMountsValueMode?,
-  );
+  }) =>
+      CreateSandboxesV2RequestBodyMountsValue(
+        drive: identical(drive, sdkOmittedValue) ? this.drive : drive as String,
+        mode: identical(mode, sdkOmittedValue)
+            ? this.mode
+            : mode as CreateSandboxesV2RequestBodyMountsValueMode?,
+      );
 
-  factory CreateSandboxesV2RequestBodyMountsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestBodyMountsValue(
-    drive: sdkRequired<String>(json['drive'] as String?, 'drive'),
-    mode: json['mode'] != null ? CreateSandboxesV2RequestBodyMountsValueMode.fromJson(json['mode'] as String) : null,
-  ), json);
+  factory CreateSandboxesV2RequestBodyMountsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestBodyMountsValue(
+            drive: sdkRequired<String>(json['drive'] as String?, 'drive'),
+            mode: json['mode'] != null
+                ? CreateSandboxesV2RequestBodyMountsValueMode.fromJson(
+                    json['mode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'drive': drive,
-    if (mode case final value?) 'mode': value.toJson(),
-  };
+        'drive': drive,
+        if (mode case final value?) 'mode': value.toJson(),
+      };
 }
 
 /// Protect the N most recent snapshots with different expiration/deletion behavior.
 class CreateSandboxesV2RequestBodyKeepLastSnapshots implements SdkJsonModel {
   /// Number of most recent snapshots to keep.
   final int count;
+
   /// Expiration time in milliseconds for kept snapshots. Falls back to snapshotExpiration.
   final CreateSandboxesV2BodyKeepLastSnapshotsExpiration? expiration;
+
   /// Whether to immediately delete evicted snapshots. Defaults to true.
   final bool? deleteEvicted;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -375,30 +484,39 @@ class CreateSandboxesV2RequestBodyKeepLastSnapshots implements SdkJsonModel {
     Object? count = sdkOmittedValue,
     Object? expiration = sdkOmittedValue,
     Object? deleteEvicted = sdkOmittedValue,
-  }) => CreateSandboxesV2RequestBodyKeepLastSnapshots(
-    count: identical(count, sdkOmittedValue) ? this.count : count as int,
-    expiration: identical(
-      expiration,
-      sdkOmittedValue,
-    ) ? this.expiration : expiration as CreateSandboxesV2BodyKeepLastSnapshotsExpiration?,
-    deleteEvicted: identical(deleteEvicted, sdkOmittedValue) ? this.deleteEvicted : deleteEvicted as bool?,
-    clear: clear,
-  );
+  }) =>
+      CreateSandboxesV2RequestBodyKeepLastSnapshots(
+        count: identical(count, sdkOmittedValue) ? this.count : count as int,
+        expiration: identical(
+          expiration,
+          sdkOmittedValue,
+        )
+            ? this.expiration
+            : expiration as CreateSandboxesV2BodyKeepLastSnapshotsExpiration?,
+        deleteEvicted: identical(deleteEvicted, sdkOmittedValue)
+            ? this.deleteEvicted
+            : deleteEvicted as bool?,
+        clear: clear,
+      );
 
-  factory CreateSandboxesV2RequestBodyKeepLastSnapshots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSandboxesV2RequestBodyKeepLastSnapshots(
-    count: sdkRequired<int>((json['count'] as num?)?.toInt(), 'count'),
-    expiration: json['expiration'] != null
-      ? CreateSandboxesV2BodyKeepLastSnapshotsExpiration.fromJson(json['expiration'])
-      : null,
-    deleteEvicted: json['deleteEvicted'] as bool?,
-  ), json);
+  factory CreateSandboxesV2RequestBodyKeepLastSnapshots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSandboxesV2RequestBodyKeepLastSnapshots(
+            count: sdkRequired<int>((json['count'] as num?)?.toInt(), 'count'),
+            expiration: json['expiration'] != null
+                ? CreateSandboxesV2BodyKeepLastSnapshotsExpiration.fromJson(
+                    json['expiration'])
+                : null,
+            deleteEvicted: json['deleteEvicted'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'expiration'}),
-    'count': count,
-    if (expiration case final value?) 'expiration': value.toJson(),
-    if (deleteEvicted case final value?) 'deleteEvicted': value,
-  };
+        ...sdkClearedFields(clear, const {'expiration'}),
+        'count': count,
+        if (expiration case final value?) 'expiration': value.toJson(),
+        if (deleteEvicted case final value?) 'deleteEvicted': value,
+      };
 }

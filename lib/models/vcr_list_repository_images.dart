@@ -6,55 +6,78 @@ part of 'vcr.dart';
 /// A paginated list of images for a repository.
 class VcrImageList implements SdkJsonModel {
   final List<VcrImageListItem> images;
+
   /// Cursor to fetch the next page of results, when more are available.
   final String? nextCursor;
 
   const VcrImageList({required this.images, this.nextCursor});
 
-  VcrImageList Function({List<VcrImageListItem> images, String? nextCursor}) get copyWith => _copyWith;
+  VcrImageList Function({List<VcrImageListItem> images, String? nextCursor})
+      get copyWith => _copyWith;
 
-  VcrImageList _copyWith({Object? images = sdkOmittedValue, Object? nextCursor = sdkOmittedValue}) => VcrImageList(
-    images: identical(images, sdkOmittedValue) ? this.images : images as List<VcrImageListItem>,
-    nextCursor: identical(nextCursor, sdkOmittedValue) ? this.nextCursor : nextCursor as String?,
-  );
+  VcrImageList _copyWith(
+          {Object? images = sdkOmittedValue,
+          Object? nextCursor = sdkOmittedValue}) =>
+      VcrImageList(
+        images: identical(images, sdkOmittedValue)
+            ? this.images
+            : images as List<VcrImageListItem>,
+        nextCursor: identical(nextCursor, sdkOmittedValue)
+            ? this.nextCursor
+            : nextCursor as String?,
+      );
 
-  factory VcrImageList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrImageList(
-    images: sdkRequired<List<VcrImageListItem>>(
-      (json['images'] as List?)?.map((e) => VcrImageListItem.fromJson(e as Map<String, dynamic>)).toList(),
-      'images',
-    ),
-    nextCursor: json['nextCursor'] as String?,
-  ), json);
+  factory VcrImageList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      VcrImageList(
+        images: sdkRequired<List<VcrImageListItem>>(
+          (json['images'] as List?)
+              ?.map((e) => VcrImageListItem.fromJson(e as Map<String, dynamic>))
+              .toList(),
+          'images',
+        ),
+        nextCursor: json['nextCursor'] as String?,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'images': images.map((item) => item.toJson()).toList(),
-    if (nextCursor case final value?) 'nextCursor': value,
-  };
+        'images': images.map((item) => item.toJson()).toList(),
+        if (nextCursor case final value?) 'nextCursor': value,
+      };
 }
 
 /// An image enriched with its tags and VHS-readiness status, as returned when listing a repository's images.
 class VcrImageListItem implements SdkJsonModel {
   /// CPU architecture the manifest targets. Only present for single-platform manifests.
   final String? arch;
+
   /// ISO 8601 timestamp of when the image was created.
   final String createdAt;
+
   /// Internal identifier of the image.
   final String id;
+
   /// Whether the manifest is a multi-platform image index, a single-platform image manifest or an attestation.
   final VcrImageListItemKind kind;
+
   /// SHA-256 digest of the image manifest.
   final String manifestDigest;
+
   /// Operating system the manifest targets. Only present for single-platform manifests.
   final String? platform;
+
   /// Identifier of the actor that pushed the image.
   final String? pushedBy;
+
   /// Identifier of the repository the image belongs to.
   final String repositoryId;
+
   /// Total size in bytes of the image's resources (manifest, config and layer blobs) stored by the registry.
   final double sizeInBytes;
+
   /// VHS-readiness status, or `null` for a multi-platform index.
   final VcrImageListItemStatus? status;
+
   /// Tags pointing at this image's manifest.
   final List<String> tags;
 
@@ -98,49 +121,80 @@ class VcrImageListItem implements SdkJsonModel {
     Object? sizeInBytes = sdkOmittedValue,
     Object? status = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
-  }) => VcrImageListItem(
-    arch: identical(arch, sdkOmittedValue) ? this.arch : arch as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as VcrImageListItemKind,
-    manifestDigest: identical(manifestDigest, sdkOmittedValue) ? this.manifestDigest : manifestDigest as String,
-    platform: identical(platform, sdkOmittedValue) ? this.platform : platform as String?,
-    pushedBy: identical(pushedBy, sdkOmittedValue) ? this.pushedBy : pushedBy as String?,
-    repositoryId: identical(repositoryId, sdkOmittedValue) ? this.repositoryId : repositoryId as String,
-    sizeInBytes: identical(sizeInBytes, sdkOmittedValue) ? this.sizeInBytes : sizeInBytes as double,
-    status: identical(status, sdkOmittedValue) ? this.status : status as VcrImageListItemStatus?,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
-  );
+  }) =>
+      VcrImageListItem(
+        arch: identical(arch, sdkOmittedValue) ? this.arch : arch as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as VcrImageListItemKind,
+        manifestDigest: identical(manifestDigest, sdkOmittedValue)
+            ? this.manifestDigest
+            : manifestDigest as String,
+        platform: identical(platform, sdkOmittedValue)
+            ? this.platform
+            : platform as String?,
+        pushedBy: identical(pushedBy, sdkOmittedValue)
+            ? this.pushedBy
+            : pushedBy as String?,
+        repositoryId: identical(repositoryId, sdkOmittedValue)
+            ? this.repositoryId
+            : repositoryId as String,
+        sizeInBytes: identical(sizeInBytes, sdkOmittedValue)
+            ? this.sizeInBytes
+            : sizeInBytes as double,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as VcrImageListItemStatus?,
+        tags:
+            identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>,
+      );
 
-  factory VcrImageListItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VcrImageListItem(
-    arch: json['arch'] as String?,
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    kind: sdkRequired<VcrImageListItemKind>(
-      json['kind'] != null ? VcrImageListItemKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    manifestDigest: sdkRequired<String>(json['manifestDigest'] as String?, 'manifestDigest'),
-    platform: json['platform'] as String?,
-    pushedBy: json['pushedBy'] as String?,
-    repositoryId: sdkRequired<String>(json['repositoryId'] as String?, 'repositoryId'),
-    sizeInBytes: sdkRequired<double>((json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
-    status: json['status'] != null ? VcrImageListItemStatus.fromJson(json['status'] as String) : null,
-    tags: sdkRequired<List<String>>((json['tags'] as List?)?.map((e) => e as String).toList(), 'tags'),
-  ), json);
+  factory VcrImageListItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VcrImageListItem(
+            arch: json['arch'] as String?,
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            kind: sdkRequired<VcrImageListItemKind>(
+              json['kind'] != null
+                  ? VcrImageListItemKind.fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            manifestDigest: sdkRequired<String>(
+                json['manifestDigest'] as String?, 'manifestDigest'),
+            platform: json['platform'] as String?,
+            pushedBy: json['pushedBy'] as String?,
+            repositoryId: sdkRequired<String>(
+                json['repositoryId'] as String?, 'repositoryId'),
+            sizeInBytes: sdkRequired<double>(
+                (json['sizeInBytes'] as num?)?.toDouble(), 'sizeInBytes'),
+            status: json['status'] != null
+                ? VcrImageListItemStatus.fromJson(json['status'] as String)
+                : null,
+            tags: sdkRequired<List<String>>(
+                (json['tags'] as List?)?.map((e) => e as String).toList(),
+                'tags'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (arch case final value?) 'arch': value,
-    'createdAt': createdAt,
-    'id': id,
-    'kind': kind.toJson(),
-    'manifestDigest': manifestDigest,
-    if (platform case final value?) 'platform': value,
-    if (pushedBy case final value?) 'pushedBy': value,
-    'repositoryId': repositoryId,
-    'sizeInBytes': sizeInBytes,
-    'status': status?.toJson(),
-    'tags': tags,
-  };
+        if (arch case final value?) 'arch': value,
+        'createdAt': createdAt,
+        'id': id,
+        'kind': kind.toJson(),
+        'manifestDigest': manifestDigest,
+        if (platform case final value?) 'platform': value,
+        if (pushedBy case final value?) 'pushedBy': value,
+        'repositoryId': repositoryId,
+        'sizeInBytes': sizeInBytes,
+        'status': status?.toJson(),
+        'tags': tags,
+      };
 }

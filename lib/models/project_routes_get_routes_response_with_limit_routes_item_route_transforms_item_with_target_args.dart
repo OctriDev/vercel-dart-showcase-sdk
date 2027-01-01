@@ -3,31 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs extends SdkUnion {
+sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs
+    extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs();
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs.fromJson(Object? json) {
-    if (json is String) { return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsString(json); }
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsString(
+          json);
+    }
     if (json is List) {
       return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs"
-    );
+        "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs");
   }
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsString
-  extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs {
+    extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs {
   final String value;
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsList
-  extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs {
+    extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs {
   final List<String> value;
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgsList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

@@ -4,7 +4,8 @@
 part of 'user.dart';
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId implements SdkJsonModel {
+class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId
+    implements SdkJsonModel {
   final List<String>? customEnvironmentSlugs;
   final String? edgeConfigId;
   final String? edgeConfigTokenId;
@@ -15,7 +16,8 @@ class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeployme
   final String? projectId;
   final String? projectName;
   final String? source;
-  final UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget? target;
+  final UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget?
+      target;
 
   const UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId({
     this.customEnvironmentSlugs,
@@ -31,7 +33,8 @@ class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeployme
     this.target,
   });
 
-  UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId Function({
+  UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId
+      Function({
     List<String>? customEnvironmentSlugs,
     String? edgeConfigId,
     String? edgeConfigTokenId,
@@ -42,10 +45,12 @@ class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeployme
     String? projectId,
     String? projectName,
     String? source,
-    UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget? target,
+    UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget?
+        target,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId _copyWith({
+  UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId
+      _copyWith({
     Object? customEnvironmentSlugs = sdkOmittedValue,
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigTokenId = sdkOmittedValue,
@@ -57,74 +62,110 @@ class UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeployme
     Object? projectName = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId(
-    customEnvironmentSlugs: identical(
-      customEnvironmentSlugs,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlugs : customEnvironmentSlugs as List<String>?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    ipAddress: identical(ipAddress, sdkOmittedValue) ? this.ipAddress : ipAddress as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget?,
-  );
+  }) =>
+          UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId(
+            customEnvironmentSlugs: identical(
+              customEnvironmentSlugs,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentSlugs
+                : customEnvironmentSlugs as List<String>?,
+            edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+                ? this.edgeConfigId
+                : edgeConfigId as String?,
+            edgeConfigTokenId: identical(
+              edgeConfigTokenId,
+              sdkOmittedValue,
+            )
+                ? this.edgeConfigTokenId
+                : edgeConfigTokenId as String?,
+            gitBranch: identical(gitBranch, sdkOmittedValue)
+                ? this.gitBranch
+                : gitBranch as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+            ipAddress: identical(ipAddress, sdkOmittedValue)
+                ? this.ipAddress
+                : ipAddress as String?,
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String?,
+            projectName: identical(projectName, sdkOmittedValue)
+                ? this.projectName
+                : projectName as String?,
+            source: identical(source, sdkOmittedValue)
+                ? this.source
+                : source as String?,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget?,
+          );
 
-  factory UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId(
-    customEnvironmentSlugs: (json['customEnvironmentSlugs'] as List?)?.map((e) => e as String).toList(),
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    ipAddress: json['ipAddress'] as String?,
-    key: json['key'] as String?,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    source: json['source'] as String?,
-    target: json['target'] != null
-      ? UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget.fromJson(json['target'])
-      : null,
-  ), json);
+  factory UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId(
+            customEnvironmentSlugs: (json['customEnvironmentSlugs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            ipAddress: json['ipAddress'] as String?,
+            key: json['key'] as String?,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            source: json['source'] as String?,
+            target: json['target'] != null
+                ? UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdTarget
+                    .fromJson(json['target'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customEnvironmentSlugs case final value?) 'customEnvironmentSlugs': value,
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (ipAddress case final value?) 'ipAddress': value,
-    if (key case final value?) 'key': value,
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    if (source case final value?) 'source': value,
-    if (target case final value?) 'target': value.toJson(),
-  };
+        if (customEnvironmentSlugs case final value?)
+          'customEnvironmentSlugs': value,
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (ipAddress case final value?) 'ipAddress': value,
+        if (key case final value?) 'key': value,
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        if (source case final value?) 'source': value,
+        if (target case final value?) 'target': value.toJson(),
+      };
 }
 
-class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff implements SdkJsonModel {
-  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment? changedComment;
-  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch? changedGitBranch;
+class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff
+    implements SdkJsonModel {
+  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment?
+      changedComment;
+  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch?
+      changedGitBranch;
+
   /// Indicates a value was submitted, not whether its plaintext changed.
-  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue changedValue;
+  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue
+      changedValue;
   final String? key;
   final List<String>? newCustomEnvironmentIds;
   final String? newKey;
-  final List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem>? newTarget;
+  final List<
+          UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem>?
+      newTarget;
   final String? newType;
   final List<String>? oldCustomEnvironmentIds;
-  final List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem>? oldTarget;
+  final List<
+          UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem>?
+      oldTarget;
   final String? oldType;
 
   const UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff({
@@ -142,16 +183,21 @@ class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff implemen
   });
 
   UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff Function({
-    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment? changedComment,
-    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch? changedGitBranch,
-    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue changedValue,
+    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment?
+        changedComment,
+    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch?
+        changedGitBranch,
+    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue
+        changedValue,
     String? key,
     List<String>? newCustomEnvironmentIds,
     String? newKey,
-    List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem>? newTarget,
+    List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem>?
+        newTarget,
     String? newType,
     List<String>? oldCustomEnvironmentIds,
-    List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem>? oldTarget,
+    List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem>?
+        oldTarget,
     String? oldType,
   }) get copyWith => _copyWith;
 
@@ -167,97 +213,134 @@ class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff implemen
     Object? oldCustomEnvironmentIds = sdkOmittedValue,
     Object? oldTarget = sdkOmittedValue,
     Object? oldType = sdkOmittedValue,
-  }) => UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff(
-    changedComment: identical(
-      changedComment,
-      sdkOmittedValue,
-    )
-      ? this.changedComment
-      : changedComment as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment?,
-    changedGitBranch: identical(
-      changedGitBranch,
-      sdkOmittedValue,
-    )
-      ? this.changedGitBranch
-      : changedGitBranch as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch?,
-    changedValue: identical(
-      changedValue,
-      sdkOmittedValue,
-    )
-      ? this.changedValue
-      : changedValue as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    newCustomEnvironmentIds: identical(
-      newCustomEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.newCustomEnvironmentIds : newCustomEnvironmentIds as List<String>?,
-    newKey: identical(newKey, sdkOmittedValue) ? this.newKey : newKey as String?,
-    newTarget: identical(
-      newTarget,
-      sdkOmittedValue,
-    )
-      ? this.newTarget
-      : newTarget as List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem>?,
-    newType: identical(newType, sdkOmittedValue) ? this.newType : newType as String?,
-    oldCustomEnvironmentIds: identical(
-      oldCustomEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.oldCustomEnvironmentIds : oldCustomEnvironmentIds as List<String>?,
-    oldTarget: identical(
-      oldTarget,
-      sdkOmittedValue,
-    )
-      ? this.oldTarget
-      : oldTarget as List<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem>?,
-    oldType: identical(oldType, sdkOmittedValue) ? this.oldType : oldType as String?,
-  );
+  }) =>
+      UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff(
+        changedComment: identical(
+          changedComment,
+          sdkOmittedValue,
+        )
+            ? this.changedComment
+            : changedComment
+                as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment?,
+        changedGitBranch: identical(
+          changedGitBranch,
+          sdkOmittedValue,
+        )
+            ? this.changedGitBranch
+            : changedGitBranch
+                as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch?,
+        changedValue: identical(
+          changedValue,
+          sdkOmittedValue,
+        )
+            ? this.changedValue
+            : changedValue
+                as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        newCustomEnvironmentIds: identical(
+          newCustomEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.newCustomEnvironmentIds
+            : newCustomEnvironmentIds as List<String>?,
+        newKey: identical(newKey, sdkOmittedValue)
+            ? this.newKey
+            : newKey as String?,
+        newTarget: identical(
+          newTarget,
+          sdkOmittedValue,
+        )
+            ? this.newTarget
+            : newTarget as List<
+                UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem>?,
+        newType: identical(newType, sdkOmittedValue)
+            ? this.newType
+            : newType as String?,
+        oldCustomEnvironmentIds: identical(
+          oldCustomEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.oldCustomEnvironmentIds
+            : oldCustomEnvironmentIds as List<String>?,
+        oldTarget: identical(
+          oldTarget,
+          sdkOmittedValue,
+        )
+            ? this.oldTarget
+            : oldTarget as List<
+                UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem>?,
+        oldType: identical(oldType, sdkOmittedValue)
+            ? this.oldType
+            : oldType as String?,
+      );
 
-  factory UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff(
-    changedComment: json['changedComment'] != null
-      ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment.fromJson(json['changedComment'] as bool)
-      : null,
-    changedGitBranch: json['changedGitBranch'] != null
-      ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch.fromJson(json['changedGitBranch'] as bool)
-      : null,
-    changedValue: sdkRequired<UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue>(
-      json['changedValue'] != null
-        ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue.fromJson(json['changedValue'] as bool)
-        : null,
-      'changedValue',
-    ),
-    key: json['key'] as String?,
-    newCustomEnvironmentIds: (json['newCustomEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    newKey: json['newKey'] as String?,
-    newTarget: (json['newTarget'] as List?)?.map(
-      (e) => UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem.fromJson(e as String)
-    ).toList(),
-    newType: json['newType'] as String?,
-    oldCustomEnvironmentIds: (json['oldCustomEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    oldTarget: (json['oldTarget'] as List?)?.map(
-      (e) => UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem.fromJson(e as String)
-    ).toList(),
-    oldType: json['oldType'] as String?,
-  ), json);
+  factory UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff(
+            changedComment: json['changedComment'] != null
+                ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedComment
+                    .fromJson(json['changedComment'] as bool)
+                : null,
+            changedGitBranch: json['changedGitBranch'] != null
+                ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedGitBranch
+                    .fromJson(json['changedGitBranch'] as bool)
+                : null,
+            changedValue: sdkRequired<
+                UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue>(
+              json['changedValue'] != null
+                  ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue
+                      .fromJson(json['changedValue'] as bool)
+                  : null,
+              'changedValue',
+            ),
+            key: json['key'] as String?,
+            newCustomEnvironmentIds: (json['newCustomEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            newKey: json['newKey'] as String?,
+            newTarget: (json['newTarget'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffNewTargetItem
+                        .fromJson(e as String))
+                .toList(),
+            newType: json['newType'] as String?,
+            oldCustomEnvironmentIds: (json['oldCustomEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            oldTarget: (json['oldTarget'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffOldTargetItem
+                        .fromJson(e as String))
+                .toList(),
+            oldType: json['oldType'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (changedComment case final value?) 'changedComment': value.toJson(),
-    if (changedGitBranch case final value?) 'changedGitBranch': value.toJson(),
-    'changedValue': changedValue.toJson(),
-    if (key case final value?) 'key': value,
-    if (newCustomEnvironmentIds case final value?) 'newCustomEnvironmentIds': value,
-    if (newKey case final value?) 'newKey': value,
-    if (newTarget case final value?) 'newTarget': value.map((item) => item.toJson()).toList(),
-    if (newType case final value?) 'newType': value,
-    if (oldCustomEnvironmentIds case final value?) 'oldCustomEnvironmentIds': value,
-    if (oldTarget case final value?) 'oldTarget': value.map((item) => item.toJson()).toList(),
-    if (oldType case final value?) 'oldType': value,
-  };
+        if (changedComment case final value?) 'changedComment': value.toJson(),
+        if (changedGitBranch case final value?)
+          'changedGitBranch': value.toJson(),
+        'changedValue': changedValue.toJson(),
+        if (key case final value?) 'key': value,
+        if (newCustomEnvironmentIds case final value?)
+          'newCustomEnvironmentIds': value,
+        if (newKey case final value?) 'newKey': value,
+        if (newTarget case final value?)
+          'newTarget': value.map((item) => item.toJson()).toList(),
+        if (newType case final value?) 'newType': value,
+        if (oldCustomEnvironmentIds case final value?)
+          'oldCustomEnvironmentIds': value,
+        if (oldTarget case final value?)
+          'oldTarget': value.map((item) => item.toJson()).toList(),
+        if (oldType case final value?) 'oldType': value,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs implements SdkJsonModel {
+class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs
+    implements SdkJsonModel {
   final List<String>? customEnvironmentSlugs;
   final String? edgeConfigId;
   final String? edgeConfigTokenId;
@@ -269,7 +352,8 @@ class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs implements SdkJson
   final String? projectName;
   final String? source;
   final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsTarget? target;
-  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff? updateDiff;
+  final UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff?
+      updateDiff;
 
   const UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs({
     this.customEnvironmentSlugs,
@@ -298,7 +382,8 @@ class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs implements SdkJson
     String? projectName,
     String? source,
     UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsTarget? target,
-    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff? updateDiff,
+    UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff?
+        updateDiff,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs _copyWith({
@@ -314,72 +399,104 @@ class UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs implements SdkJson
     Object? source = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? updateDiff = sdkOmittedValue,
-  }) => UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs(
-    customEnvironmentSlugs: identical(
-      customEnvironmentSlugs,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlugs : customEnvironmentSlugs as List<String>?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    ipAddress: identical(ipAddress, sdkOmittedValue) ? this.ipAddress : ipAddress as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsTarget?,
-    updateDiff: identical(
-      updateDiff,
-      sdkOmittedValue,
-    ) ? this.updateDiff : updateDiff as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff?,
-  );
+  }) =>
+      UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs(
+        customEnvironmentSlugs: identical(
+          customEnvironmentSlugs,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentSlugs
+            : customEnvironmentSlugs as List<String>?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        ipAddress: identical(ipAddress, sdkOmittedValue)
+            ? this.ipAddress
+            : ipAddress as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as String?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsTarget?,
+        updateDiff: identical(
+          updateDiff,
+          sdkOmittedValue,
+        )
+            ? this.updateDiff
+            : updateDiff
+                as UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff?,
+      );
 
-  factory UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs(
-    customEnvironmentSlugs: (json['customEnvironmentSlugs'] as List?)?.map((e) => e as String).toList(),
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    ipAddress: json['ipAddress'] as String?,
-    key: json['key'] as String?,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    source: json['source'] as String?,
-    target: json['target'] != null
-      ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsTarget.fromJson(json['target'])
-      : null,
-    updateDiff: json['updateDiff'] != null ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff.fromJson(
-      json['updateDiff'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs(
+            customEnvironmentSlugs: (json['customEnvironmentSlugs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            ipAddress: json['ipAddress'] as String?,
+            key: json['key'] as String?,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            source: json['source'] as String?,
+            target: json['target'] != null
+                ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsTarget
+                    .fromJson(json['target'])
+                : null,
+            updateDiff: json['updateDiff'] != null
+                ? UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiff
+                    .fromJson(json['updateDiff'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customEnvironmentSlugs case final value?) 'customEnvironmentSlugs': value,
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (ipAddress case final value?) 'ipAddress': value,
-    if (key case final value?) 'key': value,
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    if (source case final value?) 'source': value,
-    if (target case final value?) 'target': value.toJson(),
-    if (updateDiff case final value?) 'updateDiff': value.toJson(),
-  };
+        if (customEnvironmentSlugs case final value?)
+          'customEnvironmentSlugs': value,
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (ipAddress case final value?) 'ipAddress': value,
+        if (key case final value?) 'key': value,
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        if (source case final value?) 'source': value,
+        if (target case final value?) 'target': value.toJson(),
+        if (updateDiff case final value?) 'updateDiff': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId implements SdkJsonModel {
+class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId
+    implements SdkJsonModel {
   final List<String>? customEnvironmentSlugs;
   final String? edgeConfigId;
   final String? edgeConfigTokenId;
@@ -440,64 +557,97 @@ class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId implements SdkJs
     Object? target = sdkOmittedValue,
     Object? deploymentId = sdkOmittedValue,
     Object? deploymentUrl = sdkOmittedValue,
-  }) => UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId(
-    customEnvironmentSlugs: identical(
-      customEnvironmentSlugs,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentSlugs : customEnvironmentSlugs as List<String>?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    ipAddress: identical(ipAddress, sdkOmittedValue) ? this.ipAddress : ipAddress as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    deploymentUrl: identical(deploymentUrl, sdkOmittedValue) ? this.deploymentUrl : deploymentUrl as String,
-  );
+  }) =>
+      UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId(
+        customEnvironmentSlugs: identical(
+          customEnvironmentSlugs,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentSlugs
+            : customEnvironmentSlugs as List<String>?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        ipAddress: identical(ipAddress, sdkOmittedValue)
+            ? this.ipAddress
+            : ipAddress as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as String?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        deploymentUrl: identical(deploymentUrl, sdkOmittedValue)
+            ? this.deploymentUrl
+            : deploymentUrl as String,
+      );
 
-  factory UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId(
-    customEnvironmentSlugs: (json['customEnvironmentSlugs'] as List?)?.map((e) => e as String).toList(),
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    ipAddress: json['ipAddress'] as String?,
-    key: json['key'] as String?,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    source: json['source'] as String?,
-    target: json['target'] != null
-      ? UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget.fromJson(json['target'])
-      : null,
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    deploymentUrl: sdkRequired<String>(json['deploymentUrl'] as String?, 'deploymentUrl'),
-  ), json);
+  factory UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId(
+            customEnvironmentSlugs: (json['customEnvironmentSlugs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            ipAddress: json['ipAddress'] as String?,
+            key: json['key'] as String?,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            source: json['source'] as String?,
+            target: json['target'] != null
+                ? UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget
+                    .fromJson(json['target'])
+                : null,
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            deploymentUrl: sdkRequired<String>(
+                json['deploymentUrl'] as String?, 'deploymentUrl'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customEnvironmentSlugs case final value?) 'customEnvironmentSlugs': value,
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (ipAddress case final value?) 'ipAddress': value,
-    if (key case final value?) 'key': value,
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    if (source case final value?) 'source': value,
-    if (target case final value?) 'target': value.toJson(),
-    'deploymentId': deploymentId,
-    'deploymentUrl': deploymentUrl,
-  };
+        if (customEnvironmentSlugs case final value?)
+          'customEnvironmentSlugs': value,
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (ipAddress case final value?) 'ipAddress': value,
+        if (key case final value?) 'key': value,
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        if (source case final value?) 'source': value,
+        if (target case final value?) 'target': value.toJson(),
+        'deploymentId': deploymentId,
+        'deploymentUrl': deploymentUrl,
+      };
 }

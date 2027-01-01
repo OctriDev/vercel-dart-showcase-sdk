@@ -6,334 +6,454 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether or not preview comments are enabled for the deployment
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPreviewCommentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._(value);
 
-  static const blocked = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('BLOCKED');
-  static const building = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('BUILDING');
-  static const canceled = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('CANCELED');
-  static const error = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('ERROR');
-  static const initializing = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('INITIALIZING');
-  static const queued = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('QUEUED');
-  static const ready = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState._('READY');
+  static const blocked =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('BLOCKED');
+  static const building =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('BUILDING');
+  static const canceled =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('CANCELED');
+  static const error =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('ERROR');
+  static const initializing =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('INITIALIZING');
+  static const queued =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('QUEUED');
+  static const ready =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
+          ._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate
+          ._(value);
 
-  static const promoted = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate._('PROMOTED');
-  static const rolling = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate._('ROLLING');
-  static const staged = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate._('STAGED');
+  static const promoted =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate
+          ._('PROMOTED');
+  static const rolling =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate
+          ._('ROLLING');
+  static const staged =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate
+          ._('STAGED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentReadySubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType
+          ._(value);
 
-  static const lambdas = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType._('LAMBDAS');
+  static const lambdas =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType
+          ._('LAMBDAS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemDeploymentWithCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment
+          ._(value);
 
-  static const preview = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment._('preview');
-  static const production = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment._('production');
+  static const preview =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment
+          ._('preview');
+  static const production =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemEnvironment &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode {
-
   final double value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode.fromJson(double value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode.fromJson(
+          double value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode
+          ._(value);
 
-  static const v301 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(301);
-  static const v302 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(302);
-  static const v307 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(307);
-  static const v308 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode._(308);
+  static const v301 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode
+          ._(301);
+  static const v302 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode
+          ._(302);
+  static const v307 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode
+          ._(307);
+  static const v308 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode
+          ._(308);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget
+          ._(value);
 
-  static const preview = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget._('PREVIEW');
-  static const production = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget._('PRODUCTION');
-  static const staging = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget._('STAGING');
+  static const preview =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget
+          ._('PREVIEW');
+  static const production =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget
+          ._('PRODUCTION');
+  static const staging =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget
+          ._('STAGING');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAliasItemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAppliedCve55182Migration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoAssignCustomDomains &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemAutoExposeSystemEnvs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCustomerSupportCodeVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

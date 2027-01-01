@@ -3,7 +3,8 @@
 
 part of 'integrations_create_integration_store.dart';
 
-class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject
+    implements SdkJsonModel {
   final String? customRotationWarning;
   final double maxDelayHours;
 
@@ -12,62 +13,83 @@ class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject 
     required this.maxDelayHours,
   });
 
-  CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject Function({
+  CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject
+      Function({
     String? customRotationWarning,
     double maxDelayHours,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject _copyWith({
+  CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject
+      _copyWith({
     Object? customRotationWarning = sdkOmittedValue,
     Object? maxDelayHours = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject(
-    customRotationWarning: identical(
-      customRotationWarning,
-      sdkOmittedValue,
-    ) ? this.customRotationWarning : customRotationWarning as String?,
-    maxDelayHours: identical(maxDelayHours, sdkOmittedValue) ? this.maxDelayHours : maxDelayHours as double,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject(
+            customRotationWarning: identical(
+              customRotationWarning,
+              sdkOmittedValue,
+            )
+                ? this.customRotationWarning
+                : customRotationWarning as String?,
+            maxDelayHours: identical(maxDelayHours, sdkOmittedValue)
+                ? this.maxDelayHours
+                : maxDelayHours as double,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject(
-    customRotationWarning: json['customRotationWarning'] as String?,
-    maxDelayHours: sdkRequired<double>((json['maxDelayHours'] as num?)?.toDouble(), 'maxDelayHours'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject(
+            customRotationWarning: json['customRotationWarning'] as String?,
+            maxDelayHours: sdkRequired<double>(
+                (json['maxDelayHours'] as num?)?.toDouble(), 'maxDelayHours'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customRotationWarning case final value?) 'customRotationWarning': value,
-    'maxDelayHours': maxDelayHours,
-  };
+        if (customRotationWarning case final value?)
+          'customRotationWarning': value,
+        'maxDelayHours': maxDelayHours,
+      };
 }
 
-sealed class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation extends SdkUnion {
+sealed class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation();
-  factory CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation.fromJson(
+      Object? json) {
     try {
       return CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObjectModel(
-        CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject.fromJson(json as Map<String, dynamic>)
-      );
+          CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPresetModel(
-        CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPreset.fromJson(json as bool)
-      );
+          CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation");
+    throw FormatException(
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObjectModel
-  extends CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation {
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject value;
-  const CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation {
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject
+      value;
+  const CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPresetModel
-  extends CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation {
-  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPreset value;
-  const CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation {
+  final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPreset
+      value;
+  const CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -4,11 +4,13 @@
 part of 'inline.dart';
 
 // Inline operation models
-class DeleteProjectAvatarResponseLatestDeploymentsItemAliasError implements SdkJsonModel {
+class DeleteProjectAvatarResponseLatestDeploymentsItemAliasError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const DeleteProjectAvatarResponseLatestDeploymentsItemAliasError({required this.code, required this.message});
+  const DeleteProjectAvatarResponseLatestDeploymentsItemAliasError(
+      {required this.code, required this.message});
 
   DeleteProjectAvatarResponseLatestDeploymentsItemAliasError Function({
     String code,
@@ -18,31 +20,40 @@ class DeleteProjectAvatarResponseLatestDeploymentsItemAliasError implements SdkJ
   DeleteProjectAvatarResponseLatestDeploymentsItemAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseLatestDeploymentsItemAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseLatestDeploymentsItemAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseLatestDeploymentsItemAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher implements SdkJsonModel {
+class DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType type;
 
-  const DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher({required this.pattern, required this.type});
+  const DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher(
+      {required this.pattern, required this.type});
 
   DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher Function({
     String pattern,
@@ -52,38 +63,51 @@ class DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher implements S
   DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType,
+      );
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType>(
-      json['type'] != null
-        ? DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseLatestDeploymentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem implements SdkJsonModel {
+class DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem
+    implements SdkJsonModel {
   final String? dest;
   final String? src;
   final String use;
 
-  const DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem({this.dest, this.src, required this.use});
+  const DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem(
+      {this.dest, this.src, required this.use});
 
   DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem Function({
     String? dest,
@@ -95,28 +119,33 @@ class DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem implements SdkJ
     Object? dest = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? use = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem(
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    use: identical(use, sdkOmittedValue) ? this.use : use as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem(
+        dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+        use: identical(use, sdkOmittedValue) ? this.use : use as String,
+      );
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem(
-    dest: json['dest'] as String?,
-    src: json['src'] as String?,
-    use: sdkRequired<String>(json['use'] as String?, 'use'),
-  ), json);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseLatestDeploymentsItemBuildsItem(
+            dest: json['dest'] as String?,
+            src: json['src'] as String?,
+            use: sdkRequired<String>(json['use'] as String?, 'use'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dest case final value?) 'dest': value,
-    if (src case final value?) 'src': value,
-    'use': use,
-  };
+        if (dest case final value?) 'dest': value,
+        if (src case final value?) 'src': value,
+        'use': use,
+      };
 }
 
-class DeleteProjectAvatarResponseLatestDeploymentsItemCreator implements SdkJsonModel {
+class DeleteProjectAvatarResponseLatestDeploymentsItemCreator
+    implements SdkJsonModel {
   final String email;
   final String? githubLogin;
   final String? gitlabLogin;
@@ -145,34 +174,46 @@ class DeleteProjectAvatarResponseLatestDeploymentsItemCreator implements SdkJson
     Object? gitlabLogin = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseLatestDeploymentsItemCreator(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String?,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemCreator(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String?,
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseLatestDeploymentsItemCreator(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    githubLogin: json['githubLogin'] as String?,
-    gitlabLogin: json['gitlabLogin'] as String?,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseLatestDeploymentsItemCreator(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            githubLogin: json['githubLogin'] as String?,
+            gitlabLogin: json['gitlabLogin'] as String?,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (githubLogin case final value?) 'githubLogin': value,
-    if (gitlabLogin case final value?) 'gitlabLogin': value,
-    'uid': uid,
-    'username': username,
-  };
+        'email': email,
+        if (githubLogin case final value?) 'githubLogin': value,
+        if (gitlabLogin case final value?) 'gitlabLogin': value,
+        'uid': uid,
+        'username': username,
+      };
 }
 
-class DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims implements SdkJsonModel {
+class DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims
+    implements SdkJsonModel {
   final String aud;
   final String? customEnvironmentId;
   final String? deploymentId;
@@ -233,56 +274,80 @@ class DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims implements
     Object? projectId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? sub = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims(
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
-    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims(
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+        mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue)
+            ? this.mfeGroupIds
+            : mfeGroupIds as List<String>?,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+      );
 
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims(
-    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
-    customEnvironmentId: json['custom_environment_id'] as String?,
-    deploymentId: json['deployment_id'] as String?,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
-    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
-    plan: json['plan'] as String?,
-    project: sdkRequired<String>(json['project'] as String?, 'project'),
-    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
-  ), json);
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseLatestDeploymentsItemOidcTokenClaims(
+            aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+            customEnvironmentId: json['custom_environment_id'] as String?,
+            deploymentId: json['deployment_id'] as String?,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+            mfeGroupIds: (json['mfe_group_ids'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId:
+                sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+            plan: json['plan'] as String?,
+            project: sdkRequired<String>(json['project'] as String?, 'project'),
+            projectId: sdkRequired<String>(
+                json['project_id'] as String?, 'project_id'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aud': aud,
-    if (customEnvironmentId case final value?) 'custom_environment_id': value,
-    if (deploymentId case final value?) 'deployment_id': value,
-    'environment': environment,
-    'iss': iss,
-    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
-    'owner': owner,
-    'owner_id': ownerId,
-    if (plan case final value?) 'plan': value,
-    'project': project,
-    'project_id': projectId,
-    'scope': scope,
-    'sub': sub,
-  };
+        'aud': aud,
+        if (customEnvironmentId case final value?)
+          'custom_environment_id': value,
+        if (deploymentId case final value?) 'deployment_id': value,
+        'environment': environment,
+        'iss': iss,
+        if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+        'owner': owner,
+        'owner_id': ownerId,
+        if (plan case final value?) 'plan': value,
+        'project': project,
+        'project_id': projectId,
+        'scope': scope,
+        'sub': sub,
+      };
 }

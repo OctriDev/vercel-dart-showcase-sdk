@@ -9,23 +9,32 @@ class AuthUserLimited implements SdkJsonModel {
   /// SHA1 hash of the avatar for the User account. Can be used in conjuction with the ... endpoint to retrieve the
   /// avatar image.
   final String? avatar;
+
   /// The user's default team.
   final String? defaultTeamId;
+
   /// Email address associated with the User account.
   final String email;
+
   /// The User's unique identifier.
   final String id;
+
   /// Indicates whether the user is managed by an enterprise.
   final AuthUserLimitedIsEnterpriseManaged? isEnterpriseManaged;
+
   /// Property indicating that this User data contains only limited information, due to the authentication token missing
   /// privileges to read the full User data. Re-login with email, GitHub, GitLab or Bitbucket in order to upgrade the
   /// authentication token with the necessary privileges.
   final AuthUserLimitedLimited limited;
+
   /// Name associated with the User account, or `null` if none has been provided.
   final String? name;
+
   /// Whether the Enterprise Managed User joined the current team through the Update Account flow and should see its
   /// welcome experience.
-  final AuthUserLimitedShouldShowEnterpriseManagedWelcome? shouldShowEnterpriseManagedWelcome;
+  final AuthUserLimitedShouldShowEnterpriseManagedWelcome?
+      shouldShowEnterpriseManagedWelcome;
+
   /// Unique username associated with the User account.
   final String username;
 
@@ -49,7 +58,8 @@ class AuthUserLimited implements SdkJsonModel {
     AuthUserLimitedIsEnterpriseManaged? isEnterpriseManaged,
     AuthUserLimitedLimited limited,
     String? name,
-    AuthUserLimitedShouldShowEnterpriseManagedWelcome? shouldShowEnterpriseManagedWelcome,
+    AuthUserLimitedShouldShowEnterpriseManagedWelcome?
+        shouldShowEnterpriseManagedWelcome,
     String username,
   }) get copyWith => _copyWith;
 
@@ -63,56 +73,76 @@ class AuthUserLimited implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? shouldShowEnterpriseManagedWelcome = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => AuthUserLimited(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    defaultTeamId: identical(defaultTeamId, sdkOmittedValue) ? this.defaultTeamId : defaultTeamId as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isEnterpriseManaged: identical(
-      isEnterpriseManaged,
-      sdkOmittedValue,
-    ) ? this.isEnterpriseManaged : isEnterpriseManaged as AuthUserLimitedIsEnterpriseManaged?,
-    limited: identical(limited, sdkOmittedValue) ? this.limited : limited as AuthUserLimitedLimited,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    shouldShowEnterpriseManagedWelcome: identical(
-      shouldShowEnterpriseManagedWelcome,
-      sdkOmittedValue,
-    )
-      ? this.shouldShowEnterpriseManagedWelcome
-      : shouldShowEnterpriseManagedWelcome as AuthUserLimitedShouldShowEnterpriseManagedWelcome?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      AuthUserLimited(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        defaultTeamId: identical(defaultTeamId, sdkOmittedValue)
+            ? this.defaultTeamId
+            : defaultTeamId as String?,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isEnterpriseManaged: identical(
+          isEnterpriseManaged,
+          sdkOmittedValue,
+        )
+            ? this.isEnterpriseManaged
+            : isEnterpriseManaged as AuthUserLimitedIsEnterpriseManaged?,
+        limited: identical(limited, sdkOmittedValue)
+            ? this.limited
+            : limited as AuthUserLimitedLimited,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        shouldShowEnterpriseManagedWelcome: identical(
+          shouldShowEnterpriseManagedWelcome,
+          sdkOmittedValue,
+        )
+            ? this.shouldShowEnterpriseManagedWelcome
+            : shouldShowEnterpriseManagedWelcome
+                as AuthUserLimitedShouldShowEnterpriseManagedWelcome?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory AuthUserLimited.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserLimited(
-    avatar: json['avatar'] as String?,
-    defaultTeamId: json['defaultTeamId'] as String?,
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isEnterpriseManaged: json['isEnterpriseManaged'] != null
-      ? AuthUserLimitedIsEnterpriseManaged.fromJson(json['isEnterpriseManaged'] as bool)
-      : null,
-    limited: sdkRequired<AuthUserLimitedLimited>(
-      json['limited'] != null ? AuthUserLimitedLimited.fromJson(json['limited'] as bool) : null,
-      'limited',
-    ),
-    name: json['name'] as String?,
-    shouldShowEnterpriseManagedWelcome: json['shouldShowEnterpriseManagedWelcome'] != null
-      ? AuthUserLimitedShouldShowEnterpriseManagedWelcome.fromJson(
-      json['shouldShowEnterpriseManagedWelcome'] as bool
-    ) : null,
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory AuthUserLimited.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      AuthUserLimited(
+        avatar: json['avatar'] as String?,
+        defaultTeamId: json['defaultTeamId'] as String?,
+        email: sdkRequired<String>(json['email'] as String?, 'email'),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        isEnterpriseManaged: json['isEnterpriseManaged'] != null
+            ? AuthUserLimitedIsEnterpriseManaged.fromJson(
+                json['isEnterpriseManaged'] as bool)
+            : null,
+        limited: sdkRequired<AuthUserLimitedLimited>(
+          json['limited'] != null
+              ? AuthUserLimitedLimited.fromJson(json['limited'] as bool)
+              : null,
+          'limited',
+        ),
+        name: json['name'] as String?,
+        shouldShowEnterpriseManagedWelcome:
+            json['shouldShowEnterpriseManagedWelcome'] != null
+                ? AuthUserLimitedShouldShowEnterpriseManagedWelcome.fromJson(
+                    json['shouldShowEnterpriseManagedWelcome'] as bool)
+                : null,
+        username: sdkRequired<String>(json['username'] as String?, 'username'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'avatar': avatar,
-    'defaultTeamId': defaultTeamId,
-    'email': email,
-    'id': id,
-    if (isEnterpriseManaged case final value?) 'isEnterpriseManaged': value.toJson(),
-    'limited': limited.toJson(),
-    'name': name,
-    if (shouldShowEnterpriseManagedWelcome case final value?) 'shouldShowEnterpriseManagedWelcome': value.toJson(),
-    'username': username,
-  };
+        'avatar': avatar,
+        'defaultTeamId': defaultTeamId,
+        'email': email,
+        'id': id,
+        if (isEnterpriseManaged case final value?)
+          'isEnterpriseManaged': value.toJson(),
+        'limited': limited.toJson(),
+        'name': name,
+        if (shouldShowEnterpriseManagedWelcome case final value?)
+          'shouldShowEnterpriseManagedWelcome': value.toJson(),
+        'username': username,
+      };
 }

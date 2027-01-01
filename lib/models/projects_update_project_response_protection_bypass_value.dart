@@ -3,12 +3,14 @@
 
 part of 'projects_update_project.dart';
 
-class UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
+class UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass
+    implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
   final String createdBy;
   final String integrationId;
-  final UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope scope;
+  final UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope
+      scope;
 
   const UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass({
     required this.configurationId,
@@ -18,63 +20,91 @@ class UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass impl
     required this.scope,
   });
 
-  UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass Function({
+  UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass
+      Function({
     String configurationId,
     double createdAt,
     String createdBy,
     String integrationId,
-    UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope scope,
+    UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope
+        scope,
   }) get copyWith => _copyWith;
 
-  UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass _copyWith({
+  UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope,
-  );
+  }) =>
+          UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope,
+          );
 
-  factory UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    scope: sdkRequired<UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope>(
-      json['scope'] != null
-        ? UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            scope: sdkRequired<
+                UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope>(
+              json['scope'] != null
+                  ? UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'integrationId': integrationId,
-    'scope': scope.toJson(),
-  };
+        'configurationId': configurationId,
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'integrationId': integrationId,
+        'scope': scope.toJson(),
+      };
 }
 
-class UpdateProjectResponseProtectionBypassValueAutomationBypass implements SdkJsonModel {
+class UpdateProjectResponseProtectionBypassValueAutomationBypass
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
+
   /// When there was only one bypass, it was automatically set as an env var on deployments. With multiple bypasses,
   /// there is always one bypass that is selected as the default, and gets set as an env var on deployments. As this is
   /// a new field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one
   /// must be the env var.
-  final UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar;
+  final UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar?
+      isEnvVar;
+
   /// Optional note about the bypass to be displayed in the UI
   final String? note;
   final UpdateProjectResponseProtectionBypassValueAutomationBypassScope scope;
@@ -90,7 +120,8 @@ class UpdateProjectResponseProtectionBypassValueAutomationBypass implements SdkJ
   UpdateProjectResponseProtectionBypassValueAutomationBypass Function({
     double createdAt,
     String createdBy,
-    UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar,
+    UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar?
+        isEnvVar,
     String? note,
     UpdateProjectResponseProtectionBypassValueAutomationBypassScope scope,
   }) get copyWith => _copyWith;
@@ -101,73 +132,101 @@ class UpdateProjectResponseProtectionBypassValueAutomationBypass implements SdkJ
     Object? isEnvVar = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UpdateProjectResponseProtectionBypassValueAutomationBypass(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    isEnvVar: identical(
-      isEnvVar,
-      sdkOmittedValue,
-    ) ? this.isEnvVar : isEnvVar as UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UpdateProjectResponseProtectionBypassValueAutomationBypassScope,
-  );
+  }) =>
+      UpdateProjectResponseProtectionBypassValueAutomationBypass(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        isEnvVar: identical(
+          isEnvVar,
+          sdkOmittedValue,
+        )
+            ? this.isEnvVar
+            : isEnvVar
+                as UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as UpdateProjectResponseProtectionBypassValueAutomationBypassScope,
+      );
 
-  factory UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseProtectionBypassValueAutomationBypass(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    isEnvVar: json['isEnvVar'] != null
-      ? UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(json['isEnvVar'] as bool)
-      : null,
-    note: json['note'] as String?,
-    scope: sdkRequired<UpdateProjectResponseProtectionBypassValueAutomationBypassScope>(
-      json['scope'] != null
-        ? UpdateProjectResponseProtectionBypassValueAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseProtectionBypassValueAutomationBypass(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            isEnvVar: json['isEnvVar'] != null
+                ? UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar
+                    .fromJson(json['isEnvVar'] as bool)
+                : null,
+            note: json['note'] as String?,
+            scope: sdkRequired<
+                UpdateProjectResponseProtectionBypassValueAutomationBypassScope>(
+              json['scope'] != null
+                  ? UpdateProjectResponseProtectionBypassValueAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
-    if (note case final value?) 'note': value,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
+        if (note case final value?) 'note': value,
+        'scope': scope.toJson(),
+      };
 }
 
 sealed class UpdateProjectResponseProtectionBypassValue extends SdkUnion {
   const UpdateProjectResponseProtectionBypassValue();
   factory UpdateProjectResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateProjectResponseProtectionBypassValue>(json, [
+      final closest =
+          sdkClosestMember<UpdateProjectResponseProtectionBypassValue>(json, [
         () => UpdateProjectResponseProtectionBypassValueIntegrationAutomation(
-          UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
-        ),
+            UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass
+                .fromJson(json)),
         () => UpdateProjectResponseProtectionBypassValueAutomation(
-          UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json)
-        ),
+            UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateProjectResponseProtectionBypassValue");
+    throw FormatException(
+        "No variant matched for UpdateProjectResponseProtectionBypassValue");
   }
 }
 
 final class UpdateProjectResponseProtectionBypassValueIntegrationAutomation
-  extends UpdateProjectResponseProtectionBypassValue {
-  final UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass value;
-  const UpdateProjectResponseProtectionBypassValueIntegrationAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateProjectResponseProtectionBypassValue {
+  final UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass
+      value;
+  const UpdateProjectResponseProtectionBypassValueIntegrationAutomation(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectResponseProtectionBypassValueAutomation extends UpdateProjectResponseProtectionBypassValue {
+final class UpdateProjectResponseProtectionBypassValueAutomation
+    extends UpdateProjectResponseProtectionBypassValue {
   final UpdateProjectResponseProtectionBypassValueAutomationBypass value;
   const UpdateProjectResponseProtectionBypassValueAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

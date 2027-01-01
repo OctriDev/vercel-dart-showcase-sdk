@@ -7,11 +7,14 @@ part of 'inline.dart';
 /// A map of environments to override values for the secret, used for setting different values across deployments in
 /// production, preview, and development environments. Note: the same value will be used for all deployments in the
 /// given environment.
-class UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides implements SdkJsonModel {
+class UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides
+    implements SdkJsonModel {
   /// Value used for development environment.
   final String? development;
+
   /// Value used for preview environment.
   final String? preview;
+
   /// Value used for production environment.
   final String? production;
 
@@ -27,39 +30,52 @@ class UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides implem
     String? production,
   }) get copyWith => _copyWith;
 
-  UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides _copyWith({
+  UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides
+      _copyWith({
     Object? development = sdkOmittedValue,
     Object? preview = sdkOmittedValue,
     Object? production = sdkOmittedValue,
-  }) => UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides(
-    development: identical(development, sdkOmittedValue) ? this.development : development as String?,
-    preview: identical(preview, sdkOmittedValue) ? this.preview : preview as String?,
-    production: identical(production, sdkOmittedValue) ? this.production : production as String?,
-  );
+  }) =>
+          UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides(
+            development: identical(development, sdkOmittedValue)
+                ? this.development
+                : development as String?,
+            preview: identical(preview, sdkOmittedValue)
+                ? this.preview
+                : preview as String?,
+            production: identical(production, sdkOmittedValue)
+                ? this.production
+                : production as String?,
+          );
 
-  factory UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides(
-    development: json['development'] as String?,
-    preview: json['preview'] as String?,
-    production: json['production'] as String?,
-  ), json);
+  factory UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides(
+            development: json['development'] as String?,
+            preview: json['preview'] as String?,
+            production: json['production'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (development case final value?) 'development': value,
-    if (preview case final value?) 'preview': value,
-    if (production case final value?) 'production': value,
-  };
+        if (development case final value?) 'development': value,
+        if (preview case final value?) 'preview': value,
+        if (production case final value?) 'production': value,
+      };
 }
 
 class UpdateResourceSecretsByIdRequestBodySecretsItem implements SdkJsonModel {
   final String name;
   final String value;
   final String? prefix;
+
   /// A map of environments to override values for the secret, used for setting different values across deployments in
   /// production, preview, and development environments. Note: the same value will be used for all deployments in the
   /// given environment.
-  final UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides? environmentOverrides;
+  final UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides?
+      environmentOverrides;
 
   const UpdateResourceSecretsByIdRequestBodySecretsItem({
     required this.name,
@@ -72,7 +88,8 @@ class UpdateResourceSecretsByIdRequestBodySecretsItem implements SdkJsonModel {
     String name,
     String value,
     String? prefix,
-    UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides? environmentOverrides,
+    UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides?
+        environmentOverrides,
   }) get copyWith => _copyWith;
 
   UpdateResourceSecretsByIdRequestBodySecretsItem _copyWith({
@@ -80,44 +97,55 @@ class UpdateResourceSecretsByIdRequestBodySecretsItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? prefix = sdkOmittedValue,
     Object? environmentOverrides = sdkOmittedValue,
-  }) => UpdateResourceSecretsByIdRequestBodySecretsItem(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    prefix: identical(prefix, sdkOmittedValue) ? this.prefix : prefix as String?,
-    environmentOverrides: identical(
-      environmentOverrides,
-      sdkOmittedValue,
-    )
-      ? this.environmentOverrides
-      : environmentOverrides as UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides?,
-  );
+  }) =>
+      UpdateResourceSecretsByIdRequestBodySecretsItem(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        prefix: identical(prefix, sdkOmittedValue)
+            ? this.prefix
+            : prefix as String?,
+        environmentOverrides: identical(
+          environmentOverrides,
+          sdkOmittedValue,
+        )
+            ? this.environmentOverrides
+            : environmentOverrides
+                as UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides?,
+      );
 
-  factory UpdateResourceSecretsByIdRequestBodySecretsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceSecretsByIdRequestBodySecretsItem(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    prefix: json['prefix'] as String?,
-    environmentOverrides: json['environmentOverrides'] != null
-      ? UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides.fromJson(
-      json['environmentOverrides'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateResourceSecretsByIdRequestBodySecretsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceSecretsByIdRequestBodySecretsItem(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            prefix: json['prefix'] as String?,
+            environmentOverrides: json['environmentOverrides'] != null
+                ? UpdateResourceSecretsByIdRequestBodySecretsItemEnvironmentOverrides
+                    .fromJson(
+                        json['environmentOverrides'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'value': value,
-    if (prefix case final value?) 'prefix': value,
-    if (environmentOverrides case final value?) 'environmentOverrides': value.toJson(),
-  };
+        'name': name,
+        'value': value,
+        if (prefix case final value?) 'prefix': value,
+        if (environmentOverrides case final value?)
+          'environmentOverrides': value.toJson(),
+      };
 }
 
 class UpdateResourceSecretsByIdRequestBody implements SdkJsonModel {
   final List<UpdateResourceSecretsByIdRequestBodySecretsItem> secrets;
+
   /// If true, will only overwrite the provided secrets instead of replacing all secrets.
   final bool? partial;
 
-  const UpdateResourceSecretsByIdRequestBody({required this.secrets, this.partial});
+  const UpdateResourceSecretsByIdRequestBody(
+      {required this.secrets, this.partial});
 
   UpdateResourceSecretsByIdRequestBody Function({
     List<UpdateResourceSecretsByIdRequestBodySecretsItem> secrets,
@@ -127,38 +155,50 @@ class UpdateResourceSecretsByIdRequestBody implements SdkJsonModel {
   UpdateResourceSecretsByIdRequestBody _copyWith({
     Object? secrets = sdkOmittedValue,
     Object? partial = sdkOmittedValue,
-  }) => UpdateResourceSecretsByIdRequestBody(
-    secrets: identical(
-      secrets,
-      sdkOmittedValue,
-    ) ? this.secrets : secrets as List<UpdateResourceSecretsByIdRequestBodySecretsItem>,
-    partial: identical(partial, sdkOmittedValue) ? this.partial : partial as bool?,
-  );
+  }) =>
+      UpdateResourceSecretsByIdRequestBody(
+        secrets: identical(
+          secrets,
+          sdkOmittedValue,
+        )
+            ? this.secrets
+            : secrets as List<UpdateResourceSecretsByIdRequestBodySecretsItem>,
+        partial: identical(partial, sdkOmittedValue)
+            ? this.partial
+            : partial as bool?,
+      );
 
-  factory UpdateResourceSecretsByIdRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceSecretsByIdRequestBody(
-    secrets: sdkRequired<List<UpdateResourceSecretsByIdRequestBodySecretsItem>>(
-      (json['secrets'] as List?)?.map(
-        (e) => UpdateResourceSecretsByIdRequestBodySecretsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'secrets',
-    ),
-    partial: json['partial'] as bool?,
-  ), json);
+  factory UpdateResourceSecretsByIdRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceSecretsByIdRequestBody(
+            secrets: sdkRequired<
+                List<UpdateResourceSecretsByIdRequestBodySecretsItem>>(
+              (json['secrets'] as List?)
+                  ?.map((e) =>
+                      UpdateResourceSecretsByIdRequestBodySecretsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'secrets',
+            ),
+            partial: json['partial'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'secrets': secrets.map((item) => item.toJson()).toList(),
-    if (partial case final value?) 'partial': value,
-  };
+        'secrets': secrets.map((item) => item.toJson()).toList(),
+        if (partial case final value?) 'partial': value,
+      };
 }
 
 class CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String id;
   final String slug;
   final String origin;
-  final CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory? category;
+  final CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory?
+      category;
   final String? name;
   final String? description;
   final bool? isArchived;
@@ -177,11 +217,13 @@ class CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperi
     this.updatedAt,
   });
 
-  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem Function({
+  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem
+      Function({
     String id,
     String slug,
     String origin,
-    CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory? category,
+    CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory?
+        category,
     String? name,
     String? description,
     bool? isArchived,
@@ -189,7 +231,8 @@ class CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperi
     double? updatedAt,
   }) get copyWith => _copyWith;
 
-  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem _copyWith({
+  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem
+      _copyWith({
     Object? id = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
@@ -199,97 +242,124 @@ class CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperi
     Object? isArchived = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String,
-    category: identical(
-      category,
-      sdkOmittedValue,
-    )
-      ? this.category
-      : category as CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    isArchived: identical(isArchived, sdkOmittedValue) ? this.isArchived : isArchived as bool?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+          CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem(
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+            origin: identical(origin, sdkOmittedValue)
+                ? this.origin
+                : origin as String,
+            category: identical(
+              category,
+              sdkOmittedValue,
+            )
+                ? this.category
+                : category
+                    as CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory?,
+            name:
+                identical(name, sdkOmittedValue) ? this.name : name as String?,
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            isArchived: identical(isArchived, sdkOmittedValue)
+                ? this.isArchived
+                : isArchived as bool?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+          );
 
-  factory CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    origin: sdkRequired<String>(json['origin'] as String?, 'origin'),
-    category: json['category'] != null
-      ? CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory.fromJson(json['category'] as String)
-      : null,
-    name: json['name'] as String?,
-    description: json['description'] as String?,
-    isArchived: json['isArchived'] as bool?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            origin: sdkRequired<String>(json['origin'] as String?, 'origin'),
+            category: json['category'] != null
+                ? CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItemCategory
+                    .fromJson(json['category'] as String)
+                : null,
+            name: json['name'] as String?,
+            description: json['description'] as String?,
+            isArchived: json['isArchived'] as bool?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'slug': slug,
-    'origin': origin,
-    if (category case final value?) 'category': value.toJson(),
-    if (name case final value?) 'name': value,
-    if (description case final value?) 'description': value,
-    if (isArchived case final value?) 'isArchived': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        'id': id,
+        'slug': slug,
+        'origin': origin,
+        if (category case final value?) 'category': value.toJson(),
+        if (name case final value?) 'name': value,
+        if (description case final value?) 'description': value,
+        if (isArchived case final value?) 'isArchived': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
 class CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody
-  implements SdkJsonModel {
-  final List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem> items;
+    implements SdkJsonModel {
+  final List<
+          CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>
+      items;
 
   const CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody(
-    {required this.items}
-  );
+      {required this.items});
 
-  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody Function({
-    List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem> items
-  }) get copyWith => _copyWith;
+  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody Function(
+      {List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>
+          items}) get copyWith => _copyWith;
 
-  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody _copyWith(
-    {Object? items = sdkOmittedValue}
-  ) => CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody(
-    items: identical(
-      items,
-      sdkOmittedValue,
-    )
-      ? this.items
-      : items as List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>,
-  );
+  CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody
+      _copyWith({Object? items = sdkOmittedValue}) =>
+          CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody(
+            items: identical(
+              items,
+              sdkOmittedValue,
+            )
+                ? this.items
+                : items as List<
+                    CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>,
+          );
 
-  factory CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody(
-    items: sdkRequired<List<CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>>(
-      (json['items'] as List?)?.map(
-        (e) => CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'items',
-    ),
-  ), json);
+  factory CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBody(
+            items: sdkRequired<
+                List<
+                    CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem>>(
+              (json['items'] as List?)
+                  ?.map((e) =>
+                      CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'items',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'items': items.map((item) => item.toJson()).toList(),
-  };
+        'items': items.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String slug;
   final String origin;
   final String? name;
-  final UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory? category;
+  final UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory?
+      category;
   final String? description;
   final bool? isArchived;
   final double? createdAt;
@@ -306,18 +376,21 @@ class UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperi
     this.updatedAt,
   });
 
-  UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody Function({
+  UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody
+      Function({
     String slug,
     String origin,
     String? name,
-    UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory? category,
+    UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory?
+        category,
     String? description,
     bool? isArchived,
     double? createdAt,
     double? updatedAt,
   }) get copyWith => _copyWith;
 
-  UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody _copyWith({
+  UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody
+      _copyWith({
     Object? slug = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
     Object? name = sdkOmittedValue,
@@ -326,54 +399,72 @@ class UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperi
     Object? isArchived = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody(
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    category: identical(
-      category,
-      sdkOmittedValue,
-    )
-      ? this.category
-      : category as UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    isArchived: identical(isArchived, sdkOmittedValue) ? this.isArchived : isArchived as bool?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-  );
+  }) =>
+          UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody(
+            slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+            origin: identical(origin, sdkOmittedValue)
+                ? this.origin
+                : origin as String,
+            name:
+                identical(name, sdkOmittedValue) ? this.name : name as String?,
+            category: identical(
+              category,
+              sdkOmittedValue,
+            )
+                ? this.category
+                : category
+                    as UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory?,
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            isArchived: identical(isArchived, sdkOmittedValue)
+                ? this.isArchived
+                : isArchived as bool?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+          );
 
-  factory UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody(
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    origin: sdkRequired<String>(json['origin'] as String?, 'origin'),
-    name: json['name'] as String?,
-    category: json['category'] != null
-      ? UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory.fromJson(json['category'] as String)
-      : null,
-    description: json['description'] as String?,
-    isArchived: json['isArchived'] as bool?,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-  ), json);
+  factory UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBody(
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            origin: sdkRequired<String>(json['origin'] as String?, 'origin'),
+            name: json['name'] as String?,
+            category: json['category'] != null
+                ? UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory
+                    .fromJson(json['category'] as String)
+                : null,
+            description: json['description'] as String?,
+            isArchived: json['isArchived'] as bool?,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'slug': slug,
-    'origin': origin,
-    if (name case final value?) 'name': value,
-    if (category case final value?) 'category': value.toJson(),
-    if (description case final value?) 'description': value,
-    if (isArchived case final value?) 'isArchived': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (updatedAt case final value?) 'updatedAt': value,
-  };
+        'slug': slug,
+        'origin': origin,
+        if (name case final value?) 'name': value,
+        if (category case final value?) 'category': value.toJson(),
+        if (description case final value?) 'description': value,
+        if (isArchived case final value?) 'isArchived': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (updatedAt case final value?) 'updatedAt': value,
+      };
 }
 
 class HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String digest;
   final Map<String, GlobalConfigItemValue?> items;
-  final HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose? purpose;
+  final HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?
+      purpose;
   final double updatedAt;
 
   const HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse({
@@ -383,59 +474,81 @@ class HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperime
     required this.updatedAt,
   });
 
-  HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse Function({
+  HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+      Function({
     String digest,
     Map<String, GlobalConfigItemValue?> items,
-    HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose? purpose,
+    HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?
+        purpose,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse _copyWith({
+  HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+      _copyWith({
     Object? digest = sdkOmittedValue,
     Object? items = sdkOmittedValue,
     Object? purpose = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    items: identical(items, sdkOmittedValue) ? this.items : items as Map<String, GlobalConfigItemValue?>,
-    purpose: identical(
-      purpose,
-      sdkOmittedValue,
-    )
-      ? this.purpose
-      : purpose as HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
+            digest: identical(digest, sdkOmittedValue)
+                ? this.digest
+                : digest as String,
+            items: identical(items, sdkOmittedValue)
+                ? this.items
+                : items as Map<String, GlobalConfigItemValue?>,
+            purpose: identical(
+              purpose,
+              sdkOmittedValue,
+            )
+                ? this.purpose
+                : purpose
+                    as HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    items: sdkRequired<Map<String, GlobalConfigItemValue?>>(
-      json['items'] == null ? null : Map<String, dynamic>.from(json['items'] as Map).map(
-        (key, value) => MapEntry(key, value == null ? null : GlobalConfigItemValue.fromJson(value))
-      ),
-      'items',
-    ),
-    purpose: json['purpose'] != null
-      ? HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose.fromJson(json['purpose'] as String)
-      : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            items: sdkRequired<Map<String, GlobalConfigItemValue?>>(
+              json['items'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['items'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          value == null
+                              ? null
+                              : GlobalConfigItemValue.fromJson(value))),
+              'items',
+            ),
+            purpose: json['purpose'] != null
+                ? HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose
+                    .fromJson(json['purpose'] as String)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'items': items.map((key, value) => MapEntry(key, value?.toJson())),
-    if (purpose case final value?) 'purpose': value.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'digest': digest,
+        'items': items.map((key, value) => MapEntry(key, value?.toJson())),
+        if (purpose case final value?) 'purpose': value.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String digest;
   final Map<String, GlobalConfigItemValue?> items;
-  final GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose? purpose;
+  final GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?
+      purpose;
   final double updatedAt;
 
   const GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse({
@@ -445,50 +558,71 @@ class GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimen
     required this.updatedAt,
   });
 
-  GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse Function({
+  GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+      Function({
     String digest,
     Map<String, GlobalConfigItemValue?> items,
-    GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose? purpose,
+    GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?
+        purpose,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse _copyWith({
+  GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse
+      _copyWith({
     Object? digest = sdkOmittedValue,
     Object? items = sdkOmittedValue,
     Object? purpose = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    items: identical(items, sdkOmittedValue) ? this.items : items as Map<String, GlobalConfigItemValue?>,
-    purpose: identical(
-      purpose,
-      sdkOmittedValue,
-    )
-      ? this.purpose
-      : purpose as GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
+            digest: identical(digest, sdkOmittedValue)
+                ? this.digest
+                : digest as String,
+            items: identical(items, sdkOmittedValue)
+                ? this.items
+                : items as Map<String, GlobalConfigItemValue?>,
+            purpose: identical(
+              purpose,
+              sdkOmittedValue,
+            )
+                ? this.purpose
+                : purpose
+                    as GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    items: sdkRequired<Map<String, GlobalConfigItemValue?>>(
-      json['items'] == null ? null : Map<String, dynamic>.from(json['items'] as Map).map(
-        (key, value) => MapEntry(key, value == null ? null : GlobalConfigItemValue.fromJson(value))
-      ),
-      'items',
-    ),
-    purpose: json['purpose'] != null
-      ? GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose.fromJson(json['purpose'] as String)
-      : null,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponse(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            items: sdkRequired<Map<String, GlobalConfigItemValue?>>(
+              json['items'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['items'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          value == null
+                              ? null
+                              : GlobalConfigItemValue.fromJson(value))),
+              'items',
+            ),
+            purpose: json['purpose'] != null
+                ? GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose
+                    .fromJson(json['purpose'] as String)
+                : null,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'items': items.map((key, value) => MapEntry(key, value?.toJson())),
-    if (purpose case final value?) 'purpose': value.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'digest': digest,
+        'items': items.map((key, value) => MapEntry(key, value?.toJson())),
+        if (purpose case final value?) 'purpose': value.toJson(),
+        'updatedAt': updatedAt,
+      };
 }

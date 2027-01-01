@@ -6,11 +6,22 @@ part of 'feature_flags_flag.dart';
 sealed class FlagVariantsItemValue extends SdkUnion {
   const FlagVariantsItemValue();
   factory FlagVariantsItemValue.fromJson(Object? json) {
-    if (json is String) { return FlagVariantsItemValueString(json); }
-    if (json is num) { return FlagVariantsItemValueDouble(json.toDouble()); }
-    if (json is List) { return FlagVariantsItemValueList(json.map((item) => item).toList()); }
-    if (json is Map) { return FlagVariantsItemValueMap(Map<String, Object?>.from(json)); }
-    try { return FlagVariantsItemValuePresetModel(FlagVariantsItemValuePreset.fromJson(json as bool)); } catch (_) {}
+    if (json is String) {
+      return FlagVariantsItemValueString(json);
+    }
+    if (json is num) {
+      return FlagVariantsItemValueDouble(json.toDouble());
+    }
+    if (json is List) {
+      return FlagVariantsItemValueList(json.map((item) => item).toList());
+    }
+    if (json is Map) {
+      return FlagVariantsItemValueMap(Map<String, Object?>.from(json));
+    }
+    try {
+      return FlagVariantsItemValuePresetModel(
+          FlagVariantsItemValuePreset.fromJson(json as bool));
+    } catch (_) {}
     throw FormatException("No variant matched for FlagVariantsItemValue");
   }
 }
@@ -18,29 +29,34 @@ sealed class FlagVariantsItemValue extends SdkUnion {
 final class FlagVariantsItemValueString extends FlagVariantsItemValue {
   final String value;
   const FlagVariantsItemValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class FlagVariantsItemValueDouble extends FlagVariantsItemValue {
   final double value;
   const FlagVariantsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class FlagVariantsItemValueMap extends FlagVariantsItemValue {
   final Map<String, Object?> value;
   const FlagVariantsItemValueMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class FlagVariantsItemValueList extends FlagVariantsItemValue {
   final List<dynamic> value;
   const FlagVariantsItemValueList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class FlagVariantsItemValuePresetModel extends FlagVariantsItemValue {
   final FlagVariantsItemValuePreset value;
   const FlagVariantsItemValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

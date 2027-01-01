@@ -3,35 +3,45 @@
 
 part of 'integrations_create_integration_store.dart';
 
-sealed class CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders extends SdkUnion {
+sealed class CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders();
-  factory CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders.fromJson(
+      Object? json) {
     if (json is List) {
-      return CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersList(
-        json.map(
-          (item) => CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersItem.fromJson(item as String)
-        ).toList()
-      );
+      return CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersList(json
+          .map((item) =>
+              CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPresetModel(
-        CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPreset.fromJson(json as String)
-      );
+          CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders");
+    throw FormatException(
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersList
-  extends CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders {
-  final List<CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersItem> value;
-  const CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders {
+  final List<
+          CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersItem>
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPresetModel
-  extends CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders {
-  final CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPreset value;
-  const CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders {
+  final CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPreset
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProjectFilterGitProvidersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

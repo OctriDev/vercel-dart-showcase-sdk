@@ -54,7 +54,8 @@ Future<ListFlagsV2Response> listFlagsV2(ClientConfig config,
     validateItems('maintainerIds', maintainerIds, max: 25);
   }
 
-  return (await sdkRequest<ListFlagsV2Response>('GET',
+  return (await sdkRequest<ListFlagsV2Response>(
+          'GET',
           '/v2/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags',
@@ -72,7 +73,8 @@ Future<ListFlagsV2Response> listFlagsV2(ClientConfig config,
             'slug': slug
           },
           operationId: 'listFlagsV2',
-          fromJsonRaw: (value) => ListFlagsV2Response.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListFlagsV2Response.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -117,7 +119,8 @@ Future<ListFlagsResponse> listFlags(ClientConfig config,
     validateLength('search', search, max: 256);
   }
 
-  return (await sdkRequest<ListFlagsResponse>('GET',
+  return (await sdkRequest<ListFlagsResponse>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags',
@@ -133,7 +136,8 @@ Future<ListFlagsResponse> listFlags(ClientConfig config,
             'slug': slug
           },
           operationId: 'listFlags',
-          fromJsonRaw: (value) => ListFlagsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListFlagsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -186,7 +190,8 @@ Future<CreateFlagResponse> createFlag(ClientConfig config,
     validateItems('tags', tags, max: 20);
   }
 
-  return (await sdkRequest<CreateFlagResponse>('PUT',
+  return (await sdkRequest<CreateFlagResponse>(
+          'PUT',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags',
@@ -205,7 +210,8 @@ Future<CreateFlagResponse> createFlag(ClientConfig config,
             'tags': SdkUtils.optional(tags)
           },
           operationId: 'createFlag',
-          fromJsonRaw: (value) => CreateFlagResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateFlagResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -231,7 +237,8 @@ Future<Flag> getFlag(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Flag>('GET',
+  return (await sdkRequest<Flag>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags'
@@ -302,7 +309,8 @@ Future<UpdateFlagResponse> updateFlag(ClientConfig config,
     validateItems('tags', tags, max: 20);
   }
 
-  return (await sdkRequest<UpdateFlagResponse>('PATCH',
+  return (await sdkRequest<UpdateFlagResponse>(
+          'PATCH',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags'
@@ -327,7 +335,8 @@ Future<UpdateFlagResponse> updateFlag(ClientConfig config,
             'tags': SdkUtils.optional(tags)
           },
           operationId: 'updateFlag',
-          fromJsonRaw: (value) => UpdateFlagResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateFlagResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -353,7 +362,8 @@ Future<void> deleteFlag(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags'
@@ -396,7 +406,8 @@ Future<ListFlagVersionsResponse> listFlagVersions(ClientConfig config,
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ListFlagVersionsResponse>('GET',
+  return (await sdkRequest<ListFlagVersionsResponse>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/flags'
@@ -411,7 +422,8 @@ Future<ListFlagVersionsResponse> listFlagVersions(ClientConfig config,
             'slug': slug
           },
           operationId: 'listFlagVersions',
-          fromJsonRaw: (value) => ListFlagVersionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListFlagVersionsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -429,14 +441,16 @@ Future<GetFlagSettingsResponse> getFlagSettings(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetFlagSettingsResponse>('GET',
+  return (await sdkRequest<GetFlagSettingsResponse>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/settings',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getFlagSettings',
-          fromJsonRaw: (value) => GetFlagSettingsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetFlagSettingsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -463,7 +477,8 @@ Future<UpdateFlagSettingsResponse> updateFlagSettings(ClientConfig config,
     validateItems('entities', entities, max: 32);
   }
 
-  return (await sdkRequest<UpdateFlagSettingsResponse>('PATCH',
+  return (await sdkRequest<UpdateFlagSettingsResponse>(
+          'PATCH',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/settings',
@@ -475,7 +490,8 @@ Future<UpdateFlagSettingsResponse> updateFlagSettings(ClientConfig config,
             'environments': SdkUtils.optional(environments)
           },
           operationId: 'updateFlagSettings',
-          fromJsonRaw: (value) => UpdateFlagSettingsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateFlagSettingsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -499,7 +515,8 @@ Future<ListTeamFlagSettingsResponse> listTeamFlagSettings(ClientConfig config,
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ListTeamFlagSettingsResponse>('GET',
+  return (await sdkRequest<ListTeamFlagSettingsResponse>(
+          'GET',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/feature-flags'
               '/settings',
           config: config,
@@ -557,7 +574,8 @@ Future<ListTeamFlagsV2Response> listTeamFlagsV2(ClientConfig config,
     validateItems('maintainerIds', maintainerIds, max: 25);
   }
 
-  return (await sdkRequest<ListTeamFlagsV2Response>('GET',
+  return (await sdkRequest<ListTeamFlagsV2Response>(
+          'GET',
           '/v2/teams/${SdkUtils.pathSegment('teamId', teamId)}/feature-flags'
               '/flags',
           config: config,
@@ -574,7 +592,8 @@ Future<ListTeamFlagsV2Response> listTeamFlagsV2(ClientConfig config,
             'slug': slug
           },
           operationId: 'listTeamFlagsV2',
-          fromJsonRaw: (value) => ListTeamFlagsV2Response.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListTeamFlagsV2Response.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -617,7 +636,8 @@ Future<ListTeamFlagsResponse> listTeamFlags(ClientConfig config,
     validateLength('search', search, max: 256);
   }
 
-  return (await sdkRequest<ListTeamFlagsResponse>('GET',
+  return (await sdkRequest<ListTeamFlagsResponse>(
+          'GET',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/feature-flags'
               '/flags',
           config: config,
@@ -632,7 +652,8 @@ Future<ListTeamFlagsResponse> listTeamFlags(ClientConfig config,
             'slug': slug
           },
           operationId: 'listTeamFlags',
-          fromJsonRaw: (value) => ListTeamFlagsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListTeamFlagsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -658,7 +679,8 @@ Future<CreateFlagSegmentResponse> createFlagSegment(ClientConfig config,
     String? createdBy,
     String? description,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<CreateFlagSegmentResponse>('PUT',
+  return (await sdkRequest<CreateFlagSegmentResponse>(
+          'PUT',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/segments',
@@ -673,7 +695,8 @@ Future<CreateFlagSegmentResponse> createFlagSegment(ClientConfig config,
             'description': SdkUtils.optional(description)
           },
           operationId: 'createFlagSegment',
-          fromJsonRaw: (value) => CreateFlagSegmentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateFlagSegmentResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -693,14 +716,16 @@ Future<ListFlagSegmentsResponse> listFlagSegments(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ListFlagSegmentsResponse>('GET',
+  return (await sdkRequest<ListFlagSegmentsResponse>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/segments',
           config: config,
           query: {'withMetadata': withMetadata, 'teamId': teamId, 'slug': slug},
           operationId: 'listFlagSegments',
-          fromJsonRaw: (value) => ListFlagSegmentsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListFlagSegmentsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -722,7 +747,8 @@ Future<Segment> getFlagSegment(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Segment>('GET',
+  return (await sdkRequest<Segment>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/segments'
@@ -730,7 +756,8 @@ Future<Segment> getFlagSegment(ClientConfig config,
           config: config,
           query: {'withMetadata': withMetadata, 'teamId': teamId, 'slug': slug},
           operationId: 'getFlagSegment',
-          fromJsonRaw: (value) => Segment.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Segment.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -753,7 +780,8 @@ Future<void> deleteFlagSegment(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/segments'
@@ -790,7 +818,8 @@ Future<UpdateFlagSegmentResponse> updateFlagSegment(ClientConfig config,
     UpdateFlagSegmentRequestBodyData? data,
     String? hint,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateFlagSegmentResponse>('PATCH',
+  return (await sdkRequest<UpdateFlagSegmentResponse>(
+          'PATCH',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/segments'
@@ -817,19 +846,21 @@ Future<UpdateFlagSegmentResponse> updateFlagSegment(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetDeploymentFeatureFlagsResponse>
-    getDeploymentFeatureFlags(ClientConfig config,
-        {required String deploymentId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetDeploymentFeatureFlagsResponse>('GET',
+Future<GetDeploymentFeatureFlagsResponse> getDeploymentFeatureFlags(
+    ClientConfig config,
+    {required String deploymentId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetDeploymentFeatureFlagsResponse>(
+          'GET',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/feature-flags',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDeploymentFeatureFlags',
-          fromJsonRaw: (value) => GetDeploymentFeatureFlagsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetDeploymentFeatureFlagsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -847,14 +878,16 @@ Future<GetSdkKeysResponse> getSdkKeys(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetSdkKeysResponse>('GET',
+  return (await sdkRequest<GetSdkKeysResponse>(
+          'GET',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/sdk-keys',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getSdkKeys',
-          fromJsonRaw: (value) => GetSdkKeysResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetSdkKeysResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -876,7 +909,8 @@ Future<FlagsSdkKeyWithSecrets> createSdkKey(ClientConfig config,
     String? slug,
     String? label,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<FlagsSdkKeyWithSecrets>('PUT',
+  return (await sdkRequest<FlagsSdkKeyWithSecrets>(
+          'PUT',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/sdk-keys',
@@ -888,7 +922,8 @@ Future<FlagsSdkKeyWithSecrets> createSdkKey(ClientConfig config,
             'label': SdkUtils.optional(label)
           },
           operationId: 'createSdkKey',
-          fromJsonRaw: (value) => FlagsSdkKeyWithSecrets.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              FlagsSdkKeyWithSecrets.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -908,7 +943,8 @@ Future<void> deleteSdkKey(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/feature-flags/sdk-keys/${SdkUtils.pathSegment('hashKey', hashKey)}',

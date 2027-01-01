@@ -8,30 +8,39 @@ part of 'teams.dart';
 class TeamLimited implements SdkJsonModel {
   /// The ID of the file used as avatar for this Team.
   final String? avatar;
+
   /// UNIX timestamp (in milliseconds) when the Team was created.
   final double createdAt;
+
   /// The Team's unique identifier.
   final String id;
+
   /// Property indicating that this Team data contains only limited information, due to the authentication token missing
   /// privileges to read the full Team data or due to team having MFA enforced and the user not having MFA enabled.
   /// Re-login with the Team's configured SAML Single Sign-On provider in order to upgrade the authentication token with
   /// the necessary privileges.
   final TeamLimitedLimited limited;
   final List<TeamLimitedLimitedByItem> limitedBy;
+
   /// The membership of the authenticated User in relation to the Team.
   final TeamLimitedMembership? membership;
+
   /// Name associated with the Team account, or `null` if none has been provided.
   final String? name;
+
   /// Best-effort ID of the organization’s root billing team. When present, compare `orgRootTeamId === id` to identify
   /// the root team. It may be omitted even when `parentId` is set if organization resolution fails or the referenced
   /// organization is missing. Always omitted for non-organization teams.
   final String? orgRootTeamId;
+
   /// The organizationId for teams that belong to an organization (set on both the organization's root team and its
   /// child teams).
   final String? parentId;
+
   /// When "Single Sign-On (SAML)" is configured, this object contains information that allows the client-side to
   /// identify whether or not this Team has SAML enforced.
   final TeamLimitedSaml? saml;
+
   /// The Team's slug, which is unique across the Vercel platform.
   final String slug;
 
@@ -75,54 +84,81 @@ class TeamLimited implements SdkJsonModel {
     Object? parentId = sdkOmittedValue,
     Object? saml = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => TeamLimited(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    limited: identical(limited, sdkOmittedValue) ? this.limited : limited as TeamLimitedLimited,
-    limitedBy: identical(limitedBy, sdkOmittedValue) ? this.limitedBy : limitedBy as List<TeamLimitedLimitedByItem>,
-    membership: identical(membership, sdkOmittedValue) ? this.membership : membership as TeamLimitedMembership?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    orgRootTeamId: identical(orgRootTeamId, sdkOmittedValue) ? this.orgRootTeamId : orgRootTeamId as String?,
-    parentId: identical(parentId, sdkOmittedValue) ? this.parentId : parentId as String?,
-    saml: identical(saml, sdkOmittedValue) ? this.saml : saml as TeamLimitedSaml?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      TeamLimited(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        limited: identical(limited, sdkOmittedValue)
+            ? this.limited
+            : limited as TeamLimitedLimited,
+        limitedBy: identical(limitedBy, sdkOmittedValue)
+            ? this.limitedBy
+            : limitedBy as List<TeamLimitedLimitedByItem>,
+        membership: identical(membership, sdkOmittedValue)
+            ? this.membership
+            : membership as TeamLimitedMembership?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        orgRootTeamId: identical(orgRootTeamId, sdkOmittedValue)
+            ? this.orgRootTeamId
+            : orgRootTeamId as String?,
+        parentId: identical(parentId, sdkOmittedValue)
+            ? this.parentId
+            : parentId as String?,
+        saml: identical(saml, sdkOmittedValue)
+            ? this.saml
+            : saml as TeamLimitedSaml?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory TeamLimited.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamLimited(
-    avatar: json['avatar'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    limited: sdkRequired<TeamLimitedLimited>(
-      json['limited'] != null ? TeamLimitedLimited.fromJson(json['limited'] as bool) : null,
-      'limited',
-    ),
-    limitedBy: sdkRequired<List<TeamLimitedLimitedByItem>>(
-      (json['limitedBy'] as List?)?.map((e) => TeamLimitedLimitedByItem.fromJson(e as String)).toList(),
-      'limitedBy',
-    ),
-    membership: json['membership'] != null ? TeamLimitedMembership.fromJson(
-      json['membership'] as Map<String, dynamic>
-    ) : null,
-    name: json['name'] as String?,
-    orgRootTeamId: json['orgRootTeamId'] as String?,
-    parentId: json['parentId'] as String?,
-    saml: json['saml'] != null ? TeamLimitedSaml.fromJson(json['saml'] as Map<String, dynamic>) : null,
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory TeamLimited.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TeamLimited(
+        avatar: json['avatar'] as String?,
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        limited: sdkRequired<TeamLimitedLimited>(
+          json['limited'] != null
+              ? TeamLimitedLimited.fromJson(json['limited'] as bool)
+              : null,
+          'limited',
+        ),
+        limitedBy: sdkRequired<List<TeamLimitedLimitedByItem>>(
+          (json['limitedBy'] as List?)
+              ?.map((e) => TeamLimitedLimitedByItem.fromJson(e as String))
+              .toList(),
+          'limitedBy',
+        ),
+        membership: json['membership'] != null
+            ? TeamLimitedMembership.fromJson(
+                json['membership'] as Map<String, dynamic>)
+            : null,
+        name: json['name'] as String?,
+        orgRootTeamId: json['orgRootTeamId'] as String?,
+        parentId: json['parentId'] as String?,
+        saml: json['saml'] != null
+            ? TeamLimitedSaml.fromJson(json['saml'] as Map<String, dynamic>)
+            : null,
+        slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'avatar': avatar,
-    'createdAt': createdAt,
-    'id': id,
-    'limited': limited.toJson(),
-    'limitedBy': limitedBy.map((item) => item.toJson()).toList(),
-    if (membership case final value?) 'membership': value.toJson(),
-    'name': name,
-    if (orgRootTeamId case final value?) 'orgRootTeamId': value,
-    if (parentId case final value?) 'parentId': value,
-    if (saml case final value?) 'saml': value.toJson(),
-    'slug': slug,
-  };
+        'avatar': avatar,
+        'createdAt': createdAt,
+        'id': id,
+        'limited': limited.toJson(),
+        'limitedBy': limitedBy.map((item) => item.toJson()).toList(),
+        if (membership case final value?) 'membership': value.toJson(),
+        'name': name,
+        if (orgRootTeamId case final value?) 'orgRootTeamId': value,
+        if (parentId case final value?) 'parentId': value,
+        if (saml case final value?) 'saml': value.toJson(),
+        'slug': slug,
+      };
 }

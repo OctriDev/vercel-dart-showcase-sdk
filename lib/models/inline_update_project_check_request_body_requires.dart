@@ -5,152 +5,175 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateProjectCheckRequestBodyRequires {
-
   final String value;
 
   const UpdateProjectCheckRequestBodyRequires._(this.value);
 
   factory UpdateProjectCheckRequestBodyRequires.fromJson(String value) =>
-    UpdateProjectCheckRequestBodyRequires._(value);
+      UpdateProjectCheckRequestBodyRequires._(value);
 
-  static const buildReady = UpdateProjectCheckRequestBodyRequires._('build-ready');
-  static const deploymentUrl = UpdateProjectCheckRequestBodyRequires._('deployment-url');
+  static const buildReady =
+      UpdateProjectCheckRequestBodyRequires._('build-ready');
+  static const deploymentUrl =
+      UpdateProjectCheckRequestBodyRequires._('deployment-url');
   static const none = UpdateProjectCheckRequestBodyRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectCheckRequestBodyRequires && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectCheckRequestBodyRequires && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectCheckResponseBlocks {
-
   final String value;
 
   const UpdateProjectCheckResponseBlocks._(this.value);
 
-  factory UpdateProjectCheckResponseBlocks.fromJson(String value) => UpdateProjectCheckResponseBlocks._(value);
+  factory UpdateProjectCheckResponseBlocks.fromJson(String value) =>
+      UpdateProjectCheckResponseBlocks._(value);
 
   static const buildStart = UpdateProjectCheckResponseBlocks._('build-start');
-  static const deploymentAlias = UpdateProjectCheckResponseBlocks._('deployment-alias');
-  static const deploymentPromotion = UpdateProjectCheckResponseBlocks._('deployment-promotion');
-  static const deploymentStart = UpdateProjectCheckResponseBlocks._('deployment-start');
+  static const deploymentAlias =
+      UpdateProjectCheckResponseBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      UpdateProjectCheckResponseBlocks._('deployment-promotion');
+  static const deploymentStart =
+      UpdateProjectCheckResponseBlocks._('deployment-start');
   static const none = UpdateProjectCheckResponseBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectCheckResponseBlocks && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectCheckResponseBlocks && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectCheckResponseIsRerequestable {
-
   final bool value;
 
   const UpdateProjectCheckResponseIsRerequestable._(this.value);
 
   factory UpdateProjectCheckResponseIsRerequestable.fromJson(bool value) =>
-    UpdateProjectCheckResponseIsRerequestable._(value);
+      UpdateProjectCheckResponseIsRerequestable._(value);
 
   static const false_ = UpdateProjectCheckResponseIsRerequestable._(false);
   static const true_ = UpdateProjectCheckResponseIsRerequestable._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectCheckResponseIsRerequestable && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectCheckResponseIsRerequestable &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectCheckResponseRequires {
-
   final String value;
 
   const UpdateProjectCheckResponseRequires._(this.value);
 
-  factory UpdateProjectCheckResponseRequires.fromJson(String value) => UpdateProjectCheckResponseRequires._(value);
+  factory UpdateProjectCheckResponseRequires.fromJson(String value) =>
+      UpdateProjectCheckResponseRequires._(value);
 
   static const buildReady = UpdateProjectCheckResponseRequires._('build-ready');
-  static const deploymentUrl = UpdateProjectCheckResponseRequires._('deployment-url');
+  static const deploymentUrl =
+      UpdateProjectCheckResponseRequires._('deployment-url');
   static const none = UpdateProjectCheckResponseRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectCheckResponseRequires && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectCheckResponseRequires && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectCheckResponseSourceKind {
-
   final String value;
 
   const UpdateProjectCheckResponseSourceKind._(this.value);
 
-  factory UpdateProjectCheckResponseSourceKind.fromJson(String value) => UpdateProjectCheckResponseSourceKind._(value);
+  factory UpdateProjectCheckResponseSourceKind.fromJson(String value) =>
+      UpdateProjectCheckResponseSourceKind._(value);
 
-  static const gitProvider = UpdateProjectCheckResponseSourceKind._('git-provider');
-  static const integration = UpdateProjectCheckResponseSourceKind._('integration');
+  static const gitProvider =
+      UpdateProjectCheckResponseSourceKind._('git-provider');
+  static const integration =
+      UpdateProjectCheckResponseSourceKind._('integration');
   static const vercel = UpdateProjectCheckResponseSourceKind._('vercel');
   static const webhook = UpdateProjectCheckResponseSourceKind._('webhook');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectCheckResponseSourceKind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectCheckResponseSourceKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must
 /// match the source. ARM64 creation requires API v3 or v4 without runtime and team access.
 final class CreateSandboxesV2RequestBodyArchitecture {
-
   final String value;
 
   const CreateSandboxesV2RequestBodyArchitecture._(this.value);
 
   factory CreateSandboxesV2RequestBodyArchitecture.fromJson(String value) =>
-    CreateSandboxesV2RequestBodyArchitecture._(value);
+      CreateSandboxesV2RequestBodyArchitecture._(value);
 
   static const amd64 = CreateSandboxesV2RequestBodyArchitecture._('amd64');
   static const arm64 = CreateSandboxesV2RequestBodyArchitecture._('arm64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV2RequestBodyArchitecture && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV2RequestBodyArchitecture && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesV2RequestBodyFailoverRegionsItem {
-
   final String value;
 
   const CreateSandboxesV2RequestBodyFailoverRegionsItem._(this.value);
 
-  factory CreateSandboxesV2RequestBodyFailoverRegionsItem.fromJson(String value) =>
-    CreateSandboxesV2RequestBodyFailoverRegionsItem._(value);
+  factory CreateSandboxesV2RequestBodyFailoverRegionsItem.fromJson(
+          String value) =>
+      CreateSandboxesV2RequestBodyFailoverRegionsItem._(value);
 
   static const iad1 = CreateSandboxesV2RequestBodyFailoverRegionsItem._('iad1');
   static const sfo1 = CreateSandboxesV2RequestBodyFailoverRegionsItem._('sfo1');
@@ -174,68 +197,77 @@ final class CreateSandboxesV2RequestBodyFailoverRegionsItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesV2RequestBodyFailoverRegionsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV2RequestBodyFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Mount the drive as read-write, or as a read-only snapshot. One writer is permitted at a time.
 final class CreateSandboxesV2RequestBodyMountsValueMode {
-
   final String value;
 
   const CreateSandboxesV2RequestBodyMountsValueMode._(this.value);
 
   factory CreateSandboxesV2RequestBodyMountsValueMode.fromJson(String value) =>
-    CreateSandboxesV2RequestBodyMountsValueMode._(value);
+      CreateSandboxesV2RequestBodyMountsValueMode._(value);
 
-  static const snapshot = CreateSandboxesV2RequestBodyMountsValueMode._('snapshot');
-  static const readWrite = CreateSandboxesV2RequestBodyMountsValueMode._('read-write');
+  static const snapshot =
+      CreateSandboxesV2RequestBodyMountsValueMode._('snapshot');
+  static const readWrite =
+      CreateSandboxesV2RequestBodyMountsValueMode._('read-write');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateSandboxesV2RequestBodyMountsValueMode && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV2RequestBodyMountsValueMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateSandboxesV2RequestBodyPortsItem {
-
   final double value;
 
   const CreateSandboxesV2RequestBodyPortsItem._(this.value);
 
   factory CreateSandboxesV2RequestBodyPortsItem.fromJson(double value) =>
-    CreateSandboxesV2RequestBodyPortsItem._(value);
+      CreateSandboxesV2RequestBodyPortsItem._(value);
 
   static const v23456 = CreateSandboxesV2RequestBodyPortsItem._(23456);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV2RequestBodyPortsItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV2RequestBodyPortsItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The Vercel region in which to create the sandbox.
 final class CreateSandboxesV2RequestBodyRegion {
-
   final String value;
 
   const CreateSandboxesV2RequestBodyRegion._(this.value);
 
-  factory CreateSandboxesV2RequestBodyRegion.fromJson(String value) => CreateSandboxesV2RequestBodyRegion._(value);
+  factory CreateSandboxesV2RequestBodyRegion.fromJson(String value) =>
+      CreateSandboxesV2RequestBodyRegion._(value);
 
   static const iad1 = CreateSandboxesV2RequestBodyRegion._('iad1');
   static const sfo1 = CreateSandboxesV2RequestBodyRegion._('sfo1');
@@ -259,22 +291,25 @@ final class CreateSandboxesV2RequestBodyRegion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV2RequestBodyRegion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV2RequestBodyRegion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The runtime environment for the sandbox. Determines the pre-installed language runtimes and tools available.
 final class CreateSandboxesV2RequestBodyRuntime {
-
   final String value;
 
   const CreateSandboxesV2RequestBodyRuntime._(this.value);
 
-  factory CreateSandboxesV2RequestBodyRuntime.fromJson(String value) => CreateSandboxesV2RequestBodyRuntime._(value);
+  factory CreateSandboxesV2RequestBodyRuntime.fromJson(String value) =>
+      CreateSandboxesV2RequestBodyRuntime._(value);
 
   static const node22 = CreateSandboxesV2RequestBodyRuntime._('node22');
   static const node24 = CreateSandboxesV2RequestBodyRuntime._('node24');
@@ -283,10 +318,13 @@ final class CreateSandboxesV2RequestBodyRuntime {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateSandboxesV2RequestBodyRuntime && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateSandboxesV2RequestBodyRuntime && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

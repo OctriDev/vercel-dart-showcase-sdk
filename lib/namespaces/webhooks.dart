@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class WebhooksNamespace {
   final ClientConfig _config;
   WebhooksNamespace(ClientConfig config) : _config = config;
+
   /// Creates a webhook that sends selected events to a URL. Provide an HTTP or HTTPS `url` and at least one event in
   /// `events`; you can optionally associate the webhook with 1 to 50 `projectIds`. The response includes the webhook ID
   /// and secret used to sign payloads.
@@ -57,7 +58,8 @@ class WebhooksNamespace {
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return webhooks_methods.getWebhook(_config, id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return webhooks_methods.getWebhook(_config,
+        id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Deletes a webhook by its identifier. Use `teamId` or `slug` to specify the team context for the request. The
@@ -69,7 +71,7 @@ class WebhooksNamespace {
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return webhooks_methods.deleteWebhook(_config, id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return webhooks_methods.deleteWebhook(_config,
+        id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
-
 }

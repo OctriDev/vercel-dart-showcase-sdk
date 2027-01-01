@@ -8,7 +8,8 @@ class GetVercelCiInvocationResponseInvocationCompleted implements SdkJsonModel {
   final double completedAt;
   final GetVercelCiInvocationResponseInvocationCompletedConclusion? conclusion;
 
-  const GetVercelCiInvocationResponseInvocationCompleted({required this.completedAt, this.conclusion});
+  const GetVercelCiInvocationResponseInvocationCompleted(
+      {required this.completedAt, this.conclusion});
 
   GetVercelCiInvocationResponseInvocationCompleted Function({
     double completedAt,
@@ -18,99 +19,130 @@ class GetVercelCiInvocationResponseInvocationCompleted implements SdkJsonModel {
   GetVercelCiInvocationResponseInvocationCompleted _copyWith({
     Object? completedAt = sdkOmittedValue,
     Object? conclusion = sdkOmittedValue,
-  }) => GetVercelCiInvocationResponseInvocationCompleted(
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double,
-    conclusion: identical(
-      conclusion,
-      sdkOmittedValue,
-    ) ? this.conclusion : conclusion as GetVercelCiInvocationResponseInvocationCompletedConclusion?,
-  );
+  }) =>
+      GetVercelCiInvocationResponseInvocationCompleted(
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double,
+        conclusion: identical(
+          conclusion,
+          sdkOmittedValue,
+        )
+            ? this.conclusion
+            : conclusion
+                as GetVercelCiInvocationResponseInvocationCompletedConclusion?,
+      );
 
-  factory GetVercelCiInvocationResponseInvocationCompleted.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationResponseInvocationCompleted(
-    completedAt: sdkRequired<double>((json['completedAt'] as num?)?.toDouble(), 'completedAt'),
-    conclusion: json['conclusion'] != null
-      ? GetVercelCiInvocationResponseInvocationCompletedConclusion.fromJson(json['conclusion'] as String)
-      : null,
-  ), json);
+  factory GetVercelCiInvocationResponseInvocationCompleted.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationResponseInvocationCompleted(
+            completedAt: sdkRequired<double>(
+                (json['completedAt'] as num?)?.toDouble(), 'completedAt'),
+            conclusion: json['conclusion'] != null
+                ? GetVercelCiInvocationResponseInvocationCompletedConclusion
+                    .fromJson(json['conclusion'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'completedAt': completedAt,
-    if (conclusion case final value?) 'conclusion': value.toJson(),
-  };
+        'completedAt': completedAt,
+        if (conclusion case final value?) 'conclusion': value.toJson(),
+      };
 }
 
 /// The terminal setup result. Omitted while invocation setup is still running.
-class GetVercelCiInvocationResponseInvocationSetupConclusion implements SdkJsonModel {
+class GetVercelCiInvocationResponseInvocationSetupConclusion
+    implements SdkJsonModel {
   final GetVercelCiInvocationResponseInvocationSetupConclusionResult result;
 
-  const GetVercelCiInvocationResponseInvocationSetupConclusion({required this.result});
+  const GetVercelCiInvocationResponseInvocationSetupConclusion(
+      {required this.result});
 
-  GetVercelCiInvocationResponseInvocationSetupConclusion Function({
-    GetVercelCiInvocationResponseInvocationSetupConclusionResult result
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationResponseInvocationSetupConclusion Function(
+          {GetVercelCiInvocationResponseInvocationSetupConclusionResult result})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationResponseInvocationSetupConclusion _copyWith(
-    {Object? result = sdkOmittedValue}
-  ) => GetVercelCiInvocationResponseInvocationSetupConclusion(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as GetVercelCiInvocationResponseInvocationSetupConclusionResult,
-  );
+          {Object? result = sdkOmittedValue}) =>
+      GetVercelCiInvocationResponseInvocationSetupConclusion(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as GetVercelCiInvocationResponseInvocationSetupConclusionResult,
+      );
 
-  factory GetVercelCiInvocationResponseInvocationSetupConclusion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationResponseInvocationSetupConclusion(
-    result: sdkRequired<GetVercelCiInvocationResponseInvocationSetupConclusionResult>(
-      json['result'] != null
-        ? GetVercelCiInvocationResponseInvocationSetupConclusionResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-  ), json);
+  factory GetVercelCiInvocationResponseInvocationSetupConclusion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationResponseInvocationSetupConclusion(
+            result: sdkRequired<
+                GetVercelCiInvocationResponseInvocationSetupConclusionResult>(
+              json['result'] != null
+                  ? GetVercelCiInvocationResponseInvocationSetupConclusionResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-  };
+        'result': result.toJson(),
+      };
 }
 
 /// The aggregate outcome of every job in the invocation. Omitted while jobs are still running. Any failed job →
 /// "failed"; any (non-cascade) skipped job → "skipped"; else "succeeded". Present on completed invocations written
 /// after the field shipped; absent on older rows.
-class GetVercelCiInvocationResponseInvocationRunConclusion implements SdkJsonModel {
+class GetVercelCiInvocationResponseInvocationRunConclusion
+    implements SdkJsonModel {
   final GetVercelCiInvocationResponseInvocationRunConclusionResult result;
 
-  const GetVercelCiInvocationResponseInvocationRunConclusion({required this.result});
+  const GetVercelCiInvocationResponseInvocationRunConclusion(
+      {required this.result});
 
-  GetVercelCiInvocationResponseInvocationRunConclusion Function({
-    GetVercelCiInvocationResponseInvocationRunConclusionResult result
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationResponseInvocationRunConclusion Function(
+          {GetVercelCiInvocationResponseInvocationRunConclusionResult result})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationResponseInvocationRunConclusion _copyWith(
-    {Object? result = sdkOmittedValue}
-  ) => GetVercelCiInvocationResponseInvocationRunConclusion(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as GetVercelCiInvocationResponseInvocationRunConclusionResult,
-  );
+          {Object? result = sdkOmittedValue}) =>
+      GetVercelCiInvocationResponseInvocationRunConclusion(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as GetVercelCiInvocationResponseInvocationRunConclusionResult,
+      );
 
-  factory GetVercelCiInvocationResponseInvocationRunConclusion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationResponseInvocationRunConclusion(
-    result: sdkRequired<GetVercelCiInvocationResponseInvocationRunConclusionResult>(
-      json['result'] != null
-        ? GetVercelCiInvocationResponseInvocationRunConclusionResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-  ), json);
+  factory GetVercelCiInvocationResponseInvocationRunConclusion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationResponseInvocationRunConclusion(
+            result: sdkRequired<
+                GetVercelCiInvocationResponseInvocationRunConclusionResult>(
+              json['result'] != null
+                  ? GetVercelCiInvocationResponseInvocationRunConclusionResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-  };
+        'result': result.toJson(),
+      };
 }
 
 class GetVercelCiInvocationResponseInvocation implements SdkJsonModel {
@@ -123,14 +155,20 @@ class GetVercelCiInvocationResponseInvocation implements SdkJsonModel {
   final String ref;
   final String commitSha;
   final GetVercelCiInvocationResponseInvocationSkipped? skipped;
-  final GetVercelCiInvocationResponseInvocationBootstrappingStarted? bootstrappingStarted;
-  final GetVercelCiInvocationResponseInvocationBootstrappingFailed? bootstrappingFailed;
-  final GetVercelCiInvocationResponseInvocationSandboxSnapshotted? sandboxSnapshotted;
+  final GetVercelCiInvocationResponseInvocationBootstrappingStarted?
+      bootstrappingStarted;
+  final GetVercelCiInvocationResponseInvocationBootstrappingFailed?
+      bootstrappingFailed;
+  final GetVercelCiInvocationResponseInvocationSandboxSnapshotted?
+      sandboxSnapshotted;
   final GetVercelCiInvocationResponseInvocationSandboxNamed? sandboxNamed;
-  final GetVercelCiInvocationResponseInvocationJobDefinitionsCreated? jobDefinitionsCreated;
+  final GetVercelCiInvocationResponseInvocationJobDefinitionsCreated?
+      jobDefinitionsCreated;
   final GetVercelCiInvocationResponseInvocationCompleted? completed;
+
   /// The terminal setup result. Omitted while invocation setup is still running.
   final GetVercelCiInvocationResponseInvocationSetupConclusion? setupConclusion;
+
   /// The aggregate outcome of every job in the invocation. Omitted while jobs are still running. Any failed job →
   /// "failed"; any (non-cascade) skipped job → "skipped"; else "succeeded". Present on completed invocations written
   /// after the field shipped; absent on older rows.
@@ -168,11 +206,15 @@ class GetVercelCiInvocationResponseInvocation implements SdkJsonModel {
     String ref,
     String commitSha,
     GetVercelCiInvocationResponseInvocationSkipped? skipped,
-    GetVercelCiInvocationResponseInvocationBootstrappingStarted? bootstrappingStarted,
-    GetVercelCiInvocationResponseInvocationBootstrappingFailed? bootstrappingFailed,
-    GetVercelCiInvocationResponseInvocationSandboxSnapshotted? sandboxSnapshotted,
+    GetVercelCiInvocationResponseInvocationBootstrappingStarted?
+        bootstrappingStarted,
+    GetVercelCiInvocationResponseInvocationBootstrappingFailed?
+        bootstrappingFailed,
+    GetVercelCiInvocationResponseInvocationSandboxSnapshotted?
+        sandboxSnapshotted,
     GetVercelCiInvocationResponseInvocationSandboxNamed? sandboxNamed,
-    GetVercelCiInvocationResponseInvocationJobDefinitionsCreated? jobDefinitionsCreated,
+    GetVercelCiInvocationResponseInvocationJobDefinitionsCreated?
+        jobDefinitionsCreated,
     GetVercelCiInvocationResponseInvocationCompleted? completed,
     GetVercelCiInvocationResponseInvocationSetupConclusion? setupConclusion,
     GetVercelCiInvocationResponseInvocationRunConclusion? runConclusion,
@@ -198,136 +240,202 @@ class GetVercelCiInvocationResponseInvocation implements SdkJsonModel {
     Object? setupConclusion = sdkOmittedValue,
     Object? runConclusion = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => GetVercelCiInvocationResponseInvocation(
-    invocationId: identical(invocationId, sdkOmittedValue) ? this.invocationId : invocationId as String,
-    attempt: identical(attempt, sdkOmittedValue) ? this.attempt : attempt as double,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    source: identical(source, sdkOmittedValue) ? this.source : source as GetVercelCiInvocationResponseInvocationSource,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    repositoryKey: identical(repositoryKey, sdkOmittedValue) ? this.repositoryKey : repositoryKey as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    commitSha: identical(commitSha, sdkOmittedValue) ? this.commitSha : commitSha as String,
-    skipped: identical(
-      skipped,
-      sdkOmittedValue,
-    ) ? this.skipped : skipped as GetVercelCiInvocationResponseInvocationSkipped?,
-    bootstrappingStarted: identical(
-      bootstrappingStarted,
-      sdkOmittedValue,
-    )
-      ? this.bootstrappingStarted
-      : bootstrappingStarted as GetVercelCiInvocationResponseInvocationBootstrappingStarted?,
-    bootstrappingFailed: identical(
-      bootstrappingFailed,
-      sdkOmittedValue,
-    ) ? this.bootstrappingFailed : bootstrappingFailed as GetVercelCiInvocationResponseInvocationBootstrappingFailed?,
-    sandboxSnapshotted: identical(
-      sandboxSnapshotted,
-      sdkOmittedValue,
-    ) ? this.sandboxSnapshotted : sandboxSnapshotted as GetVercelCiInvocationResponseInvocationSandboxSnapshotted?,
-    sandboxNamed: identical(
-      sandboxNamed,
-      sdkOmittedValue,
-    ) ? this.sandboxNamed : sandboxNamed as GetVercelCiInvocationResponseInvocationSandboxNamed?,
-    jobDefinitionsCreated: identical(
-      jobDefinitionsCreated,
-      sdkOmittedValue,
-    )
-      ? this.jobDefinitionsCreated
-      : jobDefinitionsCreated as GetVercelCiInvocationResponseInvocationJobDefinitionsCreated?,
-    completed: identical(
-      completed,
-      sdkOmittedValue,
-    ) ? this.completed : completed as GetVercelCiInvocationResponseInvocationCompleted?,
-    setupConclusion: identical(
-      setupConclusion,
-      sdkOmittedValue,
-    ) ? this.setupConclusion : setupConclusion as GetVercelCiInvocationResponseInvocationSetupConclusion?,
-    runConclusion: identical(
-      runConclusion,
-      sdkOmittedValue,
-    ) ? this.runConclusion : runConclusion as GetVercelCiInvocationResponseInvocationRunConclusion?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetVercelCiInvocationResponseInvocationStatus,
-  );
+  }) =>
+      GetVercelCiInvocationResponseInvocation(
+        invocationId: identical(invocationId, sdkOmittedValue)
+            ? this.invocationId
+            : invocationId as String,
+        attempt: identical(attempt, sdkOmittedValue)
+            ? this.attempt
+            : attempt as double,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as GetVercelCiInvocationResponseInvocationSource,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        repositoryKey: identical(repositoryKey, sdkOmittedValue)
+            ? this.repositoryKey
+            : repositoryKey as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        commitSha: identical(commitSha, sdkOmittedValue)
+            ? this.commitSha
+            : commitSha as String,
+        skipped: identical(
+          skipped,
+          sdkOmittedValue,
+        )
+            ? this.skipped
+            : skipped as GetVercelCiInvocationResponseInvocationSkipped?,
+        bootstrappingStarted: identical(
+          bootstrappingStarted,
+          sdkOmittedValue,
+        )
+            ? this.bootstrappingStarted
+            : bootstrappingStarted
+                as GetVercelCiInvocationResponseInvocationBootstrappingStarted?,
+        bootstrappingFailed: identical(
+          bootstrappingFailed,
+          sdkOmittedValue,
+        )
+            ? this.bootstrappingFailed
+            : bootstrappingFailed
+                as GetVercelCiInvocationResponseInvocationBootstrappingFailed?,
+        sandboxSnapshotted: identical(
+          sandboxSnapshotted,
+          sdkOmittedValue,
+        )
+            ? this.sandboxSnapshotted
+            : sandboxSnapshotted
+                as GetVercelCiInvocationResponseInvocationSandboxSnapshotted?,
+        sandboxNamed: identical(
+          sandboxNamed,
+          sdkOmittedValue,
+        )
+            ? this.sandboxNamed
+            : sandboxNamed
+                as GetVercelCiInvocationResponseInvocationSandboxNamed?,
+        jobDefinitionsCreated: identical(
+          jobDefinitionsCreated,
+          sdkOmittedValue,
+        )
+            ? this.jobDefinitionsCreated
+            : jobDefinitionsCreated
+                as GetVercelCiInvocationResponseInvocationJobDefinitionsCreated?,
+        completed: identical(
+          completed,
+          sdkOmittedValue,
+        )
+            ? this.completed
+            : completed as GetVercelCiInvocationResponseInvocationCompleted?,
+        setupConclusion: identical(
+          setupConclusion,
+          sdkOmittedValue,
+        )
+            ? this.setupConclusion
+            : setupConclusion
+                as GetVercelCiInvocationResponseInvocationSetupConclusion?,
+        runConclusion: identical(
+          runConclusion,
+          sdkOmittedValue,
+        )
+            ? this.runConclusion
+            : runConclusion
+                as GetVercelCiInvocationResponseInvocationRunConclusion?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetVercelCiInvocationResponseInvocationStatus,
+      );
 
-  factory GetVercelCiInvocationResponseInvocation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationResponseInvocation(
-    invocationId: sdkRequired<String>(json['invocationId'] as String?, 'invocationId'),
-    attempt: sdkRequired<double>((json['attempt'] as num?)?.toDouble(), 'attempt'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    source: sdkRequired<GetVercelCiInvocationResponseInvocationSource>(
-      json['source'] != null ? GetVercelCiInvocationResponseInvocationSource.fromJson(json['source']) : null,
-      'source',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    repositoryKey: sdkRequired<String>(json['repositoryKey'] as String?, 'repositoryKey'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    commitSha: sdkRequired<String>(json['commitSha'] as String?, 'commitSha'),
-    skipped: json['skipped'] != null
-      ? GetVercelCiInvocationResponseInvocationSkipped.fromJson(json['skipped'] as Map<String, dynamic>)
-      : null,
-    bootstrappingStarted: json['bootstrappingStarted'] != null
-      ? GetVercelCiInvocationResponseInvocationBootstrappingStarted.fromJson(
-      json['bootstrappingStarted'] as Map<String, dynamic>
-    ) : null,
-    bootstrappingFailed: json['bootstrappingFailed'] != null
-      ? GetVercelCiInvocationResponseInvocationBootstrappingFailed.fromJson(
-      json['bootstrappingFailed'] as Map<String, dynamic>
-    ) : null,
-    sandboxSnapshotted: json['sandboxSnapshotted'] != null
-      ? GetVercelCiInvocationResponseInvocationSandboxSnapshotted.fromJson(
-      json['sandboxSnapshotted'] as Map<String, dynamic>
-    ) : null,
-    sandboxNamed: json['sandboxNamed'] != null ? GetVercelCiInvocationResponseInvocationSandboxNamed.fromJson(
-      json['sandboxNamed'] as Map<String, dynamic>
-    ) : null,
-    jobDefinitionsCreated: json['jobDefinitionsCreated'] != null
-      ? GetVercelCiInvocationResponseInvocationJobDefinitionsCreated.fromJson(
-      json['jobDefinitionsCreated'] as Map<String, dynamic>
-    ) : null,
-    completed: json['completed'] != null ? GetVercelCiInvocationResponseInvocationCompleted.fromJson(
-      json['completed'] as Map<String, dynamic>
-    ) : null,
-    setupConclusion: json['setupConclusion'] != null ? GetVercelCiInvocationResponseInvocationSetupConclusion.fromJson(
-      json['setupConclusion'] as Map<String, dynamic>
-    ) : null,
-    runConclusion: json['runConclusion'] != null ? GetVercelCiInvocationResponseInvocationRunConclusion.fromJson(
-      json['runConclusion'] as Map<String, dynamic>
-    ) : null,
-    status: sdkRequired<GetVercelCiInvocationResponseInvocationStatus>(
-      json['status'] != null ? GetVercelCiInvocationResponseInvocationStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-  ), json);
+  factory GetVercelCiInvocationResponseInvocation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationResponseInvocation(
+            invocationId: sdkRequired<String>(
+                json['invocationId'] as String?, 'invocationId'),
+            attempt: sdkRequired<double>(
+                (json['attempt'] as num?)?.toDouble(), 'attempt'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            source: sdkRequired<GetVercelCiInvocationResponseInvocationSource>(
+              json['source'] != null
+                  ? GetVercelCiInvocationResponseInvocationSource.fromJson(
+                      json['source'])
+                  : null,
+              'source',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            repositoryKey: sdkRequired<String>(
+                json['repositoryKey'] as String?, 'repositoryKey'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            commitSha:
+                sdkRequired<String>(json['commitSha'] as String?, 'commitSha'),
+            skipped: json['skipped'] != null
+                ? GetVercelCiInvocationResponseInvocationSkipped.fromJson(
+                    json['skipped'] as Map<String, dynamic>)
+                : null,
+            bootstrappingStarted: json['bootstrappingStarted'] != null
+                ? GetVercelCiInvocationResponseInvocationBootstrappingStarted
+                    .fromJson(
+                        json['bootstrappingStarted'] as Map<String, dynamic>)
+                : null,
+            bootstrappingFailed: json['bootstrappingFailed'] != null
+                ? GetVercelCiInvocationResponseInvocationBootstrappingFailed
+                    .fromJson(
+                        json['bootstrappingFailed'] as Map<String, dynamic>)
+                : null,
+            sandboxSnapshotted: json['sandboxSnapshotted'] != null
+                ? GetVercelCiInvocationResponseInvocationSandboxSnapshotted
+                    .fromJson(
+                        json['sandboxSnapshotted'] as Map<String, dynamic>)
+                : null,
+            sandboxNamed: json['sandboxNamed'] != null
+                ? GetVercelCiInvocationResponseInvocationSandboxNamed.fromJson(
+                    json['sandboxNamed'] as Map<String, dynamic>)
+                : null,
+            jobDefinitionsCreated: json['jobDefinitionsCreated'] != null
+                ? GetVercelCiInvocationResponseInvocationJobDefinitionsCreated
+                    .fromJson(
+                        json['jobDefinitionsCreated'] as Map<String, dynamic>)
+                : null,
+            completed: json['completed'] != null
+                ? GetVercelCiInvocationResponseInvocationCompleted.fromJson(
+                    json['completed'] as Map<String, dynamic>)
+                : null,
+            setupConclusion: json['setupConclusion'] != null
+                ? GetVercelCiInvocationResponseInvocationSetupConclusion
+                    .fromJson(json['setupConclusion'] as Map<String, dynamic>)
+                : null,
+            runConclusion: json['runConclusion'] != null
+                ? GetVercelCiInvocationResponseInvocationRunConclusion.fromJson(
+                    json['runConclusion'] as Map<String, dynamic>)
+                : null,
+            status: sdkRequired<GetVercelCiInvocationResponseInvocationStatus>(
+              json['status'] != null
+                  ? GetVercelCiInvocationResponseInvocationStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'invocationId': invocationId,
-    'attempt': attempt,
-    'teamId': teamId,
-    'source': source.toJson(),
-    'createdAt': createdAt,
-    'repositoryKey': repositoryKey,
-    'ref': ref,
-    'commitSha': commitSha,
-    if (skipped case final value?) 'skipped': value.toJson(),
-    if (bootstrappingStarted case final value?) 'bootstrappingStarted': value.toJson(),
-    if (bootstrappingFailed case final value?) 'bootstrappingFailed': value.toJson(),
-    if (sandboxSnapshotted case final value?) 'sandboxSnapshotted': value.toJson(),
-    if (sandboxNamed case final value?) 'sandboxNamed': value.toJson(),
-    if (jobDefinitionsCreated case final value?) 'jobDefinitionsCreated': value.toJson(),
-    if (completed case final value?) 'completed': value.toJson(),
-    if (setupConclusion case final value?) 'setupConclusion': value.toJson(),
-    if (runConclusion case final value?) 'runConclusion': value.toJson(),
-    'status': status.toJson(),
-  };
+        'invocationId': invocationId,
+        'attempt': attempt,
+        'teamId': teamId,
+        'source': source.toJson(),
+        'createdAt': createdAt,
+        'repositoryKey': repositoryKey,
+        'ref': ref,
+        'commitSha': commitSha,
+        if (skipped case final value?) 'skipped': value.toJson(),
+        if (bootstrappingStarted case final value?)
+          'bootstrappingStarted': value.toJson(),
+        if (bootstrappingFailed case final value?)
+          'bootstrappingFailed': value.toJson(),
+        if (sandboxSnapshotted case final value?)
+          'sandboxSnapshotted': value.toJson(),
+        if (sandboxNamed case final value?) 'sandboxNamed': value.toJson(),
+        if (jobDefinitionsCreated case final value?)
+          'jobDefinitionsCreated': value.toJson(),
+        if (completed case final value?) 'completed': value.toJson(),
+        if (setupConclusion case final value?)
+          'setupConclusion': value.toJson(),
+        if (runConclusion case final value?) 'runConclusion': value.toJson(),
+        'status': status.toJson(),
+      };
 }
 
 class GetVercelCiInvocationResponse implements SdkJsonModel {
   final GetVercelCiInvocationResponseInvocation invocation;
   final Map<String, dynamic> repositories;
 
-  const GetVercelCiInvocationResponse({required this.invocation, required this.repositories});
+  const GetVercelCiInvocationResponse(
+      {required this.invocation, required this.repositories});
 
   GetVercelCiInvocationResponse Function({
     GetVercelCiInvocationResponseInvocation invocation,
@@ -337,65 +445,87 @@ class GetVercelCiInvocationResponse implements SdkJsonModel {
   GetVercelCiInvocationResponse _copyWith({
     Object? invocation = sdkOmittedValue,
     Object? repositories = sdkOmittedValue,
-  }) => GetVercelCiInvocationResponse(
-    invocation: identical(
-      invocation,
-      sdkOmittedValue,
-    ) ? this.invocation : invocation as GetVercelCiInvocationResponseInvocation,
-    repositories: identical(repositories, sdkOmittedValue) ? this.repositories : repositories as Map<String, dynamic>,
-  );
+  }) =>
+      GetVercelCiInvocationResponse(
+        invocation: identical(
+          invocation,
+          sdkOmittedValue,
+        )
+            ? this.invocation
+            : invocation as GetVercelCiInvocationResponseInvocation,
+        repositories: identical(repositories, sdkOmittedValue)
+            ? this.repositories
+            : repositories as Map<String, dynamic>,
+      );
 
   factory GetVercelCiInvocationResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationResponse(
-    invocation: sdkRequired<GetVercelCiInvocationResponseInvocation>(
-      json['invocation'] != null ? GetVercelCiInvocationResponseInvocation.fromJson(
-        json['invocation'] as Map<String, dynamic>
-      ) : null,
-      'invocation',
-    ),
-    repositories: sdkRequired<Map<String, dynamic>>(
-      json['repositories'] == null ? null : json['repositories'] as Map<String, dynamic>,
-      'repositories',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetVercelCiInvocationResponse(
+            invocation: sdkRequired<GetVercelCiInvocationResponseInvocation>(
+              json['invocation'] != null
+                  ? GetVercelCiInvocationResponseInvocation.fromJson(
+                      json['invocation'] as Map<String, dynamic>)
+                  : null,
+              'invocation',
+            ),
+            repositories: sdkRequired<Map<String, dynamic>>(
+              json['repositories'] == null
+                  ? null
+                  : json['repositories'] as Map<String, dynamic>,
+              'repositories',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'invocation': invocation.toJson(),
-    'repositories': repositories,
-  };
+        'invocation': invocation.toJson(),
+        'repositories': repositories,
+      };
 }
 
 class RetryVercelCiInvocationResponse implements SdkJsonModel {
   final String invocationId;
   final double attempt;
 
-  const RetryVercelCiInvocationResponse({required this.invocationId, required this.attempt});
+  const RetryVercelCiInvocationResponse(
+      {required this.invocationId, required this.attempt});
 
-  RetryVercelCiInvocationResponse Function({String invocationId, double attempt}) get copyWith => _copyWith;
+  RetryVercelCiInvocationResponse Function(
+      {String invocationId, double attempt}) get copyWith => _copyWith;
 
   RetryVercelCiInvocationResponse _copyWith({
     Object? invocationId = sdkOmittedValue,
     Object? attempt = sdkOmittedValue,
-  }) => RetryVercelCiInvocationResponse(
-    invocationId: identical(invocationId, sdkOmittedValue) ? this.invocationId : invocationId as String,
-    attempt: identical(attempt, sdkOmittedValue) ? this.attempt : attempt as double,
-  );
+  }) =>
+      RetryVercelCiInvocationResponse(
+        invocationId: identical(invocationId, sdkOmittedValue)
+            ? this.invocationId
+            : invocationId as String,
+        attempt: identical(attempt, sdkOmittedValue)
+            ? this.attempt
+            : attempt as double,
+      );
 
   factory RetryVercelCiInvocationResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RetryVercelCiInvocationResponse(
-    invocationId: sdkRequired<String>(json['invocationId'] as String?, 'invocationId'),
-    attempt: sdkRequired<double>((json['attempt'] as num?)?.toDouble(), 'attempt'),
-  ), json);
+      sdkKeepRawJson(
+          RetryVercelCiInvocationResponse(
+            invocationId: sdkRequired<String>(
+                json['invocationId'] as String?, 'invocationId'),
+            attempt: sdkRequired<double>(
+                (json['attempt'] as num?)?.toDouble(), 'attempt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'invocationId': invocationId,
-    'attempt': attempt,
-  };
+        'invocationId': invocationId,
+        'attempt': attempt,
+      };
 }
 
-class ListVercelCiJobDefinitionsResponseJobDefinitionsItem implements SdkJsonModel {
+class ListVercelCiJobDefinitionsResponseJobDefinitionsItem
+    implements SdkJsonModel {
   final String invocationId;
   final double invocationAttempt;
   final String jobDefinitionId;
@@ -432,80 +562,113 @@ class ListVercelCiJobDefinitionsResponseJobDefinitionsItem implements SdkJsonMod
     Object? name = sdkOmittedValue,
     Object? command = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
-  }) => ListVercelCiJobDefinitionsResponseJobDefinitionsItem(
-    invocationId: identical(invocationId, sdkOmittedValue) ? this.invocationId : invocationId as String,
-    invocationAttempt: identical(
-      invocationAttempt,
-      sdkOmittedValue,
-    ) ? this.invocationAttempt : invocationAttempt as double,
-    jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue) ? this.jobDefinitionId : jobDefinitionId as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListVercelCiJobDefinitionsResponseJobDefinitionsItemKind,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    command: identical(command, sdkOmittedValue) ? this.command : command as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-  );
+  }) =>
+      ListVercelCiJobDefinitionsResponseJobDefinitionsItem(
+        invocationId: identical(invocationId, sdkOmittedValue)
+            ? this.invocationId
+            : invocationId as String,
+        invocationAttempt: identical(
+          invocationAttempt,
+          sdkOmittedValue,
+        )
+            ? this.invocationAttempt
+            : invocationAttempt as double,
+        jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue)
+            ? this.jobDefinitionId
+            : jobDefinitionId as String,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind as ListVercelCiJobDefinitionsResponseJobDefinitionsItemKind,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+      );
 
-  factory ListVercelCiJobDefinitionsResponseJobDefinitionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobDefinitionsResponseJobDefinitionsItem(
-    invocationId: sdkRequired<String>(json['invocationId'] as String?, 'invocationId'),
-    invocationAttempt: sdkRequired<double>((json['invocationAttempt'] as num?)?.toDouble(), 'invocationAttempt'),
-    jobDefinitionId: sdkRequired<String>(json['jobDefinitionId'] as String?, 'jobDefinitionId'),
-    kind: sdkRequired<ListVercelCiJobDefinitionsResponseJobDefinitionsItemKind>(
-      json['kind'] != null
-        ? ListVercelCiJobDefinitionsResponseJobDefinitionsItemKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    command: sdkRequired<String>(json['command'] as String?, 'command'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-  ), json);
+  factory ListVercelCiJobDefinitionsResponseJobDefinitionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobDefinitionsResponseJobDefinitionsItem(
+            invocationId: sdkRequired<String>(
+                json['invocationId'] as String?, 'invocationId'),
+            invocationAttempt: sdkRequired<double>(
+                (json['invocationAttempt'] as num?)?.toDouble(),
+                'invocationAttempt'),
+            jobDefinitionId: sdkRequired<String>(
+                json['jobDefinitionId'] as String?, 'jobDefinitionId'),
+            kind: sdkRequired<
+                ListVercelCiJobDefinitionsResponseJobDefinitionsItemKind>(
+              json['kind'] != null
+                  ? ListVercelCiJobDefinitionsResponseJobDefinitionsItemKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            command: sdkRequired<String>(json['command'] as String?, 'command'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'invocationId': invocationId,
-    'invocationAttempt': invocationAttempt,
-    'jobDefinitionId': jobDefinitionId,
-    'kind': kind.toJson(),
-    'name': name,
-    'command': command,
-    'createdAt': createdAt,
-  };
+        'invocationId': invocationId,
+        'invocationAttempt': invocationAttempt,
+        'jobDefinitionId': jobDefinitionId,
+        'kind': kind.toJson(),
+        'name': name,
+        'command': command,
+        'createdAt': createdAt,
+      };
 }
 
 class ListVercelCiJobDefinitionsResponse implements SdkJsonModel {
-  final List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem> jobDefinitions;
+  final List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem>
+      jobDefinitions;
 
   const ListVercelCiJobDefinitionsResponse({required this.jobDefinitions});
 
-  ListVercelCiJobDefinitionsResponse Function({
-    List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem> jobDefinitions
-  }) get copyWith => _copyWith;
+  ListVercelCiJobDefinitionsResponse Function(
+      {List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem>
+          jobDefinitions}) get copyWith => _copyWith;
 
-  ListVercelCiJobDefinitionsResponse _copyWith({
-    Object? jobDefinitions = sdkOmittedValue
-  }) => ListVercelCiJobDefinitionsResponse(
-    jobDefinitions: identical(
-      jobDefinitions,
-      sdkOmittedValue,
-    ) ? this.jobDefinitions : jobDefinitions as List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem>,
-  );
+  ListVercelCiJobDefinitionsResponse _copyWith(
+          {Object? jobDefinitions = sdkOmittedValue}) =>
+      ListVercelCiJobDefinitionsResponse(
+        jobDefinitions: identical(
+          jobDefinitions,
+          sdkOmittedValue,
+        )
+            ? this.jobDefinitions
+            : jobDefinitions
+                as List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem>,
+      );
 
-  factory ListVercelCiJobDefinitionsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobDefinitionsResponse(
-    jobDefinitions: sdkRequired<List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem>>(
-      (json['jobDefinitions'] as List?)?.map(
-        (e) => ListVercelCiJobDefinitionsResponseJobDefinitionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'jobDefinitions',
-    ),
-  ), json);
+  factory ListVercelCiJobDefinitionsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobDefinitionsResponse(
+            jobDefinitions: sdkRequired<
+                List<ListVercelCiJobDefinitionsResponseJobDefinitionsItem>>(
+              (json['jobDefinitions'] as List?)
+                  ?.map((e) =>
+                      ListVercelCiJobDefinitionsResponseJobDefinitionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'jobDefinitions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'jobDefinitions': jobDefinitions.map((item) => item.toJson()).toList(),
-  };
+        'jobDefinitions': jobDefinitions.map((item) => item.toJson()).toList(),
+      };
 }

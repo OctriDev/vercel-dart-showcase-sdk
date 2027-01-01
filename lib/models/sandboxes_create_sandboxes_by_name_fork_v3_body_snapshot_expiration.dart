@@ -3,17 +3,23 @@
 
 part of 'sandboxes_create.dart';
 
-sealed class CreateSandboxesByNameForkV3BodySnapshotExpiration extends SdkUnion {
+sealed class CreateSandboxesByNameForkV3BodySnapshotExpiration
+    extends SdkUnion {
   const CreateSandboxesByNameForkV3BodySnapshotExpiration();
-  factory CreateSandboxesByNameForkV3BodySnapshotExpiration.fromJson(Object? json) {
-    if (json is num) { return CreateSandboxesByNameForkV3BodySnapshotExpirationInt(json.toInt()); }
-    throw FormatException("No variant matched for CreateSandboxesByNameForkV3BodySnapshotExpiration");
+  factory CreateSandboxesByNameForkV3BodySnapshotExpiration.fromJson(
+      Object? json) {
+    if (json is num) {
+      return CreateSandboxesByNameForkV3BodySnapshotExpirationInt(json.toInt());
+    }
+    throw FormatException(
+        "No variant matched for CreateSandboxesByNameForkV3BodySnapshotExpiration");
   }
 }
 
 final class CreateSandboxesByNameForkV3BodySnapshotExpirationInt
-  extends CreateSandboxesByNameForkV3BodySnapshotExpiration {
+    extends CreateSandboxesByNameForkV3BodySnapshotExpiration {
   final int value;
   const CreateSandboxesByNameForkV3BodySnapshotExpirationInt(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

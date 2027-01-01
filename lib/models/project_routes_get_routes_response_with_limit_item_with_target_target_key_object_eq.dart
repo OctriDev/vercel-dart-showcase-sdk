@@ -3,31 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq();
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(Object? json) {
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(json);
+      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq");
   }
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString
-  extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
+    extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
   final String value;
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble
-  extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
+    extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
   final double value;
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

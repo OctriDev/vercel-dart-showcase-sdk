@@ -9,14 +9,18 @@ enum CreateProjectResponseLinkGithubLimitedType {
 
   static CreateProjectResponseLinkGithubLimitedType fromJson(String value) {
     switch (value) {
-      case 'github-limited': return CreateProjectResponseLinkGithubLimitedType.githubLimited;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkGithubLimitedType: $value');
+      case 'github-limited':
+        return CreateProjectResponseLinkGithubLimitedType.githubLimited;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseLinkGithubLimitedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkGithubLimitedType.githubLimited: return 'github-limited';
+      case CreateProjectResponseLinkGithubLimitedType.githubLimited:
+        return 'github-limited';
     }
   }
 
@@ -25,27 +29,31 @@ enum CreateProjectResponseLinkGithubLimitedType {
 }
 
 final class CreateProjectResponseLinkGithubCustomHostSourceless {
-
   final bool value;
 
   const CreateProjectResponseLinkGithubCustomHostSourceless._(this.value);
 
-  factory CreateProjectResponseLinkGithubCustomHostSourceless.fromJson(bool value) =>
-    CreateProjectResponseLinkGithubCustomHostSourceless._(value);
+  factory CreateProjectResponseLinkGithubCustomHostSourceless.fromJson(
+          bool value) =>
+      CreateProjectResponseLinkGithubCustomHostSourceless._(value);
 
-  static const false_ = CreateProjectResponseLinkGithubCustomHostSourceless._(false);
-  static const true_ = CreateProjectResponseLinkGithubCustomHostSourceless._(true);
+  static const false_ =
+      CreateProjectResponseLinkGithubCustomHostSourceless._(false);
+  static const true_ =
+      CreateProjectResponseLinkGithubCustomHostSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseLinkGithubCustomHostSourceless && other.value == value;
+      other is CreateProjectResponseLinkGithubCustomHostSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseLinkGithubCustomHostType {
@@ -53,14 +61,18 @@ enum CreateProjectResponseLinkGithubCustomHostType {
 
   static CreateProjectResponseLinkGithubCustomHostType fromJson(String value) {
     switch (value) {
-      case 'github-custom-host': return CreateProjectResponseLinkGithubCustomHostType.githubCustomHost;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkGithubCustomHostType: $value');
+      case 'github-custom-host':
+        return CreateProjectResponseLinkGithubCustomHostType.githubCustomHost;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseLinkGithubCustomHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkGithubCustomHostType.githubCustomHost: return 'github-custom-host';
+      case CreateProjectResponseLinkGithubCustomHostType.githubCustomHost:
+        return 'github-custom-host';
     }
   }
 
@@ -69,26 +81,28 @@ enum CreateProjectResponseLinkGithubCustomHostType {
 }
 
 final class CreateProjectResponseLinkGitlabSourceless {
-
   final bool value;
 
   const CreateProjectResponseLinkGitlabSourceless._(this.value);
 
   factory CreateProjectResponseLinkGitlabSourceless.fromJson(bool value) =>
-    CreateProjectResponseLinkGitlabSourceless._(value);
+      CreateProjectResponseLinkGitlabSourceless._(value);
 
   static const false_ = CreateProjectResponseLinkGitlabSourceless._(false);
   static const true_ = CreateProjectResponseLinkGitlabSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseLinkGitlabSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseLinkGitlabSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseLinkGitlabType {
@@ -96,14 +110,18 @@ enum CreateProjectResponseLinkGitlabType {
 
   static CreateProjectResponseLinkGitlabType fromJson(String value) {
     switch (value) {
-      case 'gitlab': return CreateProjectResponseLinkGitlabType.gitlab;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkGitlabType: $value');
+      case 'gitlab':
+        return CreateProjectResponseLinkGitlabType.gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseLinkGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkGitlabType.gitlab: return 'gitlab';
+      case CreateProjectResponseLinkGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -112,26 +130,28 @@ enum CreateProjectResponseLinkGitlabType {
 }
 
 final class CreateProjectResponseLinkBitbucketSourceless {
-
   final bool value;
 
   const CreateProjectResponseLinkBitbucketSourceless._(this.value);
 
   factory CreateProjectResponseLinkBitbucketSourceless.fromJson(bool value) =>
-    CreateProjectResponseLinkBitbucketSourceless._(value);
+      CreateProjectResponseLinkBitbucketSourceless._(value);
 
   static const false_ = CreateProjectResponseLinkBitbucketSourceless._(false);
   static const true_ = CreateProjectResponseLinkBitbucketSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseLinkBitbucketSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseLinkBitbucketSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseLinkBitbucketType {
@@ -139,14 +159,18 @@ enum CreateProjectResponseLinkBitbucketType {
 
   static CreateProjectResponseLinkBitbucketType fromJson(String value) {
     switch (value) {
-      case 'bitbucket': return CreateProjectResponseLinkBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkBitbucketType: $value');
+      case 'bitbucket':
+        return CreateProjectResponseLinkBitbucketType.bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseLinkBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkBitbucketType.bitbucket: return 'bitbucket';
+      case CreateProjectResponseLinkBitbucketType.bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -155,26 +179,28 @@ enum CreateProjectResponseLinkBitbucketType {
 }
 
 final class CreateProjectResponseLinkVercelSourceless {
-
   final bool value;
 
   const CreateProjectResponseLinkVercelSourceless._(this.value);
 
   factory CreateProjectResponseLinkVercelSourceless.fromJson(bool value) =>
-    CreateProjectResponseLinkVercelSourceless._(value);
+      CreateProjectResponseLinkVercelSourceless._(value);
 
   static const false_ = CreateProjectResponseLinkVercelSourceless._(false);
   static const true_ = CreateProjectResponseLinkVercelSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseLinkVercelSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseLinkVercelType {
@@ -182,14 +208,18 @@ enum CreateProjectResponseLinkVercelType {
 
   static CreateProjectResponseLinkVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return CreateProjectResponseLinkVercelType.vercel;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkVercelType: $value');
+      case 'vercel':
+        return CreateProjectResponseLinkVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkVercelType.vercel: return 'vercel';
+      case CreateProjectResponseLinkVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -198,24 +228,27 @@ enum CreateProjectResponseLinkVercelType {
 }
 
 final class CreateProjectResponseLinkV0Sourceless {
-
   final bool value;
 
   const CreateProjectResponseLinkV0Sourceless._(this.value);
 
-  factory CreateProjectResponseLinkV0Sourceless.fromJson(bool value) => CreateProjectResponseLinkV0Sourceless._(value);
+  factory CreateProjectResponseLinkV0Sourceless.fromJson(bool value) =>
+      CreateProjectResponseLinkV0Sourceless._(value);
 
   static const false_ = CreateProjectResponseLinkV0Sourceless._(false);
   static const true_ = CreateProjectResponseLinkV0Sourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateProjectResponseLinkV0Sourceless && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseLinkV0Sourceless && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseLinkV0Type {
@@ -223,14 +256,17 @@ enum CreateProjectResponseLinkV0Type {
 
   static CreateProjectResponseLinkV0Type fromJson(String value) {
     switch (value) {
-      case 'v0': return CreateProjectResponseLinkV0Type.v0;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkV0Type: $value');
+      case 'v0':
+        return CreateProjectResponseLinkV0Type.v0;
+      default:
+        throw ArgumentError('Unknown CreateProjectResponseLinkV0Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkV0Type.v0: return 'v0';
+      case CreateProjectResponseLinkV0Type.v0:
+        return 'v0';
     }
   }
 
@@ -239,26 +275,30 @@ enum CreateProjectResponseLinkV0Type {
 }
 
 final class CreateProjectResponseLinkCursorOriginSourceless {
-
   final bool value;
 
   const CreateProjectResponseLinkCursorOriginSourceless._(this.value);
 
-  factory CreateProjectResponseLinkCursorOriginSourceless.fromJson(bool value) =>
-    CreateProjectResponseLinkCursorOriginSourceless._(value);
+  factory CreateProjectResponseLinkCursorOriginSourceless.fromJson(
+          bool value) =>
+      CreateProjectResponseLinkCursorOriginSourceless._(value);
 
-  static const false_ = CreateProjectResponseLinkCursorOriginSourceless._(false);
+  static const false_ =
+      CreateProjectResponseLinkCursorOriginSourceless._(false);
   static const true_ = CreateProjectResponseLinkCursorOriginSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectResponseLinkCursorOriginSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectResponseLinkCursorOriginSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectResponseLinkCursorOriginType {
@@ -266,14 +306,18 @@ enum CreateProjectResponseLinkCursorOriginType {
 
   static CreateProjectResponseLinkCursorOriginType fromJson(String value) {
     switch (value) {
-      case 'cursor-origin': return CreateProjectResponseLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown CreateProjectResponseLinkCursorOriginType: $value');
+      case 'cursor-origin':
+        return CreateProjectResponseLinkCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectResponseLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectResponseLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case CreateProjectResponseLinkCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -283,24 +327,28 @@ enum CreateProjectResponseLinkCursorOriginType {
 
 /// Whether microfrontends are enabled for this project.
 final class CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled {
-
   final bool value;
 
-  const CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(this.value);
+  const CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(
+      this.value);
 
-  factory CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(bool value) =>
-    CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
+  factory CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(
+          bool value) =>
+      CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
 
-  static const true_ = CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
+  static const true_ =
+      CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled && other.value == value;
+      other is CreateProjectResponseMicrofrontendsWithIsDefaultAppEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

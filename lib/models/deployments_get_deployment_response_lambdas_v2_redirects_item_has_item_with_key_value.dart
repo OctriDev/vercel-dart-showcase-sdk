@@ -4,8 +4,9 @@
 part of 'deployments_get_deployment_response.dart';
 
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject
-  implements SdkJsonModel {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq? eq;
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq?
+      eq;
   final double? gt;
   final double? gte;
   final List<String>? inc;
@@ -31,8 +32,10 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsIte
     this.suf,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject Function({
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq? eq,
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject
+      Function({
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq?
+        eq,
     double? gt,
     double? gte,
     List<String>? inc,
@@ -45,7 +48,8 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsIte
     String? suf,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject
+      _copyWith({
     Object? eq = sdkOmittedValue,
     Object? gt = sdkOmittedValue,
     Object? gte = sdkOmittedValue,
@@ -57,86 +61,102 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsIte
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject(
-    eq: identical(
-      eq,
-      sdkOmittedValue,
-    )
-      ? this.eq
-      : eq as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject(
+            eq: identical(
+              eq,
+              sdkOmittedValue,
+            )
+                ? this.eq
+                : eq
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq?,
+            gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+            gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+            inc: identical(inc, sdkOmittedValue)
+                ? this.inc
+                : inc as List<String>?,
+            lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+            lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+            neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+            ninc: identical(ninc, sdkOmittedValue)
+                ? this.ninc
+                : ninc as List<String>?,
+            pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+            re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+            suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject(
-    eq: json['eq'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq.fromJson(json['eq'])
-      : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject(
+            eq: json['eq'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
 sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue
-  extends SdkUnion {
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueString(json);
+      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueString(
+          json);
     }
     try {
       return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueString
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue {
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue {
   final String value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValue {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObject
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemHasItemWithKeyValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

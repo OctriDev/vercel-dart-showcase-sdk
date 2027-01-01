@@ -5,198 +5,262 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CancelDeploymentResponseAtprotoWithEnabledFalseEnabled {
-
   final bool value;
 
   const CancelDeploymentResponseAtprotoWithEnabledFalseEnabled._(this.value);
 
-  factory CancelDeploymentResponseAtprotoWithEnabledFalseEnabled.fromJson(bool value) =>
-    CancelDeploymentResponseAtprotoWithEnabledFalseEnabled._(value);
+  factory CancelDeploymentResponseAtprotoWithEnabledFalseEnabled.fromJson(
+          bool value) =>
+      CancelDeploymentResponseAtprotoWithEnabledFalseEnabled._(value);
 
-  static const false_ = CancelDeploymentResponseAtprotoWithEnabledFalseEnabled._(false);
+  static const false_ =
+      CancelDeploymentResponseAtprotoWithEnabledFalseEnabled._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseAtprotoWithEnabledFalseEnabled && other.value == value;
+      other is CancelDeploymentResponseAtprotoWithEnabledFalseEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseAtprotoWithSubscriptionEnabled {
-
   final bool value;
 
   const CancelDeploymentResponseAtprotoWithSubscriptionEnabled._(this.value);
 
-  factory CancelDeploymentResponseAtprotoWithSubscriptionEnabled.fromJson(bool value) =>
-    CancelDeploymentResponseAtprotoWithSubscriptionEnabled._(value);
+  factory CancelDeploymentResponseAtprotoWithSubscriptionEnabled.fromJson(
+          bool value) =>
+      CancelDeploymentResponseAtprotoWithSubscriptionEnabled._(value);
 
-  static const true_ = CancelDeploymentResponseAtprotoWithSubscriptionEnabled._(true);
+  static const true_ =
+      CancelDeploymentResponseAtprotoWithSubscriptionEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseAtprotoWithSubscriptionEnabled && other.value == value;
+      other is CancelDeploymentResponseAtprotoWithSubscriptionEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem {
-
   final String value;
 
-  const CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(this.value);
+  const CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(
+      this.value);
 
-  factory CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem.fromJson(String value) =>
-    CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(value);
+  factory CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem.fromJson(
+          String value) =>
+      CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(
+          value);
 
-  static const account = CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._('account');
-  static const commit = CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._('commit');
-  static const identity = CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._('identity');
-  static const sync = CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._('sync');
+  static const account =
+      CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(
+          'account');
+  static const commit =
+      CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(
+          'commit');
+  static const identity =
+      CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(
+          'identity');
+  static const sync =
+      CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem._(
+          'sync');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem && other.value == value;
+      other
+          is CancelDeploymentResponseAtprotoWithSubscriptionSubscriptionKindsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType {
-
   final String value;
 
-  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(this.value);
+  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(
+      this.value);
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType.fromJson(String value) =>
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(value);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType.fromJson(
+          String value) =>
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(
+          value);
 
-  static const endswith = CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._('endsWith');
-  static const equals = CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._('equals');
-  static const startswith = CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._('startsWith');
+  static const endswith =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(
+          'endsWith');
+  static const equals =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(
+          'equals');
+  static const startswith =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType && other.value == value;
+      other
+          is CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode {
-
   final double value;
 
-  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(this.value);
+  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(
+      this.value);
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode.fromJson(double value) =>
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(value);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode.fromJson(
+          double value) =>
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(value);
 
-  static const v301 = CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(301);
-  static const v302 = CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(302);
-  static const v307 = CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(307);
-  static const v308 = CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode._(308);
+  static const v301 =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(301);
+  static const v302 =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(302);
+  static const v307 =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(307);
+  static const v308 =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
+          ._(308);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode
-      && other.value == value;
+      other
+          is CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified {
-
   final bool value;
 
-  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified._(this.value);
+  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified._(
+      this.value);
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified.fromJson(bool value) =>
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified._(value);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified.fromJson(
+          bool value) =>
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified._(false);
-  static const true_ = CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified._(true);
+  static const false_ =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified && other.value == value;
+      other
+          is CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of environment (production, preview, or development)
 final class CancelDeploymentResponseCustomEnvironmentWithCreatedAtType {
-
   final String value;
 
-  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._(this.value);
+  const CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._(
+      this.value);
 
-  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtType.fromJson(String value) =>
-    CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._(value);
+  factory CancelDeploymentResponseCustomEnvironmentWithCreatedAtType.fromJson(
+          String value) =>
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._(value);
 
-  static const development = CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._('development');
-  static const preview = CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._('preview');
-  static const production = CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._('production');
+  static const development =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._(
+          'development');
+  static const preview =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._('preview');
+  static const production =
+      CancelDeploymentResponseCustomEnvironmentWithCreatedAtType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseCustomEnvironmentWithCreatedAtType && other.value == value;
+      other is CancelDeploymentResponseCustomEnvironmentWithCreatedAtType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
 enum CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType {
   queueV1beta;
 
-  static CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType fromJson(String value) {
+  static CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -208,18 +272,23 @@ enum CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaTy
 enum CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType {
   queueV2beta;
 
-  static CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType fromJson(String value) {
+  static CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -231,18 +300,23 @@ enum CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaTy
 enum CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType {
   scheduleV1beta;
 
-  static CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType fromJson(String value) {
+  static CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -251,70 +325,78 @@ enum CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1bet
 }
 
 final class CancelDeploymentResponseFunctionsValueMaxDurationMax {
-
   final String value;
 
   const CancelDeploymentResponseFunctionsValueMaxDurationMax._(this.value);
 
-  factory CancelDeploymentResponseFunctionsValueMaxDurationMax.fromJson(String value) =>
-    CancelDeploymentResponseFunctionsValueMaxDurationMax._(value);
+  factory CancelDeploymentResponseFunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CancelDeploymentResponseFunctionsValueMaxDurationMax._(value);
 
-  static const max = CancelDeploymentResponseFunctionsValueMaxDurationMax._('max');
+  static const max =
+      CancelDeploymentResponseFunctionsValueMaxDurationMax._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseFunctionsValueMaxDurationMax && other.value == value;
+      other is CancelDeploymentResponseFunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitRepoGitlabOwnerType {
-
   final String value;
 
   const CancelDeploymentResponseGitRepoGitlabOwnerType._(this.value);
 
-  factory CancelDeploymentResponseGitRepoGitlabOwnerType.fromJson(String value) =>
-    CancelDeploymentResponseGitRepoGitlabOwnerType._(value);
+  factory CancelDeploymentResponseGitRepoGitlabOwnerType.fromJson(
+          String value) =>
+      CancelDeploymentResponseGitRepoGitlabOwnerType._(value);
 
   static const team = CancelDeploymentResponseGitRepoGitlabOwnerType._('team');
   static const user = CancelDeploymentResponseGitRepoGitlabOwnerType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoGitlabOwnerType && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoGitlabOwnerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseGitRepoGitlabPrivate {
-
   final bool value;
 
   const CancelDeploymentResponseGitRepoGitlabPrivate._(this.value);
 
   factory CancelDeploymentResponseGitRepoGitlabPrivate.fromJson(bool value) =>
-    CancelDeploymentResponseGitRepoGitlabPrivate._(value);
+      CancelDeploymentResponseGitRepoGitlabPrivate._(value);
 
   static const false_ = CancelDeploymentResponseGitRepoGitlabPrivate._(false);
   static const true_ = CancelDeploymentResponseGitRepoGitlabPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseGitRepoGitlabPrivate && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseGitRepoGitlabPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

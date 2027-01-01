@@ -25,7 +25,8 @@ Future<CreateRepositoryResponse> createRepository(ClientConfig config,
     String? slug,
     RequestOptions? requestOptions}) async {
   validateLength('name', name, max: 255);
-  sdkValidatePattern('name', name, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern(
+      'name', name, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
 
   return (await sdkRequest<CreateRepositoryResponse>(
           'POST', '/v1/vcr/repository',
@@ -33,7 +34,8 @@ Future<CreateRepositoryResponse> createRepository(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'projectId': projectId, 'name': name},
           operationId: 'createRepository',
-          fromJsonRaw: (value) => CreateRepositoryResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateRepositoryResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -72,7 +74,8 @@ Future<VcrRepositoryList> listRepositories(ClientConfig config,
             'slug': slug
           },
           operationId: 'listRepositories',
-          fromJsonRaw: (value) => VcrRepositoryList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              VcrRepositoryList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -87,30 +90,35 @@ Future<VcrRepositoryList> listRepositories(ClientConfig config,
 /// [cursor] Opaque pagination cursor returned by a previous list response.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Stream<VcrRepository> listRepositoriesPaginated(
-  ClientConfig config,
-  {required String projectId, int? limit, String? cursor, String? teamId, String? slug, RequestOptions? requestOptions}
-) async* {
-  await for (
-    final sdkPage in listRepositoriesPages(
-      config,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+Stream<VcrRepository> listRepositoriesPaginated(ClientConfig config,
+    {required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async* {
+  await for (final sdkPage in listRepositoriesPages(
+    config,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoriesPaginated], each with the answer it came in.
 Stream<SdkPage<VcrRepositoryList, VcrRepository>> listRepositoriesPages(
-  ClientConfig config,
-  {required String projectId, int? limit, String? cursor, String? teamId, String? slug, RequestOptions? requestOptions}
-) async* {
+    ClientConfig config,
+    {required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositories(
@@ -154,7 +162,8 @@ Future<GetRepositoryResponse> getRepository(ClientConfig config,
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepository',
-          fromJsonRaw: (value) => GetRepositoryResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRepositoryResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -216,7 +225,8 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
     validateLength('cursor', cursor, max: 1024);
   }
 
-  return (await sdkRequest<VcrImageList>('GET',
+  return (await sdkRequest<VcrImageList>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/images',
           config: config,
@@ -229,7 +239,8 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
             'slug': slug
           },
           operationId: 'listRepositoryImages',
-          fromJsonRaw: (value) => VcrImageList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              VcrImageList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -246,49 +257,43 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<VcrImageListItem> listRepositoryImagesPaginated(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    bool? untagged,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listRepositoryImagesPages(
-      config,
-      idOrName: idOrName,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      untagged: untagged,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  bool? untagged,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listRepositoryImagesPages(
+    config,
+    idOrName: idOrName,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    untagged: untagged,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoryImagesPaginated], each with the answer it came in.
 Stream<SdkPage<VcrImageList, VcrImageListItem>> listRepositoryImagesPages(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    bool? untagged,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  bool? untagged,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositoryImages(
@@ -324,15 +329,15 @@ Stream<SdkPage<VcrImageList, VcrImageListItem>> listRepositoryImagesPages(
 /// [slug] The Team slug to perform the request on behalf of.
 /// [teamId_2] ID of a team that is granted access to a repository.
 /// [teamSlug] Slug of a team that is granted access to a repository.
-Future<AddRepositoryPermissionResponse>
-    addRepositoryPermission(ClientConfig config,
-        {required String idOrName,
-        required String projectId,
-        String? teamId,
-        String? slug,
-        String? teamId_2,
-        String? teamSlug,
-        RequestOptions? requestOptions}) async {
+Future<AddRepositoryPermissionResponse> addRepositoryPermission(
+    ClientConfig config,
+    {required String idOrName,
+    required String projectId,
+    String? teamId,
+    String? slug,
+    String? teamId_2,
+    String? teamSlug,
+    RequestOptions? requestOptions}) async {
   validateLength('idOrName', idOrName, max: 255);
   if (teamId_2 != null) {
     validateLength('teamId', teamId_2, max: 64);
@@ -340,10 +345,12 @@ Future<AddRepositoryPermissionResponse>
   }
   if (teamSlug != null) {
     validateLength('teamSlug', teamSlug, max: 64);
-    sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+    sdkValidatePattern(
+        'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   }
 
-  return (await sdkRequest<AddRepositoryPermissionResponse>('POST',
+  return (await sdkRequest<AddRepositoryPermissionResponse>(
+          'POST',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/permissions',
           config: config,
@@ -353,7 +360,8 @@ Future<AddRepositoryPermissionResponse>
             'teamSlug': SdkUtils.optional(teamSlug)
           },
           operationId: 'addRepositoryPermission',
-          fromJsonRaw: (value) => AddRepositoryPermissionResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AddRepositoryPermissionResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -384,10 +392,12 @@ Future<void> removeRepositoryPermission(ClientConfig config,
   }
   if (teamSlug != null) {
     validateLength('teamSlug', teamSlug, max: 64);
-    sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+    sdkValidatePattern(
+        'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   }
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/permissions',
           config: config,
@@ -412,15 +422,15 @@ Future<void> removeRepositoryPermission(ClientConfig config,
 /// [cursor] Opaque pagination cursor returned by a previous list response.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<VcrRepositoryPermissionList>
-    listRepositoryPermissions(ClientConfig config,
-        {required String idOrName,
-        required String projectId,
-        int? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<VcrRepositoryPermissionList> listRepositoryPermissions(
+    ClientConfig config,
+    {required String idOrName,
+    required String projectId,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   validateLength('idOrName', idOrName, max: 255);
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 100);
@@ -429,7 +439,8 @@ Future<VcrRepositoryPermissionList>
     validateLength('cursor', cursor, max: 1024);
   }
 
-  return (await sdkRequest<VcrRepositoryPermissionList>('GET',
+  return (await sdkRequest<VcrRepositoryPermissionList>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/permissions',
           config: config,
@@ -441,7 +452,8 @@ Future<VcrRepositoryPermissionList>
             'slug': slug
           },
           operationId: 'listRepositoryPermissions',
-          fromJsonRaw: (value) => VcrRepositoryPermissionList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => VcrRepositoryPermissionList.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -457,46 +469,41 @@ Future<VcrRepositoryPermissionList>
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<VcrRepositoryPermission> listRepositoryPermissionsPaginated(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listRepositoryPermissionsPages(
-      config,
-      idOrName: idOrName,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listRepositoryPermissionsPages(
+    config,
+    idOrName: idOrName,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoryPermissionsPaginated], each with the answer it came in.
-Stream<SdkPage<VcrRepositoryPermissionList, VcrRepositoryPermission>> listRepositoryPermissionsPages(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+Stream<SdkPage<VcrRepositoryPermissionList, VcrRepositoryPermission>>
+    listRepositoryPermissionsPages(
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositoryPermissions(
@@ -537,7 +544,8 @@ Future<void> clearRepositoryPermissions(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateLength('idOrName', idOrName, max: 255);
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/permissions/all',
           config: config,
@@ -575,7 +583,8 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ListRepositoryTagsResponse>('GET',
+  return (await sdkRequest<ListRepositoryTagsResponse>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/tags',
           config: config,
@@ -589,7 +598,8 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
             'slug': slug
           },
           operationId: 'listRepositoryTags',
-          fromJsonRaw: (value) => ListRepositoryTagsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListRepositoryTagsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -607,52 +617,47 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<ListRepositoryTagsResponseTagsItem> listRepositoryTagsPaginated(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    ListRepositoryTagsSortBy? sortBy,
-    ListRepositoryTagsSortOrder? sortOrder,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listRepositoryTagsPages(
-      config,
-      idOrName: idOrName,
-      projectId: projectId,
-      limit: limit,
-      cursor: cursor,
-      sortBy: sortBy,
-      sortOrder: sortOrder,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  ListRepositoryTagsSortBy? sortBy,
+  ListRepositoryTagsSortOrder? sortOrder,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listRepositoryTagsPages(
+    config,
+    idOrName: idOrName,
+    projectId: projectId,
+    limit: limit,
+    cursor: cursor,
+    sortBy: sortBy,
+    sortOrder: sortOrder,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listRepositoryTagsPaginated], each with the answer it came in.
-Stream<SdkPage<ListRepositoryTagsResponse, ListRepositoryTagsResponseTagsItem>> listRepositoryTagsPages(
-  ClientConfig config,
-  {
-    required String idOrName,
-    required String projectId,
-    int? limit,
-    String? cursor,
-    ListRepositoryTagsSortBy? sortBy,
-    ListRepositoryTagsSortOrder? sortOrder,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+Stream<SdkPage<ListRepositoryTagsResponse, ListRepositoryTagsResponseTagsItem>>
+    listRepositoryTagsPages(
+  ClientConfig config, {
+  required String idOrName,
+  required String projectId,
+  int? limit,
+  String? cursor,
+  ListRepositoryTagsSortBy? sortBy,
+  ListRepositoryTagsSortOrder? sortOrder,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listRepositoryTags(
@@ -697,13 +702,15 @@ Future<GetRepositoryTagResponse> getRepositoryTag(ClientConfig config,
   validateLength('idOrName', idOrName, max: 255);
   validateLength('tag', tag, max: 255);
 
-  return (await sdkRequest<GetRepositoryTagResponse>('GET',
+  return (await sdkRequest<GetRepositoryTagResponse>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/tags/${SdkUtils.pathSegment('tag', tag)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepositoryTag',
-          fromJsonRaw: (value) => GetRepositoryTagResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRepositoryTagResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -732,13 +739,15 @@ Future<GetRepositoryImageResponse> getRepositoryImage(ClientConfig config,
   validateLength('idOrName', idOrName, max: 255);
   validateLength('imageIdOrDigest', imageIdOrDigest, max: 255);
 
-  return (await sdkRequest<GetRepositoryImageResponse>('GET',
+  return (await sdkRequest<GetRepositoryImageResponse>(
+          'GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/images/${SdkUtils.pathSegment('imageIdOrDigest', imageIdOrDigest)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepositoryImage',
-          fromJsonRaw: (value) => GetRepositoryImageResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetRepositoryImageResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -764,7 +773,8 @@ Future<dynamic> deleteRepositoryImage(ClientConfig config,
   validateLength('idOrName', idOrName, max: 255);
   validateLength('imageId', imageId, max: 255);
 
-  return (await sdkRequest<dynamic>('DELETE',
+  return (await sdkRequest<dynamic>(
+          'DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/images/${SdkUtils.pathSegment('imageId', imageId)}',
           config: config,
@@ -802,30 +812,35 @@ Future<Map<String, dynamic>> getRoot(ClientConfig config,
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [digest] Content-addressable digest (algorithm:hex).
-Future<void>
-    headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String digest,
-        RequestOptions? requestOptions}) async {
+Future<void> headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String digest,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<void>('HEAD',
+  return (await sdkRequest<void>(
+          'HEAD',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
+          operationId:
+              'headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
@@ -840,30 +855,35 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [digest] Content-addressable digest (algorithm:hex).
-Future<void>
-    getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String digest,
-        RequestOptions? requestOptions}) async {
+Future<void> getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String digest,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
+          operationId:
+              'getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
@@ -879,30 +899,35 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [digest] Content-addressable digest (algorithm:hex).
-Future<void>
-    deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String digest,
-        RequestOptions? requestOptions}) async {
+Future<void> deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String digest,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
+          operationId:
+              'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
@@ -918,30 +943,35 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [uuid] Blob upload session identifier.
-Future<void>
-    getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String uuid,
-        RequestOptions? requestOptions}) async {
+Future<void> getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String uuid,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
 
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           options: requestOptions))
       .data;
 }
@@ -957,30 +987,35 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [uuid] Blob upload session identifier.
-Future<void>
-    deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String uuid,
-        RequestOptions? requestOptions}) async {
+Future<void> deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String uuid,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
 
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           options: requestOptions))
       .data;
 }
@@ -997,29 +1032,34 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [uuid] Blob upload session identifier.
-Future<dynamic>
-    updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String uuid,
-        RequestOptions? requestOptions}) async {
+Future<dynamic> updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String uuid,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
 
-  return (await sdkRequest<dynamic>('PATCH',
+  return (await sdkRequest<dynamic>(
+          'PATCH',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
-          operationId: 'updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
@@ -1039,7 +1079,8 @@ Future<dynamic>
 /// [uuid] Blob upload session identifier.
 /// [digest] Content-addressable digest (algorithm:hex).
 Future<dynamic>
-    replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(ClientConfig config,
+    replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid(
+        ClientConfig config,
         {required String teamSlug,
         required String projectSlug,
         required String repositoryName,
@@ -1047,24 +1088,29 @@ Future<dynamic>
         required String digest,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('uuid', uuid, max: 40);
   sdkValidatePattern('uuid', uuid, '^[a-f0-9]{40}\$');
   validateLength('digest', digest, max: 255);
   sdkValidatePattern('digest', digest, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<dynamic>('PUT',
+  return (await sdkRequest<dynamic>(
+          'PUT',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           query: {'digest': digest},
-          operationId: 'replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
+          operationId:
+              'replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
@@ -1083,20 +1129,23 @@ Future<dynamic>
 /// [repositoryName] Single Docker repository name component.
 /// [mount] Digest of the blob to mount from another repository.
 /// [from] Source repository to mount the blob from.
-Future<dynamic>
-    createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        String? mount,
-        String? from,
-        RequestOptions? requestOptions}) async {
+Future<dynamic> createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    String? mount,
+    String? from,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   if (mount != null) {
     validateLength('mount', mount, max: 255);
     sdkValidatePattern('mount', mount, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
@@ -1110,14 +1159,16 @@ Future<dynamic>
     );
   }
 
-  return (await sdkRequest<dynamic>('POST',
+  return (await sdkRequest<dynamic>(
+          'POST',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
               '/uploads/',
           config: config,
           query: {'mount': mount, 'from': from},
-          operationId: 'createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads',
+          operationId:
+              'createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
@@ -1135,28 +1186,35 @@ Future<dynamic>
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Manifest reference: a tag or digest.
 Future<dynamic>
-    replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
+    replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+        ClientConfig config,
         {required String teamSlug,
         required String projectSlug,
         required String repositoryName,
         required String reference,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
+  sdkValidatePattern('reference', reference,
+      '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
 
-  return (await sdkRequest<dynamic>('PUT',
+  return (await sdkRequest<dynamic>(
+          'PUT',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
               '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
-          operationId: 'replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
@@ -1173,30 +1231,36 @@ Future<dynamic>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Manifest reference: a tag or digest.
-Future<void>
-    headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String reference,
-        RequestOptions? requestOptions}) async {
+Future<void> headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String reference,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
+  sdkValidatePattern('reference', reference,
+      '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
 
-  return (await sdkRequest<void>('HEAD',
+  return (await sdkRequest<void>(
+          'HEAD',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
               '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           options: requestOptions))
       .data;
 }
@@ -1211,30 +1275,36 @@ Future<void>
 /// [projectSlug] Single Docker repository project slug component.
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Manifest reference: a tag or digest.
-Future<void>
-    getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
-        {required String teamSlug,
-        required String projectSlug,
-        required String repositoryName,
-        required String reference,
-        RequestOptions? requestOptions}) async {
+Future<void> getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+    ClientConfig config,
+    {required String teamSlug,
+    required String projectSlug,
+    required String repositoryName,
+    required String reference,
+    RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
+  sdkValidatePattern('reference', reference,
+      '^(?:[a-zA-Z0-9_][a-zA-Z0-9._-]{0,127}|[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+)\$');
 
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
               '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
-          operationId: 'getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           options: requestOptions))
       .data;
 }
@@ -1249,28 +1319,35 @@ Future<void>
 /// [repositoryName] Single Docker repository name component.
 /// [reference] Content-addressable digest (algorithm:hex).
 Future<dynamic>
-    deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(ClientConfig config,
+    deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference(
+        ClientConfig config,
         {required String teamSlug,
         required String projectSlug,
         required String repositoryName,
         required String reference,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   validateLength('reference', reference, max: 255);
-  sdkValidatePattern('reference', reference, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
+  sdkValidatePattern(
+      'reference', reference, '^[A-Za-z0-9_+.-]+:[A-Fa-f0-9]+\$');
 
-  return (await sdkRequest<dynamic>('DELETE',
+  return (await sdkRequest<dynamic>(
+          'DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
               '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
-          operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
+          operationId:
+              'deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
@@ -1297,11 +1374,14 @@ Future<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>
         String? last,
         RequestOptions? requestOptions}) async {
   validateLength('teamSlug', teamSlug, max: 255);
-  sdkValidatePattern('teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'teamSlug', teamSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('projectSlug', projectSlug, max: 255);
-  sdkValidatePattern('projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
+  sdkValidatePattern(
+      'projectSlug', projectSlug, '^[a-z0-9](?:[a-z0-9-]{0,46}[a-z0-9])?\$');
   validateLength('repositoryName', repositoryName, max: 255);
-  sdkValidatePattern('repositoryName', repositoryName, '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
+  sdkValidatePattern('repositoryName', repositoryName,
+      '^[a-z0-9]+(?:(?:\\\\.|_|__|-+)[a-z0-9]+)*\$');
   if (n != null) {
     validateRange('n', n, min: 1, max: 1000);
   }
@@ -1309,14 +1389,18 @@ Future<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>
     validateLength('last', last, max: 1024);
   }
 
-  return (await sdkRequest<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>('GET',
+  return (await sdkRequest<
+              GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>(
+          'GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
               '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
               '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/tags/list',
           config: config,
           query: {'n': n, 'last': last},
           operationId: 'getByTeamSlugByProjectSlugByRepositoryNameTagsList',
-          fromJsonRaw: (value) => GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse
+                  .fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

@@ -3,33 +3,42 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-class ListVercelCiTaskDefinitionsInternalServerErrorError implements SdkJsonModel {
+class ListVercelCiTaskDefinitionsInternalServerErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiTaskDefinitionsInternalServerErrorError({required this.code, required this.message});
+  const ListVercelCiTaskDefinitionsInternalServerErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiTaskDefinitionsInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskDefinitionsInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskDefinitionsInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiTaskDefinitionsInternalServerError implements SdkJsonModel {
@@ -37,40 +46,49 @@ class ListVercelCiTaskDefinitionsInternalServerError implements SdkJsonModel {
 
   const ListVercelCiTaskDefinitionsInternalServerError({required this.error});
 
-  ListVercelCiTaskDefinitionsInternalServerError Function({
-    ListVercelCiTaskDefinitionsInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsInternalServerError Function(
+          {ListVercelCiTaskDefinitionsInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskDefinitionsInternalServerError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as ListVercelCiTaskDefinitionsInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskDefinitionsInternalServerError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as ListVercelCiTaskDefinitionsInternalServerErrorError,
+      );
 
-  factory ListVercelCiTaskDefinitionsInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsInternalServerError(
-    error: sdkRequired<ListVercelCiTaskDefinitionsInternalServerErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskDefinitionsInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsInternalServerError(
+            error: sdkRequired<
+                ListVercelCiTaskDefinitionsInternalServerErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskDefinitionsInternalServerErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class ListVercelCiTaskDefinitionsPermissionDeniedErrorError implements SdkJsonModel {
+class ListVercelCiTaskDefinitionsPermissionDeniedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiTaskDefinitionsPermissionDeniedErrorError({required this.code, required this.message});
+  const ListVercelCiTaskDefinitionsPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
   ListVercelCiTaskDefinitionsPermissionDeniedErrorError Function({
     String code,
@@ -80,22 +98,28 @@ class ListVercelCiTaskDefinitionsPermissionDeniedErrorError implements SdkJsonMo
   ListVercelCiTaskDefinitionsPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskDefinitionsPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskDefinitionsPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiTaskDefinitionsPermissionDeniedError implements SdkJsonModel {
@@ -103,33 +127,40 @@ class ListVercelCiTaskDefinitionsPermissionDeniedError implements SdkJsonModel {
 
   const ListVercelCiTaskDefinitionsPermissionDeniedError({required this.error});
 
-  ListVercelCiTaskDefinitionsPermissionDeniedError Function({
-    ListVercelCiTaskDefinitionsPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsPermissionDeniedError Function(
+          {ListVercelCiTaskDefinitionsPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskDefinitionsPermissionDeniedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as ListVercelCiTaskDefinitionsPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskDefinitionsPermissionDeniedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as ListVercelCiTaskDefinitionsPermissionDeniedErrorError,
+      );
 
-  factory ListVercelCiTaskDefinitionsPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsPermissionDeniedError(
-    error: sdkRequired<ListVercelCiTaskDefinitionsPermissionDeniedErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskDefinitionsPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsPermissionDeniedError(
+            error: sdkRequired<
+                ListVercelCiTaskDefinitionsPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskDefinitionsPermissionDeniedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class ListVercelCiTaskDefinitionsRateLimitErrorError implements SdkJsonModel {
@@ -157,28 +188,35 @@ class ListVercelCiTaskDefinitionsRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      ListVercelCiTaskDefinitionsRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 class ListVercelCiTaskDefinitionsRateLimitError implements SdkJsonModel {
@@ -186,34 +224,42 @@ class ListVercelCiTaskDefinitionsRateLimitError implements SdkJsonModel {
 
   const ListVercelCiTaskDefinitionsRateLimitError({required this.error});
 
-  ListVercelCiTaskDefinitionsRateLimitError Function({
-    ListVercelCiTaskDefinitionsRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsRateLimitError Function(
+          {ListVercelCiTaskDefinitionsRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskDefinitionsRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiTaskDefinitionsRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskDefinitionsRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiTaskDefinitionsRateLimitErrorError,
+      );
 
-  factory ListVercelCiTaskDefinitionsRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsRateLimitError(
-    error: sdkRequired<ListVercelCiTaskDefinitionsRateLimitErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsRateLimitError(
+            error: sdkRequired<ListVercelCiTaskDefinitionsRateLimitErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskDefinitionsRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand implements SdkJsonModel {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind kind;
+class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+    implements SdkJsonModel {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+      kind;
   final String command;
 
   const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand({
@@ -221,44 +267,61 @@ class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand imp
     required this.command,
   });
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand Function({
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind kind,
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+      Function({
+    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+        kind,
     String command,
   }) get copyWith => _copyWith;
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand _copyWith({
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+      _copyWith({
     Object? kind = sdkOmittedValue,
     Object? command = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind,
-    command: identical(command, sdkOmittedValue) ? this.command : command as String,
-  );
+  }) =>
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind,
+            command: identical(command, sdkOmittedValue)
+                ? this.command
+                : command as String,
+          );
 
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
-    kind: sdkRequired<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind>(
-      json['kind'] != null
-        ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    command: sdkRequired<String>(json['command'] as String?, 'command'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand(
+            kind: sdkRequired<
+                ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind>(
+              json['kind'] != null
+                  ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            command: sdkRequired<String>(json['command'] as String?, 'command'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-    'command': command,
-  };
+        'kind': kind.toJson(),
+        'command': command,
+      };
 }
 
-class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment implements SdkJsonModel {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind kind;
+class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+    implements SdkJsonModel {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+      kind;
   final String projectId;
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget target;
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+      target;
 
   const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment({
     required this.kind,
@@ -266,112 +329,155 @@ class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment 
     required this.target,
   });
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment Function({
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind kind,
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+      Function({
+    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+        kind,
     String projectId,
-    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget target,
+    ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+        target,
   }) get copyWith => _copyWith;
 
-  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment _copyWith({
+  ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+      _copyWith({
     Object? kind = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget,
-  );
+  }) =>
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget,
+          );
 
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
-    kind: sdkRequired<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind>(
-      json['kind'] != null
-        ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    target: sdkRequired<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget>(
-      json['target'] != null
-        ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment(
+            kind: sdkRequired<
+                ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind>(
+              json['kind'] != null
+                  ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            target: sdkRequired<
+                ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget>(
+              json['target'] != null
+                  ? ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-    'projectId': projectId,
-    'target': target.toJson(),
-  };
+        'kind': kind.toJson(),
+        'projectId': projectId,
+        'target': target.toJson(),
+      };
 }
 
-sealed class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation extends SdkUnion {
+sealed class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation
+    extends SdkUnion {
   const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation();
-  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation.fromJson(Object? json) {
+  factory ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation>(json, [
+      final closest = sdkClosestMember<
+              ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation>(
+          json, [
         () => ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(
-          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand.fromJson(json)
-        ),
+            ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+                .fromJson(json)),
         () => ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(
-          ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment.fromJson(json)
-        ),
+            ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation");
+    throw FormatException(
+        "No variant matched for ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation");
   }
 }
 
 final class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel
-  extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand value;
-  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommand
+      value;
+  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationCommandModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel
-  extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
-  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment value;
-  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation {
+  final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeployment
+      value;
+  const ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperationDeploymentModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-class ListVercelCiTaskDefinitionsUnauthorizedErrorError implements SdkJsonModel {
+class ListVercelCiTaskDefinitionsUnauthorizedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiTaskDefinitionsUnauthorizedErrorError({required this.code, required this.message});
+  const ListVercelCiTaskDefinitionsUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiTaskDefinitionsUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskDefinitionsUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskDefinitionsUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskDefinitionsUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskDefinitionsUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiTaskDefinitionsUnauthorizedError implements SdkJsonModel {
@@ -379,28 +485,35 @@ class ListVercelCiTaskDefinitionsUnauthorizedError implements SdkJsonModel {
 
   const ListVercelCiTaskDefinitionsUnauthorizedError({required this.error});
 
-  ListVercelCiTaskDefinitionsUnauthorizedError Function({
-    ListVercelCiTaskDefinitionsUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskDefinitionsUnauthorizedError Function(
+          {ListVercelCiTaskDefinitionsUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskDefinitionsUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskDefinitionsUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiTaskDefinitionsUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskDefinitionsUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiTaskDefinitionsUnauthorizedErrorError,
+      );
 
-  factory ListVercelCiTaskDefinitionsUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskDefinitionsUnauthorizedError(
-    error: sdkRequired<ListVercelCiTaskDefinitionsUnauthorizedErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskDefinitionsUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskDefinitionsUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskDefinitionsUnauthorizedError(
+            error:
+                sdkRequired<ListVercelCiTaskDefinitionsUnauthorizedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskDefinitionsUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

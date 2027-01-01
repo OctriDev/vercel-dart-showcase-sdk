@@ -4,7 +4,7 @@
 part of 'projects_list_projects_response.dart';
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? eq;
   final double? gt;
   final double? gte;
@@ -33,7 +33,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.suf,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject
+      Function({
     String? eq,
     double? gt,
     double? gte,
@@ -48,7 +49,8 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     String? suf,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject
+      _copyWith({
     Object? eq = sdkOmittedValue,
     Object? gt = sdkOmittedValue,
     Object? gte = sdkOmittedValue,
@@ -61,82 +63,97 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     Object? pre = sdkOmittedValue,
     Object? re = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    list: identical(list, sdkOmittedValue) ? this.list : list as String?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    re: identical(re, sdkOmittedValue) ? this.re : re as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String?,
+            gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+            gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+            inc: identical(inc, sdkOmittedValue)
+                ? this.inc
+                : inc as List<String>?,
+            list:
+                identical(list, sdkOmittedValue) ? this.list : list as String?,
+            lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+            lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+            neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+            ninc: identical(ninc, sdkOmittedValue)
+                ? this.ninc
+                : ninc as List<String>?,
+            pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+            re: identical(re, sdkOmittedValue) ? this.re : re as String?,
+            suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject(
-    eq: json['eq'] as String?,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    list: json['list'] as String?,
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    re: json['re'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject(
+            eq: json['eq'] as String?,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            list: json['list'] as String?,
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            re: json['re'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value,
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (list case final value?) 'list': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (re case final value?) 're': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value,
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (list case final value?) 'list': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (re case final value?) 're': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
 sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueString(json);
+      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueString(
+          json);
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObjectModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject.fromJson(json as Map<String, dynamic>)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueString
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue {
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue {
   final String value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueString(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObjectModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObject
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValueObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -3,116 +3,156 @@
 
 part of 'user.dart';
 
-class UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId implements SdkJsonModel {
+class UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId
+    implements SdkJsonModel {
   final String accessGroupId;
 
-  const UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId({required this.accessGroupId});
+  const UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId(
+      {required this.accessGroupId});
 
   UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId Function(
-    {String accessGroupId}
-  ) get copyWith => _copyWith;
+      {String accessGroupId}) get copyWith => _copyWith;
 
   UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId _copyWith(
-    {Object? accessGroupId = sdkOmittedValue}
-  ) => UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-  );
+          {Object? accessGroupId = sdkOmittedValue}) =>
+      UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+      );
 
-  factory UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-  ), json);
+  factory UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-  };
+        'accessGroupId': accessGroupId,
+      };
 }
 
-class UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles implements SdkJsonModel {
-  final List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem>? teamPermissions;
-  final List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem> teamRoles;
+class UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles
+    implements SdkJsonModel {
+  final List<
+          UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem>?
+      teamPermissions;
+  final List<
+          UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem>
+      teamRoles;
 
-  const UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles({this.teamPermissions, required this.teamRoles});
+  const UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles(
+      {this.teamPermissions, required this.teamRoles});
 
   UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles Function({
-    List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem>? teamPermissions,
-    List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem> teamRoles,
+    List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem>?
+        teamPermissions,
+    List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem>
+        teamRoles,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles _copyWith({
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles(
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    )
-      ? this.teamPermissions
-      : teamPermissions as List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem>?,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem>,
-  );
+  }) =>
+      UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles(
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<
+                UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem>?,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<
+                UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem>,
+      );
 
-  factory UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles(
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: sdkRequired<List<UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem>>(
-      (json['teamRoles'] as List?)?.map(
-        (e) => UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem.fromJson(e as String)
-      ).toList(),
-      'teamRoles',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles(
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamPermissionsItem
+                        .fromJson(e as String))
+                .toList(),
+            teamRoles: sdkRequired<
+                List<
+                    UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem>>(
+              (json['teamRoles'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithChoiceMapNextNextValueWithTeamRolesTeamRolesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'teamRoles',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
-  };
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        'teamRoles': teamRoles.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class UserEventPayloadWithChoiceMapNextNextValue extends SdkUnion {
   const UserEventPayloadWithChoiceMapNextNextValue();
   factory UserEventPayloadWithChoiceMapNextNextValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UserEventPayloadWithChoiceMapNextNextValue>(json, [
+      final closest =
+          sdkClosestMember<UserEventPayloadWithChoiceMapNextNextValue>(json, [
         () => UserEventPayloadWithChoiceMapNextNextValueAccessGroupId(
-          UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId
+                .fromJson(json)),
         () => UserEventPayloadWithChoiceMapNextNextValueTeamRoles(
-          UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     try {
       return UserEventPayloadWithChoiceMapNextNextValuePresetModel(
-        UserEventPayloadWithChoiceMapNextNextValuePreset.fromJson(json as String)
-      );
+          UserEventPayloadWithChoiceMapNextNextValuePreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceMapNextNextValue");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceMapNextNextValue");
   }
 }
 
-final class UserEventPayloadWithChoiceMapNextNextValueAccessGroupId extends UserEventPayloadWithChoiceMapNextNextValue {
+final class UserEventPayloadWithChoiceMapNextNextValueAccessGroupId
+    extends UserEventPayloadWithChoiceMapNextNextValue {
   final UserEventPayloadWithChoiceMapNextNextValueWithAccessGroupId value;
   const UserEventPayloadWithChoiceMapNextNextValueAccessGroupId(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceMapNextNextValueTeamRoles extends UserEventPayloadWithChoiceMapNextNextValue {
+final class UserEventPayloadWithChoiceMapNextNextValueTeamRoles
+    extends UserEventPayloadWithChoiceMapNextNextValue {
   final UserEventPayloadWithChoiceMapNextNextValueWithTeamRoles value;
   const UserEventPayloadWithChoiceMapNextNextValueTeamRoles(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceMapNextNextValuePresetModel extends UserEventPayloadWithChoiceMapNextNextValue {
+final class UserEventPayloadWithChoiceMapNextNextValuePresetModel
+    extends UserEventPayloadWithChoiceMapNextNextValue {
   final UserEventPayloadWithChoiceMapNextNextValuePreset value;
   const UserEventPayloadWithChoiceMapNextNextValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

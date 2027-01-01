@@ -5,9 +5,11 @@ part of 'projects_list_projects_response.dart';
 
 /// This object contains information related to the pagination of the current request using continuation tokens. Since
 /// CosmosDB doesn't support going to previous pages, only count and next are provided.
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext
+    implements SdkJsonModel {
   /// Amount of items in the current page.
   final double count;
+
   /// Continuation token that must be used to request the next page. Base32 encoded for safe URL transmission.
   final String? next;
 
@@ -16,58 +18,82 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStr
     required this.next,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext
+      Function({
     double count,
     String? next,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext
+      _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext(
+            count: identical(count, sdkOmittedValue)
+                ? this.count
+                : count as double,
+            next:
+                identical(next, sdkOmittedValue) ? this.next : next as String?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
-sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination>(json, [
+      final closest = sdkClosestMember<
+              ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination>(
+          json, [
         () => ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext(
-          ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext.fromJson(json)
-        ),
-        () => ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(Pagination.fromJson(json)),
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext
+                .fromJson(json)),
+        () =>
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(
+                Pagination.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination {
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination {
   final Pagination value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

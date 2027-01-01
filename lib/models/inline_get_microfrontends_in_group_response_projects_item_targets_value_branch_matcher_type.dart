@@ -6,322 +6,439 @@ part of 'inline.dart';
 // Inline operation models
 /// The type of matching to perform
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType
+          ._(value);
 
-  static const endswith = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType._('endsWith');
-  static const equals = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType._('equals');
-  static const startswith = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType._('startsWith');
+  static const endswith =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType
+          ._('endsWith');
+  static const equals =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType
+          ._('equals');
+  static const startswith =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType
+          ._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion
+          ._(value);
 
-  static const canceled = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._('canceled');
-  static const failed = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._('failed');
-  static const skipped = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._('skipped');
-  static const succeeded = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion._('succeeded');
+  static const canceled =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion
+          ._('canceled');
+  static const failed =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion
+          ._('failed');
+  static const skipped =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion
+          ._('skipped');
+  static const succeeded =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion
+          ._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(
+          value);
 
-  static const completed = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._('completed');
-  static const registered = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._('registered');
-  static const running = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._('running');
+  static const completed =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(
+          'completed');
+  static const registered =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(
+          'registered');
+  static const running =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState._(
+          'running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueChecksState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueForced &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._(value);
 
-  static const enterprise = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._('enterprise');
-  static const hobby = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._('hobby');
-  static const pro = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._('pro');
+  static const enterprise =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._(
+          'enterprise');
+  static const hobby =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._('hobby');
+  static const pro =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan._('pro');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePlan &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not preview comments are enabled for the deployment
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePreviewCommentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValuePrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          value);
 
-  static const blocked = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('BLOCKED');
-  static const building = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('BUILDING');
-  static const canceled = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('CANCELED');
-  static const error = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('ERROR');
-  static const initializing = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('INITIALIZING');
-  static const queued = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('QUEUED');
-  static const ready = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._('READY');
+  static const blocked =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'BLOCKED');
+  static const building =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'BUILDING');
+  static const canceled =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'CANCELED');
+  static const error =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'ERROR');
+  static const initializing =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'INITIALIZING');
+  static const queued =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'QUEUED');
+  static const ready =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState._(
+          'READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(
+          value);
 
-  static const promoted = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._('PROMOTED');
-  static const rolling = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._('ROLLING');
-  static const staged = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._('STAGED');
+  static const promoted =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(
+          'PROMOTED');
+  static const rolling =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(
+          'ROLLING');
+  static const staged =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate._(
+          'STAGED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueReadySubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType._(value);
 
-  static const lambdas = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType._('LAMBDAS');
+  static const lambdas =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType._('LAMBDAS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(
+          value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(
+          false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTargetsValueWithCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTier {
-
   final String value;
 
   const GetMicrofrontendsInGroupResponseProjectsItemTier._(this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTier.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTier._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTier.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTier._(value);
 
-  static const priority = GetMicrofrontendsInGroupResponseProjectsItemTier._('priority');
+  static const priority =
+      GetMicrofrontendsInGroupResponseProjectsItemTier._('priority');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetMicrofrontendsInGroupResponseProjectsItemTier && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetMicrofrontendsInGroupResponseProjectsItemTier &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

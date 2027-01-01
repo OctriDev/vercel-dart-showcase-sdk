@@ -5,11 +5,13 @@ part of 'environment.dart';
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser implements SdkJsonModel {
+class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser
+    implements SdkJsonModel {
   final String? avatar;
   final String id;
   final String? name;
-  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType type;
+  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType
+      type;
   final String username;
 
   const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser({
@@ -24,58 +26,77 @@ class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser implem
     String? avatar,
     String id,
     String? name,
-    CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType type,
+    CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType
+        type,
     String username,
   }) get copyWith => _copyWith;
 
-  CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser _copyWith({
+  CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser
+      _copyWith({
     Object? avatar = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser(
+            avatar: identical(avatar, sdkOmittedValue)
+                ? this.avatar
+                : avatar as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name:
+                identical(name, sdkOmittedValue) ? this.name : name as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType,
+            username: identical(username, sdkOmittedValue)
+                ? this.username
+                : username as String,
+          );
 
-  factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    type: sdkRequired<CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType>(
-      json['type'] != null
-        ? CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            type: sdkRequired<
+                CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType>(
+              json['type'] != null
+                  ? CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    'type': type.toJson(),
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        'type': type.toJson(),
+        'username': username,
+      };
 }
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp implements SdkJsonModel {
+class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp
+    implements SdkJsonModel {
   final String? avatar;
   final String id;
   final String name;
-  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType type;
+  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType
+      type;
 
   const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp({
     this.avatar,
@@ -96,124 +117,165 @@ class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp impleme
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType,
-  );
+  }) =>
+      CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType,
+      );
 
-  factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType>(
-      json['type'] != null
-        ? CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<
+                CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType>(
+              json['type'] != null
+                  ? CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    'name': name,
-    'type': type.toJson(),
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
-sealed class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal extends SdkUnion {
+sealed class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal
+    extends SdkUnion {
   const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal();
-  factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal.fromJson(Object? json) {
+  factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal>(json, [
+      final closest = sdkClosestMember<
+              CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal>(
+          json, [
         () => CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel(
-          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser.fromJson(json)
-        ),
+            CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser
+                .fromJson(json)),
         () => CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel(
-          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp.fromJson(json)
-        ),
+            CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal");
+    throw FormatException(
+        "No variant matched for CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal");
   }
 }
 
 final class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel
-  extends CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal {
-  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser value;
-  const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal {
+  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser
+      value;
+  const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel
-  extends CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal {
-  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp value;
-  const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal {
+  final CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp
+      value;
+  const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class CreateSharedEnvVariableResponseFailedItemErrorTarget extends SdkUnion {
+sealed class CreateSharedEnvVariableResponseFailedItemErrorTarget
+    extends SdkUnion {
   const CreateSharedEnvVariableResponseFailedItemErrorTarget();
-  factory CreateSharedEnvVariableResponseFailedItemErrorTarget.fromJson(Object? json) {
+  factory CreateSharedEnvVariableResponseFailedItemErrorTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return CreateSharedEnvVariableResponseFailedItemErrorTargetList(
-        json.map((item) => CreateSharedEnvVariableResponseFailedItemErrorTargetItem.fromJson(item as String)).toList()
-      );
+      return CreateSharedEnvVariableResponseFailedItemErrorTargetList(json
+          .map((item) =>
+              CreateSharedEnvVariableResponseFailedItemErrorTargetItem.fromJson(
+                  item as String))
+          .toList());
     }
     try {
       return CreateSharedEnvVariableResponseFailedItemErrorTargetPresetModel(
-        CreateSharedEnvVariableResponseFailedItemErrorTargetPreset.fromJson(json as String)
-      );
+          CreateSharedEnvVariableResponseFailedItemErrorTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateSharedEnvVariableResponseFailedItemErrorTarget");
+    throw FormatException(
+        "No variant matched for CreateSharedEnvVariableResponseFailedItemErrorTarget");
   }
 }
 
 final class CreateSharedEnvVariableResponseFailedItemErrorTargetList
-  extends CreateSharedEnvVariableResponseFailedItemErrorTarget {
+    extends CreateSharedEnvVariableResponseFailedItemErrorTarget {
   final List<CreateSharedEnvVariableResponseFailedItemErrorTargetItem> value;
   const CreateSharedEnvVariableResponseFailedItemErrorTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class CreateSharedEnvVariableResponseFailedItemErrorTargetPresetModel
-  extends CreateSharedEnvVariableResponseFailedItemErrorTarget {
+    extends CreateSharedEnvVariableResponseFailedItemErrorTarget {
   final CreateSharedEnvVariableResponseFailedItemErrorTargetPreset value;
-  const CreateSharedEnvVariableResponseFailedItemErrorTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateSharedEnvVariableResponseFailedItemErrorTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class CreateSharedEnvVariableResponseFailedItemErrorValue extends SdkUnion {
+sealed class CreateSharedEnvVariableResponseFailedItemErrorValue
+    extends SdkUnion {
   const CreateSharedEnvVariableResponseFailedItemErrorValue();
-  factory CreateSharedEnvVariableResponseFailedItemErrorValue.fromJson(Object? json) {
-    if (json is String) { return CreateSharedEnvVariableResponseFailedItemErrorValueString(json); }
-    if (json is List) {
-      return CreateSharedEnvVariableResponseFailedItemErrorValueList(
-        json.map((item) => CreateSharedEnvVariableResponseFailedItemErrorValueItem.fromJson(item as String)).toList()
-      );
+  factory CreateSharedEnvVariableResponseFailedItemErrorValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateSharedEnvVariableResponseFailedItemErrorValueString(json);
     }
-    throw FormatException("No variant matched for CreateSharedEnvVariableResponseFailedItemErrorValue");
+    if (json is List) {
+      return CreateSharedEnvVariableResponseFailedItemErrorValueList(json
+          .map((item) =>
+              CreateSharedEnvVariableResponseFailedItemErrorValueItem.fromJson(
+                  item as String))
+          .toList());
+    }
+    throw FormatException(
+        "No variant matched for CreateSharedEnvVariableResponseFailedItemErrorValue");
   }
 }
 
 final class CreateSharedEnvVariableResponseFailedItemErrorValueString
-  extends CreateSharedEnvVariableResponseFailedItemErrorValue {
+    extends CreateSharedEnvVariableResponseFailedItemErrorValue {
   final String value;
   const CreateSharedEnvVariableResponseFailedItemErrorValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSharedEnvVariableResponseFailedItemErrorValueList
-  extends CreateSharedEnvVariableResponseFailedItemErrorValue {
+    extends CreateSharedEnvVariableResponseFailedItemErrorValue {
   final List<CreateSharedEnvVariableResponseFailedItemErrorValueItem> value;
   const CreateSharedEnvVariableResponseFailedItemErrorValueList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }

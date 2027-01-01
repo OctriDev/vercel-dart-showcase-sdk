@@ -4,55 +4,77 @@
 part of 'integrations_get_configuration_response.dart';
 
 /// The configuration with the provided id
-class GetConfigurationResponseWithCreatedAtWithoutNotification implements SdkJsonModel {
+class GetConfigurationResponseWithCreatedAtWithoutNotification
+    implements SdkJsonModel {
   /// Historical parent installation from which acceptedPolicies were inherited. This is immutable provenance, not
   /// current authorization or relationship truth.
   final String? acceptedPoliciesInheritedFromInstallationId;
+
   /// A timestamp that tells you when the configuration was installed successfully
   final double? completedAt;
+
   /// A timestamp that tells you when the configuration was created
   final double createdAt;
+
   /// Record when the customer initited deletion, independent of whether `deleteRequestedAt` gets set.
   final double? customerDeleteRequestedAt;
+
   /// A timestamp that tells you when the configuration was deleted.
   final double? deletedAt;
+
   /// A timestamp that tells you when the configuration deletion has been started for cases when the deletion needs to
   /// be settled/approved by partners, such as when marketplace invoices have been paid.
   final double? deleteRequestedAt;
+
   /// A timestamp that tells you when the configuration was disabled. Note: Configurations can be disabled when the
   /// associated user loses access to a team. They do not function during this time until the configuration is
   /// 'transferred', meaning the associated user is changed to one with access to the team.
   final double? disabledAt;
-  final GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason? disabledReason;
+  final GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason?
+      disabledReason;
+
   /// An external identifier defined by the integration vendor.
   final String? externalId;
+
   /// The unique identifier of the configuration
   final String id;
+
   /// Defines the installation type. - 'external' integrations are installed via the existing integrations flow -
   /// 'marketplace' integrations are natively installed: - when accepting the TOS of a partner during the store creation
   /// process - if undefined, assume 'external'
-  final GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType? installationType;
+  final GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType?
+      installationType;
+
   /// The unique identifier of the app the configuration was created for
   final String integrationId;
+
   /// The user or team ID that owns the configuration
   final String ownerId;
+
   /// When a configuration is limited to access certain projects, this will contain each of the project ID it is allowed
   /// to access. If it is not defined, the configuration has full access.
   final List<String>? projects;
+
   /// The resources that are allowed to be accessed by the configuration.
   final List<String> scopes;
+
   /// The slug of the integration the configuration is created for.
   final String slug;
+
   /// Source defines where the configuration was installed from. It is used to analyze user engagement for integration
   /// installations in product metrics.
   final GetConfigurationResponseWithCreatedAtWithoutNotificationSource? source;
+
   /// The configuration status. Optional. If not defined, assume 'ready'.
   final GetConfigurationResponseWithCreatedAtWithoutNotificationStatus? status;
+
   /// When the configuration was created for a team, this will show the ID of the team.
   final String? teamId;
   final GetConfigurationResponseWithCreatedAtWithoutNotificationType type;
+
   /// A timestamp that tells you when the configuration was updated.
   final double updatedAt;
+
   /// The ID of the user that created the configuration.
   final String userId;
 
@@ -89,10 +111,12 @@ class GetConfigurationResponseWithCreatedAtWithoutNotification implements SdkJso
     double? deletedAt,
     double? deleteRequestedAt,
     double? disabledAt,
-    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason? disabledReason,
+    GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason?
+        disabledReason,
     String? externalId,
     String id,
-    GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType? installationType,
+    GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType?
+        installationType,
     String integrationId,
     String ownerId,
     List<String>? projects,
@@ -129,123 +153,184 @@ class GetConfigurationResponseWithCreatedAtWithoutNotification implements SdkJso
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
-  }) => GetConfigurationResponseWithCreatedAtWithoutNotification(
-    acceptedPoliciesInheritedFromInstallationId: identical(
-      acceptedPoliciesInheritedFromInstallationId,
-      sdkOmittedValue,
-    ) ? this.acceptedPoliciesInheritedFromInstallationId : acceptedPoliciesInheritedFromInstallationId as String?,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    customerDeleteRequestedAt: identical(
-      customerDeleteRequestedAt,
-      sdkOmittedValue,
-    ) ? this.customerDeleteRequestedAt : customerDeleteRequestedAt as double?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deleteRequestedAt: identical(
-      deleteRequestedAt,
-      sdkOmittedValue,
-    ) ? this.deleteRequestedAt : deleteRequestedAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    disabledReason: identical(
-      disabledReason,
-      sdkOmittedValue,
-    ) ? this.disabledReason : disabledReason as GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    installationType: identical(
-      installationType,
-      sdkOmittedValue,
-    )
-      ? this.installationType
-      : installationType as GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType?,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projects: identical(projects, sdkOmittedValue) ? this.projects : projects as List<String>?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as GetConfigurationResponseWithCreatedAtWithoutNotificationSource?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationResponseWithCreatedAtWithoutNotificationStatus?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetConfigurationResponseWithCreatedAtWithoutNotificationType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
-  );
+  }) =>
+      GetConfigurationResponseWithCreatedAtWithoutNotification(
+        acceptedPoliciesInheritedFromInstallationId: identical(
+          acceptedPoliciesInheritedFromInstallationId,
+          sdkOmittedValue,
+        )
+            ? this.acceptedPoliciesInheritedFromInstallationId
+            : acceptedPoliciesInheritedFromInstallationId as String?,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        customerDeleteRequestedAt: identical(
+          customerDeleteRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.customerDeleteRequestedAt
+            : customerDeleteRequestedAt as double?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deleteRequestedAt: identical(
+          deleteRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.deleteRequestedAt
+            : deleteRequestedAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        disabledReason: identical(
+          disabledReason,
+          sdkOmittedValue,
+        )
+            ? this.disabledReason
+            : disabledReason
+                as GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        installationType: identical(
+          installationType,
+          sdkOmittedValue,
+        )
+            ? this.installationType
+            : installationType
+                as GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType?,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projects: identical(projects, sdkOmittedValue)
+            ? this.projects
+            : projects as List<String>?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source
+                as GetConfigurationResponseWithCreatedAtWithoutNotificationSource?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationResponseWithCreatedAtWithoutNotificationStatus?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetConfigurationResponseWithCreatedAtWithoutNotificationType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        userId:
+            identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+      );
 
-  factory GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithCreatedAtWithoutNotification(
-    acceptedPoliciesInheritedFromInstallationId: json['acceptedPoliciesInheritedFromInstallationId'] as String?,
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    customerDeleteRequestedAt: (json['customerDeleteRequestedAt'] as num?)?.toDouble(),
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deleteRequestedAt: (json['deleteRequestedAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    disabledReason: json['disabledReason'] != null
-      ? GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason.fromJson(json['disabledReason'] as String)
-      : null,
-    externalId: json['externalId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    installationType: json['installationType'] != null
-      ? GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType.fromJson(json['installationType'] as String)
-      : null,
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projects: (json['projects'] as List?)?.map((e) => e as String).toList(),
-    scopes: sdkRequired<List<String>>((json['scopes'] as List?)?.map((e) => e as String).toList(), 'scopes'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    source: json['source'] != null
-      ? GetConfigurationResponseWithCreatedAtWithoutNotificationSource.fromJson(json['source'] as String)
-      : null,
-    status: json['status'] != null
-      ? GetConfigurationResponseWithCreatedAtWithoutNotificationStatus.fromJson(json['status'] as String)
-      : null,
-    teamId: json['teamId'] as String?,
-    type: sdkRequired<GetConfigurationResponseWithCreatedAtWithoutNotificationType>(
-      json['type'] != null
-        ? GetConfigurationResponseWithCreatedAtWithoutNotificationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
-  ), json);
+  factory GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithCreatedAtWithoutNotification(
+            acceptedPoliciesInheritedFromInstallationId:
+                json['acceptedPoliciesInheritedFromInstallationId'] as String?,
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            customerDeleteRequestedAt:
+                (json['customerDeleteRequestedAt'] as num?)?.toDouble(),
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deleteRequestedAt: (json['deleteRequestedAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            disabledReason: json['disabledReason'] != null
+                ? GetConfigurationResponseWithCreatedAtWithoutNotificationDisabledReason
+                    .fromJson(json['disabledReason'] as String)
+                : null,
+            externalId: json['externalId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            installationType: json['installationType'] != null
+                ? GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType
+                    .fromJson(json['installationType'] as String)
+                : null,
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projects:
+                (json['projects'] as List?)?.map((e) => e as String).toList(),
+            scopes: sdkRequired<List<String>>(
+                (json['scopes'] as List?)?.map((e) => e as String).toList(),
+                'scopes'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            source: json['source'] != null
+                ? GetConfigurationResponseWithCreatedAtWithoutNotificationSource
+                    .fromJson(json['source'] as String)
+                : null,
+            status: json['status'] != null
+                ? GetConfigurationResponseWithCreatedAtWithoutNotificationStatus
+                    .fromJson(json['status'] as String)
+                : null,
+            teamId: json['teamId'] as String?,
+            type: sdkRequired<
+                GetConfigurationResponseWithCreatedAtWithoutNotificationType>(
+              json['type'] != null
+                  ? GetConfigurationResponseWithCreatedAtWithoutNotificationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (
-      acceptedPoliciesInheritedFromInstallationId case final value?
-    ) 'acceptedPoliciesInheritedFromInstallationId': value,
-    if (completedAt case final value?) 'completedAt': value,
-    'createdAt': createdAt,
-    if (customerDeleteRequestedAt case final value?) 'customerDeleteRequestedAt': value,
-    if (deletedAt case final value?) 'deletedAt': value,
-    if (deleteRequestedAt case final value?) 'deleteRequestedAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (disabledReason case final value?) 'disabledReason': value.toJson(),
-    if (externalId case final value?) 'externalId': value,
-    'id': id,
-    if (installationType case final value?) 'installationType': value.toJson(),
-    'integrationId': integrationId,
-    'ownerId': ownerId,
-    if (projects case final value?) 'projects': value,
-    'scopes': scopes,
-    'slug': slug,
-    if (source case final value?) 'source': value.toJson(),
-    if (status case final value?) 'status': value.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-    'userId': userId,
-  };
+        if (acceptedPoliciesInheritedFromInstallationId case final value?)
+          'acceptedPoliciesInheritedFromInstallationId': value,
+        if (completedAt case final value?) 'completedAt': value,
+        'createdAt': createdAt,
+        if (customerDeleteRequestedAt case final value?)
+          'customerDeleteRequestedAt': value,
+        if (deletedAt case final value?) 'deletedAt': value,
+        if (deleteRequestedAt case final value?) 'deleteRequestedAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (disabledReason case final value?) 'disabledReason': value.toJson(),
+        if (externalId case final value?) 'externalId': value,
+        'id': id,
+        if (installationType case final value?)
+          'installationType': value.toJson(),
+        'integrationId': integrationId,
+        'ownerId': ownerId,
+        if (projects case final value?) 'projects': value,
+        'scopes': scopes,
+        'slug': slug,
+        if (source case final value?) 'source': value.toJson(),
+        if (status case final value?) 'status': value.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+        'userId': userId,
+      };
 }
 
 /// A configuration represents information about a single installation of an integration within an individual or team
@@ -254,51 +339,72 @@ class GetConfigurationResponseWithOptionalCreatedAt implements SdkJsonModel {
   /// Historical parent installation from which acceptedPolicies were inherited. This is immutable provenance, not
   /// current authorization or relationship truth.
   final String? acceptedPoliciesInheritedFromInstallationId;
+
   /// A timestamp that tells you when the configuration was installed successfully
   final double? completedAt;
+
   /// A timestamp that tells you when the configuration was created
   final double? createdAt;
+
   /// Record when the customer initited deletion, independent of whether `deleteRequestedAt` gets set.
   final double? customerDeleteRequestedAt;
+
   /// A timestamp that tells you when the configuration was deleted.
   final double? deletedAt;
+
   /// A timestamp that tells you when the configuration deletion has been started for cases when the deletion needs to
   /// be settled/approved by partners, such as when marketplace invoices have been paid.
   final double? deleteRequestedAt;
+
   /// A timestamp that tells you when the configuration was disabled. Note: Configurations can be disabled when the
   /// associated user loses access to a team. They do not function during this time until the configuration is
   /// 'transferred', meaning the associated user is changed to one with access to the team.
   final double? disabledAt;
-  final GetConfigurationResponseWithOptionalCreatedAtDisabledReason? disabledReason;
+  final GetConfigurationResponseWithOptionalCreatedAtDisabledReason?
+      disabledReason;
+
   /// An external identifier defined by the integration vendor.
   final String? externalId;
+
   /// The unique identifier of the configuration
   final String? id;
+
   /// Defines the installation type. - 'external' integrations are installed via the existing integrations flow -
   /// 'marketplace' integrations are natively installed: - when accepting the TOS of a partner during the store creation
   /// process - if undefined, assume 'external'
-  final GetConfigurationResponseWithOptionalCreatedAtInstallationType? installationType;
+  final GetConfigurationResponseWithOptionalCreatedAtInstallationType?
+      installationType;
+
   /// The unique identifier of the app the configuration was created for
   final String? integrationId;
+
   /// The user or team ID that owns the configuration
   final String? ownerId;
+
   /// When a configuration is limited to access certain projects, this will contain each of the project ID it is allowed
   /// to access. If it is not defined, the configuration has full access.
   final List<String>? projects;
+
   /// The resources that are allowed to be accessed by the configuration.
   final List<String>? scopes;
+
   /// The slug of the integration the configuration is created for.
   final String? slug;
+
   /// Source defines where the configuration was installed from. It is used to analyze user engagement for integration
   /// installations in product metrics.
   final GetConfigurationResponseWithOptionalCreatedAtSource? source;
+
   /// The configuration status. Optional. If not defined, assume 'ready'.
   final GetConfigurationResponseWithOptionalCreatedAtStatus? status;
+
   /// When the configuration was created for a team, this will show the ID of the team.
   final String? teamId;
   final GetConfigurationResponseWithOptionalCreatedAtType? type;
+
   /// A timestamp that tells you when the configuration was updated.
   final double? updatedAt;
+
   /// The ID of the user that created the configuration.
   final String? userId;
 
@@ -338,7 +444,8 @@ class GetConfigurationResponseWithOptionalCreatedAt implements SdkJsonModel {
     GetConfigurationResponseWithOptionalCreatedAtDisabledReason? disabledReason,
     String? externalId,
     String? id,
-    GetConfigurationResponseWithOptionalCreatedAtInstallationType? installationType,
+    GetConfigurationResponseWithOptionalCreatedAtInstallationType?
+        installationType,
     String? integrationId,
     String? ownerId,
     List<String>? projects,
@@ -375,115 +482,170 @@ class GetConfigurationResponseWithOptionalCreatedAt implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
-  }) => GetConfigurationResponseWithOptionalCreatedAt(
-    acceptedPoliciesInheritedFromInstallationId: identical(
-      acceptedPoliciesInheritedFromInstallationId,
-      sdkOmittedValue,
-    ) ? this.acceptedPoliciesInheritedFromInstallationId : acceptedPoliciesInheritedFromInstallationId as String?,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customerDeleteRequestedAt: identical(
-      customerDeleteRequestedAt,
-      sdkOmittedValue,
-    ) ? this.customerDeleteRequestedAt : customerDeleteRequestedAt as double?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deleteRequestedAt: identical(
-      deleteRequestedAt,
-      sdkOmittedValue,
-    ) ? this.deleteRequestedAt : deleteRequestedAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    disabledReason: identical(
-      disabledReason,
-      sdkOmittedValue,
-    ) ? this.disabledReason : disabledReason as GetConfigurationResponseWithOptionalCreatedAtDisabledReason?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    installationType: identical(
-      installationType,
-      sdkOmittedValue,
-    ) ? this.installationType : installationType as GetConfigurationResponseWithOptionalCreatedAtInstallationType?,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
-    projects: identical(projects, sdkOmittedValue) ? this.projects : projects as List<String>?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<String>?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as GetConfigurationResponseWithOptionalCreatedAtSource?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationResponseWithOptionalCreatedAtStatus?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetConfigurationResponseWithOptionalCreatedAtType?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-  );
+  }) =>
+      GetConfigurationResponseWithOptionalCreatedAt(
+        acceptedPoliciesInheritedFromInstallationId: identical(
+          acceptedPoliciesInheritedFromInstallationId,
+          sdkOmittedValue,
+        )
+            ? this.acceptedPoliciesInheritedFromInstallationId
+            : acceptedPoliciesInheritedFromInstallationId as String?,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customerDeleteRequestedAt: identical(
+          customerDeleteRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.customerDeleteRequestedAt
+            : customerDeleteRequestedAt as double?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deleteRequestedAt: identical(
+          deleteRequestedAt,
+          sdkOmittedValue,
+        )
+            ? this.deleteRequestedAt
+            : deleteRequestedAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        disabledReason: identical(
+          disabledReason,
+          sdkOmittedValue,
+        )
+            ? this.disabledReason
+            : disabledReason
+                as GetConfigurationResponseWithOptionalCreatedAtDisabledReason?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        installationType: identical(
+          installationType,
+          sdkOmittedValue,
+        )
+            ? this.installationType
+            : installationType
+                as GetConfigurationResponseWithOptionalCreatedAtInstallationType?,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String?,
+        projects: identical(projects, sdkOmittedValue)
+            ? this.projects
+            : projects as List<String>?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<String>?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source as GetConfigurationResponseWithOptionalCreatedAtSource?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as GetConfigurationResponseWithOptionalCreatedAtStatus?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetConfigurationResponseWithOptionalCreatedAtType?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+      );
 
-  factory GetConfigurationResponseWithOptionalCreatedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationResponseWithOptionalCreatedAt(
-    acceptedPoliciesInheritedFromInstallationId: json['acceptedPoliciesInheritedFromInstallationId'] as String?,
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customerDeleteRequestedAt: (json['customerDeleteRequestedAt'] as num?)?.toDouble(),
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deleteRequestedAt: (json['deleteRequestedAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    disabledReason: json['disabledReason'] != null
-      ? GetConfigurationResponseWithOptionalCreatedAtDisabledReason.fromJson(json['disabledReason'] as String)
-      : null,
-    externalId: json['externalId'] as String?,
-    id: json['id'] as String?,
-    installationType: json['installationType'] != null
-      ? GetConfigurationResponseWithOptionalCreatedAtInstallationType.fromJson(json['installationType'] as String)
-      : null,
-    integrationId: json['integrationId'] as String?,
-    ownerId: json['ownerId'] as String?,
-    projects: (json['projects'] as List?)?.map((e) => e as String).toList(),
-    scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
-    slug: json['slug'] as String?,
-    source: json['source'] != null
-      ? GetConfigurationResponseWithOptionalCreatedAtSource.fromJson(json['source'] as String)
-      : null,
-    status: json['status'] != null
-      ? GetConfigurationResponseWithOptionalCreatedAtStatus.fromJson(json['status'] as String)
-      : null,
-    teamId: json['teamId'] as String?,
-    type: json['type'] != null
-      ? GetConfigurationResponseWithOptionalCreatedAtType.fromJson(json['type'] as String)
-      : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    userId: json['userId'] as String?,
-  ), json);
+  factory GetConfigurationResponseWithOptionalCreatedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationResponseWithOptionalCreatedAt(
+            acceptedPoliciesInheritedFromInstallationId:
+                json['acceptedPoliciesInheritedFromInstallationId'] as String?,
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customerDeleteRequestedAt:
+                (json['customerDeleteRequestedAt'] as num?)?.toDouble(),
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deleteRequestedAt: (json['deleteRequestedAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            disabledReason: json['disabledReason'] != null
+                ? GetConfigurationResponseWithOptionalCreatedAtDisabledReason
+                    .fromJson(json['disabledReason'] as String)
+                : null,
+            externalId: json['externalId'] as String?,
+            id: json['id'] as String?,
+            installationType: json['installationType'] != null
+                ? GetConfigurationResponseWithOptionalCreatedAtInstallationType
+                    .fromJson(json['installationType'] as String)
+                : null,
+            integrationId: json['integrationId'] as String?,
+            ownerId: json['ownerId'] as String?,
+            projects:
+                (json['projects'] as List?)?.map((e) => e as String).toList(),
+            scopes: (json['scopes'] as List?)?.map((e) => e as String).toList(),
+            slug: json['slug'] as String?,
+            source: json['source'] != null
+                ? GetConfigurationResponseWithOptionalCreatedAtSource.fromJson(
+                    json['source'] as String)
+                : null,
+            status: json['status'] != null
+                ? GetConfigurationResponseWithOptionalCreatedAtStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            teamId: json['teamId'] as String?,
+            type: json['type'] != null
+                ? GetConfigurationResponseWithOptionalCreatedAtType.fromJson(
+                    json['type'] as String)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            userId: json['userId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (
-      acceptedPoliciesInheritedFromInstallationId case final value?
-    ) 'acceptedPoliciesInheritedFromInstallationId': value,
-    if (completedAt case final value?) 'completedAt': value,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customerDeleteRequestedAt case final value?) 'customerDeleteRequestedAt': value,
-    if (deletedAt case final value?) 'deletedAt': value,
-    if (deleteRequestedAt case final value?) 'deleteRequestedAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (disabledReason case final value?) 'disabledReason': value.toJson(),
-    if (externalId case final value?) 'externalId': value,
-    if (id case final value?) 'id': value,
-    if (installationType case final value?) 'installationType': value.toJson(),
-    if (integrationId case final value?) 'integrationId': value,
-    if (ownerId case final value?) 'ownerId': value,
-    if (projects case final value?) 'projects': value,
-    if (scopes case final value?) 'scopes': value,
-    if (slug case final value?) 'slug': value,
-    if (source case final value?) 'source': value.toJson(),
-    if (status case final value?) 'status': value.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    if (type case final value?) 'type': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (userId case final value?) 'userId': value,
-  };
+        if (acceptedPoliciesInheritedFromInstallationId case final value?)
+          'acceptedPoliciesInheritedFromInstallationId': value,
+        if (completedAt case final value?) 'completedAt': value,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customerDeleteRequestedAt case final value?)
+          'customerDeleteRequestedAt': value,
+        if (deletedAt case final value?) 'deletedAt': value,
+        if (deleteRequestedAt case final value?) 'deleteRequestedAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (disabledReason case final value?) 'disabledReason': value.toJson(),
+        if (externalId case final value?) 'externalId': value,
+        if (id case final value?) 'id': value,
+        if (installationType case final value?)
+          'installationType': value.toJson(),
+        if (integrationId case final value?) 'integrationId': value,
+        if (ownerId case final value?) 'ownerId': value,
+        if (projects case final value?) 'projects': value,
+        if (scopes case final value?) 'scopes': value,
+        if (slug case final value?) 'slug': value,
+        if (source case final value?) 'source': value.toJson(),
+        if (status case final value?) 'status': value.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        if (type case final value?) 'type': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (userId case final value?) 'userId': value,
+      };
 }
 
 sealed class GetConfigurationResponse extends SdkUnion {
@@ -491,34 +653,43 @@ sealed class GetConfigurationResponse extends SdkUnion {
   factory GetConfigurationResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetConfigurationResponse>(json, [
-        () => GetConfigurationResponseWithNotificationModel(GetConfigurationResponseWithNotification.fromJson(json)),
+        () => GetConfigurationResponseWithNotificationModel(
+            GetConfigurationResponseWithNotification.fromJson(json)),
         () => GetConfigurationResponseWithCreatedAtWithoutNotificationModel(
-          GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(json)
-        ),
+            GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(
+                json)),
         () => GetConfigurationResponseWithOptionalCreatedAtModel(
-          GetConfigurationResponseWithOptionalCreatedAt.fromJson(json)
-        ),
+            GetConfigurationResponseWithOptionalCreatedAt.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for GetConfigurationResponse");
   }
 }
 
-final class GetConfigurationResponseWithNotificationModel extends GetConfigurationResponse {
+final class GetConfigurationResponseWithNotificationModel
+    extends GetConfigurationResponse {
   final GetConfigurationResponseWithNotification value;
   const GetConfigurationResponseWithNotificationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetConfigurationResponseWithCreatedAtWithoutNotificationModel extends GetConfigurationResponse {
+final class GetConfigurationResponseWithCreatedAtWithoutNotificationModel
+    extends GetConfigurationResponse {
   final GetConfigurationResponseWithCreatedAtWithoutNotification value;
-  const GetConfigurationResponseWithCreatedAtWithoutNotificationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetConfigurationResponseWithCreatedAtWithoutNotificationModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetConfigurationResponseWithOptionalCreatedAtModel extends GetConfigurationResponse {
+final class GetConfigurationResponseWithOptionalCreatedAtModel
+    extends GetConfigurationResponse {
   final GetConfigurationResponseWithOptionalCreatedAt value;
   const GetConfigurationResponseWithOptionalCreatedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -4,76 +4,86 @@
 part of 'integrations_get_configuration_products.dart';
 
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject
+      Function({String expr}) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled
-  extends SdkUnion {
+    extends SdkUnion {
   const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled();
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled.fromJson(Object? json) {
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled.fromJson(
+      Object? json) {
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObjectModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalseModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalse.fromJson(json as bool)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalse
+              .fromJson(json as bool));
     } catch (_) {}
     try {
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreateModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreate.fromJson(json as String)
-      );
+          GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreate
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled"
-    );
+        "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled");
   }
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObjectModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObject
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalseModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalse value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalse
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreateModel
-  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled {
-  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreate value;
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreateModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabled {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreate
+      value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiDisabledPresetWithCreateModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -13,14 +13,17 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetObservabilityConfigurationProjectsResponse> getObservabilityConfigurationProjects(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<GetObservabilityConfigurationProjectsResponse>
+    getObservabilityConfigurationProjects(ClientConfig config,
+        {String? teamId, String? slug, RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetObservabilityConfigurationProjectsResponse>(
           'GET', '/v1/observability/manage/configuration/projects',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getObservabilityConfigurationProjects',
-          fromJsonRaw: (value) => GetObservabilityConfigurationProjectsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetObservabilityConfigurationProjectsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -41,14 +44,17 @@ Future<UpdateObservabilityConfigurationProjectResponse>
         String? teamId,
         String? slug,
         RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateObservabilityConfigurationProjectResponse>('PUT',
+  return (await sdkRequest<UpdateObservabilityConfigurationProjectResponse>(
+          'PUT',
           '/v1/observability/manage/configuration/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'disabled': disabled},
           operationId: 'updateObservabilityConfigurationProject',
-          fromJsonRaw: (value) => UpdateObservabilityConfigurationProjectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateObservabilityConfigurationProjectResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -123,29 +129,35 @@ Future<Map<String, dynamic>> createObservabilityQuery(ClientConfig config,
 
 /// Retrieves the available Observability metrics schema. Use the metric IDs and descriptions in the returned list to
 /// identify metrics for querying.
-Future<GetObservabilitySchemaResponse> getObservabilitySchema(ClientConfig config,
+Future<GetObservabilitySchemaResponse> getObservabilitySchema(
+    ClientConfig config,
     {RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetObservabilitySchemaResponse>(
           'GET', '/v2/observability/schema',
           config: config,
           operationId: 'getObservabilitySchema',
-          fromJsonRaw: (value) => GetObservabilitySchemaResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetObservabilitySchemaResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
 
 /// Retrieves the Observability schema for a specific metric. Supply `metricId` to get the metric's supported
 /// aggregations, dimensions, unit, and default aggregation.
-Future<List<GetObservabilitySchemaByMetricIdResponseItem>> getObservabilitySchemaByMetricId(ClientConfig config,
-    {required String metricId, RequestOptions? requestOptions}) async {
-  return (await sdkRequest<List<GetObservabilitySchemaByMetricIdResponseItem>>('GET',
+Future<List<GetObservabilitySchemaByMetricIdResponseItem>>
+    getObservabilitySchemaByMetricId(ClientConfig config,
+        {required String metricId, RequestOptions? requestOptions}) async {
+  return (await sdkRequest<List<GetObservabilitySchemaByMetricIdResponseItem>>(
+          'GET',
           '/v2/observability/schema'
               '/${SdkUtils.pathSegment('metricId', metricId)}',
           config: config,
           operationId: 'getObservabilitySchemaByMetricId',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GetObservabilitySchemaByMetricIdResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) =>
+                  GetObservabilitySchemaByMetricIdResponseItem.fromJson(
+                      item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }

@@ -37,37 +37,54 @@ class UserEventPayloadWithOptionalRedirectAndTarget implements SdkJsonModel {
     Object? redirect = sdkOmittedValue,
     Object? redirectStatusCode = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalRedirectAndTarget(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      UserEventPayloadWithOptionalRedirectAndTarget(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode as double?,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory UserEventPayloadWithOptionalRedirectAndTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalRedirectAndTarget(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: (json['redirectStatusCode'] as num?)?.toDouble(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory UserEventPayloadWithOptionalRedirectAndTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalRedirectAndTarget(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode:
+                (json['redirectStatusCode'] as num?)?.toDouble(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'projectId': projectId,
-    'projectName': projectName,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value,
-    'target': target,
-  };
+        'domain': domain,
+        'projectId': projectId,
+        'projectName': projectName,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?) 'redirectStatusCode': value,
+        'target': target,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -100,35 +117,53 @@ class UserEventPayloadWithOldProjectId implements SdkJsonModel {
     Object? newProjectName = sdkOmittedValue,
     Object? oldProjectId = sdkOmittedValue,
     Object? oldProjectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOldProjectId(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    newProjectId: identical(newProjectId, sdkOmittedValue) ? this.newProjectId : newProjectId as String,
-    newProjectName: identical(newProjectName, sdkOmittedValue) ? this.newProjectName : newProjectName as String,
-    oldProjectId: identical(oldProjectId, sdkOmittedValue) ? this.oldProjectId : oldProjectId as String,
-    oldProjectName: identical(oldProjectName, sdkOmittedValue) ? this.oldProjectName : oldProjectName as String,
-  );
+  }) =>
+      UserEventPayloadWithOldProjectId(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        newProjectId: identical(newProjectId, sdkOmittedValue)
+            ? this.newProjectId
+            : newProjectId as String,
+        newProjectName: identical(newProjectName, sdkOmittedValue)
+            ? this.newProjectName
+            : newProjectName as String,
+        oldProjectId: identical(oldProjectId, sdkOmittedValue)
+            ? this.oldProjectId
+            : oldProjectId as String,
+        oldProjectName: identical(oldProjectName, sdkOmittedValue)
+            ? this.oldProjectName
+            : oldProjectName as String,
+      );
 
-  factory UserEventPayloadWithOldProjectId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOldProjectId(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    newProjectId: sdkRequired<String>(json['newProjectId'] as String?, 'newProjectId'),
-    newProjectName: sdkRequired<String>(json['newProjectName'] as String?, 'newProjectName'),
-    oldProjectId: sdkRequired<String>(json['oldProjectId'] as String?, 'oldProjectId'),
-    oldProjectName: sdkRequired<String>(json['oldProjectName'] as String?, 'oldProjectName'),
-  ), json);
+  factory UserEventPayloadWithOldProjectId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOldProjectId(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            newProjectId: sdkRequired<String>(
+                json['newProjectId'] as String?, 'newProjectId'),
+            newProjectName: sdkRequired<String>(
+                json['newProjectName'] as String?, 'newProjectName'),
+            oldProjectId: sdkRequired<String>(
+                json['oldProjectId'] as String?, 'oldProjectId'),
+            oldProjectName: sdkRequired<String>(
+                json['oldProjectName'] as String?, 'oldProjectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'newProjectId': newProjectId,
-    'newProjectName': newProjectName,
-    'oldProjectId': oldProjectId,
-    'oldProjectName': oldProjectName,
-  };
+        'domain': domain,
+        'newProjectId': newProjectId,
+        'newProjectName': newProjectName,
+        'oldProjectId': oldProjectId,
+        'oldProjectName': oldProjectName,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOptionalRedirectWithoutTarget implements SdkJsonModel {
+class UserEventPayloadWithOptionalRedirectWithoutTarget
+    implements SdkJsonModel {
   final String domain;
   final String projectId;
   final String projectName;
@@ -157,63 +192,87 @@ class UserEventPayloadWithOptionalRedirectWithoutTarget implements SdkJsonModel 
     Object? projectName = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
     Object? redirectStatusCode = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalRedirectWithoutTarget(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as double?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalRedirectWithoutTarget(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode as double?,
+      );
 
-  factory UserEventPayloadWithOptionalRedirectWithoutTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalRedirectWithoutTarget(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: (json['redirectStatusCode'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithOptionalRedirectWithoutTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalRedirectWithoutTarget(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode:
+                (json['redirectStatusCode'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'projectId': projectId,
-    'projectName': projectName,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value,
-  };
+        'domain': domain,
+        'projectId': projectId,
+        'projectName': projectName,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?) 'redirectStatusCode': value,
+      };
 }
 
 class UserEventPayloadWithProjectsTeamMembership implements SdkJsonModel {
   final String uid;
   final String? username;
 
-  const UserEventPayloadWithProjectsTeamMembership({required this.uid, this.username});
+  const UserEventPayloadWithProjectsTeamMembership(
+      {required this.uid, this.username});
 
-  UserEventPayloadWithProjectsTeamMembership Function({String uid, String? username}) get copyWith => _copyWith;
+  UserEventPayloadWithProjectsTeamMembership Function(
+      {String uid, String? username}) get copyWith => _copyWith;
 
   UserEventPayloadWithProjectsTeamMembership _copyWith({
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithProjectsTeamMembership(
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithProjectsTeamMembership(
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithProjectsTeamMembership.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithProjectsTeamMembership(
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithProjectsTeamMembership.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithProjectsTeamMembership(
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'uid': uid,
-    if (username case final value?) 'username': value,
-  };
+        'uid': uid,
+        if (username case final value?) 'username': value,
+      };
 }
 
 class UserEventPayloadWithProjectsProjectsItem implements SdkJsonModel {
@@ -237,31 +296,47 @@ class UserEventPayloadWithProjectsProjectsItem implements SdkJsonModel {
     Object? membershipCreatedAt = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => UserEventPayloadWithProjectsProjectsItem(
-    membershipCreatedAt: identical(
-      membershipCreatedAt,
-      sdkOmittedValue,
-    ) ? this.membershipCreatedAt : membershipCreatedAt as double,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as UserEventPayloadWithProjectsProjectsItemRole,
-  );
+  }) =>
+      UserEventPayloadWithProjectsProjectsItem(
+        membershipCreatedAt: identical(
+          membershipCreatedAt,
+          sdkOmittedValue,
+        )
+            ? this.membershipCreatedAt
+            : membershipCreatedAt as double,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UserEventPayloadWithProjectsProjectsItemRole,
+      );
 
-  factory UserEventPayloadWithProjectsProjectsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithProjectsProjectsItem(
-    membershipCreatedAt: sdkRequired<double>((json['membershipCreatedAt'] as num?)?.toDouble(), 'membershipCreatedAt'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    role: sdkRequired<UserEventPayloadWithProjectsProjectsItemRole>(
-      json['role'] != null ? UserEventPayloadWithProjectsProjectsItemRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-  ), json);
+  factory UserEventPayloadWithProjectsProjectsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithProjectsProjectsItem(
+            membershipCreatedAt: sdkRequired<double>(
+                (json['membershipCreatedAt'] as num?)?.toDouble(),
+                'membershipCreatedAt'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            role: sdkRequired<UserEventPayloadWithProjectsProjectsItemRole>(
+              json['role'] != null
+                  ? UserEventPayloadWithProjectsProjectsItemRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'membershipCreatedAt': membershipCreatedAt,
-    'projectId': projectId,
-    'role': role.toJson(),
-  };
+        'membershipCreatedAt': membershipCreatedAt,
+        'projectId': projectId,
+        'role': role.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -270,7 +345,8 @@ class UserEventPayloadWithProjects implements SdkJsonModel {
   final List<UserEventPayloadWithProjectsProjectsItem> projects;
   final UserEventPayloadWithProjectsTeamMembership? teamMembership;
 
-  const UserEventPayloadWithProjects({this.directoryType, required this.projects, this.teamMembership});
+  const UserEventPayloadWithProjects(
+      {this.directoryType, required this.projects, this.teamMembership});
 
   UserEventPayloadWithProjects Function({
     String? directoryType,
@@ -282,38 +358,51 @@ class UserEventPayloadWithProjects implements SdkJsonModel {
     Object? directoryType = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
     Object? teamMembership = sdkOmittedValue,
-  }) => UserEventPayloadWithProjects(
-    directoryType: identical(directoryType, sdkOmittedValue) ? this.directoryType : directoryType as String?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as List<UserEventPayloadWithProjectsProjectsItem>,
-    teamMembership: identical(
-      teamMembership,
-      sdkOmittedValue,
-    ) ? this.teamMembership : teamMembership as UserEventPayloadWithProjectsTeamMembership?,
-  );
+  }) =>
+      UserEventPayloadWithProjects(
+        directoryType: identical(directoryType, sdkOmittedValue)
+            ? this.directoryType
+            : directoryType as String?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as List<UserEventPayloadWithProjectsProjectsItem>,
+        teamMembership: identical(
+          teamMembership,
+          sdkOmittedValue,
+        )
+            ? this.teamMembership
+            : teamMembership as UserEventPayloadWithProjectsTeamMembership?,
+      );
 
   factory UserEventPayloadWithProjects.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithProjects(
-    directoryType: json['directoryType'] as String?,
-    projects: sdkRequired<List<UserEventPayloadWithProjectsProjectsItem>>(
-      (json['projects'] as List?)?.map(
-        (e) => UserEventPayloadWithProjectsProjectsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'projects',
-    ),
-    teamMembership: json['teamMembership'] != null ? UserEventPayloadWithProjectsTeamMembership.fromJson(
-      json['teamMembership'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithProjects(
+            directoryType: json['directoryType'] as String?,
+            projects:
+                sdkRequired<List<UserEventPayloadWithProjectsProjectsItem>>(
+              (json['projects'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithProjectsProjectsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'projects',
+            ),
+            teamMembership: json['teamMembership'] != null
+                ? UserEventPayloadWithProjectsTeamMembership.fromJson(
+                    json['teamMembership'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (directoryType case final value?) 'directoryType': value,
-    'projects': projects.map((item) => item.toJson()).toList(),
-    if (teamMembership case final value?) 'teamMembership': value.toJson(),
-  };
+        if (directoryType case final value?) 'directoryType': value,
+        'projects': projects.map((item) => item.toJson()).toList(),
+        if (teamMembership case final value?) 'teamMembership': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -350,64 +439,87 @@ class UserEventPayloadWithPrevConfiguredBy implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UserEventPayloadWithPrevConfiguredBy(
-    configuredBy: identical(configuredBy, sdkOmittedValue) ? this.configuredBy : configuredBy as String?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    prevConfiguredBy: identical(
-      prevConfiguredBy,
-      sdkOmittedValue,
-    ) ? this.prevConfiguredBy : prevConfiguredBy as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+      UserEventPayloadWithPrevConfiguredBy(
+        configuredBy: identical(configuredBy, sdkOmittedValue)
+            ? this.configuredBy
+            : configuredBy as String?,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        prevConfiguredBy: identical(
+          prevConfiguredBy,
+          sdkOmittedValue,
+        )
+            ? this.prevConfiguredBy
+            : prevConfiguredBy as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        target:
+            identical(target, sdkOmittedValue) ? this.target : target as String,
+      );
 
-  factory UserEventPayloadWithPrevConfiguredBy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPrevConfiguredBy(
-    configuredBy: json['configuredBy'] as String?,
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    prevConfiguredBy: json['prevConfiguredBy'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory UserEventPayloadWithPrevConfiguredBy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPrevConfiguredBy(
+            configuredBy: json['configuredBy'] as String?,
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            prevConfiguredBy: json['prevConfiguredBy'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuredBy case final value?) 'configuredBy': value,
-    'domain': domain,
-    if (prevConfiguredBy case final value?) 'prevConfiguredBy': value,
-    'projectId': projectId,
-    'projectName': projectName,
-    'target': target,
-  };
+        if (configuredBy case final value?) 'configuredBy': value,
+        'domain': domain,
+        if (prevConfiguredBy case final value?) 'prevConfiguredBy': value,
+        'projectId': projectId,
+        'projectName': projectName,
+        'target': target,
+      };
 }
 
-class UserEventPayloadWithNullableProjectMembershipProject implements SdkJsonModel {
+class UserEventPayloadWithNullableProjectMembershipProject
+    implements SdkJsonModel {
   final String? id;
   final String name;
 
-  const UserEventPayloadWithNullableProjectMembershipProject({this.id, required this.name});
+  const UserEventPayloadWithNullableProjectMembershipProject(
+      {this.id, required this.name});
 
-  UserEventPayloadWithNullableProjectMembershipProject Function({String? id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNullableProjectMembershipProject Function(
+      {String? id, String name}) get copyWith => _copyWith;
 
   UserEventPayloadWithNullableProjectMembershipProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithNullableProjectMembershipProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithNullableProjectMembershipProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNullableProjectMembershipProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNullableProjectMembershipProject(
-    id: json['id'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNullableProjectMembershipProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNullableProjectMembershipProject(
+            id: json['id'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    'name': name,
-  };
+        if (id case final value?) 'id': value,
+        'name': name,
+      };
 }

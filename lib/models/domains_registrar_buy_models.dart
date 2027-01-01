@@ -8,95 +8,131 @@ sealed class BuyDomainsBadRequestError extends SdkUnion {
   factory BuyDomainsBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<BuyDomainsBadRequestError>(json, [
-        () => BuyDomainsBadRequestErrorDomainTooShort(DomainTooShort.fromJson(json)),
-        () => BuyDomainsBadRequestErrorOrderTooExpensive(OrderTooExpensive.fromJson(json)),
+        () => BuyDomainsBadRequestErrorDomainTooShort(
+            DomainTooShort.fromJson(json)),
+        () => BuyDomainsBadRequestErrorOrderTooExpensive(
+            OrderTooExpensive.fromJson(json)),
         () => BuyDomainsBadRequestErrorTooMany(TooManyDomains.fromJson(json)),
-        () => BuyDomainsBadRequestErrorInvalidAdditionalContactInfo(InvalidAdditionalContactInfo.fromJson(json)),
-        () => BuyDomainsBadRequestErrorAdditionalContactInfoRequired(AdditionalContactInfoRequired.fromJson(json)),
-        () => BuyDomainsBadRequestErrorDuplicate(DuplicateDomains.fromJson(json)),
-        () => BuyDomainsBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
-        () => BuyDomainsBadRequestErrorDomainNotAvailable(DomainNotAvailable.fromJson(json)),
-        () => BuyDomainsBadRequestErrorEmojiTldNotSupported(EmojiTldNotSupported.fromJson(json)),
-        () => BuyDomainsBadRequestErrorLanguageCodeRequired(LanguageCodeRequired.fromJson(json)),
-        () => BuyDomainsBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
-        () => BuyDomainsBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+        () => BuyDomainsBadRequestErrorInvalidAdditionalContactInfo(
+            InvalidAdditionalContactInfo.fromJson(json)),
+        () => BuyDomainsBadRequestErrorAdditionalContactInfoRequired(
+            AdditionalContactInfoRequired.fromJson(json)),
+        () =>
+            BuyDomainsBadRequestErrorDuplicate(DuplicateDomains.fromJson(json)),
+        () => BuyDomainsBadRequestErrorExpectedPriceMismatch(
+            ExpectedPriceMismatch.fromJson(json)),
+        () => BuyDomainsBadRequestErrorDomainNotAvailable(
+            DomainNotAvailable.fromJson(json)),
+        () => BuyDomainsBadRequestErrorEmojiTldNotSupported(
+            EmojiTldNotSupported.fromJson(json)),
+        () => BuyDomainsBadRequestErrorLanguageCodeRequired(
+            LanguageCodeRequired.fromJson(json)),
+        () => BuyDomainsBadRequestErrorTldNotSupported(
+            TldNotSupported.fromJson(json)),
+        () => BuyDomainsBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for BuyDomainsBadRequestError");
   }
 }
 
-final class BuyDomainsBadRequestErrorDomainTooShort extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorDomainTooShort
+    extends BuyDomainsBadRequestError {
   final DomainTooShort value;
   const BuyDomainsBadRequestErrorDomainTooShort(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorOrderTooExpensive extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorOrderTooExpensive
+    extends BuyDomainsBadRequestError {
   final OrderTooExpensive value;
   const BuyDomainsBadRequestErrorOrderTooExpensive(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class BuyDomainsBadRequestErrorTooMany extends BuyDomainsBadRequestError {
   final TooManyDomains value;
   const BuyDomainsBadRequestErrorTooMany(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorInvalidAdditionalContactInfo extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorInvalidAdditionalContactInfo
+    extends BuyDomainsBadRequestError {
   final InvalidAdditionalContactInfo value;
   const BuyDomainsBadRequestErrorInvalidAdditionalContactInfo(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorAdditionalContactInfoRequired extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorAdditionalContactInfoRequired
+    extends BuyDomainsBadRequestError {
   final AdditionalContactInfoRequired value;
   const BuyDomainsBadRequestErrorAdditionalContactInfoRequired(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorDuplicate extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorDuplicate
+    extends BuyDomainsBadRequestError {
   final DuplicateDomains value;
   const BuyDomainsBadRequestErrorDuplicate(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorExpectedPriceMismatch extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorExpectedPriceMismatch
+    extends BuyDomainsBadRequestError {
   final ExpectedPriceMismatch value;
   const BuyDomainsBadRequestErrorExpectedPriceMismatch(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorDomainNotAvailable extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorDomainNotAvailable
+    extends BuyDomainsBadRequestError {
   final DomainNotAvailable value;
   const BuyDomainsBadRequestErrorDomainNotAvailable(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorEmojiTldNotSupported extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorEmojiTldNotSupported
+    extends BuyDomainsBadRequestError {
   final EmojiTldNotSupported value;
   const BuyDomainsBadRequestErrorEmojiTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorLanguageCodeRequired extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorLanguageCodeRequired
+    extends BuyDomainsBadRequestError {
   final LanguageCodeRequired value;
   const BuyDomainsBadRequestErrorLanguageCodeRequired(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorTldNotSupported extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorTldNotSupported
+    extends BuyDomainsBadRequestError {
   final TldNotSupported value;
   const BuyDomainsBadRequestErrorTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsBadRequestErrorHttpApiDecode extends BuyDomainsBadRequestError {
+final class BuyDomainsBadRequestErrorHttpApiDecode
+    extends BuyDomainsBadRequestError {
   final HttpApiDecodeError value;
   const BuyDomainsBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class BuyDomainsPermissionDeniedError extends SdkUnion {
@@ -104,41 +140,53 @@ sealed class BuyDomainsPermissionDeniedError extends SdkUnion {
   factory BuyDomainsPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<BuyDomainsPermissionDeniedError>(json, [
-        () => BuyDomainsPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
-        () => BuyDomainsPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+        () =>
+            BuyDomainsPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => BuyDomainsPermissionDeniedErrorNotAuthorizedForScope(
+            NotAuthorizedForScope.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownBuyDomainsPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for BuyDomainsPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for BuyDomainsPermissionDeniedError");
   }
 }
 
-final class BuyDomainsPermissionDeniedErrorForbidden extends BuyDomainsPermissionDeniedError {
+final class BuyDomainsPermissionDeniedErrorForbidden
+    extends BuyDomainsPermissionDeniedError {
   final Forbidden value;
   const BuyDomainsPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuyDomainsPermissionDeniedErrorNotAuthorizedForScope extends BuyDomainsPermissionDeniedError {
+final class BuyDomainsPermissionDeniedErrorNotAuthorizedForScope
+    extends BuyDomainsPermissionDeniedError {
   final NotAuthorizedForScope value;
   const BuyDomainsPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [BuyDomainsPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownBuyDomainsPermissionDeniedError extends BuyDomainsPermissionDeniedError {
+final class UnknownBuyDomainsPermissionDeniedError
+    extends BuyDomainsPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownBuyDomainsPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }
 
 sealed class BuySingleDomainBadRequestError extends SdkUnion {
@@ -146,121 +194,167 @@ sealed class BuySingleDomainBadRequestError extends SdkUnion {
   factory BuySingleDomainBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<BuySingleDomainBadRequestError>(json, [
-        () => BuySingleDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorOrderTooExpensive(OrderTooExpensive.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo(InvalidAdditionalContactInfo.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorAdditionalContactInfoRequired(AdditionalContactInfoRequired.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorEmojiTldNotSupported(EmojiTldNotSupported.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorLanguageCodeRequired(LanguageCodeRequired.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
-        () => BuySingleDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorTooShort(
+            DomainTooShort.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorOrderTooExpensive(
+            OrderTooExpensive.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo(
+            InvalidAdditionalContactInfo.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorAdditionalContactInfoRequired(
+            AdditionalContactInfoRequired.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorExpectedPriceMismatch(
+            ExpectedPriceMismatch.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorNotAvailable(
+            DomainNotAvailable.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorEmojiTldNotSupported(
+            EmojiTldNotSupported.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorLanguageCodeRequired(
+            LanguageCodeRequired.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorTldNotSupported(
+            TldNotSupported.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for BuySingleDomainBadRequestError");
+    throw FormatException(
+        "No variant matched for BuySingleDomainBadRequestError");
   }
 }
 
-final class BuySingleDomainBadRequestErrorTooShort extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorTooShort
+    extends BuySingleDomainBadRequestError {
   final DomainTooShort value;
   const BuySingleDomainBadRequestErrorTooShort(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorOrderTooExpensive extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorOrderTooExpensive
+    extends BuySingleDomainBadRequestError {
   final OrderTooExpensive value;
   const BuySingleDomainBadRequestErrorOrderTooExpensive(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo
+    extends BuySingleDomainBadRequestError {
   final InvalidAdditionalContactInfo value;
   const BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorAdditionalContactInfoRequired extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorAdditionalContactInfoRequired
+    extends BuySingleDomainBadRequestError {
   final AdditionalContactInfoRequired value;
   const BuySingleDomainBadRequestErrorAdditionalContactInfoRequired(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorExpectedPriceMismatch extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorExpectedPriceMismatch
+    extends BuySingleDomainBadRequestError {
   final ExpectedPriceMismatch value;
   const BuySingleDomainBadRequestErrorExpectedPriceMismatch(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorNotAvailable extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorNotAvailable
+    extends BuySingleDomainBadRequestError {
   final DomainNotAvailable value;
   const BuySingleDomainBadRequestErrorNotAvailable(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorEmojiTldNotSupported extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorEmojiTldNotSupported
+    extends BuySingleDomainBadRequestError {
   final EmojiTldNotSupported value;
   const BuySingleDomainBadRequestErrorEmojiTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorLanguageCodeRequired extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorLanguageCodeRequired
+    extends BuySingleDomainBadRequestError {
   final LanguageCodeRequired value;
   const BuySingleDomainBadRequestErrorLanguageCodeRequired(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorTldNotSupported extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorTldNotSupported
+    extends BuySingleDomainBadRequestError {
   final TldNotSupported value;
   const BuySingleDomainBadRequestErrorTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainBadRequestErrorHttpApiDecode extends BuySingleDomainBadRequestError {
+final class BuySingleDomainBadRequestErrorHttpApiDecode
+    extends BuySingleDomainBadRequestError {
   final HttpApiDecodeError value;
   const BuySingleDomainBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class BuySingleDomainPermissionDeniedError extends SdkUnion {
   const BuySingleDomainPermissionDeniedError();
   factory BuySingleDomainPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<BuySingleDomainPermissionDeniedError>(json, [
-        () => BuySingleDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
-        () => BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      final closest =
+          sdkClosestMember<BuySingleDomainPermissionDeniedError>(json, [
+        () => BuySingleDomainPermissionDeniedErrorForbidden(
+            Forbidden.fromJson(json)),
+        () => BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope(
+            NotAuthorizedForScope.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownBuySingleDomainPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for BuySingleDomainPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for BuySingleDomainPermissionDeniedError");
   }
 }
 
-final class BuySingleDomainPermissionDeniedErrorForbidden extends BuySingleDomainPermissionDeniedError {
+final class BuySingleDomainPermissionDeniedErrorForbidden
+    extends BuySingleDomainPermissionDeniedError {
   final Forbidden value;
   const BuySingleDomainPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope extends BuySingleDomainPermissionDeniedError {
+final class BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope
+    extends BuySingleDomainPermissionDeniedError {
   final NotAuthorizedForScope value;
   const BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [BuySingleDomainPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownBuySingleDomainPermissionDeniedError extends BuySingleDomainPermissionDeniedError {
+final class UnknownBuySingleDomainPermissionDeniedError
+    extends BuySingleDomainPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownBuySingleDomainPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

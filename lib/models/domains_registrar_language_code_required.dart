@@ -9,7 +9,8 @@ class LanguageCodeRequired implements SdkJsonModel {
   final LanguageCodeRequiredCode code;
   final String message;
 
-  const LanguageCodeRequired({required this.status, required this.code, required this.message});
+  const LanguageCodeRequired(
+      {required this.status, required this.code, required this.message});
 
   LanguageCodeRequired Function({
     LanguageCodeRequiredStatus status,
@@ -21,28 +22,43 @@ class LanguageCodeRequired implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => LanguageCodeRequired(
-    status: identical(status, sdkOmittedValue) ? this.status : status as LanguageCodeRequiredStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as LanguageCodeRequiredCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      LanguageCodeRequired(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as LanguageCodeRequiredStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as LanguageCodeRequiredCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory LanguageCodeRequired.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(LanguageCodeRequired(
-    status: sdkRequired<LanguageCodeRequiredStatus>(
-      json['status'] != null ? LanguageCodeRequiredStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<LanguageCodeRequiredCode>(
-      json['code'] != null ? LanguageCodeRequiredCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory LanguageCodeRequired.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          LanguageCodeRequired(
+            status: sdkRequired<LanguageCodeRequiredStatus>(
+              json['status'] != null
+                  ? LanguageCodeRequiredStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<LanguageCodeRequiredCode>(
+              json['code'] != null
+                  ? LanguageCodeRequiredCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

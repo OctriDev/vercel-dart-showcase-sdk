@@ -5,126 +5,169 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind {
-
   final String value;
 
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind._(this.value);
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind._(
+      this.value);
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind.fromJson(String value) =>
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind._(value);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind.fromJson(
+          String value) =>
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind
+          ._(value);
 
   static const integrationSecret =
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind._('INTEGRATION_SECRET');
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind
+          ._('INTEGRATION_SECRET');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind
-      && other.value == value;
+      other
+          is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpSecretIntegrationSecretKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem {
-
   final String value;
 
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem._(this.value);
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem._(
+      this.value);
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem.fromJson(String value) =>
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem._(value);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem.fromJson(
+          String value) =>
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem
+          ._(value);
 
-  static const preview = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem._('preview');
-  static const production = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem._('production');
+  static const preview =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem
+          ._('preview');
+  static const production =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem
-      && other.value == value;
+      other
+          is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs {
-
   final bool value;
 
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(this.value);
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(
+      this.value);
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs.fromJson(bool value) =>
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(value);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs.fromJson(
+          bool value) =>
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+          ._(value);
 
-  static const false_ = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(false);
-  static const true_ = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(true);
+  static const false_ =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+          ._(false);
+  static const true_ =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
-      && other.value == value;
+      other
+          is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem {
-
   final String value;
 
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._(this.value);
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._(
+      this.value);
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem.fromJson(String value) =>
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._(value);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem.fromJson(
+          String value) =>
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._(value);
 
-  static const build = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('build');
-  static const edge = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('edge');
-  static const external_ = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('external');
-  static const firewall = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('firewall');
-  static const lambda = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('lambda');
-  static const redirect = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('redirect');
-  static const static_ = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem._('static');
+  static const build =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('build');
+  static const edge =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('edge');
+  static const external_ =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('external');
+  static const firewall =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('firewall');
+  static const lambda =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('lambda');
+  static const redirect =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('redirect');
+  static const static_ =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
+          ._('static');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem
-      && other.value == value;
+      other
+          is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicLogSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType {
   basic;
 
   static ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'basic': return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType.basic;
-      default: throw ArgumentError(
-        'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType: $value'
-      );
+      case 'basic':
+        return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType
+            .basic;
+      default:
+        throw ArgumentError(
+            'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType.basic: return 'basic';
+      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicType
+            .basic:
+        return 'basic';
     }
   }
 
@@ -136,18 +179,22 @@ enum ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurat
   odata;
 
   static ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'odata': return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType.odata;
-      default: throw ArgumentError(
-        'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType: $value'
-      );
+      case 'odata':
+        return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType
+            .odata;
+      default:
+        throw ArgumentError(
+            'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType.odata: return 'odata';
+      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterOdataType
+            .odata:
+        return 'odata';
     }
   }
 
@@ -157,45 +204,55 @@ enum ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurat
 
 /// Informational marker for a system-owned default drain.
 final class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor {
-
   final String value;
 
-  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor._(this.value);
+  const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor._(
+      this.value);
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor.fromJson(String value) =>
-    ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor._(value);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor.fromJson(
+          String value) =>
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor
+          ._(value);
 
-  static const eveTracing = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor._('eve-tracing');
+  static const eveTracing =
+      ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor
+          ._('eve-tracing');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor
-      && other.value == value;
+      other
+          is ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedDefaultFor &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind {
   selfServed;
 
   static ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'self-served': return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind.selfServed;
-      default: throw ArgumentError(
-        'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind: $value'
-      );
+      case 'self-served':
+        return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind
+            .selfServed;
+      default:
+        throw ArgumentError(
+            'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind.selfServed: return 'self-served';
+      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceSelfServedKind
+            .selfServed:
+        return 'self-served';
     }
   }
 
@@ -207,18 +264,22 @@ enum ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurat
   integration;
 
   static ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'integration': return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind.integration;
-      default: throw ArgumentError(
-        'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind: $value'
-      );
+      case 'integration':
+        return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind.integration: return 'integration';
+      case ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSourceIntegrationKind
+            .integration:
+        return 'integration';
     }
   }
 
@@ -229,16 +290,22 @@ enum ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurat
 enum ListProjectChecksResponseChecksItemSourceIntegrationKind {
   integration;
 
-  static ListProjectChecksResponseChecksItemSourceIntegrationKind fromJson(String value) {
+  static ListProjectChecksResponseChecksItemSourceIntegrationKind fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return ListProjectChecksResponseChecksItemSourceIntegrationKind.integration;
-      default: throw ArgumentError('Unknown ListProjectChecksResponseChecksItemSourceIntegrationKind: $value');
+      case 'integration':
+        return ListProjectChecksResponseChecksItemSourceIntegrationKind
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectChecksResponseChecksItemSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectChecksResponseChecksItemSourceIntegrationKind.integration: return 'integration';
+      case ListProjectChecksResponseChecksItemSourceIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -249,16 +316,21 @@ enum ListProjectChecksResponseChecksItemSourceIntegrationKind {
 enum ListProjectChecksResponseChecksItemSourceWebhookKind {
   webhook;
 
-  static ListProjectChecksResponseChecksItemSourceWebhookKind fromJson(String value) {
+  static ListProjectChecksResponseChecksItemSourceWebhookKind fromJson(
+      String value) {
     switch (value) {
-      case 'webhook': return ListProjectChecksResponseChecksItemSourceWebhookKind.webhook;
-      default: throw ArgumentError('Unknown ListProjectChecksResponseChecksItemSourceWebhookKind: $value');
+      case 'webhook':
+        return ListProjectChecksResponseChecksItemSourceWebhookKind.webhook;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectChecksResponseChecksItemSourceWebhookKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectChecksResponseChecksItemSourceWebhookKind.webhook: return 'webhook';
+      case ListProjectChecksResponseChecksItemSourceWebhookKind.webhook:
+        return 'webhook';
     }
   }
 
@@ -269,16 +341,22 @@ enum ListProjectChecksResponseChecksItemSourceWebhookKind {
 enum ListProjectChecksResponseChecksItemSourceGitProviderKind {
   gitProvider;
 
-  static ListProjectChecksResponseChecksItemSourceGitProviderKind fromJson(String value) {
+  static ListProjectChecksResponseChecksItemSourceGitProviderKind fromJson(
+      String value) {
     switch (value) {
-      case 'git-provider': return ListProjectChecksResponseChecksItemSourceGitProviderKind.gitProvider;
-      default: throw ArgumentError('Unknown ListProjectChecksResponseChecksItemSourceGitProviderKind: $value');
+      case 'git-provider':
+        return ListProjectChecksResponseChecksItemSourceGitProviderKind
+            .gitProvider;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectChecksResponseChecksItemSourceGitProviderKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectChecksResponseChecksItemSourceGitProviderKind.gitProvider: return 'git-provider';
+      case ListProjectChecksResponseChecksItemSourceGitProviderKind.gitProvider:
+        return 'git-provider';
     }
   }
 
@@ -287,26 +365,33 @@ enum ListProjectChecksResponseChecksItemSourceGitProviderKind {
 }
 
 final class ListProjectChecksResponseChecksItemSourceGitProviderProvider {
-
   final String value;
 
-  const ListProjectChecksResponseChecksItemSourceGitProviderProvider._(this.value);
+  const ListProjectChecksResponseChecksItemSourceGitProviderProvider._(
+      this.value);
 
-  factory ListProjectChecksResponseChecksItemSourceGitProviderProvider.fromJson(String value) =>
-    ListProjectChecksResponseChecksItemSourceGitProviderProvider._(value);
+  factory ListProjectChecksResponseChecksItemSourceGitProviderProvider.fromJson(
+          String value) =>
+      ListProjectChecksResponseChecksItemSourceGitProviderProvider._(value);
 
-  static const bitbucket = ListProjectChecksResponseChecksItemSourceGitProviderProvider._('bitbucket');
-  static const github = ListProjectChecksResponseChecksItemSourceGitProviderProvider._('github');
-  static const gitlab = ListProjectChecksResponseChecksItemSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      ListProjectChecksResponseChecksItemSourceGitProviderProvider._(
+          'bitbucket');
+  static const github =
+      ListProjectChecksResponseChecksItemSourceGitProviderProvider._('github');
+  static const gitlab =
+      ListProjectChecksResponseChecksItemSourceGitProviderProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectChecksResponseChecksItemSourceGitProviderProvider && other.value == value;
+      other is ListProjectChecksResponseChecksItemSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

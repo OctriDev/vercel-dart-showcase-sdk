@@ -3,31 +3,38 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq();
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(json);
+      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(json.toDouble());
+      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq");
   }
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString
-  extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
+    extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
   final String value;
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble
-  extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
+    extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq {
   final double value;
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

@@ -3,9 +3,12 @@
 
 part of 'user.dart';
 
-class UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments implements SdkJsonModel {
-  final UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit onCommit;
-  final UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest onPullRequest;
+class UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments
+    implements SdkJsonModel {
+  final UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit
+      onCommit;
+  final UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest
+      onPullRequest;
 
   const UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments({
     required this.onCommit,
@@ -13,50 +16,65 @@ class UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments implements 
   });
 
   UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments Function({
-    UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit onCommit,
-    UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest onPullRequest,
+    UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit
+        onCommit,
+    UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest
+        onPullRequest,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    )
-      ? this.onPullRequest
-      : onPullRequest as UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit
+                as UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest
+                as UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments(
-    onCommit: sdkRequired<UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit>(
-      json['onCommit'] != null
-        ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
-        : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments(
+            onCommit: sdkRequired<
+                UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnCommit
+                      .fromJson(json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest: sdkRequired<
+                UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitCommentsOnPullRequest
+                      .fromJson(json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
-class UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo
+    implements SdkJsonModel {
   final String owner;
   final String ref;
   final String repoUuid;
@@ -85,40 +103,49 @@ class UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo implements Sdk
     Object? repoUuid = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo(
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo(
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo(
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'owner': owner,
-    'ref': ref,
-    'repoUuid': repoUuid,
-    'sha': sha,
-    'slug': slug,
-  };
+        'owner': owner,
+        'ref': ref,
+        'repoUuid': repoUuid,
+        'sha': sha,
+        'slug': slug,
+      };
 }
 
 /// Represents the payload for a Bitbucket comment job This interface defines the structure of data needed when creating
 /// a job to handle comments on Bitbucket pull requests or commits.
-class UserEventPayloadWithChoiceJobJobBitbucketNowComment implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobBitbucketNowComment
+    implements SdkJsonModel {
   final double? createdAt;
   final String? customEnvId;
   final UserEventPayloadWithChoiceJobJobBitbucketNowCommentEventful? eventful;
-  final UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments? gitComments;
+  final UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments?
+      gitComments;
   final UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo headInfo;
   final String? linkedProjectId;
   final String name;
@@ -191,101 +218,142 @@ class UserEventPayloadWithChoiceJobJobBitbucketNowComment implements SdkJsonMode
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? workspaceUuid = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobBitbucketNowComment(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvId: identical(customEnvId, sdkOmittedValue) ? this.customEnvId : customEnvId as String?,
-    eventful: identical(
-      eventful,
-      sdkOmittedValue,
-    ) ? this.eventful : eventful as UserEventPayloadWithChoiceJobJobBitbucketNowCommentEventful?,
-    gitComments: identical(
-      gitComments,
-      sdkOmittedValue,
-    ) ? this.gitComments : gitComments as UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments?,
-    headInfo: identical(
-      headInfo,
-      sdkOmittedValue,
-    ) ? this.headInfo : headInfo as UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo,
-    linkedProjectId: identical(linkedProjectId, sdkOmittedValue) ? this.linkedProjectId : linkedProjectId as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UserEventPayloadWithChoiceJobJobBitbucketNowCommentProvider,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithChoiceJobJobBitbucketNowCommentType,
-    workspaceUuid: identical(workspaceUuid, sdkOmittedValue) ? this.workspaceUuid : workspaceUuid as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobBitbucketNowComment(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvId: identical(customEnvId, sdkOmittedValue)
+            ? this.customEnvId
+            : customEnvId as String?,
+        eventful: identical(
+          eventful,
+          sdkOmittedValue,
+        )
+            ? this.eventful
+            : eventful
+                as UserEventPayloadWithChoiceJobJobBitbucketNowCommentEventful?,
+        gitComments: identical(
+          gitComments,
+          sdkOmittedValue,
+        )
+            ? this.gitComments
+            : gitComments
+                as UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments?,
+        headInfo: identical(
+          headInfo,
+          sdkOmittedValue,
+        )
+            ? this.headInfo
+            : headInfo
+                as UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo,
+        linkedProjectId: identical(linkedProjectId, sdkOmittedValue)
+            ? this.linkedProjectId
+            : linkedProjectId as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as UserEventPayloadWithChoiceJobJobBitbucketNowCommentProvider,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as UserEventPayloadWithChoiceJobJobBitbucketNowCommentType,
+        workspaceUuid: identical(workspaceUuid, sdkOmittedValue)
+            ? this.workspaceUuid
+            : workspaceUuid as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobBitbucketNowComment(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvId: json['customEnvId'] as String?,
-    eventful: json['eventful'] != null
-      ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentEventful.fromJson(json['eventful'] as bool)
-      : null,
-    gitComments: json['gitComments'] != null ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments.fromJson(
-      json['gitComments'] as Map<String, dynamic>
-    ) : null,
-    headInfo: sdkRequired<UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo>(
-      json['headInfo'] != null ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo.fromJson(
-        json['headInfo'] as Map<String, dynamic>
-      ) : null,
-      'headInfo',
-    ),
-    linkedProjectId: json['linkedProjectId'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    prId: sdkRequired<double>((json['prId'] as num?)?.toDouble(), 'prId'),
-    projectId: json['projectId'] as String?,
-    provider: sdkRequired<UserEventPayloadWithChoiceJobJobBitbucketNowCommentProvider>(
-      json['provider'] != null
-        ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<UserEventPayloadWithChoiceJobJobBitbucketNowCommentType>(
-      json['type'] != null
-        ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    workspaceUuid: sdkRequired<String>(json['workspaceUuid'] as String?, 'workspaceUuid'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobBitbucketNowComment(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvId: json['customEnvId'] as String?,
+            eventful: json['eventful'] != null
+                ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentEventful
+                    .fromJson(json['eventful'] as bool)
+                : null,
+            gitComments: json['gitComments'] != null
+                ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentGitComments
+                    .fromJson(json['gitComments'] as Map<String, dynamic>)
+                : null,
+            headInfo: sdkRequired<
+                UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo>(
+              json['headInfo'] != null
+                  ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentHeadInfo
+                      .fromJson(json['headInfo'] as Map<String, dynamic>)
+                  : null,
+              'headInfo',
+            ),
+            linkedProjectId: json['linkedProjectId'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            prId:
+                sdkRequired<double>((json['prId'] as num?)?.toDouble(), 'prId'),
+            projectId: json['projectId'] as String?,
+            provider: sdkRequired<
+                UserEventPayloadWithChoiceJobJobBitbucketNowCommentProvider>(
+              json['provider'] != null
+                  ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<
+                UserEventPayloadWithChoiceJobJobBitbucketNowCommentType>(
+              json['type'] != null
+                  ? UserEventPayloadWithChoiceJobJobBitbucketNowCommentType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            workspaceUuid: sdkRequired<String>(
+                json['workspaceUuid'] as String?, 'workspaceUuid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvId case final value?) 'customEnvId': value,
-    if (eventful case final value?) 'eventful': value.toJson(),
-    if (gitComments case final value?) 'gitComments': value.toJson(),
-    'headInfo': headInfo.toJson(),
-    if (linkedProjectId case final value?) 'linkedProjectId': value,
-    'name': name,
-    'owner': owner,
-    'prId': prId,
-    if (projectId case final value?) 'projectId': value,
-    'provider': provider.toJson(),
-    'ref': ref,
-    'repoUuid': repoUuid,
-    'sha': sha,
-    'slug': slug,
-    'type': type.toJson(),
-    'workspaceUuid': workspaceUuid,
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvId case final value?) 'customEnvId': value,
+        if (eventful case final value?) 'eventful': value.toJson(),
+        if (gitComments case final value?) 'gitComments': value.toJson(),
+        'headInfo': headInfo.toJson(),
+        if (linkedProjectId case final value?) 'linkedProjectId': value,
+        'name': name,
+        'owner': owner,
+        'prId': prId,
+        if (projectId case final value?) 'projectId': value,
+        'provider': provider.toJson(),
+        'ref': ref,
+        'repoUuid': repoUuid,
+        'sha': sha,
+        'slug': slug,
+        'type': type.toJson(),
+        'workspaceUuid': workspaceUuid,
+      };
 }
 
 class UserEventPayloadWithChoiceJobJobPrDeployHook implements SdkJsonModel {
@@ -313,37 +381,46 @@ class UserEventPayloadWithChoiceJobJobPrDeployHook implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? ref = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobPrDeployHook(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobPrDeployHook(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobPrDeployHook.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobPrDeployHook(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobPrDeployHook.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobPrDeployHook(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'id': id,
-    'name': name,
-    'ref': ref,
-  };
+        'createdAt': createdAt,
+        'id': id,
+        'name': name,
+        'ref': ref,
+      };
 }
 
 /// Since June 2023 Determines if comments should be posted to the git host. Replaces `github.silent` in the
 /// vercel.json.
 class UserEventPayloadWithChoiceJobJobPrGitComments implements SdkJsonModel {
   final UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit onCommit;
-  final UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest onPullRequest;
+  final UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest
+      onPullRequest;
 
-  const UserEventPayloadWithChoiceJobJobPrGitComments({required this.onCommit, required this.onPullRequest});
+  const UserEventPayloadWithChoiceJobJobPrGitComments(
+      {required this.onCommit, required this.onPullRequest});
 
   UserEventPayloadWithChoiceJobJobPrGitComments Function({
     UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit onCommit,
@@ -353,38 +430,51 @@ class UserEventPayloadWithChoiceJobJobPrGitComments implements SdkJsonModel {
   UserEventPayloadWithChoiceJobJobPrGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobPrGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    ) ? this.onPullRequest : onPullRequest as UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobPrGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit as UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest
+                as UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobPrGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobPrGitComments(
-    onCommit: sdkRequired<UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit>(
-      json['onCommit'] != null
-        ? UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
-        : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobPrGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobPrGitComments(
+            onCommit: sdkRequired<
+                UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? UserEventPayloadWithChoiceJobJobPrGitCommentsOnCommit
+                      .fromJson(json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest: sdkRequired<
+                UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? UserEventPayloadWithChoiceJobJobPrGitCommentsOnPullRequest
+                      .fromJson(json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Information about the head commit/branch for a GitHub repository
@@ -417,31 +507,37 @@ class UserEventPayloadWithChoiceJobJobPrHeadInfo implements SdkJsonModel {
     Object? repo = sdkOmittedValue,
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobPrHeadInfo(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobPrHeadInfo(
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobPrHeadInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobPrHeadInfo(
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<double>((json['repoId'] as num?)?.toDouble(), 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobPrHeadInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobPrHeadInfo(
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<double>(
+                (json['repoId'] as num?)?.toDouble(), 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'org': org,
-    'ref': ref,
-    'repo': repo,
-    'repoId': repoId,
-    'sha': sha,
-  };
+        'org': org,
+        'ref': ref,
+        'repo': repo,
+        'repoId': repoId,
+        'sha': sha,
+      };
 }
 
 /// Since March 2026 Records a successful NSNB auto-add result so later GitHub PR comments can deterministically explain
@@ -450,7 +546,8 @@ class UserEventPayloadWithChoiceJobJobPrNsnbSideEffect implements SdkJsonModel {
   final UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction action;
   final String gitUserLogin;
 
-  const UserEventPayloadWithChoiceJobJobPrNsnbSideEffect({required this.action, required this.gitUserLogin});
+  const UserEventPayloadWithChoiceJobJobPrNsnbSideEffect(
+      {required this.action, required this.gitUserLogin});
 
   UserEventPayloadWithChoiceJobJobPrNsnbSideEffect Function({
     UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction action,
@@ -460,28 +557,39 @@ class UserEventPayloadWithChoiceJobJobPrNsnbSideEffect implements SdkJsonModel {
   UserEventPayloadWithChoiceJobJobPrNsnbSideEffect _copyWith({
     Object? action = sdkOmittedValue,
     Object? gitUserLogin = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobPrNsnbSideEffect(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobPrNsnbSideEffect(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobPrNsnbSideEffect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobPrNsnbSideEffect(
-    action: sdkRequired<UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction>(
-      json['action'] != null
-        ? UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    gitUserLogin: sdkRequired<String>(json['gitUserLogin'] as String?, 'gitUserLogin'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobPrNsnbSideEffect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobPrNsnbSideEffect(
+            action: sdkRequired<
+                UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction>(
+              json['action'] != null
+                  ? UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            gitUserLogin: sdkRequired<String>(
+                json['gitUserLogin'] as String?, 'gitUserLogin'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'gitUserLogin': gitUserLogin,
-  };
+        'action': action.toJson(),
+        'gitUserLogin': gitUserLogin,
+      };
 }

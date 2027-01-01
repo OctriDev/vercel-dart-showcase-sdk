@@ -8,28 +8,36 @@ class SegmentDataRulesItemConditionsItemLhsSegment implements SdkJsonModel {
 
   const SegmentDataRulesItemConditionsItemLhsSegment({required this.type});
 
-  SegmentDataRulesItemConditionsItemLhsSegment Function({
-    SegmentDataRulesItemConditionsItemLhsSegmentType type
-  }) get copyWith => _copyWith;
+  SegmentDataRulesItemConditionsItemLhsSegment Function(
+          {SegmentDataRulesItemConditionsItemLhsSegmentType type})
+      get copyWith => _copyWith;
 
   SegmentDataRulesItemConditionsItemLhsSegment _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => SegmentDataRulesItemConditionsItemLhsSegment(
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemConditionsItemLhsSegmentType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      SegmentDataRulesItemConditionsItemLhsSegment(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemConditionsItemLhsSegmentType,
+      );
 
-  factory SegmentDataRulesItemConditionsItemLhsSegment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemLhsSegment(
-    type: sdkRequired<SegmentDataRulesItemConditionsItemLhsSegmentType>(
-      json['type'] != null ? SegmentDataRulesItemConditionsItemLhsSegmentType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory SegmentDataRulesItemConditionsItemLhsSegment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemLhsSegment(
+            type: sdkRequired<SegmentDataRulesItemConditionsItemLhsSegmentType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemConditionsItemLhsSegmentType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 class SegmentDataRulesItemConditionsItemLhsEntity implements SdkJsonModel {
@@ -37,7 +45,8 @@ class SegmentDataRulesItemConditionsItemLhsEntity implements SdkJsonModel {
   final String kind;
   final SegmentDataRulesItemConditionsItemLhsEntityType type;
 
-  const SegmentDataRulesItemConditionsItemLhsEntity({required this.attribute, required this.kind, required this.type});
+  const SegmentDataRulesItemConditionsItemLhsEntity(
+      {required this.attribute, required this.kind, required this.type});
 
   SegmentDataRulesItemConditionsItemLhsEntity Function({
     String attribute,
@@ -49,57 +58,76 @@ class SegmentDataRulesItemConditionsItemLhsEntity implements SdkJsonModel {
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => SegmentDataRulesItemConditionsItemLhsEntity(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemConditionsItemLhsEntityType,
-  );
+  }) =>
+      SegmentDataRulesItemConditionsItemLhsEntity(
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemConditionsItemLhsEntityType,
+      );
 
-  factory SegmentDataRulesItemConditionsItemLhsEntity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemLhsEntity(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<SegmentDataRulesItemConditionsItemLhsEntityType>(
-      json['type'] != null ? SegmentDataRulesItemConditionsItemLhsEntityType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory SegmentDataRulesItemConditionsItemLhsEntity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemLhsEntity(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<SegmentDataRulesItemConditionsItemLhsEntityType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemConditionsItemLhsEntityType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
 sealed class SegmentDataRulesItemConditionsItemLhs extends SdkUnion {
   const SegmentDataRulesItemConditionsItemLhs();
   factory SegmentDataRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<SegmentDataRulesItemConditionsItemLhs>(json, [
-        () => SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(
-          SegmentDataRulesItemConditionsItemLhsSegment.fromJson(json)
-        ),
+      final closest =
+          sdkClosestMember<SegmentDataRulesItemConditionsItemLhs>(json, [
+        () =>
+            SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(
+                SegmentDataRulesItemConditionsItemLhsSegment.fromJson(json)),
         () => SegmentDataRulesItemConditionsItemLhsEntityModel(
-          SegmentDataRulesItemConditionsItemLhsEntity.fromJson(json)
-        ),
+            SegmentDataRulesItemConditionsItemLhsEntity.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for SegmentDataRulesItemConditionsItemLhs");
+    throw FormatException(
+        "No variant matched for SegmentDataRulesItemConditionsItemLhs");
   }
 }
 
 final class SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment
-  extends SegmentDataRulesItemConditionsItemLhs {
+    extends SegmentDataRulesItemConditionsItemLhs {
   final SegmentDataRulesItemConditionsItemLhsSegment value;
-  const SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(this.value);
-  @override Object? toJson() => value.toJson();
+  const SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SegmentDataRulesItemConditionsItemLhsEntityModel extends SegmentDataRulesItemConditionsItemLhs {
+final class SegmentDataRulesItemConditionsItemLhsEntityModel
+    extends SegmentDataRulesItemConditionsItemLhs {
   final SegmentDataRulesItemConditionsItemLhsEntity value;
   const SegmentDataRulesItemConditionsItemLhsEntityModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

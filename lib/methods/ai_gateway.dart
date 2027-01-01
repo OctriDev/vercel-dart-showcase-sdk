@@ -14,14 +14,18 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayVirtualModelConfig>(
           'POST', '/ai-gateway/virtual-model-configs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'createAiGatewayVirtualModelConfig',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -34,15 +38,15 @@ Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(ClientConf
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetAiGatewayVirtualModelConfigResponse>
-    getAiGatewayVirtualModelConfig(ClientConfig config,
-        {String? ownerId,
-        String? virtualModelSlug,
-        int? limit,
-        String? cursor,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<GetAiGatewayVirtualModelConfigResponse> getAiGatewayVirtualModelConfig(
+    ClientConfig config,
+    {String? ownerId,
+    String? virtualModelSlug,
+    int? limit,
+    String? cursor,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1);
   }
@@ -59,7 +63,8 @@ Future<GetAiGatewayVirtualModelConfigResponse>
             'slug': slug
           },
           operationId: 'getAiGatewayVirtualModelConfig',
-          fromJsonRaw: (value) => GetAiGatewayVirtualModelConfigResponse.fromJson(value),
+          fromJsonRaw: (value) =>
+              GetAiGatewayVirtualModelConfigResponse.fromJson(value),
           options: requestOptions))
       .data;
 }
@@ -71,14 +76,18 @@ Future<GetAiGatewayVirtualModelConfigResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfig(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfig(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayVirtualModelConfig>(
           'PATCH', '/ai-gateway/virtual-model-configs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayVirtualModelConfig',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -125,15 +134,15 @@ Future<void> deleteAiGatewayVirtualModelConfig(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfigList>
-    listAiGatewayVirtualModelConfigs(ClientConfig config,
-        {String? ownerId,
-        int? limit,
-        String? cursor,
-        ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<AiGatewayVirtualModelConfigList> listAiGatewayVirtualModelConfigs(
+    ClientConfig config,
+    {String? ownerId,
+    int? limit,
+    String? cursor,
+    ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1);
   }
@@ -150,7 +159,8 @@ Future<AiGatewayVirtualModelConfigList>
             'slug': slug
           },
           operationId: 'listAiGatewayVirtualModelConfigs',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfigList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfigList.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -165,46 +175,41 @@ Future<AiGatewayVirtualModelConfigList>
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<AiGatewayVirtualModelConfig> listAiGatewayVirtualModelConfigsPaginated(
-  ClientConfig config,
-  {
-    String? ownerId,
-    int? limit,
-    String? cursor,
-    ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listAiGatewayVirtualModelConfigsPages(
-      config,
-      ownerId: ownerId,
-      limit: limit,
-      cursor: cursor,
-      includeArchived: includeArchived,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  String? ownerId,
+  int? limit,
+  String? cursor,
+  ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listAiGatewayVirtualModelConfigsPages(
+    config,
+    ownerId: ownerId,
+    limit: limit,
+    cursor: cursor,
+    includeArchived: includeArchived,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listAiGatewayVirtualModelConfigsPaginated], each with the answer it came in.
-Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>> listAiGatewayVirtualModelConfigsPages(
-  ClientConfig config,
-  {
-    String? ownerId,
-    int? limit,
-    String? cursor,
-    ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>>
+    listAiGatewayVirtualModelConfigsPages(
+  ClientConfig config, {
+  String? ownerId,
+  int? limit,
+  String? cursor,
+  ListAiGatewayVirtualModelConfigsIncludeArchived? includeArchived,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listAiGatewayVirtualModelConfigs(
@@ -234,20 +239,22 @@ Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>> li
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig>
-    getAiGatewayVirtualModelConfigBySlug(ClientConfig config,
-        {required String vmcSlug,
-        String? ownerId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<AiGatewayVirtualModelConfig>('GET',
+Future<AiGatewayVirtualModelConfig> getAiGatewayVirtualModelConfigBySlug(
+    ClientConfig config,
+    {required String vmcSlug,
+    String? ownerId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<AiGatewayVirtualModelConfig>(
+          'GET',
           '/ai-gateway/virtual-model-configs'
               '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {'ownerId': ownerId, 'teamId': teamId, 'slug': slug},
           operationId: 'getAiGatewayVirtualModelConfigBySlug',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -259,19 +266,21 @@ Future<AiGatewayVirtualModelConfig>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayVirtualModelConfig>
-    updateAiGatewayVirtualModelConfigBySlug(ClientConfig config,
-        {required String vmcSlug,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<AiGatewayVirtualModelConfig>('PATCH',
+Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfigBySlug(
+    ClientConfig config,
+    {required String vmcSlug,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<AiGatewayVirtualModelConfig>(
+          'PATCH',
           '/ai-gateway/virtual-model-configs'
               '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayVirtualModelConfigBySlug',
-          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayVirtualModelConfig.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -292,7 +301,8 @@ Future<void> deleteAiGatewayVirtualModelConfigBySlug(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/ai-gateway/virtual-model-configs'
               '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
@@ -330,7 +340,8 @@ Future<AiGatewayRouterList> listAiGatewayRouters(ClientConfig config,
           config: config,
           query: {'ownerId': ownerId, 'teamId': teamId, 'slug': slug},
           operationId: 'listAiGatewayRouters',
-          fromJsonRaw: (value) => AiGatewayRouterList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRouterList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -348,7 +359,8 @@ Future<AiGatewayRule> createAiGatewayRule(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'createAiGatewayRule',
-          fromJsonRaw: (value) => AiGatewayRule.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRule.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -387,7 +399,8 @@ Future<AiGatewayRuleList> listAiGatewayRules(ClientConfig config,
             'slug': slug
           },
           operationId: 'listAiGatewayRules',
-          fromJsonRaw: (value) => AiGatewayRuleList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRuleList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -406,43 +419,37 @@ Future<AiGatewayRuleList> listAiGatewayRules(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<AiGatewayRule> listAiGatewayRulesPaginated(
-  ClientConfig config,
-  {
-    ListAiGatewayRulesIncludeDisabled? includeDisabled,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listAiGatewayRulesPages(
-      config,
-      includeDisabled: includeDisabled,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  ListAiGatewayRulesIncludeDisabled? includeDisabled,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listAiGatewayRulesPages(
+    config,
+    includeDisabled: includeDisabled,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listAiGatewayRulesPaginated], each with the answer it came in.
 Stream<SdkPage<AiGatewayRuleList, AiGatewayRule>> listAiGatewayRulesPages(
-  ClientConfig config,
-  {
-    ListAiGatewayRulesIncludeDisabled? includeDisabled,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+  ClientConfig config, {
+  ListAiGatewayRulesIncludeDisabled? includeDisabled,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listAiGatewayRules(
@@ -477,7 +484,8 @@ Future<AiGatewayRule> updateAiGatewayRule(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayRule',
-          fromJsonRaw: (value) => AiGatewayRule.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayRule.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -544,7 +552,8 @@ Future<AiGatewayBudgetList> listAiGatewayBudgets(ClientConfig config,
             'slug': slug
           },
           operationId: 'listAiGatewayBudgets',
-          fromJsonRaw: (value) => AiGatewayBudgetList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudgetList.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -567,46 +576,40 @@ Future<AiGatewayBudgetList> listAiGatewayBudgets(ClientConfig config,
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Stream<AiGatewayBudget> listAiGatewayBudgetsPaginated(
-  ClientConfig config,
-  {
-    ListAiGatewayBudgetsScopeType? scopeType,
-    ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
-  await for (
-    final sdkPage in listAiGatewayBudgetsPages(
-      config,
-      scopeType: scopeType,
-      includeDefaultCovered: includeDefaultCovered,
-      limit: limit,
-      cursor: cursor,
-      teamId: teamId,
-      slug: slug,
-      requestOptions: requestOptions,
-    )
-  ) {
+  ClientConfig config, {
+  ListAiGatewayBudgetsScopeType? scopeType,
+  ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
+  await for (final sdkPage in listAiGatewayBudgetsPages(
+    config,
+    scopeType: scopeType,
+    includeDefaultCovered: includeDefaultCovered,
+    limit: limit,
+    cursor: cursor,
+    teamId: teamId,
+    slug: slug,
+    requestOptions: requestOptions,
+  )) {
     yield* Stream.fromIterable(sdkPage.items);
   }
 }
 
 /// The pages of [listAiGatewayBudgetsPaginated], each with the answer it came in.
 Stream<SdkPage<AiGatewayBudgetList, AiGatewayBudget>> listAiGatewayBudgetsPages(
-  ClientConfig config,
-  {
-    ListAiGatewayBudgetsScopeType? scopeType,
-    ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
-    int? limit,
-    String? cursor,
-    String? teamId,
-    String? slug,
-    RequestOptions? requestOptions,
-  }
-) async* {
+  ClientConfig config, {
+  ListAiGatewayBudgetsScopeType? scopeType,
+  ListAiGatewayBudgetsIncludeDefaultCovered? includeDefaultCovered,
+  int? limit,
+  String? cursor,
+  String? teamId,
+  String? slug,
+  RequestOptions? requestOptions,
+}) async* {
   var sdkCursor = cursor;
   while (true) {
     final sdkPage = await listAiGatewayBudgets(
@@ -667,7 +670,8 @@ Future<AiGatewayBudget> upsertAiGatewayBudget(ClientConfig config,
             'alertThresholds': SdkUtils.optional(alertThresholds)
           },
           operationId: 'upsertAiGatewayBudget',
-          fromJsonRaw: (value) => AiGatewayBudget.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudget.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -700,7 +704,8 @@ Future<AiGatewayBudget> archiveAiGatewayBudget(ClientConfig config,
             'slug': slug
           },
           operationId: 'archiveAiGatewayBudget',
-          fromJsonRaw: (value) => AiGatewayBudget.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudget.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -714,14 +719,18 @@ Future<AiGatewayBudget> archiveAiGatewayBudget(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<AiGatewayBudgetDefaultList> listAiGatewayBudgetDefaults(ClientConfig config,
-    {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+Future<AiGatewayBudgetDefaultList> listAiGatewayBudgetDefaults(
+    ClientConfig config,
+    {String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayBudgetDefaultList>(
           'GET', '/ai-gateway/budgets/defaults/list',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listAiGatewayBudgetDefaults',
-          fromJsonRaw: (value) => AiGatewayBudgetDefaultList.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AiGatewayBudgetDefaultList.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -740,7 +749,8 @@ Future<AiGatewayBudgetDefault> upsertAiGatewayBudgetDefault(ClientConfig config,
     String? teamId,
     String? slug,
     UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod? refreshPeriod,
-    List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>? alertThresholds,
+    List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?
+        alertThresholds,
     RequestOptions? requestOptions}) async {
   validateRange('limitAmount', limitAmount, min: 1);
 
@@ -755,7 +765,8 @@ Future<AiGatewayBudgetDefault> upsertAiGatewayBudgetDefault(ClientConfig config,
             'alertThresholds': SdkUtils.optional(alertThresholds)
           },
           operationId: 'upsertAiGatewayBudgetDefault',
-          fromJsonRaw: (value) => AiGatewayBudgetDefault.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AiGatewayBudgetDefault.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

@@ -5,85 +5,97 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseEnvItemType {
-
   final String value;
 
   const UploadProjectAvatarResponseEnvItemType._(this.value);
 
   factory UploadProjectAvatarResponseEnvItemType.fromJson(String value) =>
-    UploadProjectAvatarResponseEnvItemType._(value);
+      UploadProjectAvatarResponseEnvItemType._(value);
 
-  static const encrypted = UploadProjectAvatarResponseEnvItemType._('encrypted');
+  static const encrypted =
+      UploadProjectAvatarResponseEnvItemType._('encrypted');
   static const plain = UploadProjectAvatarResponseEnvItemType._('plain');
   static const secret = UploadProjectAvatarResponseEnvItemType._('secret');
-  static const sensitive = UploadProjectAvatarResponseEnvItemType._('sensitive');
+  static const sensitive =
+      UploadProjectAvatarResponseEnvItemType._('sensitive');
   static const system = UploadProjectAvatarResponseEnvItemType._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UploadProjectAvatarResponseEnvItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseEnvItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class UploadProjectAvatarResponseEnvItemVisibility {
-
   final String value;
 
   const UploadProjectAvatarResponseEnvItemVisibility._(this.value);
 
   factory UploadProjectAvatarResponseEnvItemVisibility.fromJson(String value) =>
-    UploadProjectAvatarResponseEnvItemVisibility._(value);
+      UploadProjectAvatarResponseEnvItemVisibility._(value);
 
-  static const config = UploadProjectAvatarResponseEnvItemVisibility._('config');
-  static const secret = UploadProjectAvatarResponseEnvItemVisibility._('secret');
+  static const config =
+      UploadProjectAvatarResponseEnvItemVisibility._('config');
+  static const secret =
+      UploadProjectAvatarResponseEnvItemVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseEnvItemVisibility && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseEnvItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseFeaturesWebAnalytics {
-
   final bool value;
 
   const UploadProjectAvatarResponseFeaturesWebAnalytics._(this.value);
 
-  factory UploadProjectAvatarResponseFeaturesWebAnalytics.fromJson(bool value) =>
-    UploadProjectAvatarResponseFeaturesWebAnalytics._(value);
+  factory UploadProjectAvatarResponseFeaturesWebAnalytics.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseFeaturesWebAnalytics._(value);
 
-  static const false_ = UploadProjectAvatarResponseFeaturesWebAnalytics._(false);
+  static const false_ =
+      UploadProjectAvatarResponseFeaturesWebAnalytics._(false);
   static const true_ = UploadProjectAvatarResponseFeaturesWebAnalytics._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseFeaturesWebAnalytics && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseFeaturesWebAnalytics &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseFramework {
-
   final String value;
 
   const UploadProjectAvatarResponseFramework._(this.value);
 
-  factory UploadProjectAvatarResponseFramework.fromJson(String value) => UploadProjectAvatarResponseFramework._(value);
+  factory UploadProjectAvatarResponseFramework.fromJson(String value) =>
+      UploadProjectAvatarResponseFramework._(value);
 
   static const actixWeb = UploadProjectAvatarResponseFramework._('actix-web');
   static const angular = UploadProjectAvatarResponseFramework._('angular');
@@ -94,17 +106,21 @@ final class UploadProjectAvatarResponseFramework {
   static const brunch = UploadProjectAvatarResponseFramework._('brunch');
   static const bun = UploadProjectAvatarResponseFramework._('bun');
   static const container = UploadProjectAvatarResponseFramework._('container');
-  static const createReactApp = UploadProjectAvatarResponseFramework._('create-react-app');
+  static const createReactApp =
+      UploadProjectAvatarResponseFramework._('create-react-app');
   static const django = UploadProjectAvatarResponseFramework._('django');
-  static const docusaurus = UploadProjectAvatarResponseFramework._('docusaurus');
-  static const docusaurus2 = UploadProjectAvatarResponseFramework._('docusaurus-2');
+  static const docusaurus =
+      UploadProjectAvatarResponseFramework._('docusaurus');
+  static const docusaurus2 =
+      UploadProjectAvatarResponseFramework._('docusaurus-2');
   static const dojo = UploadProjectAvatarResponseFramework._('dojo');
   static const eleventy = UploadProjectAvatarResponseFramework._('eleventy');
   static const elysia = UploadProjectAvatarResponseFramework._('elysia');
   static const ember = UploadProjectAvatarResponseFramework._('ember');
   static const eve = UploadProjectAvatarResponseFramework._('eve');
   static const express = UploadProjectAvatarResponseFramework._('express');
-  static const factoryEve = UploadProjectAvatarResponseFramework._('factory-eve');
+  static const factoryEve =
+      UploadProjectAvatarResponseFramework._('factory-eve');
   static const fastapi = UploadProjectAvatarResponseFramework._('fastapi');
   static const fasthtml = UploadProjectAvatarResponseFramework._('fasthtml');
   static const fastify = UploadProjectAvatarResponseFramework._('fastify');
@@ -117,8 +133,10 @@ final class UploadProjectAvatarResponseFramework {
   static const hono = UploadProjectAvatarResponseFramework._('hono');
   static const hugo = UploadProjectAvatarResponseFramework._('hugo');
   static const hydrogen = UploadProjectAvatarResponseFramework._('hydrogen');
-  static const ionicAngular = UploadProjectAvatarResponseFramework._('ionic-angular');
-  static const ionicReact = UploadProjectAvatarResponseFramework._('ionic-react');
+  static const ionicAngular =
+      UploadProjectAvatarResponseFramework._('ionic-angular');
+  static const ionicReact =
+      UploadProjectAvatarResponseFramework._('ionic-react');
   static const jekyll = UploadProjectAvatarResponseFramework._('jekyll');
   static const koa = UploadProjectAvatarResponseFramework._('koa');
   static const mastra = UploadProjectAvatarResponseFramework._('mastra');
@@ -132,7 +150,8 @@ final class UploadProjectAvatarResponseFramework {
   static const polymer = UploadProjectAvatarResponseFramework._('polymer');
   static const preact = UploadProjectAvatarResponseFramework._('preact');
   static const python = UploadProjectAvatarResponseFramework._('python');
-  static const reactRouter = UploadProjectAvatarResponseFramework._('react-router');
+  static const reactRouter =
+      UploadProjectAvatarResponseFramework._('react-router');
   static const redwoodjs = UploadProjectAvatarResponseFramework._('redwoodjs');
   static const remix = UploadProjectAvatarResponseFramework._('remix');
   static const ruby = UploadProjectAvatarResponseFramework._('ruby');
@@ -143,15 +162,20 @@ final class UploadProjectAvatarResponseFramework {
   static const sapper = UploadProjectAvatarResponseFramework._('sapper');
   static const scully = UploadProjectAvatarResponseFramework._('scully');
   static const services = UploadProjectAvatarResponseFramework._('services');
-  static const solidstart = UploadProjectAvatarResponseFramework._('solidstart');
-  static const solidstart1 = UploadProjectAvatarResponseFramework._('solidstart-1');
+  static const solidstart =
+      UploadProjectAvatarResponseFramework._('solidstart');
+  static const solidstart1 =
+      UploadProjectAvatarResponseFramework._('solidstart-1');
   static const stencil = UploadProjectAvatarResponseFramework._('stencil');
   static const storybook = UploadProjectAvatarResponseFramework._('storybook');
   static const svelte = UploadProjectAvatarResponseFramework._('svelte');
   static const sveltekit = UploadProjectAvatarResponseFramework._('sveltekit');
-  static const sveltekit1 = UploadProjectAvatarResponseFramework._('sveltekit-1');
-  static const tanstackStart = UploadProjectAvatarResponseFramework._('tanstack-start');
-  static const tanstackStartLovable = UploadProjectAvatarResponseFramework._('tanstack-start-lovable');
+  static const sveltekit1 =
+      UploadProjectAvatarResponseFramework._('sveltekit-1');
+  static const tanstackStart =
+      UploadProjectAvatarResponseFramework._('tanstack-start');
+  static const tanstackStartLovable =
+      UploadProjectAvatarResponseFramework._('tanstack-start-lovable');
   static const umijs = UploadProjectAvatarResponseFramework._('umijs');
   static const vite = UploadProjectAvatarResponseFramework._('vite');
   static const vitepress = UploadProjectAvatarResponseFramework._('vitepress');
@@ -162,154 +186,185 @@ final class UploadProjectAvatarResponseFramework {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UploadProjectAvatarResponseFramework && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseFramework && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on commits
 final class UploadProjectAvatarResponseGitCommentsOnCommit {
-
   final bool value;
 
   const UploadProjectAvatarResponseGitCommentsOnCommit._(this.value);
 
   factory UploadProjectAvatarResponseGitCommentsOnCommit.fromJson(bool value) =>
-    UploadProjectAvatarResponseGitCommentsOnCommit._(value);
+      UploadProjectAvatarResponseGitCommentsOnCommit._(value);
 
   static const false_ = UploadProjectAvatarResponseGitCommentsOnCommit._(false);
   static const true_ = UploadProjectAvatarResponseGitCommentsOnCommit._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseGitCommentsOnCommit && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on PRs
 final class UploadProjectAvatarResponseGitCommentsOnPullRequest {
-
   final bool value;
 
   const UploadProjectAvatarResponseGitCommentsOnPullRequest._(this.value);
 
-  factory UploadProjectAvatarResponseGitCommentsOnPullRequest.fromJson(bool value) =>
-    UploadProjectAvatarResponseGitCommentsOnPullRequest._(value);
+  factory UploadProjectAvatarResponseGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseGitCommentsOnPullRequest._(value);
 
-  static const false_ = UploadProjectAvatarResponseGitCommentsOnPullRequest._(false);
-  static const true_ = UploadProjectAvatarResponseGitCommentsOnPullRequest._(true);
+  static const false_ =
+      UploadProjectAvatarResponseGitCommentsOnPullRequest._(false);
+  static const true_ =
+      UploadProjectAvatarResponseGitCommentsOnPullRequest._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseGitCommentsOnPullRequest && other.value == value;
+      other is UploadProjectAvatarResponseGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseGitForkProtection {
-
   final bool value;
 
   const UploadProjectAvatarResponseGitForkProtection._(this.value);
 
   factory UploadProjectAvatarResponseGitForkProtection.fromJson(bool value) =>
-    UploadProjectAvatarResponseGitForkProtection._(value);
+      UploadProjectAvatarResponseGitForkProtection._(value);
 
   static const false_ = UploadProjectAvatarResponseGitForkProtection._(false);
   static const true_ = UploadProjectAvatarResponseGitForkProtection._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseGitForkProtection && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseGitForkProtection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseGitLFS {
-
   final bool value;
 
   const UploadProjectAvatarResponseGitLFS._(this.value);
 
-  factory UploadProjectAvatarResponseGitLFS.fromJson(bool value) => UploadProjectAvatarResponseGitLFS._(value);
+  factory UploadProjectAvatarResponseGitLFS.fromJson(bool value) =>
+      UploadProjectAvatarResponseGitLFS._(value);
 
   static const false_ = UploadProjectAvatarResponseGitLFS._(false);
   static const true_ = UploadProjectAvatarResponseGitLFS._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UploadProjectAvatarResponseGitLFS && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseGitLFS && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether consolidated commit status is enabled.
 final class UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled {
-
   final bool value;
 
-  const UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(this.value);
+  const UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(
+      this.value);
 
-  factory UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(value);
+  factory UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(value);
 
-  static const false_ = UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(false);
+  static const true_ =
+      UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled && other.value == value;
+      other
+          is UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to propagate individual deployment failures to the consolidated status.
 final class UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures {
-
   final bool value;
 
-  const UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(this.value);
+  const UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(
+      this.value);
 
-  factory UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(bool value) =>
-    UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(value);
+  factory UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(value);
 
-  static const false_ = UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(false);
-  static const true_ = UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(true);
+  static const false_ =
+      UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(false);
+  static const true_ =
+      UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

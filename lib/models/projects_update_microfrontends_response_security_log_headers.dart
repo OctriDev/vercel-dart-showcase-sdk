@@ -5,28 +5,34 @@ part of 'projects_update_microfrontends.dart';
 
 sealed class UpdateMicrofrontendsResponseSecurityLogHeaders extends SdkUnion {
   const UpdateMicrofrontendsResponseSecurityLogHeaders();
-  factory UpdateMicrofrontendsResponseSecurityLogHeaders.fromJson(Object? json) {
+  factory UpdateMicrofrontendsResponseSecurityLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return UpdateMicrofrontendsResponseSecurityLogHeadersList(json.map((item) => item as String).toList());
+      return UpdateMicrofrontendsResponseSecurityLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return UpdateMicrofrontendsResponseSecurityLogHeadersPresetModel(
-        UpdateMicrofrontendsResponseSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          UpdateMicrofrontendsResponseSecurityLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseSecurityLogHeaders");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseSecurityLogHeaders");
   }
 }
 
-final class UpdateMicrofrontendsResponseSecurityLogHeadersList extends UpdateMicrofrontendsResponseSecurityLogHeaders {
+final class UpdateMicrofrontendsResponseSecurityLogHeadersList
+    extends UpdateMicrofrontendsResponseSecurityLogHeaders {
   final List<String> value;
   const UpdateMicrofrontendsResponseSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseSecurityLogHeadersPresetModel
-  extends UpdateMicrofrontendsResponseSecurityLogHeaders {
+    extends UpdateMicrofrontendsResponseSecurityLogHeaders {
   final UpdateMicrofrontendsResponseSecurityLogHeadersPreset value;
   const UpdateMicrofrontendsResponseSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,232 +6,278 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class GetRedirectsResponseWithOptionalVersionVersionIsStaging {
-
   final bool value;
 
   const GetRedirectsResponseWithOptionalVersionVersionIsStaging._(this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionVersionIsStaging.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionVersionIsStaging._(value);
+  factory GetRedirectsResponseWithOptionalVersionVersionIsStaging.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionVersionIsStaging._(value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionVersionIsStaging._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionVersionIsStaging._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionVersionIsStaging._(false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionVersionIsStaging && other.value == value;
+      other is GetRedirectsResponseWithOptionalVersionVersionIsStaging &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithVersionRedirectsItemCaseSensitive {
-
   final bool value;
 
   const GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(this.value);
 
-  factory GetRedirectsResponseWithVersionRedirectsItemCaseSensitive.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(value);
+  factory GetRedirectsResponseWithVersionRedirectsItemCaseSensitive.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(value);
 
-  static const false_ = GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(false);
-  static const true_ = GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(true);
+  static const false_ =
+      GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(false);
+  static const true_ =
+      GetRedirectsResponseWithVersionRedirectsItemCaseSensitive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithVersionRedirectsItemCaseSensitive && other.value == value;
+      other is GetRedirectsResponseWithVersionRedirectsItemCaseSensitive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithVersionRedirectsItemPermanent {
-
   final bool value;
 
   const GetRedirectsResponseWithVersionRedirectsItemPermanent._(this.value);
 
-  factory GetRedirectsResponseWithVersionRedirectsItemPermanent.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionRedirectsItemPermanent._(value);
+  factory GetRedirectsResponseWithVersionRedirectsItemPermanent.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithVersionRedirectsItemPermanent._(value);
 
-  static const false_ = GetRedirectsResponseWithVersionRedirectsItemPermanent._(false);
-  static const true_ = GetRedirectsResponseWithVersionRedirectsItemPermanent._(true);
+  static const false_ =
+      GetRedirectsResponseWithVersionRedirectsItemPermanent._(false);
+  static const true_ =
+      GetRedirectsResponseWithVersionRedirectsItemPermanent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithVersionRedirectsItemPermanent && other.value == value;
+      other is GetRedirectsResponseWithVersionRedirectsItemPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams {
-
   final bool value;
 
-  const GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(this.value);
+  const GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(
+      this.value);
 
-  factory GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(value);
+  factory GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(value);
 
-  static const false_ = GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(false);
-  static const true_ = GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(true);
+  static const false_ =
+      GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(false);
+  static const true_ =
+      GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams && other.value == value;
+      other
+          is GetRedirectsResponseWithVersionRedirectsItemPreserveQueryParams &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithVersionRedirectsItemQuery {
-
   final bool value;
 
   const GetRedirectsResponseWithVersionRedirectsItemQuery._(this.value);
 
-  factory GetRedirectsResponseWithVersionRedirectsItemQuery.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionRedirectsItemQuery._(value);
+  factory GetRedirectsResponseWithVersionRedirectsItemQuery.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithVersionRedirectsItemQuery._(value);
 
-  static const false_ = GetRedirectsResponseWithVersionRedirectsItemQuery._(false);
-  static const true_ = GetRedirectsResponseWithVersionRedirectsItemQuery._(true);
+  static const false_ =
+      GetRedirectsResponseWithVersionRedirectsItemQuery._(false);
+  static const true_ =
+      GetRedirectsResponseWithVersionRedirectsItemQuery._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRedirectsResponseWithVersionRedirectsItemQuery && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRedirectsResponseWithVersionRedirectsItemQuery &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithVersionRedirectsItemSensitive {
-
   final bool value;
 
   const GetRedirectsResponseWithVersionRedirectsItemSensitive._(this.value);
 
-  factory GetRedirectsResponseWithVersionRedirectsItemSensitive.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionRedirectsItemSensitive._(value);
+  factory GetRedirectsResponseWithVersionRedirectsItemSensitive.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithVersionRedirectsItemSensitive._(value);
 
-  static const false_ = GetRedirectsResponseWithVersionRedirectsItemSensitive._(false);
-  static const true_ = GetRedirectsResponseWithVersionRedirectsItemSensitive._(true);
+  static const false_ =
+      GetRedirectsResponseWithVersionRedirectsItemSensitive._(false);
+  static const true_ =
+      GetRedirectsResponseWithVersionRedirectsItemSensitive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithVersionRedirectsItemSensitive && other.value == value;
+      other is GetRedirectsResponseWithVersionRedirectsItemSensitive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class GetRedirectsResponseWithVersionVersionIsLive {
-
   final bool value;
 
   const GetRedirectsResponseWithVersionVersionIsLive._(this.value);
 
   factory GetRedirectsResponseWithVersionVersionIsLive.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionVersionIsLive._(value);
+      GetRedirectsResponseWithVersionVersionIsLive._(value);
 
   static const false_ = GetRedirectsResponseWithVersionVersionIsLive._(false);
   static const true_ = GetRedirectsResponseWithVersionVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRedirectsResponseWithVersionVersionIsLive && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRedirectsResponseWithVersionVersionIsLive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class GetRedirectsResponseWithVersionVersionIsStaging {
-
   final bool value;
 
   const GetRedirectsResponseWithVersionVersionIsStaging._(this.value);
 
-  factory GetRedirectsResponseWithVersionVersionIsStaging.fromJson(bool value) =>
-    GetRedirectsResponseWithVersionVersionIsStaging._(value);
+  factory GetRedirectsResponseWithVersionVersionIsStaging.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithVersionVersionIsStaging._(value);
 
-  static const false_ = GetRedirectsResponseWithVersionVersionIsStaging._(false);
+  static const false_ =
+      GetRedirectsResponseWithVersionVersionIsStaging._(false);
   static const true_ = GetRedirectsResponseWithVersionVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is GetRedirectsResponseWithVersionVersionIsStaging && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots {
-
-  final int value;
-
-  const GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots._(this.value);
-
-  factory GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots.fromJson(int value) =>
-    GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots._(value);
-
-  static const v0 = GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots._(0);
-
-  int toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots && other.value == value;
+      other is GetRedirectsResponseWithVersionVersionIsStaging &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots {
+  final int value;
+
+  const GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots._(
+      this.value);
+
+  factory GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots.fromJson(
+          int value) =>
+      GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots._(
+          value);
+
+  static const v0 =
+      GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots._(0);
+
+  int toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetRollingReleaseBillingStatusResponsePlanNotSupportedReason {
   planNotSupported;
 
-  static GetRollingReleaseBillingStatusResponsePlanNotSupportedReason fromJson(String value) {
+  static GetRollingReleaseBillingStatusResponsePlanNotSupportedReason fromJson(
+      String value) {
     switch (value) {
-      case 'plan_not_supported': return GetRollingReleaseBillingStatusResponsePlanNotSupportedReason.planNotSupported;
-      default: throw ArgumentError('Unknown GetRollingReleaseBillingStatusResponsePlanNotSupportedReason: $value');
+      case 'plan_not_supported':
+        return GetRollingReleaseBillingStatusResponsePlanNotSupportedReason
+            .planNotSupported;
+      default:
+        throw ArgumentError(
+            'Unknown GetRollingReleaseBillingStatusResponsePlanNotSupportedReason: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetRollingReleaseBillingStatusResponsePlanNotSupportedReason.planNotSupported: return 'plan_not_supported';
+      case GetRollingReleaseBillingStatusResponsePlanNotSupportedReason
+            .planNotSupported:
+        return 'plan_not_supported';
     }
   }
 
@@ -240,41 +286,52 @@ enum GetRollingReleaseBillingStatusResponsePlanNotSupportedReason {
 }
 
 final class GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots {
-
   final String value;
 
-  const GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots._(this.value);
+  const GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots._(
+      this.value);
 
-  factory GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots.fromJson(String value) =>
-    GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots._(value);
+  factory GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots.fromJson(
+          String value) =>
+      GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots._(value);
 
-  static const unlimited = GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots._('unlimited');
+  static const unlimited =
+      GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots._(
+          'unlimited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots && other.value == value;
+      other is GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetRollingReleaseBillingStatusResponseUnlimitedReason {
   unlimitedSlots;
 
-  static GetRollingReleaseBillingStatusResponseUnlimitedReason fromJson(String value) {
+  static GetRollingReleaseBillingStatusResponseUnlimitedReason fromJson(
+      String value) {
     switch (value) {
-      case 'unlimited_slots': return GetRollingReleaseBillingStatusResponseUnlimitedReason.unlimitedSlots;
-      default: throw ArgumentError('Unknown GetRollingReleaseBillingStatusResponseUnlimitedReason: $value');
+      case 'unlimited_slots':
+        return GetRollingReleaseBillingStatusResponseUnlimitedReason
+            .unlimitedSlots;
+      default:
+        throw ArgumentError(
+            'Unknown GetRollingReleaseBillingStatusResponseUnlimitedReason: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetRollingReleaseBillingStatusResponseUnlimitedReason.unlimitedSlots: return 'unlimited_slots';
+      case GetRollingReleaseBillingStatusResponseUnlimitedReason.unlimitedSlots:
+        return 'unlimited_slots';
     }
   }
 
@@ -283,24 +340,30 @@ enum GetRollingReleaseBillingStatusResponseUnlimitedReason {
 }
 
 final class GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots {
-
   final int value;
 
-  const GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots._(this.value);
+  const GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots._(
+      this.value);
 
-  factory GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots.fromJson(int value) =>
-    GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots._(value);
+  factory GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots.fromJson(
+          int value) =>
+      GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots._(
+          value);
 
-  static const v0 = GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots._(0);
+  static const v0 =
+      GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots._(0);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots && other.value == value;
+      other
+          is GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

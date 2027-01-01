@@ -5,327 +5,420 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateDeploymentCheckRunResponseWithCheckIdBlocks {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithCheckIdBlocks._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdBlocks._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdBlocks._(value);
 
-  static const buildStart = UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('build-start');
-  static const deploymentAlias = UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-start');
-  static const none = UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('none');
+  static const buildStart =
+      UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      UpdateDeploymentCheckRunResponseWithCheckIdBlocks._(
+          'deployment-promotion');
+  static const deploymentStart =
+      UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-start');
+  static const none =
+      UpdateDeploymentCheckRunResponseWithCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateDeploymentCheckRunResponseWithCheckIdBlocks && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateDeploymentCheckRunResponseWithCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdConclusion {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithCheckIdConclusion._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdConclusion._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._(value);
 
-  static const canceled = UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('canceled');
-  static const failed = UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('failed');
-  static const neutral = UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('neutral');
-  static const skipped = UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('skipped');
-  static const succeeded = UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('succeeded');
-  static const timeout = UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('timeout');
+  static const canceled =
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('canceled');
+  static const failed =
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('failed');
+  static const neutral =
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('neutral');
+  static const skipped =
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('skipped');
+  static const succeeded =
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('succeeded');
+  static const timeout =
+      UpdateDeploymentCheckRunResponseWithCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdConclusion && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdRequires {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithCheckIdRequires._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdRequires.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdRequires._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdRequires.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdRequires._(value);
 
-  static const buildReady = UpdateDeploymentCheckRunResponseWithCheckIdRequires._('build-ready');
-  static const deploymentUrl = UpdateDeploymentCheckRunResponseWithCheckIdRequires._('deployment-url');
-  static const none = UpdateDeploymentCheckRunResponseWithCheckIdRequires._('none');
+  static const buildReady =
+      UpdateDeploymentCheckRunResponseWithCheckIdRequires._('build-ready');
+  static const deploymentUrl =
+      UpdateDeploymentCheckRunResponseWithCheckIdRequires._('deployment-url');
+  static const none =
+      UpdateDeploymentCheckRunResponseWithCheckIdRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdRequires && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithCheckIdRequires &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdStatus {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithCheckIdStatus._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdStatus.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdStatus._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdStatus.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdStatus._(value);
 
-  static const completed = UpdateDeploymentCheckRunResponseWithCheckIdStatus._('completed');
-  static const queued = UpdateDeploymentCheckRunResponseWithCheckIdStatus._('queued');
-  static const running = UpdateDeploymentCheckRunResponseWithCheckIdStatus._('running');
+  static const completed =
+      UpdateDeploymentCheckRunResponseWithCheckIdStatus._('completed');
+  static const queued =
+      UpdateDeploymentCheckRunResponseWithCheckIdStatus._('queued');
+  static const running =
+      UpdateDeploymentCheckRunResponseWithCheckIdStatus._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateDeploymentCheckRunResponseWithCheckIdStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateDeploymentCheckRunResponseWithCheckIdStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._(value);
+  factory UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._(value);
 
-  static const buildStart = UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('build-start');
-  static const deploymentAlias = UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-start');
-  static const none = UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('none');
+  static const buildStart =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._(
+          'deployment-alias');
+  static const deploymentPromotion =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._(
+          'deployment-promotion');
+  static const deploymentStart =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._(
+          'deployment-start');
+  static const none =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithoutCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._(value);
+  factory UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._(value);
 
-  static const canceled = UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('canceled');
-  static const failed = UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('failed');
-  static const neutral = UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('neutral');
-  static const skipped = UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('skipped');
-  static const succeeded = UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('succeeded');
-  static const timeout = UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('timeout');
+  static const canceled =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('canceled');
+  static const failed =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('failed');
+  static const neutral =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('neutral');
+  static const skipped =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('skipped');
+  static const succeeded =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('succeeded');
+  static const timeout =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithoutCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithoutCheckIdRequires {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithoutCheckIdRequires.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._(value);
+  factory UpdateDeploymentCheckRunResponseWithoutCheckIdRequires.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._(value);
 
-  static const buildReady = UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._('build-ready');
-  static const deploymentUrl = UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._('deployment-url');
-  static const none = UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._('none');
+  static const buildReady =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._('build-ready');
+  static const deploymentUrl =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._(
+          'deployment-url');
+  static const none =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithoutCheckIdRequires && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithoutCheckIdRequires &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithoutCheckIdStatus {
-
   final String value;
 
   const UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._(this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithoutCheckIdStatus.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._(value);
+  factory UpdateDeploymentCheckRunResponseWithoutCheckIdStatus.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._(value);
 
-  static const completed = UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._('completed');
-  static const queued = UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._('queued');
-  static const running = UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._('running');
+  static const completed =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._('completed');
+  static const queued =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._('queued');
+  static const running =
+      UpdateDeploymentCheckRunResponseWithoutCheckIdStatus._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithoutCheckIdStatus && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithoutCheckIdStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind {
-
   final String value;
 
-  const UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(this.value);
+  const UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(
+      this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(value);
 
-  static const integration = UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._('integration');
+  static const integration =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(
+          'integration');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind && other.value == value;
+      other
+          is UpdateDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind {
-
   final String value;
 
-  const UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(this.value);
+  const UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(
+      this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(value);
 
-  static const webhook = UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._('webhook');
+  static const webhook =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._('webhook');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind && other.value == value;
+      other is UpdateDeploymentCheckRunResponseWithCheckIdSourceWebhookKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind {
-
   final String value;
 
-  const UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(this.value);
+  const UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(
+      this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(value);
 
-  static const gitProvider = UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._('git-provider');
+  static const gitProvider =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(
+          'git-provider');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind && other.value == value;
+      other
+          is UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider {
-
   final String value;
 
-  const UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(this.value);
+  const UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+      this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          value);
 
-  static const bitbucket = UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._('bitbucket');
-  static const github = UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._('github');
-  static const gitlab = UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          'bitbucket');
+  static const github =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          'github');
+  static const gitlab =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          'gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider && other.value == value;
+      other
+          is UpdateDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin {
-
   final String value;
 
-  const UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(this.value);
+  const UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(
+      this.value);
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin.fromJson(String value) =>
-    UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(value);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin.fromJson(
+          String value) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin
+          ._(value);
 
-  static const api = UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._('api');
-  static const platform = UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._('platform');
+  static const api =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin
+          ._('api');
+  static const platform =
+      UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin
+          ._('platform');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin && other.value == value;
+      other
+          is UpdateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

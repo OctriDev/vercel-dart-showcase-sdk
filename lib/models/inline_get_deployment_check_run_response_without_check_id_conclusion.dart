@@ -5,285 +5,355 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetDeploymentCheckRunResponseWithoutCheckIdConclusion {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithoutCheckIdConclusion._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithoutCheckIdConclusion.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithoutCheckIdConclusion._(value);
+  factory GetDeploymentCheckRunResponseWithoutCheckIdConclusion.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._(value);
 
-  static const canceled = GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('canceled');
-  static const failed = GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('failed');
-  static const neutral = GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('neutral');
-  static const skipped = GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('skipped');
-  static const succeeded = GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('succeeded');
-  static const timeout = GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('timeout');
+  static const canceled =
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('canceled');
+  static const failed =
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('failed');
+  static const neutral =
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('neutral');
+  static const skipped =
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('skipped');
+  static const succeeded =
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('succeeded');
+  static const timeout =
+      GetDeploymentCheckRunResponseWithoutCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithoutCheckIdConclusion && other.value == value;
+      other is GetDeploymentCheckRunResponseWithoutCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithoutCheckIdRequires {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithoutCheckIdRequires._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithoutCheckIdRequires.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithoutCheckIdRequires._(value);
+  factory GetDeploymentCheckRunResponseWithoutCheckIdRequires.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithoutCheckIdRequires._(value);
 
-  static const buildReady = GetDeploymentCheckRunResponseWithoutCheckIdRequires._('build-ready');
-  static const deploymentUrl = GetDeploymentCheckRunResponseWithoutCheckIdRequires._('deployment-url');
-  static const none = GetDeploymentCheckRunResponseWithoutCheckIdRequires._('none');
+  static const buildReady =
+      GetDeploymentCheckRunResponseWithoutCheckIdRequires._('build-ready');
+  static const deploymentUrl =
+      GetDeploymentCheckRunResponseWithoutCheckIdRequires._('deployment-url');
+  static const none =
+      GetDeploymentCheckRunResponseWithoutCheckIdRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithoutCheckIdRequires && other.value == value;
+      other is GetDeploymentCheckRunResponseWithoutCheckIdRequires &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithoutCheckIdStatus {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithoutCheckIdStatus._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithoutCheckIdStatus.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithoutCheckIdStatus._(value);
+  factory GetDeploymentCheckRunResponseWithoutCheckIdStatus.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithoutCheckIdStatus._(value);
 
-  static const completed = GetDeploymentCheckRunResponseWithoutCheckIdStatus._('completed');
-  static const queued = GetDeploymentCheckRunResponseWithoutCheckIdStatus._('queued');
-  static const running = GetDeploymentCheckRunResponseWithoutCheckIdStatus._('running');
+  static const completed =
+      GetDeploymentCheckRunResponseWithoutCheckIdStatus._('completed');
+  static const queued =
+      GetDeploymentCheckRunResponseWithoutCheckIdStatus._('queued');
+  static const running =
+      GetDeploymentCheckRunResponseWithoutCheckIdStatus._('running');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentCheckRunResponseWithoutCheckIdStatus && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind {
-
-  final String value;
-
-  const GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(this.value);
-
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(value);
-
-  static const integration = GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._('integration');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind && other.value == value;
+      other is GetDeploymentCheckRunResponseWithoutCheckIdStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind {
+  final String value;
+
+  const GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(
+      this.value);
+
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(value);
+
+  static const integration =
+      GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind._(
+          'integration');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationKind &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._(value);
 
-  static const webhook = GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._('webhook');
+  static const webhook =
+      GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind._('webhook');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind && other.value == value;
+      other is GetDeploymentCheckRunResponseWithCheckIdSourceWebhookKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(this.value);
+  const GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(value);
 
-  static const gitProvider = GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._('git-provider');
+  static const gitProvider =
+      GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind._(
+          'git-provider');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind && other.value == value;
+      other is GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(this.value);
+  const GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          value);
 
-  static const bitbucket = GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._('bitbucket');
-  static const github = GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._('github');
-  static const gitlab = GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          'bitbucket');
+  static const github =
+      GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          'github');
+  static const gitlab =
+      GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider._(
+          'gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider && other.value == value;
+      other
+          is GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(this.value);
+  const GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(
+          value);
 
-  static const api = GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._('api');
-  static const platform = GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._('platform');
+  static const api =
+      GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(
+          'api');
+  static const platform =
+      GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin._(
+          'platform');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin && other.value == value;
+      other
+          is GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind._(this.value);
+  const GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind._(
+          value);
 
   static const vercelNativeCheck =
-    GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind._('vercel-native-check');
+      GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind._(
+          'vercel-native-check');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind && other.value == value;
+      other
+          is GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheckSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin._(value);
 
-  static const api = GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin._('api');
+  static const api =
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin._('api');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin && other.value == value;
+      other is GetDeploymentCheckRunResponseWithCheckIdSourceApiOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind._(value);
 
-  static const vercelCiCheck = GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind._('vercel-ci-check');
+  static const vercelCiCheck =
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind._(
+          'vercel-ci-check');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind && other.value == value;
+      other is GetDeploymentCheckRunResponseWithCheckIdSourceApiSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind {
   invocation;
 
-  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind fromJson(String value) {
+  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind
+      fromJson(String value) {
     switch (value) {
-      case 'invocation': return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind.invocation;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind: $value'
-      );
+      case 'invocation':
+        return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind
+            .invocation;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind.invocation: return 'invocation';
+      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind
+            .invocation:
+        return 'invocation';
     }
   }
 
@@ -294,18 +364,23 @@ enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionInvocationKind {
 enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind {
   deployment;
 
-  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind fromJson(String value) {
+  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind
+      fromJson(String value) {
     switch (value) {
-      case 'deployment': return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind.deployment;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind: $value'
-      );
+      case 'deployment':
+        return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind
+            .deployment;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind.deployment: return 'deployment';
+      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionDeploymentKind
+            .deployment:
+        return 'deployment';
     }
   }
 

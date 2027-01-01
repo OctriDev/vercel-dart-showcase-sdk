@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class KmsNamespace {
   final ClientConfig _config;
   KmsNamespace(ClientConfig config) : _config = config;
+
   /// Signs a base64-encoded message with an issuer's active KMS signing key. Authenticate with a Vercel OIDC token in
   /// the `Authorization` header, and ensure the issuer's policies allow the workload to sign. The response identifies
   /// the signing key and provides the standard-base64 signature over the decoded message bytes.
@@ -18,7 +19,8 @@ class KmsNamespace {
       {required String issuerId,
       required String message,
       RequestOptions? requestOptions}) async {
-    return kms_methods.signKmsMessage(_config, issuerId: issuerId, message: message, requestOptions: requestOptions);
+    return kms_methods.signKmsMessage(_config,
+        issuerId: issuerId, message: message, requestOptions: requestOptions);
   }
 
   /// Signs a JWT with an issuer's active KMS signing key. Authenticate with a Vercel OIDC token in the `Authorization`
@@ -303,5 +305,4 @@ class KmsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

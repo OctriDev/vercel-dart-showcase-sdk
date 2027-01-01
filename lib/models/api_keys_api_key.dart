@@ -7,33 +7,47 @@ part of 'api_keys.dart';
 class APIKey implements SdkJsonModel {
   /// The unique identifier of the API key.
   final String id;
+
   /// The human-readable name of the API key.
   final String name;
+
   /// The last few characters of the API key string, for helping identify the API key.
   final String partialKey;
+
   /// The ID of the team that the API key grants access to.
   final String teamId;
+
   /// The API key's purpose, i.e. what resources it can be used with.
   final String purpose;
+
   /// The ID of the project that this API key grants access to.
   /// When this is unset, the API key grants access to all projects in the team.
   final String? projectId;
+
   /// Timestamp (in milliseconds) of when the API key expires.
   final double? expiresAt;
+
   /// Timestamp (in milliseconds) of when the API key was most recently used.
   final double activeAt;
+
   /// Timestamp (in milliseconds) of when the API key was created.
   final double createdAt;
+
   /// The ID of the user who created the API key.
   final String createdBy;
+
   /// Timestamp (in milliseconds) of when the API key was marked as leaked.
   final double? leakedAt;
+
   /// URL where the API key was discovered as leaked.
   final String? leakedUrl;
+
   /// The ID of the app that created the API key, if any
   final String? createdByAppId;
+
   /// AI Gateway quota associated with an API key.
   final APIKeyQuota? quota;
+
   /// Generic metadata attached to the API key.
   /// The accepted shape depends on the key's `purpose` and is validated when the key is created. For `ai-gateway` keys
   /// this carries `environment` and `spendAttribution`.
@@ -91,58 +105,94 @@ class APIKey implements SdkJsonModel {
     Object? createdByAppId = sdkOmittedValue,
     Object? quota = sdkOmittedValue,
     Object? metadata = sdkOmittedValue,
-  }) => APIKey(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    partialKey: identical(partialKey, sdkOmittedValue) ? this.partialKey : partialKey as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    purpose: identical(purpose, sdkOmittedValue) ? this.purpose : purpose as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    activeAt: identical(activeAt, sdkOmittedValue) ? this.activeAt : activeAt as double,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    leakedAt: identical(leakedAt, sdkOmittedValue) ? this.leakedAt : leakedAt as double?,
-    leakedUrl: identical(leakedUrl, sdkOmittedValue) ? this.leakedUrl : leakedUrl as String?,
-    createdByAppId: identical(createdByAppId, sdkOmittedValue) ? this.createdByAppId : createdByAppId as String?,
-    quota: identical(quota, sdkOmittedValue) ? this.quota : quota as APIKeyQuota?,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as Map<String, dynamic>?,
-  );
+  }) =>
+      APIKey(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        partialKey: identical(partialKey, sdkOmittedValue)
+            ? this.partialKey
+            : partialKey as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        purpose: identical(purpose, sdkOmittedValue)
+            ? this.purpose
+            : purpose as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        activeAt: identical(activeAt, sdkOmittedValue)
+            ? this.activeAt
+            : activeAt as double,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        leakedAt: identical(leakedAt, sdkOmittedValue)
+            ? this.leakedAt
+            : leakedAt as double?,
+        leakedUrl: identical(leakedUrl, sdkOmittedValue)
+            ? this.leakedUrl
+            : leakedUrl as String?,
+        createdByAppId: identical(createdByAppId, sdkOmittedValue)
+            ? this.createdByAppId
+            : createdByAppId as String?,
+        quota: identical(quota, sdkOmittedValue)
+            ? this.quota
+            : quota as APIKeyQuota?,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as Map<String, dynamic>?,
+      );
 
-  factory APIKey.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(APIKey(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    partialKey: sdkRequired<String>(json['partialKey'] as String?, 'partialKey'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    purpose: sdkRequired<String>(json['purpose'] as String?, 'purpose'),
-    projectId: json['projectId'] as String?,
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    activeAt: sdkRequired<double>((json['activeAt'] as num?)?.toDouble(), 'activeAt'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    leakedAt: (json['leakedAt'] as num?)?.toDouble(),
-    leakedUrl: json['leakedUrl'] as String?,
-    createdByAppId: json['createdByAppId'] as String?,
-    quota: json['quota'] != null ? APIKeyQuota.fromJson(json['quota'] as Map<String, dynamic>) : null,
-    metadata: json['metadata'] == null ? null : json['metadata'] as Map<String, dynamic>,
-  ), json);
+  factory APIKey.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      APIKey(
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        name: sdkRequired<String>(json['name'] as String?, 'name'),
+        partialKey:
+            sdkRequired<String>(json['partialKey'] as String?, 'partialKey'),
+        teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+        purpose: sdkRequired<String>(json['purpose'] as String?, 'purpose'),
+        projectId: json['projectId'] as String?,
+        expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+        activeAt: sdkRequired<double>(
+            (json['activeAt'] as num?)?.toDouble(), 'activeAt'),
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        createdBy:
+            sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+        leakedAt: (json['leakedAt'] as num?)?.toDouble(),
+        leakedUrl: json['leakedUrl'] as String?,
+        createdByAppId: json['createdByAppId'] as String?,
+        quota: json['quota'] != null
+            ? APIKeyQuota.fromJson(json['quota'] as Map<String, dynamic>)
+            : null,
+        metadata: json['metadata'] == null
+            ? null
+            : json['metadata'] as Map<String, dynamic>,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-    'partialKey': partialKey,
-    'teamId': teamId,
-    'purpose': purpose,
-    'projectId': projectId,
-    'expiresAt': expiresAt,
-    'activeAt': activeAt,
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'leakedAt': leakedAt,
-    'leakedUrl': leakedUrl,
-    'createdByAppId': createdByAppId,
-    if (quota case final value?) 'quota': value.toJson(),
-    if (metadata case final value?) 'metadata': value,
-  };
+        'id': id,
+        'name': name,
+        'partialKey': partialKey,
+        'teamId': teamId,
+        'purpose': purpose,
+        'projectId': projectId,
+        'expiresAt': expiresAt,
+        'activeAt': activeAt,
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'leakedAt': leakedAt,
+        'leakedUrl': leakedUrl,
+        'createdByAppId': createdByAppId,
+        if (quota case final value?) 'quota': value.toJson(),
+        if (metadata case final value?) 'metadata': value,
+      };
 }

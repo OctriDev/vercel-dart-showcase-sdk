@@ -213,5 +213,4 @@ class Vercel {
     logging.enabled = enabled ?? true;
     return logging;
   }
-
 }

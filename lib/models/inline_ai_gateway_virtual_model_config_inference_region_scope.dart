@@ -6,37 +6,42 @@ part of 'inline.dart';
 // Inline operation models
 /// Pin scope: `specific` (one provider region), `zone` (geo zone), or `global`.
 final class AiGatewayVirtualModelConfigInferenceRegionScope {
-
   final String value;
 
   const AiGatewayVirtualModelConfigInferenceRegionScope._(this.value);
 
-  factory AiGatewayVirtualModelConfigInferenceRegionScope.fromJson(String value) =>
-    AiGatewayVirtualModelConfigInferenceRegionScope._(value);
+  factory AiGatewayVirtualModelConfigInferenceRegionScope.fromJson(
+          String value) =>
+      AiGatewayVirtualModelConfigInferenceRegionScope._(value);
 
-  static const global = AiGatewayVirtualModelConfigInferenceRegionScope._('global');
-  static const specific = AiGatewayVirtualModelConfigInferenceRegionScope._('specific');
+  static const global =
+      AiGatewayVirtualModelConfigInferenceRegionScope._('global');
+  static const specific =
+      AiGatewayVirtualModelConfigInferenceRegionScope._('specific');
   static const zone = AiGatewayVirtualModelConfigInferenceRegionScope._('zone');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AiGatewayVirtualModelConfigInferenceRegionScope && other.value == value;
+  bool operator ==(Object other) =>
+      other is AiGatewayVirtualModelConfigInferenceRegionScope &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// For kind=router: how to order candidates. Absent means declared order.
 final class AiGatewayVirtualModelConfigSelector {
-
   final String value;
 
   const AiGatewayVirtualModelConfigSelector._(this.value);
 
-  factory AiGatewayVirtualModelConfigSelector.fromJson(String value) => AiGatewayVirtualModelConfigSelector._(value);
+  factory AiGatewayVirtualModelConfigSelector.fromJson(String value) =>
+      AiGatewayVirtualModelConfigSelector._(value);
 
   static const cost = AiGatewayVirtualModelConfigSelector._('cost');
   static const tps = AiGatewayVirtualModelConfigSelector._('tps');
@@ -44,23 +49,25 @@ final class AiGatewayVirtualModelConfigSelector {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayVirtualModelConfigSelector && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayVirtualModelConfigSelector && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Service tier for providers that support it.
 final class AiGatewayVirtualModelConfigServiceTier {
-
   final String value;
 
   const AiGatewayVirtualModelConfigServiceTier._(this.value);
 
   factory AiGatewayVirtualModelConfigServiceTier.fromJson(String value) =>
-    AiGatewayVirtualModelConfigServiceTier._(value);
+      AiGatewayVirtualModelConfigServiceTier._(value);
 
   static const fast = AiGatewayVirtualModelConfigServiceTier._('fast');
   static const flex = AiGatewayVirtualModelConfigServiceTier._('flex');
@@ -68,22 +75,25 @@ final class AiGatewayVirtualModelConfigServiceTier {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayVirtualModelConfigServiceTier && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayVirtualModelConfigServiceTier && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Rank eligible providers by an attribute.
 final class AiGatewayVirtualModelConfigSort {
-
   final String value;
 
   const AiGatewayVirtualModelConfigSort._(this.value);
 
-  factory AiGatewayVirtualModelConfigSort.fromJson(String value) => AiGatewayVirtualModelConfigSort._(value);
+  factory AiGatewayVirtualModelConfigSort.fromJson(String value) =>
+      AiGatewayVirtualModelConfigSort._(value);
 
   static const cost = AiGatewayVirtualModelConfigSort._('cost');
   static const latency = AiGatewayVirtualModelConfigSort._('latency');
@@ -94,66 +104,74 @@ final class AiGatewayVirtualModelConfigSort {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayVirtualModelConfigSort && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayVirtualModelConfigSort && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Only use fastest providers with short timeouts.
 final class AiGatewayVirtualModelConfigSpeed {
-
   final String value;
 
   const AiGatewayVirtualModelConfigSpeed._(this.value);
 
-  factory AiGatewayVirtualModelConfigSpeed.fromJson(String value) => AiGatewayVirtualModelConfigSpeed._(value);
+  factory AiGatewayVirtualModelConfigSpeed.fromJson(String value) =>
+      AiGatewayVirtualModelConfigSpeed._(value);
 
   static const fast = AiGatewayVirtualModelConfigSpeed._('fast');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AiGatewayVirtualModelConfigSpeed && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AiGatewayVirtualModelConfigSpeed && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Only use providers with zero data retention.
 final class AiGatewayVirtualModelConfigZeroDataRetention {
-
   final bool value;
 
   const AiGatewayVirtualModelConfigZeroDataRetention._(this.value);
 
   factory AiGatewayVirtualModelConfigZeroDataRetention.fromJson(bool value) =>
-    AiGatewayVirtualModelConfigZeroDataRetention._(value);
+      AiGatewayVirtualModelConfigZeroDataRetention._(value);
 
   static const false_ = AiGatewayVirtualModelConfigZeroDataRetention._(false);
   static const true_ = AiGatewayVirtualModelConfigZeroDataRetention._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AiGatewayVirtualModelConfigZeroDataRetention && other.value == value;
+  bool operator ==(Object other) =>
+      other is AiGatewayVirtualModelConfigZeroDataRetention &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AuthTokenScopesItemUserOrigin {
-
   final String value;
 
   const AuthTokenScopesItemUserOrigin._(this.value);
 
-  factory AuthTokenScopesItemUserOrigin.fromJson(String value) => AuthTokenScopesItemUserOrigin._(value);
+  factory AuthTokenScopesItemUserOrigin.fromJson(String value) =>
+      AuthTokenScopesItemUserOrigin._(value);
 
   static const app = AuthTokenScopesItemUserOrigin._('app');
   static const apple = AuthTokenScopesItemUserOrigin._('apple');
@@ -162,7 +180,8 @@ final class AuthTokenScopesItemUserOrigin {
   static const email = AuthTokenScopesItemUserOrigin._('email');
   static const emu = AuthTokenScopesItemUserOrigin._('emu');
   static const github = AuthTokenScopesItemUserOrigin._('github');
-  static const githubWebhook = AuthTokenScopesItemUserOrigin._('github-webhook');
+  static const githubWebhook =
+      AuthTokenScopesItemUserOrigin._('github-webhook');
   static const gitlab = AuthTokenScopesItemUserOrigin._('gitlab');
   static const google = AuthTokenScopesItemUserOrigin._('google');
   static const invite = AuthTokenScopesItemUserOrigin._('invite');
@@ -171,41 +190,49 @@ final class AuthTokenScopesItemUserOrigin {
   static const passkey = AuthTokenScopesItemUserOrigin._('passkey');
   static const saml = AuthTokenScopesItemUserOrigin._('saml');
   static const sms = AuthTokenScopesItemUserOrigin._('sms');
-  static const tokenExchangeOidc = AuthTokenScopesItemUserOrigin._('token-exchange-oidc');
+  static const tokenExchangeOidc =
+      AuthTokenScopesItemUserOrigin._('token-exchange-oidc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthTokenScopesItemUserOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthTokenScopesItemUserOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Possible step-up auth origins
 final class AuthTokenScopesItemUserSudoOrigin {
-
   final String value;
 
   const AuthTokenScopesItemUserSudoOrigin._(this.value);
 
-  factory AuthTokenScopesItemUserSudoOrigin.fromJson(String value) => AuthTokenScopesItemUserSudoOrigin._(value);
+  factory AuthTokenScopesItemUserSudoOrigin.fromJson(String value) =>
+      AuthTokenScopesItemUserSudoOrigin._(value);
 
   static const emailOtp = AuthTokenScopesItemUserSudoOrigin._('email-otp');
   static const otp = AuthTokenScopesItemUserSudoOrigin._('otp');
-  static const recoveryCode = AuthTokenScopesItemUserSudoOrigin._('recovery-code');
+  static const recoveryCode =
+      AuthTokenScopesItemUserSudoOrigin._('recovery-code');
   static const totp = AuthTokenScopesItemUserSudoOrigin._('totp');
   static const webauthn = AuthTokenScopesItemUserSudoOrigin._('webauthn');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthTokenScopesItemUserSudoOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthTokenScopesItemUserSudoOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum AuthTokenScopesItemUserType {
@@ -213,14 +240,17 @@ enum AuthTokenScopesItemUserType {
 
   static AuthTokenScopesItemUserType fromJson(String value) {
     switch (value) {
-      case 'user': return AuthTokenScopesItemUserType.user;
-      default: throw ArgumentError('Unknown AuthTokenScopesItemUserType: $value');
+      case 'user':
+        return AuthTokenScopesItemUserType.user;
+      default:
+        throw ArgumentError('Unknown AuthTokenScopesItemUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case AuthTokenScopesItemUserType.user: return 'user';
+      case AuthTokenScopesItemUserType.user:
+        return 'user';
     }
   }
 
@@ -229,12 +259,12 @@ enum AuthTokenScopesItemUserType {
 }
 
 final class AuthTokenScopesItemTeamOrigin {
-
   final String value;
 
   const AuthTokenScopesItemTeamOrigin._(this.value);
 
-  factory AuthTokenScopesItemTeamOrigin.fromJson(String value) => AuthTokenScopesItemTeamOrigin._(value);
+  factory AuthTokenScopesItemTeamOrigin.fromJson(String value) =>
+      AuthTokenScopesItemTeamOrigin._(value);
 
   static const app = AuthTokenScopesItemTeamOrigin._('app');
   static const apple = AuthTokenScopesItemTeamOrigin._('apple');
@@ -243,7 +273,8 @@ final class AuthTokenScopesItemTeamOrigin {
   static const email = AuthTokenScopesItemTeamOrigin._('email');
   static const emu = AuthTokenScopesItemTeamOrigin._('emu');
   static const github = AuthTokenScopesItemTeamOrigin._('github');
-  static const githubWebhook = AuthTokenScopesItemTeamOrigin._('github-webhook');
+  static const githubWebhook =
+      AuthTokenScopesItemTeamOrigin._('github-webhook');
   static const gitlab = AuthTokenScopesItemTeamOrigin._('gitlab');
   static const google = AuthTokenScopesItemTeamOrigin._('google');
   static const invite = AuthTokenScopesItemTeamOrigin._('invite');
@@ -252,16 +283,20 @@ final class AuthTokenScopesItemTeamOrigin {
   static const passkey = AuthTokenScopesItemTeamOrigin._('passkey');
   static const saml = AuthTokenScopesItemTeamOrigin._('saml');
   static const sms = AuthTokenScopesItemTeamOrigin._('sms');
-  static const tokenExchangeOidc = AuthTokenScopesItemTeamOrigin._('token-exchange-oidc');
+  static const tokenExchangeOidc =
+      AuthTokenScopesItemTeamOrigin._('token-exchange-oidc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthTokenScopesItemTeamOrigin && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthTokenScopesItemTeamOrigin && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum AuthTokenScopesItemTeamType {
@@ -269,14 +304,17 @@ enum AuthTokenScopesItemTeamType {
 
   static AuthTokenScopesItemTeamType fromJson(String value) {
     switch (value) {
-      case 'team': return AuthTokenScopesItemTeamType.team;
-      default: throw ArgumentError('Unknown AuthTokenScopesItemTeamType: $value');
+      case 'team':
+        return AuthTokenScopesItemTeamType.team;
+      default:
+        throw ArgumentError('Unknown AuthTokenScopesItemTeamType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case AuthTokenScopesItemTeamType.team: return 'team';
+      case AuthTokenScopesItemTeamType.team:
+        return 'team';
     }
   }
 

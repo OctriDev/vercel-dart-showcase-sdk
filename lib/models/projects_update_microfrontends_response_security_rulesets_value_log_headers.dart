@@ -3,33 +3,39 @@
 
 part of 'projects_update_microfrontends.dart';
 
-sealed class UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders();
-  factory UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {
+  factory UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPresetModel(
-        UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPreset.fromJson(json as String)
-      );
+          UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders");
   }
 }
 
 final class UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersList
-  extends UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders {
+    extends UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders {
   final List<String> value;
-  const UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPresetModel
-  extends UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders {
+    extends UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders {
   final UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPreset value;
-  const UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

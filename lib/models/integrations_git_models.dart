@@ -4,12 +4,12 @@
 part of 'integrations_git.dart';
 
 final class GitNamespacesProvider {
-
   final String value;
 
   const GitNamespacesProvider._(this.value);
 
-  factory GitNamespacesProvider.fromJson(String value) => GitNamespacesProvider._(value);
+  factory GitNamespacesProvider.fromJson(String value) =>
+      GitNamespacesProvider._(value);
 
   static const github = GitNamespacesProvider._('github');
   static const githubLimited = GitNamespacesProvider._('github-limited');
@@ -19,52 +19,72 @@ final class GitNamespacesProvider {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GitNamespacesProvider && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GitNamespacesProvider && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 sealed class GitNamespacesResponseItemId extends SdkUnion {
   const GitNamespacesResponseItemId();
   factory GitNamespacesResponseItemId.fromJson(Object? json) {
-    if (json is String) { return GitNamespacesResponseItemIdString(json); }
-    if (json is num) { return GitNamespacesResponseItemIdDouble(json.toDouble()); }
+    if (json is String) {
+      return GitNamespacesResponseItemIdString(json);
+    }
+    if (json is num) {
+      return GitNamespacesResponseItemIdDouble(json.toDouble());
+    }
     throw FormatException("No variant matched for GitNamespacesResponseItemId");
   }
 }
 
-final class GitNamespacesResponseItemIdString extends GitNamespacesResponseItemId {
+final class GitNamespacesResponseItemIdString
+    extends GitNamespacesResponseItemId {
   final String value;
   const GitNamespacesResponseItemIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GitNamespacesResponseItemIdDouble extends GitNamespacesResponseItemId {
+final class GitNamespacesResponseItemIdDouble
+    extends GitNamespacesResponseItemId {
   final double value;
   const GitNamespacesResponseItemIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GitNamespacesResponseItemViewerRole extends SdkUnion {
   const GitNamespacesResponseItemViewerRole();
   factory GitNamespacesResponseItemViewerRole.fromJson(Object? json) {
-    if (json is String) { return GitNamespacesResponseItemViewerRoleString(json); }
-    if (json is num) { return GitNamespacesResponseItemViewerRoleDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GitNamespacesResponseItemViewerRole");
+    if (json is String) {
+      return GitNamespacesResponseItemViewerRoleString(json);
+    }
+    if (json is num) {
+      return GitNamespacesResponseItemViewerRoleDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GitNamespacesResponseItemViewerRole");
   }
 }
 
-final class GitNamespacesResponseItemViewerRoleString extends GitNamespacesResponseItemViewerRole {
+final class GitNamespacesResponseItemViewerRoleString
+    extends GitNamespacesResponseItemViewerRole {
   final String value;
   const GitNamespacesResponseItemViewerRoleString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GitNamespacesResponseItemViewerRoleDouble extends GitNamespacesResponseItemViewerRole {
+final class GitNamespacesResponseItemViewerRoleDouble
+    extends GitNamespacesResponseItemViewerRole {
   final double value;
   const GitNamespacesResponseItemViewerRoleDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

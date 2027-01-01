@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ChecksNamespace {
   final ClientConfig _config;
   ChecksNamespace(ClientConfig config) : _config = config;
+
   /// Creates a check for a deployment. Provide `name` and `blocking` in the request body, and use OAuth2 authentication
   /// as required by this operation. This operation is closing down and will be removed on a date not specified in the
   /// API definition.
@@ -13,7 +14,8 @@ class ChecksNamespace {
   /// Creates a new check. This endpoint must be called with an OAuth2 or it will produce a 400 error.
   ///
   /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-  @Deprecated('This operation is deprecated and may be removed in a future release.')
+  @Deprecated(
+      'This operation is deprecated and may be removed in a future release.')
   Future<CreateCheckResponse> create(
       {required String deploymentId,
       required String name,
@@ -46,7 +48,8 @@ class ChecksNamespace {
   /// List all of the checks created for a deployment.
   ///
   /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-  @Deprecated('This operation is deprecated and may be removed in a future release.')
+  @Deprecated(
+      'This operation is deprecated and may be removed in a future release.')
   Future<ListChecksResponse> list(
       {required String deploymentId,
       String? teamId,
@@ -68,7 +71,8 @@ class ChecksNamespace {
   /// Return a detailed response for a single check.
   ///
   /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-  @Deprecated('This operation is deprecated and may be removed in a future release.')
+  @Deprecated(
+      'This operation is deprecated and may be removed in a future release.')
   Future<GetCheckResponse> get(
       {required String deploymentId,
       required String checkId,
@@ -92,7 +96,8 @@ class ChecksNamespace {
   /// Update an existing check. This endpoint must be called with an OAuth2 or it will produce a 400 error.
   ///
   /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-  @Deprecated('This operation is deprecated and may be removed in a future release.')
+  @Deprecated(
+      'This operation is deprecated and may be removed in a future release.')
   Future<UpdateCheckResponse> update(
       {required String deploymentId,
       required String checkId,
@@ -130,7 +135,8 @@ class ChecksNamespace {
   /// Rerequest a selected check that has failed.
   ///
   /// **Deprecated:** this operation is deprecated and may be removed in a future release.
-  @Deprecated('This operation is deprecated and may be removed in a future release.')
+  @Deprecated(
+      'This operation is deprecated and may be removed in a future release.')
   Future<Map<String, dynamic>> rerequest(
       {required String deploymentId,
       required String checkId,
@@ -148,5 +154,4 @@ class ChecksNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

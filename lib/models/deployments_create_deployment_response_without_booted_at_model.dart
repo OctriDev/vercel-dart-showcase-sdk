@@ -8,23 +8,31 @@ sealed class CreateDeploymentResponse extends SdkUnion {
   factory CreateDeploymentResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<CreateDeploymentResponse>(json, [
-        () => CreateDeploymentResponseWithoutBootedAtModel(CreateDeploymentResponseWithoutBootedAt.fromJson(json)),
-        () => CreateDeploymentResponseLambdasModel(CreateDeploymentResponseLambdas.fromJson(json)),
+        () => CreateDeploymentResponseWithoutBootedAtModel(
+            CreateDeploymentResponseWithoutBootedAt.fromJson(json)),
+        () => CreateDeploymentResponseLambdasModel(
+            CreateDeploymentResponseLambdas.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for CreateDeploymentResponse");
   }
 }
 
-final class CreateDeploymentResponseWithoutBootedAtModel extends CreateDeploymentResponse {
+final class CreateDeploymentResponseWithoutBootedAtModel
+    extends CreateDeploymentResponse {
   final CreateDeploymentResponseWithoutBootedAt value;
   const CreateDeploymentResponseWithoutBootedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasModel extends CreateDeploymentResponse {
+final class CreateDeploymentResponseLambdasModel
+    extends CreateDeploymentResponse {
   final CreateDeploymentResponseLambdas value;
   const CreateDeploymentResponseLambdasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

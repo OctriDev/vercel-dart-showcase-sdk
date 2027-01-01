@@ -40,43 +40,62 @@ class ListProjectsResponseItemAnalytics implements SdkJsonModel {
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => ListProjectsResponseItemAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      ListProjectsResponseItemAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        paidAt: identical(paidAt, sdkOmittedValue)
+            ? this.paidAt
+            : paidAt as double?,
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
-  factory ListProjectsResponseItemAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseItemAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }
 
 /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
@@ -85,12 +104,16 @@ class ListProjectsResponseItemDeploymentExpiration implements SdkJsonModel {
   /// Minimum number of production deployments to keep for this project, even if they are over the production expiration
   /// limit.
   final double? deploymentsToKeep;
+
   /// Number of days to keep non-production deployments (mostly preview deployments) before soft deletion.
   final double? expirationDays;
+
   /// Number of days to keep canceled deployments before soft deletion.
   final double? expirationDaysCanceled;
+
   /// Number of days to keep errored deployments before soft deletion.
   final double? expirationDaysErrored;
+
   /// Number of days to keep production deployments before soft deletion.
   final double? expirationDaysProduction;
 
@@ -116,52 +139,74 @@ class ListProjectsResponseItemDeploymentExpiration implements SdkJsonModel {
     Object? expirationDaysCanceled = sdkOmittedValue,
     Object? expirationDaysErrored = sdkOmittedValue,
     Object? expirationDaysProduction = sdkOmittedValue,
-  }) => ListProjectsResponseItemDeploymentExpiration(
-    deploymentsToKeep: identical(
-      deploymentsToKeep,
-      sdkOmittedValue,
-    ) ? this.deploymentsToKeep : deploymentsToKeep as double?,
-    expirationDays: identical(expirationDays, sdkOmittedValue) ? this.expirationDays : expirationDays as double?,
-    expirationDaysCanceled: identical(
-      expirationDaysCanceled,
-      sdkOmittedValue,
-    ) ? this.expirationDaysCanceled : expirationDaysCanceled as double?,
-    expirationDaysErrored: identical(
-      expirationDaysErrored,
-      sdkOmittedValue,
-    ) ? this.expirationDaysErrored : expirationDaysErrored as double?,
-    expirationDaysProduction: identical(
-      expirationDaysProduction,
-      sdkOmittedValue,
-    ) ? this.expirationDaysProduction : expirationDaysProduction as double?,
-  );
+  }) =>
+      ListProjectsResponseItemDeploymentExpiration(
+        deploymentsToKeep: identical(
+          deploymentsToKeep,
+          sdkOmittedValue,
+        )
+            ? this.deploymentsToKeep
+            : deploymentsToKeep as double?,
+        expirationDays: identical(expirationDays, sdkOmittedValue)
+            ? this.expirationDays
+            : expirationDays as double?,
+        expirationDaysCanceled: identical(
+          expirationDaysCanceled,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysCanceled
+            : expirationDaysCanceled as double?,
+        expirationDaysErrored: identical(
+          expirationDaysErrored,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysErrored
+            : expirationDaysErrored as double?,
+        expirationDaysProduction: identical(
+          expirationDaysProduction,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysProduction
+            : expirationDaysProduction as double?,
+      );
 
-  factory ListProjectsResponseItemDeploymentExpiration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemDeploymentExpiration(
-    deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
-    expirationDays: (json['expirationDays'] as num?)?.toDouble(),
-    expirationDaysCanceled: (json['expirationDaysCanceled'] as num?)?.toDouble(),
-    expirationDaysErrored: (json['expirationDaysErrored'] as num?)?.toDouble(),
-    expirationDaysProduction: (json['expirationDaysProduction'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseItemDeploymentExpiration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemDeploymentExpiration(
+            deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
+            expirationDays: (json['expirationDays'] as num?)?.toDouble(),
+            expirationDaysCanceled:
+                (json['expirationDaysCanceled'] as num?)?.toDouble(),
+            expirationDaysErrored:
+                (json['expirationDaysErrored'] as num?)?.toDouble(),
+            expirationDaysProduction:
+                (json['expirationDaysProduction'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
-    if (expirationDays case final value?) 'expirationDays': value,
-    if (expirationDaysCanceled case final value?) 'expirationDaysCanceled': value,
-    if (expirationDaysErrored case final value?) 'expirationDaysErrored': value,
-    if (expirationDaysProduction case final value?) 'expirationDaysProduction': value,
-  };
+        if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
+        if (expirationDays case final value?) 'expirationDays': value,
+        if (expirationDaysCanceled case final value?)
+          'expirationDaysCanceled': value,
+        if (expirationDaysErrored case final value?)
+          'expirationDaysErrored': value,
+        if (expirationDaysProduction case final value?)
+          'expirationDaysProduction': value,
+      };
 }
 
 class ListProjectsResponseItemGitComments implements SdkJsonModel {
   /// Whether the Vercel bot should comment on commits
   final ListProjectsResponseItemGitCommentsOnCommit onCommit;
+
   /// Whether the Vercel bot should comment on PRs
   final ListProjectsResponseItemGitCommentsOnPullRequest onPullRequest;
 
-  const ListProjectsResponseItemGitComments({required this.onCommit, required this.onPullRequest});
+  const ListProjectsResponseItemGitComments(
+      {required this.onCommit, required this.onPullRequest});
 
   ListProjectsResponseItemGitComments Function({
     ListProjectsResponseItemGitCommentsOnCommit onCommit,
@@ -171,115 +216,157 @@ class ListProjectsResponseItemGitComments implements SdkJsonModel {
   ListProjectsResponseItemGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => ListProjectsResponseItemGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as ListProjectsResponseItemGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    ) ? this.onPullRequest : onPullRequest as ListProjectsResponseItemGitCommentsOnPullRequest,
-  );
+  }) =>
+      ListProjectsResponseItemGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit as ListProjectsResponseItemGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest as ListProjectsResponseItemGitCommentsOnPullRequest,
+      );
 
-  factory ListProjectsResponseItemGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemGitComments(
-    onCommit: sdkRequired<ListProjectsResponseItemGitCommentsOnCommit>(
-      json['onCommit'] != null ? ListProjectsResponseItemGitCommentsOnCommit.fromJson(json['onCommit'] as bool) : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<ListProjectsResponseItemGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? ListProjectsResponseItemGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory ListProjectsResponseItemGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemGitComments(
+            onCommit: sdkRequired<ListProjectsResponseItemGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? ListProjectsResponseItemGitCommentsOnCommit.fromJson(
+                      json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest:
+                sdkRequired<ListProjectsResponseItemGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? ListProjectsResponseItemGitCommentsOnPullRequest.fromJson(
+                      json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
 /// commit status instead of individual statuses for each deployment.
-class ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus implements SdkJsonModel {
+class ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus
+    implements SdkJsonModel {
   /// Whether consolidated commit status is enabled.
-  final ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled;
+  final ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+      enabled;
+
   /// Whether to propagate individual deployment failures to the consolidated status.
-  final ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures;
+  final ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+      propagateFailures;
 
   const ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus({
     required this.enabled,
     required this.propagateFailures,
   });
 
-  ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus Function({
-    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled,
-    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures,
+  ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus
+      Function({
+    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+        enabled,
+    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+        propagateFailures,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus _copyWith({
+  ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? propagateFailures = sdkOmittedValue,
-  }) => ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled,
-    propagateFailures: identical(
-      propagateFailures,
-      sdkOmittedValue,
-    )
-      ? this.propagateFailures
-      : propagateFailures as ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
-  );
+  }) =>
+          ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled,
+            propagateFailures: identical(
+              propagateFailures,
+              sdkOmittedValue,
+            )
+                ? this.propagateFailures
+                : propagateFailures
+                    as ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
+          );
 
-  factory ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: sdkRequired<ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
-      json['enabled'] != null
-        ? ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    propagateFailures: sdkRequired<ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
-      json['propagateFailures'] != null
-        ? ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(json['propagateFailures'] as bool)
-        : null,
-      'propagateFailures',
-    ),
-  ), json);
+  factory ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: sdkRequired<
+                ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
+              json['enabled'] != null
+                  ? ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            propagateFailures: sdkRequired<
+                ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
+              json['propagateFailures'] != null
+                  ? ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+                      .fromJson(json['propagateFailures'] as bool)
+                  : null,
+              'propagateFailures',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'propagateFailures': propagateFailures.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'propagateFailures': propagateFailures.toJson(),
+      };
 }
 
 class ListProjectsResponseItemGitProviderOptions implements SdkJsonModel {
   /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
   /// commit status instead of individual statuses for each deployment.
-  final ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus;
+  final ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus?
+      consolidatedGitCommitStatus;
+
   /// Whether the Vercel bot should automatically create GitHub deployments
   /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should
   /// be used instead
-  final ListProjectsResponseItemGitProviderOptionsCreateDeployments createDeployments;
+  final ListProjectsResponseItemGitProviderOptionsCreateDeployments
+      createDeployments;
+
   /// Whether the Vercel bot should not automatically create GitHub repository-dispatch events on deployment events.
   /// https://vercel.com/docs/git/vercel-for-github#repository-dispatch-events - `true`: disable repository-dispatch
   /// events for this project (explicit override of the team setting). - `false`: enable repository-dispatch events for
   /// this project (explicit override of the team setting). - absent: inherit from
   /// `team.disableRepositoryDispatchEvents`.
-  final ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents;
+  final ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents?
+      disableRepositoryDispatchEvents;
+
   /// Whether Vercel should post commit statuses for this project. When omitted, commit statuses remain enabled.
-  final ListProjectsResponseItemGitProviderOptionsGitCommitStatus? gitCommitStatus;
+  final ListProjectsResponseItemGitProviderOptionsGitCommitStatus?
+      gitCommitStatus;
+
   /// Whether the project requires commits to be signed & verified before deployments will be created. - `true`: require
   /// verified commits for this project (explicit override of the team setting). - `false`: do not require verified
   /// commits (explicit override of the team setting). - absent: inherit from `team.requireVerifiedCommits`.
-  final ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits;
+  final ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits?
+      requireVerifiedCommits;
 
   const ListProjectsResponseItemGitProviderOptions({
     this.consolidatedGitCommitStatus,
@@ -290,11 +377,15 @@ class ListProjectsResponseItemGitProviderOptions implements SdkJsonModel {
   });
 
   ListProjectsResponseItemGitProviderOptions Function({
-    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus,
-    ListProjectsResponseItemGitProviderOptionsCreateDeployments createDeployments,
-    ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents,
+    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus?
+        consolidatedGitCommitStatus,
+    ListProjectsResponseItemGitProviderOptionsCreateDeployments
+        createDeployments,
+    ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents?
+        disableRepositoryDispatchEvents,
     ListProjectsResponseItemGitProviderOptionsGitCommitStatus? gitCommitStatus,
-    ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits,
+    ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits?
+        requireVerifiedCommits,
   }) get copyWith => _copyWith;
 
   ListProjectsResponseItemGitProviderOptions _copyWith({
@@ -303,76 +394,103 @@ class ListProjectsResponseItemGitProviderOptions implements SdkJsonModel {
     Object? disableRepositoryDispatchEvents = sdkOmittedValue,
     Object? gitCommitStatus = sdkOmittedValue,
     Object? requireVerifiedCommits = sdkOmittedValue,
-  }) => ListProjectsResponseItemGitProviderOptions(
-    consolidatedGitCommitStatus: identical(
-      consolidatedGitCommitStatus,
-      sdkOmittedValue,
-    )
-      ? this.consolidatedGitCommitStatus
-      : consolidatedGitCommitStatus as ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus?,
-    createDeployments: identical(
-      createDeployments,
-      sdkOmittedValue,
-    ) ? this.createDeployments : createDeployments as ListProjectsResponseItemGitProviderOptionsCreateDeployments,
-    disableRepositoryDispatchEvents: identical(
-      disableRepositoryDispatchEvents,
-      sdkOmittedValue,
-    )
-      ? this.disableRepositoryDispatchEvents
-      : disableRepositoryDispatchEvents as ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents?,
-    gitCommitStatus: identical(
-      gitCommitStatus,
-      sdkOmittedValue,
-    ) ? this.gitCommitStatus : gitCommitStatus as ListProjectsResponseItemGitProviderOptionsGitCommitStatus?,
-    requireVerifiedCommits: identical(
-      requireVerifiedCommits,
-      sdkOmittedValue,
-    )
-      ? this.requireVerifiedCommits
-      : requireVerifiedCommits as ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits?,
-  );
+  }) =>
+      ListProjectsResponseItemGitProviderOptions(
+        consolidatedGitCommitStatus: identical(
+          consolidatedGitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.consolidatedGitCommitStatus
+            : consolidatedGitCommitStatus
+                as ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus?,
+        createDeployments: identical(
+          createDeployments,
+          sdkOmittedValue,
+        )
+            ? this.createDeployments
+            : createDeployments
+                as ListProjectsResponseItemGitProviderOptionsCreateDeployments,
+        disableRepositoryDispatchEvents: identical(
+          disableRepositoryDispatchEvents,
+          sdkOmittedValue,
+        )
+            ? this.disableRepositoryDispatchEvents
+            : disableRepositoryDispatchEvents
+                as ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents?,
+        gitCommitStatus: identical(
+          gitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.gitCommitStatus
+            : gitCommitStatus
+                as ListProjectsResponseItemGitProviderOptionsGitCommitStatus?,
+        requireVerifiedCommits: identical(
+          requireVerifiedCommits,
+          sdkOmittedValue,
+        )
+            ? this.requireVerifiedCommits
+            : requireVerifiedCommits
+                as ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits?,
+      );
 
-  factory ListProjectsResponseItemGitProviderOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemGitProviderOptions(
-    consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] != null
-      ? ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
-      json['consolidatedGitCommitStatus'] as Map<String, dynamic>
-    ) : null,
-    createDeployments: sdkRequired<ListProjectsResponseItemGitProviderOptionsCreateDeployments>(
-      json['createDeployments'] != null
-        ? ListProjectsResponseItemGitProviderOptionsCreateDeployments.fromJson(json['createDeployments'] as String)
-        : null,
-      'createDeployments',
-    ),
-    disableRepositoryDispatchEvents: json['disableRepositoryDispatchEvents'] != null
-      ? ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(
-      json['disableRepositoryDispatchEvents'] as bool
-    ) : null,
-    gitCommitStatus: json['gitCommitStatus'] != null
-      ? ListProjectsResponseItemGitProviderOptionsGitCommitStatus.fromJson(json['gitCommitStatus'] as bool)
-      : null,
-    requireVerifiedCommits: json['requireVerifiedCommits'] != null
-      ? ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits.fromJson(json['requireVerifiedCommits'] as bool)
-      : null,
-  ), json);
+  factory ListProjectsResponseItemGitProviderOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemGitProviderOptions(
+            consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] !=
+                    null
+                ? ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatus
+                    .fromJson(json['consolidatedGitCommitStatus']
+                        as Map<String, dynamic>)
+                : null,
+            createDeployments: sdkRequired<
+                ListProjectsResponseItemGitProviderOptionsCreateDeployments>(
+              json['createDeployments'] != null
+                  ? ListProjectsResponseItemGitProviderOptionsCreateDeployments
+                      .fromJson(json['createDeployments'] as String)
+                  : null,
+              'createDeployments',
+            ),
+            disableRepositoryDispatchEvents: json[
+                        'disableRepositoryDispatchEvents'] !=
+                    null
+                ? ListProjectsResponseItemGitProviderOptionsDisableRepositoryDispatchEvents
+                    .fromJson(json['disableRepositoryDispatchEvents'] as bool)
+                : null,
+            gitCommitStatus: json['gitCommitStatus'] != null
+                ? ListProjectsResponseItemGitProviderOptionsGitCommitStatus
+                    .fromJson(json['gitCommitStatus'] as bool)
+                : null,
+            requireVerifiedCommits: json['requireVerifiedCommits'] != null
+                ? ListProjectsResponseItemGitProviderOptionsRequireVerifiedCommits
+                    .fromJson(json['requireVerifiedCommits'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (consolidatedGitCommitStatus case final value?) 'consolidatedGitCommitStatus': value.toJson(),
-    'createDeployments': createDeployments.toJson(),
-    if (disableRepositoryDispatchEvents case final value?) 'disableRepositoryDispatchEvents': value.toJson(),
-    if (gitCommitStatus case final value?) 'gitCommitStatus': value.toJson(),
-    if (requireVerifiedCommits case final value?) 'requireVerifiedCommits': value.toJson(),
-  };
+        if (consolidatedGitCommitStatus case final value?)
+          'consolidatedGitCommitStatus': value.toJson(),
+        'createDeployments': createDeployments.toJson(),
+        if (disableRepositoryDispatchEvents case final value?)
+          'disableRepositoryDispatchEvents': value.toJson(),
+        if (gitCommitStatus case final value?)
+          'gitCommitStatus': value.toJson(),
+        if (requireVerifiedCommits case final value?)
+          'requireVerifiedCommits': value.toJson(),
+      };
 }
 
 class ListProjectsResponseItemOidcTokenConfig implements SdkJsonModel {
   /// Whether or not to generate OpenID Connect JSON Web Tokens.
   final ListProjectsResponseItemOidcTokenConfigEnabled? enabled;
+
   /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
   final ListProjectsResponseItemOidcTokenConfigIssuerMode? issuerMode;
 
-  const ListProjectsResponseItemOidcTokenConfig({this.enabled, this.issuerMode});
+  const ListProjectsResponseItemOidcTokenConfig(
+      {this.enabled, this.issuerMode});
 
   ListProjectsResponseItemOidcTokenConfig Function({
     ListProjectsResponseItemOidcTokenConfigEnabled? enabled,
@@ -382,39 +500,50 @@ class ListProjectsResponseItemOidcTokenConfig implements SdkJsonModel {
   ListProjectsResponseItemOidcTokenConfig _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? issuerMode = sdkOmittedValue,
-  }) => ListProjectsResponseItemOidcTokenConfig(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as ListProjectsResponseItemOidcTokenConfigEnabled?,
-    issuerMode: identical(
-      issuerMode,
-      sdkOmittedValue,
-    ) ? this.issuerMode : issuerMode as ListProjectsResponseItemOidcTokenConfigIssuerMode?,
-  );
+  }) =>
+      ListProjectsResponseItemOidcTokenConfig(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as ListProjectsResponseItemOidcTokenConfigEnabled?,
+        issuerMode: identical(
+          issuerMode,
+          sdkOmittedValue,
+        )
+            ? this.issuerMode
+            : issuerMode as ListProjectsResponseItemOidcTokenConfigIssuerMode?,
+      );
 
-  factory ListProjectsResponseItemOidcTokenConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemOidcTokenConfig(
-    enabled: json['enabled'] != null
-      ? ListProjectsResponseItemOidcTokenConfigEnabled.fromJson(json['enabled'] as bool)
-      : null,
-    issuerMode: json['issuerMode'] != null
-      ? ListProjectsResponseItemOidcTokenConfigIssuerMode.fromJson(json['issuerMode'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseItemOidcTokenConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemOidcTokenConfig(
+            enabled: json['enabled'] != null
+                ? ListProjectsResponseItemOidcTokenConfigEnabled.fromJson(
+                    json['enabled'] as bool)
+                : null,
+            issuerMode: json['issuerMode'] != null
+                ? ListProjectsResponseItemOidcTokenConfigIssuerMode.fromJson(
+                    json['issuerMode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-    if (issuerMode case final value?) 'issuerMode': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+        if (issuerMode case final value?) 'issuerMode': value.toJson(),
+      };
 }
 
 class ListProjectsResponseItemPassport implements SdkJsonModel {
   final String connectorId;
   final ListProjectsResponseItemPassportDeploymentType deploymentType;
 
-  const ListProjectsResponseItemPassport({required this.connectorId, required this.deploymentType});
+  const ListProjectsResponseItemPassport(
+      {required this.connectorId, required this.deploymentType});
 
   ListProjectsResponseItemPassport Function({
     String connectorId,
@@ -424,36 +553,49 @@ class ListProjectsResponseItemPassport implements SdkJsonModel {
   ListProjectsResponseItemPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => ListProjectsResponseItemPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as ListProjectsResponseItemPassportDeploymentType,
-  );
+  }) =>
+      ListProjectsResponseItemPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType as ListProjectsResponseItemPassportDeploymentType,
+      );
 
-  factory ListProjectsResponseItemPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<ListProjectsResponseItemPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? ListProjectsResponseItemPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory ListProjectsResponseItemPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType:
+                sdkRequired<ListProjectsResponseItemPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? ListProjectsResponseItemPassportDeploymentType.fromJson(
+                      json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
-class ListProjectsResponseItemResourceConfigBuildMachineElasticTransition implements SdkJsonModel {
+class ListProjectsResponseItemResourceConfigBuildMachineElasticTransition
+    implements SdkJsonModel {
   final String algorithmVersion;
   final double at;
-  final ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection direction;
+  final ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection
+      direction;
 
   const ListProjectsResponseItemResourceConfigBuildMachineElasticTransition({
     required this.algorithmVersion,
@@ -464,69 +606,91 @@ class ListProjectsResponseItemResourceConfigBuildMachineElasticTransition implem
   ListProjectsResponseItemResourceConfigBuildMachineElasticTransition Function({
     String algorithmVersion,
     double at,
-    ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection direction,
+    ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection
+        direction,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseItemResourceConfigBuildMachineElasticTransition _copyWith({
+  ListProjectsResponseItemResourceConfigBuildMachineElasticTransition
+      _copyWith({
     Object? algorithmVersion = sdkOmittedValue,
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
-  }) => ListProjectsResponseItemResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    ) ? this.direction : direction as ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection,
-  );
+  }) =>
+          ListProjectsResponseItemResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+                ? this.algorithmVersion
+                : algorithmVersion as String,
+            at: identical(at, sdkOmittedValue) ? this.at : at as double,
+            direction: identical(
+              direction,
+              sdkOmittedValue,
+            )
+                ? this.direction
+                : direction
+                    as ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection,
+          );
 
-  factory ListProjectsResponseItemResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-  ), json);
+  factory ListProjectsResponseItemResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithmVersion': algorithmVersion,
-    'at': at,
-    'direction': direction.toJson(),
-  };
+        'algorithmVersion': algorithmVersion,
+        'at': at,
+        'direction': direction.toJson(),
+      };
 }
 
 class ListProjectsResponseItemResourceConfigBuildQueue implements SdkJsonModel {
-  final ListProjectsResponseItemResourceConfigBuildQueueConfiguration? configuration;
+  final ListProjectsResponseItemResourceConfigBuildQueueConfiguration?
+      configuration;
 
   const ListProjectsResponseItemResourceConfigBuildQueue({this.configuration});
 
-  ListProjectsResponseItemResourceConfigBuildQueue Function({
-    ListProjectsResponseItemResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  ListProjectsResponseItemResourceConfigBuildQueue Function(
+      {ListProjectsResponseItemResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   ListProjectsResponseItemResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => ListProjectsResponseItemResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as ListProjectsResponseItemResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      ListProjectsResponseItemResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as ListProjectsResponseItemResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory ListProjectsResponseItemResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? ListProjectsResponseItemResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseItemResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? ListProjectsResponseItemResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }

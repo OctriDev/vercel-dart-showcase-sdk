@@ -29,31 +29,41 @@ class CancelDeploymentResponseGitSourceCustom implements SdkJsonModel {
     Object? ref = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceCustom(
-    gitUrl: identical(gitUrl, sdkOmittedValue) ? this.gitUrl : gitUrl as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitSourceCustomType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceCustom(
+        gitUrl:
+            identical(gitUrl, sdkOmittedValue) ? this.gitUrl : gitUrl as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitSourceCustomType,
+      );
 
-  factory CancelDeploymentResponseGitSourceCustom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceCustom(
-    gitUrl: sdkRequired<String>(json['gitUrl'] as String?, 'gitUrl'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceCustomType>(
-      json['type'] != null ? CancelDeploymentResponseGitSourceCustomType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceCustom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceCustom(
+            gitUrl: sdkRequired<String>(json['gitUrl'] as String?, 'gitUrl'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<CancelDeploymentResponseGitSourceCustomType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceCustomType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitUrl': gitUrl,
-    'ref': ref,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        'gitUrl': gitUrl,
+        'ref': ref,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
 class CancelDeploymentResponseGitSourceGithubWithRef implements SdkJsonModel {
@@ -89,40 +99,53 @@ class CancelDeploymentResponseGitSourceGithubWithRef implements SdkJsonModel {
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceGithubWithRef(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitSourceGithubWithRefType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceGithubWithRef(
+        org: identical(org, sdkOmittedValue) ? this.org : org as String?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitSourceGithubWithRefType,
+      );
 
-  factory CancelDeploymentResponseGitSourceGithubWithRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceGithubWithRef(
-    org: json['org'] as String?,
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: json['repo'] as String?,
-    repoId: sdkRequired<double>((json['repoId'] as num?)?.toDouble(), 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceGithubWithRefType>(
-      json['type'] != null ? CancelDeploymentResponseGitSourceGithubWithRefType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceGithubWithRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceGithubWithRef(
+            org: json['org'] as String?,
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: json['repo'] as String?,
+            repoId: sdkRequired<double>(
+                (json['repoId'] as num?)?.toDouble(), 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type:
+                sdkRequired<CancelDeploymentResponseGitSourceGithubWithRefType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceGithubWithRefType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (org case final value?) 'org': value,
-    'ref': ref,
-    if (repo case final value?) 'repo': value,
-    'repoId': repoId,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        if (org case final value?) 'org': value,
+        'ref': ref,
+        if (repo case final value?) 'repo': value,
+        'repoId': repoId,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
-class CancelDeploymentResponseGitSourceGithubCustomHostWithRef implements SdkJsonModel {
+class CancelDeploymentResponseGitSourceGithubCustomHostWithRef
+    implements SdkJsonModel {
   final String host;
   final String? org;
   final String ref;
@@ -159,48 +182,60 @@ class CancelDeploymentResponseGitSourceGithubCustomHostWithRef implements SdkJso
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceGithubCustomHostWithRef(
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseGitSourceGithubCustomHostWithRefType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceGithubCustomHostWithRef(
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CancelDeploymentResponseGitSourceGithubCustomHostWithRefType,
+      );
 
-  factory CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceGithubCustomHostWithRef(
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    org: json['org'] as String?,
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: json['repo'] as String?,
-    repoId: sdkRequired<double>((json['repoId'] as num?)?.toDouble(), 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceGithubCustomHostWithRefType>(
-      json['type'] != null
-        ? CancelDeploymentResponseGitSourceGithubCustomHostWithRefType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceGithubCustomHostWithRef(
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            org: json['org'] as String?,
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: json['repo'] as String?,
+            repoId: sdkRequired<double>(
+                (json['repoId'] as num?)?.toDouble(), 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<
+                CancelDeploymentResponseGitSourceGithubCustomHostWithRefType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceGithubCustomHostWithRefType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'host': host,
-    if (org case final value?) 'org': value,
-    'ref': ref,
-    if (repo case final value?) 'repo': value,
-    'repoId': repoId,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        'host': host,
+        if (org case final value?) 'org': value,
+        'ref': ref,
+        if (repo case final value?) 'repo': value,
+        'repoId': repoId,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
-class CancelDeploymentResponseGitSourceGithubLimitedWithRef implements SdkJsonModel {
+class CancelDeploymentResponseGitSourceGithubLimitedWithRef
+    implements SdkJsonModel {
   final String? org;
   final String ref;
   final String? repo;
@@ -233,42 +268,52 @@ class CancelDeploymentResponseGitSourceGithubLimitedWithRef implements SdkJsonMo
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceGithubLimitedWithRef(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseGitSourceGithubLimitedWithRefType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceGithubLimitedWithRef(
+        org: identical(org, sdkOmittedValue) ? this.org : org as String?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as CancelDeploymentResponseGitSourceGithubLimitedWithRefType,
+      );
 
-  factory CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceGithubLimitedWithRef(
-    org: json['org'] as String?,
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: json['repo'] as String?,
-    repoId: sdkRequired<double>((json['repoId'] as num?)?.toDouble(), 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceGithubLimitedWithRefType>(
-      json['type'] != null
-        ? CancelDeploymentResponseGitSourceGithubLimitedWithRefType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceGithubLimitedWithRef(
+            org: json['org'] as String?,
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: json['repo'] as String?,
+            repoId: sdkRequired<double>(
+                (json['repoId'] as num?)?.toDouble(), 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<
+                CancelDeploymentResponseGitSourceGithubLimitedWithRefType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceGithubLimitedWithRefType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (org case final value?) 'org': value,
-    'ref': ref,
-    if (repo case final value?) 'repo': value,
-    'repoId': repoId,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        if (org case final value?) 'org': value,
+        'ref': ref,
+        if (repo case final value?) 'repo': value,
+        'repoId': repoId,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
 class CancelDeploymentResponseGitSourceGitlabWithRef implements SdkJsonModel {
@@ -296,34 +341,48 @@ class CancelDeploymentResponseGitSourceGitlabWithRef implements SdkJsonModel {
     Object? ref = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceGitlabWithRef(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as double,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitSourceGitlabWithRefType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceGitlabWithRef(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as double,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitSourceGitlabWithRefType,
+      );
 
-  factory CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceGitlabWithRef(
-    projectId: sdkRequired<double>((json['projectId'] as num?)?.toDouble(), 'projectId'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceGitlabWithRefType>(
-      json['type'] != null ? CancelDeploymentResponseGitSourceGitlabWithRefType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceGitlabWithRef(
+            projectId: sdkRequired<double>(
+                (json['projectId'] as num?)?.toDouble(), 'projectId'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type:
+                sdkRequired<CancelDeploymentResponseGitSourceGitlabWithRefType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceGitlabWithRefType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'ref': ref,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'ref': ref,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
-class CancelDeploymentResponseGitSourceBitbucketWithRef implements SdkJsonModel {
+class CancelDeploymentResponseGitSourceBitbucketWithRef
+    implements SdkJsonModel {
   final String? owner;
   final String ref;
   final String repoUuid;
@@ -360,45 +419,61 @@ class CancelDeploymentResponseGitSourceBitbucketWithRef implements SdkJsonModel 
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? workspaceUuid = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceBitbucketWithRef(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitSourceBitbucketWithRefType,
-    workspaceUuid: identical(workspaceUuid, sdkOmittedValue) ? this.workspaceUuid : workspaceUuid as String,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceBitbucketWithRef(
+        owner:
+            identical(owner, sdkOmittedValue) ? this.owner : owner as String?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitSourceBitbucketWithRefType,
+        workspaceUuid: identical(workspaceUuid, sdkOmittedValue)
+            ? this.workspaceUuid
+            : workspaceUuid as String,
+      );
 
-  factory CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceBitbucketWithRef(
-    owner: json['owner'] as String?,
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    slug: json['slug'] as String?,
-    type: sdkRequired<CancelDeploymentResponseGitSourceBitbucketWithRefType>(
-      json['type'] != null
-        ? CancelDeploymentResponseGitSourceBitbucketWithRefType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    workspaceUuid: sdkRequired<String>(json['workspaceUuid'] as String?, 'workspaceUuid'),
-  ), json);
+  factory CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceBitbucketWithRef(
+            owner: json['owner'] as String?,
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            slug: json['slug'] as String?,
+            type: sdkRequired<
+                CancelDeploymentResponseGitSourceBitbucketWithRefType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceBitbucketWithRefType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            workspaceUuid: sdkRequired<String>(
+                json['workspaceUuid'] as String?, 'workspaceUuid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (owner case final value?) 'owner': value,
-    'ref': ref,
-    'repoUuid': repoUuid,
-    'sha': sha,
-    if (slug case final value?) 'slug': value,
-    'type': type.toJson(),
-    'workspaceUuid': workspaceUuid,
-  };
+        if (owner case final value?) 'owner': value,
+        'ref': ref,
+        'repoUuid': repoUuid,
+        'sha': sha,
+        if (slug case final value?) 'slug': value,
+        'type': type.toJson(),
+        'workspaceUuid': workspaceUuid,
+      };
 }
 
-class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor implements SdkJsonModel {
+class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor
+    implements SdkJsonModel {
   final String date;
   final String email;
   final String name;
@@ -419,23 +494,27 @@ class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor impleme
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor(
+        date: identical(date, sdkOmittedValue) ? this.date : date as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }

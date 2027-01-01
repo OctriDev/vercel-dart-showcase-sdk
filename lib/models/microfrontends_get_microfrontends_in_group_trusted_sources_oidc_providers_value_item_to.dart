@@ -5,8 +5,10 @@ part of 'microfrontends.dart';
 
 /// The target envs on the current project that may be accessed.
 class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
-  implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
@@ -16,43 +18,58 @@ class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersVal
     required this.slugs,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs Function({
-    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset,
+  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: json['preset'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: json['preset'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The target envs on the current project that may be accessed.
 class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset
-  implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset;
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -62,74 +79,95 @@ class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersVal
     this.slugs,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset Function({
-    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset,
+  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    )
-      ? this.preset
-      : preset as GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
-      json['preset'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
+              json['preset'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo();
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo>(
-        json,
-        [
-          () => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
-          ),
-          () => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo>(
+          json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+                .fromJson(json)),
+        () => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo"
-    );
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo {
-  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs value;
-  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo {
+  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo {
-  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset value;
-  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo {
+  final GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

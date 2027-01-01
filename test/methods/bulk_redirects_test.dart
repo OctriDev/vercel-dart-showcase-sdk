@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/bulk_redirects.dart' as bulk_redirects_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/bulk_redirects.dart'
+    as bulk_redirects_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -28,8 +30,7 @@ void main() {
         config,
         projectId: 'project-1',
         redirect: EditRedirectRequestBodyRedirect.fromJson(
-          (example.argument('redirect') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('redirect') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         name: 'Example Name',

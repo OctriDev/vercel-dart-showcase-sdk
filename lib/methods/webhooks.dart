@@ -38,7 +38,8 @@ Future<CreateWebhookResponse> createWebhook(ClientConfig config,
             'projectIds': SdkUtils.optional(projectIds)
           },
           operationId: 'createWebhook',
-          fromJsonRaw: (value) => CreateWebhookResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateWebhookResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -86,7 +87,8 @@ Future<GetWebhookResponse> getWebhook(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getWebhook',
-          fromJsonRaw: (value) => GetWebhookResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetWebhookResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

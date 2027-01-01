@@ -4,35 +4,39 @@
 part of 'projects_list_projects_response.dart';
 
 sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPresetModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPreset.fromJson(json as String)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersList
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders {
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders {
   final List<String> value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPresetModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPreset value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPreset
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

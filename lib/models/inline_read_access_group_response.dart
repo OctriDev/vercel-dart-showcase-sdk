@@ -7,21 +7,28 @@ part of 'inline.dart';
 class ReadAccessGroupResponse implements SdkJsonModel {
   /// ID of the access group.
   final String accessGroupId;
+
   /// Timestamp in milliseconds when the access group was created.
   final String createdAt;
   final List<ReadAccessGroupResponseEntitlementsItem>? entitlements;
   final ReadAccessGroupResponseIsDsyncManaged isDsyncManaged;
+
   /// Number of members in the access group.
   final double membersCount;
+
   /// The name of this access group.
   final String name;
+
   /// Number of projects in the access group.
   final double projectsCount;
+
   /// ID of the team that this access group belongs to.
   final String teamId;
   final List<ReadAccessGroupResponseTeamPermissionsItem>? teamPermissions;
+
   /// Roles that the team has in the access group.
   final List<String>? teamRoles;
+
   /// Timestamp in milliseconds when the access group was last updated.
   final String updatedAt;
 
@@ -65,75 +72,113 @@ class ReadAccessGroupResponse implements SdkJsonModel {
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ReadAccessGroupResponse(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    entitlements: identical(
-      entitlements,
-      sdkOmittedValue,
-    ) ? this.entitlements : entitlements as List<ReadAccessGroupResponseEntitlementsItem>?,
-    isDsyncManaged: identical(
-      isDsyncManaged,
-      sdkOmittedValue,
-    ) ? this.isDsyncManaged : isDsyncManaged as ReadAccessGroupResponseIsDsyncManaged,
-    membersCount: identical(membersCount, sdkOmittedValue) ? this.membersCount : membersCount as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectsCount: identical(projectsCount, sdkOmittedValue) ? this.projectsCount : projectsCount as double,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<ReadAccessGroupResponseTeamPermissionsItem>?,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ReadAccessGroupResponse(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        entitlements: identical(
+          entitlements,
+          sdkOmittedValue,
+        )
+            ? this.entitlements
+            : entitlements as List<ReadAccessGroupResponseEntitlementsItem>?,
+        isDsyncManaged: identical(
+          isDsyncManaged,
+          sdkOmittedValue,
+        )
+            ? this.isDsyncManaged
+            : isDsyncManaged as ReadAccessGroupResponseIsDsyncManaged,
+        membersCount: identical(membersCount, sdkOmittedValue)
+            ? this.membersCount
+            : membersCount as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectsCount: identical(projectsCount, sdkOmittedValue)
+            ? this.projectsCount
+            : projectsCount as double,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions
+                as List<ReadAccessGroupResponseTeamPermissionsItem>?,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory ReadAccessGroupResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ReadAccessGroupResponse(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    entitlements: (json['entitlements'] as List?)?.map(
-      (e) => ReadAccessGroupResponseEntitlementsItem.fromJson(e as String)
-    ).toList(),
-    isDsyncManaged: sdkRequired<ReadAccessGroupResponseIsDsyncManaged>(
-      json['isDsyncManaged'] != null
-        ? ReadAccessGroupResponseIsDsyncManaged.fromJson(json['isDsyncManaged'] as bool)
-        : null,
-      'isDsyncManaged',
-    ),
-    membersCount: sdkRequired<double>((json['membersCount'] as num?)?.toDouble(), 'membersCount'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectsCount: sdkRequired<double>((json['projectsCount'] as num?)?.toDouble(), 'projectsCount'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => ReadAccessGroupResponseTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory ReadAccessGroupResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ReadAccessGroupResponse(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            entitlements: (json['entitlements'] as List?)
+                ?.map((e) => ReadAccessGroupResponseEntitlementsItem.fromJson(
+                    e as String))
+                .toList(),
+            isDsyncManaged: sdkRequired<ReadAccessGroupResponseIsDsyncManaged>(
+              json['isDsyncManaged'] != null
+                  ? ReadAccessGroupResponseIsDsyncManaged.fromJson(
+                      json['isDsyncManaged'] as bool)
+                  : null,
+              'isDsyncManaged',
+            ),
+            membersCount: sdkRequired<double>(
+                (json['membersCount'] as num?)?.toDouble(), 'membersCount'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectsCount: sdkRequired<double>(
+                (json['projectsCount'] as num?)?.toDouble(), 'projectsCount'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) =>
+                    ReadAccessGroupResponseTeamPermissionsItem.fromJson(
+                        e as String))
+                .toList(),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-    'createdAt': createdAt,
-    if (entitlements case final value?) 'entitlements': value.map((item) => item.toJson()).toList(),
-    'isDsyncManaged': isDsyncManaged.toJson(),
-    'membersCount': membersCount,
-    'name': name,
-    'projectsCount': projectsCount,
-    'teamId': teamId,
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (teamRoles case final value?) 'teamRoles': value,
-    'updatedAt': updatedAt,
-  };
+        'accessGroupId': accessGroupId,
+        'createdAt': createdAt,
+        if (entitlements case final value?)
+          'entitlements': value.map((item) => item.toJson()).toList(),
+        'isDsyncManaged': isDsyncManaged.toJson(),
+        'membersCount': membersCount,
+        'name': name,
+        'projectsCount': projectsCount,
+        'teamId': teamId,
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (teamRoles case final value?) 'teamRoles': value,
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpdateAccessGroupRequestBodyProjectsItem implements SdkJsonModel {
   /// The ID of the project.
   final String projectId;
+
   /// The project role that will be added to this Access Group. "null" will remove this project level role.
   final UpdateAccessGroupRequestBodyProjectsItemRole? role;
 
-  const UpdateAccessGroupRequestBodyProjectsItem({required this.projectId, required this.role});
+  const UpdateAccessGroupRequestBodyProjectsItem(
+      {required this.projectId, required this.role});
 
   UpdateAccessGroupRequestBodyProjectsItem Function({
     String projectId,
@@ -143,34 +188,49 @@ class UpdateAccessGroupRequestBodyProjectsItem implements SdkJsonModel {
   UpdateAccessGroupRequestBodyProjectsItem _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => UpdateAccessGroupRequestBodyProjectsItem(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as UpdateAccessGroupRequestBodyProjectsItemRole?,
-  );
+  }) =>
+      UpdateAccessGroupRequestBodyProjectsItem(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UpdateAccessGroupRequestBodyProjectsItemRole?,
+      );
 
-  factory UpdateAccessGroupRequestBodyProjectsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateAccessGroupRequestBodyProjectsItem(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    role: json['role'] != null ? UpdateAccessGroupRequestBodyProjectsItemRole.fromJson(json['role'] as String) : null,
-  ), json);
+  factory UpdateAccessGroupRequestBodyProjectsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateAccessGroupRequestBodyProjectsItem(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            role: json['role'] != null
+                ? UpdateAccessGroupRequestBodyProjectsItemRole.fromJson(
+                    json['role'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'role': role?.toJson(),
-  };
+        'projectId': projectId,
+        'role': role?.toJson(),
+      };
 }
 
 class UpdateAccessGroupRequestBody implements SdkJsonModel {
   /// The name of the access group
   final String? name;
   final List<UpdateAccessGroupRequestBodyProjectsItem>? projects;
+
   /// List of members to add to the access group.
   final List<String>? membersToAdd;
+
   /// List of members to remove from the access group.
   final List<String>? membersToRemove;
 
-  const UpdateAccessGroupRequestBody({this.name, this.projects, this.membersToAdd, this.membersToRemove});
+  const UpdateAccessGroupRequestBody(
+      {this.name, this.projects, this.membersToAdd, this.membersToRemove});
 
   UpdateAccessGroupRequestBody Function({
     String? name,
@@ -184,56 +244,79 @@ class UpdateAccessGroupRequestBody implements SdkJsonModel {
     Object? projects = sdkOmittedValue,
     Object? membersToAdd = sdkOmittedValue,
     Object? membersToRemove = sdkOmittedValue,
-  }) => UpdateAccessGroupRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as List<UpdateAccessGroupRequestBodyProjectsItem>?,
-    membersToAdd: identical(membersToAdd, sdkOmittedValue) ? this.membersToAdd : membersToAdd as List<String>?,
-    membersToRemove: identical(
-      membersToRemove,
-      sdkOmittedValue,
-    ) ? this.membersToRemove : membersToRemove as List<String>?,
-  );
+  }) =>
+      UpdateAccessGroupRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as List<UpdateAccessGroupRequestBodyProjectsItem>?,
+        membersToAdd: identical(membersToAdd, sdkOmittedValue)
+            ? this.membersToAdd
+            : membersToAdd as List<String>?,
+        membersToRemove: identical(
+          membersToRemove,
+          sdkOmittedValue,
+        )
+            ? this.membersToRemove
+            : membersToRemove as List<String>?,
+      );
 
   factory UpdateAccessGroupRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateAccessGroupRequestBody(
-    name: json['name'] as String?,
-    projects: (json['projects'] as List?)?.map(
-      (e) => UpdateAccessGroupRequestBodyProjectsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    membersToAdd: (json['membersToAdd'] as List?)?.map((e) => e as String).toList(),
-    membersToRemove: (json['membersToRemove'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+      sdkKeepRawJson(
+          UpdateAccessGroupRequestBody(
+            name: json['name'] as String?,
+            projects: (json['projects'] as List?)
+                ?.map((e) => UpdateAccessGroupRequestBodyProjectsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            membersToAdd: (json['membersToAdd'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            membersToRemove: (json['membersToRemove'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (name case final value?) 'name': value,
-    if (projects case final value?) 'projects': value.map((item) => item.toJson()).toList(),
-    if (membersToAdd case final value?) 'membersToAdd': value,
-    if (membersToRemove case final value?) 'membersToRemove': value,
-  };
+        if (name case final value?) 'name': value,
+        if (projects case final value?)
+          'projects': value.map((item) => item.toJson()).toList(),
+        if (membersToAdd case final value?) 'membersToAdd': value,
+        if (membersToRemove case final value?) 'membersToRemove': value,
+      };
 }
 
 class UpdateAccessGroupResponse implements SdkJsonModel {
   /// ID of the access group.
   final String accessGroupId;
+
   /// Timestamp in milliseconds when the access group was created.
   final String createdAt;
   final List<UpdateAccessGroupResponseEntitlementsItem> entitlements;
+
   /// Number of members in the access group.
   final double membersCount;
+
   /// The name of this access group.
   final String name;
+
   /// Number of projects in the access group.
   final double projectsCount;
+
   /// ID of the team that this access group belongs to.
   final String teamId;
+
   /// Permissions that the team has in the access group.
   final List<String>? teamPermissions;
+
   /// Roles that the team has in the access group.
   final List<String>? teamRoles;
+
   /// Timestamp in milliseconds when the access group was last updated.
   final String updatedAt;
 
@@ -274,56 +357,88 @@ class UpdateAccessGroupResponse implements SdkJsonModel {
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateAccessGroupResponse(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    entitlements: identical(
-      entitlements,
-      sdkOmittedValue,
-    ) ? this.entitlements : entitlements as List<UpdateAccessGroupResponseEntitlementsItem>,
-    membersCount: identical(membersCount, sdkOmittedValue) ? this.membersCount : membersCount as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectsCount: identical(projectsCount, sdkOmittedValue) ? this.projectsCount : projectsCount as double,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<String>?,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      UpdateAccessGroupResponse(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        entitlements: identical(
+          entitlements,
+          sdkOmittedValue,
+        )
+            ? this.entitlements
+            : entitlements as List<UpdateAccessGroupResponseEntitlementsItem>,
+        membersCount: identical(membersCount, sdkOmittedValue)
+            ? this.membersCount
+            : membersCount as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectsCount: identical(projectsCount, sdkOmittedValue)
+            ? this.projectsCount
+            : projectsCount as double,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<String>?,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory UpdateAccessGroupResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateAccessGroupResponse(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    entitlements: sdkRequired<List<UpdateAccessGroupResponseEntitlementsItem>>(
-      (json['entitlements'] as List?)?.map(
-        (e) => UpdateAccessGroupResponseEntitlementsItem.fromJson(e as String)
-      ).toList(),
-      'entitlements',
-    ),
-    membersCount: sdkRequired<double>((json['membersCount'] as num?)?.toDouble(), 'membersCount'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectsCount: sdkRequired<double>((json['projectsCount'] as num?)?.toDouble(), 'projectsCount'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamPermissions: (json['teamPermissions'] as List?)?.map((e) => e as String).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory UpdateAccessGroupResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateAccessGroupResponse(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            entitlements:
+                sdkRequired<List<UpdateAccessGroupResponseEntitlementsItem>>(
+              (json['entitlements'] as List?)
+                  ?.map((e) =>
+                      UpdateAccessGroupResponseEntitlementsItem.fromJson(
+                          e as String))
+                  .toList(),
+              'entitlements',
+            ),
+            membersCount: sdkRequired<double>(
+                (json['membersCount'] as num?)?.toDouble(), 'membersCount'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectsCount: sdkRequired<double>(
+                (json['projectsCount'] as num?)?.toDouble(), 'projectsCount'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-    'createdAt': createdAt,
-    'entitlements': entitlements.map((item) => item.toJson()).toList(),
-    'membersCount': membersCount,
-    'name': name,
-    'projectsCount': projectsCount,
-    'teamId': teamId,
-    if (teamPermissions case final value?) 'teamPermissions': value,
-    if (teamRoles case final value?) 'teamRoles': value,
-    'updatedAt': updatedAt,
-  };
+        'accessGroupId': accessGroupId,
+        'createdAt': createdAt,
+        'entitlements': entitlements.map((item) => item.toJson()).toList(),
+        'membersCount': membersCount,
+        'name': name,
+        'projectsCount': projectsCount,
+        'teamId': teamId,
+        if (teamPermissions case final value?) 'teamPermissions': value,
+        if (teamRoles case final value?) 'teamRoles': value,
+        'updatedAt': updatedAt,
+      };
 }
 
 class ListAccessGroupMembersResponseMembersItem implements SdkJsonModel {
@@ -363,81 +478,104 @@ class ListAccessGroupMembersResponseMembersItem implements SdkJsonModel {
     Object? teamRole = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => ListAccessGroupMembersResponseMembersItem(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    teamRole: identical(
-      teamRole,
-      sdkOmittedValue,
-    ) ? this.teamRole : teamRole as ListAccessGroupMembersResponseMembersItemTeamRole,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      ListAccessGroupMembersResponseMembersItem(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String?,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        teamRole: identical(
+          teamRole,
+          sdkOmittedValue,
+        )
+            ? this.teamRole
+            : teamRole as ListAccessGroupMembersResponseMembersItemTeamRole,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory ListAccessGroupMembersResponseMembersItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAccessGroupMembersResponseMembersItem(
-    avatar: json['avatar'] as String?,
-    createdAt: json['createdAt'] as String?,
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: json['name'] as String?,
-    teamRole: sdkRequired<ListAccessGroupMembersResponseMembersItemTeamRole>(
-      json['teamRole'] != null
-        ? ListAccessGroupMembersResponseMembersItemTeamRole.fromJson(json['teamRole'] as String)
-        : null,
-      'teamRole',
-    ),
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory ListAccessGroupMembersResponseMembersItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAccessGroupMembersResponseMembersItem(
+            avatar: json['avatar'] as String?,
+            createdAt: json['createdAt'] as String?,
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: json['name'] as String?,
+            teamRole:
+                sdkRequired<ListAccessGroupMembersResponseMembersItemTeamRole>(
+              json['teamRole'] != null
+                  ? ListAccessGroupMembersResponseMembersItemTeamRole.fromJson(
+                      json['teamRole'] as String)
+                  : null,
+              'teamRole',
+            ),
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    if (createdAt case final value?) 'createdAt': value,
-    'email': email,
-    if (name case final value?) 'name': value,
-    'teamRole': teamRole.toJson(),
-    'uid': uid,
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        if (createdAt case final value?) 'createdAt': value,
+        'email': email,
+        if (name case final value?) 'name': value,
+        'teamRole': teamRole.toJson(),
+        'uid': uid,
+        'username': username,
+      };
 }
 
 class ListAccessGroupMembersResponsePagination implements SdkJsonModel {
   final double count;
   final String? next;
 
-  const ListAccessGroupMembersResponsePagination({required this.count, required this.next});
+  const ListAccessGroupMembersResponsePagination(
+      {required this.count, required this.next});
 
-  ListAccessGroupMembersResponsePagination Function({double count, String? next}) get copyWith => _copyWith;
+  ListAccessGroupMembersResponsePagination Function(
+      {double count, String? next}) get copyWith => _copyWith;
 
   ListAccessGroupMembersResponsePagination _copyWith({
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => ListAccessGroupMembersResponsePagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      ListAccessGroupMembersResponsePagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory ListAccessGroupMembersResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAccessGroupMembersResponsePagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-  ), json);
+  factory ListAccessGroupMembersResponsePagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAccessGroupMembersResponsePagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-  };
+        'count': count,
+        'next': next,
+      };
 }
 
 class ListAccessGroupMembersResponse implements SdkJsonModel {
   final List<ListAccessGroupMembersResponseMembersItem> members;
   final ListAccessGroupMembersResponsePagination pagination;
 
-  const ListAccessGroupMembersResponse({required this.members, required this.pagination});
+  const ListAccessGroupMembersResponse(
+      {required this.members, required this.pagination});
 
   ListAccessGroupMembersResponse Function({
     List<ListAccessGroupMembersResponseMembersItem> members,
@@ -447,36 +585,47 @@ class ListAccessGroupMembersResponse implements SdkJsonModel {
   ListAccessGroupMembersResponse _copyWith({
     Object? members = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListAccessGroupMembersResponse(
-    members: identical(
-      members,
-      sdkOmittedValue,
-    ) ? this.members : members as List<ListAccessGroupMembersResponseMembersItem>,
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListAccessGroupMembersResponsePagination,
-  );
+  }) =>
+      ListAccessGroupMembersResponse(
+        members: identical(
+          members,
+          sdkOmittedValue,
+        )
+            ? this.members
+            : members as List<ListAccessGroupMembersResponseMembersItem>,
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as ListAccessGroupMembersResponsePagination,
+      );
 
   factory ListAccessGroupMembersResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAccessGroupMembersResponse(
-    members: sdkRequired<List<ListAccessGroupMembersResponseMembersItem>>(
-      (json['members'] as List?)?.map(
-        (e) => ListAccessGroupMembersResponseMembersItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'members',
-    ),
-    pagination: sdkRequired<ListAccessGroupMembersResponsePagination>(
-      json['pagination'] != null ? ListAccessGroupMembersResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          ListAccessGroupMembersResponse(
+            members:
+                sdkRequired<List<ListAccessGroupMembersResponseMembersItem>>(
+              (json['members'] as List?)
+                  ?.map((e) =>
+                      ListAccessGroupMembersResponseMembersItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'members',
+            ),
+            pagination: sdkRequired<ListAccessGroupMembersResponsePagination>(
+              json['pagination'] != null
+                  ? ListAccessGroupMembersResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'members': members.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'members': members.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }

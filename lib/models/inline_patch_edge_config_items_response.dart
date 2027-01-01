@@ -9,21 +9,26 @@ class PatchEdgeConfigItemsResponse implements SdkJsonModel {
 
   const PatchEdgeConfigItemsResponse({required this.status});
 
-  PatchEdgeConfigItemsResponse Function({String status}) get copyWith => _copyWith;
+  PatchEdgeConfigItemsResponse Function({String status}) get copyWith =>
+      _copyWith;
 
-  PatchEdgeConfigItemsResponse _copyWith({Object? status = sdkOmittedValue}) => PatchEdgeConfigItemsResponse(
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-  );
+  PatchEdgeConfigItemsResponse _copyWith({Object? status = sdkOmittedValue}) =>
+      PatchEdgeConfigItemsResponse(
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+      );
 
   factory PatchEdgeConfigItemsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigItemsResponse(
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-  ), json);
+      sdkKeepRawJson(
+          PatchEdgeConfigItemsResponse(
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status,
-  };
+        'status': status,
+      };
 }
 
 class PatchEdgeConfigSchemaRequestBody implements SdkJsonModel {
@@ -31,23 +36,29 @@ class PatchEdgeConfigSchemaRequestBody implements SdkJsonModel {
 
   const PatchEdgeConfigSchemaRequestBody({required this.definition});
 
-  PatchEdgeConfigSchemaRequestBody Function({dynamic definition}) get copyWith => _copyWith;
+  PatchEdgeConfigSchemaRequestBody Function({dynamic definition})
+      get copyWith => _copyWith;
 
   PatchEdgeConfigSchemaRequestBody _copyWith(
-    {Object? definition = sdkOmittedValue}
-  ) => PatchEdgeConfigSchemaRequestBody(
-    definition: identical(definition, sdkOmittedValue) ? this.definition : definition as dynamic,
-  );
+          {Object? definition = sdkOmittedValue}) =>
+      PatchEdgeConfigSchemaRequestBody(
+        definition: identical(definition, sdkOmittedValue)
+            ? this.definition
+            : definition as dynamic,
+      );
 
-  factory PatchEdgeConfigSchemaRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigSchemaRequestBody(
-    definition: json['definition'],
-  ), json);
+  factory PatchEdgeConfigSchemaRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchEdgeConfigSchemaRequestBody(
+            definition: json['definition'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definition': definition,
-  };
+        'definition': definition,
+      };
 }
 
 class DeleteEdgeConfigTokensRequestBody implements SdkJsonModel {
@@ -56,27 +67,34 @@ class DeleteEdgeConfigTokensRequestBody implements SdkJsonModel {
 
   const DeleteEdgeConfigTokensRequestBody({this.tokens, this.ids});
 
-  DeleteEdgeConfigTokensRequestBody Function({List<String>? tokens, List<String>? ids}) get copyWith => _copyWith;
+  DeleteEdgeConfigTokensRequestBody Function(
+      {List<String>? tokens, List<String>? ids}) get copyWith => _copyWith;
 
   DeleteEdgeConfigTokensRequestBody _copyWith({
     Object? tokens = sdkOmittedValue,
     Object? ids = sdkOmittedValue,
-  }) => DeleteEdgeConfigTokensRequestBody(
-    tokens: identical(tokens, sdkOmittedValue) ? this.tokens : tokens as List<String>?,
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
-  );
+  }) =>
+      DeleteEdgeConfigTokensRequestBody(
+        tokens: identical(tokens, sdkOmittedValue)
+            ? this.tokens
+            : tokens as List<String>?,
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
+      );
 
-  factory DeleteEdgeConfigTokensRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteEdgeConfigTokensRequestBody(
-    tokens: (json['tokens'] as List?)?.map((e) => e as String).toList(),
-    ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory DeleteEdgeConfigTokensRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteEdgeConfigTokensRequestBody(
+            tokens: (json['tokens'] as List?)?.map((e) => e as String).toList(),
+            ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (tokens case final value?) 'tokens': value,
-    if (ids case final value?) 'ids': value,
-  };
+        if (tokens case final value?) 'tokens': value,
+        if (ids case final value?) 'ids': value,
+      };
 }
 
 class CreateEdgeConfigTokenRequestBody implements SdkJsonModel {
@@ -84,21 +102,27 @@ class CreateEdgeConfigTokenRequestBody implements SdkJsonModel {
 
   const CreateEdgeConfigTokenRequestBody({required this.label});
 
-  CreateEdgeConfigTokenRequestBody Function({String label}) get copyWith => _copyWith;
+  CreateEdgeConfigTokenRequestBody Function({String label}) get copyWith =>
+      _copyWith;
 
-  CreateEdgeConfigTokenRequestBody _copyWith({Object? label = sdkOmittedValue}) => CreateEdgeConfigTokenRequestBody(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-  );
+  CreateEdgeConfigTokenRequestBody _copyWith(
+          {Object? label = sdkOmittedValue}) =>
+      CreateEdgeConfigTokenRequestBody(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+      );
 
-  factory CreateEdgeConfigTokenRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateEdgeConfigTokenRequestBody(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-  ), json);
+  factory CreateEdgeConfigTokenRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateEdgeConfigTokenRequestBody(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-  };
+        'label': label,
+      };
 }
 
 class CreateEdgeConfigTokenResponse implements SdkJsonModel {
@@ -107,27 +131,31 @@ class CreateEdgeConfigTokenResponse implements SdkJsonModel {
 
   const CreateEdgeConfigTokenResponse({required this.id, required this.token});
 
-  CreateEdgeConfigTokenResponse Function({String id, String token}) get copyWith => _copyWith;
+  CreateEdgeConfigTokenResponse Function({String id, String token})
+      get copyWith => _copyWith;
 
   CreateEdgeConfigTokenResponse _copyWith({
     Object? id = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => CreateEdgeConfigTokenResponse(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-  );
+  }) =>
+      CreateEdgeConfigTokenResponse(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+      );
 
   factory CreateEdgeConfigTokenResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateEdgeConfigTokenResponse(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-  ), json);
+      sdkKeepRawJson(
+          CreateEdgeConfigTokenResponse(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'token': token,
-  };
+        'id': id,
+        'token': token,
+      };
 }
 
 class RestoreEdgeConfigBackupResponse implements SdkJsonModel {
@@ -155,31 +183,46 @@ class RestoreEdgeConfigBackupResponse implements SdkJsonModel {
     Object? previousDigest = sdkOmittedValue,
     Object? restoredFrom = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => RestoreEdgeConfigBackupResponse(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    previousDigest: identical(previousDigest, sdkOmittedValue) ? this.previousDigest : previousDigest as String,
-    restoredFrom: identical(restoredFrom, sdkOmittedValue) ? this.restoredFrom : restoredFrom as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as RestoreEdgeConfigBackupResponseStatus,
-  );
+  }) =>
+      RestoreEdgeConfigBackupResponse(
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        previousDigest: identical(previousDigest, sdkOmittedValue)
+            ? this.previousDigest
+            : previousDigest as String,
+        restoredFrom: identical(restoredFrom, sdkOmittedValue)
+            ? this.restoredFrom
+            : restoredFrom as String,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as RestoreEdgeConfigBackupResponseStatus,
+      );
 
   factory RestoreEdgeConfigBackupResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RestoreEdgeConfigBackupResponse(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    previousDigest: sdkRequired<String>(json['previousDigest'] as String?, 'previousDigest'),
-    restoredFrom: sdkRequired<String>(json['restoredFrom'] as String?, 'restoredFrom'),
-    status: sdkRequired<RestoreEdgeConfigBackupResponseStatus>(
-      json['status'] != null ? RestoreEdgeConfigBackupResponseStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          RestoreEdgeConfigBackupResponse(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            previousDigest: sdkRequired<String>(
+                json['previousDigest'] as String?, 'previousDigest'),
+            restoredFrom: sdkRequired<String>(
+                json['restoredFrom'] as String?, 'restoredFrom'),
+            status: sdkRequired<RestoreEdgeConfigBackupResponseStatus>(
+              json['status'] != null
+                  ? RestoreEdgeConfigBackupResponseStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'previousDigest': previousDigest,
-    'restoredFrom': restoredFrom,
-    'status': status.toJson(),
-  };
+        'digest': digest,
+        'previousDigest': previousDigest,
+        'restoredFrom': restoredFrom,
+        'status': status.toJson(),
+      };
 }
 
 class GetEdgeConfigBackupsResponseBackupsItemMetadata implements SdkJsonModel {
@@ -207,28 +250,40 @@ class GetEdgeConfigBackupsResponseBackupsItemMetadata implements SdkJsonModel {
     Object? itemsCount = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
-  }) => GetEdgeConfigBackupsResponseBackupsItemMetadata(
-    itemsBytes: identical(itemsBytes, sdkOmittedValue) ? this.itemsBytes : itemsBytes as double?,
-    itemsCount: identical(itemsCount, sdkOmittedValue) ? this.itemsCount : itemsCount as double?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-  );
+  }) =>
+      GetEdgeConfigBackupsResponseBackupsItemMetadata(
+        itemsBytes: identical(itemsBytes, sdkOmittedValue)
+            ? this.itemsBytes
+            : itemsBytes as double?,
+        itemsCount: identical(itemsCount, sdkOmittedValue)
+            ? this.itemsCount
+            : itemsCount as double?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+      );
 
-  factory GetEdgeConfigBackupsResponseBackupsItemMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupsResponseBackupsItemMetadata(
-    itemsBytes: (json['itemsBytes'] as num?)?.toDouble(),
-    itemsCount: (json['itemsCount'] as num?)?.toDouble(),
-    updatedAt: json['updatedAt'] as String?,
-    updatedBy: json['updatedBy'] as String?,
-  ), json);
+  factory GetEdgeConfigBackupsResponseBackupsItemMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupsResponseBackupsItemMetadata(
+            itemsBytes: (json['itemsBytes'] as num?)?.toDouble(),
+            itemsCount: (json['itemsCount'] as num?)?.toDouble(),
+            updatedAt: json['updatedAt'] as String?,
+            updatedBy: json['updatedBy'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (itemsBytes case final value?) 'itemsBytes': value,
-    if (itemsCount case final value?) 'itemsCount': value,
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-  };
+        if (itemsBytes case final value?) 'itemsBytes': value,
+        if (itemsCount case final value?) 'itemsCount': value,
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+      };
 }
 
 class GetEdgeConfigBackupsResponseBackupsItem implements SdkJsonModel {
@@ -236,7 +291,8 @@ class GetEdgeConfigBackupsResponseBackupsItem implements SdkJsonModel {
   final String id;
   final double lastModified;
 
-  const GetEdgeConfigBackupsResponseBackupsItem({this.metadata, required this.id, required this.lastModified});
+  const GetEdgeConfigBackupsResponseBackupsItem(
+      {this.metadata, required this.id, required this.lastModified});
 
   GetEdgeConfigBackupsResponseBackupsItem Function({
     GetEdgeConfigBackupsResponseBackupsItemMetadata? metadata,
@@ -248,37 +304,48 @@ class GetEdgeConfigBackupsResponseBackupsItem implements SdkJsonModel {
     Object? metadata = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? lastModified = sdkOmittedValue,
-  }) => GetEdgeConfigBackupsResponseBackupsItem(
-    metadata: identical(
-      metadata,
-      sdkOmittedValue,
-    ) ? this.metadata : metadata as GetEdgeConfigBackupsResponseBackupsItemMetadata?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-  );
+  }) =>
+      GetEdgeConfigBackupsResponseBackupsItem(
+        metadata: identical(
+          metadata,
+          sdkOmittedValue,
+        )
+            ? this.metadata
+            : metadata as GetEdgeConfigBackupsResponseBackupsItemMetadata?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+      );
 
-  factory GetEdgeConfigBackupsResponseBackupsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupsResponseBackupsItem(
-    metadata: json['metadata'] != null ? GetEdgeConfigBackupsResponseBackupsItemMetadata.fromJson(
-      json['metadata'] as Map<String, dynamic>
-    ) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-  ), json);
+  factory GetEdgeConfigBackupsResponseBackupsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupsResponseBackupsItem(
+            metadata: json['metadata'] != null
+                ? GetEdgeConfigBackupsResponseBackupsItemMetadata.fromJson(
+                    json['metadata'] as Map<String, dynamic>)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (metadata case final value?) 'metadata': value.toJson(),
-    'id': id,
-    'lastModified': lastModified,
-  };
+        if (metadata case final value?) 'metadata': value.toJson(),
+        'id': id,
+        'lastModified': lastModified,
+      };
 }
 
 class GetEdgeConfigBackupsResponsePagination implements SdkJsonModel {
   final GetEdgeConfigBackupsResponsePaginationHasNext hasNext;
   final String? next;
 
-  const GetEdgeConfigBackupsResponsePagination({required this.hasNext, this.next});
+  const GetEdgeConfigBackupsResponsePagination(
+      {required this.hasNext, this.next});
 
   GetEdgeConfigBackupsResponsePagination Function({
     GetEdgeConfigBackupsResponsePaginationHasNext hasNext,
@@ -288,35 +355,45 @@ class GetEdgeConfigBackupsResponsePagination implements SdkJsonModel {
   GetEdgeConfigBackupsResponsePagination _copyWith({
     Object? hasNext = sdkOmittedValue,
     Object? next = sdkOmittedValue,
-  }) => GetEdgeConfigBackupsResponsePagination(
-    hasNext: identical(
-      hasNext,
-      sdkOmittedValue,
-    ) ? this.hasNext : hasNext as GetEdgeConfigBackupsResponsePaginationHasNext,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-  );
+  }) =>
+      GetEdgeConfigBackupsResponsePagination(
+        hasNext: identical(
+          hasNext,
+          sdkOmittedValue,
+        )
+            ? this.hasNext
+            : hasNext as GetEdgeConfigBackupsResponsePaginationHasNext,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+      );
 
-  factory GetEdgeConfigBackupsResponsePagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupsResponsePagination(
-    hasNext: sdkRequired<GetEdgeConfigBackupsResponsePaginationHasNext>(
-      json['hasNext'] != null ? GetEdgeConfigBackupsResponsePaginationHasNext.fromJson(json['hasNext'] as bool) : null,
-      'hasNext',
-    ),
-    next: json['next'] as String?,
-  ), json);
+  factory GetEdgeConfigBackupsResponsePagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetEdgeConfigBackupsResponsePagination(
+            hasNext: sdkRequired<GetEdgeConfigBackupsResponsePaginationHasNext>(
+              json['hasNext'] != null
+                  ? GetEdgeConfigBackupsResponsePaginationHasNext.fromJson(
+                      json['hasNext'] as bool)
+                  : null,
+              'hasNext',
+            ),
+            next: json['next'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'hasNext': hasNext.toJson(),
-    if (next case final value?) 'next': value,
-  };
+        'hasNext': hasNext.toJson(),
+        if (next case final value?) 'next': value,
+      };
 }
 
 class GetEdgeConfigBackupsResponse implements SdkJsonModel {
   final List<GetEdgeConfigBackupsResponseBackupsItem> backups;
   final GetEdgeConfigBackupsResponsePagination pagination;
 
-  const GetEdgeConfigBackupsResponse({required this.backups, required this.pagination});
+  const GetEdgeConfigBackupsResponse(
+      {required this.backups, required this.pagination});
 
   GetEdgeConfigBackupsResponse Function({
     List<GetEdgeConfigBackupsResponseBackupsItem> backups,
@@ -326,49 +403,61 @@ class GetEdgeConfigBackupsResponse implements SdkJsonModel {
   GetEdgeConfigBackupsResponse _copyWith({
     Object? backups = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => GetEdgeConfigBackupsResponse(
-    backups: identical(
-      backups,
-      sdkOmittedValue,
-    ) ? this.backups : backups as List<GetEdgeConfigBackupsResponseBackupsItem>,
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as GetEdgeConfigBackupsResponsePagination,
-  );
+  }) =>
+      GetEdgeConfigBackupsResponse(
+        backups: identical(
+          backups,
+          sdkOmittedValue,
+        )
+            ? this.backups
+            : backups as List<GetEdgeConfigBackupsResponseBackupsItem>,
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination as GetEdgeConfigBackupsResponsePagination,
+      );
 
   factory GetEdgeConfigBackupsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetEdgeConfigBackupsResponse(
-    backups: sdkRequired<List<GetEdgeConfigBackupsResponseBackupsItem>>(
-      (json['backups'] as List?)?.map(
-        (e) => GetEdgeConfigBackupsResponseBackupsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'backups',
-    ),
-    pagination: sdkRequired<GetEdgeConfigBackupsResponsePagination>(
-      json['pagination'] != null ? GetEdgeConfigBackupsResponsePagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetEdgeConfigBackupsResponse(
+            backups: sdkRequired<List<GetEdgeConfigBackupsResponseBackupsItem>>(
+              (json['backups'] as List?)
+                  ?.map((e) => GetEdgeConfigBackupsResponseBackupsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'backups',
+            ),
+            pagination: sdkRequired<GetEdgeConfigBackupsResponsePagination>(
+              json['pagination'] != null
+                  ? GetEdgeConfigBackupsResponsePagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'backups': backups.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'backups': backups.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 class CreateSharedEnvVariableRequestBodyEvsItem implements SdkJsonModel {
   /// The name of the Shared Environment Variable
   final String key;
+
   /// The value of the Shared Environment Variable
   final String value;
+
   /// A comment to add context on what this Shared Environment Variable is for
   final String? comment;
 
-  const CreateSharedEnvVariableRequestBodyEvsItem({required this.key, required this.value, this.comment});
+  const CreateSharedEnvVariableRequestBodyEvsItem(
+      {required this.key, required this.value, this.comment});
 
   CreateSharedEnvVariableRequestBodyEvsItem Function({
     String key,
@@ -380,23 +469,29 @@ class CreateSharedEnvVariableRequestBodyEvsItem implements SdkJsonModel {
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => CreateSharedEnvVariableRequestBodyEvsItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-  );
+  }) =>
+      CreateSharedEnvVariableRequestBodyEvsItem(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+      );
 
-  factory CreateSharedEnvVariableRequestBodyEvsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateSharedEnvVariableRequestBodyEvsItem(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    comment: json['comment'] as String?,
-  ), json);
+  factory CreateSharedEnvVariableRequestBodyEvsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSharedEnvVariableRequestBodyEvsItem(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'value': value,
-    if (comment case final value?) 'comment': value,
-  };
+        'key': key,
+        'value': value,
+        if (comment case final value?) 'comment': value,
+      };
 }

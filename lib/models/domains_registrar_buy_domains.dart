@@ -9,7 +9,8 @@ class DuplicateDomains implements SdkJsonModel {
   final DuplicateDomainsCode code;
   final String message;
 
-  const DuplicateDomains({required this.status, required this.code, required this.message});
+  const DuplicateDomains(
+      {required this.status, required this.code, required this.message});
 
   DuplicateDomains Function({
     DuplicateDomainsStatus status,
@@ -21,28 +22,43 @@ class DuplicateDomains implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DuplicateDomains(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DuplicateDomainsStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DuplicateDomainsCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DuplicateDomains(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DuplicateDomainsStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DuplicateDomainsCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DuplicateDomains.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DuplicateDomains(
-    status: sdkRequired<DuplicateDomainsStatus>(
-      json['status'] != null ? DuplicateDomainsStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DuplicateDomainsCode>(
-      json['code'] != null ? DuplicateDomainsCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DuplicateDomains.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DuplicateDomains(
+            status: sdkRequired<DuplicateDomainsStatus>(
+              json['status'] != null
+                  ? DuplicateDomainsStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DuplicateDomainsCode>(
+              json['code'] != null
+                  ? DuplicateDomainsCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

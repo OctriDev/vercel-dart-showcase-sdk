@@ -7,7 +7,8 @@ class SearchRepoResponseWithErrorError implements SdkJsonModel {
   final SearchRepoResponseWithErrorErrorCode code;
   final String message;
 
-  const SearchRepoResponseWithErrorError({required this.code, required this.message});
+  const SearchRepoResponseWithErrorError(
+      {required this.code, required this.message});
 
   SearchRepoResponseWithErrorError Function({
     SearchRepoResponseWithErrorErrorCode code,
@@ -17,25 +18,36 @@ class SearchRepoResponseWithErrorError implements SdkJsonModel {
   SearchRepoResponseWithErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => SearchRepoResponseWithErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as SearchRepoResponseWithErrorErrorCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      SearchRepoResponseWithErrorError(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as SearchRepoResponseWithErrorErrorCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory SearchRepoResponseWithErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithErrorError(
-    code: sdkRequired<SearchRepoResponseWithErrorErrorCode>(
-      json['code'] != null ? SearchRepoResponseWithErrorErrorCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory SearchRepoResponseWithErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithErrorError(
+            code: sdkRequired<SearchRepoResponseWithErrorErrorCode>(
+              json['code'] != null
+                  ? SearchRepoResponseWithErrorErrorCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'message': message,
-  };
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 class SearchRepoResponseWithError implements SdkJsonModel {
@@ -43,26 +55,37 @@ class SearchRepoResponseWithError implements SdkJsonModel {
 
   const SearchRepoResponseWithError({required this.error});
 
-  SearchRepoResponseWithError Function({SearchRepoResponseWithErrorError error}) get copyWith => _copyWith;
+  SearchRepoResponseWithError Function({SearchRepoResponseWithErrorError error})
+      get copyWith => _copyWith;
 
-  SearchRepoResponseWithError _copyWith({Object? error = sdkOmittedValue}) => SearchRepoResponseWithError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as SearchRepoResponseWithErrorError,
-  );
+  SearchRepoResponseWithError _copyWith({Object? error = sdkOmittedValue}) =>
+      SearchRepoResponseWithError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as SearchRepoResponseWithErrorError,
+      );
 
-  factory SearchRepoResponseWithError.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SearchRepoResponseWithError(
-    error: sdkRequired<SearchRepoResponseWithErrorError>(
-      json['error'] != null ? SearchRepoResponseWithErrorError.fromJson(json['error'] as Map<String, dynamic>) : null,
-      'error',
-    ),
-  ), json);
+  factory SearchRepoResponseWithError.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithError(
+            error: sdkRequired<SearchRepoResponseWithErrorError>(
+              json['error'] != null
+                  ? SearchRepoResponseWithErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
-class SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount
+    implements SdkJsonModel {
   final String? namespaceId;
   final String provider;
 
@@ -79,29 +102,40 @@ class SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount implements Sdk
   SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount _copyWith({
     Object? namespaceId = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount(
-    namespaceId: identical(namespaceId, sdkOmittedValue) ? this.namespaceId : namespaceId as String?,
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as String,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount(
+        namespaceId: identical(namespaceId, sdkOmittedValue)
+            ? this.namespaceId
+            : namespaceId as String?,
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as String,
+      );
 
-  factory SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount(
-    namespaceId: json['namespaceId'] as String?,
-    provider: sdkRequired<String>(json['provider'] as String?, 'provider'),
-  ), json);
+  factory SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount(
+            namespaceId: json['namespaceId'] as String?,
+            provider:
+                sdkRequired<String>(json['provider'] as String?, 'provider'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'namespaceId': namespaceId,
-    'provider': provider,
-  };
+        'namespaceId': namespaceId,
+        'provider': provider,
+      };
 }
 
-class SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner
+    implements SdkJsonModel {
   final String id;
   final String name;
 
-  const SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner({required this.id, required this.name});
+  const SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner(
+      {required this.id, required this.name});
 
   SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner Function({
     String id,
@@ -111,33 +145,41 @@ class SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner implements
   SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
-class SearchRepoResponseWithGitAccountStringNamespaceIdReposItem implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountStringNamespaceIdReposItem
+    implements SdkJsonModel {
   final String defaultBranch;
   final String id;
   final String name;
   final String namespace;
   final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner owner;
-  final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType ownerType;
-  final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate private;
-  final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider provider;
+  final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType
+      ownerType;
+  final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate
+      private;
+  final SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider
+      provider;
   final String slug;
   final double updatedAt;
   final String url;
@@ -162,7 +204,8 @@ class SearchRepoResponseWithGitAccountStringNamespaceIdReposItem implements SdkJ
     String name,
     String namespace,
     SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner owner,
-    SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType ownerType,
+    SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType
+        ownerType,
     SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate private,
     SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider provider,
     String slug,
@@ -182,88 +225,123 @@ class SearchRepoResponseWithGitAccountStringNamespaceIdReposItem implements SdkJ
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountStringNamespaceIdReposItem(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    owner: identical(
-      owner,
-      sdkOmittedValue,
-    ) ? this.owner : owner as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountStringNamespaceIdReposItem(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        namespace: identical(namespace, sdkOmittedValue)
+            ? this.namespace
+            : namespace as String,
+        owner: identical(
+          owner,
+          sdkOmittedValue,
+        )
+            ? this.owner
+            : owner
+                as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType
+                as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private
+                as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory SearchRepoResponseWithGitAccountStringNamespaceIdReposItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountStringNamespaceIdReposItem(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    owner: sdkRequired<SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner>(
-      json['owner'] != null
-        ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner.fromJson(json['owner'] as Map<String, dynamic>)
-        : null,
-      'owner',
-    ),
-    ownerType: sdkRequired<SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType>(
-      json['ownerType'] != null
-        ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    private: sdkRequired<SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate>(
-      json['private'] != null
-        ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    provider: sdkRequired<SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider>(
-      json['provider'] != null
-        ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory SearchRepoResponseWithGitAccountStringNamespaceIdReposItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountStringNamespaceIdReposItem(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            owner: sdkRequired<
+                SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner>(
+              json['owner'] != null
+                  ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwner
+                      .fromJson(json['owner'] as Map<String, dynamic>)
+                  : null,
+              'owner',
+            ),
+            ownerType: sdkRequired<
+                SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType>(
+              json['ownerType'] != null
+                  ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType
+                      .fromJson(json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            private: sdkRequired<
+                SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate>(
+              json['private'] != null
+                  ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            provider: sdkRequired<
+                SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider>(
+              json['provider'] != null
+                  ? SearchRepoResponseWithGitAccountStringNamespaceIdReposItemProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'id': id,
-    'name': name,
-    'namespace': namespace,
-    'owner': owner.toJson(),
-    'ownerType': ownerType.toJson(),
-    'private': private.toJson(),
-    'provider': provider.toJson(),
-    'slug': slug,
-    'updatedAt': updatedAt,
-    'url': url,
-  };
+        'defaultBranch': defaultBranch,
+        'id': id,
+        'name': name,
+        'namespace': namespace,
+        'owner': owner.toJson(),
+        'ownerType': ownerType.toJson(),
+        'private': private.toJson(),
+        'provider': provider.toJson(),
+        'slug': slug,
+        'updatedAt': updatedAt,
+        'url': url,
+      };
 }
 
-class SearchRepoResponseWithGitAccountStringNamespaceId implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountStringNamespaceId
+    implements SdkJsonModel {
   final SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount gitAccount;
   final List<SearchRepoResponseWithGitAccountStringNamespaceIdReposItem> repos;
 
-  const SearchRepoResponseWithGitAccountStringNamespaceId({required this.gitAccount, required this.repos});
+  const SearchRepoResponseWithGitAccountStringNamespaceId(
+      {required this.gitAccount, required this.repos});
 
   SearchRepoResponseWithGitAccountStringNamespaceId Function({
     SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount gitAccount,
@@ -273,43 +351,62 @@ class SearchRepoResponseWithGitAccountStringNamespaceId implements SdkJsonModel 
   SearchRepoResponseWithGitAccountStringNamespaceId _copyWith({
     Object? gitAccount = sdkOmittedValue,
     Object? repos = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountStringNamespaceId(
-    gitAccount: identical(
-      gitAccount,
-      sdkOmittedValue,
-    ) ? this.gitAccount : gitAccount as SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount,
-    repos: identical(
-      repos,
-      sdkOmittedValue,
-    ) ? this.repos : repos as List<SearchRepoResponseWithGitAccountStringNamespaceIdReposItem>,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountStringNamespaceId(
+        gitAccount: identical(
+          gitAccount,
+          sdkOmittedValue,
+        )
+            ? this.gitAccount
+            : gitAccount
+                as SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount,
+        repos: identical(
+          repos,
+          sdkOmittedValue,
+        )
+            ? this.repos
+            : repos as List<
+                SearchRepoResponseWithGitAccountStringNamespaceIdReposItem>,
+      );
 
-  factory SearchRepoResponseWithGitAccountStringNamespaceId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountStringNamespaceId(
-    gitAccount: sdkRequired<SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount>(
-      json['gitAccount'] != null ? SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount.fromJson(
-        json['gitAccount'] as Map<String, dynamic>
-      ) : null,
-      'gitAccount',
-    ),
-    repos: sdkRequired<List<SearchRepoResponseWithGitAccountStringNamespaceIdReposItem>>(
-      (json['repos'] as List?)?.map(
-        (e) => SearchRepoResponseWithGitAccountStringNamespaceIdReposItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'repos',
-    ),
-  ), json);
+  factory SearchRepoResponseWithGitAccountStringNamespaceId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountStringNamespaceId(
+            gitAccount: sdkRequired<
+                SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount>(
+              json['gitAccount'] != null
+                  ? SearchRepoResponseWithGitAccountStringNamespaceIdGitAccount
+                      .fromJson(json['gitAccount'] as Map<String, dynamic>)
+                  : null,
+              'gitAccount',
+            ),
+            repos: sdkRequired<
+                List<
+                    SearchRepoResponseWithGitAccountStringNamespaceIdReposItem>>(
+              (json['repos'] as List?)
+                  ?.map((e) =>
+                      SearchRepoResponseWithGitAccountStringNamespaceIdReposItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'repos',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitAccount': gitAccount.toJson(),
-    'repos': repos.map((item) => item.toJson()).toList(),
-  };
+        'gitAccount': gitAccount.toJson(),
+        'repos': repos.map((item) => item.toJson()).toList(),
+      };
 }
 
-class SearchRepoResponseWithGitAccountProviderBitbucketGitAccount implements SdkJsonModel {
-  final SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId? namespaceId;
-  final SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider provider;
+class SearchRepoResponseWithGitAccountProviderBitbucketGitAccount
+    implements SdkJsonModel {
+  final SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId?
+      namespaceId;
+  final SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider
+      provider;
 
   const SearchRepoResponseWithGitAccountProviderBitbucketGitAccount({
     required this.namespaceId,
@@ -317,49 +414,66 @@ class SearchRepoResponseWithGitAccountProviderBitbucketGitAccount implements Sdk
   });
 
   SearchRepoResponseWithGitAccountProviderBitbucketGitAccount Function({
-    SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId? namespaceId,
-    SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider provider,
+    SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId?
+        namespaceId,
+    SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider
+        provider,
   }) get copyWith => _copyWith;
 
   SearchRepoResponseWithGitAccountProviderBitbucketGitAccount _copyWith({
     Object? namespaceId = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountProviderBitbucketGitAccount(
-    namespaceId: identical(
-      namespaceId,
-      sdkOmittedValue,
-    ) ? this.namespaceId : namespaceId as SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId?,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountProviderBitbucketGitAccount(
+        namespaceId: identical(
+          namespaceId,
+          sdkOmittedValue,
+        )
+            ? this.namespaceId
+            : namespaceId
+                as SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId?,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider,
+      );
 
-  factory SearchRepoResponseWithGitAccountProviderBitbucketGitAccount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountProviderBitbucketGitAccount(
-    namespaceId: json['namespaceId'] != null
-      ? SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId.fromJson(json['namespaceId'])
-      : null,
-    provider: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider>(
-      json['provider'] != null
-        ? SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-  ), json);
+  factory SearchRepoResponseWithGitAccountProviderBitbucketGitAccount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountProviderBitbucketGitAccount(
+            namespaceId: json['namespaceId'] != null
+                ? SearchRepoResponseWithGitAccountProviderBitbucketGitAccountNamespaceId
+                    .fromJson(json['namespaceId'])
+                : null,
+            provider: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider>(
+              json['provider'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketGitAccountProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'namespaceId': namespaceId?.toJson(),
-    'provider': provider.toJson(),
-  };
+        'namespaceId': namespaceId?.toJson(),
+        'provider': provider.toJson(),
+      };
 }
 
-class SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner
+    implements SdkJsonModel {
   final SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId id;
   final String name;
 
-  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner({required this.id, required this.name});
+  const SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner(
+      {required this.id, required this.name});
 
   SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner Function({
     SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId id,
@@ -369,41 +483,54 @@ class SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner implements
   SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner(
-    id: identical(
-      id,
-      sdkOmittedValue,
-    ) ? this.id : id as SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner(
+        id: identical(
+          id,
+          sdkOmittedValue,
+        )
+            ? this.id
+            : id
+                as SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner(
-    id: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId>(
-      json['id'] != null
-        ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId.fromJson(json['id'])
-        : null,
-      'id',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner(
+            id: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId>(
+              json['id'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId
+                      .fromJson(json['id'])
+                  : null,
+              'id',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id.toJson(),
-    'name': name,
-  };
+        'id': id.toJson(),
+        'name': name,
+      };
 }
 
-class SearchRepoResponseWithGitAccountProviderBitbucketReposItem implements SdkJsonModel {
+class SearchRepoResponseWithGitAccountProviderBitbucketReposItem
+    implements SdkJsonModel {
   final String defaultBranch;
   final SearchRepoResponseWithGitAccountProviderBitbucketReposItemId id;
   final String name;
   final String namespace;
   final SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner owner;
-  final SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType ownerType;
-  final SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate private;
-  final SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider provider;
+  final SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType
+      ownerType;
+  final SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate
+      private;
+  final SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider
+      provider;
   final String slug;
   final double updatedAt;
   final String url;
@@ -428,7 +555,8 @@ class SearchRepoResponseWithGitAccountProviderBitbucketReposItem implements SdkJ
     String name,
     String namespace,
     SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner owner,
-    SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType ownerType,
+    SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType
+        ownerType,
     SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate private,
     SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider provider,
     String slug,
@@ -448,82 +576,122 @@ class SearchRepoResponseWithGitAccountProviderBitbucketReposItem implements SdkJ
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => SearchRepoResponseWithGitAccountProviderBitbucketReposItem(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as SearchRepoResponseWithGitAccountProviderBitbucketReposItemId,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    owner: identical(
-      owner,
-      sdkOmittedValue,
-    ) ? this.owner : owner as SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      SearchRepoResponseWithGitAccountProviderBitbucketReposItem(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        id: identical(id, sdkOmittedValue)
+            ? this.id
+            : id
+                as SearchRepoResponseWithGitAccountProviderBitbucketReposItemId,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        namespace: identical(namespace, sdkOmittedValue)
+            ? this.namespace
+            : namespace as String,
+        owner: identical(
+          owner,
+          sdkOmittedValue,
+        )
+            ? this.owner
+            : owner
+                as SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType
+                as SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private
+                as SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchRepoResponseWithGitAccountProviderBitbucketReposItem(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    id: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketReposItemId>(
-      json['id'] != null ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemId.fromJson(json['id']) : null,
-      'id',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    owner: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner>(
-      json['owner'] != null
-        ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner.fromJson(json['owner'] as Map<String, dynamic>)
-        : null,
-      'owner',
-    ),
-    ownerType: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType>(
-      json['ownerType'] != null
-        ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    private: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate>(
-      json['private'] != null
-        ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    provider: sdkRequired<SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider>(
-      json['provider'] != null
-        ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory SearchRepoResponseWithGitAccountProviderBitbucketReposItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchRepoResponseWithGitAccountProviderBitbucketReposItem(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            id: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItemId>(
+              json['id'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemId
+                      .fromJson(json['id'])
+                  : null,
+              'id',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            owner: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner>(
+              json['owner'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwner
+                      .fromJson(json['owner'] as Map<String, dynamic>)
+                  : null,
+              'owner',
+            ),
+            ownerType: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType>(
+              json['ownerType'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerType
+                      .fromJson(json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            private: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate>(
+              json['private'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            provider: sdkRequired<
+                SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider>(
+              json['provider'] != null
+                  ? SearchRepoResponseWithGitAccountProviderBitbucketReposItemProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'id': id.toJson(),
-    'name': name,
-    'namespace': namespace,
-    'owner': owner.toJson(),
-    'ownerType': ownerType.toJson(),
-    'private': private.toJson(),
-    'provider': provider.toJson(),
-    'slug': slug,
-    'updatedAt': updatedAt,
-    'url': url,
-  };
+        'defaultBranch': defaultBranch,
+        'id': id.toJson(),
+        'name': name,
+        'namespace': namespace,
+        'owner': owner.toJson(),
+        'ownerType': ownerType.toJson(),
+        'private': private.toJson(),
+        'provider': provider.toJson(),
+        'slug': slug,
+        'updatedAt': updatedAt,
+        'url': url,
+      };
 }

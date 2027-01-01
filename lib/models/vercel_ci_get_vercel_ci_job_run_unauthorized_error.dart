@@ -7,29 +7,37 @@ class GetVercelCiJobRunUnauthorizedErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetVercelCiJobRunUnauthorizedErrorError({required this.code, required this.message});
+  const GetVercelCiJobRunUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiJobRunUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiJobRunUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiJobRunUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiJobRunUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiJobRunUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiJobRunUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiJobRunUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class GetVercelCiJobRunUnauthorizedError implements SdkJsonModel {
@@ -37,26 +45,34 @@ class GetVercelCiJobRunUnauthorizedError implements SdkJsonModel {
 
   const GetVercelCiJobRunUnauthorizedError({required this.error});
 
-  GetVercelCiJobRunUnauthorizedError Function({
-    GetVercelCiJobRunUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiJobRunUnauthorizedError Function(
+          {GetVercelCiJobRunUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
-  GetVercelCiJobRunUnauthorizedError _copyWith({Object? error = sdkOmittedValue}) => GetVercelCiJobRunUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiJobRunUnauthorizedErrorError,
-  );
+  GetVercelCiJobRunUnauthorizedError _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiJobRunUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiJobRunUnauthorizedErrorError,
+      );
 
-  factory GetVercelCiJobRunUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunUnauthorizedError(
-    error: sdkRequired<GetVercelCiJobRunUnauthorizedErrorError>(
-      json['error'] != null
-        ? GetVercelCiJobRunUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiJobRunUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunUnauthorizedError(
+            error: sdkRequired<GetVercelCiJobRunUnauthorizedErrorError>(
+              json['error'] != null
+                  ? GetVercelCiJobRunUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

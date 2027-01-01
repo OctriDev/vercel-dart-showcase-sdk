@@ -8,39 +8,50 @@ sealed class GetOrderPermissionDeniedError extends SdkUnion {
   factory GetOrderPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetOrderPermissionDeniedError>(json, [
-        () => GetOrderPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+        () => GetOrderPermissionDeniedErrorNotAuthorizedForScope(
+            NotAuthorizedForScope.fromJson(json)),
         () => GetOrderPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "not_authorized_for_scope",
-        "forbidden",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "not_authorized_for_scope",
+          "forbidden",
+        }.contains(json["code"])) {
       return UnknownGetOrderPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for GetOrderPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for GetOrderPermissionDeniedError");
   }
 }
 
-final class GetOrderPermissionDeniedErrorNotAuthorizedForScope extends GetOrderPermissionDeniedError {
+final class GetOrderPermissionDeniedErrorNotAuthorizedForScope
+    extends GetOrderPermissionDeniedError {
   final NotAuthorizedForScope value;
   const GetOrderPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderPermissionDeniedErrorForbidden extends GetOrderPermissionDeniedError {
+final class GetOrderPermissionDeniedErrorForbidden
+    extends GetOrderPermissionDeniedError {
   final Forbidden value;
   const GetOrderPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [GetOrderPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownGetOrderPermissionDeniedError extends GetOrderPermissionDeniedError {
+final class UnknownGetOrderPermissionDeniedError
+    extends GetOrderPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownGetOrderPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

@@ -4,12 +4,13 @@
 part of 'microfrontends.dart';
 
 class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
   final String createdBy;
   final String integrationId;
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope scope;
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope
+      scope;
 
   const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass({
     required this.configurationId,
@@ -19,68 +20,95 @@ class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrati
     required this.scope,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass Function({
+  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass
+      Function({
     String configurationId,
     double createdAt,
     String createdBy,
     String integrationId,
-    GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope scope,
+    GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope
+        scope,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    )
-      ? this.scope
-      : scope as GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    scope: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope>(
-      json['scope'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            scope: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope>(
+              json['scope'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'integrationId': integrationId,
-    'scope': scope.toJson(),
-  };
+        'configurationId': configurationId,
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'integrationId': integrationId,
+        'scope': scope.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
+
   /// When there was only one bypass, it was automatically set as an env var on deployments. With multiple bypasses,
   /// there is always one bypass that is selected as the default, and gets set as an env var on deployments. As this is
   /// a new field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one
   /// must be the env var.
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar;
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar?
+      isEnvVar;
+
   /// Optional note about the bypass to be displayed in the UI
   final String? note;
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope scope;
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope
+      scope;
 
   const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass({
     required this.createdAt,
@@ -90,90 +118,125 @@ class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomatio
     required this.scope,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass Function({
+  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass
+      Function({
     double createdAt,
     String createdBy,
-    GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar,
+    GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar?
+        isEnvVar,
     String? note,
-    GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope scope,
+    GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope
+        scope,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? isEnvVar = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    isEnvVar: identical(
-      isEnvVar,
-      sdkOmittedValue,
-    )
-      ? this.isEnvVar
-      : isEnvVar as GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String,
+            isEnvVar: identical(
+              isEnvVar,
+              sdkOmittedValue,
+            )
+                ? this.isEnvVar
+                : isEnvVar
+                    as GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar?,
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    isEnvVar: json['isEnvVar'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar.fromJson(json['isEnvVar'] as bool)
-      : null,
-    note: json['note'] as String?,
-    scope: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope>(
-      json['scope'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            isEnvVar: json['isEnvVar'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassIsEnvVar
+                    .fromJson(json['isEnvVar'] as bool)
+                : null,
+            note: json['note'] as String?,
+            scope: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope>(
+              json['scope'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
-    if (note case final value?) 'note': value,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
+        if (note case final value?) 'note': value,
+        'scope': scope.toJson(),
+      };
 }
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue();
-  factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>(json, [
+      final closest = sdkClosestMember<
+              GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>(
+          json, [
         () => GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation(
-          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass
+                .fromJson(json)),
         () => GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation(
-          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation
-  extends GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue {
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass value;
-  const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue {
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation
-  extends GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue {
-  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass value;
-  const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue {
+  final GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

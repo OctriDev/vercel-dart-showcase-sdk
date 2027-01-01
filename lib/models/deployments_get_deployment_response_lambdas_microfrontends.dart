@@ -3,16 +3,20 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-class GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse implements SdkJsonModel {
+class GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse
+    implements SdkJsonModel {
   /// The project name of the default app of this deployment's microfrontends group.
   final String defaultAppProjectName;
+
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI.
   final String? defaultRoute;
+
   /// The group of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp? isDefaultApp;
+  final GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?
+      isDefaultApp;
 
   const GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse({
     required this.defaultAppProjectName,
@@ -25,7 +29,8 @@ class GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse implements
     String defaultAppProjectName,
     String? defaultRoute,
     List<String> groupIds,
-    GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp? isDefaultApp,
+    GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?
+        isDefaultApp,
   }) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse _copyWith({
@@ -33,50 +38,71 @@ class GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse implements
     Object? defaultRoute = sdkOmittedValue,
     Object? groupIds = sdkOmittedValue,
     Object? isDefaultApp = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse(
-    defaultAppProjectName: identical(
-      defaultAppProjectName,
-      sdkOmittedValue,
-    ) ? this.defaultAppProjectName : defaultAppProjectName as String,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    )
-      ? this.isDefaultApp
-      : isDefaultApp as GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse(
+        defaultAppProjectName: identical(
+          defaultAppProjectName,
+          sdkOmittedValue,
+        )
+            ? this.defaultAppProjectName
+            : defaultAppProjectName as String,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<String>,
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp
+                as GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp?,
+      );
 
-  factory GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse(
-    defaultAppProjectName: sdkRequired<String>(json['defaultAppProjectName'] as String?, 'defaultAppProjectName'),
-    defaultRoute: json['defaultRoute'] as String?,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: json['isDefaultApp'] != null
-      ? GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse(
+            defaultAppProjectName: sdkRequired<String>(
+                json['defaultAppProjectName'] as String?,
+                'defaultAppProjectName'),
+            defaultRoute: json['defaultRoute'] as String?,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: json['isDefaultApp'] != null
+                ? GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseIsDefaultApp
+                    .fromJson(json['isDefaultApp'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultAppProjectName': defaultAppProjectName,
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    'groupIds': groupIds,
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-  };
+        'defaultAppProjectName': defaultAppProjectName,
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        'groupIds': groupIds,
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState implements SdkJsonModel {
+class GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState
+    implements SdkJsonModel {
   /// The project name of the default app of this deployment's microfrontends group.
   final String defaultAppProjectName;
+
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI.
   final String? defaultRoute;
+
   /// The group of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  final GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp isDefaultApp;
+  final GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+      isDefaultApp;
+
   /// The result of the microfrontends config upload during deployment creation / build. Only set for default app
   /// deployments. The config upload is attempted during deployment create, and then again during the build. If the
   /// config is not in the root directory, or the deployment is prebuilt, the config cannot be uploaded during
@@ -89,7 +115,8 @@ class GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState impleme
   /// will be attempted again during the build. - `no_config` - No config was found. Only set once the build has not
   /// found the config in any of the deployment's files. - `undefined` - Legacy deployments, or there was an error
   /// uploading the config during deployment create.
-  final GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState? mfeConfigUploadState;
+  final GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?
+      mfeConfigUploadState;
 
   const GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState({
     required this.defaultAppProjectName,
@@ -103,8 +130,10 @@ class GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState impleme
     String defaultAppProjectName,
     String? defaultRoute,
     List<String> groupIds,
-    GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp isDefaultApp,
-    GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState? mfeConfigUploadState,
+    GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+        isDefaultApp,
+    GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?
+        mfeConfigUploadState,
   }) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState _copyWith({
@@ -113,81 +142,111 @@ class GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState impleme
     Object? groupIds = sdkOmittedValue,
     Object? isDefaultApp = sdkOmittedValue,
     Object? mfeConfigUploadState = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState(
-    defaultAppProjectName: identical(
-      defaultAppProjectName,
-      sdkOmittedValue,
-    ) ? this.defaultAppProjectName : defaultAppProjectName as String,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    groupIds: identical(groupIds, sdkOmittedValue) ? this.groupIds : groupIds as List<String>,
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    )
-      ? this.isDefaultApp
-      : isDefaultApp as GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp,
-    mfeConfigUploadState: identical(
-      mfeConfigUploadState,
-      sdkOmittedValue,
-    )
-      ? this.mfeConfigUploadState
-      : mfeConfigUploadState as GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState(
+        defaultAppProjectName: identical(
+          defaultAppProjectName,
+          sdkOmittedValue,
+        )
+            ? this.defaultAppProjectName
+            : defaultAppProjectName as String,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        groupIds: identical(groupIds, sdkOmittedValue)
+            ? this.groupIds
+            : groupIds as List<String>,
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp
+                as GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp,
+        mfeConfigUploadState: identical(
+          mfeConfigUploadState,
+          sdkOmittedValue,
+        )
+            ? this.mfeConfigUploadState
+            : mfeConfigUploadState
+                as GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState?,
+      );
 
-  factory GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState(
-    defaultAppProjectName: sdkRequired<String>(json['defaultAppProjectName'] as String?, 'defaultAppProjectName'),
-    defaultRoute: json['defaultRoute'] as String?,
-    groupIds: sdkRequired<List<String>>((json['groupIds'] as List?)?.map((e) => e as String).toList(), 'groupIds'),
-    isDefaultApp: sdkRequired<GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp>(
-      json['isDefaultApp'] != null
-        ? GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-        : null,
-      'isDefaultApp',
-    ),
-    mfeConfigUploadState: json['mfeConfigUploadState'] != null
-      ? GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState.fromJson(json['mfeConfigUploadState'] as String)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState(
+            defaultAppProjectName: sdkRequired<String>(
+                json['defaultAppProjectName'] as String?,
+                'defaultAppProjectName'),
+            defaultRoute: json['defaultRoute'] as String?,
+            groupIds: sdkRequired<List<String>>(
+                (json['groupIds'] as List?)?.map((e) => e as String).toList(),
+                'groupIds'),
+            isDefaultApp: sdkRequired<
+                GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp>(
+              json['isDefaultApp'] != null
+                  ? GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+                      .fromJson(json['isDefaultApp'] as bool)
+                  : null,
+              'isDefaultApp',
+            ),
+            mfeConfigUploadState: json['mfeConfigUploadState'] != null
+                ? GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+                    .fromJson(json['mfeConfigUploadState'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultAppProjectName': defaultAppProjectName,
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    'groupIds': groupIds,
-    'isDefaultApp': isDefaultApp.toJson(),
-    if (mfeConfigUploadState case final value?) 'mfeConfigUploadState': value.toJson(),
-  };
+        'defaultAppProjectName': defaultAppProjectName,
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        'groupIds': groupIds,
+        'isDefaultApp': isDefaultApp.toJson(),
+        if (mfeConfigUploadState case final value?)
+          'mfeConfigUploadState': value.toJson(),
+      };
 }
 
 sealed class GetDeploymentResponseLambdasMicrofrontends extends SdkUnion {
   const GetDeploymentResponseLambdasMicrofrontends();
   factory GetDeploymentResponseLambdasMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDeploymentResponseLambdasMicrofrontends>(json, [
-        () => GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(
-          GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse.fromJson(json)
-        ),
+      final closest =
+          sdkClosestMember<GetDeploymentResponseLambdasMicrofrontends>(json, [
+        () =>
+            GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(
+                GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse
+                    .fromJson(json)),
         () => GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel(
-          GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasMicrofrontends");
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasMicrofrontends");
   }
 }
 
 final class GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel
-  extends GetDeploymentResponseLambdasMicrofrontends {
+    extends GetDeploymentResponseLambdasMicrofrontends {
   final GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse value;
-  const GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel
-  extends GetDeploymentResponseLambdasMicrofrontends {
-  final GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState value;
-  const GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasMicrofrontends {
+  final GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState
+      value;
+  const GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

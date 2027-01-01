@@ -6,12 +6,12 @@ part of 'inline.dart';
 // Inline operation models
 /// The status of the current sandbox.
 final class NamedSandboxStatus {
-
   final String value;
 
   const NamedSandboxStatus._(this.value);
 
-  factory NamedSandboxStatus.fromJson(String value) => NamedSandboxStatus._(value);
+  factory NamedSandboxStatus.fromJson(String value) =>
+      NamedSandboxStatus._(value);
 
   static const running = NamedSandboxStatus._('running');
   static const stopped = NamedSandboxStatus._('stopped');
@@ -19,17 +19,19 @@ final class NamedSandboxStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this sandbox is managed by v0 on the customer's behalf.
 final class NamedSandboxV0 {
-
   final bool value;
 
   const NamedSandboxV0._(this.value);
@@ -41,17 +43,19 @@ final class NamedSandboxV0 {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NamedSandboxV0 && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NamedSandboxV0 && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The status of the Network.
 final class NetworkStatus {
-
   final String value;
 
   const NetworkStatus._(this.value);
@@ -65,12 +69,15 @@ final class NetworkStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NetworkStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NetworkStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum NotAuthorizedForScopeCode {
@@ -78,14 +85,17 @@ enum NotAuthorizedForScopeCode {
 
   static NotAuthorizedForScopeCode fromJson(String value) {
     switch (value) {
-      case 'not_authorized_for_scope': return NotAuthorizedForScopeCode.notAuthorizedForScope;
-      default: throw ArgumentError('Unknown NotAuthorizedForScopeCode: $value');
+      case 'not_authorized_for_scope':
+        return NotAuthorizedForScopeCode.notAuthorizedForScope;
+      default:
+        throw ArgumentError('Unknown NotAuthorizedForScopeCode: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case NotAuthorizedForScopeCode.notAuthorizedForScope: return 'not_authorized_for_scope';
+      case NotAuthorizedForScopeCode.notAuthorizedForScope:
+        return 'not_authorized_for_scope';
     }
   }
 
@@ -94,27 +104,29 @@ enum NotAuthorizedForScopeCode {
 }
 
 final class NotAuthorizedForScopeStatus {
-
   final int value;
 
   const NotAuthorizedForScopeStatus._(this.value);
 
-  factory NotAuthorizedForScopeStatus.fromJson(int value) => NotAuthorizedForScopeStatus._(value);
+  factory NotAuthorizedForScopeStatus.fromJson(int value) =>
+      NotAuthorizedForScopeStatus._(value);
 
   static const v403 = NotAuthorizedForScopeStatus._(403);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NotAuthorizedForScopeStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NotAuthorizedForScopeStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class NotFoundCode {
-
   final String value;
 
   const NotFoundCode._(this.value);
@@ -125,16 +137,18 @@ final class NotFoundCode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NotFoundCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NotFoundCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class NotFoundStatus {
-
   final int value;
 
   const NotFoundStatus._(this.value);
@@ -145,144 +159,174 @@ final class NotFoundStatus {
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is NotFoundStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is NotFoundStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class OrderTooExpensiveCode {
-
   final String value;
 
   const OrderTooExpensiveCode._(this.value);
 
-  factory OrderTooExpensiveCode.fromJson(String value) => OrderTooExpensiveCode._(value);
+  factory OrderTooExpensiveCode.fromJson(String value) =>
+      OrderTooExpensiveCode._(value);
 
-  static const orderTooExpensive = OrderTooExpensiveCode._('order_too_expensive');
+  static const orderTooExpensive =
+      OrderTooExpensiveCode._('order_too_expensive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is OrderTooExpensiveCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is OrderTooExpensiveCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class OrderTooExpensiveStatus {
-
   final int value;
 
   const OrderTooExpensiveStatus._(this.value);
 
-  factory OrderTooExpensiveStatus.fromJson(int value) => OrderTooExpensiveStatus._(value);
+  factory OrderTooExpensiveStatus.fromJson(int value) =>
+      OrderTooExpensiveStatus._(value);
 
   static const v400 = OrderTooExpensiveStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is OrderTooExpensiveStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is OrderTooExpensiveStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PatchEdgeConfigItemsRequestItemsItemCreateOperation {
-
   final String value;
 
   const PatchEdgeConfigItemsRequestItemsItemCreateOperation._(this.value);
 
-  factory PatchEdgeConfigItemsRequestItemsItemCreateOperation.fromJson(String value) =>
-    PatchEdgeConfigItemsRequestItemsItemCreateOperation._(value);
+  factory PatchEdgeConfigItemsRequestItemsItemCreateOperation.fromJson(
+          String value) =>
+      PatchEdgeConfigItemsRequestItemsItemCreateOperation._(value);
 
-  static const create = PatchEdgeConfigItemsRequestItemsItemCreateOperation._('create');
+  static const create =
+      PatchEdgeConfigItemsRequestItemsItemCreateOperation._('create');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PatchEdgeConfigItemsRequestItemsItemCreateOperation && other.value == value;
+      other is PatchEdgeConfigItemsRequestItemsItemCreateOperation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation {
-
   final String value;
 
-  const PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation._(this.value);
+  const PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation._(
+      this.value);
 
-  factory PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation.fromJson(String value) =>
-    PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation._(value);
+  factory PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation.fromJson(
+          String value) =>
+      PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
+          ._(value);
 
-  static const update = PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation._('update');
-  static const upsert = PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation._('upsert');
+  static const update =
+      PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
+          ._('update');
+  static const upsert =
+      PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
+          ._('upsert');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation && other.value == value;
+      other
+          is PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation {
-
   final String value;
 
-  const PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._(this.value);
+  const PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._(
+      this.value);
 
-  factory PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation.fromJson(String value) =>
-    PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._(value);
+  factory PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation.fromJson(
+          String value) =>
+      PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._(value);
 
-  static const update = PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._('update');
-  static const upsert = PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._('upsert');
+  static const update =
+      PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._('update');
+  static const upsert =
+      PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation._('upsert');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation && other.value == value;
+      other is PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class PatchEdgeConfigItemsRequestItemsItemDeleteOperation {
-
   final String value;
 
   const PatchEdgeConfigItemsRequestItemsItemDeleteOperation._(this.value);
 
-  factory PatchEdgeConfigItemsRequestItemsItemDeleteOperation.fromJson(String value) =>
-    PatchEdgeConfigItemsRequestItemsItemDeleteOperation._(value);
+  factory PatchEdgeConfigItemsRequestItemsItemDeleteOperation.fromJson(
+          String value) =>
+      PatchEdgeConfigItemsRequestItemsItemDeleteOperation._(value);
 
-  static const delete = PatchEdgeConfigItemsRequestItemsItemDeleteOperation._('delete');
+  static const delete =
+      PatchEdgeConfigItemsRequestItemsItemDeleteOperation._('delete');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is PatchEdgeConfigItemsRequestItemsItemDeleteOperation && other.value == value;
+      other is PatchEdgeConfigItemsRequestItemsItemDeleteOperation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

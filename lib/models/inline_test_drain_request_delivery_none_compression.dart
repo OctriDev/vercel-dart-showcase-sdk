@@ -5,238 +5,272 @@ part of 'inline.dart';
 
 // Inline operation models
 final class TestDrainRequestDeliveryNoneCompression {
-
   final String value;
 
   const TestDrainRequestDeliveryNoneCompression._(this.value);
 
   factory TestDrainRequestDeliveryNoneCompression.fromJson(String value) =>
-    TestDrainRequestDeliveryNoneCompression._(value);
+      TestDrainRequestDeliveryNoneCompression._(value);
 
   static const none = TestDrainRequestDeliveryNoneCompression._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TestDrainRequestDeliveryNoneCompression && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TestDrainRequestDeliveryNoneCompression && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TestDrainRequestDeliveryNoneEncoding {
-
   final String value;
 
   const TestDrainRequestDeliveryNoneEncoding._(this.value);
 
-  factory TestDrainRequestDeliveryNoneEncoding.fromJson(String value) => TestDrainRequestDeliveryNoneEncoding._(value);
+  factory TestDrainRequestDeliveryNoneEncoding.fromJson(String value) =>
+      TestDrainRequestDeliveryNoneEncoding._(value);
 
   static const json = TestDrainRequestDeliveryNoneEncoding._('json');
   static const ndjson = TestDrainRequestDeliveryNoneEncoding._('ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TestDrainRequestDeliveryNoneEncoding && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TestDrainRequestDeliveryNoneEncoding && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TestDrainRequestDeliveryNoneFileStructure {
-
   final String value;
 
   const TestDrainRequestDeliveryNoneFileStructure._(this.value);
 
   factory TestDrainRequestDeliveryNoneFileStructure.fromJson(String value) =>
-    TestDrainRequestDeliveryNoneFileStructure._(value);
+      TestDrainRequestDeliveryNoneFileStructure._(value);
 
   static const hive = TestDrainRequestDeliveryNoneFileStructure._('hive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TestDrainRequestDeliveryNoneFileStructure && other.value == value;
+  bool operator ==(Object other) =>
+      other is TestDrainRequestDeliveryNoneFileStructure &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TestDrainRequestDeliveryNoneObjectAcl {
-
   final String value;
 
   const TestDrainRequestDeliveryNoneObjectAcl._(this.value);
 
   factory TestDrainRequestDeliveryNoneObjectAcl.fromJson(String value) =>
-    TestDrainRequestDeliveryNoneObjectAcl._(value);
+      TestDrainRequestDeliveryNoneObjectAcl._(value);
 
   static const private = TestDrainRequestDeliveryNoneObjectAcl._('private');
-  static const bucketOwnerRead = TestDrainRequestDeliveryNoneObjectAcl._('bucket-owner-read');
-  static const bucketOwnerFullControl = TestDrainRequestDeliveryNoneObjectAcl._('bucket-owner-full-control');
+  static const bucketOwnerRead =
+      TestDrainRequestDeliveryNoneObjectAcl._('bucket-owner-read');
+  static const bucketOwnerFullControl =
+      TestDrainRequestDeliveryNoneObjectAcl._('bucket-owner-full-control');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TestDrainRequestDeliveryNoneObjectAcl && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TestDrainRequestDeliveryNoneObjectAcl && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TestDrainRequestDeliveryNoneServerSideEncryption {
-
   final String value;
 
   const TestDrainRequestDeliveryNoneServerSideEncryption._(this.value);
 
-  factory TestDrainRequestDeliveryNoneServerSideEncryption.fromJson(String value) =>
-    TestDrainRequestDeliveryNoneServerSideEncryption._(value);
+  factory TestDrainRequestDeliveryNoneServerSideEncryption.fromJson(
+          String value) =>
+      TestDrainRequestDeliveryNoneServerSideEncryption._(value);
 
-  static const aes256 = TestDrainRequestDeliveryNoneServerSideEncryption._('AES256');
-  static const awsKms = TestDrainRequestDeliveryNoneServerSideEncryption._('aws:kms');
-  static const awsKmsDsse = TestDrainRequestDeliveryNoneServerSideEncryption._('aws:kms:dsse');
+  static const aes256 =
+      TestDrainRequestDeliveryNoneServerSideEncryption._('AES256');
+  static const awsKms =
+      TestDrainRequestDeliveryNoneServerSideEncryption._('aws:kms');
+  static const awsKmsDsse =
+      TestDrainRequestDeliveryNoneServerSideEncryption._('aws:kms:dsse');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is TestDrainRequestDeliveryNoneServerSideEncryption && other.value == value;
+  bool operator ==(Object other) =>
+      other is TestDrainRequestDeliveryNoneServerSideEncryption &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TldNotSupportedCode {
-
   final String value;
 
   const TldNotSupportedCode._(this.value);
 
-  factory TldNotSupportedCode.fromJson(String value) => TldNotSupportedCode._(value);
+  factory TldNotSupportedCode.fromJson(String value) =>
+      TldNotSupportedCode._(value);
 
   static const tldNotSupported = TldNotSupportedCode._('tld_not_supported');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TldNotSupportedCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TldNotSupportedCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TldNotSupportedStatus {
-
   final int value;
 
   const TldNotSupportedStatus._(this.value);
 
-  factory TldNotSupportedStatus.fromJson(int value) => TldNotSupportedStatus._(value);
+  factory TldNotSupportedStatus.fromJson(int value) =>
+      TldNotSupportedStatus._(value);
 
   static const v400 = TldNotSupportedStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TldNotSupportedStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TldNotSupportedStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TooManyDomainsCode {
-
   final String value;
 
   const TooManyDomainsCode._(this.value);
 
-  factory TooManyDomainsCode.fromJson(String value) => TooManyDomainsCode._(value);
+  factory TooManyDomainsCode.fromJson(String value) =>
+      TooManyDomainsCode._(value);
 
   static const tooManyDomains = TooManyDomainsCode._('too_many_domains');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TooManyDomainsCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TooManyDomainsCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TooManyDomainsStatus {
-
   final int value;
 
   const TooManyDomainsStatus._(this.value);
 
-  factory TooManyDomainsStatus.fromJson(int value) => TooManyDomainsStatus._(value);
+  factory TooManyDomainsStatus.fromJson(int value) =>
+      TooManyDomainsStatus._(value);
 
   static const v400 = TooManyDomainsStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TooManyDomainsStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TooManyDomainsStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TooManyRequestsCode {
-
   final String value;
 
   const TooManyRequestsCode._(this.value);
 
-  factory TooManyRequestsCode.fromJson(String value) => TooManyRequestsCode._(value);
+  factory TooManyRequestsCode.fromJson(String value) =>
+      TooManyRequestsCode._(value);
 
   static const tooManyRequests = TooManyRequestsCode._('too_many_requests');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TooManyRequestsCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TooManyRequestsCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class TooManyRequestsStatus {
-
   final int value;
 
   const TooManyRequestsStatus._(this.value);
 
-  factory TooManyRequestsStatus.fromJson(int value) => TooManyRequestsStatus._(value);
+  factory TooManyRequestsStatus.fromJson(int value) =>
+      TooManyRequestsStatus._(value);
 
   static const v429 = TooManyRequestsStatus._(429);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is TooManyRequestsStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is TooManyRequestsStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UnauthorizedCode {
-
   final String value;
 
   const UnauthorizedCode._(this.value);
@@ -247,16 +281,18 @@ final class UnauthorizedCode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UnauthorizedCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UnauthorizedCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UnauthorizedStatus {
-
   final int value;
 
   const UnauthorizedStatus._(this.value);
@@ -267,10 +303,13 @@ final class UnauthorizedStatus {
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UnauthorizedStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UnauthorizedStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

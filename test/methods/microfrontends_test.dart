@@ -2,26 +2,31 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/microfrontends.dart' as microfrontends_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/microfrontends.dart'
+    as microfrontends_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
 void main() {
   groupMethodTests('microfrontends', (config) {
     test('createMicrofrontendsGroupWithApplications', () async {
-      final example = MethodExample('createMicrofrontendsGroupWithApplications');
-      final actual = await microfrontends_methods.createMicrofrontendsGroupWithApplications(
+      final example =
+          MethodExample('createMicrofrontendsGroupWithApplications');
+      final actual = await microfrontends_methods
+          .createMicrofrontendsGroupWithApplications(
         config,
         groupName: 'MFE Group 1',
-        defaultApp: CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp.fromJson(
-          (example.argument('defaultApp') as Map).cast<String, dynamic>()
-        ),
-        otherApplications: (example.argument('otherApplications') as List).map(
-          (element) => CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        defaultApp:
+            CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp
+                .fromJson((example.argument('defaultApp') as Map)
+                    .cast<String, dynamic>()),
+        otherApplications: (example.argument('otherApplications') as List)
+            .map((element) =>
+                CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem
+                    .fromJson((element as Map).cast<String, dynamic>()))
+            .toList(),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
@@ -41,7 +46,8 @@ void main() {
 
     test('getMicrofrontendsConfigForProject', () async {
       final example = MethodExample('getMicrofrontendsConfigForProject');
-      final actual = await microfrontends_methods.getMicrofrontendsConfigForProject(
+      final actual =
+          await microfrontends_methods.getMicrofrontendsConfigForProject(
         config,
         projectIdOrName: 'Example Name',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',

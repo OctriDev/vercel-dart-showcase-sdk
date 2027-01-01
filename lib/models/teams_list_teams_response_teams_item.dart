@@ -7,18 +7,25 @@ sealed class ListTeamsResponseTeamsItem extends SdkUnion {
   const ListTeamsResponseTeamsItem();
   factory ListTeamsResponseTeamsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListTeamsResponseTeamsItem>(json, [
-        () => ListTeamsResponseTeamsItemTeam(Team.fromJson(json)),
-        () => ListTeamsResponseTeamsItemTeamLimited(TeamLimited.fromJson(json)),
-      ], undeclared: (member) => switch (member) {
-        ListTeamsResponseTeamsItemTeam(:final value) => value.additionalProperties,
-        _ => null,
-      });
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<ListTeamsResponseTeamsItem>(
+          json,
+          [
+            () => ListTeamsResponseTeamsItemTeam(Team.fromJson(json)),
+            () => ListTeamsResponseTeamsItemTeamLimited(
+                TeamLimited.fromJson(json)),
+          ],
+          undeclared: (member) => switch (member) {
+                ListTeamsResponseTeamsItemTeam(:final value) =>
+                  value.additionalProperties,
+                _ => null,
+              });
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["limited"] is String && !const {"false", "true"}.contains(json["limited"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["limited"] is String &&
+        !const {"false", "true"}.contains(json["limited"])) {
       return UnknownListTeamsResponseTeamsItem(json);
     }
     throw FormatException("No variant matched for ListTeamsResponseTeamsItem");
@@ -28,19 +35,25 @@ sealed class ListTeamsResponseTeamsItem extends SdkUnion {
 final class ListTeamsResponseTeamsItemTeam extends ListTeamsResponseTeamsItem {
   final Team value;
   const ListTeamsResponseTeamsItemTeam(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListTeamsResponseTeamsItemTeamLimited extends ListTeamsResponseTeamsItem {
+final class ListTeamsResponseTeamsItemTeamLimited
+    extends ListTeamsResponseTeamsItem {
   final TeamLimited value;
   const ListTeamsResponseTeamsItemTeamLimited(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [ListTeamsResponseTeamsItem] whose `limited` names no branch this SDK knows, kept as received.
-final class UnknownListTeamsResponseTeamsItem extends ListTeamsResponseTeamsItem {
+final class UnknownListTeamsResponseTeamsItem
+    extends ListTeamsResponseTeamsItem {
   final Map<String, dynamic> raw;
   const UnknownListTeamsResponseTeamsItem(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

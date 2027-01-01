@@ -5,28 +5,34 @@ part of 'user.dart';
 
 sealed class UserEventPayloadWithChoiceProjectIdsProjectIds extends SdkUnion {
   const UserEventPayloadWithChoiceProjectIdsProjectIds();
-  factory UserEventPayloadWithChoiceProjectIdsProjectIds.fromJson(Object? json) {
+  factory UserEventPayloadWithChoiceProjectIdsProjectIds.fromJson(
+      Object? json) {
     if (json is List) {
-      return UserEventPayloadWithChoiceProjectIdsProjectIdsList(json.map((item) => item as String).toList());
+      return UserEventPayloadWithChoiceProjectIdsProjectIdsList(
+          json.map((item) => item as String).toList());
     }
     try {
       return UserEventPayloadWithChoiceProjectIdsProjectIdsAllModel(
-        UserEventPayloadWithChoiceProjectIdsProjectIdsAll.fromJson(json as String)
-      );
+          UserEventPayloadWithChoiceProjectIdsProjectIdsAll.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceProjectIdsProjectIds");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceProjectIdsProjectIds");
   }
 }
 
-final class UserEventPayloadWithChoiceProjectIdsProjectIdsList extends UserEventPayloadWithChoiceProjectIdsProjectIds {
+final class UserEventPayloadWithChoiceProjectIdsProjectIdsList
+    extends UserEventPayloadWithChoiceProjectIdsProjectIds {
   final List<String> value;
   const UserEventPayloadWithChoiceProjectIdsProjectIdsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithChoiceProjectIdsProjectIdsAllModel
-  extends UserEventPayloadWithChoiceProjectIdsProjectIds {
+    extends UserEventPayloadWithChoiceProjectIdsProjectIds {
   final UserEventPayloadWithChoiceProjectIdsProjectIdsAll value;
   const UserEventPayloadWithChoiceProjectIdsProjectIdsAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

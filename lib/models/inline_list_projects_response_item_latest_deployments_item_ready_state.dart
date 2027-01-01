@@ -5,133 +5,159 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListProjectsResponseItemLatestDeploymentsItemReadyState {
-
   final String value;
 
   const ListProjectsResponseItemLatestDeploymentsItemReadyState._(this.value);
 
-  factory ListProjectsResponseItemLatestDeploymentsItemReadyState.fromJson(String value) =>
-    ListProjectsResponseItemLatestDeploymentsItemReadyState._(value);
+  factory ListProjectsResponseItemLatestDeploymentsItemReadyState.fromJson(
+          String value) =>
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._(value);
 
-  static const blocked = ListProjectsResponseItemLatestDeploymentsItemReadyState._('BLOCKED');
-  static const building = ListProjectsResponseItemLatestDeploymentsItemReadyState._('BUILDING');
-  static const canceled = ListProjectsResponseItemLatestDeploymentsItemReadyState._('CANCELED');
-  static const error = ListProjectsResponseItemLatestDeploymentsItemReadyState._('ERROR');
-  static const initializing = ListProjectsResponseItemLatestDeploymentsItemReadyState._('INITIALIZING');
-  static const queued = ListProjectsResponseItemLatestDeploymentsItemReadyState._('QUEUED');
-  static const ready = ListProjectsResponseItemLatestDeploymentsItemReadyState._('READY');
+  static const blocked =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('BLOCKED');
+  static const building =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('BUILDING');
+  static const canceled =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('CANCELED');
+  static const error =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('ERROR');
+  static const initializing =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('INITIALIZING');
+  static const queued =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('QUEUED');
+  static const ready =
+      ListProjectsResponseItemLatestDeploymentsItemReadyState._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemLatestDeploymentsItemReadyState && other.value == value;
+      other is ListProjectsResponseItemLatestDeploymentsItemReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemLatestDeploymentsItemReadySubstate {
-
   final String value;
 
-  const ListProjectsResponseItemLatestDeploymentsItemReadySubstate._(this.value);
+  const ListProjectsResponseItemLatestDeploymentsItemReadySubstate._(
+      this.value);
 
-  factory ListProjectsResponseItemLatestDeploymentsItemReadySubstate.fromJson(String value) =>
-    ListProjectsResponseItemLatestDeploymentsItemReadySubstate._(value);
+  factory ListProjectsResponseItemLatestDeploymentsItemReadySubstate.fromJson(
+          String value) =>
+      ListProjectsResponseItemLatestDeploymentsItemReadySubstate._(value);
 
-  static const promoted = ListProjectsResponseItemLatestDeploymentsItemReadySubstate._('PROMOTED');
-  static const rolling = ListProjectsResponseItemLatestDeploymentsItemReadySubstate._('ROLLING');
-  static const staged = ListProjectsResponseItemLatestDeploymentsItemReadySubstate._('STAGED');
+  static const promoted =
+      ListProjectsResponseItemLatestDeploymentsItemReadySubstate._('PROMOTED');
+  static const rolling =
+      ListProjectsResponseItemLatestDeploymentsItemReadySubstate._('ROLLING');
+  static const staged =
+      ListProjectsResponseItemLatestDeploymentsItemReadySubstate._('STAGED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemLatestDeploymentsItemReadySubstate && other.value == value;
+      other is ListProjectsResponseItemLatestDeploymentsItemReadySubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemLatestDeploymentsItemType {
-
   final String value;
 
   const ListProjectsResponseItemLatestDeploymentsItemType._(this.value);
 
-  factory ListProjectsResponseItemLatestDeploymentsItemType.fromJson(String value) =>
-    ListProjectsResponseItemLatestDeploymentsItemType._(value);
+  factory ListProjectsResponseItemLatestDeploymentsItemType.fromJson(
+          String value) =>
+      ListProjectsResponseItemLatestDeploymentsItemType._(value);
 
-  static const lambdas = ListProjectsResponseItemLatestDeploymentsItemType._('LAMBDAS');
+  static const lambdas =
+      ListProjectsResponseItemLatestDeploymentsItemType._('LAMBDAS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemLatestDeploymentsItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemLatestDeploymentsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemLatestDeploymentsItemWithCache {
-
   final bool value;
 
   const ListProjectsResponseItemLatestDeploymentsItemWithCache._(this.value);
 
-  factory ListProjectsResponseItemLatestDeploymentsItemWithCache.fromJson(bool value) =>
-    ListProjectsResponseItemLatestDeploymentsItemWithCache._(value);
+  factory ListProjectsResponseItemLatestDeploymentsItemWithCache.fromJson(
+          bool value) =>
+      ListProjectsResponseItemLatestDeploymentsItemWithCache._(value);
 
-  static const false_ = ListProjectsResponseItemLatestDeploymentsItemWithCache._(false);
-  static const true_ = ListProjectsResponseItemLatestDeploymentsItemWithCache._(true);
+  static const false_ =
+      ListProjectsResponseItemLatestDeploymentsItemWithCache._(false);
+  static const true_ =
+      ListProjectsResponseItemLatestDeploymentsItemWithCache._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemLatestDeploymentsItemWithCache && other.value == value;
+      other is ListProjectsResponseItemLatestDeploymentsItemWithCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemLive {
-
   final bool value;
 
   const ListProjectsResponseItemLive._(this.value);
 
-  factory ListProjectsResponseItemLive.fromJson(bool value) => ListProjectsResponseItemLive._(value);
+  factory ListProjectsResponseItemLive.fromJson(bool value) =>
+      ListProjectsResponseItemLive._(value);
 
   static const false_ = ListProjectsResponseItemLive._(false);
   static const true_ = ListProjectsResponseItemLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsResponseItemLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemNodeVersion {
-
   final String value;
 
   const ListProjectsResponseItemNodeVersion._(this.value);
 
-  factory ListProjectsResponseItemNodeVersion.fromJson(String value) => ListProjectsResponseItemNodeVersion._(value);
+  factory ListProjectsResponseItemNodeVersion.fromJson(String value) =>
+      ListProjectsResponseItemNodeVersion._(value);
 
   static const v10X = ListProjectsResponseItemNodeVersion._('10.x');
   static const v12X = ListProjectsResponseItemNodeVersion._('12.x');
@@ -146,164 +172,214 @@ final class ListProjectsResponseItemNodeVersion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsResponseItemNodeVersion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemNodeVersion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not to generate OpenID Connect JSON Web Tokens.
 final class ListProjectsResponseItemOidcTokenConfigEnabled {
-
   final bool value;
 
   const ListProjectsResponseItemOidcTokenConfigEnabled._(this.value);
 
   factory ListProjectsResponseItemOidcTokenConfigEnabled.fromJson(bool value) =>
-    ListProjectsResponseItemOidcTokenConfigEnabled._(value);
+      ListProjectsResponseItemOidcTokenConfigEnabled._(value);
 
   static const false_ = ListProjectsResponseItemOidcTokenConfigEnabled._(false);
   static const true_ = ListProjectsResponseItemOidcTokenConfigEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemOidcTokenConfigEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemOidcTokenConfigEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
 final class ListProjectsResponseItemOidcTokenConfigIssuerMode {
-
   final String value;
 
   const ListProjectsResponseItemOidcTokenConfigIssuerMode._(this.value);
 
-  factory ListProjectsResponseItemOidcTokenConfigIssuerMode.fromJson(String value) =>
-    ListProjectsResponseItemOidcTokenConfigIssuerMode._(value);
+  factory ListProjectsResponseItemOidcTokenConfigIssuerMode.fromJson(
+          String value) =>
+      ListProjectsResponseItemOidcTokenConfigIssuerMode._(value);
 
-  static const global = ListProjectsResponseItemOidcTokenConfigIssuerMode._('global');
-  static const team = ListProjectsResponseItemOidcTokenConfigIssuerMode._('team');
+  static const global =
+      ListProjectsResponseItemOidcTokenConfigIssuerMode._('global');
+  static const team =
+      ListProjectsResponseItemOidcTokenConfigIssuerMode._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemOidcTokenConfigIssuerMode && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemOidcTokenConfigIssuerMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemPassportDeploymentType {
-
   final String value;
 
   const ListProjectsResponseItemPassportDeploymentType._(this.value);
 
-  factory ListProjectsResponseItemPassportDeploymentType.fromJson(String value) =>
-    ListProjectsResponseItemPassportDeploymentType._(value);
+  factory ListProjectsResponseItemPassportDeploymentType.fromJson(
+          String value) =>
+      ListProjectsResponseItemPassportDeploymentType._(value);
 
   static const all = ListProjectsResponseItemPassportDeploymentType._('all');
-  static const allExceptCustomDomains = ListProjectsResponseItemPassportDeploymentType._('all_except_custom_domains');
-  static const preview = ListProjectsResponseItemPassportDeploymentType._('preview');
+  static const allExceptCustomDomains =
+      ListProjectsResponseItemPassportDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      ListProjectsResponseItemPassportDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    ListProjectsResponseItemPassportDeploymentType._('prod_deployment_urls_and_all_previews');
+      ListProjectsResponseItemPassportDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemPassportDeploymentType && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemPassportDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemPaused {
-
   final bool value;
 
   const ListProjectsResponseItemPaused._(this.value);
 
-  factory ListProjectsResponseItemPaused.fromJson(bool value) => ListProjectsResponseItemPaused._(value);
+  factory ListProjectsResponseItemPaused.fromJson(bool value) =>
+      ListProjectsResponseItemPaused._(value);
 
   static const false_ = ListProjectsResponseItemPaused._(false);
   static const true_ = ListProjectsResponseItemPaused._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsResponseItemPaused && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemPaused && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemResourceConfigBuildMachineElasticReason {
-
   final String value;
 
-  const ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(this.value);
+  const ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+      this.value);
 
-  factory ListProjectsResponseItemResourceConfigBuildMachineElasticReason.fromJson(String value) =>
-    ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(value);
+  factory ListProjectsResponseItemResourceConfigBuildMachineElasticReason.fromJson(
+          String value) =>
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(value);
 
-  static const basicFloor = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('basic-floor');
+  static const basicFloor =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'basic-floor');
   static const buildTimeoutFailure =
-    ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('build-timeout-failure');
-  static const enospcFailure = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('enospc-failure');
-  static const enterpriseFloor = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('enterprise-floor');
-  static const highPeakDisk = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('high-peak-disk');
-  static const highPeakMemory = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('high-peak-memory');
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'build-timeout-failure');
+  static const enospcFailure =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'enospc-failure');
+  static const enterpriseFloor =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'enterprise-floor');
+  static const highPeakDisk =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'high-peak-disk');
+  static const highPeakMemory =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'high-peak-memory');
   static const longBuildDuration =
-    ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('long-build-duration');
-  static const oomFailure = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('oom-failure');
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'long-build-duration');
+  static const oomFailure =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'oom-failure');
   static const shortBuildDuration =
-    ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('short-build-duration');
-  static const sustainedHighCpu = ListProjectsResponseItemResourceConfigBuildMachineElasticReason._('sustained-high-cpu');
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'short-build-duration');
+  static const sustainedHighCpu =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticReason._(
+          'sustained-high-cpu');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemResourceConfigBuildMachineElasticReason && other.value == value;
+      other
+          is ListProjectsResponseItemResourceConfigBuildMachineElasticReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection {
-
   final String value;
 
-  const ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection._(this.value);
+  const ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection._(
+      this.value);
 
-  factory ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection.fromJson(String value) =>
-    ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection._(value);
+  factory ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection.fromJson(
+          String value) =>
+      ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection
+          ._(value);
 
-  static const downgrade = ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection._('downgrade');
-  static const upgrade = ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection._('upgrade');
+  static const downgrade =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection
+          ._('downgrade');
+  static const upgrade =
+      ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection
+          ._('upgrade');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection && other.value == value;
+      other
+          is ListProjectsResponseItemResourceConfigBuildMachineElasticTransitionDirection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

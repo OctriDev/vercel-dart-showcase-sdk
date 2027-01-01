@@ -3,41 +3,53 @@
 
 part of 'projects_delete.dart';
 
-sealed class DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue extends SdkUnion {
+sealed class DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue
+    extends SdkUnion {
   const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue();
-  factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue.fromJson(Object? json) {
-    if (json is String) { return DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueString(json); }
+  factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueString(
+          json);
+    }
     if (json is num) {
-      return DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueDouble(json.toDouble());
+      return DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueDouble(
+          json.toDouble());
     }
     try {
       return DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePresetModel(
-        DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(json as bool)
-      );
+          DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue"
-    );
+        "No variant matched for DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue");
   }
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueString
-  extends DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue {
+    extends DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue {
   final String value;
-  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueString(this.value);
-  @override Object? toJson() => value;
+  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueDouble
-  extends DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue {
+    extends DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue {
   final double value;
-  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueDouble(this.value);
-  @override Object? toJson() => value;
+  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePresetModel
-  extends DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue {
-  final DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset value;
-  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue {
+  final DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+      value;
+  const DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

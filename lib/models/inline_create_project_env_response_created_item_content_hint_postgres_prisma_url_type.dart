@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-prisma-url': return CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType: $value'
-      );
+      case 'postgres-prisma-url':
+        return CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -27,42 +32,55 @@ enum CreateProjectEnvResponseCreatedItemContentHintPostgresPrismaUrlType {
 }
 
 final class CreateProjectEnvResponseCreatedItemTargetPreset {
-
   final String value;
 
   const CreateProjectEnvResponseCreatedItemTargetPreset._(this.value);
 
-  factory CreateProjectEnvResponseCreatedItemTargetPreset.fromJson(String value) =>
-    CreateProjectEnvResponseCreatedItemTargetPreset._(value);
+  factory CreateProjectEnvResponseCreatedItemTargetPreset.fromJson(
+          String value) =>
+      CreateProjectEnvResponseCreatedItemTargetPreset._(value);
 
-  static const production = CreateProjectEnvResponseCreatedItemTargetPreset._('production');
-  static const preview = CreateProjectEnvResponseCreatedItemTargetPreset._('preview');
-  static const development = CreateProjectEnvResponseCreatedItemTargetPreset._('development');
+  static const production =
+      CreateProjectEnvResponseCreatedItemTargetPreset._('production');
+  static const preview =
+      CreateProjectEnvResponseCreatedItemTargetPreset._('preview');
+  static const development =
+      CreateProjectEnvResponseCreatedItemTargetPreset._('development');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateProjectEnvResponseCreatedItemTargetPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateProjectEnvResponseCreatedItemTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType {
   redisUrl;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-url': return CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError('Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType: $value');
+      case 'redis-url':
+        return CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType
+            .redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -73,18 +91,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintRedisUrlType {
 enum CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType: $value'
-      );
+      case 'redis-rest-api-url':
+        return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -95,16 +118,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType {
   postgresUser;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -115,16 +145,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUserType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType {
   postgresHost;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-host': return CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -135,18 +172,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType {
   postgresPassword;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType: $value'
-      );
+      case 'postgres-password':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -157,18 +199,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType: $value'
-      );
+      case 'postgres-database':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -179,18 +226,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseType {
 enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType: $value'
-      );
+      case 'postgres-url-no-ssl':
+        return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -201,18 +253,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslType {
 enum CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -223,18 +280,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretType 
 enum CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -245,18 +307,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringType {
 enum CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -267,18 +334,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenType {
 enum CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -289,18 +361,23 @@ enum CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenTy
 enum CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType fromJson(String value) {
+  static CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 

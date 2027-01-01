@@ -5,48 +5,54 @@ part of 'inline.dart';
 
 // Inline operation models
 final class SegmentDataRulesItemConditionsItemRhsRegexType {
-
   final String value;
 
   const SegmentDataRulesItemConditionsItemRhsRegexType._(this.value);
 
-  factory SegmentDataRulesItemConditionsItemRhsRegexType.fromJson(String value) =>
-    SegmentDataRulesItemConditionsItemRhsRegexType._(value);
+  factory SegmentDataRulesItemConditionsItemRhsRegexType.fromJson(
+          String value) =>
+      SegmentDataRulesItemConditionsItemRhsRegexType._(value);
 
-  static const regex = SegmentDataRulesItemConditionsItemRhsRegexType._('regex');
+  static const regex =
+      SegmentDataRulesItemConditionsItemRhsRegexType._('regex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is SegmentDataRulesItemConditionsItemRhsRegexType && other.value == value;
+  bool operator ==(Object other) =>
+      other is SegmentDataRulesItemConditionsItemRhsRegexType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class SegmentDataRulesItemConditionsItemRhsPreset {
-
   final bool value;
 
   const SegmentDataRulesItemConditionsItemRhsPreset._(this.value);
 
   factory SegmentDataRulesItemConditionsItemRhsPreset.fromJson(bool value) =>
-    SegmentDataRulesItemConditionsItemRhsPreset._(value);
+      SegmentDataRulesItemConditionsItemRhsPreset._(value);
 
   static const false_ = SegmentDataRulesItemConditionsItemRhsPreset._(false);
   static const true_ = SegmentDataRulesItemConditionsItemRhsPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is SegmentDataRulesItemConditionsItemRhsPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is SegmentDataRulesItemConditionsItemRhsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum SegmentDataRulesItemOutcomeAllType {
@@ -54,14 +60,18 @@ enum SegmentDataRulesItemOutcomeAllType {
 
   static SegmentDataRulesItemOutcomeAllType fromJson(String value) {
     switch (value) {
-      case 'all': return SegmentDataRulesItemOutcomeAllType.all;
-      default: throw ArgumentError('Unknown SegmentDataRulesItemOutcomeAllType: $value');
+      case 'all':
+        return SegmentDataRulesItemOutcomeAllType.all;
+      default:
+        throw ArgumentError(
+            'Unknown SegmentDataRulesItemOutcomeAllType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SegmentDataRulesItemOutcomeAllType.all: return 'all';
+      case SegmentDataRulesItemOutcomeAllType.all:
+        return 'all';
     }
   }
 
@@ -70,24 +80,26 @@ enum SegmentDataRulesItemOutcomeAllType {
 }
 
 final class SegmentDataRulesItemOutcomeSplitBaseType {
-
   final String value;
 
   const SegmentDataRulesItemOutcomeSplitBaseType._(this.value);
 
   factory SegmentDataRulesItemOutcomeSplitBaseType.fromJson(String value) =>
-    SegmentDataRulesItemOutcomeSplitBaseType._(value);
+      SegmentDataRulesItemOutcomeSplitBaseType._(value);
 
   static const entity = SegmentDataRulesItemOutcomeSplitBaseType._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SegmentDataRulesItemOutcomeSplitBaseType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SegmentDataRulesItemOutcomeSplitBaseType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum SegmentDataRulesItemOutcomeSplitType {
@@ -95,14 +107,18 @@ enum SegmentDataRulesItemOutcomeSplitType {
 
   static SegmentDataRulesItemOutcomeSplitType fromJson(String value) {
     switch (value) {
-      case 'split': return SegmentDataRulesItemOutcomeSplitType.split;
-      default: throw ArgumentError('Unknown SegmentDataRulesItemOutcomeSplitType: $value');
+      case 'split':
+        return SegmentDataRulesItemOutcomeSplitType.split;
+      default:
+        throw ArgumentError(
+            'Unknown SegmentDataRulesItemOutcomeSplitType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case SegmentDataRulesItemOutcomeSplitType.split: return 'split';
+      case SegmentDataRulesItemOutcomeSplitType.split:
+        return 'split';
     }
   }
 
@@ -112,29 +128,31 @@ enum SegmentDataRulesItemOutcomeSplitType {
 
 /// CPU architecture of the sandbox.
 final class SessionArchitecture {
-
   final String value;
 
   const SessionArchitecture._(this.value);
 
-  factory SessionArchitecture.fromJson(String value) => SessionArchitecture._(value);
+  factory SessionArchitecture.fromJson(String value) =>
+      SessionArchitecture._(value);
 
   static const amd64 = SessionArchitecture._('amd64');
   static const arm64 = SessionArchitecture._('arm64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SessionArchitecture && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SessionArchitecture && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The status of the sandbox.
 final class SessionStatus {
-
   final String value;
 
   const SessionStatus._(this.value);
@@ -151,17 +169,19 @@ final class SessionStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SessionStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SessionStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this sandbox is managed by v0 on the customer's behalf.
 final class SessionV0 {
-
   final bool value;
 
   const SessionV0._(this.value);
@@ -173,61 +193,68 @@ final class SessionV0 {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SessionV0 && other.value == value;
+  @override
+  bool operator ==(Object other) => other is SessionV0 && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// CPU architecture required to restore the snapshot.
 final class SnapshotArchitecture {
-
   final String value;
 
   const SnapshotArchitecture._(this.value);
 
-  factory SnapshotArchitecture.fromJson(String value) => SnapshotArchitecture._(value);
+  factory SnapshotArchitecture.fromJson(String value) =>
+      SnapshotArchitecture._(value);
 
   static const amd64 = SnapshotArchitecture._('amd64');
   static const arm64 = SnapshotArchitecture._('arm64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SnapshotArchitecture && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SnapshotArchitecture && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The method used to create the snapshot.
 final class SnapshotCreationMethod {
-
   final String value;
 
   const SnapshotCreationMethod._(this.value);
 
-  factory SnapshotCreationMethod.fromJson(String value) => SnapshotCreationMethod._(value);
+  factory SnapshotCreationMethod.fromJson(String value) =>
+      SnapshotCreationMethod._(value);
 
   static const automatic = SnapshotCreationMethod._('automatic');
   static const manual = SnapshotCreationMethod._('manual');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SnapshotCreationMethod && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SnapshotCreationMethod && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The status of the snapshot.
 final class SnapshotStatus {
-
   final String value;
 
   const SnapshotStatus._(this.value);
@@ -240,17 +267,19 @@ final class SnapshotStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SnapshotStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SnapshotStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this snapshot is managed by v0 on the customer's behalf.
 final class SnapshotV0 {
-
   final bool value;
 
   const SnapshotV0._(this.value);
@@ -262,36 +291,44 @@ final class SnapshotV0 {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SnapshotV0 && other.value == value;
+  @override
+  bool operator ==(Object other) => other is SnapshotV0 && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class StatusResponseWithStatusDisabledAndOnlyStatusStatus {
-
   final String value;
 
   const StatusResponseWithStatusDisabledAndOnlyStatusStatus._(this.value);
 
-  factory StatusResponseWithStatusDisabledAndOnlyStatusStatus.fromJson(String value) =>
-    StatusResponseWithStatusDisabledAndOnlyStatusStatus._(value);
+  factory StatusResponseWithStatusDisabledAndOnlyStatusStatus.fromJson(
+          String value) =>
+      StatusResponseWithStatusDisabledAndOnlyStatusStatus._(value);
 
-  static const disabled = StatusResponseWithStatusDisabledAndOnlyStatusStatus._('disabled');
-  static const enabled = StatusResponseWithStatusDisabledAndOnlyStatusStatus._('enabled');
-  static const overLimit = StatusResponseWithStatusDisabledAndOnlyStatusStatus._('over_limit');
-  static const paused = StatusResponseWithStatusDisabledAndOnlyStatusStatus._('paused');
+  static const disabled =
+      StatusResponseWithStatusDisabledAndOnlyStatusStatus._('disabled');
+  static const enabled =
+      StatusResponseWithStatusDisabledAndOnlyStatusStatus._('enabled');
+  static const overLimit =
+      StatusResponseWithStatusDisabledAndOnlyStatusStatus._('over_limit');
+  static const paused =
+      StatusResponseWithStatusDisabledAndOnlyStatusStatus._('paused');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is StatusResponseWithStatusDisabledAndOnlyStatusStatus && other.value == value;
+      other is StatusResponseWithStatusDisabledAndOnlyStatusStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

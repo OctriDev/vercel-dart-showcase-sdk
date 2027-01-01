@@ -6,8 +6,13 @@ part of 'connect.dart';
 sealed class ConnectEnvironment extends SdkUnion {
   const ConnectEnvironment();
   factory ConnectEnvironment.fromJson(Object? json) {
-    if (json is String) { return ConnectEnvironmentString(json); }
-    try { return ConnectEnvironmentPresetModel(ConnectEnvironmentPreset.fromJson(json as String)); } catch (_) {}
+    if (json is String) {
+      return ConnectEnvironmentString(json);
+    }
+    try {
+      return ConnectEnvironmentPresetModel(
+          ConnectEnvironmentPreset.fromJson(json as String));
+    } catch (_) {}
     throw FormatException("No variant matched for ConnectEnvironment");
   }
 }
@@ -15,11 +20,13 @@ sealed class ConnectEnvironment extends SdkUnion {
 final class ConnectEnvironmentPresetModel extends ConnectEnvironment {
   final ConnectEnvironmentPreset value;
   const ConnectEnvironmentPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ConnectEnvironmentString extends ConnectEnvironment {
   final String value;
   const ConnectEnvironmentString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

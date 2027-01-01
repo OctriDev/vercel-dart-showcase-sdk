@@ -5,23 +5,32 @@ part of 'deployments_get_deployment_response.dart';
 
 sealed class GetDeploymentResponseLambdasAttributionGitUserId extends SdkUnion {
   const GetDeploymentResponseLambdasAttributionGitUserId();
-  factory GetDeploymentResponseLambdasAttributionGitUserId.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentResponseLambdasAttributionGitUserIdString(json); }
-    if (json is num) { return GetDeploymentResponseLambdasAttributionGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDeploymentResponseLambdasAttributionGitUserId");
+  factory GetDeploymentResponseLambdasAttributionGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentResponseLambdasAttributionGitUserIdString(json);
+    }
+    if (json is num) {
+      return GetDeploymentResponseLambdasAttributionGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDeploymentResponseLambdasAttributionGitUserId");
   }
 }
 
 final class GetDeploymentResponseLambdasAttributionGitUserIdString
-  extends GetDeploymentResponseLambdasAttributionGitUserId {
+    extends GetDeploymentResponseLambdasAttributionGitUserId {
   final String value;
   const GetDeploymentResponseLambdasAttributionGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasAttributionGitUserIdDouble
-  extends GetDeploymentResponseLambdasAttributionGitUserId {
+    extends GetDeploymentResponseLambdasAttributionGitUserId {
   final double value;
   const GetDeploymentResponseLambdasAttributionGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

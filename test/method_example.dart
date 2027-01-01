@@ -6,16 +6,20 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 /// The address of the mock server that ./scripts/test starts.
 final baseUrl = Platform.environment['SDK_METHOD_TEST_BASE_URL'] ?? '';
 
 /// Groups the tests of a resource, which need the mock server.
-void groupMethodTests(String resource, void Function(ClientConfig config) body) {
+void groupMethodTests(
+    String resource, void Function(ClientConfig config) body) {
   SdkConfig.configure(ClientConfig(baseUrl: baseUrl));
   group(resource, () => body(SdkConfig.getConfig()),
-      skip: baseUrl.isEmpty ? './scripts/test starts the mock server these tests call' : null);
+      skip: baseUrl.isEmpty
+          ? './scripts/test starts the mock server these tests call'
+          : null);
 }
 
 /// What a test sends and what the mock server answers, from `test/sdk-method-cases.json`.
@@ -25,13 +29,15 @@ class MethodExample {
   MethodExample._(this._example);
 
   // The decoder of the package keeps whole numbers that jsonDecode rounds.
-  static final List<dynamic> _all =
-      (SdkUtils.decodeJson(File('test/sdk-method-cases.json').readAsStringSync()) as Map)['cases'] as List;
+  static final List<dynamic> _all = (SdkUtils.decodeJson(
+          File('test/sdk-method-cases.json').readAsStringSync())
+      as Map)['cases'] as List;
 
   /// Finds the example of an operation: its first, or the one whose ID ends in [detail].
   factory MethodExample(String operationId, [String detail = '']) =>
       MethodExample._(_all.cast<Map<String, dynamic>>().firstWhere((example) =>
-          example['operationId'] == operationId && ':${example['id']}'.endsWith(detail.isEmpty ? '' : ':$detail')));
+          example['operationId'] == operationId &&
+          ':${example['id']}'.endsWith(detail.isEmpty ? '' : ':$detail')));
 
   dynamic argument(String name) => (_example['arguments'] as Map)[name];
 

@@ -7,7 +7,8 @@ class UserEventPayloadWithAliasUpdatedAtDeployment implements SdkJsonModel {
   /// A narrowed subset of the deployment's `readyStateReasonInternal` — only values in the public allowlist are
   /// permitted here. Callers should run their raw reason through `toAllowListedReadyStateReasonInternal` from
   /// `@api/events` before assigning. This keeps abuse / moderation / admin reasons out of the public activity log.
-  final UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal;
+  final UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal?
+      allowListedReadyStateReasonInternal;
   final String id;
   final Map<String, String> meta;
   final String name;
@@ -24,7 +25,8 @@ class UserEventPayloadWithAliasUpdatedAtDeployment implements SdkJsonModel {
   });
 
   UserEventPayloadWithAliasUpdatedAtDeployment Function({
-    UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal,
+    UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal?
+        allowListedReadyStateReasonInternal,
     String id,
     Map<String, String> meta,
     String name,
@@ -39,47 +41,61 @@ class UserEventPayloadWithAliasUpdatedAtDeployment implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? readyState = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithAliasUpdatedAtDeployment(
-    allowListedReadyStateReasonInternal: identical(
-      allowListedReadyStateReasonInternal,
-      sdkOmittedValue,
-    )
-      ? this.allowListedReadyStateReasonInternal
-      : allowListedReadyStateReasonInternal as UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    readyState: identical(readyState, sdkOmittedValue) ? this.readyState : readyState as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadWithAliasUpdatedAtDeployment(
+        allowListedReadyStateReasonInternal: identical(
+          allowListedReadyStateReasonInternal,
+          sdkOmittedValue,
+        )
+            ? this.allowListedReadyStateReasonInternal
+            : allowListedReadyStateReasonInternal
+                as UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        readyState: identical(readyState, sdkOmittedValue)
+            ? this.readyState
+            : readyState as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadWithAliasUpdatedAtDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAliasUpdatedAtDeployment(
-    allowListedReadyStateReasonInternal: json['allowListedReadyStateReasonInternal'] != null
-      ? UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal.fromJson(
-      json['allowListedReadyStateReasonInternal'] as String
-    ) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: sdkRequired<Map<String, String>>(
-      json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'meta',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    readyState: json['readyState'] as String?,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadWithAliasUpdatedAtDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAliasUpdatedAtDeployment(
+            allowListedReadyStateReasonInternal: json[
+                        'allowListedReadyStateReasonInternal'] !=
+                    null
+                ? UserEventPayloadWithAliasUpdatedAtDeploymentAllowListedReadyStateReasonInternal
+                    .fromJson(
+                        json['allowListedReadyStateReasonInternal'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: sdkRequired<Map<String, String>>(
+              json['meta'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['meta'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'meta',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            readyState: json['readyState'] as String?,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allowListedReadyStateReasonInternal case final value?) 'allowListedReadyStateReasonInternal': value.toJson(),
-    'id': id,
-    'meta': meta,
-    'name': name,
-    if (readyState case final value?) 'readyState': value,
-    'url': url,
-  };
+        if (allowListedReadyStateReasonInternal case final value?)
+          'allowListedReadyStateReasonInternal': value.toJson(),
+        'id': id,
+        'meta': meta,
+        'name': name,
+        if (readyState case final value?) 'readyState': value,
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -140,67 +156,100 @@ class UserEventPayloadWithAliasUpdatedAt implements SdkJsonModel {
     Object? ruleCount = sdkOmittedValue,
     Object? system = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UserEventPayloadWithAliasUpdatedAt(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    aliasId: identical(aliasId, sdkOmittedValue) ? this.aliasId : aliasId as String?,
-    aliasUpdatedAt: identical(aliasUpdatedAt, sdkOmittedValue) ? this.aliasUpdatedAt : aliasUpdatedAt as double?,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as UserEventPayloadWithAliasUpdatedAtDeployment?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    deploymentUrl: identical(deploymentUrl, sdkOmittedValue) ? this.deploymentUrl : deploymentUrl as String?,
-    oldDeploymentId: identical(oldDeploymentId, sdkOmittedValue) ? this.oldDeploymentId : oldDeploymentId as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as double?,
-    ruleCount: identical(ruleCount, sdkOmittedValue) ? this.ruleCount : ruleCount as double?,
-    system: identical(system, sdkOmittedValue) ? this.system : system as UserEventPayloadWithAliasUpdatedAtSystem?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-  );
+  }) =>
+      UserEventPayloadWithAliasUpdatedAt(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        aliasId: identical(aliasId, sdkOmittedValue)
+            ? this.aliasId
+            : aliasId as String?,
+        aliasUpdatedAt: identical(aliasUpdatedAt, sdkOmittedValue)
+            ? this.aliasUpdatedAt
+            : aliasUpdatedAt as double?,
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment as UserEventPayloadWithAliasUpdatedAtDeployment?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        deploymentUrl: identical(deploymentUrl, sdkOmittedValue)
+            ? this.deploymentUrl
+            : deploymentUrl as String?,
+        oldDeploymentId: identical(oldDeploymentId, sdkOmittedValue)
+            ? this.oldDeploymentId
+            : oldDeploymentId as String?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode as double?,
+        ruleCount: identical(ruleCount, sdkOmittedValue)
+            ? this.ruleCount
+            : ruleCount as double?,
+        system: identical(system, sdkOmittedValue)
+            ? this.system
+            : system as UserEventPayloadWithAliasUpdatedAtSystem?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+      );
 
-  factory UserEventPayloadWithAliasUpdatedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAliasUpdatedAt(
-    alias: json['alias'] as String?,
-    aliasId: json['aliasId'] as String?,
-    aliasUpdatedAt: (json['aliasUpdatedAt'] as num?)?.toDouble(),
-    deployment: json['deployment'] != null ? UserEventPayloadWithAliasUpdatedAtDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    deploymentId: json['deploymentId'] as String?,
-    deploymentUrl: json['deploymentUrl'] as String?,
-    oldDeploymentId: json['oldDeploymentId'] as String?,
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: (json['redirectStatusCode'] as num?)?.toDouble(),
-    ruleCount: (json['ruleCount'] as num?)?.toDouble(),
-    system: json['system'] != null ? UserEventPayloadWithAliasUpdatedAtSystem.fromJson(json['system'] as bool) : null,
-    target: json['target'] as String?,
-  ), json);
+  factory UserEventPayloadWithAliasUpdatedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAliasUpdatedAt(
+            alias: json['alias'] as String?,
+            aliasId: json['aliasId'] as String?,
+            aliasUpdatedAt: (json['aliasUpdatedAt'] as num?)?.toDouble(),
+            deployment: json['deployment'] != null
+                ? UserEventPayloadWithAliasUpdatedAtDeployment.fromJson(
+                    json['deployment'] as Map<String, dynamic>)
+                : null,
+            deploymentId: json['deploymentId'] as String?,
+            deploymentUrl: json['deploymentUrl'] as String?,
+            oldDeploymentId: json['oldDeploymentId'] as String?,
+            redirect: json['redirect'] as String?,
+            redirectStatusCode:
+                (json['redirectStatusCode'] as num?)?.toDouble(),
+            ruleCount: (json['ruleCount'] as num?)?.toDouble(),
+            system: json['system'] != null
+                ? UserEventPayloadWithAliasUpdatedAtSystem.fromJson(
+                    json['system'] as bool)
+                : null,
+            target: json['target'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasId case final value?) 'aliasId': value,
-    if (aliasUpdatedAt case final value?) 'aliasUpdatedAt': value,
-    if (deployment case final value?) 'deployment': value.toJson(),
-    if (deploymentId case final value?) 'deploymentId': value,
-    if (deploymentUrl case final value?) 'deploymentUrl': value,
-    if (oldDeploymentId case final value?) 'oldDeploymentId': value,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value,
-    if (ruleCount case final value?) 'ruleCount': value,
-    if (system case final value?) 'system': value.toJson(),
-    if (target case final value?) 'target': value,
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasId case final value?) 'aliasId': value,
+        if (aliasUpdatedAt case final value?) 'aliasUpdatedAt': value,
+        if (deployment case final value?) 'deployment': value.toJson(),
+        if (deploymentId case final value?) 'deploymentId': value,
+        if (deploymentUrl case final value?) 'deploymentUrl': value,
+        if (oldDeploymentId case final value?) 'oldDeploymentId': value,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?) 'redirectStatusCode': value,
+        if (ruleCount case final value?) 'ruleCount': value,
+        if (system case final value?) 'system': value.toJson(),
+        if (target case final value?) 'target': value,
+      };
 }
 
 class UserEventPayloadWithAliasCountDeployment implements SdkJsonModel {
   /// A narrowed subset of the deployment's `readyStateReasonInternal` — only values in the public allowlist are
   /// permitted here. Callers should run their raw reason through `toAllowListedReadyStateReasonInternal` from
   /// `@api/events` before assigning. This keeps abuse / moderation / admin reasons out of the public activity log.
-  final UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal;
+  final UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal?
+      allowListedReadyStateReasonInternal;
   final String id;
   final Map<String, String> meta;
   final String name;
@@ -217,7 +266,8 @@ class UserEventPayloadWithAliasCountDeployment implements SdkJsonModel {
   });
 
   UserEventPayloadWithAliasCountDeployment Function({
-    UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal,
+    UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal?
+        allowListedReadyStateReasonInternal,
     String id,
     Map<String, String> meta,
     String name,
@@ -232,47 +282,61 @@ class UserEventPayloadWithAliasCountDeployment implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? readyState = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithAliasCountDeployment(
-    allowListedReadyStateReasonInternal: identical(
-      allowListedReadyStateReasonInternal,
-      sdkOmittedValue,
-    )
-      ? this.allowListedReadyStateReasonInternal
-      : allowListedReadyStateReasonInternal as UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    readyState: identical(readyState, sdkOmittedValue) ? this.readyState : readyState as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadWithAliasCountDeployment(
+        allowListedReadyStateReasonInternal: identical(
+          allowListedReadyStateReasonInternal,
+          sdkOmittedValue,
+        )
+            ? this.allowListedReadyStateReasonInternal
+            : allowListedReadyStateReasonInternal
+                as UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        readyState: identical(readyState, sdkOmittedValue)
+            ? this.readyState
+            : readyState as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadWithAliasCountDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAliasCountDeployment(
-    allowListedReadyStateReasonInternal: json['allowListedReadyStateReasonInternal'] != null
-      ? UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal.fromJson(
-      json['allowListedReadyStateReasonInternal'] as String
-    ) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: sdkRequired<Map<String, String>>(
-      json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'meta',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    readyState: json['readyState'] as String?,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadWithAliasCountDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAliasCountDeployment(
+            allowListedReadyStateReasonInternal: json[
+                        'allowListedReadyStateReasonInternal'] !=
+                    null
+                ? UserEventPayloadWithAliasCountDeploymentAllowListedReadyStateReasonInternal
+                    .fromJson(
+                        json['allowListedReadyStateReasonInternal'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: sdkRequired<Map<String, String>>(
+              json['meta'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['meta'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'meta',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            readyState: json['readyState'] as String?,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allowListedReadyStateReasonInternal case final value?) 'allowListedReadyStateReasonInternal': value.toJson(),
-    'id': id,
-    'meta': meta,
-    'name': name,
-    if (readyState case final value?) 'readyState': value,
-    'url': url,
-  };
+        if (allowListedReadyStateReasonInternal case final value?)
+          'allowListedReadyStateReasonInternal': value.toJson(),
+        'id': id,
+        'meta': meta,
+        'name': name,
+        if (readyState case final value?) 'readyState': value,
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -281,7 +345,8 @@ class UserEventPayloadWithAliasCount implements SdkJsonModel {
   final UserEventPayloadWithAliasCountDeployment? deployment;
   final String projectId;
 
-  const UserEventPayloadWithAliasCount({required this.aliasCount, this.deployment, required this.projectId});
+  const UserEventPayloadWithAliasCount(
+      {required this.aliasCount, this.deployment, required this.projectId});
 
   UserEventPayloadWithAliasCount Function({
     double aliasCount,
@@ -293,30 +358,42 @@ class UserEventPayloadWithAliasCount implements SdkJsonModel {
     Object? aliasCount = sdkOmittedValue,
     Object? deployment = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => UserEventPayloadWithAliasCount(
-    aliasCount: identical(aliasCount, sdkOmittedValue) ? this.aliasCount : aliasCount as double,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as UserEventPayloadWithAliasCountDeployment?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      UserEventPayloadWithAliasCount(
+        aliasCount: identical(aliasCount, sdkOmittedValue)
+            ? this.aliasCount
+            : aliasCount as double,
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment as UserEventPayloadWithAliasCountDeployment?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
   factory UserEventPayloadWithAliasCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAliasCount(
-    aliasCount: sdkRequired<double>((json['aliasCount'] as num?)?.toDouble(), 'aliasCount'),
-    deployment: json['deployment'] != null ? UserEventPayloadWithAliasCountDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithAliasCount(
+            aliasCount: sdkRequired<double>(
+                (json['aliasCount'] as num?)?.toDouble(), 'aliasCount'),
+            deployment: json['deployment'] != null
+                ? UserEventPayloadWithAliasCountDeployment.fromJson(
+                    json['deployment'] as Map<String, dynamic>)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aliasCount': aliasCount,
-    if (deployment case final value?) 'deployment': value.toJson(),
-    'projectId': projectId,
-  };
+        'aliasCount': aliasCount,
+        if (deployment case final value?) 'deployment': value.toJson(),
+        'projectId': projectId,
+      };
 }
 
 class UserEventPayloadWithNewTeamAndAliasNewTeam implements SdkJsonModel {
@@ -324,23 +401,27 @@ class UserEventPayloadWithNewTeamAndAliasNewTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNewTeamAndAliasNewTeam({required this.name});
 
-  UserEventPayloadWithNewTeamAndAliasNewTeam Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNewTeamAndAliasNewTeam Function({String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNewTeamAndAliasNewTeam _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithNewTeamAndAliasNewTeam(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithNewTeamAndAliasNewTeam(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndAliasNewTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndAliasNewTeam(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndAliasNewTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndAliasNewTeam(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 class UserEventPayloadWithNewTeamAndAliasOldTeam implements SdkJsonModel {
@@ -348,23 +429,27 @@ class UserEventPayloadWithNewTeamAndAliasOldTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNewTeamAndAliasOldTeam({required this.name});
 
-  UserEventPayloadWithNewTeamAndAliasOldTeam Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNewTeamAndAliasOldTeam Function({String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNewTeamAndAliasOldTeam _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithNewTeamAndAliasOldTeam(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithNewTeamAndAliasOldTeam(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndAliasOldTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndAliasOldTeam(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndAliasOldTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndAliasOldTeam(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -374,7 +459,8 @@ class UserEventPayloadWithNewTeamAndAlias implements SdkJsonModel {
   final UserEventPayloadWithNewTeamAndAliasNewTeam? newTeam;
   final UserEventPayloadWithNewTeamAndAliasOldTeam? oldTeam;
 
-  const UserEventPayloadWithNewTeamAndAlias({required this.alias, this.name, this.newTeam, this.oldTeam});
+  const UserEventPayloadWithNewTeamAndAlias(
+      {required this.alias, this.name, this.newTeam, this.oldTeam});
 
   UserEventPayloadWithNewTeamAndAlias Function({
     String alias,
@@ -388,38 +474,48 @@ class UserEventPayloadWithNewTeamAndAlias implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? newTeam = sdkOmittedValue,
     Object? oldTeam = sdkOmittedValue,
-  }) => UserEventPayloadWithNewTeamAndAlias(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    newTeam: identical(
-      newTeam,
-      sdkOmittedValue,
-    ) ? this.newTeam : newTeam as UserEventPayloadWithNewTeamAndAliasNewTeam?,
-    oldTeam: identical(
-      oldTeam,
-      sdkOmittedValue,
-    ) ? this.oldTeam : oldTeam as UserEventPayloadWithNewTeamAndAliasOldTeam?,
-  );
+  }) =>
+      UserEventPayloadWithNewTeamAndAlias(
+        alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        newTeam: identical(
+          newTeam,
+          sdkOmittedValue,
+        )
+            ? this.newTeam
+            : newTeam as UserEventPayloadWithNewTeamAndAliasNewTeam?,
+        oldTeam: identical(
+          oldTeam,
+          sdkOmittedValue,
+        )
+            ? this.oldTeam
+            : oldTeam as UserEventPayloadWithNewTeamAndAliasOldTeam?,
+      );
 
-  factory UserEventPayloadWithNewTeamAndAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndAlias(
-    alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
-    name: json['name'] as String?,
-    newTeam: json['newTeam'] != null
-      ? UserEventPayloadWithNewTeamAndAliasNewTeam.fromJson(json['newTeam'] as Map<String, dynamic>)
-      : null,
-    oldTeam: json['oldTeam'] != null
-      ? UserEventPayloadWithNewTeamAndAliasOldTeam.fromJson(json['oldTeam'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory UserEventPayloadWithNewTeamAndAlias.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndAlias(
+            alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
+            name: json['name'] as String?,
+            newTeam: json['newTeam'] != null
+                ? UserEventPayloadWithNewTeamAndAliasNewTeam.fromJson(
+                    json['newTeam'] as Map<String, dynamic>)
+                : null,
+            oldTeam: json['oldTeam'] != null
+                ? UserEventPayloadWithNewTeamAndAliasOldTeam.fromJson(
+                    json['oldTeam'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    if (name case final value?) 'name': value,
-    if (newTeam case final value?) 'newTeam': value.toJson(),
-    if (oldTeam case final value?) 'oldTeam': value.toJson(),
-  };
+        'alias': alias,
+        if (name case final value?) 'name': value,
+        if (newTeam case final value?) 'newTeam': value.toJson(),
+        if (oldTeam case final value?) 'oldTeam': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -448,25 +544,33 @@ class UserEventPayloadWithAliasId implements SdkJsonModel {
     Object? aliasId = sdkOmittedValue,
     Object? deploymentId = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithAliasId(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
-    aliasId: identical(aliasId, sdkOmittedValue) ? this.aliasId : aliasId as String,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithAliasId(
+        alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
+        aliasId: identical(aliasId, sdkOmittedValue)
+            ? this.aliasId
+            : aliasId as String,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithAliasId.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithAliasId(
-    alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
-    aliasId: sdkRequired<String>(json['aliasId'] as String?, 'aliasId'),
-    deploymentId: json['deploymentId'] as String?,
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithAliasId.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAliasId(
+            alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
+            aliasId: sdkRequired<String>(json['aliasId'] as String?, 'aliasId'),
+            deploymentId: json['deploymentId'] as String?,
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'aliasId': aliasId,
-    'deploymentId': deploymentId,
-    if (name case final value?) 'name': value,
-  };
+        'alias': alias,
+        'aliasId': aliasId,
+        'deploymentId': deploymentId,
+        if (name case final value?) 'name': value,
+      };
 }

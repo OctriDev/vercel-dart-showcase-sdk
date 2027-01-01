@@ -3,128 +3,160 @@
 
 part of 'user.dart';
 
-class UserEventPayloadWithObjectListFactorsGeolocationCountryNames implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationCountryNames
+    implements SdkJsonModel {
   final String en;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationCountryNames({required this.en});
+  const UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
+      {required this.en});
 
-  UserEventPayloadWithObjectListFactorsGeolocationCountryNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationCountryNames Function(
+      {String en}) get copyWith => _copyWith;
 
   UserEventPayloadWithObjectListFactorsGeolocationCountryNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationCountryNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationCountryNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationCountryNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
-class UserEventPayloadWithObjectListFactorsGeolocationCountry implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationCountry
+    implements SdkJsonModel {
   final UserEventPayloadWithObjectListFactorsGeolocationCountryNames names;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationCountry({required this.names});
+  const UserEventPayloadWithObjectListFactorsGeolocationCountry(
+      {required this.names});
 
-  UserEventPayloadWithObjectListFactorsGeolocationCountry Function({
-    UserEventPayloadWithObjectListFactorsGeolocationCountryNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationCountry Function(
+          {UserEventPayloadWithObjectListFactorsGeolocationCountryNames names})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithObjectListFactorsGeolocationCountry _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationCountry(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithObjectListFactorsGeolocationCountryNames,
-  );
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadWithObjectListFactorsGeolocationCountry(
+        names: identical(
+          names,
+          sdkOmittedValue,
+        )
+            ? this.names
+            : names
+                as UserEventPayloadWithObjectListFactorsGeolocationCountryNames,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationCountry.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationCountry(
-    names: sdkRequired<UserEventPayloadWithObjectListFactorsGeolocationCountryNames>(
-      json['names'] != null
-        ? UserEventPayloadWithObjectListFactorsGeolocationCountryNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationCountry.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationCountry(
+            names: sdkRequired<
+                UserEventPayloadWithObjectListFactorsGeolocationCountryNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithObjectListFactorsGeolocationCountryNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
-class UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames implements SdkJsonModel {
+class UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames
+    implements SdkJsonModel {
   final String en;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames({required this.en});
+  const UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames(
+      {required this.en});
 
-  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames Function(
-    {String en}
-  ) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames
+      Function({String en}) get copyWith => _copyWith;
 
-  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames
+      _copyWith({Object? en = sdkOmittedValue}) =>
+          UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames(
+            en: identical(en, sdkOmittedValue) ? this.en : en as String,
+          );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
-class UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision implements SdkJsonModel {
-  final UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames names;
+class UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision
+    implements SdkJsonModel {
+  final UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames
+      names;
 
-  const UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision({required this.names});
+  const UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision(
+      {required this.names});
 
-  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision Function({
-    UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision Function(
+      {UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames
+          names}) get copyWith => _copyWith;
 
-  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision(
-    names: identical(
-      names,
-      sdkOmittedValue,
-    ) ? this.names : names as UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames,
-  );
+  UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision
+      _copyWith({Object? names = sdkOmittedValue}) =>
+          UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision(
+            names: identical(
+              names,
+              sdkOmittedValue,
+            )
+                ? this.names
+                : names
+                    as UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames,
+          );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision(
-    names: sdkRequired<UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames>(
-      json['names'] != null
-        ? UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision(
+            names: sdkRequired<
+                UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames>(
+              json['names'] != null
+                  ? UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivisionNames
+                      .fromJson(json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
 class UserEventPayloadWithObjectListFactorsGeolocation implements SdkJsonModel {
   final UserEventPayloadWithObjectListFactorsGeolocationCity? city;
   final UserEventPayloadWithObjectListFactorsGeolocationCountry country;
-  final UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision? mostSpecificSubdivision;
+  final UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision?
+      mostSpecificSubdivision;
   final String? regionName;
 
   const UserEventPayloadWithObjectListFactorsGeolocation({
@@ -137,7 +169,8 @@ class UserEventPayloadWithObjectListFactorsGeolocation implements SdkJsonModel {
   UserEventPayloadWithObjectListFactorsGeolocation Function({
     UserEventPayloadWithObjectListFactorsGeolocationCity? city,
     UserEventPayloadWithObjectListFactorsGeolocationCountry country,
-    UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision? mostSpecificSubdivision,
+    UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision?
+        mostSpecificSubdivision,
     String? regionName,
   }) get copyWith => _copyWith;
 
@@ -146,46 +179,63 @@ class UserEventPayloadWithObjectListFactorsGeolocation implements SdkJsonModel {
     Object? country = sdkOmittedValue,
     Object? mostSpecificSubdivision = sdkOmittedValue,
     Object? regionName = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectListFactorsGeolocation(
-    city: identical(city, sdkOmittedValue) ? this.city : city as UserEventPayloadWithObjectListFactorsGeolocationCity?,
-    country: identical(
-      country,
-      sdkOmittedValue,
-    ) ? this.country : country as UserEventPayloadWithObjectListFactorsGeolocationCountry,
-    mostSpecificSubdivision: identical(
-      mostSpecificSubdivision,
-      sdkOmittedValue,
-    )
-      ? this.mostSpecificSubdivision
-      : mostSpecificSubdivision as UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision?,
-    regionName: identical(regionName, sdkOmittedValue) ? this.regionName : regionName as String?,
-  );
+  }) =>
+      UserEventPayloadWithObjectListFactorsGeolocation(
+        city: identical(city, sdkOmittedValue)
+            ? this.city
+            : city as UserEventPayloadWithObjectListFactorsGeolocationCity?,
+        country: identical(
+          country,
+          sdkOmittedValue,
+        )
+            ? this.country
+            : country
+                as UserEventPayloadWithObjectListFactorsGeolocationCountry,
+        mostSpecificSubdivision: identical(
+          mostSpecificSubdivision,
+          sdkOmittedValue,
+        )
+            ? this.mostSpecificSubdivision
+            : mostSpecificSubdivision
+                as UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision?,
+        regionName: identical(regionName, sdkOmittedValue)
+            ? this.regionName
+            : regionName as String?,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsGeolocation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsGeolocation(
-    city: json['city'] != null
-      ? UserEventPayloadWithObjectListFactorsGeolocationCity.fromJson(json['city'] as Map<String, dynamic>)
-      : null,
-    country: sdkRequired<UserEventPayloadWithObjectListFactorsGeolocationCountry>(
-      json['country'] != null
-        ? UserEventPayloadWithObjectListFactorsGeolocationCountry.fromJson(json['country'] as Map<String, dynamic>)
-        : null,
-      'country',
-    ),
-    mostSpecificSubdivision: json['most_specific_subdivision'] != null
-      ? UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision.fromJson(
-      json['most_specific_subdivision'] as Map<String, dynamic>
-    ) : null,
-    regionName: json['regionName'] as String?,
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsGeolocation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsGeolocation(
+            city: json['city'] != null
+                ? UserEventPayloadWithObjectListFactorsGeolocationCity.fromJson(
+                    json['city'] as Map<String, dynamic>)
+                : null,
+            country: sdkRequired<
+                UserEventPayloadWithObjectListFactorsGeolocationCountry>(
+              json['country'] != null
+                  ? UserEventPayloadWithObjectListFactorsGeolocationCountry
+                      .fromJson(json['country'] as Map<String, dynamic>)
+                  : null,
+              'country',
+            ),
+            mostSpecificSubdivision: json['most_specific_subdivision'] != null
+                ? UserEventPayloadWithObjectListFactorsGeolocationMostSpecificSubdivision
+                    .fromJson(json['most_specific_subdivision']
+                        as Map<String, dynamic>)
+                : null,
+            regionName: json['regionName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (city case final value?) 'city': value.toJson(),
-    'country': country.toJson(),
-    if (mostSpecificSubdivision case final value?) 'most_specific_subdivision': value.toJson(),
-    if (regionName case final value?) 'regionName': value,
-  };
+        if (city case final value?) 'city': value.toJson(),
+        'country': country.toJson(),
+        if (mostSpecificSubdivision case final value?)
+          'most_specific_subdivision': value.toJson(),
+        if (regionName case final value?) 'regionName': value,
+      };
 }
 
 class UserEventPayloadWithObjectListFactorsFactorsItem implements SdkJsonModel {
@@ -217,44 +267,61 @@ class UserEventPayloadWithObjectListFactorsFactorsItem implements SdkJsonModel {
     Object? ssoType = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectListFactorsFactorsItem(
-    legacy: identical(
-      legacy,
-      sdkOmittedValue,
-    ) ? this.legacy : legacy as UserEventPayloadWithObjectListFactorsFactorsItemLegacy?,
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as UserEventPayloadWithObjectListFactorsFactorsItemOrigin,
-    ssoType: identical(ssoType, sdkOmittedValue) ? this.ssoType : ssoType as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithObjectListFactorsFactorsItem(
+        legacy: identical(
+          legacy,
+          sdkOmittedValue,
+        )
+            ? this.legacy
+            : legacy as UserEventPayloadWithObjectListFactorsFactorsItemLegacy?,
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin as UserEventPayloadWithObjectListFactorsFactorsItemOrigin,
+        ssoType: identical(ssoType, sdkOmittedValue)
+            ? this.ssoType
+            : ssoType as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithObjectListFactorsFactorsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactorsFactorsItem(
-    legacy: json['legacy'] != null
-      ? UserEventPayloadWithObjectListFactorsFactorsItemLegacy.fromJson(json['legacy'] as bool)
-      : null,
-    origin: sdkRequired<UserEventPayloadWithObjectListFactorsFactorsItemOrigin>(
-      json['origin'] != null
-        ? UserEventPayloadWithObjectListFactorsFactorsItemOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    ssoType: json['ssoType'] as String?,
-    teamId: json['teamId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithObjectListFactorsFactorsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactorsFactorsItem(
+            legacy: json['legacy'] != null
+                ? UserEventPayloadWithObjectListFactorsFactorsItemLegacy
+                    .fromJson(json['legacy'] as bool)
+                : null,
+            origin: sdkRequired<
+                UserEventPayloadWithObjectListFactorsFactorsItemOrigin>(
+              json['origin'] != null
+                  ? UserEventPayloadWithObjectListFactorsFactorsItemOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            ssoType: json['ssoType'] as String?,
+            teamId: json['teamId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (legacy case final value?) 'legacy': value.toJson(),
-    'origin': origin.toJson(),
-    if (ssoType case final value?) 'ssoType': value,
-    if (teamId case final value?) 'teamId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (legacy case final value?) 'legacy': value.toJson(),
+        'origin': origin.toJson(),
+        if (ssoType case final value?) 'ssoType': value,
+        if (teamId case final value?) 'teamId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -327,108 +394,152 @@ class UserEventPayloadWithObjectListFactors implements SdkJsonModel {
     Object? viaOtp = sdkOmittedValue,
     Object? viaPasskey = sdkOmittedValue,
     Object? viaSamlSso = sdkOmittedValue,
-  }) => UserEventPayloadWithObjectListFactors(
-    env: identical(env, sdkOmittedValue) ? this.env : env as String?,
-    factors: identical(
-      factors,
-      sdkOmittedValue,
-    ) ? this.factors : factors as List<UserEventPayloadWithObjectListFactorsFactorsItem>?,
-    geolocation: identical(
-      geolocation,
-      sdkOmittedValue,
-    ) ? this.geolocation : geolocation as UserEventPayloadWithObjectListFactorsGeolocation?,
-    os: identical(os, sdkOmittedValue) ? this.os : os as String?,
-    ssoType: identical(ssoType, sdkOmittedValue) ? this.ssoType : ssoType as String?,
-    userAgent: identical(userAgent, sdkOmittedValue) ? this.userAgent : userAgent as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-    viaApple: identical(
-      viaApple,
-      sdkOmittedValue,
-    ) ? this.viaApple : viaApple as UserEventPayloadWithObjectListFactorsViaApple?,
-    viaBitbucket: identical(
-      viaBitbucket,
-      sdkOmittedValue,
-    ) ? this.viaBitbucket : viaBitbucket as UserEventPayloadWithObjectListFactorsViaBitbucket?,
-    viaGithub: identical(
-      viaGithub,
-      sdkOmittedValue,
-    ) ? this.viaGithub : viaGithub as UserEventPayloadWithObjectListFactorsViaGithub?,
-    viaGitlab: identical(
-      viaGitlab,
-      sdkOmittedValue,
-    ) ? this.viaGitlab : viaGitlab as UserEventPayloadWithObjectListFactorsViaGitlab?,
-    viaGoogle: identical(
-      viaGoogle,
-      sdkOmittedValue,
-    ) ? this.viaGoogle : viaGoogle as UserEventPayloadWithObjectListFactorsViaGoogle?,
-    viaOtp: identical(viaOtp, sdkOmittedValue) ? this.viaOtp : viaOtp as UserEventPayloadWithObjectListFactorsViaOTP?,
-    viaPasskey: identical(
-      viaPasskey,
-      sdkOmittedValue,
-    ) ? this.viaPasskey : viaPasskey as UserEventPayloadWithObjectListFactorsViaPasskey?,
-    viaSamlSso: identical(
-      viaSamlSso,
-      sdkOmittedValue,
-    ) ? this.viaSamlSso : viaSamlSso as UserEventPayloadWithObjectListFactorsViaSamlSso?,
-  );
+  }) =>
+      UserEventPayloadWithObjectListFactors(
+        env: identical(env, sdkOmittedValue) ? this.env : env as String?,
+        factors: identical(
+          factors,
+          sdkOmittedValue,
+        )
+            ? this.factors
+            : factors
+                as List<UserEventPayloadWithObjectListFactorsFactorsItem>?,
+        geolocation: identical(
+          geolocation,
+          sdkOmittedValue,
+        )
+            ? this.geolocation
+            : geolocation as UserEventPayloadWithObjectListFactorsGeolocation?,
+        os: identical(os, sdkOmittedValue) ? this.os : os as String?,
+        ssoType: identical(ssoType, sdkOmittedValue)
+            ? this.ssoType
+            : ssoType as String?,
+        userAgent: identical(userAgent, sdkOmittedValue)
+            ? this.userAgent
+            : userAgent as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+        viaApple: identical(
+          viaApple,
+          sdkOmittedValue,
+        )
+            ? this.viaApple
+            : viaApple as UserEventPayloadWithObjectListFactorsViaApple?,
+        viaBitbucket: identical(
+          viaBitbucket,
+          sdkOmittedValue,
+        )
+            ? this.viaBitbucket
+            : viaBitbucket
+                as UserEventPayloadWithObjectListFactorsViaBitbucket?,
+        viaGithub: identical(
+          viaGithub,
+          sdkOmittedValue,
+        )
+            ? this.viaGithub
+            : viaGithub as UserEventPayloadWithObjectListFactorsViaGithub?,
+        viaGitlab: identical(
+          viaGitlab,
+          sdkOmittedValue,
+        )
+            ? this.viaGitlab
+            : viaGitlab as UserEventPayloadWithObjectListFactorsViaGitlab?,
+        viaGoogle: identical(
+          viaGoogle,
+          sdkOmittedValue,
+        )
+            ? this.viaGoogle
+            : viaGoogle as UserEventPayloadWithObjectListFactorsViaGoogle?,
+        viaOtp: identical(viaOtp, sdkOmittedValue)
+            ? this.viaOtp
+            : viaOtp as UserEventPayloadWithObjectListFactorsViaOTP?,
+        viaPasskey: identical(
+          viaPasskey,
+          sdkOmittedValue,
+        )
+            ? this.viaPasskey
+            : viaPasskey as UserEventPayloadWithObjectListFactorsViaPasskey?,
+        viaSamlSso: identical(
+          viaSamlSso,
+          sdkOmittedValue,
+        )
+            ? this.viaSamlSso
+            : viaSamlSso as UserEventPayloadWithObjectListFactorsViaSamlSso?,
+      );
 
-  factory UserEventPayloadWithObjectListFactors.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithObjectListFactors(
-    env: json['env'] as String?,
-    factors: (json['factors'] as List?)?.map(
-      (e) => UserEventPayloadWithObjectListFactorsFactorsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    geolocation: json['geolocation'] != null ? UserEventPayloadWithObjectListFactorsGeolocation.fromJson(
-      json['geolocation'] as Map<String, dynamic>
-    ) : null,
-    os: json['os'] as String?,
-    ssoType: json['ssoType'] as String?,
-    userAgent: json['userAgent'] as String?,
-    username: json['username'] as String?,
-    viaApple: json['viaApple'] != null
-      ? UserEventPayloadWithObjectListFactorsViaApple.fromJson(json['viaApple'] as bool)
-      : null,
-    viaBitbucket: json['viaBitbucket'] != null
-      ? UserEventPayloadWithObjectListFactorsViaBitbucket.fromJson(json['viaBitbucket'] as bool)
-      : null,
-    viaGithub: json['viaGithub'] != null
-      ? UserEventPayloadWithObjectListFactorsViaGithub.fromJson(json['viaGithub'] as bool)
-      : null,
-    viaGitlab: json['viaGitlab'] != null
-      ? UserEventPayloadWithObjectListFactorsViaGitlab.fromJson(json['viaGitlab'] as bool)
-      : null,
-    viaGoogle: json['viaGoogle'] != null
-      ? UserEventPayloadWithObjectListFactorsViaGoogle.fromJson(json['viaGoogle'] as bool)
-      : null,
-    viaOtp: json['viaOTP'] != null
-      ? UserEventPayloadWithObjectListFactorsViaOTP.fromJson(json['viaOTP'] as bool)
-      : null,
-    viaPasskey: json['viaPasskey'] != null
-      ? UserEventPayloadWithObjectListFactorsViaPasskey.fromJson(json['viaPasskey'] as bool)
-      : null,
-    viaSamlSso: json['viaSamlSso'] != null
-      ? UserEventPayloadWithObjectListFactorsViaSamlSso.fromJson(json['viaSamlSso'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithObjectListFactors.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithObjectListFactors(
+            env: json['env'] as String?,
+            factors: (json['factors'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithObjectListFactorsFactorsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            geolocation: json['geolocation'] != null
+                ? UserEventPayloadWithObjectListFactorsGeolocation.fromJson(
+                    json['geolocation'] as Map<String, dynamic>)
+                : null,
+            os: json['os'] as String?,
+            ssoType: json['ssoType'] as String?,
+            userAgent: json['userAgent'] as String?,
+            username: json['username'] as String?,
+            viaApple: json['viaApple'] != null
+                ? UserEventPayloadWithObjectListFactorsViaApple.fromJson(
+                    json['viaApple'] as bool)
+                : null,
+            viaBitbucket: json['viaBitbucket'] != null
+                ? UserEventPayloadWithObjectListFactorsViaBitbucket.fromJson(
+                    json['viaBitbucket'] as bool)
+                : null,
+            viaGithub: json['viaGithub'] != null
+                ? UserEventPayloadWithObjectListFactorsViaGithub.fromJson(
+                    json['viaGithub'] as bool)
+                : null,
+            viaGitlab: json['viaGitlab'] != null
+                ? UserEventPayloadWithObjectListFactorsViaGitlab.fromJson(
+                    json['viaGitlab'] as bool)
+                : null,
+            viaGoogle: json['viaGoogle'] != null
+                ? UserEventPayloadWithObjectListFactorsViaGoogle.fromJson(
+                    json['viaGoogle'] as bool)
+                : null,
+            viaOtp: json['viaOTP'] != null
+                ? UserEventPayloadWithObjectListFactorsViaOTP.fromJson(
+                    json['viaOTP'] as bool)
+                : null,
+            viaPasskey: json['viaPasskey'] != null
+                ? UserEventPayloadWithObjectListFactorsViaPasskey.fromJson(
+                    json['viaPasskey'] as bool)
+                : null,
+            viaSamlSso: json['viaSamlSso'] != null
+                ? UserEventPayloadWithObjectListFactorsViaSamlSso.fromJson(
+                    json['viaSamlSso'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (env case final value?) 'env': value,
-    if (factors case final value?) 'factors': value.map((item) => item.toJson()).toList(),
-    if (geolocation case final value?) 'geolocation': value.toJson(),
-    if (os case final value?) 'os': value,
-    if (ssoType case final value?) 'ssoType': value,
-    if (userAgent case final value?) 'userAgent': value,
-    if (username case final value?) 'username': value,
-    if (viaApple case final value?) 'viaApple': value.toJson(),
-    if (viaBitbucket case final value?) 'viaBitbucket': value.toJson(),
-    if (viaGithub case final value?) 'viaGithub': value.toJson(),
-    if (viaGitlab case final value?) 'viaGitlab': value.toJson(),
-    if (viaGoogle case final value?) 'viaGoogle': value.toJson(),
-    if (viaOtp case final value?) 'viaOTP': value.toJson(),
-    if (viaPasskey case final value?) 'viaPasskey': value.toJson(),
-    if (viaSamlSso case final value?) 'viaSamlSso': value.toJson(),
-  };
+        if (env case final value?) 'env': value,
+        if (factors case final value?)
+          'factors': value.map((item) => item.toJson()).toList(),
+        if (geolocation case final value?) 'geolocation': value.toJson(),
+        if (os case final value?) 'os': value,
+        if (ssoType case final value?) 'ssoType': value,
+        if (userAgent case final value?) 'userAgent': value,
+        if (username case final value?) 'username': value,
+        if (viaApple case final value?) 'viaApple': value.toJson(),
+        if (viaBitbucket case final value?) 'viaBitbucket': value.toJson(),
+        if (viaGithub case final value?) 'viaGithub': value.toJson(),
+        if (viaGitlab case final value?) 'viaGitlab': value.toJson(),
+        if (viaGoogle case final value?) 'viaGoogle': value.toJson(),
+        if (viaOtp case final value?) 'viaOTP': value.toJson(),
+        if (viaPasskey case final value?) 'viaPasskey': value.toJson(),
+        if (viaSamlSso case final value?) 'viaSamlSso': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -465,32 +576,51 @@ class UserEventPayloadWithBitbucketName implements SdkJsonModel {
     Object? email = sdkOmittedValue,
     Object? zeitAccount = sdkOmittedValue,
     Object? zeitAccountType = sdkOmittedValue,
-  }) => UserEventPayloadWithBitbucketName(
-    bitbucketEmail: identical(bitbucketEmail, sdkOmittedValue) ? this.bitbucketEmail : bitbucketEmail as String,
-    bitbucketLogin: identical(bitbucketLogin, sdkOmittedValue) ? this.bitbucketLogin : bitbucketLogin as String,
-    bitbucketName: identical(bitbucketName, sdkOmittedValue) ? this.bitbucketName : bitbucketName as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    zeitAccount: identical(zeitAccount, sdkOmittedValue) ? this.zeitAccount : zeitAccount as String,
-    zeitAccountType: identical(zeitAccountType, sdkOmittedValue) ? this.zeitAccountType : zeitAccountType as String,
-  );
+  }) =>
+      UserEventPayloadWithBitbucketName(
+        bitbucketEmail: identical(bitbucketEmail, sdkOmittedValue)
+            ? this.bitbucketEmail
+            : bitbucketEmail as String,
+        bitbucketLogin: identical(bitbucketLogin, sdkOmittedValue)
+            ? this.bitbucketLogin
+            : bitbucketLogin as String,
+        bitbucketName: identical(bitbucketName, sdkOmittedValue)
+            ? this.bitbucketName
+            : bitbucketName as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        zeitAccount: identical(zeitAccount, sdkOmittedValue)
+            ? this.zeitAccount
+            : zeitAccount as String,
+        zeitAccountType: identical(zeitAccountType, sdkOmittedValue)
+            ? this.zeitAccountType
+            : zeitAccountType as String,
+      );
 
-  factory UserEventPayloadWithBitbucketName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBitbucketName(
-    bitbucketEmail: sdkRequired<String>(json['bitbucketEmail'] as String?, 'bitbucketEmail'),
-    bitbucketLogin: sdkRequired<String>(json['bitbucketLogin'] as String?, 'bitbucketLogin'),
-    bitbucketName: sdkRequired<String>(json['bitbucketName'] as String?, 'bitbucketName'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    zeitAccount: sdkRequired<String>(json['zeitAccount'] as String?, 'zeitAccount'),
-    zeitAccountType: sdkRequired<String>(json['zeitAccountType'] as String?, 'zeitAccountType'),
-  ), json);
+  factory UserEventPayloadWithBitbucketName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBitbucketName(
+            bitbucketEmail: sdkRequired<String>(
+                json['bitbucketEmail'] as String?, 'bitbucketEmail'),
+            bitbucketLogin: sdkRequired<String>(
+                json['bitbucketLogin'] as String?, 'bitbucketLogin'),
+            bitbucketName: sdkRequired<String>(
+                json['bitbucketName'] as String?, 'bitbucketName'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            zeitAccount: sdkRequired<String>(
+                json['zeitAccount'] as String?, 'zeitAccount'),
+            zeitAccountType: sdkRequired<String>(
+                json['zeitAccountType'] as String?, 'zeitAccountType'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bitbucketEmail': bitbucketEmail,
-    'bitbucketLogin': bitbucketLogin,
-    'bitbucketName': bitbucketName,
-    'email': email,
-    'zeitAccount': zeitAccount,
-    'zeitAccountType': zeitAccountType,
-  };
+        'bitbucketEmail': bitbucketEmail,
+        'bitbucketLogin': bitbucketLogin,
+        'bitbucketName': bitbucketName,
+        'email': email,
+        'zeitAccount': zeitAccount,
+        'zeitAccountType': zeitAccountType,
+      };
 }

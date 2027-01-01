@@ -5,208 +5,265 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode._(value);
 
-  static const unavailableLegal = GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode._('unavailable-legal');
+  static const unavailableLegal =
+      GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode._(
+          'unavailable-legal');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode && other.value == value;
+      other is GetOrderResponseDomainsItemTransferErrorUnavailableLegalCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorInvalidContactCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorInvalidContactCode._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorInvalidContactCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorInvalidContactCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorInvalidContactCode._(value);
+  factory GetOrderResponseDomainsItemTransferErrorInvalidContactCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorInvalidContactCode._(value);
 
-  static const invalidContact = GetOrderResponseDomainsItemTransferErrorInvalidContactCode._('invalid-contact');
+  static const invalidContact =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactCode._(
+          'invalid-contact');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorInvalidContactCode && other.value == value;
+      other is GetOrderResponseDomainsItemTransferErrorInvalidContactCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField {
-
   final String value;
 
-  const GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._(this.value);
+  const GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._(value);
+  factory GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._(value);
 
-  static const firstname = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('firstName');
-  static const lastname = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('lastName');
-  static const email = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('email');
-  static const phone = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('phone');
-  static const address1 = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('address1');
-  static const address2 = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('address2');
-  static const city = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('city');
-  static const state = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('state');
-  static const zip = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('zip');
-  static const country = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('country');
-  static const companyname = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('companyName');
-  static const fax = GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField._('fax');
+  static const firstname =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('firstName');
+  static const lastname =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('lastName');
+  static const email =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('email');
+  static const phone =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('phone');
+  static const address1 =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('address1');
+  static const address2 =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('address2');
+  static const city =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('city');
+  static const state =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('state');
+  static const zip =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('zip');
+  static const country =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('country');
+  static const companyname =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('companyName');
+  static const fax =
+      GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField
+          ._('fax');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField && other.value == value;
+      other
+          is GetOrderResponseDomainsItemTransferErrorInvalidContactDetailsInvalidField &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseErrorPaymentFailedCode {
-
   final String value;
 
   const GetOrderResponseErrorPaymentFailedCode._(this.value);
 
   factory GetOrderResponseErrorPaymentFailedCode.fromJson(String value) =>
-    GetOrderResponseErrorPaymentFailedCode._(value);
+      GetOrderResponseErrorPaymentFailedCode._(value);
 
-  static const paymentFailed = GetOrderResponseErrorPaymentFailedCode._('payment-failed');
+  static const paymentFailed =
+      GetOrderResponseErrorPaymentFailedCode._('payment-failed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseErrorPaymentFailedCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseErrorPaymentFailedCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseErrorTldOutageCode {
-
   final String value;
 
   const GetOrderResponseErrorTldOutageCode._(this.value);
 
-  factory GetOrderResponseErrorTldOutageCode.fromJson(String value) => GetOrderResponseErrorTldOutageCode._(value);
+  factory GetOrderResponseErrorTldOutageCode.fromJson(String value) =>
+      GetOrderResponseErrorTldOutageCode._(value);
 
   static const tldOutage = GetOrderResponseErrorTldOutageCode._('tld-outage');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseErrorTldOutageCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseErrorTldOutageCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseErrorPriceMismatchCode {
-
   final String value;
 
   const GetOrderResponseErrorPriceMismatchCode._(this.value);
 
   factory GetOrderResponseErrorPriceMismatchCode.fromJson(String value) =>
-    GetOrderResponseErrorPriceMismatchCode._(value);
+      GetOrderResponseErrorPriceMismatchCode._(value);
 
-  static const priceMismatch = GetOrderResponseErrorPriceMismatchCode._('price-mismatch');
+  static const priceMismatch =
+      GetOrderResponseErrorPriceMismatchCode._('price-mismatch');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseErrorPriceMismatchCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseErrorPriceMismatchCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseErrorUnexpectedErrorCode {
-
   final String value;
 
   const GetOrderResponseErrorUnexpectedErrorCode._(this.value);
 
   factory GetOrderResponseErrorUnexpectedErrorCode.fromJson(String value) =>
-    GetOrderResponseErrorUnexpectedErrorCode._(value);
+      GetOrderResponseErrorUnexpectedErrorCode._(value);
 
-  static const unexpectedError = GetOrderResponseErrorUnexpectedErrorCode._('unexpected-error');
+  static const unexpectedError =
+      GetOrderResponseErrorUnexpectedErrorCode._('unexpected-error');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseErrorUnexpectedErrorCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseErrorUnexpectedErrorCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseErrorClaimsRequiredCode {
-
   final String value;
 
   const GetOrderResponseErrorClaimsRequiredCode._(this.value);
 
   factory GetOrderResponseErrorClaimsRequiredCode.fromJson(String value) =>
-    GetOrderResponseErrorClaimsRequiredCode._(value);
+      GetOrderResponseErrorClaimsRequiredCode._(value);
 
-  static const claimsRequired = GetOrderResponseErrorClaimsRequiredCode._('claims-required');
+  static const claimsRequired =
+      GetOrderResponseErrorClaimsRequiredCode._('claims-required');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseErrorClaimsRequiredCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseErrorClaimsRequiredCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseErrorDomainMismatchCode {
-
   final String value;
 
   const GetOrderResponseErrorDomainMismatchCode._(this.value);
 
   factory GetOrderResponseErrorDomainMismatchCode.fromJson(String value) =>
-    GetOrderResponseErrorDomainMismatchCode._(value);
+      GetOrderResponseErrorDomainMismatchCode._(value);
 
-  static const domainMismatch = GetOrderResponseErrorDomainMismatchCode._('domain-mismatch');
+  static const domainMismatch =
+      GetOrderResponseErrorDomainMismatchCode._('domain-mismatch');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseErrorDomainMismatchCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseErrorDomainMismatchCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetProjectCheckResponseSourceIntegrationKind {
@@ -214,14 +271,18 @@ enum GetProjectCheckResponseSourceIntegrationKind {
 
   static GetProjectCheckResponseSourceIntegrationKind fromJson(String value) {
     switch (value) {
-      case 'integration': return GetProjectCheckResponseSourceIntegrationKind.integration;
-      default: throw ArgumentError('Unknown GetProjectCheckResponseSourceIntegrationKind: $value');
+      case 'integration':
+        return GetProjectCheckResponseSourceIntegrationKind.integration;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectCheckResponseSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectCheckResponseSourceIntegrationKind.integration: return 'integration';
+      case GetProjectCheckResponseSourceIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -234,14 +295,18 @@ enum GetProjectCheckResponseSourceWebhookKind {
 
   static GetProjectCheckResponseSourceWebhookKind fromJson(String value) {
     switch (value) {
-      case 'webhook': return GetProjectCheckResponseSourceWebhookKind.webhook;
-      default: throw ArgumentError('Unknown GetProjectCheckResponseSourceWebhookKind: $value');
+      case 'webhook':
+        return GetProjectCheckResponseSourceWebhookKind.webhook;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectCheckResponseSourceWebhookKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectCheckResponseSourceWebhookKind.webhook: return 'webhook';
+      case GetProjectCheckResponseSourceWebhookKind.webhook:
+        return 'webhook';
     }
   }
 
@@ -254,14 +319,18 @@ enum GetProjectCheckResponseSourceGitProviderKind {
 
   static GetProjectCheckResponseSourceGitProviderKind fromJson(String value) {
     switch (value) {
-      case 'git-provider': return GetProjectCheckResponseSourceGitProviderKind.gitProvider;
-      default: throw ArgumentError('Unknown GetProjectCheckResponseSourceGitProviderKind: $value');
+      case 'git-provider':
+        return GetProjectCheckResponseSourceGitProviderKind.gitProvider;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectCheckResponseSourceGitProviderKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectCheckResponseSourceGitProviderKind.gitProvider: return 'git-provider';
+      case GetProjectCheckResponseSourceGitProviderKind.gitProvider:
+        return 'git-provider';
     }
   }
 
@@ -270,25 +339,31 @@ enum GetProjectCheckResponseSourceGitProviderKind {
 }
 
 final class GetProjectCheckResponseSourceGitProviderProvider {
-
   final String value;
 
   const GetProjectCheckResponseSourceGitProviderProvider._(this.value);
 
-  factory GetProjectCheckResponseSourceGitProviderProvider.fromJson(String value) =>
-    GetProjectCheckResponseSourceGitProviderProvider._(value);
+  factory GetProjectCheckResponseSourceGitProviderProvider.fromJson(
+          String value) =>
+      GetProjectCheckResponseSourceGitProviderProvider._(value);
 
-  static const bitbucket = GetProjectCheckResponseSourceGitProviderProvider._('bitbucket');
-  static const github = GetProjectCheckResponseSourceGitProviderProvider._('github');
-  static const gitlab = GetProjectCheckResponseSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      GetProjectCheckResponseSourceGitProviderProvider._('bitbucket');
+  static const github =
+      GetProjectCheckResponseSourceGitProviderProvider._('github');
+  static const gitlab =
+      GetProjectCheckResponseSourceGitProviderProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectCheckResponseSourceGitProviderProvider && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectCheckResponseSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

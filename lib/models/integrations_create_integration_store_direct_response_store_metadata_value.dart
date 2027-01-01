@@ -3,65 +3,81 @@
 
 part of 'integrations_create_integration_store.dart';
 
-sealed class CreateIntegrationStoreDirectResponseStoreMetadataValue extends SdkUnion {
+sealed class CreateIntegrationStoreDirectResponseStoreMetadataValue
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreMetadataValue();
-  factory CreateIntegrationStoreDirectResponseStoreMetadataValue.fromJson(Object? json) {
-    if (json is String) { return CreateIntegrationStoreDirectResponseStoreMetadataValueString(json); }
-    if (json is num) { return CreateIntegrationStoreDirectResponseStoreMetadataValueDouble(json.toDouble()); }
+  factory CreateIntegrationStoreDirectResponseStoreMetadataValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateIntegrationStoreDirectResponseStoreMetadataValueString(json);
+    }
+    if (json is num) {
+      return CreateIntegrationStoreDirectResponseStoreMetadataValueDouble(
+          json.toDouble());
+    }
     if (json is List) {
       try {
         return CreateIntegrationStoreDirectResponseStoreMetadataValueListString(
-          json.map((item) => item as String).toList()
-        );
+            json.map((item) => item as String).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return CreateIntegrationStoreDirectResponseStoreMetadataValueListdouble(
-          json.map((item) => (item as num).toDouble()).toList()
-        );
+            json.map((item) => (item as num).toDouble()).toList());
       } catch (_) {}
     }
     try {
       return CreateIntegrationStoreDirectResponseStoreMetadataValuePresetModel(
-        CreateIntegrationStoreDirectResponseStoreMetadataValuePreset.fromJson(json as bool)
-      );
+          CreateIntegrationStoreDirectResponseStoreMetadataValuePreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateIntegrationStoreDirectResponseStoreMetadataValue");
+    throw FormatException(
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreMetadataValue");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreMetadataValueString
-  extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
+    extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
   final String value;
-  const CreateIntegrationStoreDirectResponseStoreMetadataValueString(this.value);
-  @override Object? toJson() => value;
+  const CreateIntegrationStoreDirectResponseStoreMetadataValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreMetadataValueDouble
-  extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
+    extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
   final double value;
-  const CreateIntegrationStoreDirectResponseStoreMetadataValueDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateIntegrationStoreDirectResponseStoreMetadataValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreMetadataValueListString
-  extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
+    extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
   final List<String> value;
-  const CreateIntegrationStoreDirectResponseStoreMetadataValueListString(this.value);
-  @override Object? toJson() => value;
+  const CreateIntegrationStoreDirectResponseStoreMetadataValueListString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreMetadataValueListdouble
-  extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
+    extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
   final List<double> value;
-  const CreateIntegrationStoreDirectResponseStoreMetadataValueListdouble(this.value);
-  @override Object? toJson() => value;
+  const CreateIntegrationStoreDirectResponseStoreMetadataValueListdouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreMetadataValuePresetModel
-  extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
+    extends CreateIntegrationStoreDirectResponseStoreMetadataValue {
   final CreateIntegrationStoreDirectResponseStoreMetadataValuePreset value;
-  const CreateIntegrationStoreDirectResponseStoreMetadataValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateIntegrationStoreDirectResponseStoreMetadataValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

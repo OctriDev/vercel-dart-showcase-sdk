@@ -5,231 +5,274 @@ part of 'inline.dart';
 
 // Inline operation models
 final class EditRouteResponseRouteRouteHasItemHostType {
-
   final String value;
 
   const EditRouteResponseRouteRouteHasItemHostType._(this.value);
 
   factory EditRouteResponseRouteRouteHasItemHostType.fromJson(String value) =>
-    EditRouteResponseRouteRouteHasItemHostType._(value);
+      EditRouteResponseRouteRouteHasItemHostType._(value);
 
   static const host = EditRouteResponseRouteRouteHasItemHostType._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteResponseRouteRouteHasItemHostType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteHasItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteHasItemWithKeyType {
-
   final String value;
 
   const EditRouteResponseRouteRouteHasItemWithKeyType._(this.value);
 
-  factory EditRouteResponseRouteRouteHasItemWithKeyType.fromJson(String value) =>
-    EditRouteResponseRouteRouteHasItemWithKeyType._(value);
+  factory EditRouteResponseRouteRouteHasItemWithKeyType.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteHasItemWithKeyType._(value);
 
-  static const cookie = EditRouteResponseRouteRouteHasItemWithKeyType._('cookie');
-  static const header = EditRouteResponseRouteRouteHasItemWithKeyType._('header');
+  static const cookie =
+      EditRouteResponseRouteRouteHasItemWithKeyType._('cookie');
+  static const header =
+      EditRouteResponseRouteRouteHasItemWithKeyType._('header');
   static const query = EditRouteResponseRouteRouteHasItemWithKeyType._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteResponseRouteRouteHasItemWithKeyType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteHasItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteMissingItemHostType {
-
   final String value;
 
   const EditRouteResponseRouteRouteMissingItemHostType._(this.value);
 
-  factory EditRouteResponseRouteRouteMissingItemHostType.fromJson(String value) =>
-    EditRouteResponseRouteRouteMissingItemHostType._(value);
+  factory EditRouteResponseRouteRouteMissingItemHostType.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteMissingItemHostType._(value);
 
   static const host = EditRouteResponseRouteRouteMissingItemHostType._('host');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteResponseRouteRouteMissingItemHostType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteMissingItemHostType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteMissingItemWithKeyType {
-
   final String value;
 
   const EditRouteResponseRouteRouteMissingItemWithKeyType._(this.value);
 
-  factory EditRouteResponseRouteRouteMissingItemWithKeyType.fromJson(String value) =>
-    EditRouteResponseRouteRouteMissingItemWithKeyType._(value);
+  factory EditRouteResponseRouteRouteMissingItemWithKeyType.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteMissingItemWithKeyType._(value);
 
-  static const cookie = EditRouteResponseRouteRouteMissingItemWithKeyType._('cookie');
-  static const header = EditRouteResponseRouteRouteMissingItemWithKeyType._('header');
-  static const query = EditRouteResponseRouteRouteMissingItemWithKeyType._('query');
+  static const cookie =
+      EditRouteResponseRouteRouteMissingItemWithKeyType._('cookie');
+  static const header =
+      EditRouteResponseRouteRouteMissingItemWithKeyType._('header');
+  static const query =
+      EditRouteResponseRouteRouteMissingItemWithKeyType._('query');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is EditRouteResponseRouteRouteMissingItemWithKeyType && other.value == value;
+  bool operator ==(Object other) =>
+      other is EditRouteResponseRouteRouteMissingItemWithKeyType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteTransformsItemWithTargetOp {
-
   final String value;
 
   const EditRouteResponseRouteRouteTransformsItemWithTargetOp._(this.value);
 
-  factory EditRouteResponseRouteRouteTransformsItemWithTargetOp.fromJson(String value) =>
-    EditRouteResponseRouteRouteTransformsItemWithTargetOp._(value);
+  factory EditRouteResponseRouteRouteTransformsItemWithTargetOp.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteTransformsItemWithTargetOp._(value);
 
-  static const append = EditRouteResponseRouteRouteTransformsItemWithTargetOp._('append');
-  static const delete = EditRouteResponseRouteRouteTransformsItemWithTargetOp._('delete');
-  static const set = EditRouteResponseRouteRouteTransformsItemWithTargetOp._('set');
+  static const append =
+      EditRouteResponseRouteRouteTransformsItemWithTargetOp._('append');
+  static const delete =
+      EditRouteResponseRouteRouteTransformsItemWithTargetOp._('delete');
+  static const set =
+      EditRouteResponseRouteRouteTransformsItemWithTargetOp._('set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is EditRouteResponseRouteRouteTransformsItemWithTargetOp && other.value == value;
+      other is EditRouteResponseRouteRouteTransformsItemWithTargetOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteTransformsItemWithTargetType {
-
   final String value;
 
   const EditRouteResponseRouteRouteTransformsItemWithTargetType._(this.value);
 
-  factory EditRouteResponseRouteRouteTransformsItemWithTargetType.fromJson(String value) =>
-    EditRouteResponseRouteRouteTransformsItemWithTargetType._(value);
+  factory EditRouteResponseRouteRouteTransformsItemWithTargetType.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteTransformsItemWithTargetType._(value);
 
-  static const requestHeaders = EditRouteResponseRouteRouteTransformsItemWithTargetType._('request.headers');
-  static const requestQuery = EditRouteResponseRouteRouteTransformsItemWithTargetType._('request.query');
-  static const responseHeaders = EditRouteResponseRouteRouteTransformsItemWithTargetType._('response.headers');
+  static const requestHeaders =
+      EditRouteResponseRouteRouteTransformsItemWithTargetType._(
+          'request.headers');
+  static const requestQuery =
+      EditRouteResponseRouteRouteTransformsItemWithTargetType._(
+          'request.query');
+  static const responseHeaders =
+      EditRouteResponseRouteRouteTransformsItemWithTargetType._(
+          'response.headers');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is EditRouteResponseRouteRouteTransformsItemWithTargetType && other.value == value;
+      other is EditRouteResponseRouteRouteTransformsItemWithTargetType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteTransformsItemRequestPathOp {
-
   final String value;
 
   const EditRouteResponseRouteRouteTransformsItemRequestPathOp._(this.value);
 
-  factory EditRouteResponseRouteRouteTransformsItemRequestPathOp.fromJson(String value) =>
-    EditRouteResponseRouteRouteTransformsItemRequestPathOp._(value);
+  factory EditRouteResponseRouteRouteTransformsItemRequestPathOp.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteTransformsItemRequestPathOp._(value);
 
-  static const set = EditRouteResponseRouteRouteTransformsItemRequestPathOp._('set');
+  static const set =
+      EditRouteResponseRouteRouteTransformsItemRequestPathOp._('set');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is EditRouteResponseRouteRouteTransformsItemRequestPathOp && other.value == value;
+      other is EditRouteResponseRouteRouteTransformsItemRequestPathOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EditRouteResponseRouteRouteTransformsItemRequestPathType {
-
   final String value;
 
   const EditRouteResponseRouteRouteTransformsItemRequestPathType._(this.value);
 
-  factory EditRouteResponseRouteRouteTransformsItemRequestPathType.fromJson(String value) =>
-    EditRouteResponseRouteRouteTransformsItemRequestPathType._(value);
+  factory EditRouteResponseRouteRouteTransformsItemRequestPathType.fromJson(
+          String value) =>
+      EditRouteResponseRouteRouteTransformsItemRequestPathType._(value);
 
-  static const requestPath = EditRouteResponseRouteRouteTransformsItemRequestPathType._('request.path');
+  static const requestPath =
+      EditRouteResponseRouteRouteTransformsItemRequestPathType._(
+          'request.path');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is EditRouteResponseRouteRouteTransformsItemRequestPathType && other.value == value;
+      other is EditRouteResponseRouteRouteTransformsItemRequestPathType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EmojiTldNotSupportedCode {
-
   final String value;
 
   const EmojiTldNotSupportedCode._(this.value);
 
-  factory EmojiTldNotSupportedCode.fromJson(String value) => EmojiTldNotSupportedCode._(value);
+  factory EmojiTldNotSupportedCode.fromJson(String value) =>
+      EmojiTldNotSupportedCode._(value);
 
-  static const emojiTldNotSupported = EmojiTldNotSupportedCode._('emoji_tld_not_supported');
+  static const emojiTldNotSupported =
+      EmojiTldNotSupportedCode._('emoji_tld_not_supported');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EmojiTldNotSupportedCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EmojiTldNotSupportedCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class EmojiTldNotSupportedStatus {
-
   final int value;
 
   const EmojiTldNotSupportedStatus._(this.value);
 
-  factory EmojiTldNotSupportedStatus.fromJson(int value) => EmojiTldNotSupportedStatus._(value);
+  factory EmojiTldNotSupportedStatus.fromJson(int value) =>
+      EmojiTldNotSupportedStatus._(value);
 
   static const v400 = EmojiTldNotSupportedStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is EmojiTldNotSupportedStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is EmojiTldNotSupportedStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The grant type, when using x-www-form-urlencoded content type
@@ -238,14 +281,18 @@ enum ExchangeSsoTokenBodyAuthorizationCodeGrantType {
 
   static ExchangeSsoTokenBodyAuthorizationCodeGrantType fromJson(String value) {
     switch (value) {
-      case 'authorization_code': return ExchangeSsoTokenBodyAuthorizationCodeGrantType.authorizationCode;
-      default: throw ArgumentError('Unknown ExchangeSsoTokenBodyAuthorizationCodeGrantType: $value');
+      case 'authorization_code':
+        return ExchangeSsoTokenBodyAuthorizationCodeGrantType.authorizationCode;
+      default:
+        throw ArgumentError(
+            'Unknown ExchangeSsoTokenBodyAuthorizationCodeGrantType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ExchangeSsoTokenBodyAuthorizationCodeGrantType.authorizationCode: return 'authorization_code';
+      case ExchangeSsoTokenBodyAuthorizationCodeGrantType.authorizationCode:
+        return 'authorization_code';
     }
   }
 
@@ -259,14 +306,18 @@ enum ExchangeSsoTokenBodyRefreshTokenGrantType {
 
   static ExchangeSsoTokenBodyRefreshTokenGrantType fromJson(String value) {
     switch (value) {
-      case 'refresh_token': return ExchangeSsoTokenBodyRefreshTokenGrantType.refreshToken;
-      default: throw ArgumentError('Unknown ExchangeSsoTokenBodyRefreshTokenGrantType: $value');
+      case 'refresh_token':
+        return ExchangeSsoTokenBodyRefreshTokenGrantType.refreshToken;
+      default:
+        throw ArgumentError(
+            'Unknown ExchangeSsoTokenBodyRefreshTokenGrantType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ExchangeSsoTokenBodyRefreshTokenGrantType.refreshToken: return 'refresh_token';
+      case ExchangeSsoTokenBodyRefreshTokenGrantType.refreshToken:
+        return 'refresh_token';
     }
   }
 
@@ -275,21 +326,25 @@ enum ExchangeSsoTokenBodyRefreshTokenGrantType {
 }
 
 final class ExpectedPriceMismatchCode {
-
   final String value;
 
   const ExpectedPriceMismatchCode._(this.value);
 
-  factory ExpectedPriceMismatchCode.fromJson(String value) => ExpectedPriceMismatchCode._(value);
+  factory ExpectedPriceMismatchCode.fromJson(String value) =>
+      ExpectedPriceMismatchCode._(value);
 
-  static const expectedPriceMismatch = ExpectedPriceMismatchCode._('expected_price_mismatch');
+  static const expectedPriceMismatch =
+      ExpectedPriceMismatchCode._('expected_price_mismatch');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ExpectedPriceMismatchCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ExpectedPriceMismatchCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

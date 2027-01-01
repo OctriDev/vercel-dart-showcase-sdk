@@ -5,27 +5,36 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(this.value);
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(value);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+          ._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(false);
-  static const true_ = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+          ._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2TrailingSlash &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
@@ -33,18 +42,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfi
   queueV1beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -57,18 +70,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfi
   queueV2beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -81,18 +98,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfi
   scheduleV1beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -101,27 +122,33 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfi
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax._(this.value);
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax.fromJson(String value) =>
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax._(value);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax
+          ._(value);
 
-  static const max = CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax._('max');
+  static const max =
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax
+          ._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax
-      && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
@@ -129,18 +156,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderCon
   queueV1beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -153,18 +184,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderCon
   queueV2beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -177,18 +212,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderCon
   scheduleV1beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -197,27 +236,33 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderCon
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._(this.value);
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax.fromJson(String value) =>
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._(value);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
+          ._(value);
 
-  static const max = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax._('max');
+  static const max =
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
+          ._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
-      && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Event type - must be "queue/v1beta" (REQUIRED)
@@ -225,18 +270,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsV
   queueV1beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v1beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType: $value'
-      );
+      case 'queue/v1beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType.queueV1beta: return 'queue/v1beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaType
+            .queueV1beta:
+        return 'queue/v1beta';
     }
   }
 
@@ -249,18 +298,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsV
   queueV2beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'queue/v2beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType: $value'
-      );
+      case 'queue/v2beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType.queueV2beta: return 'queue/v2beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaType
+            .queueV2beta:
+        return 'queue/v2beta';
     }
   }
 
@@ -273,18 +326,22 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsV
   scheduleV1beta;
 
   static CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'schedule/v1beta': return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta;
-      default: throw ArgumentError(
-        'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType: $value'
-      );
+      case 'schedule/v1beta':
+        return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType.scheduleV1beta: return 'schedule/v1beta';
+      case CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaType
+            .scheduleV1beta:
+        return 'schedule/v1beta';
     }
   }
 
@@ -293,25 +350,31 @@ enum CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsV
 }
 
 final class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._(this.value);
+  const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax.fromJson(String value) =>
-    CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._(value);
+  factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
+          ._(value);
 
-  static const max = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax._('max');
+  static const max =
+      CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
+          ._('max');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax
-      && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDurationMax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

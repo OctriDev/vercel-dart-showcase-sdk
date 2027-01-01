@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class VercelCiNamespace {
   final ClientConfig _config;
   VercelCiNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves Vercel CI settings for a connected repository. Identify the repository with `provider`,
   /// `organizationId`, and `repository`; use `teamId` or `slug` to make the request on behalf of a team. The response
   /// includes whether Vercel CI is enabled and the associated timestamps.
@@ -34,15 +35,14 @@ class VercelCiNamespace {
   /// the request on behalf of a team.
   ///
   /// Update Repository Settings
-  Future<UpdateVercelCiRepositorySettingsResponse>
-      updateRepositorySettings(
-          {required UpdateVercelCiRepositorySettingsProvider provider,
-          required String organizationId,
-          required String repository,
-          required bool ciEnabled,
-          String? teamId,
-          String? slug,
-          RequestOptions? requestOptions}) async {
+  Future<UpdateVercelCiRepositorySettingsResponse> updateRepositorySettings(
+      {required UpdateVercelCiRepositorySettingsProvider provider,
+      required String organizationId,
+      required String repository,
+      required bool ciEnabled,
+      String? teamId,
+      String? slug,
+      RequestOptions? requestOptions}) async {
     return vercel_ci_methods.updateVercelCiRepositorySettings(
       _config,
       provider: provider,
@@ -166,7 +166,9 @@ class VercelCiNamespace {
   Future<CreateVercelCiTaskConfigurationPullRequestResponse>
       createTaskConfigurationPullRequest(
           {required String analysisId,
-          required List<CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem> tasks,
+          required List<
+                  CreateVercelCiTaskConfigurationPullRequestRequestBodyTasksItem>
+              tasks,
           String? teamId,
           String? slug,
           RequestOptions? requestOptions}) async {
@@ -578,5 +580,4 @@ class VercelCiNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

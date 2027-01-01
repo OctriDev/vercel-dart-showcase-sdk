@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope {
   aliasProtectionOverride;
 
-  static GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope fromJson(String value) {
+  static GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+      fromJson(String value) {
     switch (value) {
-      case 'alias-protection-override': return GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope: $value');
+      case 'alias-protection-override':
+        return GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope.aliasProtectionOverride: return 'alias-protection-override';
+      case GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope
+            .aliasProtectionOverride:
+        return 'alias-protection-override';
     }
   }
 
@@ -27,16 +34,22 @@ enum GetAliasResponseProtectionBypassValueAliasProtectionOverrideScope {
 enum GetAliasResponseProtectionBypassValueEmailInviteScope {
   emailInvite;
 
-  static GetAliasResponseProtectionBypassValueEmailInviteScope fromJson(String value) {
+  static GetAliasResponseProtectionBypassValueEmailInviteScope fromJson(
+      String value) {
     switch (value) {
-      case 'email_invite': return GetAliasResponseProtectionBypassValueEmailInviteScope.emailInvite;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueEmailInviteScope: $value');
+      case 'email_invite':
+        return GetAliasResponseProtectionBypassValueEmailInviteScope
+            .emailInvite;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueEmailInviteScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueEmailInviteScope.emailInvite: return 'email_invite';
+      case GetAliasResponseProtectionBypassValueEmailInviteScope.emailInvite:
+        return 'email_invite';
     }
   }
 
@@ -45,264 +58,499 @@ enum GetAliasResponseProtectionBypassValueEmailInviteScope {
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg {
-
   final bool value;
 
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(this.value);
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg.fromJson(bool value) =>
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(value);
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg.fromJson(
+          bool value) =>
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+          value);
 
-  static const false_ = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(false);
-  static const true_ = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(true);
+  static const false_ =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+          false);
+  static const true_ =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg && other.value == value;
+      other
+          is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp {
-
   final String value;
 
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(this.value);
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp.fromJson(String value) =>
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(value);
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp.fromJson(
+          String value) =>
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          value);
 
-  static const eq = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('eq');
-  static const ex = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('ex');
-  static const gt = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('gt');
-  static const gte = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('gte');
-  static const inc = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('inc');
-  static const list = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('list');
-  static const lt = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('lt');
-  static const lte = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('lte');
-  static const neq = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('neq');
-  static const nex = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('nex');
-  static const ninc = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('ninc');
-  static const pre = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('pre');
-  static const re = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('re');
-  static const sub = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('sub');
-  static const suf = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._('suf');
+  static const eq =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'eq');
+  static const ex =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'ex');
+  static const gt =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'gt');
+  static const gte =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'gte');
+  static const inc =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'inc');
+  static const list =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'list');
+  static const lt =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'lt');
+  static const lte =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'lte');
+  static const neq =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'neq');
+  static const nex =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'nex');
+  static const ninc =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'ninc');
+  static const pre =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'pre');
+  static const re =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          're');
+  static const sub =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'sub');
+  static const suf =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp._(
+          'suf');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp && other.value == value;
+      other
+          is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType {
-
   final String value;
 
-  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(this.value);
+  const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType.fromJson(String value) =>
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(value);
+  factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType.fromJson(
+          String value) =>
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          value);
 
-  static const botCategory = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_category');
-  static const botName = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_name');
-  static const botProtection = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_protection');
-  static const botStatus = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('bot_status');
-  static const cookie = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('cookie');
+  static const botCategory =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_category');
+  static const botName =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_name');
+  static const botProtection =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_protection');
+  static const botStatus =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'bot_status');
+  static const cookie =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'cookie');
   static const domainEnvironment =
-    GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('domain_environment');
-  static const environment = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('environment');
-  static const geoAsNumber = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_as_number');
-  static const geoCity = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_city');
-  static const geoContinent = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_continent');
-  static const geoCountry = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_country');
-  static const geoCountryRegion = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('geo_country_region');
-  static const header = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('header');
-  static const host = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('host');
-  static const ipAddress = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ip_address');
-  static const ja3Digest = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ja3_digest');
-  static const ja4Digest = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ja4_digest');
-  static const method = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('method');
-  static const path = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('path');
-  static const protocol = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('protocol');
-  static const query = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('query');
-  static const rateLimitApiId = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('rate_limit_api_id');
-  static const rawPath = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('raw_path');
-  static const region = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('region');
-  static const responseCode = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('response_code');
-  static const route = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('route');
-  static const ruleset = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('ruleset');
-  static const scheme = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('scheme');
-  static const serverAction = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('server_action');
-  static const sharedCondition = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('shared_condition');
-  static const targetPath = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('target_path');
-  static const trafficSource = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('traffic_source');
-  static const trustedSource = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('trusted_source');
-  static const userAgent = GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._('user_agent');
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'domain_environment');
+  static const environment =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'environment');
+  static const geoAsNumber =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_as_number');
+  static const geoCity =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_city');
+  static const geoContinent =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_continent');
+  static const geoCountry =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_country');
+  static const geoCountryRegion =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'geo_country_region');
+  static const header =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'header');
+  static const host =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'host');
+  static const ipAddress =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ip_address');
+  static const ja3Digest =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ja3_digest');
+  static const ja4Digest =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ja4_digest');
+  static const method =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'method');
+  static const path =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'path');
+  static const protocol =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'protocol');
+  static const query =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'query');
+  static const rateLimitApiId =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'rate_limit_api_id');
+  static const rawPath =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'raw_path');
+  static const region =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'region');
+  static const responseCode =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'response_code');
+  static const route =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'route');
+  static const ruleset =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'ruleset');
+  static const scheme =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'scheme');
+  static const serverAction =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'server_action');
+  static const sharedCondition =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'shared_condition');
+  static const targetPath =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'target_path');
+  static const trafficSource =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'traffic_source');
+  static const trustedSource =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'trusted_source');
+  static const userAgent =
+      GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType._(
+          'user_agent');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType && other.value == value;
+      other
+          is GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg {
-
   final bool value;
 
-  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg._(this.value);
+  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg.fromJson(bool value) =>
-    GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg._(value);
+  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg.fromJson(
+          bool value) =>
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg
+          ._(value);
 
-  static const false_ = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg._(false);
-  static const true_ = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg._(true);
+  static const false_ =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg
+          ._(false);
+  static const true_ =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg
-      && other.value == value;
+      other
+          is GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemNeg &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp {
-
   final String value;
 
-  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._(this.value);
+  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp.fromJson(String value) =>
-    GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._(value);
+  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp.fromJson(
+          String value) =>
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._(value);
 
-  static const eq = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('eq');
-  static const ex = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('ex');
-  static const gt = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('gt');
-  static const gte = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('gte');
-  static const inc = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('inc');
-  static const list = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('list');
-  static const lt = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('lt');
-  static const lte = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('lte');
-  static const neq = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('neq');
-  static const nex = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('nex');
-  static const ninc = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('ninc');
-  static const pre = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('pre');
-  static const re = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('re');
-  static const sub = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('sub');
-  static const suf = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp._('suf');
+  static const eq =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('eq');
+  static const ex =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('ex');
+  static const gt =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('gt');
+  static const gte =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('gte');
+  static const inc =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('inc');
+  static const list =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('list');
+  static const lt =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('lt');
+  static const lte =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('lte');
+  static const neq =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('neq');
+  static const nex =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('nex');
+  static const ninc =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('ninc');
+  static const pre =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('pre');
+  static const re =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('re');
+  static const sub =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('sub');
+  static const suf =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
+          ._('suf');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp
-      && other.value == value;
+      other
+          is GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemOp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType {
-
   final String value;
 
-  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._(this.value);
+  const GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._(
+      this.value);
 
-  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType.fromJson(String value) =>
-    GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._(value);
+  factory GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType.fromJson(
+          String value) =>
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._(value);
 
-  static const botCategory = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('bot_category');
-  static const botName = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('bot_name');
-  static const botProtection = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('bot_protection');
-  static const botStatus = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('bot_status');
-  static const cookie = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('cookie');
+  static const botCategory =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('bot_category');
+  static const botName =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('bot_name');
+  static const botProtection =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('bot_protection');
+  static const botStatus =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('bot_status');
+  static const cookie =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('cookie');
   static const domainEnvironment =
-    GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('domain_environment');
-  static const environment = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('environment');
-  static const geoAsNumber = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('geo_as_number');
-  static const geoCity = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('geo_city');
-  static const geoContinent = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('geo_continent');
-  static const geoCountry = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('geo_country');
-  static const geoCountryRegion = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('geo_country_region');
-  static const header = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('header');
-  static const host = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('host');
-  static const ipAddress = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('ip_address');
-  static const ja3Digest = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('ja3_digest');
-  static const ja4Digest = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('ja4_digest');
-  static const method = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('method');
-  static const path = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('path');
-  static const protocol = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('protocol');
-  static const query = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('query');
-  static const rateLimitApiId = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('rate_limit_api_id');
-  static const rawPath = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('raw_path');
-  static const region = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('region');
-  static const responseCode = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('response_code');
-  static const route = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('route');
-  static const ruleset = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('ruleset');
-  static const scheme = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('scheme');
-  static const serverAction = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('server_action');
-  static const sharedCondition = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('shared_condition');
-  static const targetPath = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('target_path');
-  static const trafficSource = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('traffic_source');
-  static const trustedSource = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('trusted_source');
-  static const userAgent = GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType._('user_agent');
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('domain_environment');
+  static const environment =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('environment');
+  static const geoAsNumber =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('geo_as_number');
+  static const geoCity =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('geo_city');
+  static const geoContinent =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('geo_continent');
+  static const geoCountry =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('geo_country');
+  static const geoCountryRegion =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('geo_country_region');
+  static const header =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('header');
+  static const host =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('host');
+  static const ipAddress =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('ip_address');
+  static const ja3Digest =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('ja3_digest');
+  static const ja4Digest =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('ja4_digest');
+  static const method =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('method');
+  static const path =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('path');
+  static const protocol =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('protocol');
+  static const query =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('query');
+  static const rateLimitApiId =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('rate_limit_api_id');
+  static const rawPath =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('raw_path');
+  static const region =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('region');
+  static const responseCode =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('response_code');
+  static const route =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('route');
+  static const ruleset =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('ruleset');
+  static const scheme =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('scheme');
+  static const serverAction =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('server_action');
+  static const sharedCondition =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('shared_condition');
+  static const targetPath =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('target_path');
+  static const trafficSource =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('traffic_source');
+  static const trustedSource =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('trusted_source');
+  static const userAgent =
+      GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
+          ._('user_agent');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType
-      && other.value == value;
+      other
+          is GetConditionalBypassResponseWithPaginationResultItemConditionGroupItemConditionsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType {
-
   final String value;
 
-  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType._(this.value);
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType._(
+      this.value);
 
-  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType.fromJson(String value) =>
-    GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType._(value);
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType.fromJson(
+          String value) =>
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType
+          ._(value);
 
-  static const string = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType._('string');
+  static const string =
+      GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType
+          ._('string');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType
-      && other.value == value;
+      other
+          is GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

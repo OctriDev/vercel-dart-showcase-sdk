@@ -15,11 +15,15 @@ class GetProjectEnvResponseWithInternalContentHint implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final GetProjectEnvResponseWithInternalContentHintInternalContentHint? internalContentHint;
+  final GetProjectEnvResponseWithInternalContentHintInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final GetProjectEnvResponseWithInternalContentHintTarget? target;
@@ -27,6 +31,7 @@ class GetProjectEnvResponseWithInternalContentHint implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final GetProjectEnvResponseWithInternalContentHintVisibility? visibility;
@@ -67,7 +72,8 @@ class GetProjectEnvResponseWithInternalContentHint implements SdkJsonModel {
     String? edgeConfigTokenId,
     String? gitBranch,
     String? id,
-    GetProjectEnvResponseWithInternalContentHintInternalContentHint? internalContentHint,
+    GetProjectEnvResponseWithInternalContentHintInternalContentHint?
+        internalContentHint,
     String key,
     String? legacyValue,
     String? sunsetSecretId,
@@ -101,114 +107,170 @@ class GetProjectEnvResponseWithInternalContentHint implements SdkJsonModel {
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithInternalContentHint(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as GetProjectEnvResponseWithInternalContentHintContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as GetProjectEnvResponseWithInternalContentHintDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    )
-      ? this.internalContentHint
-      : internalContentHint as GetProjectEnvResponseWithInternalContentHintInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetProjectEnvResponseWithInternalContentHintTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectEnvResponseWithInternalContentHintType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as GetProjectEnvResponseWithInternalContentHintVisibility?,
-  );
+  }) =>
+      GetProjectEnvResponseWithInternalContentHint(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint
+                as GetProjectEnvResponseWithInternalContentHintContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted
+                as GetProjectEnvResponseWithInternalContentHintDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as GetProjectEnvResponseWithInternalContentHintInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as GetProjectEnvResponseWithInternalContentHintTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectEnvResponseWithInternalContentHintType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility
+                as GetProjectEnvResponseWithInternalContentHintVisibility?,
+      );
 
-  factory GetProjectEnvResponseWithInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithInternalContentHint(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? GetProjectEnvResponseWithInternalContentHintContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? GetProjectEnvResponseWithInternalContentHintDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? GetProjectEnvResponseWithInternalContentHintInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? GetProjectEnvResponseWithInternalContentHintTarget.fromJson(json['target']) : null,
-    type: sdkRequired<GetProjectEnvResponseWithInternalContentHintType>(
-      json['type'] != null ? GetProjectEnvResponseWithInternalContentHintType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? GetProjectEnvResponseWithInternalContentHintVisibility.fromJson(json['visibility'] as String)
-      : null,
-  ), json);
+  factory GetProjectEnvResponseWithInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithInternalContentHint(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? GetProjectEnvResponseWithInternalContentHintContentHint
+                    .fromJson(json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? GetProjectEnvResponseWithInternalContentHintDecrypted
+                    .fromJson(json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? GetProjectEnvResponseWithInternalContentHintInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? GetProjectEnvResponseWithInternalContentHintTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<GetProjectEnvResponseWithInternalContentHintType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithInternalContentHintType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? GetProjectEnvResponseWithInternalContentHintVisibility
+                    .fromJson(json['visibility'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+      };
 }
 
 sealed class GetProjectEnvResponse extends SdkUnion {
@@ -216,34 +278,41 @@ sealed class GetProjectEnvResponse extends SdkUnion {
   factory GetProjectEnvResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetProjectEnvResponse>(json, [
-        () => GetProjectEnvResponseWithoutValueModel(GetProjectEnvResponseWithoutValue.fromJson(json)),
+        () => GetProjectEnvResponseWithoutValueModel(
+            GetProjectEnvResponseWithoutValue.fromJson(json)),
         () => GetProjectEnvResponseWithValueAndDecryptedModel(
-          GetProjectEnvResponseWithValueAndDecrypted.fromJson(json)
-        ),
+            GetProjectEnvResponseWithValueAndDecrypted.fromJson(json)),
         () => GetProjectEnvResponseWithInternalContentHintModel(
-          GetProjectEnvResponseWithInternalContentHint.fromJson(json)
-        ),
+            GetProjectEnvResponseWithInternalContentHint.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for GetProjectEnvResponse");
   }
 }
 
-final class GetProjectEnvResponseWithoutValueModel extends GetProjectEnvResponse {
+final class GetProjectEnvResponseWithoutValueModel
+    extends GetProjectEnvResponse {
   final GetProjectEnvResponseWithoutValue value;
   const GetProjectEnvResponseWithoutValueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetProjectEnvResponseWithValueAndDecryptedModel extends GetProjectEnvResponse {
+final class GetProjectEnvResponseWithValueAndDecryptedModel
+    extends GetProjectEnvResponse {
   final GetProjectEnvResponseWithValueAndDecrypted value;
   const GetProjectEnvResponseWithValueAndDecryptedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetProjectEnvResponseWithInternalContentHintModel extends GetProjectEnvResponse {
+final class GetProjectEnvResponseWithInternalContentHintModel
+    extends GetProjectEnvResponse {
   final GetProjectEnvResponseWithInternalContentHint value;
   const GetProjectEnvResponseWithInternalContentHintModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

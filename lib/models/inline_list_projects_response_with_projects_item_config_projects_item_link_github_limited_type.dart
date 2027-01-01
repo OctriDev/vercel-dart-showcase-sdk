@@ -8,18 +8,22 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGi
   githubLimited;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'github-limited': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType.githubLimited;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType: $value'
-      );
+      case 'github-limited':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType
+            .githubLimited;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType.githubLimited: return 'github-limited';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubLimitedType
+            .githubLimited:
+        return 'github-limited';
     }
   }
 
@@ -28,46 +32,58 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGi
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType {
   githubCustomHost;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'github-custom-host': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType.githubCustomHost;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType: $value'
-      );
+      case 'github-custom-host':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType
+            .githubCustomHost;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType.githubCustomHost: return 'github-custom-host';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGithubCustomHostType
+            .githubCustomHost:
+        return 'github-custom-host';
     }
   }
 
@@ -76,45 +92,58 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGi
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType {
   gitlab;
 
-  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType fromJson(String value) {
+  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType
+      fromJson(String value) {
     switch (value) {
-      case 'gitlab': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType.gitlab;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType: $value'
-      );
+      case 'gitlab':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType
+            .gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType.gitlab: return 'gitlab';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGitlabType
+            .gitlab:
+        return 'gitlab';
     }
   }
 
@@ -123,45 +152,58 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkGi
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType {
   bitbucket;
 
-  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType fromJson(String value) {
+  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType
+      fromJson(String value) {
     switch (value) {
-      case 'bitbucket': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType.bitbucket;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType: $value'
-      );
+      case 'bitbucket':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType
+            .bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType.bitbucket: return 'bitbucket';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBitbucketType
+            .bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -170,45 +212,58 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkBi
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType {
   vercel;
 
-  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType fromJson(String value) {
+  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType
+      fromJson(String value) {
     switch (value) {
-      case 'vercel': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType.vercel;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType: $value'
-      );
+      case 'vercel':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType
+            .vercel;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType.vercel: return 'vercel';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVercelType
+            .vercel:
+        return 'vercel';
     }
   }
 
@@ -217,45 +272,58 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkVe
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Sourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type {
   v0;
 
-  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type fromJson(String value) {
+  static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type
+      fromJson(String value) {
     switch (value) {
-      case 'v0': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type.v0;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type: $value'
-      );
+      case 'v0':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type
+            .v0;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type.v0: return 'v0';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0Type
+            .v0:
+        return 'v0';
     }
   }
 
@@ -264,46 +332,58 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkV0
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType {
   cursorOrigin;
 
   static ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'cursor-origin': return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError(
-        'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType: $value'
-      );
+      case 'cursor-origin':
+        return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType
+            .cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCursorOriginType
+            .cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -313,25 +393,31 @@ enum ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLinkCu
 
 /// Whether microfrontends are enabled for this project.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled
+          ._(value);
 
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled._(true);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultAppEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

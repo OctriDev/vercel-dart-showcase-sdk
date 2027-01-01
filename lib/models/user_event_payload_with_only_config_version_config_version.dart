@@ -3,25 +3,35 @@
 
 part of 'user.dart';
 
-sealed class UserEventPayloadWithOnlyConfigVersionConfigVersion extends SdkUnion {
+sealed class UserEventPayloadWithOnlyConfigVersionConfigVersion
+    extends SdkUnion {
   const UserEventPayloadWithOnlyConfigVersionConfigVersion();
-  factory UserEventPayloadWithOnlyConfigVersionConfigVersion.fromJson(Object? json) {
-    if (json is String) { return UserEventPayloadWithOnlyConfigVersionConfigVersionString(json); }
-    if (json is num) { return UserEventPayloadWithOnlyConfigVersionConfigVersionDouble(json.toDouble()); }
-    throw FormatException("No variant matched for UserEventPayloadWithOnlyConfigVersionConfigVersion");
+  factory UserEventPayloadWithOnlyConfigVersionConfigVersion.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UserEventPayloadWithOnlyConfigVersionConfigVersionString(json);
+    }
+    if (json is num) {
+      return UserEventPayloadWithOnlyConfigVersionConfigVersionDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithOnlyConfigVersionConfigVersion");
   }
 }
 
 final class UserEventPayloadWithOnlyConfigVersionConfigVersionString
-  extends UserEventPayloadWithOnlyConfigVersionConfigVersion {
+    extends UserEventPayloadWithOnlyConfigVersionConfigVersion {
   final String value;
   const UserEventPayloadWithOnlyConfigVersionConfigVersionString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithOnlyConfigVersionConfigVersionDouble
-  extends UserEventPayloadWithOnlyConfigVersionConfigVersion {
+    extends UserEventPayloadWithOnlyConfigVersionConfigVersion {
   final double value;
   const UserEventPayloadWithOnlyConfigVersionConfigVersionDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

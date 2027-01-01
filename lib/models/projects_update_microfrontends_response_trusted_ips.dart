@@ -3,11 +3,13 @@
 
 part of 'projects_update_microfrontends.dart';
 
-class UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
+class UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem({this.note, required this.value});
+  const UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem(
+      {this.note, required this.value});
 
   UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem Function({
     String? note,
@@ -17,28 +19,36 @@ class UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem implement
   UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-class UpdateMicrofrontendsResponseTrustedIpsWithAddresses implements SdkJsonModel {
-  final List<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem> addresses;
-  final UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType deploymentType;
-  final UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode protectionMode;
+class UpdateMicrofrontendsResponseTrustedIpsWithAddresses
+    implements SdkJsonModel {
+  final List<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem>
+      addresses;
+  final UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType
+      deploymentType;
+  final UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode
+      protectionMode;
 
   const UpdateMicrofrontendsResponseTrustedIpsWithAddresses({
     required this.addresses,
@@ -47,123 +57,163 @@ class UpdateMicrofrontendsResponseTrustedIpsWithAddresses implements SdkJsonMode
   });
 
   UpdateMicrofrontendsResponseTrustedIpsWithAddresses Function({
-    List<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem> addresses,
-    UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType deploymentType,
-    UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode protectionMode,
+    List<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem>
+        addresses,
+    UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType
+        deploymentType,
+    UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode
+        protectionMode,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseTrustedIpsWithAddresses _copyWith({
     Object? addresses = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
     Object? protectionMode = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTrustedIpsWithAddresses(
-    addresses: identical(
-      addresses,
-      sdkOmittedValue,
-    ) ? this.addresses : addresses as List<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem>,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType,
-    protectionMode: identical(
-      protectionMode,
-      sdkOmittedValue,
-    ) ? this.protectionMode : protectionMode as UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseTrustedIpsWithAddresses(
+        addresses: identical(
+          addresses,
+          sdkOmittedValue,
+        )
+            ? this.addresses
+            : addresses as List<
+                UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem>,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType,
+        protectionMode: identical(
+          protectionMode,
+          sdkOmittedValue,
+        )
+            ? this.protectionMode
+            : protectionMode
+                as UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode,
+      );
 
-  factory UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedIpsWithAddresses(
-    addresses: sdkRequired<List<UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem>>(
-      (json['addresses'] as List?)?.map(
-        (e) => UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'addresses',
-    ),
-    deploymentType: sdkRequired<UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType>(
-      json['deploymentType'] != null
-        ? UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-    protectionMode: sdkRequired<UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode>(
-      json['protectionMode'] != null
-        ? UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode.fromJson(json['protectionMode'] as String)
-        : null,
-      'protectionMode',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedIpsWithAddresses(
+            addresses: sdkRequired<
+                List<
+                    UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem>>(
+              (json['addresses'] as List?)
+                  ?.map((e) =>
+                      UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'addresses',
+            ),
+            deploymentType: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType>(
+              json['deploymentType'] != null
+                  ? UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+            protectionMode: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode>(
+              json['protectionMode'] != null
+                  ? UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode
+                      .fromJson(json['protectionMode'] as String)
+                  : null,
+              'protectionMode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'addresses': addresses.map((item) => item.toJson()).toList(),
-    'deploymentType': deploymentType.toJson(),
-    'protectionMode': protectionMode.toJson(),
-  };
+        'addresses': addresses.map((item) => item.toJson()).toList(),
+        'deploymentType': deploymentType.toJson(),
+        'protectionMode': protectionMode.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType;
+class UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+      deploymentType;
 
-  const UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType({required this.deploymentType});
+  const UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType(
+      {required this.deploymentType});
 
-  UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType Function({
-    UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType Function(
+      {UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
-  );
+  UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
+      );
 
-  factory UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: sdkRequired<UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
-      json['deploymentType'] != null
-        ? UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType(
+            deploymentType: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
+              json['deploymentType'] != null
+                  ? UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 sealed class UpdateMicrofrontendsResponseTrustedIps extends SdkUnion {
   const UpdateMicrofrontendsResponseTrustedIps();
   factory UpdateMicrofrontendsResponseTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateMicrofrontendsResponseTrustedIps>(json, [
+      final closest =
+          sdkClosestMember<UpdateMicrofrontendsResponseTrustedIps>(json, [
         () => UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel(
-          UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(json)),
         () => UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel(
-          UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseTrustedIps");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseTrustedIps");
   }
 }
 
-final class UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel extends UpdateMicrofrontendsResponseTrustedIps {
+final class UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel
+    extends UpdateMicrofrontendsResponseTrustedIps {
   final UpdateMicrofrontendsResponseTrustedIpsWithAddresses value;
   const UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel
-  extends UpdateMicrofrontendsResponseTrustedIps {
+    extends UpdateMicrofrontendsResponseTrustedIps {
   final UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType value;
-  const UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,26 +5,30 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateProjectResponseLinkGithubLimitedSourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkGithubLimitedSourceless._(this.value);
 
-  factory UpdateProjectResponseLinkGithubLimitedSourceless.fromJson(bool value) =>
-    UpdateProjectResponseLinkGithubLimitedSourceless._(value);
+  factory UpdateProjectResponseLinkGithubLimitedSourceless.fromJson(
+          bool value) =>
+      UpdateProjectResponseLinkGithubLimitedSourceless._(value);
 
-  static const false_ = UpdateProjectResponseLinkGithubLimitedSourceless._(false);
+  static const false_ =
+      UpdateProjectResponseLinkGithubLimitedSourceless._(false);
   static const true_ = UpdateProjectResponseLinkGithubLimitedSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseLinkGithubLimitedSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLinkGithubLimitedSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkGithubLimitedType {
@@ -32,14 +36,18 @@ enum UpdateProjectResponseLinkGithubLimitedType {
 
   static UpdateProjectResponseLinkGithubLimitedType fromJson(String value) {
     switch (value) {
-      case 'github-limited': return UpdateProjectResponseLinkGithubLimitedType.githubLimited;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkGithubLimitedType: $value');
+      case 'github-limited':
+        return UpdateProjectResponseLinkGithubLimitedType.githubLimited;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseLinkGithubLimitedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkGithubLimitedType.githubLimited: return 'github-limited';
+      case UpdateProjectResponseLinkGithubLimitedType.githubLimited:
+        return 'github-limited';
     }
   }
 
@@ -48,27 +56,31 @@ enum UpdateProjectResponseLinkGithubLimitedType {
 }
 
 final class UpdateProjectResponseLinkGithubCustomHostSourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkGithubCustomHostSourceless._(this.value);
 
-  factory UpdateProjectResponseLinkGithubCustomHostSourceless.fromJson(bool value) =>
-    UpdateProjectResponseLinkGithubCustomHostSourceless._(value);
+  factory UpdateProjectResponseLinkGithubCustomHostSourceless.fromJson(
+          bool value) =>
+      UpdateProjectResponseLinkGithubCustomHostSourceless._(value);
 
-  static const false_ = UpdateProjectResponseLinkGithubCustomHostSourceless._(false);
-  static const true_ = UpdateProjectResponseLinkGithubCustomHostSourceless._(true);
+  static const false_ =
+      UpdateProjectResponseLinkGithubCustomHostSourceless._(false);
+  static const true_ =
+      UpdateProjectResponseLinkGithubCustomHostSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseLinkGithubCustomHostSourceless && other.value == value;
+      other is UpdateProjectResponseLinkGithubCustomHostSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkGithubCustomHostType {
@@ -76,14 +88,18 @@ enum UpdateProjectResponseLinkGithubCustomHostType {
 
   static UpdateProjectResponseLinkGithubCustomHostType fromJson(String value) {
     switch (value) {
-      case 'github-custom-host': return UpdateProjectResponseLinkGithubCustomHostType.githubCustomHost;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkGithubCustomHostType: $value');
+      case 'github-custom-host':
+        return UpdateProjectResponseLinkGithubCustomHostType.githubCustomHost;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseLinkGithubCustomHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkGithubCustomHostType.githubCustomHost: return 'github-custom-host';
+      case UpdateProjectResponseLinkGithubCustomHostType.githubCustomHost:
+        return 'github-custom-host';
     }
   }
 
@@ -92,26 +108,28 @@ enum UpdateProjectResponseLinkGithubCustomHostType {
 }
 
 final class UpdateProjectResponseLinkGitlabSourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkGitlabSourceless._(this.value);
 
   factory UpdateProjectResponseLinkGitlabSourceless.fromJson(bool value) =>
-    UpdateProjectResponseLinkGitlabSourceless._(value);
+      UpdateProjectResponseLinkGitlabSourceless._(value);
 
   static const false_ = UpdateProjectResponseLinkGitlabSourceless._(false);
   static const true_ = UpdateProjectResponseLinkGitlabSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseLinkGitlabSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLinkGitlabSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkGitlabType {
@@ -119,14 +137,18 @@ enum UpdateProjectResponseLinkGitlabType {
 
   static UpdateProjectResponseLinkGitlabType fromJson(String value) {
     switch (value) {
-      case 'gitlab': return UpdateProjectResponseLinkGitlabType.gitlab;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkGitlabType: $value');
+      case 'gitlab':
+        return UpdateProjectResponseLinkGitlabType.gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseLinkGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkGitlabType.gitlab: return 'gitlab';
+      case UpdateProjectResponseLinkGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -135,26 +157,28 @@ enum UpdateProjectResponseLinkGitlabType {
 }
 
 final class UpdateProjectResponseLinkBitbucketSourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkBitbucketSourceless._(this.value);
 
   factory UpdateProjectResponseLinkBitbucketSourceless.fromJson(bool value) =>
-    UpdateProjectResponseLinkBitbucketSourceless._(value);
+      UpdateProjectResponseLinkBitbucketSourceless._(value);
 
   static const false_ = UpdateProjectResponseLinkBitbucketSourceless._(false);
   static const true_ = UpdateProjectResponseLinkBitbucketSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseLinkBitbucketSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLinkBitbucketSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkBitbucketType {
@@ -162,14 +186,18 @@ enum UpdateProjectResponseLinkBitbucketType {
 
   static UpdateProjectResponseLinkBitbucketType fromJson(String value) {
     switch (value) {
-      case 'bitbucket': return UpdateProjectResponseLinkBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkBitbucketType: $value');
+      case 'bitbucket':
+        return UpdateProjectResponseLinkBitbucketType.bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseLinkBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkBitbucketType.bitbucket: return 'bitbucket';
+      case UpdateProjectResponseLinkBitbucketType.bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -178,26 +206,28 @@ enum UpdateProjectResponseLinkBitbucketType {
 }
 
 final class UpdateProjectResponseLinkVercelSourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkVercelSourceless._(this.value);
 
   factory UpdateProjectResponseLinkVercelSourceless.fromJson(bool value) =>
-    UpdateProjectResponseLinkVercelSourceless._(value);
+      UpdateProjectResponseLinkVercelSourceless._(value);
 
   static const false_ = UpdateProjectResponseLinkVercelSourceless._(false);
   static const true_ = UpdateProjectResponseLinkVercelSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseLinkVercelSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkVercelType {
@@ -205,14 +235,18 @@ enum UpdateProjectResponseLinkVercelType {
 
   static UpdateProjectResponseLinkVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return UpdateProjectResponseLinkVercelType.vercel;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkVercelType: $value');
+      case 'vercel':
+        return UpdateProjectResponseLinkVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkVercelType.vercel: return 'vercel';
+      case UpdateProjectResponseLinkVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -221,24 +255,27 @@ enum UpdateProjectResponseLinkVercelType {
 }
 
 final class UpdateProjectResponseLinkV0Sourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkV0Sourceless._(this.value);
 
-  factory UpdateProjectResponseLinkV0Sourceless.fromJson(bool value) => UpdateProjectResponseLinkV0Sourceless._(value);
+  factory UpdateProjectResponseLinkV0Sourceless.fromJson(bool value) =>
+      UpdateProjectResponseLinkV0Sourceless._(value);
 
   static const false_ = UpdateProjectResponseLinkV0Sourceless._(false);
   static const true_ = UpdateProjectResponseLinkV0Sourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateProjectResponseLinkV0Sourceless && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLinkV0Sourceless && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkV0Type {
@@ -246,14 +283,17 @@ enum UpdateProjectResponseLinkV0Type {
 
   static UpdateProjectResponseLinkV0Type fromJson(String value) {
     switch (value) {
-      case 'v0': return UpdateProjectResponseLinkV0Type.v0;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkV0Type: $value');
+      case 'v0':
+        return UpdateProjectResponseLinkV0Type.v0;
+      default:
+        throw ArgumentError('Unknown UpdateProjectResponseLinkV0Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkV0Type.v0: return 'v0';
+      case UpdateProjectResponseLinkV0Type.v0:
+        return 'v0';
     }
   }
 
@@ -262,26 +302,30 @@ enum UpdateProjectResponseLinkV0Type {
 }
 
 final class UpdateProjectResponseLinkCursorOriginSourceless {
-
   final bool value;
 
   const UpdateProjectResponseLinkCursorOriginSourceless._(this.value);
 
-  factory UpdateProjectResponseLinkCursorOriginSourceless.fromJson(bool value) =>
-    UpdateProjectResponseLinkCursorOriginSourceless._(value);
+  factory UpdateProjectResponseLinkCursorOriginSourceless.fromJson(
+          bool value) =>
+      UpdateProjectResponseLinkCursorOriginSourceless._(value);
 
-  static const false_ = UpdateProjectResponseLinkCursorOriginSourceless._(false);
+  static const false_ =
+      UpdateProjectResponseLinkCursorOriginSourceless._(false);
   static const true_ = UpdateProjectResponseLinkCursorOriginSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateProjectResponseLinkCursorOriginSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateProjectResponseLinkCursorOriginSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseLinkCursorOriginType {
@@ -289,14 +333,18 @@ enum UpdateProjectResponseLinkCursorOriginType {
 
   static UpdateProjectResponseLinkCursorOriginType fromJson(String value) {
     switch (value) {
-      case 'cursor-origin': return UpdateProjectResponseLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown UpdateProjectResponseLinkCursorOriginType: $value');
+      case 'cursor-origin':
+        return UpdateProjectResponseLinkCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case UpdateProjectResponseLinkCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 

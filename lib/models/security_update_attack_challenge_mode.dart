@@ -3,7 +3,8 @@
 
 part of 'security_update.dart';
 
-class UpdateAttackChallengeModeBodyWithAttackModeActiveUntil implements SdkJsonModel {
+class UpdateAttackChallengeModeBodyWithAttackModeActiveUntil
+    implements SdkJsonModel {
   final String projectId;
   final bool attackModeEnabled;
   final double attackModeActiveUntil;
@@ -24,37 +25,50 @@ class UpdateAttackChallengeModeBodyWithAttackModeActiveUntil implements SdkJsonM
     Object? projectId = sdkOmittedValue,
     Object? attackModeEnabled = sdkOmittedValue,
     Object? attackModeActiveUntil = sdkOmittedValue,
-  }) => UpdateAttackChallengeModeBodyWithAttackModeActiveUntil(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    attackModeEnabled: identical(
-      attackModeEnabled,
-      sdkOmittedValue,
-    ) ? this.attackModeEnabled : attackModeEnabled as bool,
-    attackModeActiveUntil: identical(
-      attackModeActiveUntil,
-      sdkOmittedValue,
-    ) ? this.attackModeActiveUntil : attackModeActiveUntil as double,
-  );
+  }) =>
+      UpdateAttackChallengeModeBodyWithAttackModeActiveUntil(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        attackModeEnabled: identical(
+          attackModeEnabled,
+          sdkOmittedValue,
+        )
+            ? this.attackModeEnabled
+            : attackModeEnabled as bool,
+        attackModeActiveUntil: identical(
+          attackModeActiveUntil,
+          sdkOmittedValue,
+        )
+            ? this.attackModeActiveUntil
+            : attackModeActiveUntil as double,
+      );
 
-  factory UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateAttackChallengeModeBodyWithAttackModeActiveUntil(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    attackModeEnabled: sdkRequired<bool>(json['attackModeEnabled'] as bool?, 'attackModeEnabled'),
-    attackModeActiveUntil: sdkRequired<double>(
-      (json['attackModeActiveUntil'] as num?)?.toDouble(),
-      'attackModeActiveUntil',
-    ),
-  ), json);
+  factory UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateAttackChallengeModeBodyWithAttackModeActiveUntil(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            attackModeEnabled: sdkRequired<bool>(
+                json['attackModeEnabled'] as bool?, 'attackModeEnabled'),
+            attackModeActiveUntil: sdkRequired<double>(
+              (json['attackModeActiveUntil'] as num?)?.toDouble(),
+              'attackModeActiveUntil',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'attackModeEnabled': attackModeEnabled,
-    'attackModeActiveUntil': attackModeActiveUntil,
-  };
+        'projectId': projectId,
+        'attackModeEnabled': attackModeEnabled,
+        'attackModeActiveUntil': attackModeActiveUntil,
+      };
 }
 
-class UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled implements SdkJsonModel {
+class UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled
+    implements SdkJsonModel {
   final String projectId;
   final bool attackModeEnabled;
 
@@ -71,25 +85,35 @@ class UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled impleme
   UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? attackModeEnabled = sdkOmittedValue,
-  }) => UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    attackModeEnabled: identical(
-      attackModeEnabled,
-      sdkOmittedValue,
-    ) ? this.attackModeEnabled : attackModeEnabled as bool,
-  );
+  }) =>
+      UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        attackModeEnabled: identical(
+          attackModeEnabled,
+          sdkOmittedValue,
+        )
+            ? this.attackModeEnabled
+            : attackModeEnabled as bool,
+      );
 
-  factory UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    attackModeEnabled: sdkRequired<bool>(json['attackModeEnabled'] as bool?, 'attackModeEnabled'),
-  ), json);
+  factory UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            attackModeEnabled: sdkRequired<bool>(
+                json['attackModeEnabled'] as bool?, 'attackModeEnabled'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'attackModeEnabled': attackModeEnabled,
-  };
+        'projectId': projectId,
+        'attackModeEnabled': attackModeEnabled,
+      };
 }
 
 sealed class UpdateAttackChallengeModeBody extends SdkUnion {
@@ -98,26 +122,34 @@ sealed class UpdateAttackChallengeModeBody extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateAttackChallengeModeBody>(json, [
         () => UpdateAttackChallengeModeBodyWithActiveUntil(
-          UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(json)
-        ),
+            UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(
+                json)),
         () => UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled(
-          UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled.fromJson(json)
-        ),
+            UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateAttackChallengeModeBody");
+    throw FormatException(
+        "No variant matched for UpdateAttackChallengeModeBody");
   }
 }
 
-final class UpdateAttackChallengeModeBodyWithActiveUntil extends UpdateAttackChallengeModeBody {
+final class UpdateAttackChallengeModeBodyWithActiveUntil
+    extends UpdateAttackChallengeModeBody {
   final UpdateAttackChallengeModeBodyWithAttackModeActiveUntil value;
   const UpdateAttackChallengeModeBodyWithActiveUntil(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled extends UpdateAttackChallengeModeBody {
-  final UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled value;
+final class UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled
+    extends UpdateAttackChallengeModeBody {
+  final UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled
+      value;
   const UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,25 +7,31 @@ sealed class UpdateProjectResponseSecurityLogHeaders extends SdkUnion {
   const UpdateProjectResponseSecurityLogHeaders();
   factory UpdateProjectResponseSecurityLogHeaders.fromJson(Object? json) {
     if (json is List) {
-      return UpdateProjectResponseSecurityLogHeadersList(json.map((item) => item as String).toList());
+      return UpdateProjectResponseSecurityLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return UpdateProjectResponseSecurityLogHeadersPresetModel(
-        UpdateProjectResponseSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          UpdateProjectResponseSecurityLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateProjectResponseSecurityLogHeaders");
+    throw FormatException(
+        "No variant matched for UpdateProjectResponseSecurityLogHeaders");
   }
 }
 
-final class UpdateProjectResponseSecurityLogHeadersList extends UpdateProjectResponseSecurityLogHeaders {
+final class UpdateProjectResponseSecurityLogHeadersList
+    extends UpdateProjectResponseSecurityLogHeaders {
   final List<String> value;
   const UpdateProjectResponseSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateProjectResponseSecurityLogHeadersPresetModel extends UpdateProjectResponseSecurityLogHeaders {
+final class UpdateProjectResponseSecurityLogHeadersPresetModel
+    extends UpdateProjectResponseSecurityLogHeaders {
   final UpdateProjectResponseSecurityLogHeadersPreset value;
   const UpdateProjectResponseSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

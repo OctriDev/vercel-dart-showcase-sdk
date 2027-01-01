@@ -5,336 +5,456 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction
+          ._(value);
 
-  static const challenge = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction._('challenge');
-  static const deny = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction._('deny');
-  static const log = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction._('log');
+  static const challenge =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction
+          ._('challenge');
+  static const deny =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction
+          ._('deny');
+  static const log =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction
+          ._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._(value);
 
-  static const challenge = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction._('challenge');
-  static const deny = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction._('deny');
-  static const log = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction._('log');
+  static const challenge =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._('challenge');
+  static const deny =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._('deny');
+  static const log =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction
+          ._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._(value);
 
-  static const challenge = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction._('challenge');
-  static const deny = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction._('deny');
-  static const log = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction._('log');
+  static const challenge =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._('challenge');
+  static const deny =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._('deny');
+  static const log =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction
+          ._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether Page Integrity is enabled for this project. Used by the metadata service to gate DynamoDB lookups against
 /// the page-integrity-inventory table.
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._(value);
 
-  static const allow = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('allow');
-  static const bypass = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('bypass');
-  static const challenge = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('challenge');
-  static const deny = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('deny');
-  static const log = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('log');
-  static const rateLimit = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('rate_limit');
-  static const redirect = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction._('redirect');
+  static const allow =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('allow');
+  static const bypass =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('bypass');
+  static const challenge =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('challenge');
+  static const deny =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('deny');
+  static const log =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('log');
+  static const rateLimit =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('rate_limit');
+  static const redirect =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+          ._('redirect');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
+          ._(value);
 
-  static const fixedWindow = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo._('fixed_window');
-  static const tokenBucket = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo._('token_bucket');
+  static const fixedWindow =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
+          ._('fixed_window');
+  static const tokenBucket =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
+          ._('token_bucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemServerlessFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSkipGitConnectDuringLink &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

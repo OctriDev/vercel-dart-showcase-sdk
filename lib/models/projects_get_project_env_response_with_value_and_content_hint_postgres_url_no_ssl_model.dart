@@ -4,22 +4,31 @@
 part of 'projects_get.dart';
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel
-  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
-  final GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString value;
-  const GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString
+      value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

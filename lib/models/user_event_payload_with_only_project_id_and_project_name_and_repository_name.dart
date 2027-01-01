@@ -4,7 +4,8 @@
 part of 'user.dart';
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName implements SdkJsonModel {
+class UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName
+    implements SdkJsonModel {
   final String projectId;
   final String projectName;
   final String repositoryName;
@@ -25,25 +26,38 @@ class UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName implement
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? repositoryName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+      );
 
-  factory UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'repositoryName': repositoryName,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'repositoryName': repositoryName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -76,30 +90,47 @@ class UserEventPayloadWithDigest implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? reference = sdkOmittedValue,
     Object? repositoryName = sdkOmittedValue,
-  }) => UserEventPayloadWithDigest(
-    digest: identical(digest, sdkOmittedValue) ? this.digest : digest as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    reference: identical(reference, sdkOmittedValue) ? this.reference : reference as String,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-  );
+  }) =>
+      UserEventPayloadWithDigest(
+        digest:
+            identical(digest, sdkOmittedValue) ? this.digest : digest as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        reference: identical(reference, sdkOmittedValue)
+            ? this.reference
+            : reference as String,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+      );
 
-  factory UserEventPayloadWithDigest.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithDigest(
-    digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    reference: sdkRequired<String>(json['reference'] as String?, 'reference'),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-  ), json);
+  factory UserEventPayloadWithDigest.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithDigest(
+            digest: sdkRequired<String>(json['digest'] as String?, 'digest'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            reference:
+                sdkRequired<String>(json['reference'] as String?, 'reference'),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'digest': digest,
-    'projectId': projectId,
-    'projectName': projectName,
-    'reference': reference,
-    'repositoryName': repositoryName,
-  };
+        'digest': digest,
+        'projectId': projectId,
+        'projectName': projectName,
+        'reference': reference,
+        'repositoryName': repositoryName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -128,28 +159,44 @@ class UserEventPayloadWithReferenceWithoutDigest implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? reference = sdkOmittedValue,
     Object? repositoryName = sdkOmittedValue,
-  }) => UserEventPayloadWithReferenceWithoutDigest(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    reference: identical(reference, sdkOmittedValue) ? this.reference : reference as String,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-  );
+  }) =>
+      UserEventPayloadWithReferenceWithoutDigest(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        reference: identical(reference, sdkOmittedValue)
+            ? this.reference
+            : reference as String,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+      );
 
-  factory UserEventPayloadWithReferenceWithoutDigest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithReferenceWithoutDigest(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    reference: sdkRequired<String>(json['reference'] as String?, 'reference'),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-  ), json);
+  factory UserEventPayloadWithReferenceWithoutDigest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithReferenceWithoutDigest(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            reference:
+                sdkRequired<String>(json['reference'] as String?, 'reference'),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'reference': reference,
-    'repositoryName': repositoryName,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'reference': reference,
+        'repositoryName': repositoryName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -182,38 +229,58 @@ class UserEventPayloadWithSharedWithTeamSlug implements SdkJsonModel {
     Object? repositoryName = sdkOmittedValue,
     Object? sharedWithTeamId = sdkOmittedValue,
     Object? sharedWithTeamSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithSharedWithTeamSlug(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-    sharedWithTeamId: identical(sharedWithTeamId, sdkOmittedValue) ? this.sharedWithTeamId : sharedWithTeamId as String,
-    sharedWithTeamSlug: identical(
-      sharedWithTeamSlug,
-      sdkOmittedValue,
-    ) ? this.sharedWithTeamSlug : sharedWithTeamSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithSharedWithTeamSlug(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+        sharedWithTeamId: identical(sharedWithTeamId, sdkOmittedValue)
+            ? this.sharedWithTeamId
+            : sharedWithTeamId as String,
+        sharedWithTeamSlug: identical(
+          sharedWithTeamSlug,
+          sdkOmittedValue,
+        )
+            ? this.sharedWithTeamSlug
+            : sharedWithTeamSlug as String,
+      );
 
-  factory UserEventPayloadWithSharedWithTeamSlug.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithSharedWithTeamSlug(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-    sharedWithTeamId: sdkRequired<String>(json['sharedWithTeamId'] as String?, 'sharedWithTeamId'),
-    sharedWithTeamSlug: sdkRequired<String>(json['sharedWithTeamSlug'] as String?, 'sharedWithTeamSlug'),
-  ), json);
+  factory UserEventPayloadWithSharedWithTeamSlug.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithSharedWithTeamSlug(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+            sharedWithTeamId: sdkRequired<String>(
+                json['sharedWithTeamId'] as String?, 'sharedWithTeamId'),
+            sharedWithTeamSlug: sdkRequired<String>(
+                json['sharedWithTeamSlug'] as String?, 'sharedWithTeamSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'repositoryName': repositoryName,
-    'sharedWithTeamId': sharedWithTeamId,
-    'sharedWithTeamSlug': sharedWithTeamSlug,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'repositoryName': repositoryName,
+        'sharedWithTeamId': sharedWithTeamId,
+        'sharedWithTeamSlug': sharedWithTeamSlug,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug implements SdkJsonModel {
+class UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug
+    implements SdkJsonModel {
   final String projectId;
   final String projectName;
   final String repositoryName;
@@ -238,28 +305,44 @@ class UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug implements S
     Object? projectName = sdkOmittedValue,
     Object? repositoryName = sdkOmittedValue,
     Object? sharedWithTeamId = sdkOmittedValue,
-  }) => UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-    sharedWithTeamId: identical(sharedWithTeamId, sdkOmittedValue) ? this.sharedWithTeamId : sharedWithTeamId as String,
-  );
+  }) =>
+      UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+        sharedWithTeamId: identical(sharedWithTeamId, sdkOmittedValue)
+            ? this.sharedWithTeamId
+            : sharedWithTeamId as String,
+      );
 
-  factory UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-    sharedWithTeamId: sdkRequired<String>(json['sharedWithTeamId'] as String?, 'sharedWithTeamId'),
-  ), json);
+  factory UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+            sharedWithTeamId: sdkRequired<String>(
+                json['sharedWithTeamId'] as String?, 'sharedWithTeamId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'repositoryName': repositoryName,
-    'sharedWithTeamId': sharedWithTeamId,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'repositoryName': repositoryName,
+        'sharedWithTeamId': sharedWithTeamId,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -288,30 +371,48 @@ class UserEventPayloadWithPublic implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? public = sdkOmittedValue,
     Object? repositoryName = sdkOmittedValue,
-  }) => UserEventPayloadWithPublic(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    public: identical(public, sdkOmittedValue) ? this.public : public as UserEventPayloadWithPublicPublic,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-  );
+  }) =>
+      UserEventPayloadWithPublic(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        public: identical(public, sdkOmittedValue)
+            ? this.public
+            : public as UserEventPayloadWithPublicPublic,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+      );
 
-  factory UserEventPayloadWithPublic.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithPublic(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    public: sdkRequired<UserEventPayloadWithPublicPublic>(
-      json['public'] != null ? UserEventPayloadWithPublicPublic.fromJson(json['public'] as bool) : null,
-      'public',
-    ),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-  ), json);
+  factory UserEventPayloadWithPublic.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPublic(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            public: sdkRequired<UserEventPayloadWithPublicPublic>(
+              json['public'] != null
+                  ? UserEventPayloadWithPublicPublic.fromJson(
+                      json['public'] as bool)
+                  : null,
+              'public',
+            ),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'public': public.toJson(),
-    'repositoryName': repositoryName,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'public': public.toJson(),
+        'repositoryName': repositoryName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -340,31 +441,48 @@ class UserEventPayloadWithRemovedTeamIds implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? removedTeamIds = sdkOmittedValue,
     Object? repositoryName = sdkOmittedValue,
-  }) => UserEventPayloadWithRemovedTeamIds(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    removedTeamIds: identical(removedTeamIds, sdkOmittedValue) ? this.removedTeamIds : removedTeamIds as List<String>,
-    repositoryName: identical(repositoryName, sdkOmittedValue) ? this.repositoryName : repositoryName as String,
-  );
+  }) =>
+      UserEventPayloadWithRemovedTeamIds(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        removedTeamIds: identical(removedTeamIds, sdkOmittedValue)
+            ? this.removedTeamIds
+            : removedTeamIds as List<String>,
+        repositoryName: identical(repositoryName, sdkOmittedValue)
+            ? this.repositoryName
+            : repositoryName as String,
+      );
 
-  factory UserEventPayloadWithRemovedTeamIds.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRemovedTeamIds(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    removedTeamIds: sdkRequired<List<String>>(
-      (json['removedTeamIds'] as List?)?.map((e) => e as String).toList(),
-      'removedTeamIds',
-    ),
-    repositoryName: sdkRequired<String>(json['repositoryName'] as String?, 'repositoryName'),
-  ), json);
+  factory UserEventPayloadWithRemovedTeamIds.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRemovedTeamIds(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            removedTeamIds: sdkRequired<List<String>>(
+              (json['removedTeamIds'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'removedTeamIds',
+            ),
+            repositoryName: sdkRequired<String>(
+                json['repositoryName'] as String?, 'repositoryName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'projectName': projectName,
-    'removedTeamIds': removedTeamIds,
-    'repositoryName': repositoryName,
-  };
+        'projectId': projectId,
+        'projectName': projectName,
+        'removedTeamIds': removedTeamIds,
+        'repositoryName': repositoryName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -373,23 +491,30 @@ class UserEventPayloadWithStringRuleName implements SdkJsonModel {
 
   const UserEventPayloadWithStringRuleName({required this.ruleName});
 
-  UserEventPayloadWithStringRuleName Function({String ruleName}) get copyWith => _copyWith;
+  UserEventPayloadWithStringRuleName Function({String ruleName}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadWithStringRuleName _copyWith(
-    {Object? ruleName = sdkOmittedValue}
-  ) => UserEventPayloadWithStringRuleName(
-    ruleName: identical(ruleName, sdkOmittedValue) ? this.ruleName : ruleName as String,
-  );
+          {Object? ruleName = sdkOmittedValue}) =>
+      UserEventPayloadWithStringRuleName(
+        ruleName: identical(ruleName, sdkOmittedValue)
+            ? this.ruleName
+            : ruleName as String,
+      );
 
-  factory UserEventPayloadWithStringRuleName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithStringRuleName(
-    ruleName: sdkRequired<String>(json['ruleName'] as String?, 'ruleName'),
-  ), json);
+  factory UserEventPayloadWithStringRuleName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithStringRuleName(
+            ruleName:
+                sdkRequired<String>(json['ruleName'] as String?, 'ruleName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ruleName': ruleName,
-  };
+        'ruleName': ruleName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -397,7 +522,8 @@ class UserEventPayloadWithNextProjectCount implements SdkJsonModel {
   final double? nextProjectCount;
   final double? previousProjectCount;
 
-  const UserEventPayloadWithNextProjectCount({required this.nextProjectCount, required this.previousProjectCount});
+  const UserEventPayloadWithNextProjectCount(
+      {required this.nextProjectCount, required this.previousProjectCount});
 
   UserEventPayloadWithNextProjectCount Function({
     double? nextProjectCount,
@@ -407,26 +533,35 @@ class UserEventPayloadWithNextProjectCount implements SdkJsonModel {
   UserEventPayloadWithNextProjectCount _copyWith({
     Object? nextProjectCount = sdkOmittedValue,
     Object? previousProjectCount = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectCount(
-    nextProjectCount: identical(
-      nextProjectCount,
-      sdkOmittedValue,
-    ) ? this.nextProjectCount : nextProjectCount as double?,
-    previousProjectCount: identical(
-      previousProjectCount,
-      sdkOmittedValue,
-    ) ? this.previousProjectCount : previousProjectCount as double?,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectCount(
+        nextProjectCount: identical(
+          nextProjectCount,
+          sdkOmittedValue,
+        )
+            ? this.nextProjectCount
+            : nextProjectCount as double?,
+        previousProjectCount: identical(
+          previousProjectCount,
+          sdkOmittedValue,
+        )
+            ? this.previousProjectCount
+            : previousProjectCount as double?,
+      );
 
-  factory UserEventPayloadWithNextProjectCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectCount(
-    nextProjectCount: (json['nextProjectCount'] as num?)?.toDouble(),
-    previousProjectCount: (json['previousProjectCount'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithNextProjectCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectCount(
+            nextProjectCount: (json['nextProjectCount'] as num?)?.toDouble(),
+            previousProjectCount:
+                (json['previousProjectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'nextProjectCount': nextProjectCount,
-    'previousProjectCount': previousProjectCount,
-  };
+        'nextProjectCount': nextProjectCount,
+        'previousProjectCount': previousProjectCount,
+      };
 }

@@ -4,22 +4,26 @@
 part of 'vercel_ci_list_vercel_ci.dart';
 
 final class ListVercelCiInvocationsSource {
-
   final String value;
 
   const ListVercelCiInvocationsSource._(this.value);
 
-  factory ListVercelCiInvocationsSource.fromJson(String value) => ListVercelCiInvocationsSource._(value);
+  factory ListVercelCiInvocationsSource.fromJson(String value) =>
+      ListVercelCiInvocationsSource._(value);
 
   static const vercelCi = ListVercelCiInvocationsSource._('vercel-ci');
-  static const vercelNativeChecks = ListVercelCiInvocationsSource._('vercel-native-checks');
+  static const vercelNativeChecks =
+      ListVercelCiInvocationsSource._('vercel-native-checks');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListVercelCiInvocationsSource && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListVercelCiInvocationsSource && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

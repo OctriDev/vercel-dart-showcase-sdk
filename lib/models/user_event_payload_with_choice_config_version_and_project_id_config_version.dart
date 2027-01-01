@@ -3,25 +3,38 @@
 
 part of 'user.dart';
 
-sealed class UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion extends SdkUnion {
+sealed class UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion
+    extends SdkUnion {
   const UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion();
-  factory UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion.fromJson(Object? json) {
-    if (json is String) { return UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionString(json); }
-    if (json is num) { return UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionDouble(json.toDouble()); }
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion");
+  factory UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionString(
+          json);
+    }
+    if (json is num) {
+      return UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion");
   }
 }
 
 final class UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionString
-  extends UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion {
+    extends UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion {
   final String value;
-  const UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionString(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionDouble
-  extends UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion {
+    extends UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersion {
   final double value;
-  const UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionDouble(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithChoiceConfigVersionAndProjectIdConfigVersionDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

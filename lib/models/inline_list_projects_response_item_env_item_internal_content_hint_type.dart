@@ -5,35 +5,38 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListProjectsResponseItemEnvItemInternalContentHintType {
-
   final String value;
 
   const ListProjectsResponseItemEnvItemInternalContentHintType._(this.value);
 
-  factory ListProjectsResponseItemEnvItemInternalContentHintType.fromJson(String value) =>
-    ListProjectsResponseItemEnvItemInternalContentHintType._(value);
+  factory ListProjectsResponseItemEnvItemInternalContentHintType.fromJson(
+          String value) =>
+      ListProjectsResponseItemEnvItemInternalContentHintType._(value);
 
-  static const flagsSecret = ListProjectsResponseItemEnvItemInternalContentHintType._('flags-secret');
+  static const flagsSecret =
+      ListProjectsResponseItemEnvItemInternalContentHintType._('flags-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemEnvItemInternalContentHintType && other.value == value;
+      other is ListProjectsResponseItemEnvItemInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemEnvItemType {
-
   final String value;
 
   const ListProjectsResponseItemEnvItemType._(this.value);
 
-  factory ListProjectsResponseItemEnvItemType.fromJson(String value) => ListProjectsResponseItemEnvItemType._(value);
+  factory ListProjectsResponseItemEnvItemType.fromJson(String value) =>
+      ListProjectsResponseItemEnvItemType._(value);
 
   static const encrypted = ListProjectsResponseItemEnvItemType._('encrypted');
   static const plain = ListProjectsResponseItemEnvItemType._('plain');
@@ -43,46 +46,51 @@ final class ListProjectsResponseItemEnvItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsResponseItemEnvItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemEnvItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class ListProjectsResponseItemEnvItemVisibility {
-
   final String value;
 
   const ListProjectsResponseItemEnvItemVisibility._(this.value);
 
   factory ListProjectsResponseItemEnvItemVisibility.fromJson(String value) =>
-    ListProjectsResponseItemEnvItemVisibility._(value);
+      ListProjectsResponseItemEnvItemVisibility._(value);
 
   static const config = ListProjectsResponseItemEnvItemVisibility._('config');
   static const secret = ListProjectsResponseItemEnvItemVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemEnvItemVisibility && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemEnvItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemFramework {
-
   final String value;
 
   const ListProjectsResponseItemFramework._(this.value);
 
-  factory ListProjectsResponseItemFramework.fromJson(String value) => ListProjectsResponseItemFramework._(value);
+  factory ListProjectsResponseItemFramework.fromJson(String value) =>
+      ListProjectsResponseItemFramework._(value);
 
   static const actixWeb = ListProjectsResponseItemFramework._('actix-web');
   static const angular = ListProjectsResponseItemFramework._('angular');
@@ -93,10 +101,12 @@ final class ListProjectsResponseItemFramework {
   static const brunch = ListProjectsResponseItemFramework._('brunch');
   static const bun = ListProjectsResponseItemFramework._('bun');
   static const container = ListProjectsResponseItemFramework._('container');
-  static const createReactApp = ListProjectsResponseItemFramework._('create-react-app');
+  static const createReactApp =
+      ListProjectsResponseItemFramework._('create-react-app');
   static const django = ListProjectsResponseItemFramework._('django');
   static const docusaurus = ListProjectsResponseItemFramework._('docusaurus');
-  static const docusaurus2 = ListProjectsResponseItemFramework._('docusaurus-2');
+  static const docusaurus2 =
+      ListProjectsResponseItemFramework._('docusaurus-2');
   static const dojo = ListProjectsResponseItemFramework._('dojo');
   static const eleventy = ListProjectsResponseItemFramework._('eleventy');
   static const elysia = ListProjectsResponseItemFramework._('elysia');
@@ -116,7 +126,8 @@ final class ListProjectsResponseItemFramework {
   static const hono = ListProjectsResponseItemFramework._('hono');
   static const hugo = ListProjectsResponseItemFramework._('hugo');
   static const hydrogen = ListProjectsResponseItemFramework._('hydrogen');
-  static const ionicAngular = ListProjectsResponseItemFramework._('ionic-angular');
+  static const ionicAngular =
+      ListProjectsResponseItemFramework._('ionic-angular');
   static const ionicReact = ListProjectsResponseItemFramework._('ionic-react');
   static const jekyll = ListProjectsResponseItemFramework._('jekyll');
   static const koa = ListProjectsResponseItemFramework._('koa');
@@ -131,7 +142,8 @@ final class ListProjectsResponseItemFramework {
   static const polymer = ListProjectsResponseItemFramework._('polymer');
   static const preact = ListProjectsResponseItemFramework._('preact');
   static const python = ListProjectsResponseItemFramework._('python');
-  static const reactRouter = ListProjectsResponseItemFramework._('react-router');
+  static const reactRouter =
+      ListProjectsResponseItemFramework._('react-router');
   static const redwoodjs = ListProjectsResponseItemFramework._('redwoodjs');
   static const remix = ListProjectsResponseItemFramework._('remix');
   static const ruby = ListProjectsResponseItemFramework._('ruby');
@@ -143,14 +155,17 @@ final class ListProjectsResponseItemFramework {
   static const scully = ListProjectsResponseItemFramework._('scully');
   static const services = ListProjectsResponseItemFramework._('services');
   static const solidstart = ListProjectsResponseItemFramework._('solidstart');
-  static const solidstart1 = ListProjectsResponseItemFramework._('solidstart-1');
+  static const solidstart1 =
+      ListProjectsResponseItemFramework._('solidstart-1');
   static const stencil = ListProjectsResponseItemFramework._('stencil');
   static const storybook = ListProjectsResponseItemFramework._('storybook');
   static const svelte = ListProjectsResponseItemFramework._('svelte');
   static const sveltekit = ListProjectsResponseItemFramework._('sveltekit');
   static const sveltekit1 = ListProjectsResponseItemFramework._('sveltekit-1');
-  static const tanstackStart = ListProjectsResponseItemFramework._('tanstack-start');
-  static const tanstackStartLovable = ListProjectsResponseItemFramework._('tanstack-start-lovable');
+  static const tanstackStart =
+      ListProjectsResponseItemFramework._('tanstack-start');
+  static const tanstackStartLovable =
+      ListProjectsResponseItemFramework._('tanstack-start-lovable');
   static const umijs = ListProjectsResponseItemFramework._('umijs');
   static const vite = ListProjectsResponseItemFramework._('vite');
   static const vitepress = ListProjectsResponseItemFramework._('vitepress');
@@ -161,159 +176,192 @@ final class ListProjectsResponseItemFramework {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsResponseItemFramework && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemFramework && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on commits
 final class ListProjectsResponseItemGitCommentsOnCommit {
-
   final bool value;
 
   const ListProjectsResponseItemGitCommentsOnCommit._(this.value);
 
   factory ListProjectsResponseItemGitCommentsOnCommit.fromJson(bool value) =>
-    ListProjectsResponseItemGitCommentsOnCommit._(value);
+      ListProjectsResponseItemGitCommentsOnCommit._(value);
 
   static const false_ = ListProjectsResponseItemGitCommentsOnCommit._(false);
   static const true_ = ListProjectsResponseItemGitCommentsOnCommit._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemGitCommentsOnCommit && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on PRs
 final class ListProjectsResponseItemGitCommentsOnPullRequest {
-
   final bool value;
 
   const ListProjectsResponseItemGitCommentsOnPullRequest._(this.value);
 
-  factory ListProjectsResponseItemGitCommentsOnPullRequest.fromJson(bool value) =>
-    ListProjectsResponseItemGitCommentsOnPullRequest._(value);
+  factory ListProjectsResponseItemGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      ListProjectsResponseItemGitCommentsOnPullRequest._(value);
 
-  static const false_ = ListProjectsResponseItemGitCommentsOnPullRequest._(false);
+  static const false_ =
+      ListProjectsResponseItemGitCommentsOnPullRequest._(false);
   static const true_ = ListProjectsResponseItemGitCommentsOnPullRequest._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemGitCommentsOnPullRequest && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseItemGitForkProtection {
-
   final bool value;
 
   const ListProjectsResponseItemGitForkProtection._(this.value);
 
   factory ListProjectsResponseItemGitForkProtection.fromJson(bool value) =>
-    ListProjectsResponseItemGitForkProtection._(value);
+      ListProjectsResponseItemGitForkProtection._(value);
 
   static const false_ = ListProjectsResponseItemGitForkProtection._(false);
   static const true_ = ListProjectsResponseItemGitForkProtection._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListProjectsResponseItemGitForkProtection && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListProjectsResponseItemGitForkProtection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether consolidated commit status is enabled.
 final class ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled {
-
   final bool value;
 
-  const ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(this.value);
+  const ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(
+      this.value);
 
-  factory ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(bool value) =>
-    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(value);
+  factory ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(false);
-  static const true_ = ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(true);
+  static const false_ =
+      ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled && other.value == value;
+      other
+          is ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to propagate individual deployment failures to the consolidated status.
 final class ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures {
-
   final bool value;
 
-  const ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(this.value);
+  const ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(
+      this.value);
 
-  factory ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(bool value) =>
-    ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(value);
+  factory ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(
+          bool value) =>
+      ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(value);
 
-  static const false_ = ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(false);
-  static const true_ = ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures._(true);
+  static const false_ =
+      ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(false);
+  static const true_ =
+      ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
-      && other.value == value;
+      other
+          is ListProjectsResponseItemGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should automatically create GitHub deployments
 /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should be
 /// used instead
 final class ListProjectsResponseItemGitProviderOptionsCreateDeployments {
-
   final String value;
 
-  const ListProjectsResponseItemGitProviderOptionsCreateDeployments._(this.value);
+  const ListProjectsResponseItemGitProviderOptionsCreateDeployments._(
+      this.value);
 
-  factory ListProjectsResponseItemGitProviderOptionsCreateDeployments.fromJson(String value) =>
-    ListProjectsResponseItemGitProviderOptionsCreateDeployments._(value);
+  factory ListProjectsResponseItemGitProviderOptionsCreateDeployments.fromJson(
+          String value) =>
+      ListProjectsResponseItemGitProviderOptionsCreateDeployments._(value);
 
-  static const disabled = ListProjectsResponseItemGitProviderOptionsCreateDeployments._('disabled');
-  static const enabled = ListProjectsResponseItemGitProviderOptionsCreateDeployments._('enabled');
+  static const disabled =
+      ListProjectsResponseItemGitProviderOptionsCreateDeployments._('disabled');
+  static const enabled =
+      ListProjectsResponseItemGitProviderOptionsCreateDeployments._('enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseItemGitProviderOptionsCreateDeployments && other.value == value;
+      other is ListProjectsResponseItemGitProviderOptionsCreateDeployments &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

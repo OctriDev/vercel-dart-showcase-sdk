@@ -4,43 +4,50 @@
 part of 'security_get_security.dart';
 
 sealed class GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue();
-  factory GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(json);
+      return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueString
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
   final String value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
   final double value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueList
-  extends GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

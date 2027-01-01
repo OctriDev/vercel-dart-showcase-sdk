@@ -5,7 +5,8 @@ part of 'environment.dart';
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser implements SdkJsonModel {
+class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser
+    implements SdkJsonModel {
   final String? avatar;
   final String id;
   final String? name;
@@ -34,44 +35,59 @@ class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser implements 
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserType,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserType,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    type: sdkRequired<ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserType>(
-      json['type'] != null
-        ? ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            type: sdkRequired<
+                ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserType>(
+              json['type'] != null
+                  ? ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    if (name case final value?) 'name': value,
-    'type': type.toJson(),
-    'username': username,
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        if (name case final value?) 'name': value,
+        'type': type.toJson(),
+        'username': username,
+      };
 }
 
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
-class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp implements SdkJsonModel {
+class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp
+    implements SdkJsonModel {
   final String? avatar;
   final String id;
   final String name;
@@ -96,66 +112,89 @@ class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp implements S
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType,
-  );
+  }) =>
+      ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType,
+      );
 
-  factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp(
-    avatar: json['avatar'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType>(
-      json['type'] != null
-        ? ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp(
+            avatar: json['avatar'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<
+                ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType>(
+              json['type'] != null
+                  ? ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    'id': id,
-    'name': name,
-    'type': type.toJson(),
-  };
+        if (avatar case final value?) 'avatar': value,
+        'id': id,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
-sealed class ListSharedEnvVariableResponseDataItemLastEditedByPrincipal extends SdkUnion {
+sealed class ListSharedEnvVariableResponseDataItemLastEditedByPrincipal
+    extends SdkUnion {
   const ListSharedEnvVariableResponseDataItemLastEditedByPrincipal();
-  factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipal.fromJson(Object? json) {
+  factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipal.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListSharedEnvVariableResponseDataItemLastEditedByPrincipal>(json, [
-        () => ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(
-          ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser.fromJson(json)
-        ),
-        () => ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(
-          ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp.fromJson(json)
-        ),
+      final closest = sdkClosestMember<
+          ListSharedEnvVariableResponseDataItemLastEditedByPrincipal>(json, [
+        () =>
+            ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(
+                ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser
+                    .fromJson(json)),
+        () =>
+            ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(
+                ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListSharedEnvVariableResponseDataItemLastEditedByPrincipal");
+    throw FormatException(
+        "No variant matched for ListSharedEnvVariableResponseDataItemLastEditedByPrincipal");
   }
 }
 
 final class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel
-  extends ListSharedEnvVariableResponseDataItemLastEditedByPrincipal {
+    extends ListSharedEnvVariableResponseDataItemLastEditedByPrincipal {
   final ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser value;
-  const ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel
-  extends ListSharedEnvVariableResponseDataItemLastEditedByPrincipal {
+    extends ListSharedEnvVariableResponseDataItemLastEditedByPrincipal {
   final ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp value;
-  const ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

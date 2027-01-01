@@ -5,100 +5,114 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateCheckResponseOutputMetricsLCPSource {
-
   final String value;
 
   const UpdateCheckResponseOutputMetricsLCPSource._(this.value);
 
   factory UpdateCheckResponseOutputMetricsLCPSource.fromJson(String value) =>
-    UpdateCheckResponseOutputMetricsLCPSource._(value);
+      UpdateCheckResponseOutputMetricsLCPSource._(value);
 
-  static const webVitals = UpdateCheckResponseOutputMetricsLCPSource._('web-vitals');
+  static const webVitals =
+      UpdateCheckResponseOutputMetricsLCPSource._('web-vitals');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateCheckResponseOutputMetricsLCPSource && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateCheckResponseOutputMetricsLCPSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateCheckResponseOutputMetricsTBTSource {
-
   final String value;
 
   const UpdateCheckResponseOutputMetricsTBTSource._(this.value);
 
   factory UpdateCheckResponseOutputMetricsTBTSource.fromJson(String value) =>
-    UpdateCheckResponseOutputMetricsTBTSource._(value);
+      UpdateCheckResponseOutputMetricsTBTSource._(value);
 
-  static const webVitals = UpdateCheckResponseOutputMetricsTBTSource._('web-vitals');
+  static const webVitals =
+      UpdateCheckResponseOutputMetricsTBTSource._('web-vitals');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateCheckResponseOutputMetricsTBTSource && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource {
-
-  final String value;
-
-  const UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource._(this.value);
-
-  factory UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource.fromJson(String value) =>
-    UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource._(value);
-
-  static const webVitals = UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource._('web-vitals');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource && other.value == value;
+      other is UpdateCheckResponseOutputMetricsTBTSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource {
+  final String value;
+
+  const UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource._(
+      this.value);
+
+  factory UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource.fromJson(
+          String value) =>
+      UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource._(value);
+
+  static const webVitals =
+      UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource._(
+          'web-vitals');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateCheckResponseOutputMetricsVirtualExperienceScoreSource &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateCheckResponseRerequestable {
-
   final bool value;
 
   const UpdateCheckResponseRerequestable._(this.value);
 
-  factory UpdateCheckResponseRerequestable.fromJson(bool value) => UpdateCheckResponseRerequestable._(value);
+  factory UpdateCheckResponseRerequestable.fromJson(bool value) =>
+      UpdateCheckResponseRerequestable._(value);
 
   static const false_ = UpdateCheckResponseRerequestable._(false);
   static const true_ = UpdateCheckResponseRerequestable._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateCheckResponseRerequestable && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateCheckResponseRerequestable && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateCheckResponseStatus {
-
   final String value;
 
   const UpdateCheckResponseStatus._(this.value);
 
-  factory UpdateCheckResponseStatus.fromJson(String value) => UpdateCheckResponseStatus._(value);
+  factory UpdateCheckResponseStatus.fromJson(String value) =>
+      UpdateCheckResponseStatus._(value);
 
   static const completed = UpdateCheckResponseStatus._('completed');
   static const registered = UpdateCheckResponseStatus._('registered');
@@ -106,98 +120,124 @@ final class UpdateCheckResponseStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateCheckResponseStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateCheckResponseStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateIntegrationDeploymentActionRequestBodyStatus {
-
   final String value;
 
   const UpdateIntegrationDeploymentActionRequestBodyStatus._(this.value);
 
-  factory UpdateIntegrationDeploymentActionRequestBodyStatus.fromJson(String value) =>
-    UpdateIntegrationDeploymentActionRequestBodyStatus._(value);
+  factory UpdateIntegrationDeploymentActionRequestBodyStatus.fromJson(
+          String value) =>
+      UpdateIntegrationDeploymentActionRequestBodyStatus._(value);
 
-  static const running = UpdateIntegrationDeploymentActionRequestBodyStatus._('running');
-  static const succeeded = UpdateIntegrationDeploymentActionRequestBodyStatus._('succeeded');
-  static const failed = UpdateIntegrationDeploymentActionRequestBodyStatus._('failed');
+  static const running =
+      UpdateIntegrationDeploymentActionRequestBodyStatus._('running');
+  static const succeeded =
+      UpdateIntegrationDeploymentActionRequestBodyStatus._('succeeded');
+  static const failed =
+      UpdateIntegrationDeploymentActionRequestBodyStatus._('failed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is UpdateIntegrationDeploymentActionRequestBodyStatus && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode {
-
-  final double value;
-
-  const GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(this.value);
-
-  factory GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode.fromJson(double value) =>
-    GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(value);
-
-  static const v301 = GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(301);
-  static const v302 = GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(302);
-  static const v307 = GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(307);
-  static const v308 = GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(308);
-
-  double toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode && other.value == value;
+      other is UpdateIntegrationDeploymentActionRequestBodyStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode {
+  final double value;
+
+  const GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(
+      this.value);
+
+  factory GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode.fromJson(
+          double value) =>
+      GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(
+          value);
+
+  static const v301 =
+      GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(
+          301);
+  static const v302 =
+      GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(
+          302);
+  static const v307 =
+      GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(
+          307);
+  static const v308 =
+      GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode._(
+          308);
+
+  double toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is GetDomainProjectDomainsResponseProjectDomainsItemRedirectStatusCode &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
 /// project until the challenge in `verification` is completed.
 final class GetDomainProjectDomainsResponseProjectDomainsItemVerified {
-
   final bool value;
 
   const GetDomainProjectDomainsResponseProjectDomainsItemVerified._(this.value);
 
-  factory GetDomainProjectDomainsResponseProjectDomainsItemVerified.fromJson(bool value) =>
-    GetDomainProjectDomainsResponseProjectDomainsItemVerified._(value);
+  factory GetDomainProjectDomainsResponseProjectDomainsItemVerified.fromJson(
+          bool value) =>
+      GetDomainProjectDomainsResponseProjectDomainsItemVerified._(value);
 
-  static const false_ = GetDomainProjectDomainsResponseProjectDomainsItemVerified._(false);
-  static const true_ = GetDomainProjectDomainsResponseProjectDomainsItemVerified._(true);
+  static const false_ =
+      GetDomainProjectDomainsResponseProjectDomainsItemVerified._(false);
+  static const true_ =
+      GetDomainProjectDomainsResponseProjectDomainsItemVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDomainProjectDomainsResponseProjectDomainsItemVerified && other.value == value;
+      other is GetDomainProjectDomainsResponseProjectDomainsItemVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of the DNS record
 final class UpdateRecordRequestBodyType {
-
   final String value;
 
   const UpdateRecordRequestBodyType._(this.value);
 
-  factory UpdateRecordRequestBodyType.fromJson(String value) => UpdateRecordRequestBodyType._(value);
+  factory UpdateRecordRequestBodyType.fromJson(String value) =>
+      UpdateRecordRequestBodyType._(value);
 
   static const a = UpdateRecordRequestBodyType._('A');
   static const aaaa = UpdateRecordRequestBodyType._('AAAA');
@@ -212,21 +252,24 @@ final class UpdateRecordRequestBodyType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateRecordRequestBodyType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateRecordRequestBodyType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateRecordResponseRecordType {
-
   final String value;
 
   const UpdateRecordResponseRecordType._(this.value);
 
-  factory UpdateRecordResponseRecordType.fromJson(String value) => UpdateRecordResponseRecordType._(value);
+  factory UpdateRecordResponseRecordType.fromJson(String value) =>
+      UpdateRecordResponseRecordType._(value);
 
   static const a = UpdateRecordResponseRecordType._('A');
   static const aaaa = UpdateRecordResponseRecordType._('AAAA');
@@ -241,52 +284,61 @@ final class UpdateRecordResponseRecordType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateRecordResponseRecordType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateRecordResponseRecordType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateRecordResponseType {
-
   final String value;
 
   const UpdateRecordResponseType._(this.value);
 
-  factory UpdateRecordResponseType.fromJson(String value) => UpdateRecordResponseType._(value);
+  factory UpdateRecordResponseType.fromJson(String value) =>
+      UpdateRecordResponseType._(value);
 
   static const record = UpdateRecordResponseType._('record');
   static const recordSys = UpdateRecordResponseType._('record-sys');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateRecordResponseType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateRecordResponseType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainRequestBodyProjects {
-
   final String value;
 
   const CreateDrainRequestBodyProjects._(this.value);
 
-  factory CreateDrainRequestBodyProjects.fromJson(String value) => CreateDrainRequestBodyProjects._(value);
+  factory CreateDrainRequestBodyProjects.fromJson(String value) =>
+      CreateDrainRequestBodyProjects._(value);
 
   static const some = CreateDrainRequestBodyProjects._('some');
   static const all = CreateDrainRequestBodyProjects._('all');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateDrainRequestBodyProjects && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateDrainRequestBodyProjects && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

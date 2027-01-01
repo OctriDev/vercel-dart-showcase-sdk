@@ -3,43 +3,53 @@
 
 part of 'microfrontends.dart';
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue();
-  factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueString(json);
+      return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueString(
+          json);
     }
     if (json is num) {
-      return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueDouble(json.toDouble());
+      return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueDouble(
+          json.toDouble());
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePresetModel(
-        GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePreset.fromJson(json as bool)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue"
-    );
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueString
-  extends GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue {
+    extends GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue {
   final String value;
-  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueString(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueDouble
-  extends GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue {
+    extends GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue {
   final double value;
-  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePresetModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue {
-  final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePreset value;
-  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue {
+  final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePreset
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValuePresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

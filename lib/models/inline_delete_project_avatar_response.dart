@@ -8,8 +8,10 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final String accountId;
   final List<DeleteProjectAvatarResponseAliasItem> alias;
   final DeleteProjectAvatarResponseAnalytics? analytics;
-  final DeleteProjectAvatarResponseAppliedCve55182Migration? appliedCve55182Migration;
-  final DeleteProjectAvatarResponseAutoAssignCustomDomains? autoAssignCustomDomains;
+  final DeleteProjectAvatarResponseAppliedCve55182Migration?
+      appliedCve55182Migration;
+  final DeleteProjectAvatarResponseAutoAssignCustomDomains?
+      autoAssignCustomDomains;
   final String? autoAssignCustomDomainsUpdatedBy;
   final DeleteProjectAvatarResponseAutoExposeSystemEnvs? autoExposeSystemEnvs;
   final String? avatar;
@@ -20,17 +22,22 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final String? concurrencyBucketName;
   final DeleteProjectAvatarResponseConnectBuildsEnabled? connectBuildsEnabled;
   final String? connectConfigurationId;
-  final List<DeleteProjectAvatarResponseConnectConfigurationsItem>? connectConfigurations;
+  final List<DeleteProjectAvatarResponseConnectConfigurationsItem>?
+      connectConfigurations;
   final double? createdAt;
   final DeleteProjectAvatarResponseCreator? creator;
   final DeleteProjectAvatarResponseCrons? crons;
-  final List<DeleteProjectAvatarResponseCustomEnvironmentsItem>? customEnvironments;
-  final DeleteProjectAvatarResponseCustomerSupportCodeVisibility? customerSupportCodeVisibility;
+  final List<DeleteProjectAvatarResponseCustomEnvironmentsItem>?
+      customEnvironments;
+  final DeleteProjectAvatarResponseCustomerSupportCodeVisibility?
+      customerSupportCodeVisibility;
   final DeleteProjectAvatarResponseDataCache? dataCache;
   final DeleteProjectAvatarResponseDefaultResourceConfig defaultResourceConfig;
+
   /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
   /// this at the team level as a default policy that gets applied to new projects.
   final DeleteProjectAvatarResponseDeploymentExpiration deploymentExpiration;
+
   /// Project shape. `null` on a rule list clears the project's override for that rule type (fall back to team for every
   /// env); omitting is equivalent. Setting `deploymentPolicy` itself to `null` clears every override at once. Kept
   /// structurally distinct from {@link TeamDeploymentPolicy} so the two storage locations don't share a type by
@@ -39,10 +46,13 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final String? devCommand;
   final DeleteProjectAvatarResponseDirectoryListing directoryListing;
   final List<DeleteProjectAvatarResponseDismissedToastsItem>? dismissedToasts;
-  final DeleteProjectAvatarResponseEnableAffectedProjectsDeployments? enableAffectedProjectsDeployments;
-  final DeleteProjectAvatarResponseEnableExternalRewriteCaching? enableExternalRewriteCaching;
+  final DeleteProjectAvatarResponseEnableAffectedProjectsDeployments?
+      enableAffectedProjectsDeployments;
+  final DeleteProjectAvatarResponseEnableExternalRewriteCaching?
+      enableExternalRewriteCaching;
   final DeleteProjectAvatarResponseEnablePreviewFeedback? enablePreviewFeedback;
-  final DeleteProjectAvatarResponseEnableProductionFeedback? enableProductionFeedback;
+  final DeleteProjectAvatarResponseEnableProductionFeedback?
+      enableProductionFeedback;
   final List<DeleteProjectAvatarResponseEnvItem>? env;
   final DeleteProjectAvatarResponseExpiration? expiration;
   final DeleteProjectAvatarResponseFeatures? features;
@@ -60,7 +70,8 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final DeleteProjectAvatarResponseJobs? jobs;
   final DeleteProjectAvatarResponseLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
-  final List<DeleteProjectAvatarResponseLatestDeploymentsItem>? latestDeployments;
+  final List<DeleteProjectAvatarResponseLatestDeploymentsItem>?
+      latestDeployments;
   final DeleteProjectAvatarResponseLink? link;
   final DeleteProjectAvatarResponseLive? live;
   final DeleteProjectAvatarResponseMicrofrontends? microfrontends;
@@ -71,32 +82,41 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final String? outputDirectory;
   final String? passiveConnectConfigurationId;
   final DeleteProjectAvatarResponsePassport? passport;
+
   /// Password protection settings returned without the secret password hash.
   final DeleteProjectAvatarResponsePasswordProtection? passwordProtection;
   final DeleteProjectAvatarResponsePaused? paused;
+
   /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain
   /// a broader, non-authoritative permission summary.
   final DeleteProjectAvatarResponsePermissions? permissions;
-  final DeleteProjectAvatarResponseProductionDeploymentsFastLane? productionDeploymentsFastLane;
+  final DeleteProjectAvatarResponseProductionDeploymentsFastLane?
+      productionDeploymentsFastLane;
   final DeleteProjectAvatarResponseProtectedSourcemaps? protectedSourcemaps;
-  final Map<String, DeleteProjectAvatarResponseProtectionBypassValue>? protectionBypass;
+  final Map<String, DeleteProjectAvatarResponseProtectionBypassValue>?
+      protectionBypass;
   final DeleteProjectAvatarResponseProtectionConfig? protectionConfig;
   final DeleteProjectAvatarResponseResourceConfig resourceConfig;
+
   /// Description of why a project was rolled back, and by whom. Note that lastAliasRequest contains the from/to details
   /// of the rollback.
   final DeleteProjectAvatarResponseRollbackDescription? rollbackDescription;
+
   /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
   final DeleteProjectAvatarResponseRollingRelease? rollingRelease;
   final String? rootDirectory;
   final DeleteProjectAvatarResponseSandbox? sandbox;
   final DeleteProjectAvatarResponseSecurity? security;
-  final DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover? serverlessFunctionZeroConfigFailover;
+  final DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover?
+      serverlessFunctionZeroConfigFailover;
   final List<DeleteProjectAvatarResponseServicesItem>? services;
   final List<String>? skewProtectionAllowedDomains;
   final double? skewProtectionBoundaryAt;
   final double? skewProtectionMaxAge;
-  final DeleteProjectAvatarResponseSkipGitConnectDuringLink? skipGitConnectDuringLink;
-  final DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory? sourceFilesOutsideRootDirectory;
+  final DeleteProjectAvatarResponseSkipGitConnectDuringLink?
+      skipGitConnectDuringLink;
+  final DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory?
+      sourceFilesOutsideRootDirectory;
   final DeleteProjectAvatarResponseSpeedInsights? speedInsights;
   final DeleteProjectAvatarResponseSsoProtection? ssoProtection;
   final DeleteProjectAvatarResponseStaticIps? staticIps;
@@ -219,7 +239,8 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
     String accountId,
     List<DeleteProjectAvatarResponseAliasItem> alias,
     DeleteProjectAvatarResponseAnalytics? analytics,
-    DeleteProjectAvatarResponseAppliedCve55182Migration? appliedCve55182Migration,
+    DeleteProjectAvatarResponseAppliedCve55182Migration?
+        appliedCve55182Migration,
     DeleteProjectAvatarResponseAutoAssignCustomDomains? autoAssignCustomDomains,
     String? autoAssignCustomDomainsUpdatedBy,
     DeleteProjectAvatarResponseAutoExposeSystemEnvs? autoExposeSystemEnvs,
@@ -231,12 +252,14 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
     String? concurrencyBucketName,
     DeleteProjectAvatarResponseConnectBuildsEnabled? connectBuildsEnabled,
     String? connectConfigurationId,
-    List<DeleteProjectAvatarResponseConnectConfigurationsItem>? connectConfigurations,
+    List<DeleteProjectAvatarResponseConnectConfigurationsItem>?
+        connectConfigurations,
     double? createdAt,
     DeleteProjectAvatarResponseCreator? creator,
     DeleteProjectAvatarResponseCrons? crons,
     List<DeleteProjectAvatarResponseCustomEnvironmentsItem>? customEnvironments,
-    DeleteProjectAvatarResponseCustomerSupportCodeVisibility? customerSupportCodeVisibility,
+    DeleteProjectAvatarResponseCustomerSupportCodeVisibility?
+        customerSupportCodeVisibility,
     DeleteProjectAvatarResponseDataCache? dataCache,
     DeleteProjectAvatarResponseDefaultResourceConfig defaultResourceConfig,
     DeleteProjectAvatarResponseDeploymentExpiration deploymentExpiration,
@@ -244,10 +267,13 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
     String? devCommand,
     DeleteProjectAvatarResponseDirectoryListing directoryListing,
     List<DeleteProjectAvatarResponseDismissedToastsItem>? dismissedToasts,
-    DeleteProjectAvatarResponseEnableAffectedProjectsDeployments? enableAffectedProjectsDeployments,
-    DeleteProjectAvatarResponseEnableExternalRewriteCaching? enableExternalRewriteCaching,
+    DeleteProjectAvatarResponseEnableAffectedProjectsDeployments?
+        enableAffectedProjectsDeployments,
+    DeleteProjectAvatarResponseEnableExternalRewriteCaching?
+        enableExternalRewriteCaching,
     DeleteProjectAvatarResponseEnablePreviewFeedback? enablePreviewFeedback,
-    DeleteProjectAvatarResponseEnableProductionFeedback? enableProductionFeedback,
+    DeleteProjectAvatarResponseEnableProductionFeedback?
+        enableProductionFeedback,
     List<DeleteProjectAvatarResponseEnvItem>? env,
     DeleteProjectAvatarResponseExpiration? expiration,
     DeleteProjectAvatarResponseFeatures? features,
@@ -279,9 +305,11 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
     DeleteProjectAvatarResponsePasswordProtection? passwordProtection,
     DeleteProjectAvatarResponsePaused? paused,
     DeleteProjectAvatarResponsePermissions? permissions,
-    DeleteProjectAvatarResponseProductionDeploymentsFastLane? productionDeploymentsFastLane,
+    DeleteProjectAvatarResponseProductionDeploymentsFastLane?
+        productionDeploymentsFastLane,
     DeleteProjectAvatarResponseProtectedSourcemaps? protectedSourcemaps,
-    Map<String, DeleteProjectAvatarResponseProtectionBypassValue>? protectionBypass,
+    Map<String, DeleteProjectAvatarResponseProtectionBypassValue>?
+        protectionBypass,
     DeleteProjectAvatarResponseProtectionConfig? protectionConfig,
     DeleteProjectAvatarResponseResourceConfig resourceConfig,
     DeleteProjectAvatarResponseRollbackDescription? rollbackDescription,
@@ -289,13 +317,16 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
     String? rootDirectory,
     DeleteProjectAvatarResponseSandbox? sandbox,
     DeleteProjectAvatarResponseSecurity? security,
-    DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover? serverlessFunctionZeroConfigFailover,
+    DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover?
+        serverlessFunctionZeroConfigFailover,
     List<DeleteProjectAvatarResponseServicesItem>? services,
     List<String>? skewProtectionAllowedDomains,
     double? skewProtectionBoundaryAt,
     double? skewProtectionMaxAge,
-    DeleteProjectAvatarResponseSkipGitConnectDuringLink? skipGitConnectDuringLink,
-    DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory? sourceFilesOutsideRootDirectory,
+    DeleteProjectAvatarResponseSkipGitConnectDuringLink?
+        skipGitConnectDuringLink,
+    DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory?
+        sourceFilesOutsideRootDirectory,
     DeleteProjectAvatarResponseSpeedInsights? speedInsights,
     DeleteProjectAvatarResponseSsoProtection? ssoProtection,
     DeleteProjectAvatarResponseStaticIps? staticIps,
@@ -413,686 +444,1043 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
     Object? v0 = sdkOmittedValue,
     Object? v0Created = sdkOmittedValue,
     Object? webAnalytics = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponse(
-    accountId: identical(accountId, sdkOmittedValue) ? this.accountId : accountId as String,
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<DeleteProjectAvatarResponseAliasItem>,
-    analytics: identical(
-      analytics,
-      sdkOmittedValue,
-    ) ? this.analytics : analytics as DeleteProjectAvatarResponseAnalytics?,
-    appliedCve55182Migration: identical(
-      appliedCve55182Migration,
-      sdkOmittedValue,
-    )
-      ? this.appliedCve55182Migration
-      : appliedCve55182Migration as DeleteProjectAvatarResponseAppliedCve55182Migration?,
-    autoAssignCustomDomains: identical(
-      autoAssignCustomDomains,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomains : autoAssignCustomDomains as DeleteProjectAvatarResponseAutoAssignCustomDomains?,
-    autoAssignCustomDomainsUpdatedBy: identical(
-      autoAssignCustomDomainsUpdatedBy,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomainsUpdatedBy : autoAssignCustomDomainsUpdatedBy as String?,
-    autoExposeSystemEnvs: identical(
-      autoExposeSystemEnvs,
-      sdkOmittedValue,
-    ) ? this.autoExposeSystemEnvs : autoExposeSystemEnvs as DeleteProjectAvatarResponseAutoExposeSystemEnvs?,
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    avatarDarkMode: identical(avatarDarkMode, sdkOmittedValue) ? this.avatarDarkMode : avatarDarkMode as String?,
-    blobs: identical(blobs, sdkOmittedValue) ? this.blobs : blobs as DeleteProjectAvatarResponseBlobs?,
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    commandForIgnoringBuildStep: identical(
-      commandForIgnoringBuildStep,
-      sdkOmittedValue,
-    ) ? this.commandForIgnoringBuildStep : commandForIgnoringBuildStep as String?,
-    concurrencyBucketName: identical(
-      concurrencyBucketName,
-      sdkOmittedValue,
-    ) ? this.concurrencyBucketName : concurrencyBucketName as String?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    ) ? this.connectBuildsEnabled : connectBuildsEnabled as DeleteProjectAvatarResponseConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    connectConfigurations: identical(
-      connectConfigurations,
-      sdkOmittedValue,
-    )
-      ? this.connectConfigurations
-      : connectConfigurations as List<DeleteProjectAvatarResponseConnectConfigurationsItem>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as DeleteProjectAvatarResponseCreator?,
-    crons: identical(crons, sdkOmittedValue) ? this.crons : crons as DeleteProjectAvatarResponseCrons?,
-    customEnvironments: identical(
-      customEnvironments,
-      sdkOmittedValue,
-    ) ? this.customEnvironments : customEnvironments as List<DeleteProjectAvatarResponseCustomEnvironmentsItem>?,
-    customerSupportCodeVisibility: identical(
-      customerSupportCodeVisibility,
-      sdkOmittedValue,
-    )
-      ? this.customerSupportCodeVisibility
-      : customerSupportCodeVisibility as DeleteProjectAvatarResponseCustomerSupportCodeVisibility?,
-    dataCache: identical(
-      dataCache,
-      sdkOmittedValue,
-    ) ? this.dataCache : dataCache as DeleteProjectAvatarResponseDataCache?,
-    defaultResourceConfig: identical(
-      defaultResourceConfig,
-      sdkOmittedValue,
-    ) ? this.defaultResourceConfig : defaultResourceConfig as DeleteProjectAvatarResponseDefaultResourceConfig,
-    deploymentExpiration: identical(
-      deploymentExpiration,
-      sdkOmittedValue,
-    ) ? this.deploymentExpiration : deploymentExpiration as DeleteProjectAvatarResponseDeploymentExpiration,
-    deploymentPolicy: identical(
-      deploymentPolicy,
-      sdkOmittedValue,
-    ) ? this.deploymentPolicy : deploymentPolicy as DeleteProjectAvatarResponseDeploymentPolicy?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    directoryListing: identical(
-      directoryListing,
-      sdkOmittedValue,
-    ) ? this.directoryListing : directoryListing as DeleteProjectAvatarResponseDirectoryListing,
-    dismissedToasts: identical(
-      dismissedToasts,
-      sdkOmittedValue,
-    ) ? this.dismissedToasts : dismissedToasts as List<DeleteProjectAvatarResponseDismissedToastsItem>?,
-    enableAffectedProjectsDeployments: identical(
-      enableAffectedProjectsDeployments,
-      sdkOmittedValue,
-    )
-      ? this.enableAffectedProjectsDeployments
-      : enableAffectedProjectsDeployments as DeleteProjectAvatarResponseEnableAffectedProjectsDeployments?,
-    enableExternalRewriteCaching: identical(
-      enableExternalRewriteCaching,
-      sdkOmittedValue,
-    )
-      ? this.enableExternalRewriteCaching
-      : enableExternalRewriteCaching as DeleteProjectAvatarResponseEnableExternalRewriteCaching?,
-    enablePreviewFeedback: identical(
-      enablePreviewFeedback,
-      sdkOmittedValue,
-    ) ? this.enablePreviewFeedback : enablePreviewFeedback as DeleteProjectAvatarResponseEnablePreviewFeedback?,
-    enableProductionFeedback: identical(
-      enableProductionFeedback,
-      sdkOmittedValue,
-    )
-      ? this.enableProductionFeedback
-      : enableProductionFeedback as DeleteProjectAvatarResponseEnableProductionFeedback?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<DeleteProjectAvatarResponseEnvItem>?,
-    expiration: identical(
-      expiration,
-      sdkOmittedValue,
-    ) ? this.expiration : expiration as DeleteProjectAvatarResponseExpiration?,
-    features: identical(features, sdkOmittedValue) ? this.features : features as DeleteProjectAvatarResponseFeatures?,
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as DeleteProjectAvatarResponseFramework?,
-    gitComments: identical(
-      gitComments,
-      sdkOmittedValue,
-    ) ? this.gitComments : gitComments as DeleteProjectAvatarResponseGitComments?,
-    gitForkProtection: identical(
-      gitForkProtection,
-      sdkOmittedValue,
-    ) ? this.gitForkProtection : gitForkProtection as DeleteProjectAvatarResponseGitForkProtection?,
-    gitLfs: identical(gitLfs, sdkOmittedValue) ? this.gitLfs : gitLfs as DeleteProjectAvatarResponseGitLFS?,
-    gitProviderOptions: identical(
-      gitProviderOptions,
-      sdkOmittedValue,
-    ) ? this.gitProviderOptions : gitProviderOptions as DeleteProjectAvatarResponseGitProviderOptions?,
-    hasActiveBranches: identical(
-      hasActiveBranches,
-      sdkOmittedValue,
-    ) ? this.hasActiveBranches : hasActiveBranches as DeleteProjectAvatarResponseHasActiveBranches?,
-    hasDeployments: identical(
-      hasDeployments,
-      sdkOmittedValue,
-    ) ? this.hasDeployments : hasDeployments as DeleteProjectAvatarResponseHasDeployments?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    internalRoutes: identical(
-      internalRoutes,
-      sdkOmittedValue,
-    ) ? this.internalRoutes : internalRoutes as List<DeleteProjectAvatarResponseInternalRoutesItem>?,
-    ipBuckets: identical(
-      ipBuckets,
-      sdkOmittedValue,
-    ) ? this.ipBuckets : ipBuckets as List<DeleteProjectAvatarResponseIpBucketsItem>?,
-    jobs: identical(jobs, sdkOmittedValue) ? this.jobs : jobs as DeleteProjectAvatarResponseJobs?,
-    lastAliasRequest: identical(
-      lastAliasRequest,
-      sdkOmittedValue,
-    ) ? this.lastAliasRequest : lastAliasRequest as DeleteProjectAvatarResponseLastAliasRequest?,
-    lastRollbackTarget: identical(
-      lastRollbackTarget,
-      sdkOmittedValue,
-    ) ? this.lastRollbackTarget : lastRollbackTarget as Map<String, dynamic>?,
-    latestDeployments: identical(
-      latestDeployments,
-      sdkOmittedValue,
-    ) ? this.latestDeployments : latestDeployments as List<DeleteProjectAvatarResponseLatestDeploymentsItem>?,
-    link: identical(link, sdkOmittedValue) ? this.link : link as DeleteProjectAvatarResponseLink?,
-    live: identical(live, sdkOmittedValue) ? this.live : live as DeleteProjectAvatarResponseLive?,
-    microfrontends: identical(
-      microfrontends,
-      sdkOmittedValue,
-    ) ? this.microfrontends : microfrontends as DeleteProjectAvatarResponseMicrofrontends?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as DeleteProjectAvatarResponseNodeVersion,
-    oidcTokenConfig: identical(
-      oidcTokenConfig,
-      sdkOmittedValue,
-    ) ? this.oidcTokenConfig : oidcTokenConfig as DeleteProjectAvatarResponseOidcTokenConfig?,
-    optionsAllowlist: identical(
-      optionsAllowlist,
-      sdkOmittedValue,
-    ) ? this.optionsAllowlist : optionsAllowlist as DeleteProjectAvatarResponseOptionsAllowlist?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    passiveConnectConfigurationId: identical(
-      passiveConnectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.passiveConnectConfigurationId : passiveConnectConfigurationId as String?,
-    passport: identical(passport, sdkOmittedValue) ? this.passport : passport as DeleteProjectAvatarResponsePassport?,
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as DeleteProjectAvatarResponsePasswordProtection?,
-    paused: identical(paused, sdkOmittedValue) ? this.paused : paused as DeleteProjectAvatarResponsePaused?,
-    permissions: identical(
-      permissions,
-      sdkOmittedValue,
-    ) ? this.permissions : permissions as DeleteProjectAvatarResponsePermissions?,
-    productionDeploymentsFastLane: identical(
-      productionDeploymentsFastLane,
-      sdkOmittedValue,
-    )
-      ? this.productionDeploymentsFastLane
-      : productionDeploymentsFastLane as DeleteProjectAvatarResponseProductionDeploymentsFastLane?,
-    protectedSourcemaps: identical(
-      protectedSourcemaps,
-      sdkOmittedValue,
-    ) ? this.protectedSourcemaps : protectedSourcemaps as DeleteProjectAvatarResponseProtectedSourcemaps?,
-    protectionBypass: identical(
-      protectionBypass,
-      sdkOmittedValue,
-    ) ? this.protectionBypass : protectionBypass as Map<String, DeleteProjectAvatarResponseProtectionBypassValue>?,
-    protectionConfig: identical(
-      protectionConfig,
-      sdkOmittedValue,
-    ) ? this.protectionConfig : protectionConfig as DeleteProjectAvatarResponseProtectionConfig?,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as DeleteProjectAvatarResponseResourceConfig,
-    rollbackDescription: identical(
-      rollbackDescription,
-      sdkOmittedValue,
-    ) ? this.rollbackDescription : rollbackDescription as DeleteProjectAvatarResponseRollbackDescription?,
-    rollingRelease: identical(
-      rollingRelease,
-      sdkOmittedValue,
-    ) ? this.rollingRelease : rollingRelease as DeleteProjectAvatarResponseRollingRelease?,
-    rootDirectory: identical(rootDirectory, sdkOmittedValue) ? this.rootDirectory : rootDirectory as String?,
-    sandbox: identical(sandbox, sdkOmittedValue) ? this.sandbox : sandbox as DeleteProjectAvatarResponseSandbox?,
-    security: identical(security, sdkOmittedValue) ? this.security : security as DeleteProjectAvatarResponseSecurity?,
-    serverlessFunctionZeroConfigFailover: identical(
-      serverlessFunctionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.serverlessFunctionZeroConfigFailover
-      : serverlessFunctionZeroConfigFailover as DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover?,
-    services: identical(
-      services,
-      sdkOmittedValue,
-    ) ? this.services : services as List<DeleteProjectAvatarResponseServicesItem>?,
-    skewProtectionAllowedDomains: identical(
-      skewProtectionAllowedDomains,
-      sdkOmittedValue,
-    ) ? this.skewProtectionAllowedDomains : skewProtectionAllowedDomains as List<String>?,
-    skewProtectionBoundaryAt: identical(
-      skewProtectionBoundaryAt,
-      sdkOmittedValue,
-    ) ? this.skewProtectionBoundaryAt : skewProtectionBoundaryAt as double?,
-    skewProtectionMaxAge: identical(
-      skewProtectionMaxAge,
-      sdkOmittedValue,
-    ) ? this.skewProtectionMaxAge : skewProtectionMaxAge as double?,
-    skipGitConnectDuringLink: identical(
-      skipGitConnectDuringLink,
-      sdkOmittedValue,
-    )
-      ? this.skipGitConnectDuringLink
-      : skipGitConnectDuringLink as DeleteProjectAvatarResponseSkipGitConnectDuringLink?,
-    sourceFilesOutsideRootDirectory: identical(
-      sourceFilesOutsideRootDirectory,
-      sdkOmittedValue,
-    )
-      ? this.sourceFilesOutsideRootDirectory
-      : sourceFilesOutsideRootDirectory as DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory?,
-    speedInsights: identical(
-      speedInsights,
-      sdkOmittedValue,
-    ) ? this.speedInsights : speedInsights as DeleteProjectAvatarResponseSpeedInsights?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as DeleteProjectAvatarResponseSsoProtection?,
-    staticIps: identical(
-      staticIps,
-      sdkOmittedValue,
-    ) ? this.staticIps : staticIps as DeleteProjectAvatarResponseStaticIps?,
-    targets: identical(
-      targets,
-      sdkOmittedValue,
-    ) ? this.targets : targets as Map<String, DeleteProjectAvatarResponseTargetsValue?>?,
-    tier: identical(tier, sdkOmittedValue) ? this.tier : tier as DeleteProjectAvatarResponseTier?,
-    tracing: identical(tracing, sdkOmittedValue) ? this.tracing : tracing as DeleteProjectAvatarResponseTracing?,
-    transferCompletedAt: identical(
-      transferCompletedAt,
-      sdkOmittedValue,
-    ) ? this.transferCompletedAt : transferCompletedAt as double?,
-    transferredFromAccountId: identical(
-      transferredFromAccountId,
-      sdkOmittedValue,
-    ) ? this.transferredFromAccountId : transferredFromAccountId as String?,
-    transferStartedAt: identical(
-      transferStartedAt,
-      sdkOmittedValue,
-    ) ? this.transferStartedAt : transferStartedAt as double?,
-    transferToAccountId: identical(
-      transferToAccountId,
-      sdkOmittedValue,
-    ) ? this.transferToAccountId : transferToAccountId as String?,
-    trustedIps: identical(
-      trustedIps,
-      sdkOmittedValue,
-    ) ? this.trustedIps : trustedIps as DeleteProjectAvatarResponseTrustedIps?,
-    trustedSources: identical(
-      trustedSources,
-      sdkOmittedValue,
-    ) ? this.trustedSources : trustedSources as DeleteProjectAvatarResponseTrustedSources?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    usageStatus: identical(
-      usageStatus,
-      sdkOmittedValue,
-    ) ? this.usageStatus : usageStatus as DeleteProjectAvatarResponseUsageStatus?,
-    v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as DeleteProjectAvatarResponseV0?,
-    v0Created: identical(
-      v0Created,
-      sdkOmittedValue,
-    ) ? this.v0Created : v0Created as DeleteProjectAvatarResponseV0Created?,
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as DeleteProjectAvatarResponseWebAnalytics?,
-  );
+  }) =>
+      DeleteProjectAvatarResponse(
+        accountId: identical(accountId, sdkOmittedValue)
+            ? this.accountId
+            : accountId as String,
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<DeleteProjectAvatarResponseAliasItem>,
+        analytics: identical(
+          analytics,
+          sdkOmittedValue,
+        )
+            ? this.analytics
+            : analytics as DeleteProjectAvatarResponseAnalytics?,
+        appliedCve55182Migration: identical(
+          appliedCve55182Migration,
+          sdkOmittedValue,
+        )
+            ? this.appliedCve55182Migration
+            : appliedCve55182Migration
+                as DeleteProjectAvatarResponseAppliedCve55182Migration?,
+        autoAssignCustomDomains: identical(
+          autoAssignCustomDomains,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomains
+            : autoAssignCustomDomains
+                as DeleteProjectAvatarResponseAutoAssignCustomDomains?,
+        autoAssignCustomDomainsUpdatedBy: identical(
+          autoAssignCustomDomainsUpdatedBy,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomainsUpdatedBy
+            : autoAssignCustomDomainsUpdatedBy as String?,
+        autoExposeSystemEnvs: identical(
+          autoExposeSystemEnvs,
+          sdkOmittedValue,
+        )
+            ? this.autoExposeSystemEnvs
+            : autoExposeSystemEnvs
+                as DeleteProjectAvatarResponseAutoExposeSystemEnvs?,
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        avatarDarkMode: identical(avatarDarkMode, sdkOmittedValue)
+            ? this.avatarDarkMode
+            : avatarDarkMode as String?,
+        blobs: identical(blobs, sdkOmittedValue)
+            ? this.blobs
+            : blobs as DeleteProjectAvatarResponseBlobs?,
+        buildCommand: identical(buildCommand, sdkOmittedValue)
+            ? this.buildCommand
+            : buildCommand as String?,
+        commandForIgnoringBuildStep: identical(
+          commandForIgnoringBuildStep,
+          sdkOmittedValue,
+        )
+            ? this.commandForIgnoringBuildStep
+            : commandForIgnoringBuildStep as String?,
+        concurrencyBucketName: identical(
+          concurrencyBucketName,
+          sdkOmittedValue,
+        )
+            ? this.concurrencyBucketName
+            : concurrencyBucketName as String?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as DeleteProjectAvatarResponseConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        connectConfigurations: identical(
+          connectConfigurations,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurations
+            : connectConfigurations
+                as List<DeleteProjectAvatarResponseConnectConfigurationsItem>?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as DeleteProjectAvatarResponseCreator?,
+        crons: identical(crons, sdkOmittedValue)
+            ? this.crons
+            : crons as DeleteProjectAvatarResponseCrons?,
+        customEnvironments: identical(
+          customEnvironments,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironments
+            : customEnvironments
+                as List<DeleteProjectAvatarResponseCustomEnvironmentsItem>?,
+        customerSupportCodeVisibility: identical(
+          customerSupportCodeVisibility,
+          sdkOmittedValue,
+        )
+            ? this.customerSupportCodeVisibility
+            : customerSupportCodeVisibility
+                as DeleteProjectAvatarResponseCustomerSupportCodeVisibility?,
+        dataCache: identical(
+          dataCache,
+          sdkOmittedValue,
+        )
+            ? this.dataCache
+            : dataCache as DeleteProjectAvatarResponseDataCache?,
+        defaultResourceConfig: identical(
+          defaultResourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.defaultResourceConfig
+            : defaultResourceConfig
+                as DeleteProjectAvatarResponseDefaultResourceConfig,
+        deploymentExpiration: identical(
+          deploymentExpiration,
+          sdkOmittedValue,
+        )
+            ? this.deploymentExpiration
+            : deploymentExpiration
+                as DeleteProjectAvatarResponseDeploymentExpiration,
+        deploymentPolicy: identical(
+          deploymentPolicy,
+          sdkOmittedValue,
+        )
+            ? this.deploymentPolicy
+            : deploymentPolicy as DeleteProjectAvatarResponseDeploymentPolicy?,
+        devCommand: identical(devCommand, sdkOmittedValue)
+            ? this.devCommand
+            : devCommand as String?,
+        directoryListing: identical(
+          directoryListing,
+          sdkOmittedValue,
+        )
+            ? this.directoryListing
+            : directoryListing as DeleteProjectAvatarResponseDirectoryListing,
+        dismissedToasts: identical(
+          dismissedToasts,
+          sdkOmittedValue,
+        )
+            ? this.dismissedToasts
+            : dismissedToasts
+                as List<DeleteProjectAvatarResponseDismissedToastsItem>?,
+        enableAffectedProjectsDeployments: identical(
+          enableAffectedProjectsDeployments,
+          sdkOmittedValue,
+        )
+            ? this.enableAffectedProjectsDeployments
+            : enableAffectedProjectsDeployments
+                as DeleteProjectAvatarResponseEnableAffectedProjectsDeployments?,
+        enableExternalRewriteCaching: identical(
+          enableExternalRewriteCaching,
+          sdkOmittedValue,
+        )
+            ? this.enableExternalRewriteCaching
+            : enableExternalRewriteCaching
+                as DeleteProjectAvatarResponseEnableExternalRewriteCaching?,
+        enablePreviewFeedback: identical(
+          enablePreviewFeedback,
+          sdkOmittedValue,
+        )
+            ? this.enablePreviewFeedback
+            : enablePreviewFeedback
+                as DeleteProjectAvatarResponseEnablePreviewFeedback?,
+        enableProductionFeedback: identical(
+          enableProductionFeedback,
+          sdkOmittedValue,
+        )
+            ? this.enableProductionFeedback
+            : enableProductionFeedback
+                as DeleteProjectAvatarResponseEnableProductionFeedback?,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as List<DeleteProjectAvatarResponseEnvItem>?,
+        expiration: identical(
+          expiration,
+          sdkOmittedValue,
+        )
+            ? this.expiration
+            : expiration as DeleteProjectAvatarResponseExpiration?,
+        features: identical(features, sdkOmittedValue)
+            ? this.features
+            : features as DeleteProjectAvatarResponseFeatures?,
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework as DeleteProjectAvatarResponseFramework?,
+        gitComments: identical(
+          gitComments,
+          sdkOmittedValue,
+        )
+            ? this.gitComments
+            : gitComments as DeleteProjectAvatarResponseGitComments?,
+        gitForkProtection: identical(
+          gitForkProtection,
+          sdkOmittedValue,
+        )
+            ? this.gitForkProtection
+            : gitForkProtection
+                as DeleteProjectAvatarResponseGitForkProtection?,
+        gitLfs: identical(gitLfs, sdkOmittedValue)
+            ? this.gitLfs
+            : gitLfs as DeleteProjectAvatarResponseGitLFS?,
+        gitProviderOptions: identical(
+          gitProviderOptions,
+          sdkOmittedValue,
+        )
+            ? this.gitProviderOptions
+            : gitProviderOptions
+                as DeleteProjectAvatarResponseGitProviderOptions?,
+        hasActiveBranches: identical(
+          hasActiveBranches,
+          sdkOmittedValue,
+        )
+            ? this.hasActiveBranches
+            : hasActiveBranches
+                as DeleteProjectAvatarResponseHasActiveBranches?,
+        hasDeployments: identical(
+          hasDeployments,
+          sdkOmittedValue,
+        )
+            ? this.hasDeployments
+            : hasDeployments as DeleteProjectAvatarResponseHasDeployments?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        installCommand: identical(installCommand, sdkOmittedValue)
+            ? this.installCommand
+            : installCommand as String?,
+        internalRoutes: identical(
+          internalRoutes,
+          sdkOmittedValue,
+        )
+            ? this.internalRoutes
+            : internalRoutes
+                as List<DeleteProjectAvatarResponseInternalRoutesItem>?,
+        ipBuckets: identical(
+          ipBuckets,
+          sdkOmittedValue,
+        )
+            ? this.ipBuckets
+            : ipBuckets as List<DeleteProjectAvatarResponseIpBucketsItem>?,
+        jobs: identical(jobs, sdkOmittedValue)
+            ? this.jobs
+            : jobs as DeleteProjectAvatarResponseJobs?,
+        lastAliasRequest: identical(
+          lastAliasRequest,
+          sdkOmittedValue,
+        )
+            ? this.lastAliasRequest
+            : lastAliasRequest as DeleteProjectAvatarResponseLastAliasRequest?,
+        lastRollbackTarget: identical(
+          lastRollbackTarget,
+          sdkOmittedValue,
+        )
+            ? this.lastRollbackTarget
+            : lastRollbackTarget as Map<String, dynamic>?,
+        latestDeployments: identical(
+          latestDeployments,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployments
+            : latestDeployments
+                as List<DeleteProjectAvatarResponseLatestDeploymentsItem>?,
+        link: identical(link, sdkOmittedValue)
+            ? this.link
+            : link as DeleteProjectAvatarResponseLink?,
+        live: identical(live, sdkOmittedValue)
+            ? this.live
+            : live as DeleteProjectAvatarResponseLive?,
+        microfrontends: identical(
+          microfrontends,
+          sdkOmittedValue,
+        )
+            ? this.microfrontends
+            : microfrontends as DeleteProjectAvatarResponseMicrofrontends?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion as DeleteProjectAvatarResponseNodeVersion,
+        oidcTokenConfig: identical(
+          oidcTokenConfig,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenConfig
+            : oidcTokenConfig as DeleteProjectAvatarResponseOidcTokenConfig?,
+        optionsAllowlist: identical(
+          optionsAllowlist,
+          sdkOmittedValue,
+        )
+            ? this.optionsAllowlist
+            : optionsAllowlist as DeleteProjectAvatarResponseOptionsAllowlist?,
+        outputDirectory: identical(outputDirectory, sdkOmittedValue)
+            ? this.outputDirectory
+            : outputDirectory as String?,
+        passiveConnectConfigurationId: identical(
+          passiveConnectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.passiveConnectConfigurationId
+            : passiveConnectConfigurationId as String?,
+        passport: identical(passport, sdkOmittedValue)
+            ? this.passport
+            : passport as DeleteProjectAvatarResponsePassport?,
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection
+                as DeleteProjectAvatarResponsePasswordProtection?,
+        paused: identical(paused, sdkOmittedValue)
+            ? this.paused
+            : paused as DeleteProjectAvatarResponsePaused?,
+        permissions: identical(
+          permissions,
+          sdkOmittedValue,
+        )
+            ? this.permissions
+            : permissions as DeleteProjectAvatarResponsePermissions?,
+        productionDeploymentsFastLane: identical(
+          productionDeploymentsFastLane,
+          sdkOmittedValue,
+        )
+            ? this.productionDeploymentsFastLane
+            : productionDeploymentsFastLane
+                as DeleteProjectAvatarResponseProductionDeploymentsFastLane?,
+        protectedSourcemaps: identical(
+          protectedSourcemaps,
+          sdkOmittedValue,
+        )
+            ? this.protectedSourcemaps
+            : protectedSourcemaps
+                as DeleteProjectAvatarResponseProtectedSourcemaps?,
+        protectionBypass: identical(
+          protectionBypass,
+          sdkOmittedValue,
+        )
+            ? this.protectionBypass
+            : protectionBypass as Map<String,
+                DeleteProjectAvatarResponseProtectionBypassValue>?,
+        protectionConfig: identical(
+          protectionConfig,
+          sdkOmittedValue,
+        )
+            ? this.protectionConfig
+            : protectionConfig as DeleteProjectAvatarResponseProtectionConfig?,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig as DeleteProjectAvatarResponseResourceConfig,
+        rollbackDescription: identical(
+          rollbackDescription,
+          sdkOmittedValue,
+        )
+            ? this.rollbackDescription
+            : rollbackDescription
+                as DeleteProjectAvatarResponseRollbackDescription?,
+        rollingRelease: identical(
+          rollingRelease,
+          sdkOmittedValue,
+        )
+            ? this.rollingRelease
+            : rollingRelease as DeleteProjectAvatarResponseRollingRelease?,
+        rootDirectory: identical(rootDirectory, sdkOmittedValue)
+            ? this.rootDirectory
+            : rootDirectory as String?,
+        sandbox: identical(sandbox, sdkOmittedValue)
+            ? this.sandbox
+            : sandbox as DeleteProjectAvatarResponseSandbox?,
+        security: identical(security, sdkOmittedValue)
+            ? this.security
+            : security as DeleteProjectAvatarResponseSecurity?,
+        serverlessFunctionZeroConfigFailover: identical(
+          serverlessFunctionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionZeroConfigFailover
+            : serverlessFunctionZeroConfigFailover
+                as DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover?,
+        services: identical(
+          services,
+          sdkOmittedValue,
+        )
+            ? this.services
+            : services as List<DeleteProjectAvatarResponseServicesItem>?,
+        skewProtectionAllowedDomains: identical(
+          skewProtectionAllowedDomains,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionAllowedDomains
+            : skewProtectionAllowedDomains as List<String>?,
+        skewProtectionBoundaryAt: identical(
+          skewProtectionBoundaryAt,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionBoundaryAt
+            : skewProtectionBoundaryAt as double?,
+        skewProtectionMaxAge: identical(
+          skewProtectionMaxAge,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionMaxAge
+            : skewProtectionMaxAge as double?,
+        skipGitConnectDuringLink: identical(
+          skipGitConnectDuringLink,
+          sdkOmittedValue,
+        )
+            ? this.skipGitConnectDuringLink
+            : skipGitConnectDuringLink
+                as DeleteProjectAvatarResponseSkipGitConnectDuringLink?,
+        sourceFilesOutsideRootDirectory: identical(
+          sourceFilesOutsideRootDirectory,
+          sdkOmittedValue,
+        )
+            ? this.sourceFilesOutsideRootDirectory
+            : sourceFilesOutsideRootDirectory
+                as DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory?,
+        speedInsights: identical(
+          speedInsights,
+          sdkOmittedValue,
+        )
+            ? this.speedInsights
+            : speedInsights as DeleteProjectAvatarResponseSpeedInsights?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection as DeleteProjectAvatarResponseSsoProtection?,
+        staticIps: identical(
+          staticIps,
+          sdkOmittedValue,
+        )
+            ? this.staticIps
+            : staticIps as DeleteProjectAvatarResponseStaticIps?,
+        targets: identical(
+          targets,
+          sdkOmittedValue,
+        )
+            ? this.targets
+            : targets as Map<String, DeleteProjectAvatarResponseTargetsValue?>?,
+        tier: identical(tier, sdkOmittedValue)
+            ? this.tier
+            : tier as DeleteProjectAvatarResponseTier?,
+        tracing: identical(tracing, sdkOmittedValue)
+            ? this.tracing
+            : tracing as DeleteProjectAvatarResponseTracing?,
+        transferCompletedAt: identical(
+          transferCompletedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferCompletedAt
+            : transferCompletedAt as double?,
+        transferredFromAccountId: identical(
+          transferredFromAccountId,
+          sdkOmittedValue,
+        )
+            ? this.transferredFromAccountId
+            : transferredFromAccountId as String?,
+        transferStartedAt: identical(
+          transferStartedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferStartedAt
+            : transferStartedAt as double?,
+        transferToAccountId: identical(
+          transferToAccountId,
+          sdkOmittedValue,
+        )
+            ? this.transferToAccountId
+            : transferToAccountId as String?,
+        trustedIps: identical(
+          trustedIps,
+          sdkOmittedValue,
+        )
+            ? this.trustedIps
+            : trustedIps as DeleteProjectAvatarResponseTrustedIps?,
+        trustedSources: identical(
+          trustedSources,
+          sdkOmittedValue,
+        )
+            ? this.trustedSources
+            : trustedSources as DeleteProjectAvatarResponseTrustedSources?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        usageStatus: identical(
+          usageStatus,
+          sdkOmittedValue,
+        )
+            ? this.usageStatus
+            : usageStatus as DeleteProjectAvatarResponseUsageStatus?,
+        v0: identical(v0, sdkOmittedValue)
+            ? this.v0
+            : v0 as DeleteProjectAvatarResponseV0?,
+        v0Created: identical(
+          v0Created,
+          sdkOmittedValue,
+        )
+            ? this.v0Created
+            : v0Created as DeleteProjectAvatarResponseV0Created?,
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as DeleteProjectAvatarResponseWebAnalytics?,
+      );
 
-  factory DeleteProjectAvatarResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteProjectAvatarResponse(
-    accountId: sdkRequired<String>(json['accountId'] as String?, 'accountId'),
-    alias: sdkRequired<List<DeleteProjectAvatarResponseAliasItem>>(
-      (json['alias'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseAliasItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'alias',
-    ),
-    analytics: json['analytics'] != null ? DeleteProjectAvatarResponseAnalytics.fromJson(
-      json['analytics'] as Map<String, dynamic>
-    ) : null,
-    appliedCve55182Migration: json['appliedCve55182Migration'] != null
-      ? DeleteProjectAvatarResponseAppliedCve55182Migration.fromJson(
-      json['appliedCve55182Migration'] as bool
-    ) : null,
-    autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
-      ? DeleteProjectAvatarResponseAutoAssignCustomDomains.fromJson(json['autoAssignCustomDomains'] as bool)
-      : null,
-    autoAssignCustomDomainsUpdatedBy: json['autoAssignCustomDomainsUpdatedBy'] as String?,
-    autoExposeSystemEnvs: json['autoExposeSystemEnvs'] != null
-      ? DeleteProjectAvatarResponseAutoExposeSystemEnvs.fromJson(json['autoExposeSystemEnvs'] as bool)
-      : null,
-    avatar: json['avatar'] as String?,
-    avatarDarkMode: json['avatarDarkMode'] as String?,
-    blobs: json['blobs'] != null
-      ? DeleteProjectAvatarResponseBlobs.fromJson(json['blobs'] as Map<String, dynamic>)
-      : null,
-    buildCommand: json['buildCommand'] as String?,
-    commandForIgnoringBuildStep: json['commandForIgnoringBuildStep'] as String?,
-    concurrencyBucketName: json['concurrencyBucketName'] as String?,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? DeleteProjectAvatarResponseConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    connectConfigurations: (json['connectConfigurations'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseConnectConfigurationsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    creator: json['creator'] != null ? DeleteProjectAvatarResponseCreator.fromJson(json['creator']) : null,
-    crons: json['crons'] != null
-      ? DeleteProjectAvatarResponseCrons.fromJson(json['crons'] as Map<String, dynamic>)
-      : null,
-    customEnvironments: (json['customEnvironments'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseCustomEnvironmentsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    customerSupportCodeVisibility: json['customerSupportCodeVisibility'] != null
-      ? DeleteProjectAvatarResponseCustomerSupportCodeVisibility.fromJson(
-      json['customerSupportCodeVisibility'] as bool
-    ) : null,
-    dataCache: json['dataCache'] != null ? DeleteProjectAvatarResponseDataCache.fromJson(
-      json['dataCache'] as Map<String, dynamic>
-    ) : null,
-    defaultResourceConfig: sdkRequired<DeleteProjectAvatarResponseDefaultResourceConfig>(
-      json['defaultResourceConfig'] != null ? DeleteProjectAvatarResponseDefaultResourceConfig.fromJson(
-        json['defaultResourceConfig'] as Map<String, dynamic>
-      ) : null,
-      'defaultResourceConfig',
-    ),
-    deploymentExpiration: sdkRequired<DeleteProjectAvatarResponseDeploymentExpiration>(
-      json['deploymentExpiration'] != null ? DeleteProjectAvatarResponseDeploymentExpiration.fromJson(
-        json['deploymentExpiration'] as Map<String, dynamic>
-      ) : null,
-      'deploymentExpiration',
-    ),
-    deploymentPolicy: json['deploymentPolicy'] != null ? DeleteProjectAvatarResponseDeploymentPolicy.fromJson(
-      json['deploymentPolicy'] as Map<String, dynamic>
-    ) : null,
-    devCommand: json['devCommand'] as String?,
-    directoryListing: sdkRequired<DeleteProjectAvatarResponseDirectoryListing>(
-      json['directoryListing'] != null
-        ? DeleteProjectAvatarResponseDirectoryListing.fromJson(json['directoryListing'] as bool)
-        : null,
-      'directoryListing',
-    ),
-    dismissedToasts: (json['dismissedToasts'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseDismissedToastsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    enableAffectedProjectsDeployments: json['enableAffectedProjectsDeployments'] != null
-      ? DeleteProjectAvatarResponseEnableAffectedProjectsDeployments.fromJson(
-      json['enableAffectedProjectsDeployments'] as bool
-    ) : null,
-    enableExternalRewriteCaching: json['enableExternalRewriteCaching'] != null
-      ? DeleteProjectAvatarResponseEnableExternalRewriteCaching.fromJson(
-      json['enableExternalRewriteCaching'] as bool
-    ) : null,
-    enablePreviewFeedback: json['enablePreviewFeedback'] != null
-      ? DeleteProjectAvatarResponseEnablePreviewFeedback.fromJson(json['enablePreviewFeedback'] as bool)
-      : null,
-    enableProductionFeedback: json['enableProductionFeedback'] != null
-      ? DeleteProjectAvatarResponseEnableProductionFeedback.fromJson(
-      json['enableProductionFeedback'] as bool
-    ) : null,
-    env: (json['env'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseEnvItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    expiration: json['expiration'] != null ? DeleteProjectAvatarResponseExpiration.fromJson(json['expiration']) : null,
-    features: json['features'] != null ? DeleteProjectAvatarResponseFeatures.fromJson(
-      json['features'] as Map<String, dynamic>
-    ) : null,
-    framework: json['framework'] != null
-      ? DeleteProjectAvatarResponseFramework.fromJson(json['framework'] as String)
-      : null,
-    gitComments: json['gitComments'] != null ? DeleteProjectAvatarResponseGitComments.fromJson(
-      json['gitComments'] as Map<String, dynamic>
-    ) : null,
-    gitForkProtection: json['gitForkProtection'] != null
-      ? DeleteProjectAvatarResponseGitForkProtection.fromJson(json['gitForkProtection'] as bool)
-      : null,
-    gitLfs: json['gitLFS'] != null ? DeleteProjectAvatarResponseGitLFS.fromJson(json['gitLFS'] as bool) : null,
-    gitProviderOptions: json['gitProviderOptions'] != null ? DeleteProjectAvatarResponseGitProviderOptions.fromJson(
-      json['gitProviderOptions'] as Map<String, dynamic>
-    ) : null,
-    hasActiveBranches: json['hasActiveBranches'] != null
-      ? DeleteProjectAvatarResponseHasActiveBranches.fromJson(json['hasActiveBranches'] as bool)
-      : null,
-    hasDeployments: json['hasDeployments'] != null
-      ? DeleteProjectAvatarResponseHasDeployments.fromJson(json['hasDeployments'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    installCommand: json['installCommand'] as String?,
-    internalRoutes: (json['internalRoutes'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseInternalRoutesItem.fromJson(e)
-    ).toList(),
-    ipBuckets: (json['ipBuckets'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseIpBucketsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    jobs: json['jobs'] != null ? DeleteProjectAvatarResponseJobs.fromJson(json['jobs'] as Map<String, dynamic>) : null,
-    lastAliasRequest: json['lastAliasRequest'] != null ? DeleteProjectAvatarResponseLastAliasRequest.fromJson(
-      json['lastAliasRequest'] as Map<String, dynamic>
-    ) : null,
-    lastRollbackTarget: json['lastRollbackTarget'] == null ? null : json['lastRollbackTarget'] as Map<String, dynamic>,
-    latestDeployments: (json['latestDeployments'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseLatestDeploymentsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    link: json['link'] != null ? DeleteProjectAvatarResponseLink.fromJson(json['link']) : null,
-    live: json['live'] != null ? DeleteProjectAvatarResponseLive.fromJson(json['live'] as bool) : null,
-    microfrontends: json['microfrontends'] != null
-      ? DeleteProjectAvatarResponseMicrofrontends.fromJson(json['microfrontends'])
-      : null,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nodeVersion: sdkRequired<DeleteProjectAvatarResponseNodeVersion>(
-      json['nodeVersion'] != null
-        ? DeleteProjectAvatarResponseNodeVersion.fromJson(json['nodeVersion'] as String)
-        : null,
-      'nodeVersion',
-    ),
-    oidcTokenConfig: json['oidcTokenConfig'] != null ? DeleteProjectAvatarResponseOidcTokenConfig.fromJson(
-      json['oidcTokenConfig'] as Map<String, dynamic>
-    ) : null,
-    optionsAllowlist: json['optionsAllowlist'] != null ? DeleteProjectAvatarResponseOptionsAllowlist.fromJson(
-      json['optionsAllowlist'] as Map<String, dynamic>
-    ) : null,
-    outputDirectory: json['outputDirectory'] as String?,
-    passiveConnectConfigurationId: json['passiveConnectConfigurationId'] as String?,
-    passport: json['passport'] != null ? DeleteProjectAvatarResponsePassport.fromJson(
-      json['passport'] as Map<String, dynamic>
-    ) : null,
-    passwordProtection: json['passwordProtection'] != null ? DeleteProjectAvatarResponsePasswordProtection.fromJson(
-      json['passwordProtection'] as Map<String, dynamic>
-    ) : null,
-    paused: json['paused'] != null ? DeleteProjectAvatarResponsePaused.fromJson(json['paused'] as bool) : null,
-    permissions: json['permissions'] != null ? DeleteProjectAvatarResponsePermissions.fromJson(
-      json['permissions'] as Map<String, dynamic>
-    ) : null,
-    productionDeploymentsFastLane: json['productionDeploymentsFastLane'] != null
-      ? DeleteProjectAvatarResponseProductionDeploymentsFastLane.fromJson(
-      json['productionDeploymentsFastLane'] as bool
-    ) : null,
-    protectedSourcemaps: json['protectedSourcemaps'] != null
-      ? DeleteProjectAvatarResponseProtectedSourcemaps.fromJson(json['protectedSourcemaps'] as bool)
-      : null,
-    protectionBypass: json['protectionBypass'] == null
-      ? null
-      : Map<String, dynamic>.from(json['protectionBypass'] as Map).map(
-      (key, value) => MapEntry(key, DeleteProjectAvatarResponseProtectionBypassValue.fromJson(value))
-    ),
-    protectionConfig: json['protectionConfig'] != null ? DeleteProjectAvatarResponseProtectionConfig.fromJson(
-      json['protectionConfig'] as Map<String, dynamic>
-    ) : null,
-    resourceConfig: sdkRequired<DeleteProjectAvatarResponseResourceConfig>(
-      json['resourceConfig'] != null ? DeleteProjectAvatarResponseResourceConfig.fromJson(
-        json['resourceConfig'] as Map<String, dynamic>
-      ) : null,
-      'resourceConfig',
-    ),
-    rollbackDescription: json['rollbackDescription'] != null ? DeleteProjectAvatarResponseRollbackDescription.fromJson(
-      json['rollbackDescription'] as Map<String, dynamic>
-    ) : null,
-    rollingRelease: json['rollingRelease'] != null ? DeleteProjectAvatarResponseRollingRelease.fromJson(
-      json['rollingRelease'] as Map<String, dynamic>
-    ) : null,
-    rootDirectory: json['rootDirectory'] as String?,
-    sandbox: json['sandbox'] != null
-      ? DeleteProjectAvatarResponseSandbox.fromJson(json['sandbox'] as Map<String, dynamic>)
-      : null,
-    security: json['security'] != null ? DeleteProjectAvatarResponseSecurity.fromJson(
-      json['security'] as Map<String, dynamic>
-    ) : null,
-    serverlessFunctionZeroConfigFailover: json['serverlessFunctionZeroConfigFailover'] != null
-      ? DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover.fromJson(
-      json['serverlessFunctionZeroConfigFailover'] as bool
-    ) : null,
-    services: (json['services'] as List?)?.map(
-      (e) => DeleteProjectAvatarResponseServicesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    skewProtectionAllowedDomains: (json['skewProtectionAllowedDomains'] as List?)?.map((e) => e as String).toList(),
-    skewProtectionBoundaryAt: (json['skewProtectionBoundaryAt'] as num?)?.toDouble(),
-    skewProtectionMaxAge: (json['skewProtectionMaxAge'] as num?)?.toDouble(),
-    skipGitConnectDuringLink: json['skipGitConnectDuringLink'] != null
-      ? DeleteProjectAvatarResponseSkipGitConnectDuringLink.fromJson(
-      json['skipGitConnectDuringLink'] as bool
-    ) : null,
-    sourceFilesOutsideRootDirectory: json['sourceFilesOutsideRootDirectory'] != null
-      ? DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory.fromJson(
-      json['sourceFilesOutsideRootDirectory'] as bool
-    ) : null,
-    speedInsights: json['speedInsights'] != null ? DeleteProjectAvatarResponseSpeedInsights.fromJson(
-      json['speedInsights'] as Map<String, dynamic>
-    ) : null,
-    ssoProtection: json['ssoProtection'] != null ? DeleteProjectAvatarResponseSsoProtection.fromJson(
-      json['ssoProtection'] as Map<String, dynamic>
-    ) : null,
-    staticIps: json['staticIps'] != null ? DeleteProjectAvatarResponseStaticIps.fromJson(
-      json['staticIps'] as Map<String, dynamic>
-    ) : null,
-    targets: json['targets'] == null ? null : Map<String, dynamic>.from(json['targets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        value == null ? null : DeleteProjectAvatarResponseTargetsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    tier: json['tier'] != null ? DeleteProjectAvatarResponseTier.fromJson(json['tier'] as String) : null,
-    tracing: json['tracing'] != null
-      ? DeleteProjectAvatarResponseTracing.fromJson(json['tracing'] as Map<String, dynamic>)
-      : null,
-    transferCompletedAt: (json['transferCompletedAt'] as num?)?.toDouble(),
-    transferredFromAccountId: json['transferredFromAccountId'] as String?,
-    transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
-    transferToAccountId: json['transferToAccountId'] as String?,
-    trustedIps: json['trustedIps'] != null ? DeleteProjectAvatarResponseTrustedIps.fromJson(json['trustedIps']) : null,
-    trustedSources: json['trustedSources'] != null ? DeleteProjectAvatarResponseTrustedSources.fromJson(
-      json['trustedSources'] as Map<String, dynamic>
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    usageStatus: json['usageStatus'] != null ? DeleteProjectAvatarResponseUsageStatus.fromJson(
-      json['usageStatus'] as Map<String, dynamic>
-    ) : null,
-    v0: json['v0'] != null ? DeleteProjectAvatarResponseV0.fromJson(json['v0'] as bool) : null,
-    v0Created: json['v0Created'] != null
-      ? DeleteProjectAvatarResponseV0Created.fromJson(json['v0Created'] as bool)
-      : null,
-    webAnalytics: json['webAnalytics'] != null ? DeleteProjectAvatarResponseWebAnalytics.fromJson(
-      json['webAnalytics'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory DeleteProjectAvatarResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponse(
+            accountId:
+                sdkRequired<String>(json['accountId'] as String?, 'accountId'),
+            alias: sdkRequired<List<DeleteProjectAvatarResponseAliasItem>>(
+              (json['alias'] as List?)
+                  ?.map((e) => DeleteProjectAvatarResponseAliasItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'alias',
+            ),
+            analytics: json['analytics'] != null
+                ? DeleteProjectAvatarResponseAnalytics.fromJson(
+                    json['analytics'] as Map<String, dynamic>)
+                : null,
+            appliedCve55182Migration: json['appliedCve55182Migration'] != null
+                ? DeleteProjectAvatarResponseAppliedCve55182Migration.fromJson(
+                    json['appliedCve55182Migration'] as bool)
+                : null,
+            autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
+                ? DeleteProjectAvatarResponseAutoAssignCustomDomains.fromJson(
+                    json['autoAssignCustomDomains'] as bool)
+                : null,
+            autoAssignCustomDomainsUpdatedBy:
+                json['autoAssignCustomDomainsUpdatedBy'] as String?,
+            autoExposeSystemEnvs: json['autoExposeSystemEnvs'] != null
+                ? DeleteProjectAvatarResponseAutoExposeSystemEnvs.fromJson(
+                    json['autoExposeSystemEnvs'] as bool)
+                : null,
+            avatar: json['avatar'] as String?,
+            avatarDarkMode: json['avatarDarkMode'] as String?,
+            blobs: json['blobs'] != null
+                ? DeleteProjectAvatarResponseBlobs.fromJson(
+                    json['blobs'] as Map<String, dynamic>)
+                : null,
+            buildCommand: json['buildCommand'] as String?,
+            commandForIgnoringBuildStep:
+                json['commandForIgnoringBuildStep'] as String?,
+            concurrencyBucketName: json['concurrencyBucketName'] as String?,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? DeleteProjectAvatarResponseConnectBuildsEnabled.fromJson(
+                    json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            connectConfigurations: (json['connectConfigurations'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseConnectConfigurationsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            creator: json['creator'] != null
+                ? DeleteProjectAvatarResponseCreator.fromJson(json['creator'])
+                : null,
+            crons: json['crons'] != null
+                ? DeleteProjectAvatarResponseCrons.fromJson(
+                    json['crons'] as Map<String, dynamic>)
+                : null,
+            customEnvironments: (json['customEnvironments'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseCustomEnvironmentsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            customerSupportCodeVisibility:
+                json['customerSupportCodeVisibility'] != null
+                    ? DeleteProjectAvatarResponseCustomerSupportCodeVisibility
+                        .fromJson(json['customerSupportCodeVisibility'] as bool)
+                    : null,
+            dataCache: json['dataCache'] != null
+                ? DeleteProjectAvatarResponseDataCache.fromJson(
+                    json['dataCache'] as Map<String, dynamic>)
+                : null,
+            defaultResourceConfig:
+                sdkRequired<DeleteProjectAvatarResponseDefaultResourceConfig>(
+              json['defaultResourceConfig'] != null
+                  ? DeleteProjectAvatarResponseDefaultResourceConfig.fromJson(
+                      json['defaultResourceConfig'] as Map<String, dynamic>)
+                  : null,
+              'defaultResourceConfig',
+            ),
+            deploymentExpiration:
+                sdkRequired<DeleteProjectAvatarResponseDeploymentExpiration>(
+              json['deploymentExpiration'] != null
+                  ? DeleteProjectAvatarResponseDeploymentExpiration.fromJson(
+                      json['deploymentExpiration'] as Map<String, dynamic>)
+                  : null,
+              'deploymentExpiration',
+            ),
+            deploymentPolicy: json['deploymentPolicy'] != null
+                ? DeleteProjectAvatarResponseDeploymentPolicy.fromJson(
+                    json['deploymentPolicy'] as Map<String, dynamic>)
+                : null,
+            devCommand: json['devCommand'] as String?,
+            directoryListing:
+                sdkRequired<DeleteProjectAvatarResponseDirectoryListing>(
+              json['directoryListing'] != null
+                  ? DeleteProjectAvatarResponseDirectoryListing.fromJson(
+                      json['directoryListing'] as bool)
+                  : null,
+              'directoryListing',
+            ),
+            dismissedToasts: (json['dismissedToasts'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseDismissedToastsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            enableAffectedProjectsDeployments: json[
+                        'enableAffectedProjectsDeployments'] !=
+                    null
+                ? DeleteProjectAvatarResponseEnableAffectedProjectsDeployments
+                    .fromJson(json['enableAffectedProjectsDeployments'] as bool)
+                : null,
+            enableExternalRewriteCaching:
+                json['enableExternalRewriteCaching'] != null
+                    ? DeleteProjectAvatarResponseEnableExternalRewriteCaching
+                        .fromJson(json['enableExternalRewriteCaching'] as bool)
+                    : null,
+            enablePreviewFeedback: json['enablePreviewFeedback'] != null
+                ? DeleteProjectAvatarResponseEnablePreviewFeedback.fromJson(
+                    json['enablePreviewFeedback'] as bool)
+                : null,
+            enableProductionFeedback: json['enableProductionFeedback'] != null
+                ? DeleteProjectAvatarResponseEnableProductionFeedback.fromJson(
+                    json['enableProductionFeedback'] as bool)
+                : null,
+            env: (json['env'] as List?)
+                ?.map((e) => DeleteProjectAvatarResponseEnvItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            expiration: json['expiration'] != null
+                ? DeleteProjectAvatarResponseExpiration.fromJson(
+                    json['expiration'])
+                : null,
+            features: json['features'] != null
+                ? DeleteProjectAvatarResponseFeatures.fromJson(
+                    json['features'] as Map<String, dynamic>)
+                : null,
+            framework: json['framework'] != null
+                ? DeleteProjectAvatarResponseFramework.fromJson(
+                    json['framework'] as String)
+                : null,
+            gitComments: json['gitComments'] != null
+                ? DeleteProjectAvatarResponseGitComments.fromJson(
+                    json['gitComments'] as Map<String, dynamic>)
+                : null,
+            gitForkProtection: json['gitForkProtection'] != null
+                ? DeleteProjectAvatarResponseGitForkProtection.fromJson(
+                    json['gitForkProtection'] as bool)
+                : null,
+            gitLfs: json['gitLFS'] != null
+                ? DeleteProjectAvatarResponseGitLFS.fromJson(
+                    json['gitLFS'] as bool)
+                : null,
+            gitProviderOptions: json['gitProviderOptions'] != null
+                ? DeleteProjectAvatarResponseGitProviderOptions.fromJson(
+                    json['gitProviderOptions'] as Map<String, dynamic>)
+                : null,
+            hasActiveBranches: json['hasActiveBranches'] != null
+                ? DeleteProjectAvatarResponseHasActiveBranches.fromJson(
+                    json['hasActiveBranches'] as bool)
+                : null,
+            hasDeployments: json['hasDeployments'] != null
+                ? DeleteProjectAvatarResponseHasDeployments.fromJson(
+                    json['hasDeployments'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            installCommand: json['installCommand'] as String?,
+            internalRoutes: (json['internalRoutes'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseInternalRoutesItem.fromJson(e))
+                .toList(),
+            ipBuckets: (json['ipBuckets'] as List?)
+                ?.map((e) => DeleteProjectAvatarResponseIpBucketsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            jobs: json['jobs'] != null
+                ? DeleteProjectAvatarResponseJobs.fromJson(
+                    json['jobs'] as Map<String, dynamic>)
+                : null,
+            lastAliasRequest: json['lastAliasRequest'] != null
+                ? DeleteProjectAvatarResponseLastAliasRequest.fromJson(
+                    json['lastAliasRequest'] as Map<String, dynamic>)
+                : null,
+            lastRollbackTarget: json['lastRollbackTarget'] == null
+                ? null
+                : json['lastRollbackTarget'] as Map<String, dynamic>,
+            latestDeployments: (json['latestDeployments'] as List?)
+                ?.map((e) =>
+                    DeleteProjectAvatarResponseLatestDeploymentsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            link: json['link'] != null
+                ? DeleteProjectAvatarResponseLink.fromJson(json['link'])
+                : null,
+            live: json['live'] != null
+                ? DeleteProjectAvatarResponseLive.fromJson(json['live'] as bool)
+                : null,
+            microfrontends: json['microfrontends'] != null
+                ? DeleteProjectAvatarResponseMicrofrontends.fromJson(
+                    json['microfrontends'])
+                : null,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nodeVersion: sdkRequired<DeleteProjectAvatarResponseNodeVersion>(
+              json['nodeVersion'] != null
+                  ? DeleteProjectAvatarResponseNodeVersion.fromJson(
+                      json['nodeVersion'] as String)
+                  : null,
+              'nodeVersion',
+            ),
+            oidcTokenConfig: json['oidcTokenConfig'] != null
+                ? DeleteProjectAvatarResponseOidcTokenConfig.fromJson(
+                    json['oidcTokenConfig'] as Map<String, dynamic>)
+                : null,
+            optionsAllowlist: json['optionsAllowlist'] != null
+                ? DeleteProjectAvatarResponseOptionsAllowlist.fromJson(
+                    json['optionsAllowlist'] as Map<String, dynamic>)
+                : null,
+            outputDirectory: json['outputDirectory'] as String?,
+            passiveConnectConfigurationId:
+                json['passiveConnectConfigurationId'] as String?,
+            passport: json['passport'] != null
+                ? DeleteProjectAvatarResponsePassport.fromJson(
+                    json['passport'] as Map<String, dynamic>)
+                : null,
+            passwordProtection: json['passwordProtection'] != null
+                ? DeleteProjectAvatarResponsePasswordProtection.fromJson(
+                    json['passwordProtection'] as Map<String, dynamic>)
+                : null,
+            paused: json['paused'] != null
+                ? DeleteProjectAvatarResponsePaused.fromJson(
+                    json['paused'] as bool)
+                : null,
+            permissions: json['permissions'] != null
+                ? DeleteProjectAvatarResponsePermissions.fromJson(
+                    json['permissions'] as Map<String, dynamic>)
+                : null,
+            productionDeploymentsFastLane:
+                json['productionDeploymentsFastLane'] != null
+                    ? DeleteProjectAvatarResponseProductionDeploymentsFastLane
+                        .fromJson(json['productionDeploymentsFastLane'] as bool)
+                    : null,
+            protectedSourcemaps: json['protectedSourcemaps'] != null
+                ? DeleteProjectAvatarResponseProtectedSourcemaps.fromJson(
+                    json['protectedSourcemaps'] as bool)
+                : null,
+            protectionBypass: json['protectionBypass'] == null
+                ? null
+                : Map<String, dynamic>.from(json['protectionBypass'] as Map)
+                    .map((key, value) => MapEntry(
+                        key,
+                        DeleteProjectAvatarResponseProtectionBypassValue
+                            .fromJson(value))),
+            protectionConfig: json['protectionConfig'] != null
+                ? DeleteProjectAvatarResponseProtectionConfig.fromJson(
+                    json['protectionConfig'] as Map<String, dynamic>)
+                : null,
+            resourceConfig:
+                sdkRequired<DeleteProjectAvatarResponseResourceConfig>(
+              json['resourceConfig'] != null
+                  ? DeleteProjectAvatarResponseResourceConfig.fromJson(
+                      json['resourceConfig'] as Map<String, dynamic>)
+                  : null,
+              'resourceConfig',
+            ),
+            rollbackDescription: json['rollbackDescription'] != null
+                ? DeleteProjectAvatarResponseRollbackDescription.fromJson(
+                    json['rollbackDescription'] as Map<String, dynamic>)
+                : null,
+            rollingRelease: json['rollingRelease'] != null
+                ? DeleteProjectAvatarResponseRollingRelease.fromJson(
+                    json['rollingRelease'] as Map<String, dynamic>)
+                : null,
+            rootDirectory: json['rootDirectory'] as String?,
+            sandbox: json['sandbox'] != null
+                ? DeleteProjectAvatarResponseSandbox.fromJson(
+                    json['sandbox'] as Map<String, dynamic>)
+                : null,
+            security: json['security'] != null
+                ? DeleteProjectAvatarResponseSecurity.fromJson(
+                    json['security'] as Map<String, dynamic>)
+                : null,
+            serverlessFunctionZeroConfigFailover: json[
+                        'serverlessFunctionZeroConfigFailover'] !=
+                    null
+                ? DeleteProjectAvatarResponseServerlessFunctionZeroConfigFailover
+                    .fromJson(
+                        json['serverlessFunctionZeroConfigFailover'] as bool)
+                : null,
+            services: (json['services'] as List?)
+                ?.map((e) => DeleteProjectAvatarResponseServicesItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            skewProtectionAllowedDomains:
+                (json['skewProtectionAllowedDomains'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+            skewProtectionBoundaryAt:
+                (json['skewProtectionBoundaryAt'] as num?)?.toDouble(),
+            skewProtectionMaxAge:
+                (json['skewProtectionMaxAge'] as num?)?.toDouble(),
+            skipGitConnectDuringLink: json['skipGitConnectDuringLink'] != null
+                ? DeleteProjectAvatarResponseSkipGitConnectDuringLink.fromJson(
+                    json['skipGitConnectDuringLink'] as bool)
+                : null,
+            sourceFilesOutsideRootDirectory:
+                json['sourceFilesOutsideRootDirectory'] != null
+                    ? DeleteProjectAvatarResponseSourceFilesOutsideRootDirectory
+                        .fromJson(
+                            json['sourceFilesOutsideRootDirectory'] as bool)
+                    : null,
+            speedInsights: json['speedInsights'] != null
+                ? DeleteProjectAvatarResponseSpeedInsights.fromJson(
+                    json['speedInsights'] as Map<String, dynamic>)
+                : null,
+            ssoProtection: json['ssoProtection'] != null
+                ? DeleteProjectAvatarResponseSsoProtection.fromJson(
+                    json['ssoProtection'] as Map<String, dynamic>)
+                : null,
+            staticIps: json['staticIps'] != null
+                ? DeleteProjectAvatarResponseStaticIps.fromJson(
+                    json['staticIps'] as Map<String, dynamic>)
+                : null,
+            targets: json['targets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['targets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          value == null
+                              ? null
+                              : DeleteProjectAvatarResponseTargetsValue
+                                  .fromJson(value as Map<String, dynamic>),
+                        )),
+            tier: json['tier'] != null
+                ? DeleteProjectAvatarResponseTier.fromJson(
+                    json['tier'] as String)
+                : null,
+            tracing: json['tracing'] != null
+                ? DeleteProjectAvatarResponseTracing.fromJson(
+                    json['tracing'] as Map<String, dynamic>)
+                : null,
+            transferCompletedAt:
+                (json['transferCompletedAt'] as num?)?.toDouble(),
+            transferredFromAccountId:
+                json['transferredFromAccountId'] as String?,
+            transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
+            transferToAccountId: json['transferToAccountId'] as String?,
+            trustedIps: json['trustedIps'] != null
+                ? DeleteProjectAvatarResponseTrustedIps.fromJson(
+                    json['trustedIps'])
+                : null,
+            trustedSources: json['trustedSources'] != null
+                ? DeleteProjectAvatarResponseTrustedSources.fromJson(
+                    json['trustedSources'] as Map<String, dynamic>)
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            usageStatus: json['usageStatus'] != null
+                ? DeleteProjectAvatarResponseUsageStatus.fromJson(
+                    json['usageStatus'] as Map<String, dynamic>)
+                : null,
+            v0: json['v0'] != null
+                ? DeleteProjectAvatarResponseV0.fromJson(json['v0'] as bool)
+                : null,
+            v0Created: json['v0Created'] != null
+                ? DeleteProjectAvatarResponseV0Created.fromJson(
+                    json['v0Created'] as bool)
+                : null,
+            webAnalytics: json['webAnalytics'] != null
+                ? DeleteProjectAvatarResponseWebAnalytics.fromJson(
+                    json['webAnalytics'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accountId': accountId,
-    'alias': alias.map((item) => item.toJson()).toList(),
-    if (analytics case final value?) 'analytics': value.toJson(),
-    if (appliedCve55182Migration case final value?) 'appliedCve55182Migration': value.toJson(),
-    if (autoAssignCustomDomains case final value?) 'autoAssignCustomDomains': value.toJson(),
-    if (autoAssignCustomDomainsUpdatedBy case final value?) 'autoAssignCustomDomainsUpdatedBy': value,
-    if (autoExposeSystemEnvs case final value?) 'autoExposeSystemEnvs': value.toJson(),
-    if (avatar case final value?) 'avatar': value,
-    if (avatarDarkMode case final value?) 'avatarDarkMode': value,
-    if (blobs case final value?) 'blobs': value.toJson(),
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (commandForIgnoringBuildStep case final value?) 'commandForIgnoringBuildStep': value,
-    if (concurrencyBucketName case final value?) 'concurrencyBucketName': value,
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    if (connectConfigurations case final value?) 'connectConfigurations': value.map((item) => item.toJson()).toList(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (creator case final value?) 'creator': value.toJson(),
-    if (crons case final value?) 'crons': value.toJson(),
-    if (customEnvironments case final value?) 'customEnvironments': value.map((item) => item.toJson()).toList(),
-    if (customerSupportCodeVisibility case final value?) 'customerSupportCodeVisibility': value.toJson(),
-    if (dataCache case final value?) 'dataCache': value.toJson(),
-    'defaultResourceConfig': defaultResourceConfig.toJson(),
-    'deploymentExpiration': deploymentExpiration.toJson(),
-    if (deploymentPolicy case final value?) 'deploymentPolicy': value.toJson(),
-    if (devCommand case final value?) 'devCommand': value,
-    'directoryListing': directoryListing.toJson(),
-    if (dismissedToasts case final value?) 'dismissedToasts': value.map((item) => item.toJson()).toList(),
-    if (enableAffectedProjectsDeployments case final value?) 'enableAffectedProjectsDeployments': value.toJson(),
-    if (enableExternalRewriteCaching case final value?) 'enableExternalRewriteCaching': value.toJson(),
-    if (enablePreviewFeedback case final value?) 'enablePreviewFeedback': value.toJson(),
-    if (enableProductionFeedback case final value?) 'enableProductionFeedback': value.toJson(),
-    if (env case final value?) 'env': value.map((item) => item.toJson()).toList(),
-    if (expiration case final value?) 'expiration': value.toJson(),
-    if (features case final value?) 'features': value.toJson(),
-    if (framework case final value?) 'framework': value.toJson(),
-    if (gitComments case final value?) 'gitComments': value.toJson(),
-    if (gitForkProtection case final value?) 'gitForkProtection': value.toJson(),
-    if (gitLfs case final value?) 'gitLFS': value.toJson(),
-    if (gitProviderOptions case final value?) 'gitProviderOptions': value.toJson(),
-    if (hasActiveBranches case final value?) 'hasActiveBranches': value.toJson(),
-    if (hasDeployments case final value?) 'hasDeployments': value.toJson(),
-    'id': id,
-    if (installCommand case final value?) 'installCommand': value,
-    if (internalRoutes case final value?) 'internalRoutes': value.map((item) => item.toJson()).toList(),
-    if (ipBuckets case final value?) 'ipBuckets': value.map((item) => item.toJson()).toList(),
-    if (jobs case final value?) 'jobs': value.toJson(),
-    if (lastAliasRequest case final value?) 'lastAliasRequest': value.toJson(),
-    if (lastRollbackTarget case final value?) 'lastRollbackTarget': value,
-    if (latestDeployments case final value?) 'latestDeployments': value.map((item) => item.toJson()).toList(),
-    if (link case final value?) 'link': value.toJson(),
-    if (live case final value?) 'live': value.toJson(),
-    if (microfrontends case final value?) 'microfrontends': value.toJson(),
-    'name': name,
-    'nodeVersion': nodeVersion.toJson(),
-    if (oidcTokenConfig case final value?) 'oidcTokenConfig': value.toJson(),
-    if (optionsAllowlist case final value?) 'optionsAllowlist': value.toJson(),
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (passiveConnectConfigurationId case final value?) 'passiveConnectConfigurationId': value,
-    if (passport case final value?) 'passport': value.toJson(),
-    if (passwordProtection case final value?) 'passwordProtection': value.toJson(),
-    if (paused case final value?) 'paused': value.toJson(),
-    if (permissions case final value?) 'permissions': value.toJson(),
-    if (productionDeploymentsFastLane case final value?) 'productionDeploymentsFastLane': value.toJson(),
-    if (protectedSourcemaps case final value?) 'protectedSourcemaps': value.toJson(),
-    if (protectionBypass case final value?) 'protectionBypass': value.map(
-      (key, value) => MapEntry(key, value.toJson())
-    ),
-    if (protectionConfig case final value?) 'protectionConfig': value.toJson(),
-    'resourceConfig': resourceConfig.toJson(),
-    if (rollbackDescription case final value?) 'rollbackDescription': value.toJson(),
-    if (rollingRelease case final value?) 'rollingRelease': value.toJson(),
-    if (rootDirectory case final value?) 'rootDirectory': value,
-    if (sandbox case final value?) 'sandbox': value.toJson(),
-    if (security case final value?) 'security': value.toJson(),
-    if (serverlessFunctionZeroConfigFailover case final value?) 'serverlessFunctionZeroConfigFailover': value.toJson(),
-    if (services case final value?) 'services': value.map((item) => item.toJson()).toList(),
-    if (skewProtectionAllowedDomains case final value?) 'skewProtectionAllowedDomains': value,
-    if (skewProtectionBoundaryAt case final value?) 'skewProtectionBoundaryAt': value,
-    if (skewProtectionMaxAge case final value?) 'skewProtectionMaxAge': value,
-    if (skipGitConnectDuringLink case final value?) 'skipGitConnectDuringLink': value.toJson(),
-    if (sourceFilesOutsideRootDirectory case final value?) 'sourceFilesOutsideRootDirectory': value.toJson(),
-    if (speedInsights case final value?) 'speedInsights': value.toJson(),
-    if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
-    if (staticIps case final value?) 'staticIps': value.toJson(),
-    if (targets case final value?) 'targets': value.map((key, value) => MapEntry(key, value?.toJson())),
-    if (tier case final value?) 'tier': value.toJson(),
-    if (tracing case final value?) 'tracing': value.toJson(),
-    if (transferCompletedAt case final value?) 'transferCompletedAt': value,
-    if (transferredFromAccountId case final value?) 'transferredFromAccountId': value,
-    if (transferStartedAt case final value?) 'transferStartedAt': value,
-    if (transferToAccountId case final value?) 'transferToAccountId': value,
-    if (trustedIps case final value?) 'trustedIps': value.toJson(),
-    if (trustedSources case final value?) 'trustedSources': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (usageStatus case final value?) 'usageStatus': value.toJson(),
-    if (v0 case final value?) 'v0': value.toJson(),
-    if (v0Created case final value?) 'v0Created': value.toJson(),
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        'accountId': accountId,
+        'alias': alias.map((item) => item.toJson()).toList(),
+        if (analytics case final value?) 'analytics': value.toJson(),
+        if (appliedCve55182Migration case final value?)
+          'appliedCve55182Migration': value.toJson(),
+        if (autoAssignCustomDomains case final value?)
+          'autoAssignCustomDomains': value.toJson(),
+        if (autoAssignCustomDomainsUpdatedBy case final value?)
+          'autoAssignCustomDomainsUpdatedBy': value,
+        if (autoExposeSystemEnvs case final value?)
+          'autoExposeSystemEnvs': value.toJson(),
+        if (avatar case final value?) 'avatar': value,
+        if (avatarDarkMode case final value?) 'avatarDarkMode': value,
+        if (blobs case final value?) 'blobs': value.toJson(),
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (commandForIgnoringBuildStep case final value?)
+          'commandForIgnoringBuildStep': value,
+        if (concurrencyBucketName case final value?)
+          'concurrencyBucketName': value,
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        if (connectConfigurations case final value?)
+          'connectConfigurations': value.map((item) => item.toJson()).toList(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (creator case final value?) 'creator': value.toJson(),
+        if (crons case final value?) 'crons': value.toJson(),
+        if (customEnvironments case final value?)
+          'customEnvironments': value.map((item) => item.toJson()).toList(),
+        if (customerSupportCodeVisibility case final value?)
+          'customerSupportCodeVisibility': value.toJson(),
+        if (dataCache case final value?) 'dataCache': value.toJson(),
+        'defaultResourceConfig': defaultResourceConfig.toJson(),
+        'deploymentExpiration': deploymentExpiration.toJson(),
+        if (deploymentPolicy case final value?)
+          'deploymentPolicy': value.toJson(),
+        if (devCommand case final value?) 'devCommand': value,
+        'directoryListing': directoryListing.toJson(),
+        if (dismissedToasts case final value?)
+          'dismissedToasts': value.map((item) => item.toJson()).toList(),
+        if (enableAffectedProjectsDeployments case final value?)
+          'enableAffectedProjectsDeployments': value.toJson(),
+        if (enableExternalRewriteCaching case final value?)
+          'enableExternalRewriteCaching': value.toJson(),
+        if (enablePreviewFeedback case final value?)
+          'enablePreviewFeedback': value.toJson(),
+        if (enableProductionFeedback case final value?)
+          'enableProductionFeedback': value.toJson(),
+        if (env case final value?)
+          'env': value.map((item) => item.toJson()).toList(),
+        if (expiration case final value?) 'expiration': value.toJson(),
+        if (features case final value?) 'features': value.toJson(),
+        if (framework case final value?) 'framework': value.toJson(),
+        if (gitComments case final value?) 'gitComments': value.toJson(),
+        if (gitForkProtection case final value?)
+          'gitForkProtection': value.toJson(),
+        if (gitLfs case final value?) 'gitLFS': value.toJson(),
+        if (gitProviderOptions case final value?)
+          'gitProviderOptions': value.toJson(),
+        if (hasActiveBranches case final value?)
+          'hasActiveBranches': value.toJson(),
+        if (hasDeployments case final value?) 'hasDeployments': value.toJson(),
+        'id': id,
+        if (installCommand case final value?) 'installCommand': value,
+        if (internalRoutes case final value?)
+          'internalRoutes': value.map((item) => item.toJson()).toList(),
+        if (ipBuckets case final value?)
+          'ipBuckets': value.map((item) => item.toJson()).toList(),
+        if (jobs case final value?) 'jobs': value.toJson(),
+        if (lastAliasRequest case final value?)
+          'lastAliasRequest': value.toJson(),
+        if (lastRollbackTarget case final value?) 'lastRollbackTarget': value,
+        if (latestDeployments case final value?)
+          'latestDeployments': value.map((item) => item.toJson()).toList(),
+        if (link case final value?) 'link': value.toJson(),
+        if (live case final value?) 'live': value.toJson(),
+        if (microfrontends case final value?) 'microfrontends': value.toJson(),
+        'name': name,
+        'nodeVersion': nodeVersion.toJson(),
+        if (oidcTokenConfig case final value?)
+          'oidcTokenConfig': value.toJson(),
+        if (optionsAllowlist case final value?)
+          'optionsAllowlist': value.toJson(),
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (passiveConnectConfigurationId case final value?)
+          'passiveConnectConfigurationId': value,
+        if (passport case final value?) 'passport': value.toJson(),
+        if (passwordProtection case final value?)
+          'passwordProtection': value.toJson(),
+        if (paused case final value?) 'paused': value.toJson(),
+        if (permissions case final value?) 'permissions': value.toJson(),
+        if (productionDeploymentsFastLane case final value?)
+          'productionDeploymentsFastLane': value.toJson(),
+        if (protectedSourcemaps case final value?)
+          'protectedSourcemaps': value.toJson(),
+        if (protectionBypass case final value?)
+          'protectionBypass':
+              value.map((key, value) => MapEntry(key, value.toJson())),
+        if (protectionConfig case final value?)
+          'protectionConfig': value.toJson(),
+        'resourceConfig': resourceConfig.toJson(),
+        if (rollbackDescription case final value?)
+          'rollbackDescription': value.toJson(),
+        if (rollingRelease case final value?) 'rollingRelease': value.toJson(),
+        if (rootDirectory case final value?) 'rootDirectory': value,
+        if (sandbox case final value?) 'sandbox': value.toJson(),
+        if (security case final value?) 'security': value.toJson(),
+        if (serverlessFunctionZeroConfigFailover case final value?)
+          'serverlessFunctionZeroConfigFailover': value.toJson(),
+        if (services case final value?)
+          'services': value.map((item) => item.toJson()).toList(),
+        if (skewProtectionAllowedDomains case final value?)
+          'skewProtectionAllowedDomains': value,
+        if (skewProtectionBoundaryAt case final value?)
+          'skewProtectionBoundaryAt': value,
+        if (skewProtectionMaxAge case final value?)
+          'skewProtectionMaxAge': value,
+        if (skipGitConnectDuringLink case final value?)
+          'skipGitConnectDuringLink': value.toJson(),
+        if (sourceFilesOutsideRootDirectory case final value?)
+          'sourceFilesOutsideRootDirectory': value.toJson(),
+        if (speedInsights case final value?) 'speedInsights': value.toJson(),
+        if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
+        if (staticIps case final value?) 'staticIps': value.toJson(),
+        if (targets case final value?)
+          'targets': value.map((key, value) => MapEntry(key, value?.toJson())),
+        if (tier case final value?) 'tier': value.toJson(),
+        if (tracing case final value?) 'tracing': value.toJson(),
+        if (transferCompletedAt case final value?) 'transferCompletedAt': value,
+        if (transferredFromAccountId case final value?)
+          'transferredFromAccountId': value,
+        if (transferStartedAt case final value?) 'transferStartedAt': value,
+        if (transferToAccountId case final value?) 'transferToAccountId': value,
+        if (trustedIps case final value?) 'trustedIps': value.toJson(),
+        if (trustedSources case final value?) 'trustedSources': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (usageStatus case final value?) 'usageStatus': value.toJson(),
+        if (v0 case final value?) 'v0': value.toJson(),
+        if (v0Created case final value?) 'v0Created': value.toJson(),
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }

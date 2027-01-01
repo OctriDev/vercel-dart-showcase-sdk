@@ -4,17 +4,23 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetConfigurationProductsResponseProductsItemProtocols implements SdkJsonModel {
+class GetConfigurationProductsResponseProductsItemProtocols
+    implements SdkJsonModel {
   final GetConfigurationProductsResponseProductsItemProtocolsAi? ai;
-  final GetConfigurationProductsResponseProductsItemProtocolsAuthentication? authentication;
+  final GetConfigurationProductsResponseProductsItemProtocolsAuthentication?
+      authentication;
   final GetConfigurationProductsResponseProductsItemProtocolsChecks? checks;
-  final GetConfigurationProductsResponseProductsItemProtocolsExperimentation? experimentation;
+  final GetConfigurationProductsResponseProductsItemProtocolsExperimentation?
+      experimentation;
   final GetConfigurationProductsResponseProductsItemProtocolsLogDrain? logDrain;
-  final GetConfigurationProductsResponseProductsItemProtocolsMessaging? messaging;
-  final GetConfigurationProductsResponseProductsItemProtocolsObservability? observability;
+  final GetConfigurationProductsResponseProductsItemProtocolsMessaging?
+      messaging;
+  final GetConfigurationProductsResponseProductsItemProtocolsObservability?
+      observability;
   final GetConfigurationProductsResponseProductsItemProtocolsOther? other;
   final GetConfigurationProductsResponseProductsItemProtocolsStorage? storage;
-  final GetConfigurationProductsResponseProductsItemProtocolsTraceDrain? traceDrain;
+  final GetConfigurationProductsResponseProductsItemProtocolsTraceDrain?
+      traceDrain;
   final GetConfigurationProductsResponseProductsItemProtocolsVideo? video;
   final GetConfigurationProductsResponseProductsItemProtocolsWorkflow? workflow;
 
@@ -35,12 +41,15 @@ class GetConfigurationProductsResponseProductsItemProtocols implements SdkJsonMo
 
   GetConfigurationProductsResponseProductsItemProtocols Function({
     GetConfigurationProductsResponseProductsItemProtocolsAi? ai,
-    GetConfigurationProductsResponseProductsItemProtocolsAuthentication? authentication,
+    GetConfigurationProductsResponseProductsItemProtocolsAuthentication?
+        authentication,
     GetConfigurationProductsResponseProductsItemProtocolsChecks? checks,
-    GetConfigurationProductsResponseProductsItemProtocolsExperimentation? experimentation,
+    GetConfigurationProductsResponseProductsItemProtocolsExperimentation?
+        experimentation,
     GetConfigurationProductsResponseProductsItemProtocolsLogDrain? logDrain,
     GetConfigurationProductsResponseProductsItemProtocolsMessaging? messaging,
-    GetConfigurationProductsResponseProductsItemProtocolsObservability? observability,
+    GetConfigurationProductsResponseProductsItemProtocolsObservability?
+        observability,
     GetConfigurationProductsResponseProductsItemProtocolsOther? other,
     GetConfigurationProductsResponseProductsItemProtocolsStorage? storage,
     GetConfigurationProductsResponseProductsItemProtocolsTraceDrain? traceDrain,
@@ -61,119 +70,170 @@ class GetConfigurationProductsResponseProductsItemProtocols implements SdkJsonMo
     Object? traceDrain = sdkOmittedValue,
     Object? video = sdkOmittedValue,
     Object? workflow = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemProtocols(
-    ai: identical(ai, sdkOmittedValue) ? this.ai : ai as GetConfigurationProductsResponseProductsItemProtocolsAi?,
-    authentication: identical(
-      authentication,
-      sdkOmittedValue,
-    ) ? this.authentication : authentication as GetConfigurationProductsResponseProductsItemProtocolsAuthentication?,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    ) ? this.checks : checks as GetConfigurationProductsResponseProductsItemProtocolsChecks?,
-    experimentation: identical(
-      experimentation,
-      sdkOmittedValue,
-    ) ? this.experimentation : experimentation as GetConfigurationProductsResponseProductsItemProtocolsExperimentation?,
-    logDrain: identical(
-      logDrain,
-      sdkOmittedValue,
-    ) ? this.logDrain : logDrain as GetConfigurationProductsResponseProductsItemProtocolsLogDrain?,
-    messaging: identical(
-      messaging,
-      sdkOmittedValue,
-    ) ? this.messaging : messaging as GetConfigurationProductsResponseProductsItemProtocolsMessaging?,
-    observability: identical(
-      observability,
-      sdkOmittedValue,
-    ) ? this.observability : observability as GetConfigurationProductsResponseProductsItemProtocolsObservability?,
-    other: identical(
-      other,
-      sdkOmittedValue,
-    ) ? this.other : other as GetConfigurationProductsResponseProductsItemProtocolsOther?,
-    storage: identical(
-      storage,
-      sdkOmittedValue,
-    ) ? this.storage : storage as GetConfigurationProductsResponseProductsItemProtocolsStorage?,
-    traceDrain: identical(
-      traceDrain,
-      sdkOmittedValue,
-    ) ? this.traceDrain : traceDrain as GetConfigurationProductsResponseProductsItemProtocolsTraceDrain?,
-    video: identical(
-      video,
-      sdkOmittedValue,
-    ) ? this.video : video as GetConfigurationProductsResponseProductsItemProtocolsVideo?,
-    workflow: identical(
-      workflow,
-      sdkOmittedValue,
-    ) ? this.workflow : workflow as GetConfigurationProductsResponseProductsItemProtocolsWorkflow?,
-  );
+  }) =>
+      GetConfigurationProductsResponseProductsItemProtocols(
+        ai: identical(ai, sdkOmittedValue)
+            ? this.ai
+            : ai as GetConfigurationProductsResponseProductsItemProtocolsAi?,
+        authentication: identical(
+          authentication,
+          sdkOmittedValue,
+        )
+            ? this.authentication
+            : authentication
+                as GetConfigurationProductsResponseProductsItemProtocolsAuthentication?,
+        checks: identical(
+          checks,
+          sdkOmittedValue,
+        )
+            ? this.checks
+            : checks
+                as GetConfigurationProductsResponseProductsItemProtocolsChecks?,
+        experimentation: identical(
+          experimentation,
+          sdkOmittedValue,
+        )
+            ? this.experimentation
+            : experimentation
+                as GetConfigurationProductsResponseProductsItemProtocolsExperimentation?,
+        logDrain: identical(
+          logDrain,
+          sdkOmittedValue,
+        )
+            ? this.logDrain
+            : logDrain
+                as GetConfigurationProductsResponseProductsItemProtocolsLogDrain?,
+        messaging: identical(
+          messaging,
+          sdkOmittedValue,
+        )
+            ? this.messaging
+            : messaging
+                as GetConfigurationProductsResponseProductsItemProtocolsMessaging?,
+        observability: identical(
+          observability,
+          sdkOmittedValue,
+        )
+            ? this.observability
+            : observability
+                as GetConfigurationProductsResponseProductsItemProtocolsObservability?,
+        other: identical(
+          other,
+          sdkOmittedValue,
+        )
+            ? this.other
+            : other
+                as GetConfigurationProductsResponseProductsItemProtocolsOther?,
+        storage: identical(
+          storage,
+          sdkOmittedValue,
+        )
+            ? this.storage
+            : storage
+                as GetConfigurationProductsResponseProductsItemProtocolsStorage?,
+        traceDrain: identical(
+          traceDrain,
+          sdkOmittedValue,
+        )
+            ? this.traceDrain
+            : traceDrain
+                as GetConfigurationProductsResponseProductsItemProtocolsTraceDrain?,
+        video: identical(
+          video,
+          sdkOmittedValue,
+        )
+            ? this.video
+            : video
+                as GetConfigurationProductsResponseProductsItemProtocolsVideo?,
+        workflow: identical(
+          workflow,
+          sdkOmittedValue,
+        )
+            ? this.workflow
+            : workflow
+                as GetConfigurationProductsResponseProductsItemProtocolsWorkflow?,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocols.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocols(
-    ai: json['ai'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsAi.fromJson(json['ai'] as Map<String, dynamic>)
-      : null,
-    authentication: json['authentication'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsAuthentication.fromJson(
-      json['authentication'] as Map<String, dynamic>
-    ) : null,
-    checks: json['checks'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsChecks.fromJson(json['checks'] as Map<String, dynamic>)
-      : null,
-    experimentation: json['experimentation'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsExperimentation.fromJson(
-      json['experimentation'] as Map<String, dynamic>
-    ) : null,
-    logDrain: json['logDrain'] != null ? GetConfigurationProductsResponseProductsItemProtocolsLogDrain.fromJson(
-      json['logDrain'] as Map<String, dynamic>
-    ) : null,
-    messaging: json['messaging'] != null ? GetConfigurationProductsResponseProductsItemProtocolsMessaging.fromJson(
-      json['messaging'] as Map<String, dynamic>
-    ) : null,
-    observability: json['observability'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsObservability.fromJson(
-      json['observability'] as Map<String, dynamic>
-    ) : null,
-    other: json['other'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsOther.fromJson(json['other'] as Map<String, dynamic>)
-      : null,
-    storage: json['storage'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsStorage.fromJson(json['storage'] as Map<String, dynamic>)
-      : null,
-    traceDrain: json['traceDrain'] != null ? GetConfigurationProductsResponseProductsItemProtocolsTraceDrain.fromJson(
-      json['traceDrain'] as Map<String, dynamic>
-    ) : null,
-    video: json['video'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsVideo.fromJson(json['video'] as Map<String, dynamic>)
-      : null,
-    workflow: json['workflow'] != null ? GetConfigurationProductsResponseProductsItemProtocolsWorkflow.fromJson(
-      json['workflow'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocols.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocols(
+            ai: json['ai'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsAi
+                    .fromJson(json['ai'] as Map<String, dynamic>)
+                : null,
+            authentication: json['authentication'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsAuthentication
+                    .fromJson(json['authentication'] as Map<String, dynamic>)
+                : null,
+            checks: json['checks'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsChecks
+                    .fromJson(json['checks'] as Map<String, dynamic>)
+                : null,
+            experimentation: json['experimentation'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsExperimentation
+                    .fromJson(json['experimentation'] as Map<String, dynamic>)
+                : null,
+            logDrain: json['logDrain'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsLogDrain
+                    .fromJson(json['logDrain'] as Map<String, dynamic>)
+                : null,
+            messaging: json['messaging'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsMessaging
+                    .fromJson(json['messaging'] as Map<String, dynamic>)
+                : null,
+            observability: json['observability'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsObservability
+                    .fromJson(json['observability'] as Map<String, dynamic>)
+                : null,
+            other: json['other'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsOther
+                    .fromJson(json['other'] as Map<String, dynamic>)
+                : null,
+            storage: json['storage'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsStorage
+                    .fromJson(json['storage'] as Map<String, dynamic>)
+                : null,
+            traceDrain: json['traceDrain'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsTraceDrain
+                    .fromJson(json['traceDrain'] as Map<String, dynamic>)
+                : null,
+            video: json['video'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsVideo
+                    .fromJson(json['video'] as Map<String, dynamic>)
+                : null,
+            workflow: json['workflow'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsWorkflow
+                    .fromJson(json['workflow'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ai case final value?) 'ai': value.toJson(),
-    if (authentication case final value?) 'authentication': value.toJson(),
-    if (checks case final value?) 'checks': value.toJson(),
-    if (experimentation case final value?) 'experimentation': value.toJson(),
-    if (logDrain case final value?) 'logDrain': value.toJson(),
-    if (messaging case final value?) 'messaging': value.toJson(),
-    if (observability case final value?) 'observability': value.toJson(),
-    if (other case final value?) 'other': value.toJson(),
-    if (storage case final value?) 'storage': value.toJson(),
-    if (traceDrain case final value?) 'traceDrain': value.toJson(),
-    if (video case final value?) 'video': value.toJson(),
-    if (workflow case final value?) 'workflow': value.toJson(),
-  };
+        if (ai case final value?) 'ai': value.toJson(),
+        if (authentication case final value?) 'authentication': value.toJson(),
+        if (checks case final value?) 'checks': value.toJson(),
+        if (experimentation case final value?)
+          'experimentation': value.toJson(),
+        if (logDrain case final value?) 'logDrain': value.toJson(),
+        if (messaging case final value?) 'messaging': value.toJson(),
+        if (observability case final value?) 'observability': value.toJson(),
+        if (other case final value?) 'other': value.toJson(),
+        if (storage case final value?) 'storage': value.toJson(),
+        if (traceDrain case final value?) 'traceDrain': value.toJson(),
+        if (video case final value?) 'video': value.toJson(),
+        if (workflow case final value?) 'workflow': value.toJson(),
+      };
 }
 
 class GetConfigurationProductsResponseProductsItem implements SdkJsonModel {
   final String id;
-  final GetConfigurationProductsResponseProductsItemMetadataSchema metadataSchema;
+  final GetConfigurationProductsResponseProductsItemMetadataSchema
+      metadataSchema;
   final String name;
-  final GetConfigurationProductsResponseProductsItemPrimaryProtocol? primaryProtocol;
+  final GetConfigurationProductsResponseProductsItemPrimaryProtocol?
+      primaryProtocol;
   final GetConfigurationProductsResponseProductsItemProtocols protocols;
   final String slug;
 
@@ -190,7 +250,8 @@ class GetConfigurationProductsResponseProductsItem implements SdkJsonModel {
     String id,
     GetConfigurationProductsResponseProductsItemMetadataSchema metadataSchema,
     String name,
-    GetConfigurationProductsResponseProductsItemPrimaryProtocol? primaryProtocol,
+    GetConfigurationProductsResponseProductsItemPrimaryProtocol?
+        primaryProtocol,
     GetConfigurationProductsResponseProductsItemProtocols protocols,
     String slug,
   }) get copyWith => _copyWith;
@@ -202,55 +263,74 @@ class GetConfigurationProductsResponseProductsItem implements SdkJsonModel {
     Object? primaryProtocol = sdkOmittedValue,
     Object? protocols = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    metadataSchema: identical(
-      metadataSchema,
-      sdkOmittedValue,
-    ) ? this.metadataSchema : metadataSchema as GetConfigurationProductsResponseProductsItemMetadataSchema,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    primaryProtocol: identical(
-      primaryProtocol,
-      sdkOmittedValue,
-    ) ? this.primaryProtocol : primaryProtocol as GetConfigurationProductsResponseProductsItemPrimaryProtocol?,
-    protocols: identical(
-      protocols,
-      sdkOmittedValue,
-    ) ? this.protocols : protocols as GetConfigurationProductsResponseProductsItemProtocols,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      GetConfigurationProductsResponseProductsItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        metadataSchema: identical(
+          metadataSchema,
+          sdkOmittedValue,
+        )
+            ? this.metadataSchema
+            : metadataSchema
+                as GetConfigurationProductsResponseProductsItemMetadataSchema,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        primaryProtocol: identical(
+          primaryProtocol,
+          sdkOmittedValue,
+        )
+            ? this.primaryProtocol
+            : primaryProtocol
+                as GetConfigurationProductsResponseProductsItemPrimaryProtocol?,
+        protocols: identical(
+          protocols,
+          sdkOmittedValue,
+        )
+            ? this.protocols
+            : protocols
+                as GetConfigurationProductsResponseProductsItemProtocols,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory GetConfigurationProductsResponseProductsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItem(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    metadataSchema: sdkRequired<GetConfigurationProductsResponseProductsItemMetadataSchema>(
-      json['metadataSchema'] != null ? GetConfigurationProductsResponseProductsItemMetadataSchema.fromJson(
-        json['metadataSchema'] as Map<String, dynamic>
-      ) : null,
-      'metadataSchema',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    primaryProtocol: json['primaryProtocol'] != null
-      ? GetConfigurationProductsResponseProductsItemPrimaryProtocol.fromJson(json['primaryProtocol'] as String)
-      : null,
-    protocols: sdkRequired<GetConfigurationProductsResponseProductsItemProtocols>(
-      json['protocols'] != null ? GetConfigurationProductsResponseProductsItemProtocols.fromJson(
-        json['protocols'] as Map<String, dynamic>
-      ) : null,
-      'protocols',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItem(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            metadataSchema: sdkRequired<
+                GetConfigurationProductsResponseProductsItemMetadataSchema>(
+              json['metadataSchema'] != null
+                  ? GetConfigurationProductsResponseProductsItemMetadataSchema
+                      .fromJson(json['metadataSchema'] as Map<String, dynamic>)
+                  : null,
+              'metadataSchema',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            primaryProtocol: json['primaryProtocol'] != null
+                ? GetConfigurationProductsResponseProductsItemPrimaryProtocol
+                    .fromJson(json['primaryProtocol'] as String)
+                : null,
+            protocols: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocols>(
+              json['protocols'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocols
+                      .fromJson(json['protocols'] as Map<String, dynamic>)
+                  : null,
+              'protocols',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'metadataSchema': metadataSchema.toJson(),
-    'name': name,
-    if (primaryProtocol case final value?) 'primaryProtocol': value.toJson(),
-    'protocols': protocols.toJson(),
-    'slug': slug,
-  };
+        'id': id,
+        'metadataSchema': metadataSchema.toJson(),
+        'name': name,
+        if (primaryProtocol case final value?)
+          'primaryProtocol': value.toJson(),
+        'protocols': protocols.toJson(),
+        'slug': slug,
+      };
 }
 
 class GetConfigurationProductsResponse implements SdkJsonModel {
@@ -274,73 +354,99 @@ class GetConfigurationProductsResponse implements SdkJsonModel {
     Object? configuration = sdkOmittedValue,
     Object? integration = sdkOmittedValue,
     Object? products = sdkOmittedValue,
-  }) => GetConfigurationProductsResponse(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as GetConfigurationProductsResponseConfiguration,
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    ) ? this.integration : integration as GetConfigurationProductsResponseIntegration,
-    products: identical(
-      products,
-      sdkOmittedValue,
-    ) ? this.products : products as List<GetConfigurationProductsResponseProductsItem>,
-  );
+  }) =>
+      GetConfigurationProductsResponse(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration as GetConfigurationProductsResponseConfiguration,
+        integration: identical(
+          integration,
+          sdkOmittedValue,
+        )
+            ? this.integration
+            : integration as GetConfigurationProductsResponseIntegration,
+        products: identical(
+          products,
+          sdkOmittedValue,
+        )
+            ? this.products
+            : products as List<GetConfigurationProductsResponseProductsItem>,
+      );
 
-  factory GetConfigurationProductsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponse(
-    configuration: sdkRequired<GetConfigurationProductsResponseConfiguration>(
-      json['configuration'] != null ? GetConfigurationProductsResponseConfiguration.fromJson(
-        json['configuration'] as Map<String, dynamic>
-      ) : null,
-      'configuration',
-    ),
-    integration: sdkRequired<GetConfigurationProductsResponseIntegration>(
-      json['integration'] != null ? GetConfigurationProductsResponseIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    products: sdkRequired<List<GetConfigurationProductsResponseProductsItem>>(
-      (json['products'] as List?)?.map(
-        (e) => GetConfigurationProductsResponseProductsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'products',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponse(
+            configuration:
+                sdkRequired<GetConfigurationProductsResponseConfiguration>(
+              json['configuration'] != null
+                  ? GetConfigurationProductsResponseConfiguration.fromJson(
+                      json['configuration'] as Map<String, dynamic>)
+                  : null,
+              'configuration',
+            ),
+            integration:
+                sdkRequired<GetConfigurationProductsResponseIntegration>(
+              json['integration'] != null
+                  ? GetConfigurationProductsResponseIntegration.fromJson(
+                      json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            products:
+                sdkRequired<List<GetConfigurationProductsResponseProductsItem>>(
+              (json['products'] as List?)
+                  ?.map((e) =>
+                      GetConfigurationProductsResponseProductsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'products',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configuration': configuration.toJson(),
-    'integration': integration.toJson(),
-    'products': products.map((item) => item.toJson()).toList(),
-  };
+        'configuration': configuration.toJson(),
+        'integration': integration.toJson(),
+        'products': products.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateIntegrationStoreDirectRequestBody implements SdkJsonModel {
   /// Human-readable name for the storage resource
   final String name;
+
   /// ID of your integration configuration. Get this from GET /v1/integrations/configurations
   final String integrationConfigurationId;
+
   /// ID or slug of the integration product. Get available products from GET
   /// /v1/integrations/configuration/{id}/products
   final String integrationProductIdOrSlug;
+
   /// Optional key-value pairs for resource metadata
   final Map<String, CreateIntegrationStoreDirectBodyMetadataValue>? metadata;
+
   /// Optional external identifier for tracking purposes
   final String? externalId;
+
   /// Protocol-specific configuration settings
   final Map<String, Object?>? protocolSettings;
+
   /// Source of the store creation request
   final CreateIntegrationStoreDirectRequestBodySource? source;
+
   /// ID of the billing plan for paid resources. Get available plans from GET
   /// /integrations/integration/{id}/products/{productId}/plans. If not provided, automatically discovers free billing
   /// plans.
   final String? billingPlanId;
+
   /// Payment method ID for paid resources. Optional - uses default payment method if not provided.
   final String? paymentMethodId;
+
   /// Amount in cents for prepayment billing plans. Required only for prepayment plans with variable amounts.
   final double? prepaymentAmountCents;
 
@@ -381,85 +487,121 @@ class CreateIntegrationStoreDirectRequestBody implements SdkJsonModel {
     Object? billingPlanId = sdkOmittedValue,
     Object? paymentMethodId = sdkOmittedValue,
     Object? prepaymentAmountCents = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationProductIdOrSlug: identical(
-      integrationProductIdOrSlug,
-      sdkOmittedValue,
-    ) ? this.integrationProductIdOrSlug : integrationProductIdOrSlug as String,
-    metadata: identical(
-      metadata,
-      sdkOmittedValue,
-    ) ? this.metadata : metadata as Map<String, CreateIntegrationStoreDirectBodyMetadataValue>?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    protocolSettings: identical(
-      protocolSettings,
-      sdkOmittedValue,
-    ) ? this.protocolSettings : protocolSettings as Map<String, Object?>?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CreateIntegrationStoreDirectRequestBodySource?,
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String?,
-    paymentMethodId: identical(paymentMethodId, sdkOmittedValue) ? this.paymentMethodId : paymentMethodId as String?,
-    prepaymentAmountCents: identical(
-      prepaymentAmountCents,
-      sdkOmittedValue,
-    ) ? this.prepaymentAmountCents : prepaymentAmountCents as double?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationProductIdOrSlug: identical(
+          integrationProductIdOrSlug,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductIdOrSlug
+            : integrationProductIdOrSlug as String,
+        metadata: identical(
+          metadata,
+          sdkOmittedValue,
+        )
+            ? this.metadata
+            : metadata
+                as Map<String, CreateIntegrationStoreDirectBodyMetadataValue>?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        protocolSettings: identical(
+          protocolSettings,
+          sdkOmittedValue,
+        )
+            ? this.protocolSettings
+            : protocolSettings as Map<String, Object?>?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CreateIntegrationStoreDirectRequestBodySource?,
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String?,
+        paymentMethodId: identical(paymentMethodId, sdkOmittedValue)
+            ? this.paymentMethodId
+            : paymentMethodId as String?,
+        prepaymentAmountCents: identical(
+          prepaymentAmountCents,
+          sdkOmittedValue,
+        )
+            ? this.prepaymentAmountCents
+            : prepaymentAmountCents as double?,
+      );
 
-  factory CreateIntegrationStoreDirectRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectRequestBody(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationProductIdOrSlug: sdkRequired<String>(
-      json['integrationProductIdOrSlug'] as String?,
-      'integrationProductIdOrSlug',
-    ),
-    metadata: json['metadata'] == null ? null : Map<String, dynamic>.from(json['metadata'] as Map).map(
-      (key, value) => MapEntry(key, CreateIntegrationStoreDirectBodyMetadataValue.fromJson(value))
-    ),
-    externalId: json['externalId'] as String?,
-    protocolSettings: json['protocolSettings'] == null
-      ? null
-      : Map<String, dynamic>.from(json['protocolSettings'] as Map).map((key, value) => MapEntry(key, value)),
-    source: json['source'] != null
-      ? CreateIntegrationStoreDirectRequestBodySource.fromJson(json['source'] as String)
-      : null,
-    billingPlanId: json['billingPlanId'] as String?,
-    paymentMethodId: json['paymentMethodId'] as String?,
-    prepaymentAmountCents: (json['prepaymentAmountCents'] as num?)?.toDouble(),
-  ), json);
+  factory CreateIntegrationStoreDirectRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectRequestBody(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationProductIdOrSlug: sdkRequired<String>(
+              json['integrationProductIdOrSlug'] as String?,
+              'integrationProductIdOrSlug',
+            ),
+            metadata: json['metadata'] == null
+                ? null
+                : Map<String, dynamic>.from(json['metadata'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        CreateIntegrationStoreDirectBodyMetadataValue.fromJson(
+                            value))),
+            externalId: json['externalId'] as String?,
+            protocolSettings: json['protocolSettings'] == null
+                ? null
+                : Map<String, dynamic>.from(json['protocolSettings'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            source: json['source'] != null
+                ? CreateIntegrationStoreDirectRequestBodySource.fromJson(
+                    json['source'] as String)
+                : null,
+            billingPlanId: json['billingPlanId'] as String?,
+            paymentMethodId: json['paymentMethodId'] as String?,
+            prepaymentAmountCents:
+                (json['prepaymentAmountCents'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationProductIdOrSlug': integrationProductIdOrSlug,
-    if (metadata case final value?) 'metadata': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (externalId case final value?) 'externalId': value,
-    if (protocolSettings case final value?) 'protocolSettings': value,
-    if (source case final value?) 'source': value.toJson(),
-    if (billingPlanId case final value?) 'billingPlanId': value,
-    if (paymentMethodId case final value?) 'paymentMethodId': value,
-    if (prepaymentAmountCents case final value?) 'prepaymentAmountCents': value,
-  };
+        'name': name,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationProductIdOrSlug': integrationProductIdOrSlug,
+        if (metadata case final value?)
+          'metadata': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (externalId case final value?) 'externalId': value,
+        if (protocolSettings case final value?) 'protocolSettings': value,
+        if (source case final value?) 'source': value.toJson(),
+        if (billingPlanId case final value?) 'billingPlanId': value,
+        if (paymentMethodId case final value?) 'paymentMethodId': value,
+        if (prepaymentAmountCents case final value?)
+          'prepaymentAmountCents': value,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProjectFilterGit implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreProjectFilterGit
+    implements SdkJsonModel {
   final List<String>? owners;
-  final CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders providers;
+  final CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders
+      providers;
   final List<String>? repos;
 
-  const CreateIntegrationStoreDirectResponseStoreProjectFilterGit({this.owners, required this.providers, this.repos});
+  const CreateIntegrationStoreDirectResponseStoreProjectFilterGit(
+      {this.owners, required this.providers, this.repos});
 
   CreateIntegrationStoreDirectResponseStoreProjectFilterGit Function({
     List<String>? owners,
-    CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders providers,
+    CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders
+        providers,
     List<String>? repos,
   }) get copyWith => _copyWith;
 
@@ -467,64 +609,85 @@ class CreateIntegrationStoreDirectResponseStoreProjectFilterGit implements SdkJs
     Object? owners = sdkOmittedValue,
     Object? providers = sdkOmittedValue,
     Object? repos = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProjectFilterGit(
-    owners: identical(owners, sdkOmittedValue) ? this.owners : owners as List<String>?,
-    providers: identical(
-      providers,
-      sdkOmittedValue,
-    ) ? this.providers : providers as CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders,
-    repos: identical(repos, sdkOmittedValue) ? this.repos : repos as List<String>?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreProjectFilterGit(
+        owners: identical(owners, sdkOmittedValue)
+            ? this.owners
+            : owners as List<String>?,
+        providers: identical(
+          providers,
+          sdkOmittedValue,
+        )
+            ? this.providers
+            : providers
+                as CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders,
+        repos: identical(repos, sdkOmittedValue)
+            ? this.repos
+            : repos as List<String>?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreProjectFilterGit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProjectFilterGit(
-    owners: (json['owners'] as List?)?.map((e) => e as String).toList(),
-    providers: sdkRequired<CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders>(
-      json['providers'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders.fromJson(json['providers'])
-        : null,
-      'providers',
-    ),
-    repos: (json['repos'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProjectFilterGit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProjectFilterGit(
+            owners: (json['owners'] as List?)?.map((e) => e as String).toList(),
+            providers: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders>(
+              json['providers'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders
+                      .fromJson(json['providers'])
+                  : null,
+              'providers',
+            ),
+            repos: (json['repos'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (owners case final value?) 'owners': value,
-    'providers': providers.toJson(),
-    if (repos case final value?) 'repos': value,
-  };
+        if (owners case final value?) 'owners': value,
+        'providers': providers.toJson(),
+        if (repos case final value?) 'repos': value,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProjectFilter implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreProjectFilter
+    implements SdkJsonModel {
   final CreateIntegrationStoreDirectResponseStoreProjectFilterGit? git;
 
   const CreateIntegrationStoreDirectResponseStoreProjectFilter({this.git});
 
-  CreateIntegrationStoreDirectResponseStoreProjectFilter Function({
-    CreateIntegrationStoreDirectResponseStoreProjectFilterGit? git
-  }) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProjectFilter Function(
+          {CreateIntegrationStoreDirectResponseStoreProjectFilterGit? git})
+      get copyWith => _copyWith;
 
   CreateIntegrationStoreDirectResponseStoreProjectFilter _copyWith(
-    {Object? git = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProjectFilter(
-    git: identical(git, sdkOmittedValue) ? this.git : git as CreateIntegrationStoreDirectResponseStoreProjectFilterGit?,
-  );
+          {Object? git = sdkOmittedValue}) =>
+      CreateIntegrationStoreDirectResponseStoreProjectFilter(
+        git: identical(git, sdkOmittedValue)
+            ? this.git
+            : git as CreateIntegrationStoreDirectResponseStoreProjectFilterGit?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreProjectFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProjectFilter(
-    git: json['git'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProjectFilterGit.fromJson(json['git'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProjectFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProjectFilter(
+            git: json['git'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProjectFilterGit
+                    .fromJson(json['git'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (git case final value?) 'git': value.toJson(),
-  };
+        if (git case final value?) 'git': value.toJson(),
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem
+    implements SdkJsonModel {
   final List<String> environments;
   final String slug;
 
@@ -533,31 +696,39 @@ class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsAc
     required this.slug,
   });
 
-  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem Function({
+  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem
+      Function({
     List<String> environments,
     String slug,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem _copyWith({
+  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem
+      _copyWith({
     Object? environments = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem(
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem(
+            environments: identical(environments, sdkOmittedValue)
+                ? this.environments
+                : environments as List<String>,
+            slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem(
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem(
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environments': environments,
-    'slug': slug,
-  };
+        'environments': environments,
+        'slug': slug,
+      };
 }

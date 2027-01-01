@@ -3,191 +3,250 @@
 
 part of 'projects_filter.dart';
 
-class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost implements SdkJsonModel {
+class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType type;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType
+      type;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost Function({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType type,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost _copyWith({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType,
+          );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword implements SdkJsonModel {
+class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType type;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType
+      type;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword Function({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType type,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword _copyWith({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType,
+          );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase implements SdkJsonModel {
+class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType type;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType
+      type;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase Function({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType type,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase _copyWith({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType,
+          );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl implements SdkJsonModel {
+class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl
+    implements SdkJsonModel {
   final String storeId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType type;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType
+      type;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl({
     required this.storeId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl Function({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl
+      Function({
     String storeId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType type,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl _copyWith({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl
+      _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl(
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType,
+          );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
 class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String integrationConfigurationId;
   final String integrationId;
   final String integrationProductId;
   final String storeId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType type;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType
+      type;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret({
     required this.integrationConfigurationId,
@@ -197,271 +256,353 @@ class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIn
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret Function({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret
+      Function({
     String integrationConfigurationId,
     String integrationId,
     String integrationProductId,
     String storeId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType type,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret _copyWith({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret
+      _copyWith({
     Object? integrationConfigurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? integrationProductId = sdkOmittedValue,
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductId: identical(
-      integrationProductId,
-      sdkOmittedValue,
-    ) ? this.integrationProductId : integrationProductId as String,
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: identical(
+              integrationConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.integrationConfigurationId
+                : integrationConfigurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            integrationProductId: identical(
+              integrationProductId,
+              sdkOmittedValue,
+            )
+                ? this.integrationProductId
+                : integrationProductId as String,
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType,
+          );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductId: sdkRequired<String>(json['integrationProductId'] as String?, 'integrationProductId'),
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductId: sdkRequired<String>(
+                json['integrationProductId'] as String?,
+                'integrationProductId'),
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'integrationProductId': integrationProductId,
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'integrationProductId': integrationProductId,
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
 class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String projectId;
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType type;
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType
+      type;
 
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString({
     required this.projectId,
     required this.type,
   });
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString Function({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString
+      Function({
     String projectId,
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType type,
+    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType
+        type,
   }) get copyWith => _copyWith;
 
-  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString _copyWith({
+  FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString
+      _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType,
-  );
+  }) =>
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString(
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType,
+          );
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType>(
-      json['type'] != null
-        ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<
+                FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType>(
+              json['type'] != null
+                  ? FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
-sealed class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint extends SdkUnion {
+sealed class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint
+    extends SdkUnion {
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint();
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint.fromJson(Object? json) {
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint>(json, [
+      final closest = sdkClosestMember<
+              FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint>(
+          json, [
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrl.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrl
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrl.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrl
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiToken.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiToken
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyTokenModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyToken
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteTokenModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteToken.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteToken
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreIdModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreId.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreId
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKeyModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKey.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKey
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrl.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrl
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPoolingModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPooling.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPooling
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrlModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrl.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrl
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUser.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUser
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSsl
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecret
+                .fromJson(json)),
         () => FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringModel(
-          FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString.fromJson(json)
-        ),
+            FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionString
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint"
-    );
+        "No variant matched for FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint");
   }
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrl value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrl
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrl value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrl
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiToken value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiToken
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyTokenModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyToken value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyToken
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiReadOnlyTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteTokenModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteToken value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteToken
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobReadWriteTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreIdModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreId value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreId
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobStoreIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKeyModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKey value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKey
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintBlobWebhookPublicKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrl value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrl
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPoolingModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPooling value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPoolingModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPooling
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNonPoolingModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrlModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrl value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrl
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPrismaUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUser value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUser
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHost
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPassword
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel
-  extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
-  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase value;
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabase
+      value;
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

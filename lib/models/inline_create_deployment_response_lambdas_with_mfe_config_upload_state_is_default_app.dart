@@ -5,26 +5,33 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(this.value);
+  const CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(value);
+  factory CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+          ._(value);
 
-  static const true_ = CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp._(true);
+  static const true_ =
+      CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The result of the microfrontends config upload during deployment creation / build. Only set for default app
@@ -40,296 +47,390 @@ final class CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStat
 /// deployment's files. - `undefined` - Legacy deployments, or there was an error uploading the config during deployment
 /// create.
 final class CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._(this.value);
+  const CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState.fromJson(String value) =>
-    CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._(value);
+  factory CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._(value);
 
-  static const noConfig = CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._('no_config');
-  static const success = CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._('success');
-  static const waitingOnBuild = CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState._('waiting_on_build');
+  static const noConfig =
+      CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._('no_config');
+  static const success =
+      CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._('success');
+  static const waitingOnBuild =
+      CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
+          ._('waiting_on_build');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState
-      && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateMfeConfigUploadState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(
+          value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(
+          false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCaseSensitive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveCheck &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(
+          value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(
+          false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveContinue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(
+          value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(
+          false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveImportant &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction.fromJson(String value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction
+          ._(value);
 
-  static const challenge = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction._('challenge');
-  static const deny = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction._('deny');
+  static const challenge =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction
+          ._('challenge');
+  static const deny =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction
+          ._('deny');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(
+          value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(
+          false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveOverride &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl
+          ._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl
+          ._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl
-      && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveRespectOriginCacheControl &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithHandleHandle {
-
   final String value;
 
   const CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._(this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithHandleHandle.fromJson(String value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithHandleHandle.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._(value);
 
-  static const error = CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('error');
-  static const filesystem = CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('filesystem');
-  static const hit = CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('hit');
-  static const miss = CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('miss');
-  static const resource = CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('resource');
-  static const rewrite = CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('rewrite');
+  static const error =
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('error');
+  static const filesystem =
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('filesystem');
+  static const hit =
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('hit');
+  static const miss =
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('miss');
+  static const resource =
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('resource');
+  static const rewrite =
+      CreateDeploymentResponseLambdasRoutesItemWithHandleHandle._('rewrite');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithHandleHandle && other.value == value;
+      other is CreateDeploymentResponseLambdasRoutesItemWithHandleHandle &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithContinueContinue {
-
   final bool value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithContinueContinue.fromJson(bool value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithContinueContinue.fromJson(
+          bool value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(value);
 
-  static const false_ = CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(false);
-  static const true_ = CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(true);
+  static const false_ =
+      CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(false);
+  static const true_ =
+      CreateDeploymentResponseLambdasRoutesItemWithContinueContinue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithContinueContinue && other.value == value;
+      other is CreateDeploymentResponseLambdasRoutesItemWithContinueContinue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware {
-
   final int value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware.fromJson(int value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware.fromJson(
+          int value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware._(value);
 
-  static const v0 = CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware._(0);
+  static const v0 =
+      CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware._(0);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithContinueMiddleware &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no longer
 /// required.
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType {
-
   final String value;
 
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType._(this.value);
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType._(
+      this.value);
 
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType.fromJson(String value) =>
-    CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType._(value);
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType.fromJson(
+          String value) =>
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType
+          ._(value);
 
-  static const service = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType._('service');
+  static const service =
+      CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType
+          ._('service');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType && other.value == value;
+      other
+          is CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationServiceType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

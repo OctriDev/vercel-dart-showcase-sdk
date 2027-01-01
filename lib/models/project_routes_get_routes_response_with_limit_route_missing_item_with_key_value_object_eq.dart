@@ -3,29 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq();
-  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqString(json); }
+  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqString(
+          json);
+    }
     if (json is num) {
-      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqString
-  extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq {
+    extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq {
   final String value;
-  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqDouble
-  extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq {
+    extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEq {
   final double value;
-  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

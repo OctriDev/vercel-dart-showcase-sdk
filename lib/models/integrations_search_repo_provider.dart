@@ -4,12 +4,12 @@
 part of 'integrations_search.dart';
 
 final class SearchRepoProvider {
-
   final String value;
 
   const SearchRepoProvider._(this.value);
 
-  factory SearchRepoProvider.fromJson(String value) => SearchRepoProvider._(value);
+  factory SearchRepoProvider.fromJson(String value) =>
+      SearchRepoProvider._(value);
 
   static const github = SearchRepoProvider._('github');
   static const githubLimited = SearchRepoProvider._('github-limited');
@@ -20,10 +20,13 @@ final class SearchRepoProvider {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SearchRepoProvider && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SearchRepoProvider && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

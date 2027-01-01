@@ -11,7 +11,9 @@ class ListCheckRunsResponseRunsItemWithoutCheckId implements SdkJsonModel {
   final String? conclusionText;
   final double createdAt;
   final String deploymentId;
-  final ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef? expectationRef;
+  final ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef?
+      expectationRef;
+
   /// Latest aggregate revision applied to this check run.
   final double? expectationRevision;
   final String? externalId;
@@ -106,129 +108,196 @@ class ListCheckRunsResponseRunsItemWithoutCheckId implements SdkJsonModel {
     Object? timeout = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => ListCheckRunsResponseRunsItemWithoutCheckId(
-    blocks: identical(
-      blocks,
-      sdkOmittedValue,
-    ) ? this.blocks : blocks as ListCheckRunsResponseRunsItemWithoutCheckIdBlocks?,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    conclusion: identical(
-      conclusion,
-      sdkOmittedValue,
-    ) ? this.conclusion : conclusion as ListCheckRunsResponseRunsItemWithoutCheckIdConclusion?,
-    conclusionText: identical(conclusionText, sdkOmittedValue) ? this.conclusionText : conclusionText as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    expectationRef: identical(
-      expectationRef,
-      sdkOmittedValue,
-    ) ? this.expectationRef : expectationRef as ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef?,
-    expectationRevision: identical(
-      expectationRevision,
-      sdkOmittedValue,
-    ) ? this.expectationRevision : expectationRevision as double?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    externalUrl: identical(externalUrl, sdkOmittedValue) ? this.externalUrl : externalUrl as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    output: identical(output, sdkOmittedValue) ? this.output : output as Map<String, Object?>?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    requires: identical(
-      requires,
-      sdkOmittedValue,
-    ) ? this.requires : requires as ListCheckRunsResponseRunsItemWithoutCheckIdRequires?,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as ListCheckRunsResponseRunsItemWithoutCheckIdStatus,
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>?,
-    taskSummary: identical(
-      taskSummary,
-      sdkOmittedValue,
-    ) ? this.taskSummary : taskSummary as ListCheckRunsResponseRunsItemWithoutCheckIdTaskSummary?,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as ListCheckRunsResponseRunsItemWithoutCheckIdSource,
-  );
+  }) =>
+      ListCheckRunsResponseRunsItemWithoutCheckId(
+        blocks: identical(
+          blocks,
+          sdkOmittedValue,
+        )
+            ? this.blocks
+            : blocks as ListCheckRunsResponseRunsItemWithoutCheckIdBlocks?,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        conclusion: identical(
+          conclusion,
+          sdkOmittedValue,
+        )
+            ? this.conclusion
+            : conclusion
+                as ListCheckRunsResponseRunsItemWithoutCheckIdConclusion?,
+        conclusionText: identical(conclusionText, sdkOmittedValue)
+            ? this.conclusionText
+            : conclusionText as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        expectationRef: identical(
+          expectationRef,
+          sdkOmittedValue,
+        )
+            ? this.expectationRef
+            : expectationRef
+                as ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef?,
+        expectationRevision: identical(
+          expectationRevision,
+          sdkOmittedValue,
+        )
+            ? this.expectationRevision
+            : expectationRevision as double?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        externalUrl: identical(externalUrl, sdkOmittedValue)
+            ? this.externalUrl
+            : externalUrl as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        output: identical(output, sdkOmittedValue)
+            ? this.output
+            : output as Map<String, Object?>?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        requires: identical(
+          requires,
+          sdkOmittedValue,
+        )
+            ? this.requires
+            : requires as ListCheckRunsResponseRunsItemWithoutCheckIdRequires?,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as ListCheckRunsResponseRunsItemWithoutCheckIdStatus,
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>?,
+        taskSummary: identical(
+          taskSummary,
+          sdkOmittedValue,
+        )
+            ? this.taskSummary
+            : taskSummary
+                as ListCheckRunsResponseRunsItemWithoutCheckIdTaskSummary?,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source as ListCheckRunsResponseRunsItemWithoutCheckIdSource,
+      );
 
-  factory ListCheckRunsResponseRunsItemWithoutCheckId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListCheckRunsResponseRunsItemWithoutCheckId(
-    blocks: json['blocks'] != null
-      ? ListCheckRunsResponseRunsItemWithoutCheckIdBlocks.fromJson(json['blocks'] as String)
-      : null,
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    conclusion: json['conclusion'] != null
-      ? ListCheckRunsResponseRunsItemWithoutCheckIdConclusion.fromJson(json['conclusion'] as String)
-      : null,
-    conclusionText: json['conclusionText'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    expectationRef: json['expectationRef'] != null ? ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef.fromJson(
-      json['expectationRef'] as Map<String, dynamic>
-    ) : null,
-    expectationRevision: (json['expectationRevision'] as num?)?.toDouble(),
-    externalId: json['externalId'] as String?,
-    externalUrl: json['externalUrl'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    output: json['output'] == null
-      ? null
-      : Map<String, dynamic>.from(json['output'] as Map).map((key, value) => MapEntry(key, value)),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: json['projectId'] as String?,
-    requires: json['requires'] != null
-      ? ListCheckRunsResponseRunsItemWithoutCheckIdRequires.fromJson(json['requires'] as String)
-      : null,
-    startedAt: (json['startedAt'] as num?)?.toDouble(),
-    status: sdkRequired<ListCheckRunsResponseRunsItemWithoutCheckIdStatus>(
-      json['status'] != null
-        ? ListCheckRunsResponseRunsItemWithoutCheckIdStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    targets: (json['targets'] as List?)?.map((e) => e as String).toList(),
-    taskSummary: json['taskSummary'] != null ? ListCheckRunsResponseRunsItemWithoutCheckIdTaskSummary.fromJson(
-      json['taskSummary'] as Map<String, dynamic>
-    ) : null,
-    timeout: sdkRequired<double>((json['timeout'] as num?)?.toDouble(), 'timeout'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    source: sdkRequired<ListCheckRunsResponseRunsItemWithoutCheckIdSource>(
-      json['source'] != null ? ListCheckRunsResponseRunsItemWithoutCheckIdSource.fromJson(json['source']) : null,
-      'source',
-    ),
-  ), json);
+  factory ListCheckRunsResponseRunsItemWithoutCheckId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponseRunsItemWithoutCheckId(
+            blocks: json['blocks'] != null
+                ? ListCheckRunsResponseRunsItemWithoutCheckIdBlocks.fromJson(
+                    json['blocks'] as String)
+                : null,
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            conclusion: json['conclusion'] != null
+                ? ListCheckRunsResponseRunsItemWithoutCheckIdConclusion
+                    .fromJson(json['conclusion'] as String)
+                : null,
+            conclusionText: json['conclusionText'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            expectationRef: json['expectationRef'] != null
+                ? ListCheckRunsResponseRunsItemWithoutCheckIdExpectationRef
+                    .fromJson(json['expectationRef'] as Map<String, dynamic>)
+                : null,
+            expectationRevision:
+                (json['expectationRevision'] as num?)?.toDouble(),
+            externalId: json['externalId'] as String?,
+            externalUrl: json['externalUrl'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            output: json['output'] == null
+                ? null
+                : Map<String, dynamic>.from(json['output'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId: json['projectId'] as String?,
+            requires: json['requires'] != null
+                ? ListCheckRunsResponseRunsItemWithoutCheckIdRequires.fromJson(
+                    json['requires'] as String)
+                : null,
+            startedAt: (json['startedAt'] as num?)?.toDouble(),
+            status:
+                sdkRequired<ListCheckRunsResponseRunsItemWithoutCheckIdStatus>(
+              json['status'] != null
+                  ? ListCheckRunsResponseRunsItemWithoutCheckIdStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            targets:
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+            taskSummary: json['taskSummary'] != null
+                ? ListCheckRunsResponseRunsItemWithoutCheckIdTaskSummary
+                    .fromJson(json['taskSummary'] as Map<String, dynamic>)
+                : null,
+            timeout: sdkRequired<double>(
+                (json['timeout'] as num?)?.toDouble(), 'timeout'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            source:
+                sdkRequired<ListCheckRunsResponseRunsItemWithoutCheckIdSource>(
+              json['source'] != null
+                  ? ListCheckRunsResponseRunsItemWithoutCheckIdSource.fromJson(
+                      json['source'])
+                  : null,
+              'source',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blocks case final value?) 'blocks': value.toJson(),
-    if (completedAt case final value?) 'completedAt': value,
-    if (conclusion case final value?) 'conclusion': value.toJson(),
-    if (conclusionText case final value?) 'conclusionText': value,
-    'createdAt': createdAt,
-    'deploymentId': deploymentId,
-    if (expectationRef case final value?) 'expectationRef': value.toJson(),
-    if (expectationRevision case final value?) 'expectationRevision': value,
-    if (externalId case final value?) 'externalId': value,
-    if (externalUrl case final value?) 'externalUrl': value,
-    'id': id,
-    'name': name,
-    if (output case final value?) 'output': value,
-    'ownerId': ownerId,
-    if (projectId case final value?) 'projectId': value,
-    if (requires case final value?) 'requires': value.toJson(),
-    if (startedAt case final value?) 'startedAt': value,
-    'status': status.toJson(),
-    if (targets case final value?) 'targets': value,
-    if (taskSummary case final value?) 'taskSummary': value.toJson(),
-    'timeout': timeout,
-    'updatedAt': updatedAt,
-    'source': source.toJson(),
-  };
+        if (blocks case final value?) 'blocks': value.toJson(),
+        if (completedAt case final value?) 'completedAt': value,
+        if (conclusion case final value?) 'conclusion': value.toJson(),
+        if (conclusionText case final value?) 'conclusionText': value,
+        'createdAt': createdAt,
+        'deploymentId': deploymentId,
+        if (expectationRef case final value?) 'expectationRef': value.toJson(),
+        if (expectationRevision case final value?) 'expectationRevision': value,
+        if (externalId case final value?) 'externalId': value,
+        if (externalUrl case final value?) 'externalUrl': value,
+        'id': id,
+        'name': name,
+        if (output case final value?) 'output': value,
+        'ownerId': ownerId,
+        if (projectId case final value?) 'projectId': value,
+        if (requires case final value?) 'requires': value.toJson(),
+        if (startedAt case final value?) 'startedAt': value,
+        'status': status.toJson(),
+        if (targets case final value?) 'targets': value,
+        if (taskSummary case final value?) 'taskSummary': value.toJson(),
+        'timeout': timeout,
+        'updatedAt': updatedAt,
+        'source': source.toJson(),
+      };
 }
 
 sealed class ListCheckRunsResponseRunsItem extends SdkUnion {
@@ -236,23 +305,32 @@ sealed class ListCheckRunsResponseRunsItem extends SdkUnion {
   factory ListCheckRunsResponseRunsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListCheckRunsResponseRunsItem>(json, [
-        () => ListCheckRunsResponseRunsItemWithId(ListCheckRunsResponseRunsItemWithCheckId.fromJson(json)),
-        () => ListCheckRunsResponseRunsItemWithoutId(ListCheckRunsResponseRunsItemWithoutCheckId.fromJson(json)),
+        () => ListCheckRunsResponseRunsItemWithId(
+            ListCheckRunsResponseRunsItemWithCheckId.fromJson(json)),
+        () => ListCheckRunsResponseRunsItemWithoutId(
+            ListCheckRunsResponseRunsItemWithoutCheckId.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListCheckRunsResponseRunsItem");
+    throw FormatException(
+        "No variant matched for ListCheckRunsResponseRunsItem");
   }
 }
 
-final class ListCheckRunsResponseRunsItemWithId extends ListCheckRunsResponseRunsItem {
+final class ListCheckRunsResponseRunsItemWithId
+    extends ListCheckRunsResponseRunsItem {
   final ListCheckRunsResponseRunsItemWithCheckId value;
   const ListCheckRunsResponseRunsItemWithId(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListCheckRunsResponseRunsItemWithoutId extends ListCheckRunsResponseRunsItem {
+final class ListCheckRunsResponseRunsItemWithoutId
+    extends ListCheckRunsResponseRunsItem {
   final ListCheckRunsResponseRunsItemWithoutCheckId value;
   const ListCheckRunsResponseRunsItemWithoutId(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

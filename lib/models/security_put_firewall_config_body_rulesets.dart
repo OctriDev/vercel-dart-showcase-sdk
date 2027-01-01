@@ -3,77 +3,99 @@
 
 part of 'security_put.dart';
 
-class PutFirewallConfigBodyRulesetsObjectListItemActionMitigate implements SdkJsonModel {
+class PutFirewallConfigBodyRulesetsObjectListItemActionMitigate
+    implements SdkJsonModel {
   final PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction action;
 
-  const PutFirewallConfigBodyRulesetsObjectListItemActionMitigate({required this.action});
+  const PutFirewallConfigBodyRulesetsObjectListItemActionMitigate(
+      {required this.action});
 
-  PutFirewallConfigBodyRulesetsObjectListItemActionMitigate Function({
-    PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction action
-  }) get copyWith => _copyWith;
+  PutFirewallConfigBodyRulesetsObjectListItemActionMitigate Function(
+      {PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction
+          action}) get copyWith => _copyWith;
 
   PutFirewallConfigBodyRulesetsObjectListItemActionMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => PutFirewallConfigBodyRulesetsObjectListItemActionMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      PutFirewallConfigBodyRulesetsObjectListItemActionMitigate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction,
+      );
 
-  factory PutFirewallConfigBodyRulesetsObjectListItemActionMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesetsObjectListItemActionMitigate(
-    action: sdkRequired<PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction>(
-      json['action'] != null
-        ? PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory PutFirewallConfigBodyRulesetsObjectListItemActionMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesetsObjectListItemActionMitigate(
+            action: sdkRequired<
+                PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction>(
+              json['action'] != null
+                  ? PutFirewallConfigBodyRulesetsObjectListItemActionMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
-class PutFirewallConfigBodyRulesetsObjectListItemAction implements SdkJsonModel {
+class PutFirewallConfigBodyRulesetsObjectListItemAction
+    implements SdkJsonModel {
   final PutFirewallConfigBodyRulesetsObjectListItemActionMitigate? mitigate;
 
   const PutFirewallConfigBodyRulesetsObjectListItemAction({this.mitigate});
 
-  PutFirewallConfigBodyRulesetsObjectListItemAction Function({
-    PutFirewallConfigBodyRulesetsObjectListItemActionMitigate? mitigate
-  }) get copyWith => _copyWith;
+  PutFirewallConfigBodyRulesetsObjectListItemAction Function(
+          {PutFirewallConfigBodyRulesetsObjectListItemActionMitigate? mitigate})
+      get copyWith => _copyWith;
 
   PutFirewallConfigBodyRulesetsObjectListItemAction _copyWith(
-    {Object? mitigate = sdkOmittedValue}
-  ) => PutFirewallConfigBodyRulesetsObjectListItemAction(
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as PutFirewallConfigBodyRulesetsObjectListItemActionMitigate?,
-  );
+          {Object? mitigate = sdkOmittedValue}) =>
+      PutFirewallConfigBodyRulesetsObjectListItemAction(
+        mitigate: identical(
+          mitigate,
+          sdkOmittedValue,
+        )
+            ? this.mitigate
+            : mitigate
+                as PutFirewallConfigBodyRulesetsObjectListItemActionMitigate?,
+      );
 
-  factory PutFirewallConfigBodyRulesetsObjectListItemAction.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesetsObjectListItemAction(
-    mitigate: json['mitigate'] != null ? PutFirewallConfigBodyRulesetsObjectListItemActionMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory PutFirewallConfigBodyRulesetsObjectListItemAction.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesetsObjectListItemAction(
+            mitigate: json['mitigate'] != null
+                ? PutFirewallConfigBodyRulesetsObjectListItemActionMitigate
+                    .fromJson(json['mitigate'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-  };
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+      };
 }
 
-class PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem implements SdkJsonModel {
-  final PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType type;
-  final PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp op;
+class PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem
+    implements SdkJsonModel {
+  final PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType
+      type;
+  final PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp
+      op;
   final bool? neg;
   final String? key;
-  final PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue? value;
+  final PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue?
+      value;
 
   const PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem({
     required this.type,
@@ -83,102 +105,137 @@ class PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsIte
     this.value,
   });
 
-  PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem Function({
-    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType type,
-    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp op,
+  PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem
+      Function({
+    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType
+        type,
+    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp
+        op,
     bool? neg,
     String? key,
-    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue? value,
+    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem _copyWith({
+  PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? neg = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp,
-    neg: identical(neg, sdkOmittedValue) ? this.neg : neg as bool?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue?,
-  );
+  }) =>
+          PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp,
+            neg: identical(neg, sdkOmittedValue) ? this.neg : neg as bool?,
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue?,
+          );
 
-  factory PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem(
-    type: sdkRequired<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType>(
-      json['type'] != null
-        ? PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    op: sdkRequired<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp>(
-      json['op'] != null
-        ? PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    neg: json['neg'] as bool?,
-    key: json['key'] as String?,
-    value: json['value'] != null
-      ? PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem(
+            type: sdkRequired<
+                PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType>(
+              json['type'] != null
+                  ? PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            op: sdkRequired<
+                PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp>(
+              json['op'] != null
+                  ? PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            neg: json['neg'] as bool?,
+            key: json['key'] as String?,
+            value: json['value'] != null
+                ? PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'op': op.toJson(),
-    if (neg case final value?) 'neg': value,
-    if (key case final value?) 'key': value,
-    if (value case final value?) 'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'op': op.toJson(),
+        if (neg case final value?) 'neg': value,
+        if (key case final value?) 'key': value,
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
-class PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem implements SdkJsonModel {
-  final List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem> conditions;
+class PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem
+    implements SdkJsonModel {
+  final List<
+          PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem>
+      conditions;
 
-  const PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem({required this.conditions});
+  const PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem(
+      {required this.conditions});
 
-  PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem Function({
-    List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem> conditions
-  }) get copyWith => _copyWith;
+  PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem Function(
+      {List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem>
+          conditions}) get copyWith => _copyWith;
 
   PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem _copyWith(
-    {Object? conditions = sdkOmittedValue}
-  ) => PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    )
-      ? this.conditions
-      : conditions as List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem>,
-  );
+          {Object? conditions = sdkOmittedValue}) =>
+      PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem(
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<
+                PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem>,
+      );
 
-  factory PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem(
-    conditions: sdkRequired<List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-  ), json);
+  factory PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem(
+            conditions: sdkRequired<
+                List<
+                    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItemConditionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-  };
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+      };
 }
 
 class PutFirewallConfigBodyRulesetsObjectListItem implements SdkJsonModel {
@@ -186,7 +243,8 @@ class PutFirewallConfigBodyRulesetsObjectListItem implements SdkJsonModel {
   final String name;
   final String? description;
   final bool active;
-  final List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem> conditionGroup;
+  final List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem>
+      conditionGroup;
   final PutFirewallConfigBodyRulesetsObjectListItemAction? action;
   final bool? valid;
   final List<String>? validationErrors;
@@ -207,7 +265,8 @@ class PutFirewallConfigBodyRulesetsObjectListItem implements SdkJsonModel {
     String name,
     String? description,
     bool active,
-    List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem> conditionGroup,
+    List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem>
+        conditionGroup,
     PutFirewallConfigBodyRulesetsObjectListItemAction? action,
     bool? valid,
     List<String>? validationErrors,
@@ -222,56 +281,77 @@ class PutFirewallConfigBodyRulesetsObjectListItem implements SdkJsonModel {
     Object? action = sdkOmittedValue,
     Object? valid = sdkOmittedValue,
     Object? validationErrors = sdkOmittedValue,
-  }) => PutFirewallConfigBodyRulesetsObjectListItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    active: identical(active, sdkOmittedValue) ? this.active : active as bool,
-    conditionGroup: identical(
-      conditionGroup,
-      sdkOmittedValue,
-    ) ? this.conditionGroup : conditionGroup as List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem>,
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigBodyRulesetsObjectListItemAction?,
-    valid: identical(valid, sdkOmittedValue) ? this.valid : valid as bool?,
-    validationErrors: identical(
-      validationErrors,
-      sdkOmittedValue,
-    ) ? this.validationErrors : validationErrors as List<String>?,
-  );
+  }) =>
+      PutFirewallConfigBodyRulesetsObjectListItem(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        active:
+            identical(active, sdkOmittedValue) ? this.active : active as bool,
+        conditionGroup: identical(
+          conditionGroup,
+          sdkOmittedValue,
+        )
+            ? this.conditionGroup
+            : conditionGroup as List<
+                PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem>,
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as PutFirewallConfigBodyRulesetsObjectListItemAction?,
+        valid: identical(valid, sdkOmittedValue) ? this.valid : valid as bool?,
+        validationErrors: identical(
+          validationErrors,
+          sdkOmittedValue,
+        )
+            ? this.validationErrors
+            : validationErrors as List<String>?,
+      );
 
-  factory PutFirewallConfigBodyRulesetsObjectListItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesetsObjectListItem(
-    id: json['id'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    description: json['description'] as String?,
-    active: sdkRequired<bool>(json['active'] as bool?, 'active'),
-    conditionGroup: sdkRequired<List<PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem>>(
-      (json['conditionGroup'] as List?)?.map(
-        (e) => PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditionGroup',
-    ),
-    action: json['action'] != null
-      ? PutFirewallConfigBodyRulesetsObjectListItemAction.fromJson(json['action'] as Map<String, dynamic>)
-      : null,
-    valid: json['valid'] as bool?,
-    validationErrors: (json['validationErrors'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory PutFirewallConfigBodyRulesetsObjectListItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesetsObjectListItem(
+            id: json['id'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            description: json['description'] as String?,
+            active: sdkRequired<bool>(json['active'] as bool?, 'active'),
+            conditionGroup: sdkRequired<
+                List<
+                    PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem>>(
+              (json['conditionGroup'] as List?)
+                  ?.map((e) =>
+                      PutFirewallConfigBodyRulesetsObjectListItemConditionGroupItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditionGroup',
+            ),
+            action: json['action'] != null
+                ? PutFirewallConfigBodyRulesetsObjectListItemAction.fromJson(
+                    json['action'] as Map<String, dynamic>)
+                : null,
+            valid: json['valid'] as bool?,
+            validationErrors: (json['validationErrors'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    'name': name,
-    if (description case final value?) 'description': value,
-    'active': active,
-    'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
-    if (action case final value?) 'action': value.toJson(),
-    if (valid case final value?) 'valid': value,
-    if (validationErrors case final value?) 'validationErrors': value,
-  };
+        if (id case final value?) 'id': value,
+        'name': name,
+        if (description case final value?) 'description': value,
+        'active': active,
+        'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
+        if (action case final value?) 'action': value.toJson(),
+        if (valid case final value?) 'valid': value,
+        if (validationErrors case final value?) 'validationErrors': value,
+      };
 }
 
 class PutFirewallConfigBodyRulesetsObjectMapValue implements SdkJsonModel {
@@ -279,58 +359,70 @@ class PutFirewallConfigBodyRulesetsObjectMapValue implements SdkJsonModel {
 
   const PutFirewallConfigBodyRulesetsObjectMapValue({required this.action});
 
-  PutFirewallConfigBodyRulesetsObjectMapValue Function({
-    PutFirewallConfigBodyRulesetsObjectMapValueAction action
-  }) get copyWith => _copyWith;
+  PutFirewallConfigBodyRulesetsObjectMapValue Function(
+          {PutFirewallConfigBodyRulesetsObjectMapValueAction action})
+      get copyWith => _copyWith;
 
   PutFirewallConfigBodyRulesetsObjectMapValue _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => PutFirewallConfigBodyRulesetsObjectMapValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PutFirewallConfigBodyRulesetsObjectMapValueAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      PutFirewallConfigBodyRulesetsObjectMapValue(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as PutFirewallConfigBodyRulesetsObjectMapValueAction,
+      );
 
-  factory PutFirewallConfigBodyRulesetsObjectMapValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PutFirewallConfigBodyRulesetsObjectMapValue(
-    action: sdkRequired<PutFirewallConfigBodyRulesetsObjectMapValueAction>(
-      json['action'] != null
-        ? PutFirewallConfigBodyRulesetsObjectMapValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory PutFirewallConfigBodyRulesetsObjectMapValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PutFirewallConfigBodyRulesetsObjectMapValue(
+            action:
+                sdkRequired<PutFirewallConfigBodyRulesetsObjectMapValueAction>(
+              json['action'] != null
+                  ? PutFirewallConfigBodyRulesetsObjectMapValueAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
 sealed class PutFirewallConfigBodyRulesets extends SdkUnion {
   const PutFirewallConfigBodyRulesets();
   factory PutFirewallConfigBodyRulesets.fromJson(Object? json) {
     if (json is List) {
-      return PutFirewallConfigBodyRulesetsList(json.map((item) => item as Map<String, dynamic>).toList());
+      return PutFirewallConfigBodyRulesetsList(
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     if (json is Map) {
-      return PutFirewallConfigBodyRulesetsMap(
-        json.map((key, value) => MapEntry(key as String, value as Map<String, dynamic>))
-      );
+      return PutFirewallConfigBodyRulesetsMap(json.map((key, value) =>
+          MapEntry(key as String, value as Map<String, dynamic>)));
     }
-    throw FormatException("No variant matched for PutFirewallConfigBodyRulesets");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigBodyRulesets");
   }
 }
 
-final class PutFirewallConfigBodyRulesetsList extends PutFirewallConfigBodyRulesets {
+final class PutFirewallConfigBodyRulesetsList
+    extends PutFirewallConfigBodyRulesets {
   final List<Map<String, dynamic>> value;
   const PutFirewallConfigBodyRulesetsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class PutFirewallConfigBodyRulesetsMap extends PutFirewallConfigBodyRulesets {
+final class PutFirewallConfigBodyRulesetsMap
+    extends PutFirewallConfigBodyRulesets {
   final Map<String, Map<String, dynamic>> value;
   const PutFirewallConfigBodyRulesetsMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

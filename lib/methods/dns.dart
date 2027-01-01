@@ -121,7 +121,8 @@ Future<UpdateRecordResponse> updateRecord(ClientConfig config,
             'comment': SdkUtils.optional(comment)
           },
           operationId: 'updateRecord',
-          fromJsonRaw: (value) => UpdateRecordResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateRecordResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -139,7 +140,8 @@ Future<Map<String, dynamic>> removeRecord(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('DELETE',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'DELETE',
           '/v2/domains/${SdkUtils.pathSegment('domain', domain)}/records'
               '/${SdkUtils.pathSegment('recordId', recordId)}',
           config: config,

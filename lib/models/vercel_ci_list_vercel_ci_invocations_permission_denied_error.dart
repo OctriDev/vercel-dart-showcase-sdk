@@ -3,33 +3,42 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-class ListVercelCiInvocationsPermissionDeniedErrorError implements SdkJsonModel {
+class ListVercelCiInvocationsPermissionDeniedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiInvocationsPermissionDeniedErrorError({required this.code, required this.message});
+  const ListVercelCiInvocationsPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiInvocationsPermissionDeniedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiInvocationsPermissionDeniedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiInvocationsPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiInvocationsPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiInvocationsPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiInvocationsPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationsPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiInvocationsPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationsPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiInvocationsPermissionDeniedError implements SdkJsonModel {
@@ -37,28 +46,35 @@ class ListVercelCiInvocationsPermissionDeniedError implements SdkJsonModel {
 
   const ListVercelCiInvocationsPermissionDeniedError({required this.error});
 
-  ListVercelCiInvocationsPermissionDeniedError Function({
-    ListVercelCiInvocationsPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiInvocationsPermissionDeniedError Function(
+          {ListVercelCiInvocationsPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiInvocationsPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiInvocationsPermissionDeniedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiInvocationsPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiInvocationsPermissionDeniedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiInvocationsPermissionDeniedErrorError,
+      );
 
-  factory ListVercelCiInvocationsPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiInvocationsPermissionDeniedError(
-    error: sdkRequired<ListVercelCiInvocationsPermissionDeniedErrorError>(
-      json['error'] != null
-        ? ListVercelCiInvocationsPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiInvocationsPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiInvocationsPermissionDeniedError(
+            error:
+                sdkRequired<ListVercelCiInvocationsPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiInvocationsPermissionDeniedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

@@ -4,31 +4,37 @@
 part of 'project_routes_get_routes_response.dart';
 
 sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq
-  extends SdkUnion {
+    extends SdkUnion {
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq();
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(Object? json) {
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(json);
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq");
   }
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
   final String value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq {
   final double value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

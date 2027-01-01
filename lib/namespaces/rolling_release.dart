@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class RollingReleaseNamespace {
   final ClientConfig _config;
   RollingReleaseNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves the rolling release billing status used to determine whether a project can be configured for rolling
   /// releases. The response includes available-slot and status information for the team's billing.
   ///
@@ -179,5 +180,4 @@ class RollingReleaseNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

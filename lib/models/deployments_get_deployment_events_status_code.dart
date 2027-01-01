@@ -6,20 +6,29 @@ part of 'deployments_get_deployment_events.dart';
 sealed class GetDeploymentEventsStatusCode extends SdkUnion {
   const GetDeploymentEventsStatusCode();
   factory GetDeploymentEventsStatusCode.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentEventsStatusCodeString(json); }
-    if (json is num) { return GetDeploymentEventsStatusCodeDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDeploymentEventsStatusCode");
+    if (json is String) {
+      return GetDeploymentEventsStatusCodeString(json);
+    }
+    if (json is num) {
+      return GetDeploymentEventsStatusCodeDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDeploymentEventsStatusCode");
   }
 }
 
-final class GetDeploymentEventsStatusCodeDouble extends GetDeploymentEventsStatusCode {
+final class GetDeploymentEventsStatusCodeDouble
+    extends GetDeploymentEventsStatusCode {
   final double value;
   const GetDeploymentEventsStatusCodeDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetDeploymentEventsStatusCodeString extends GetDeploymentEventsStatusCode {
+final class GetDeploymentEventsStatusCodeString
+    extends GetDeploymentEventsStatusCode {
   final String value;
   const GetDeploymentEventsStatusCodeString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

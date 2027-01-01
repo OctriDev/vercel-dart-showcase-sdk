@@ -3,33 +3,42 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-class GetVercelCiInvocationLogsInternalServerErrorError implements SdkJsonModel {
+class GetVercelCiInvocationLogsInternalServerErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetVercelCiInvocationLogsInternalServerErrorError({required this.code, required this.message});
+  const GetVercelCiInvocationLogsInternalServerErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiInvocationLogsInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiInvocationLogsInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiInvocationLogsInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiInvocationLogsInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiInvocationLogsInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class GetVercelCiInvocationLogsInternalServerError implements SdkJsonModel {
@@ -37,39 +46,46 @@ class GetVercelCiInvocationLogsInternalServerError implements SdkJsonModel {
 
   const GetVercelCiInvocationLogsInternalServerError({required this.error});
 
-  GetVercelCiInvocationLogsInternalServerError Function({
-    GetVercelCiInvocationLogsInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsInternalServerError Function(
+          {GetVercelCiInvocationLogsInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiInvocationLogsInternalServerError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiInvocationLogsInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiInvocationLogsInternalServerError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiInvocationLogsInternalServerErrorError,
+      );
 
-  factory GetVercelCiInvocationLogsInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsInternalServerError(
-    error: sdkRequired<GetVercelCiInvocationLogsInternalServerErrorError>(
-      json['error'] != null
-        ? GetVercelCiInvocationLogsInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiInvocationLogsInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsInternalServerError(
+            error:
+                sdkRequired<GetVercelCiInvocationLogsInternalServerErrorError>(
+              json['error'] != null
+                  ? GetVercelCiInvocationLogsInternalServerErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 final class GetVercelCiInvocationLogsLevel {
-
   final String value;
 
   const GetVercelCiInvocationLogsLevel._(this.value);
 
-  factory GetVercelCiInvocationLogsLevel.fromJson(String value) => GetVercelCiInvocationLogsLevel._(value);
+  factory GetVercelCiInvocationLogsLevel.fromJson(String value) =>
+      GetVercelCiInvocationLogsLevel._(value);
 
   static const trace = GetVercelCiInvocationLogsLevel._('trace');
   static const debug = GetVercelCiInvocationLogsLevel._('debug');
@@ -82,41 +98,53 @@ final class GetVercelCiInvocationLogsLevel {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetVercelCiInvocationLogsLevel && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetVercelCiInvocationLogsLevel && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
-class GetVercelCiInvocationLogsPermissionDeniedErrorError implements SdkJsonModel {
+class GetVercelCiInvocationLogsPermissionDeniedErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetVercelCiInvocationLogsPermissionDeniedErrorError({required this.code, required this.message});
+  const GetVercelCiInvocationLogsPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiInvocationLogsPermissionDeniedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsPermissionDeniedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiInvocationLogsPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiInvocationLogsPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiInvocationLogsPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiInvocationLogsPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class GetVercelCiInvocationLogsPermissionDeniedError implements SdkJsonModel {
@@ -124,33 +152,40 @@ class GetVercelCiInvocationLogsPermissionDeniedError implements SdkJsonModel {
 
   const GetVercelCiInvocationLogsPermissionDeniedError({required this.error});
 
-  GetVercelCiInvocationLogsPermissionDeniedError Function({
-    GetVercelCiInvocationLogsPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsPermissionDeniedError Function(
+          {GetVercelCiInvocationLogsPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiInvocationLogsPermissionDeniedError(
-    error: identical(
-      error,
-      sdkOmittedValue,
-    ) ? this.error : error as GetVercelCiInvocationLogsPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiInvocationLogsPermissionDeniedError(
+        error: identical(
+          error,
+          sdkOmittedValue,
+        )
+            ? this.error
+            : error as GetVercelCiInvocationLogsPermissionDeniedErrorError,
+      );
 
-  factory GetVercelCiInvocationLogsPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsPermissionDeniedError(
-    error: sdkRequired<GetVercelCiInvocationLogsPermissionDeniedErrorError>(
-      json['error'] != null
-        ? GetVercelCiInvocationLogsPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiInvocationLogsPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsPermissionDeniedError(
+            error: sdkRequired<
+                GetVercelCiInvocationLogsPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? GetVercelCiInvocationLogsPermissionDeniedErrorError
+                      .fromJson(json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class GetVercelCiInvocationLogsRateLimitErrorError implements SdkJsonModel {
@@ -178,28 +213,35 @@ class GetVercelCiInvocationLogsRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => GetVercelCiInvocationLogsRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      GetVercelCiInvocationLogsRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory GetVercelCiInvocationLogsRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory GetVercelCiInvocationLogsRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 class GetVercelCiInvocationLogsRateLimitError implements SdkJsonModel {
@@ -207,59 +249,73 @@ class GetVercelCiInvocationLogsRateLimitError implements SdkJsonModel {
 
   const GetVercelCiInvocationLogsRateLimitError({required this.error});
 
-  GetVercelCiInvocationLogsRateLimitError Function({
-    GetVercelCiInvocationLogsRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsRateLimitError Function(
+          {GetVercelCiInvocationLogsRateLimitErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsRateLimitError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiInvocationLogsRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiInvocationLogsRateLimitErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiInvocationLogsRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiInvocationLogsRateLimitErrorError,
+      );
 
-  factory GetVercelCiInvocationLogsRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsRateLimitError(
-    error: sdkRequired<GetVercelCiInvocationLogsRateLimitErrorError>(
-      json['error'] != null
-        ? GetVercelCiInvocationLogsRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiInvocationLogsRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsRateLimitError(
+            error: sdkRequired<GetVercelCiInvocationLogsRateLimitErrorError>(
+              json['error'] != null
+                  ? GetVercelCiInvocationLogsRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class GetVercelCiInvocationLogsUnauthorizedErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetVercelCiInvocationLogsUnauthorizedErrorError({required this.code, required this.message});
+  const GetVercelCiInvocationLogsUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiInvocationLogsUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiInvocationLogsUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiInvocationLogsUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiInvocationLogsUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiInvocationLogsUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class GetVercelCiInvocationLogsUnauthorizedError implements SdkJsonModel {
@@ -267,28 +323,34 @@ class GetVercelCiInvocationLogsUnauthorizedError implements SdkJsonModel {
 
   const GetVercelCiInvocationLogsUnauthorizedError({required this.error});
 
-  GetVercelCiInvocationLogsUnauthorizedError Function({
-    GetVercelCiInvocationLogsUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationLogsUnauthorizedError Function(
+          {GetVercelCiInvocationLogsUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationLogsUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiInvocationLogsUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiInvocationLogsUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiInvocationLogsUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiInvocationLogsUnauthorizedErrorError,
+      );
 
-  factory GetVercelCiInvocationLogsUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationLogsUnauthorizedError(
-    error: sdkRequired<GetVercelCiInvocationLogsUnauthorizedErrorError>(
-      json['error'] != null
-        ? GetVercelCiInvocationLogsUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiInvocationLogsUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationLogsUnauthorizedError(
+            error: sdkRequired<GetVercelCiInvocationLogsUnauthorizedErrorError>(
+              json['error'] != null
+                  ? GetVercelCiInvocationLogsUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

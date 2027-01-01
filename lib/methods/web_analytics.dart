@@ -76,7 +76,8 @@ Future<AggregatePageviewsResponse> aggregatePageviews(ClientConfig config,
             'slug': slug
           },
           operationId: 'aggregatePageviews',
-          fromJsonRaw: (value) => AggregatePageviewsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => AggregatePageviewsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -151,7 +152,8 @@ Future<AggregateEventsResponse> aggregateEvents(ClientConfig config,
             'slug': slug
           },
           operationId: 'aggregateEvents',
-          fromJsonRaw: (value) => AggregateEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AggregateEventsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -206,7 +208,8 @@ Future<CountPageviewsResponse> countPageviews(ClientConfig config,
             'slug': slug
           },
           operationId: 'countPageviews',
-          fromJsonRaw: (value) => CountPageviewsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CountPageviewsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -261,7 +264,8 @@ Future<CountEventsResponse> countEvents(ClientConfig config,
             'slug': slug
           },
           operationId: 'countEvents',
-          fromJsonRaw: (value) => CountEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CountEventsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

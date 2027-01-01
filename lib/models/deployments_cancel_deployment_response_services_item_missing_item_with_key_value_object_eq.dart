@@ -4,31 +4,37 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqString(json);
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqDouble(json.toDouble());
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqDouble
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEq {
   final double value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

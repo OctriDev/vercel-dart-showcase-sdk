@@ -7,7 +7,8 @@ sealed class GetConfigurationsResponse extends SdkUnion {
   const GetConfigurationsResponse();
   factory GetConfigurationsResponse.fromJson(Object? json) {
     if (json is List) {
-      return GetConfigurationsResponseList(json.map((item) => item as Map<String, dynamic>).toList());
+      return GetConfigurationsResponseList(
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     throw FormatException("No variant matched for GetConfigurationsResponse");
   }
@@ -16,5 +17,6 @@ sealed class GetConfigurationsResponse extends SdkUnion {
 final class GetConfigurationsResponseList extends GetConfigurationsResponse {
   final List<Map<String, dynamic>> value;
   const GetConfigurationsResponseList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

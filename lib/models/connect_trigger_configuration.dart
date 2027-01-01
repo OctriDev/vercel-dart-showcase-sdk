@@ -10,21 +10,31 @@ class ConnectTriggerConfiguration implements SdkJsonModel {
 
   const ConnectTriggerConfiguration({required this.enabled});
 
-  ConnectTriggerConfiguration Function({ConnectTriggerConfigurationEnabled enabled}) get copyWith => _copyWith;
+  ConnectTriggerConfiguration Function(
+      {ConnectTriggerConfigurationEnabled enabled}) get copyWith => _copyWith;
 
-  ConnectTriggerConfiguration _copyWith({Object? enabled = sdkOmittedValue}) => ConnectTriggerConfiguration(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as ConnectTriggerConfigurationEnabled,
-  );
+  ConnectTriggerConfiguration _copyWith({Object? enabled = sdkOmittedValue}) =>
+      ConnectTriggerConfiguration(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as ConnectTriggerConfigurationEnabled,
+      );
 
-  factory ConnectTriggerConfiguration.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectTriggerConfiguration(
-    enabled: sdkRequired<ConnectTriggerConfigurationEnabled>(
-      json['enabled'] != null ? ConnectTriggerConfigurationEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-  ), json);
+  factory ConnectTriggerConfiguration.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectTriggerConfiguration(
+            enabled: sdkRequired<ConnectTriggerConfigurationEnabled>(
+              json['enabled'] != null
+                  ? ConnectTriggerConfigurationEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-  };
+        'enabled': enabled.toJson(),
+      };
 }

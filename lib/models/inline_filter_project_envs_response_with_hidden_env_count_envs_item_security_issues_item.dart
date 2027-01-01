@@ -5,122 +5,168 @@ part of 'inline.dart';
 
 // Inline operation models
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem {
-
   final String value;
 
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem._(this.value);
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem.fromJson(String value) =>
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem._(value);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem
+          ._(value);
 
   static const flagsSecretNeedsSplit =
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem._('flags-secret-needs-split');
-  static const readableSecret = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem._('readable-secret');
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem
+          ._('flags-secret-needs-split');
+  static const readableSecret =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem
+          ._('readable-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem && other.value == value;
+      other
+          is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem {
-
   final bool value;
 
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(this.value);
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem.fromJson(bool value) =>
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(value);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem.fromJson(
+          bool value) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(
+          value);
 
-  static const false_ = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(false);
-  static const true_ = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(true);
+  static const false_ =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(
+          false);
+  static const true_ =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem && other.value == value;
+      other
+          is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSystem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType {
-
   final String value;
 
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(this.value);
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType.fromJson(String value) =>
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(value);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+          value);
 
-  static const encrypted = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._('encrypted');
-  static const plain = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._('plain');
-  static const secret = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._('secret');
-  static const sensitive = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._('sensitive');
-  static const system = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._('system');
+  static const encrypted =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+          'encrypted');
+  static const plain =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+          'plain');
+  static const secret =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+          'secret');
+  static const sensitive =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+          'sensitive');
+  static const system =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType._(
+          'system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType && other.value == value;
+      other
+          is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility {
-
   final String value;
 
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._(this.value);
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility.fromJson(String value) =>
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._(value);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._(
+          value);
 
-  static const config = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._('config');
-  static const secret = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._('secret');
+  static const config =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._(
+          'config');
+  static const secret =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility._(
+          'secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility && other.value == value;
+      other
+          is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType {
   redisUrl;
 
-  static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType fromJson(String value) {
+  static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-url': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType: $value'
-      );
+      case 'redis-url':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisUrlType
+            .redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -132,18 +178,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRed
   redisRestApiUrl;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType: $value'
-      );
+      case 'redis-rest-api-url':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -155,18 +205,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPos
   postgresUser;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType: $value'
-      );
+      case 'postgres-user':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -178,18 +232,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPos
   postgresHost;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-host': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType: $value'
-      );
+      case 'postgres-host':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -201,18 +259,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPos
   postgresPassword;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType: $value'
-      );
+      case 'postgres-password':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -224,18 +286,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPos
   postgresDatabase;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType: $value'
-      );
+      case 'postgres-database':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -247,18 +313,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPos
   postgresUrlNoSsl;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType: $value'
-      );
+      case 'postgres-url-no-ssl':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -270,18 +340,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintInt
   integrationStoreSecret;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -293,18 +367,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFla
   flagsConnectionString;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -316,18 +394,22 @@ enum FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRed
   redisRestApiToken;
 
   static FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 

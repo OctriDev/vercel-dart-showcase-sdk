@@ -8,7 +8,8 @@ class CancelDeploymentResponseFunctionsValue implements SdkJsonModel {
   final CancelDeploymentResponseFunctionsValueAffinity? affinity;
   final CancelDeploymentResponseFunctionsValueArchitecture? architecture;
   final String? excludeFiles;
-  final List<CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>? experimentalTriggers;
+  final List<CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>?
+      experimentalTriggers;
   final List<String>? functionFailoverRegions;
   final String? includeFiles;
   final double? maxConcurrency;
@@ -16,7 +17,8 @@ class CancelDeploymentResponseFunctionsValue implements SdkJsonModel {
   final double? memory;
   final List<String>? regions;
   final String? runtime;
-  final CancelDeploymentResponseFunctionsValueSupportsCancellation? supportsCancellation;
+  final CancelDeploymentResponseFunctionsValueSupportsCancellation?
+      supportsCancellation;
 
   const CancelDeploymentResponseFunctionsValue({
     this.affinity,
@@ -37,7 +39,8 @@ class CancelDeploymentResponseFunctionsValue implements SdkJsonModel {
     CancelDeploymentResponseFunctionsValueAffinity? affinity,
     CancelDeploymentResponseFunctionsValueArchitecture? architecture,
     String? excludeFiles,
-    List<CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>? experimentalTriggers,
+    List<CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>?
+        experimentalTriggers,
     List<String>? functionFailoverRegions,
     String? includeFiles,
     double? maxConcurrency,
@@ -45,7 +48,8 @@ class CancelDeploymentResponseFunctionsValue implements SdkJsonModel {
     double? memory,
     List<String>? regions,
     String? runtime,
-    CancelDeploymentResponseFunctionsValueSupportsCancellation? supportsCancellation,
+    CancelDeploymentResponseFunctionsValueSupportsCancellation?
+        supportsCancellation,
   }) get copyWith => _copyWith;
 
   CancelDeploymentResponseFunctionsValue _copyWith({
@@ -61,92 +65,135 @@ class CancelDeploymentResponseFunctionsValue implements SdkJsonModel {
     Object? regions = sdkOmittedValue,
     Object? runtime = sdkOmittedValue,
     Object? supportsCancellation = sdkOmittedValue,
-  }) => CancelDeploymentResponseFunctionsValue(
-    affinity: identical(
-      affinity,
-      sdkOmittedValue,
-    ) ? this.affinity : affinity as CancelDeploymentResponseFunctionsValueAffinity?,
-    architecture: identical(
-      architecture,
-      sdkOmittedValue,
-    ) ? this.architecture : architecture as CancelDeploymentResponseFunctionsValueArchitecture?,
-    excludeFiles: identical(excludeFiles, sdkOmittedValue) ? this.excludeFiles : excludeFiles as String?,
-    experimentalTriggers: identical(
-      experimentalTriggers,
-      sdkOmittedValue,
-    )
-      ? this.experimentalTriggers
-      : experimentalTriggers as List<CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>?,
-    functionFailoverRegions: identical(
-      functionFailoverRegions,
-      sdkOmittedValue,
-    ) ? this.functionFailoverRegions : functionFailoverRegions as List<String>?,
-    includeFiles: identical(includeFiles, sdkOmittedValue) ? this.includeFiles : includeFiles as String?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDuration: identical(
-      maxDuration,
-      sdkOmittedValue,
-    ) ? this.maxDuration : maxDuration as CancelDeploymentResponseFunctionsValueMaxDuration?,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as String?,
-    supportsCancellation: identical(
-      supportsCancellation,
-      sdkOmittedValue,
-    ) ? this.supportsCancellation : supportsCancellation as CancelDeploymentResponseFunctionsValueSupportsCancellation?,
-  );
+  }) =>
+      CancelDeploymentResponseFunctionsValue(
+        affinity: identical(
+          affinity,
+          sdkOmittedValue,
+        )
+            ? this.affinity
+            : affinity as CancelDeploymentResponseFunctionsValueAffinity?,
+        architecture: identical(
+          architecture,
+          sdkOmittedValue,
+        )
+            ? this.architecture
+            : architecture
+                as CancelDeploymentResponseFunctionsValueArchitecture?,
+        excludeFiles: identical(excludeFiles, sdkOmittedValue)
+            ? this.excludeFiles
+            : excludeFiles as String?,
+        experimentalTriggers: identical(
+          experimentalTriggers,
+          sdkOmittedValue,
+        )
+            ? this.experimentalTriggers
+            : experimentalTriggers as List<
+                CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>?,
+        functionFailoverRegions: identical(
+          functionFailoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionFailoverRegions
+            : functionFailoverRegions as List<String>?,
+        includeFiles: identical(includeFiles, sdkOmittedValue)
+            ? this.includeFiles
+            : includeFiles as String?,
+        maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+            ? this.maxConcurrency
+            : maxConcurrency as double?,
+        maxDuration: identical(
+          maxDuration,
+          sdkOmittedValue,
+        )
+            ? this.maxDuration
+            : maxDuration as CancelDeploymentResponseFunctionsValueMaxDuration?,
+        memory: identical(memory, sdkOmittedValue)
+            ? this.memory
+            : memory as double?,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as String?,
+        supportsCancellation: identical(
+          supportsCancellation,
+          sdkOmittedValue,
+        )
+            ? this.supportsCancellation
+            : supportsCancellation
+                as CancelDeploymentResponseFunctionsValueSupportsCancellation?,
+      );
 
-  factory CancelDeploymentResponseFunctionsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseFunctionsValue(
-    affinity: json['affinity'] != null ? CancelDeploymentResponseFunctionsValueAffinity.fromJson(
-      json['affinity'] as Map<String, dynamic>
-    ) : null,
-    architecture: json['architecture'] != null
-      ? CancelDeploymentResponseFunctionsValueArchitecture.fromJson(json['architecture'] as String)
-      : null,
-    excludeFiles: json['excludeFiles'] as String?,
-    experimentalTriggers: (json['experimentalTriggers'] as List?)?.map(
-      (e) => CancelDeploymentResponseFunctionsValueExperimentalTriggersItem.fromJson(e)
-    ).toList(),
-    functionFailoverRegions: (json['functionFailoverRegions'] as List?)?.map((e) => e as String).toList(),
-    includeFiles: json['includeFiles'] as String?,
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDuration: json['maxDuration'] != null
-      ? CancelDeploymentResponseFunctionsValueMaxDuration.fromJson(json['maxDuration'])
-      : null,
-    memory: (json['memory'] as num?)?.toDouble(),
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-    runtime: json['runtime'] as String?,
-    supportsCancellation: json['supportsCancellation'] != null
-      ? CancelDeploymentResponseFunctionsValueSupportsCancellation.fromJson(json['supportsCancellation'] as bool)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseFunctionsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseFunctionsValue(
+            affinity: json['affinity'] != null
+                ? CancelDeploymentResponseFunctionsValueAffinity.fromJson(
+                    json['affinity'] as Map<String, dynamic>)
+                : null,
+            architecture: json['architecture'] != null
+                ? CancelDeploymentResponseFunctionsValueArchitecture.fromJson(
+                    json['architecture'] as String)
+                : null,
+            excludeFiles: json['excludeFiles'] as String?,
+            experimentalTriggers: (json['experimentalTriggers'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseFunctionsValueExperimentalTriggersItem
+                        .fromJson(e))
+                .toList(),
+            functionFailoverRegions: (json['functionFailoverRegions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            includeFiles: json['includeFiles'] as String?,
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDuration: json['maxDuration'] != null
+                ? CancelDeploymentResponseFunctionsValueMaxDuration.fromJson(
+                    json['maxDuration'])
+                : null,
+            memory: (json['memory'] as num?)?.toDouble(),
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+            runtime: json['runtime'] as String?,
+            supportsCancellation: json['supportsCancellation'] != null
+                ? CancelDeploymentResponseFunctionsValueSupportsCancellation
+                    .fromJson(json['supportsCancellation'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (affinity case final value?) 'affinity': value.toJson(),
-    if (architecture case final value?) 'architecture': value.toJson(),
-    if (excludeFiles case final value?) 'excludeFiles': value,
-    if (experimentalTriggers case final value?) 'experimentalTriggers': value.map((item) => item.toJson()).toList(),
-    if (functionFailoverRegions case final value?) 'functionFailoverRegions': value,
-    if (includeFiles case final value?) 'includeFiles': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDuration case final value?) 'maxDuration': value.toJson(),
-    if (memory case final value?) 'memory': value,
-    if (regions case final value?) 'regions': value,
-    if (runtime case final value?) 'runtime': value,
-    if (supportsCancellation case final value?) 'supportsCancellation': value.toJson(),
-  };
+        if (affinity case final value?) 'affinity': value.toJson(),
+        if (architecture case final value?) 'architecture': value.toJson(),
+        if (excludeFiles case final value?) 'excludeFiles': value,
+        if (experimentalTriggers case final value?)
+          'experimentalTriggers': value.map((item) => item.toJson()).toList(),
+        if (functionFailoverRegions case final value?)
+          'functionFailoverRegions': value,
+        if (includeFiles case final value?) 'includeFiles': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDuration case final value?) 'maxDuration': value.toJson(),
+        if (memory case final value?) 'memory': value,
+        if (regions case final value?) 'regions': value,
+        if (runtime case final value?) 'runtime': value,
+        if (supportsCancellation case final value?)
+          'supportsCancellation': value.toJson(),
+      };
 }
 
 class CancelDeploymentResponseImagesLocalPatternsItem implements SdkJsonModel {
   /// Can be literal or wildcard. Single `*` matches a single path segment. Double `**` matches any number of path
   /// segments.
   final String? pathname;
+
   /// Can be literal query string such as `?v=1` or empty string meaning no query string.
   final String? search;
 
-  const CancelDeploymentResponseImagesLocalPatternsItem({this.pathname, this.search});
+  const CancelDeploymentResponseImagesLocalPatternsItem(
+      {this.pathname, this.search});
 
   CancelDeploymentResponseImagesLocalPatternsItem Function({
     String? pathname,
@@ -156,34 +203,46 @@ class CancelDeploymentResponseImagesLocalPatternsItem implements SdkJsonModel {
   CancelDeploymentResponseImagesLocalPatternsItem _copyWith({
     Object? pathname = sdkOmittedValue,
     Object? search = sdkOmittedValue,
-  }) => CancelDeploymentResponseImagesLocalPatternsItem(
-    pathname: identical(pathname, sdkOmittedValue) ? this.pathname : pathname as String?,
-    search: identical(search, sdkOmittedValue) ? this.search : search as String?,
-  );
+  }) =>
+      CancelDeploymentResponseImagesLocalPatternsItem(
+        pathname: identical(pathname, sdkOmittedValue)
+            ? this.pathname
+            : pathname as String?,
+        search: identical(search, sdkOmittedValue)
+            ? this.search
+            : search as String?,
+      );
 
-  factory CancelDeploymentResponseImagesLocalPatternsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseImagesLocalPatternsItem(
-    pathname: json['pathname'] as String?,
-    search: json['search'] as String?,
-  ), json);
+  factory CancelDeploymentResponseImagesLocalPatternsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseImagesLocalPatternsItem(
+            pathname: json['pathname'] as String?,
+            search: json['search'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (pathname case final value?) 'pathname': value,
-    if (search case final value?) 'search': value,
-  };
+        if (pathname case final value?) 'pathname': value,
+        if (search case final value?) 'search': value,
+      };
 }
 
 class CancelDeploymentResponseImagesRemotePatternsItem implements SdkJsonModel {
   /// Can be literal or wildcard. Single `*` matches a single subdomain. Double `**` matches any number of subdomains.
   final String hostname;
+
   /// Can be literal or wildcard. Single `*` matches a single path segment. Double `**` matches any number of path
   /// segments.
   final String? pathname;
+
   /// Can be literal port such as `8080` or empty string meaning no port.
   final String? port;
+
   /// Must be `http` or `https`.
   final CancelDeploymentResponseImagesRemotePatternsItemProtocol? protocol;
+
   /// Can be literal query string such as `?v=1` or empty string meaning no query string.
   final String? search;
 
@@ -209,40 +268,56 @@ class CancelDeploymentResponseImagesRemotePatternsItem implements SdkJsonModel {
     Object? port = sdkOmittedValue,
     Object? protocol = sdkOmittedValue,
     Object? search = sdkOmittedValue,
-  }) => CancelDeploymentResponseImagesRemotePatternsItem(
-    hostname: identical(hostname, sdkOmittedValue) ? this.hostname : hostname as String,
-    pathname: identical(pathname, sdkOmittedValue) ? this.pathname : pathname as String?,
-    port: identical(port, sdkOmittedValue) ? this.port : port as String?,
-    protocol: identical(
-      protocol,
-      sdkOmittedValue,
-    ) ? this.protocol : protocol as CancelDeploymentResponseImagesRemotePatternsItemProtocol?,
-    search: identical(search, sdkOmittedValue) ? this.search : search as String?,
-  );
+  }) =>
+      CancelDeploymentResponseImagesRemotePatternsItem(
+        hostname: identical(hostname, sdkOmittedValue)
+            ? this.hostname
+            : hostname as String,
+        pathname: identical(pathname, sdkOmittedValue)
+            ? this.pathname
+            : pathname as String?,
+        port: identical(port, sdkOmittedValue) ? this.port : port as String?,
+        protocol: identical(
+          protocol,
+          sdkOmittedValue,
+        )
+            ? this.protocol
+            : protocol
+                as CancelDeploymentResponseImagesRemotePatternsItemProtocol?,
+        search: identical(search, sdkOmittedValue)
+            ? this.search
+            : search as String?,
+      );
 
-  factory CancelDeploymentResponseImagesRemotePatternsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseImagesRemotePatternsItem(
-    hostname: sdkRequired<String>(json['hostname'] as String?, 'hostname'),
-    pathname: json['pathname'] as String?,
-    port: json['port'] as String?,
-    protocol: json['protocol'] != null
-      ? CancelDeploymentResponseImagesRemotePatternsItemProtocol.fromJson(json['protocol'] as String)
-      : null,
-    search: json['search'] as String?,
-  ), json);
+  factory CancelDeploymentResponseImagesRemotePatternsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseImagesRemotePatternsItem(
+            hostname:
+                sdkRequired<String>(json['hostname'] as String?, 'hostname'),
+            pathname: json['pathname'] as String?,
+            port: json['port'] as String?,
+            protocol: json['protocol'] != null
+                ? CancelDeploymentResponseImagesRemotePatternsItemProtocol
+                    .fromJson(json['protocol'] as String)
+                : null,
+            search: json['search'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'hostname': hostname,
-    if (pathname case final value?) 'pathname': value,
-    if (port case final value?) 'port': value,
-    if (protocol case final value?) 'protocol': value.toJson(),
-    if (search case final value?) 'search': value,
-  };
+        'hostname': hostname,
+        if (pathname case final value?) 'pathname': value,
+        if (port case final value?) 'port': value,
+        if (protocol case final value?) 'protocol': value.toJson(),
+        if (search case final value?) 'search': value,
+      };
 }
 
 class CancelDeploymentResponseImages implements SdkJsonModel {
-  final CancelDeploymentResponseImagesContentDispositionType? contentDispositionType;
+  final CancelDeploymentResponseImagesContentDispositionType?
+      contentDispositionType;
   final String? contentSecurityPolicy;
   final CancelDeploymentResponseImagesDangerouslyAllowSVG? dangerouslyAllowSvg;
   final List<String>? domains;
@@ -267,7 +342,8 @@ class CancelDeploymentResponseImages implements SdkJsonModel {
   });
 
   CancelDeploymentResponseImages Function({
-    CancelDeploymentResponseImagesContentDispositionType? contentDispositionType,
+    CancelDeploymentResponseImagesContentDispositionType?
+        contentDispositionType,
     String? contentSecurityPolicy,
     CancelDeploymentResponseImagesDangerouslyAllowSVG? dangerouslyAllowSvg,
     List<String>? domains,
@@ -290,75 +366,119 @@ class CancelDeploymentResponseImages implements SdkJsonModel {
     Object? qualities = sdkOmittedValue,
     Object? remotePatterns = sdkOmittedValue,
     Object? sizes = sdkOmittedValue,
-  }) => CancelDeploymentResponseImages(
-    contentDispositionType: identical(
-      contentDispositionType,
-      sdkOmittedValue,
-    ) ? this.contentDispositionType : contentDispositionType as CancelDeploymentResponseImagesContentDispositionType?,
-    contentSecurityPolicy: identical(
-      contentSecurityPolicy,
-      sdkOmittedValue,
-    ) ? this.contentSecurityPolicy : contentSecurityPolicy as String?,
-    dangerouslyAllowSvg: identical(
-      dangerouslyAllowSvg,
-      sdkOmittedValue,
-    ) ? this.dangerouslyAllowSvg : dangerouslyAllowSvg as CancelDeploymentResponseImagesDangerouslyAllowSVG?,
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as List<String>?,
-    formats: identical(
-      formats,
-      sdkOmittedValue,
-    ) ? this.formats : formats as List<CancelDeploymentResponseImagesFormatsItem>?,
-    localPatterns: identical(
-      localPatterns,
-      sdkOmittedValue,
-    ) ? this.localPatterns : localPatterns as List<CancelDeploymentResponseImagesLocalPatternsItem>?,
-    minimumCacheTtl: identical(minimumCacheTtl, sdkOmittedValue) ? this.minimumCacheTtl : minimumCacheTtl as double?,
-    qualities: identical(qualities, sdkOmittedValue) ? this.qualities : qualities as List<double>?,
-    remotePatterns: identical(
-      remotePatterns,
-      sdkOmittedValue,
-    ) ? this.remotePatterns : remotePatterns as List<CancelDeploymentResponseImagesRemotePatternsItem>?,
-    sizes: identical(sizes, sdkOmittedValue) ? this.sizes : sizes as List<double>?,
-  );
+  }) =>
+      CancelDeploymentResponseImages(
+        contentDispositionType: identical(
+          contentDispositionType,
+          sdkOmittedValue,
+        )
+            ? this.contentDispositionType
+            : contentDispositionType
+                as CancelDeploymentResponseImagesContentDispositionType?,
+        contentSecurityPolicy: identical(
+          contentSecurityPolicy,
+          sdkOmittedValue,
+        )
+            ? this.contentSecurityPolicy
+            : contentSecurityPolicy as String?,
+        dangerouslyAllowSvg: identical(
+          dangerouslyAllowSvg,
+          sdkOmittedValue,
+        )
+            ? this.dangerouslyAllowSvg
+            : dangerouslyAllowSvg
+                as CancelDeploymentResponseImagesDangerouslyAllowSVG?,
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as List<String>?,
+        formats: identical(
+          formats,
+          sdkOmittedValue,
+        )
+            ? this.formats
+            : formats as List<CancelDeploymentResponseImagesFormatsItem>?,
+        localPatterns: identical(
+          localPatterns,
+          sdkOmittedValue,
+        )
+            ? this.localPatterns
+            : localPatterns
+                as List<CancelDeploymentResponseImagesLocalPatternsItem>?,
+        minimumCacheTtl: identical(minimumCacheTtl, sdkOmittedValue)
+            ? this.minimumCacheTtl
+            : minimumCacheTtl as double?,
+        qualities: identical(qualities, sdkOmittedValue)
+            ? this.qualities
+            : qualities as List<double>?,
+        remotePatterns: identical(
+          remotePatterns,
+          sdkOmittedValue,
+        )
+            ? this.remotePatterns
+            : remotePatterns
+                as List<CancelDeploymentResponseImagesRemotePatternsItem>?,
+        sizes: identical(sizes, sdkOmittedValue)
+            ? this.sizes
+            : sizes as List<double>?,
+      );
 
   factory CancelDeploymentResponseImages.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseImages(
-    contentDispositionType: json['contentDispositionType'] != null
-      ? CancelDeploymentResponseImagesContentDispositionType.fromJson(
-      json['contentDispositionType'] as String
-    ) : null,
-    contentSecurityPolicy: json['contentSecurityPolicy'] as String?,
-    dangerouslyAllowSvg: json['dangerouslyAllowSVG'] != null
-      ? CancelDeploymentResponseImagesDangerouslyAllowSVG.fromJson(json['dangerouslyAllowSVG'] as bool)
-      : null,
-    domains: (json['domains'] as List?)?.map((e) => e as String).toList(),
-    formats: (json['formats'] as List?)?.map(
-      (e) => CancelDeploymentResponseImagesFormatsItem.fromJson(e as String)
-    ).toList(),
-    localPatterns: (json['localPatterns'] as List?)?.map(
-      (e) => CancelDeploymentResponseImagesLocalPatternsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    minimumCacheTtl: (json['minimumCacheTTL'] as num?)?.toDouble(),
-    qualities: (json['qualities'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    remotePatterns: (json['remotePatterns'] as List?)?.map(
-      (e) => CancelDeploymentResponseImagesRemotePatternsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    sizes: (json['sizes'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-  ), json);
+      sdkKeepRawJson(
+          CancelDeploymentResponseImages(
+            contentDispositionType: json['contentDispositionType'] != null
+                ? CancelDeploymentResponseImagesContentDispositionType.fromJson(
+                    json['contentDispositionType'] as String)
+                : null,
+            contentSecurityPolicy: json['contentSecurityPolicy'] as String?,
+            dangerouslyAllowSvg: json['dangerouslyAllowSVG'] != null
+                ? CancelDeploymentResponseImagesDangerouslyAllowSVG.fromJson(
+                    json['dangerouslyAllowSVG'] as bool)
+                : null,
+            domains:
+                (json['domains'] as List?)?.map((e) => e as String).toList(),
+            formats: (json['formats'] as List?)
+                ?.map((e) => CancelDeploymentResponseImagesFormatsItem.fromJson(
+                    e as String))
+                .toList(),
+            localPatterns: (json['localPatterns'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseImagesLocalPatternsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            minimumCacheTtl: (json['minimumCacheTTL'] as num?)?.toDouble(),
+            qualities: (json['qualities'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            remotePatterns: (json['remotePatterns'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseImagesRemotePatternsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            sizes: (json['sizes'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (contentDispositionType case final value?) 'contentDispositionType': value.toJson(),
-    if (contentSecurityPolicy case final value?) 'contentSecurityPolicy': value,
-    if (dangerouslyAllowSvg case final value?) 'dangerouslyAllowSVG': value.toJson(),
-    if (domains case final value?) 'domains': value,
-    if (formats case final value?) 'formats': value.map((item) => item.toJson()).toList(),
-    if (localPatterns case final value?) 'localPatterns': value.map((item) => item.toJson()).toList(),
-    if (minimumCacheTtl case final value?) 'minimumCacheTTL': value,
-    if (qualities case final value?) 'qualities': value,
-    if (remotePatterns case final value?) 'remotePatterns': value.map((item) => item.toJson()).toList(),
-    if (sizes case final value?) 'sizes': value,
-  };
+        if (contentDispositionType case final value?)
+          'contentDispositionType': value.toJson(),
+        if (contentSecurityPolicy case final value?)
+          'contentSecurityPolicy': value,
+        if (dangerouslyAllowSvg case final value?)
+          'dangerouslyAllowSVG': value.toJson(),
+        if (domains case final value?) 'domains': value,
+        if (formats case final value?)
+          'formats': value.map((item) => item.toJson()).toList(),
+        if (localPatterns case final value?)
+          'localPatterns': value.map((item) => item.toJson()).toList(),
+        if (minimumCacheTtl case final value?) 'minimumCacheTTL': value,
+        if (qualities case final value?) 'qualities': value,
+        if (remotePatterns case final value?)
+          'remotePatterns': value.map((item) => item.toJson()).toList(),
+        if (sizes case final value?) 'sizes': value,
+      };
 }
 
 class CancelDeploymentResponseIntegrations implements SdkJsonModel {
@@ -394,64 +514,93 @@ class CancelDeploymentResponseIntegrations implements SdkJsonModel {
     Object? skippedBy = sdkOmittedValue,
     Object? startedAt = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => CancelDeploymentResponseIntegrations(
-    claimedAt: identical(claimedAt, sdkOmittedValue) ? this.claimedAt : claimedAt as double?,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    skippedAt: identical(skippedAt, sdkOmittedValue) ? this.skippedAt : skippedAt as double?,
-    skippedBy: identical(skippedBy, sdkOmittedValue) ? this.skippedBy : skippedBy as String?,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double,
-    status: identical(status, sdkOmittedValue) ? this.status : status as CancelDeploymentResponseIntegrationsStatus,
-  );
+  }) =>
+      CancelDeploymentResponseIntegrations(
+        claimedAt: identical(claimedAt, sdkOmittedValue)
+            ? this.claimedAt
+            : claimedAt as double?,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        skippedAt: identical(skippedAt, sdkOmittedValue)
+            ? this.skippedAt
+            : skippedAt as double?,
+        skippedBy: identical(skippedBy, sdkOmittedValue)
+            ? this.skippedBy
+            : skippedBy as String?,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as CancelDeploymentResponseIntegrationsStatus,
+      );
 
-  factory CancelDeploymentResponseIntegrations.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseIntegrations(
-    claimedAt: (json['claimedAt'] as num?)?.toDouble(),
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    skippedAt: (json['skippedAt'] as num?)?.toDouble(),
-    skippedBy: json['skippedBy'] as String?,
-    startedAt: sdkRequired<double>((json['startedAt'] as num?)?.toDouble(), 'startedAt'),
-    status: sdkRequired<CancelDeploymentResponseIntegrationsStatus>(
-      json['status'] != null ? CancelDeploymentResponseIntegrationsStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-  ), json);
+  factory CancelDeploymentResponseIntegrations.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseIntegrations(
+            claimedAt: (json['claimedAt'] as num?)?.toDouble(),
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            skippedAt: (json['skippedAt'] as num?)?.toDouble(),
+            skippedBy: json['skippedBy'] as String?,
+            startedAt: sdkRequired<double>(
+                (json['startedAt'] as num?)?.toDouble(), 'startedAt'),
+            status: sdkRequired<CancelDeploymentResponseIntegrationsStatus>(
+              json['status'] != null
+                  ? CancelDeploymentResponseIntegrationsStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (claimedAt case final value?) 'claimedAt': value,
-    if (completedAt case final value?) 'completedAt': value,
-    if (skippedAt case final value?) 'skippedAt': value,
-    if (skippedBy case final value?) 'skippedBy': value,
-    'startedAt': startedAt,
-    'status': status.toJson(),
-  };
+        if (claimedAt case final value?) 'claimedAt': value,
+        if (completedAt case final value?) 'completedAt': value,
+        if (skippedAt case final value?) 'skippedAt': value,
+        if (skippedBy case final value?) 'skippedBy': value,
+        'startedAt': startedAt,
+        'status': status.toJson(),
+      };
 }
 
 class CancelDeploymentResponseLambdasItemOutputItem implements SdkJsonModel {
   final String functionName;
   final String path;
 
-  const CancelDeploymentResponseLambdasItemOutputItem({required this.functionName, required this.path});
+  const CancelDeploymentResponseLambdasItemOutputItem(
+      {required this.functionName, required this.path});
 
-  CancelDeploymentResponseLambdasItemOutputItem Function({String functionName, String path}) get copyWith => _copyWith;
+  CancelDeploymentResponseLambdasItemOutputItem Function(
+      {String functionName, String path}) get copyWith => _copyWith;
 
   CancelDeploymentResponseLambdasItemOutputItem _copyWith({
     Object? functionName = sdkOmittedValue,
     Object? path = sdkOmittedValue,
-  }) => CancelDeploymentResponseLambdasItemOutputItem(
-    functionName: identical(functionName, sdkOmittedValue) ? this.functionName : functionName as String,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-  );
+  }) =>
+      CancelDeploymentResponseLambdasItemOutputItem(
+        functionName: identical(functionName, sdkOmittedValue)
+            ? this.functionName
+            : functionName as String,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+      );
 
-  factory CancelDeploymentResponseLambdasItemOutputItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseLambdasItemOutputItem(
-    functionName: sdkRequired<String>(json['functionName'] as String?, 'functionName'),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-  ), json);
+  factory CancelDeploymentResponseLambdasItemOutputItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseLambdasItemOutputItem(
+            functionName: sdkRequired<String>(
+                json['functionName'] as String?, 'functionName'),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'functionName': functionName,
-    'path': path,
-  };
+        'functionName': functionName,
+        'path': path,
+      };
 }

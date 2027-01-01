@@ -3,7 +3,8 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-class CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter implements SdkJsonModel {
+class CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter
+    implements SdkJsonModel {
   final String date;
   final String email;
   final String name;
@@ -14,40 +15,51 @@ class CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitt
     required this.name,
   });
 
-  CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter Function({
+  CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter
+      Function({
     String date,
     String email,
     String name,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter _copyWith({
+  CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter
+      _copyWith({
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter(
+            date: identical(date, sdkOmittedValue) ? this.date : date as String,
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }
 
-class CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata implements SdkJsonModel {
-  final CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor author;
-  final CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter committer;
+class CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata
+    implements SdkJsonModel {
+  final CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor
+      author;
+  final CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter
+      committer;
   final String message;
 
   const CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata({
@@ -57,54 +69,75 @@ class CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata implem
   });
 
   CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata Function({
-    CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor author,
-    CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter committer,
+    CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor
+        author,
+    CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter
+        committer,
     String message,
   }) get copyWith => _copyWith;
 
-  CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata _copyWith({
+  CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata
+      _copyWith({
     Object? author = sdkOmittedValue,
     Object? committer = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata(
-    author: identical(
-      author,
-      sdkOmittedValue,
-    ) ? this.author : author as CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor,
-    committer: identical(
-      committer,
-      sdkOmittedValue,
-    ) ? this.committer : committer as CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+          CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata(
+            author: identical(
+              author,
+              sdkOmittedValue,
+            )
+                ? this.author
+                : author
+                    as CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor,
+            committer: identical(
+              committer,
+              sdkOmittedValue,
+            )
+                ? this.committer
+                : committer
+                    as CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter,
+            message: identical(message, sdkOmittedValue)
+                ? this.message
+                : message as String,
+          );
 
-  factory CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata(
-    author: sdkRequired<CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor>(
-      json['author'] != null
-        ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor.fromJson(json['author'] as Map<String, dynamic>)
-        : null,
-      'author',
-    ),
-    committer: sdkRequired<CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter>(
-      json['committer'] != null ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter.fromJson(
-        json['committer'] as Map<String, dynamic>
-      ) : null,
-      'committer',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata(
+            author: sdkRequired<
+                CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor>(
+              json['author'] != null
+                  ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataAuthor
+                      .fromJson(json['author'] as Map<String, dynamic>)
+                  : null,
+              'author',
+            ),
+            committer: sdkRequired<
+                CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter>(
+              json['committer'] != null
+                  ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter
+                      .fromJson(json['committer'] as Map<String, dynamic>)
+                  : null,
+              'committer',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'author': author.toJson(),
-    'committer': committer.toJson(),
-    'message': message,
-  };
+        'author': author.toJson(),
+        'committer': committer.toJson(),
+        'message': message,
+      };
 }
 
-class CreateDeploymentResponseLambdasGitSourceVercelWithOrg implements SdkJsonModel {
-  final CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata? commitMetadata;
+class CreateDeploymentResponseLambdasGitSourceVercelWithOrg
+    implements SdkJsonModel {
+  final CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata?
+      commitMetadata;
   final String org;
   final String ref;
   final String repo;
@@ -125,7 +158,8 @@ class CreateDeploymentResponseLambdasGitSourceVercelWithOrg implements SdkJsonMo
   });
 
   CreateDeploymentResponseLambdasGitSourceVercelWithOrg Function({
-    CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata? commitMetadata,
+    CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata?
+        commitMetadata,
     String org,
     String ref,
     String repo,
@@ -144,57 +178,73 @@ class CreateDeploymentResponseLambdasGitSourceVercelWithOrg implements SdkJsonMo
     Object? repoPushedAt = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasGitSourceVercelWithOrg(
-    commitMetadata: identical(
-      commitMetadata,
-      sdkOmittedValue,
-    ) ? this.commitMetadata : commitMetadata as CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata?,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPushedAt: identical(repoPushedAt, sdkOmittedValue) ? this.repoPushedAt : repoPushedAt as double?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDeploymentResponseLambdasGitSourceVercelWithOrgType,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasGitSourceVercelWithOrg(
+        commitMetadata: identical(
+          commitMetadata,
+          sdkOmittedValue,
+        )
+            ? this.commitMetadata
+            : commitMetadata
+                as CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata?,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPushedAt: identical(repoPushedAt, sdkOmittedValue)
+            ? this.repoPushedAt
+            : repoPushedAt as double?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as CreateDeploymentResponseLambdasGitSourceVercelWithOrgType,
+      );
 
-  factory CreateDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasGitSourceVercelWithOrg(
-    commitMetadata: json['commitMetadata'] != null
-      ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata.fromJson(
-      json['commitMetadata'] as Map<String, dynamic>
-    ) : null,
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: json['repoId'] as String?,
-    repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CreateDeploymentResponseLambdasGitSourceVercelWithOrgType>(
-      json['type'] != null
-        ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasGitSourceVercelWithOrg(
+            commitMetadata: json['commitMetadata'] != null
+                ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadata
+                    .fromJson(json['commitMetadata'] as Map<String, dynamic>)
+                : null,
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: json['repoId'] as String?,
+            repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<
+                CreateDeploymentResponseLambdasGitSourceVercelWithOrgType>(
+              json['type'] != null
+                  ? CreateDeploymentResponseLambdasGitSourceVercelWithOrgType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
-    'org': org,
-    'ref': ref,
-    'repo': repo,
-    if (repoId case final value?) 'repoId': value,
-    if (repoPushedAt case final value?) 'repoPushedAt': value,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
+        'org': org,
+        'ref': ref,
+        'repo': repo,
+        if (repoId case final value?) 'repoId': value,
+        if (repoPushedAt case final value?) 'repoPushedAt': value,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
-class CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner implements SdkJsonModel {
+class CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner
+    implements SdkJsonModel {
   final String owner;
   final String ref;
   final String repo;
@@ -227,215 +277,255 @@ class CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner implements S
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerType,
-  );
+  }) =>
+      CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner(
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerType,
+      );
 
-  factory CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner(
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerType>(
-      json['type'] != null
-        ? CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner(
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<
+                CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerType>(
+              json['type'] != null
+                  ? CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'owner': owner,
-    'ref': ref,
-    'repo': repo,
-    'repoId': repoId,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        'owner': owner,
+        'ref': ref,
+        'repo': repo,
+        'repoId': repoId,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
 sealed class CreateDeploymentResponseLambdasGitSource extends SdkUnion {
   const CreateDeploymentResponseLambdasGitSource();
   factory CreateDeploymentResponseLambdasGitSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateDeploymentResponseLambdasGitSource>(json, [
+      final closest =
+          sdkClosestMember<CreateDeploymentResponseLambdasGitSource>(json, [
         () => CreateDeploymentResponseLambdasGitSourceGithubModel(
-          CreateDeploymentResponseLambdasGitSourceGithub.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithub.fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceGithubWithOrgModel(
-          CreateDeploymentResponseLambdasGitSourceGithubWithOrg.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithubWithOrg.fromJson(
+                json)),
         () => CreateDeploymentResponseLambdasGitSourceGithubCustomHostModel(
-          CreateDeploymentResponseLambdasGitSourceGithubCustomHost.fromJson(json)
-        ),
-        () => CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(
-          CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrg.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithubCustomHost.fromJson(
+                json)),
+        () =>
+            CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(
+                CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrg
+                    .fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceGithubLimitedModel(
-          CreateDeploymentResponseLambdasGitSourceGithubLimited.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithubLimited.fromJson(
+                json)),
         () => CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel(
-          CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrg.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrg
+                .fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceGitlabModel(
-          CreateDeploymentResponseLambdasGitSourceGitlab.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGitlab.fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceBitbucketModel(
-          CreateDeploymentResponseLambdasGitSourceBitbucket.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceBitbucket.fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel(
-          CreateDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(
+                json)),
         () => CreateDeploymentResponseLambdasGitSourceVercelModel(
-          CreateDeploymentResponseLambdasGitSourceVercel.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceVercel.fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceCursorOriginModel(
-          CreateDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(
+                json)),
         () => CreateDeploymentResponseLambdasGitSourceCustomModel(
-          CreateDeploymentResponseLambdasGitSourceCustom.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceCustom.fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceGithubWithRefModel(
-          CreateDeploymentResponseLambdasGitSourceGithubWithRef.fromJson(json)
-        ),
-        () => CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(
-          CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRef.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithubWithRef.fromJson(
+                json)),
+        () =>
+            CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(
+                CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRef
+                    .fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(
-          CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRef.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRef
+                .fromJson(json)),
         () => CreateDeploymentResponseLambdasGitSourceGitlabWithRefModel(
-          CreateDeploymentResponseLambdasGitSourceGitlabWithRef.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceGitlabWithRef.fromJson(
+                json)),
         () => CreateDeploymentResponseLambdasGitSourceBitbucketWithRefModel(
-          CreateDeploymentResponseLambdasGitSourceBitbucketWithRef.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceBitbucketWithRef.fromJson(
+                json)),
         () => CreateDeploymentResponseLambdasGitSourceVercelWithOrgModel(
-          CreateDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(json)
-        ),
-        () => CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(
-          CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner.fromJson(json)
-        ),
+            CreateDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(
+                json)),
+        () =>
+            CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(
+                CreateDeploymentResponseLambdasGitSourceCursorOriginWithOwner
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasGitSource");
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasGitSource");
   }
 }
 
-final class CreateDeploymentResponseLambdasGitSourceGithubModel extends CreateDeploymentResponseLambdasGitSource {
+final class CreateDeploymentResponseLambdasGitSourceGithubModel
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithub value;
   const CreateDeploymentResponseLambdasGitSourceGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubWithOrgModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubWithOrg value;
   const CreateDeploymentResponseLambdasGitSourceGithubWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubCustomHostModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubCustomHost value;
-  const CreateDeploymentResponseLambdasGitSourceGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceGithubCustomHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrg value;
-  const CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubLimitedModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubLimited value;
   const CreateDeploymentResponseLambdasGitSourceGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrg value;
-  const CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitSourceGitlabModel extends CreateDeploymentResponseLambdasGitSource {
+final class CreateDeploymentResponseLambdasGitSourceGitlabModel
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGitlab value;
   const CreateDeploymentResponseLambdasGitSourceGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitSourceBitbucketModel extends CreateDeploymentResponseLambdasGitSource {
+final class CreateDeploymentResponseLambdasGitSourceBitbucketModel
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceBitbucket value;
   const CreateDeploymentResponseLambdasGitSourceBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceBitbucketWithOwner value;
-  const CreateDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitSourceVercelModel extends CreateDeploymentResponseLambdasGitSource {
+final class CreateDeploymentResponseLambdasGitSourceVercelModel
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceVercel value;
   const CreateDeploymentResponseLambdasGitSourceVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitSourceCursorOriginModel extends CreateDeploymentResponseLambdasGitSource {
+final class CreateDeploymentResponseLambdasGitSourceCursorOriginModel
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceCursorOrigin value;
   const CreateDeploymentResponseLambdasGitSourceCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitSourceCustomModel extends CreateDeploymentResponseLambdasGitSource {
+final class CreateDeploymentResponseLambdasGitSourceCustomModel
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceCustom value;
   const CreateDeploymentResponseLambdasGitSourceCustomModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubWithRef value;
   const CreateDeploymentResponseLambdasGitSourceGithubWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRef value;
-  const CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRef value;
-  const CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGitlabWithRefModel
-  extends CreateDeploymentResponseLambdasGitSource {
+    extends CreateDeploymentResponseLambdasGitSource {
   final CreateDeploymentResponseLambdasGitSourceGitlabWithRef value;
   const CreateDeploymentResponseLambdasGitSourceGitlabWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

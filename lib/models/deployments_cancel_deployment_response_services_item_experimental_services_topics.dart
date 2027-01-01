@@ -3,7 +3,8 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-class CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem
+    implements SdkJsonModel {
   final double? initialDelaySeconds;
   final double? retryAfterSeconds;
   final String topic;
@@ -14,74 +15,92 @@ class CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListIt
     required this.topic,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem
+      Function({
     double? initialDelaySeconds,
     double? retryAfterSeconds,
     String topic,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem
+      _copyWith({
     Object? initialDelaySeconds = sdkOmittedValue,
     Object? retryAfterSeconds = sdkOmittedValue,
     Object? topic = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem(
-    initialDelaySeconds: identical(
-      initialDelaySeconds,
-      sdkOmittedValue,
-    ) ? this.initialDelaySeconds : initialDelaySeconds as double?,
-    retryAfterSeconds: identical(
-      retryAfterSeconds,
-      sdkOmittedValue,
-    ) ? this.retryAfterSeconds : retryAfterSeconds as double?,
-    topic: identical(topic, sdkOmittedValue) ? this.topic : topic as String,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem(
+            initialDelaySeconds: identical(
+              initialDelaySeconds,
+              sdkOmittedValue,
+            )
+                ? this.initialDelaySeconds
+                : initialDelaySeconds as double?,
+            retryAfterSeconds: identical(
+              retryAfterSeconds,
+              sdkOmittedValue,
+            )
+                ? this.retryAfterSeconds
+                : retryAfterSeconds as double?,
+            topic: identical(topic, sdkOmittedValue)
+                ? this.topic
+                : topic as String,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem(
-    initialDelaySeconds: (json['initialDelaySeconds'] as num?)?.toDouble(),
-    retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
-    topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesTopicsObjectListItem(
+            initialDelaySeconds:
+                (json['initialDelaySeconds'] as num?)?.toDouble(),
+            retryAfterSeconds: (json['retryAfterSeconds'] as num?)?.toDouble(),
+            topic: sdkRequired<String>(json['topic'] as String?, 'topic'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
-    if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
-    'topic': topic,
-  };
+        if (initialDelaySeconds case final value?) 'initialDelaySeconds': value,
+        if (retryAfterSeconds case final value?) 'retryAfterSeconds': value,
+        'topic': topic,
+      };
 }
 
-sealed class CancelDeploymentResponseServicesItemExperimentalServicesTopics extends SdkUnion {
+sealed class CancelDeploymentResponseServicesItemExperimentalServicesTopics
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesTopics();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesTopics.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesTopics.fromJson(
+      Object? json) {
     if (json is List) {
       try {
         return CancelDeploymentResponseServicesItemExperimentalServicesTopicsListString(
-          json.map((item) => item as String).toList()
-        );
+            json.map((item) => item as String).toList());
       } catch (_) {}
     }
     if (json is List) {
       try {
         return CancelDeploymentResponseServicesItemExperimentalServicesTopicsListMapStringdynamic(
-          json.map((item) => item as Map<String, dynamic>).toList()
-        );
+            json.map((item) => item as Map<String, dynamic>).toList());
       } catch (_) {}
     }
-    throw FormatException("No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesTopics");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesTopics");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesTopicsListString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesTopics {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesTopics {
   final List<String> value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesTopicsListString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesTopicsListString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesTopicsListMapStringdynamic
-  extends CancelDeploymentResponseServicesItemExperimentalServicesTopics {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesTopics {
   final List<Map<String, dynamic>> value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesTopicsListMapStringdynamic(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesTopicsListMapStringdynamic(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

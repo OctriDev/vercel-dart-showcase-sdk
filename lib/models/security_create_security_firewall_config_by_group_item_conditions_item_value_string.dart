@@ -4,43 +4,50 @@
 part of 'security_create.dart';
 
 sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue();
-  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueString(json);
+      return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue");
   }
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueString
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final String value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final double value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueList
-  extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue {
+    extends CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectListItemConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

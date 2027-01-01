@@ -8,100 +8,142 @@ sealed class GetDomainPriceBadRequestError extends SdkUnion {
   factory GetDomainPriceBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetDomainPriceBadRequestError>(json, [
-        () => GetDomainPriceBadRequestErrorBadRequest(BadRequest.fromJson(json)),
-        () => GetDomainPriceBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
-        () => GetDomainPriceBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
-        () => GetDomainPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+        () =>
+            GetDomainPriceBadRequestErrorBadRequest(BadRequest.fromJson(json)),
+        () => GetDomainPriceBadRequestErrorTooShort(
+            DomainTooShort.fromJson(json)),
+        () => GetDomainPriceBadRequestErrorTldNotSupported(
+            TldNotSupported.fromJson(json)),
+        () => GetDomainPriceBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetDomainPriceBadRequestError");
+    throw FormatException(
+        "No variant matched for GetDomainPriceBadRequestError");
   }
 }
 
-final class GetDomainPriceBadRequestErrorBadRequest extends GetDomainPriceBadRequestError {
+final class GetDomainPriceBadRequestErrorBadRequest
+    extends GetDomainPriceBadRequestError {
   final BadRequest value;
   const GetDomainPriceBadRequestErrorBadRequest(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDomainPriceBadRequestErrorTooShort extends GetDomainPriceBadRequestError {
+final class GetDomainPriceBadRequestErrorTooShort
+    extends GetDomainPriceBadRequestError {
   final DomainTooShort value;
   const GetDomainPriceBadRequestErrorTooShort(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDomainPriceBadRequestErrorTldNotSupported extends GetDomainPriceBadRequestError {
+final class GetDomainPriceBadRequestErrorTldNotSupported
+    extends GetDomainPriceBadRequestError {
   final TldNotSupported value;
   const GetDomainPriceBadRequestErrorTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetDomainPriceBadRequestErrorHttpApiDecode extends GetDomainPriceBadRequestError {
+final class GetDomainPriceBadRequestErrorHttpApiDecode
+    extends GetDomainPriceBadRequestError {
   final HttpApiDecodeError value;
   const GetDomainPriceBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class GetDomainPriceResponsePurchasePrice extends SdkUnion {
   const GetDomainPriceResponsePurchasePrice();
   factory GetDomainPriceResponsePurchasePrice.fromJson(Object? json) {
-    if (json is String) { return GetDomainPriceResponsePurchasePriceString(json); }
-    if (json is num) { return GetDomainPriceResponsePurchasePriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDomainPriceResponsePurchasePrice");
+    if (json is String) {
+      return GetDomainPriceResponsePurchasePriceString(json);
+    }
+    if (json is num) {
+      return GetDomainPriceResponsePurchasePriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDomainPriceResponsePurchasePrice");
   }
 }
 
-final class GetDomainPriceResponsePurchasePriceDouble extends GetDomainPriceResponsePurchasePrice {
+final class GetDomainPriceResponsePurchasePriceDouble
+    extends GetDomainPriceResponsePurchasePrice {
   final double value;
   const GetDomainPriceResponsePurchasePriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetDomainPriceResponsePurchasePriceString extends GetDomainPriceResponsePurchasePrice {
+final class GetDomainPriceResponsePurchasePriceString
+    extends GetDomainPriceResponsePurchasePrice {
   final String value;
   const GetDomainPriceResponsePurchasePriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetDomainPriceResponseRenewalPrice extends SdkUnion {
   const GetDomainPriceResponseRenewalPrice();
   factory GetDomainPriceResponseRenewalPrice.fromJson(Object? json) {
-    if (json is String) { return GetDomainPriceResponseRenewalPriceString(json); }
-    if (json is num) { return GetDomainPriceResponseRenewalPriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDomainPriceResponseRenewalPrice");
+    if (json is String) {
+      return GetDomainPriceResponseRenewalPriceString(json);
+    }
+    if (json is num) {
+      return GetDomainPriceResponseRenewalPriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDomainPriceResponseRenewalPrice");
   }
 }
 
-final class GetDomainPriceResponseRenewalPriceDouble extends GetDomainPriceResponseRenewalPrice {
+final class GetDomainPriceResponseRenewalPriceDouble
+    extends GetDomainPriceResponseRenewalPrice {
   final double value;
   const GetDomainPriceResponseRenewalPriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetDomainPriceResponseRenewalPriceString extends GetDomainPriceResponseRenewalPrice {
+final class GetDomainPriceResponseRenewalPriceString
+    extends GetDomainPriceResponseRenewalPrice {
   final String value;
   const GetDomainPriceResponseRenewalPriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetDomainPriceResponseTransferPrice extends SdkUnion {
   const GetDomainPriceResponseTransferPrice();
   factory GetDomainPriceResponseTransferPrice.fromJson(Object? json) {
-    if (json is String) { return GetDomainPriceResponseTransferPriceString(json); }
-    if (json is num) { return GetDomainPriceResponseTransferPriceDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetDomainPriceResponseTransferPrice");
+    if (json is String) {
+      return GetDomainPriceResponseTransferPriceString(json);
+    }
+    if (json is num) {
+      return GetDomainPriceResponseTransferPriceDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetDomainPriceResponseTransferPrice");
   }
 }
 
-final class GetDomainPriceResponseTransferPriceDouble extends GetDomainPriceResponseTransferPrice {
+final class GetDomainPriceResponseTransferPriceDouble
+    extends GetDomainPriceResponseTransferPrice {
   final double value;
   const GetDomainPriceResponseTransferPriceDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class GetDomainPriceResponseTransferPriceString extends GetDomainPriceResponseTransferPrice {
+final class GetDomainPriceResponseTransferPriceString
+    extends GetDomainPriceResponseTransferPrice {
   final String value;
   const GetDomainPriceResponseTransferPriceString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

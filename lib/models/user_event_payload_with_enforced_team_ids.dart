@@ -37,60 +37,90 @@ class UserEventPayloadWithEnforcedTeamIds implements SdkJsonModel {
     Object? previousEnabled = sdkOmittedValue,
     Object? trigger = sdkOmittedValue,
     Object? unenforcedTeamIds = sdkOmittedValue,
-  }) => UserEventPayloadWithEnforcedTeamIds(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as UserEventPayloadWithEnforcedTeamIdsEnabled,
-    enforcedTeamIds: identical(
-      enforcedTeamIds,
-      sdkOmittedValue,
-    ) ? this.enforcedTeamIds : enforcedTeamIds as List<String>,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    previousEnabled: identical(
-      previousEnabled,
-      sdkOmittedValue,
-    ) ? this.previousEnabled : previousEnabled as UserEventPayloadWithEnforcedTeamIdsPreviousEnabled,
-    trigger: identical(trigger, sdkOmittedValue) ? this.trigger : trigger as UserEventPayloadWithEnforcedTeamIdsTrigger,
-    unenforcedTeamIds: identical(
-      unenforcedTeamIds,
-      sdkOmittedValue,
-    ) ? this.unenforcedTeamIds : unenforcedTeamIds as List<String>,
-  );
+  }) =>
+      UserEventPayloadWithEnforcedTeamIds(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as UserEventPayloadWithEnforcedTeamIdsEnabled,
+        enforcedTeamIds: identical(
+          enforcedTeamIds,
+          sdkOmittedValue,
+        )
+            ? this.enforcedTeamIds
+            : enforcedTeamIds as List<String>,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        previousEnabled: identical(
+          previousEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previousEnabled
+            : previousEnabled
+                as UserEventPayloadWithEnforcedTeamIdsPreviousEnabled,
+        trigger: identical(trigger, sdkOmittedValue)
+            ? this.trigger
+            : trigger as UserEventPayloadWithEnforcedTeamIdsTrigger,
+        unenforcedTeamIds: identical(
+          unenforcedTeamIds,
+          sdkOmittedValue,
+        )
+            ? this.unenforcedTeamIds
+            : unenforcedTeamIds as List<String>,
+      );
 
-  factory UserEventPayloadWithEnforcedTeamIds.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEnforcedTeamIds(
-    enabled: sdkRequired<UserEventPayloadWithEnforcedTeamIdsEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithEnforcedTeamIdsEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    enforcedTeamIds: sdkRequired<List<String>>(
-      (json['enforcedTeamIds'] as List?)?.map((e) => e as String).toList(),
-      'enforcedTeamIds',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    previousEnabled: sdkRequired<UserEventPayloadWithEnforcedTeamIdsPreviousEnabled>(
-      json['previousEnabled'] != null
-        ? UserEventPayloadWithEnforcedTeamIdsPreviousEnabled.fromJson(json['previousEnabled'] as bool)
-        : null,
-      'previousEnabled',
-    ),
-    trigger: sdkRequired<UserEventPayloadWithEnforcedTeamIdsTrigger>(
-      json['trigger'] != null ? UserEventPayloadWithEnforcedTeamIdsTrigger.fromJson(json['trigger'] as String) : null,
-      'trigger',
-    ),
-    unenforcedTeamIds: sdkRequired<List<String>>(
-      (json['unenforcedTeamIds'] as List?)?.map((e) => e as String).toList(),
-      'unenforcedTeamIds',
-    ),
-  ), json);
+  factory UserEventPayloadWithEnforcedTeamIds.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEnforcedTeamIds(
+            enabled: sdkRequired<UserEventPayloadWithEnforcedTeamIdsEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithEnforcedTeamIdsEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            enforcedTeamIds: sdkRequired<List<String>>(
+              (json['enforcedTeamIds'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'enforcedTeamIds',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            previousEnabled:
+                sdkRequired<UserEventPayloadWithEnforcedTeamIdsPreviousEnabled>(
+              json['previousEnabled'] != null
+                  ? UserEventPayloadWithEnforcedTeamIdsPreviousEnabled.fromJson(
+                      json['previousEnabled'] as bool)
+                  : null,
+              'previousEnabled',
+            ),
+            trigger: sdkRequired<UserEventPayloadWithEnforcedTeamIdsTrigger>(
+              json['trigger'] != null
+                  ? UserEventPayloadWithEnforcedTeamIdsTrigger.fromJson(
+                      json['trigger'] as String)
+                  : null,
+              'trigger',
+            ),
+            unenforcedTeamIds: sdkRequired<List<String>>(
+              (json['unenforcedTeamIds'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'unenforcedTeamIds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'enforcedTeamIds': enforcedTeamIds,
-    'organizationId': organizationId,
-    'previousEnabled': previousEnabled.toJson(),
-    'trigger': trigger.toJson(),
-    'unenforcedTeamIds': unenforcedTeamIds,
-  };
+        'enabled': enabled.toJson(),
+        'enforcedTeamIds': enforcedTeamIds,
+        'organizationId': organizationId,
+        'previousEnabled': previousEnabled.toJson(),
+        'trigger': trigger.toJson(),
+        'unenforcedTeamIds': unenforcedTeamIds,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -119,34 +149,50 @@ class UserEventPayloadWithTeamSlugAndEnabled implements SdkJsonModel {
     Object? organizationId = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? teamSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithTeamSlugAndEnabled(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithTeamSlugAndEnabledEnabled,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithTeamSlugAndEnabled(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithTeamSlugAndEnabledEnabled,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String,
+      );
 
-  factory UserEventPayloadWithTeamSlugAndEnabled.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithTeamSlugAndEnabled(
-    enabled: sdkRequired<UserEventPayloadWithTeamSlugAndEnabledEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithTeamSlugAndEnabledEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamSlug: sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
-  ), json);
+  factory UserEventPayloadWithTeamSlugAndEnabled.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithTeamSlugAndEnabled(
+            enabled: sdkRequired<UserEventPayloadWithTeamSlugAndEnabledEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithTeamSlugAndEnabledEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamSlug:
+                sdkRequired<String>(json['teamSlug'] as String?, 'teamSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'organizationId': organizationId,
-    'teamId': teamId,
-    'teamSlug': teamSlug,
-  };
+        'enabled': enabled.toJson(),
+        'organizationId': organizationId,
+        'teamId': teamId,
+        'teamSlug': teamSlug,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -154,7 +200,8 @@ class UserEventPayloadWithOnlyOrganizationIdAndSlug implements SdkJsonModel {
   final String organizationId;
   final String slug;
 
-  const UserEventPayloadWithOnlyOrganizationIdAndSlug({required this.organizationId, required this.slug});
+  const UserEventPayloadWithOnlyOrganizationIdAndSlug(
+      {required this.organizationId, required this.slug});
 
   UserEventPayloadWithOnlyOrganizationIdAndSlug Function({
     String organizationId,
@@ -164,22 +211,29 @@ class UserEventPayloadWithOnlyOrganizationIdAndSlug implements SdkJsonModel {
   UserEventPayloadWithOnlyOrganizationIdAndSlug _copyWith({
     Object? organizationId = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyOrganizationIdAndSlug(
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyOrganizationIdAndSlug(
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory UserEventPayloadWithOnlyOrganizationIdAndSlug.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyOrganizationIdAndSlug(
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory UserEventPayloadWithOnlyOrganizationIdAndSlug.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyOrganizationIdAndSlug(
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'organizationId': organizationId,
-    'slug': slug,
-  };
+        'organizationId': organizationId,
+        'slug': slug,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -204,33 +258,44 @@ class UserEventPayloadWithBillingPlan implements SdkJsonModel {
     Object? billingPlan = sdkOmittedValue,
     Object? organizationId = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
-  }) => UserEventPayloadWithBillingPlan(
-    billingPlan: identical(
-      billingPlan,
-      sdkOmittedValue,
-    ) ? this.billingPlan : billingPlan as UserEventPayloadWithBillingPlanBillingPlan,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-  );
+  }) =>
+      UserEventPayloadWithBillingPlan(
+        billingPlan: identical(
+          billingPlan,
+          sdkOmittedValue,
+        )
+            ? this.billingPlan
+            : billingPlan as UserEventPayloadWithBillingPlanBillingPlan,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+      );
 
   factory UserEventPayloadWithBillingPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBillingPlan(
-    billingPlan: sdkRequired<UserEventPayloadWithBillingPlanBillingPlan>(
-      json['billingPlan'] != null
-        ? UserEventPayloadWithBillingPlanBillingPlan.fromJson(json['billingPlan'] as String)
-        : null,
-      'billingPlan',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithBillingPlan(
+            billingPlan:
+                sdkRequired<UserEventPayloadWithBillingPlanBillingPlan>(
+              json['billingPlan'] != null
+                  ? UserEventPayloadWithBillingPlanBillingPlan.fromJson(
+                      json['billingPlan'] as String)
+                  : null,
+              'billingPlan',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'billingPlan': billingPlan.toJson(),
-    'organizationId': organizationId,
-    'teamId': teamId,
-  };
+        'billingPlan': billingPlan.toJson(),
+        'organizationId': organizationId,
+        'teamId': teamId,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -259,42 +324,62 @@ class UserEventPayloadWithOrganizationSlug implements SdkJsonModel {
     Object? organizationId = sdkOmittedValue,
     Object? organizationSlug = sdkOmittedValue,
     Object? previousEnforced = sdkOmittedValue,
-  }) => UserEventPayloadWithOrganizationSlug(
-    enforced: identical(
-      enforced,
-      sdkOmittedValue,
-    ) ? this.enforced : enforced as UserEventPayloadWithOrganizationSlugEnforced,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    organizationSlug: identical(organizationSlug, sdkOmittedValue) ? this.organizationSlug : organizationSlug as String,
-    previousEnforced: identical(
-      previousEnforced,
-      sdkOmittedValue,
-    ) ? this.previousEnforced : previousEnforced as UserEventPayloadWithOrganizationSlugPreviousEnforced,
-  );
+  }) =>
+      UserEventPayloadWithOrganizationSlug(
+        enforced: identical(
+          enforced,
+          sdkOmittedValue,
+        )
+            ? this.enforced
+            : enforced as UserEventPayloadWithOrganizationSlugEnforced,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        organizationSlug: identical(organizationSlug, sdkOmittedValue)
+            ? this.organizationSlug
+            : organizationSlug as String,
+        previousEnforced: identical(
+          previousEnforced,
+          sdkOmittedValue,
+        )
+            ? this.previousEnforced
+            : previousEnforced
+                as UserEventPayloadWithOrganizationSlugPreviousEnforced,
+      );
 
-  factory UserEventPayloadWithOrganizationSlug.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOrganizationSlug(
-    enforced: sdkRequired<UserEventPayloadWithOrganizationSlugEnforced>(
-      json['enforced'] != null ? UserEventPayloadWithOrganizationSlugEnforced.fromJson(json['enforced'] as bool) : null,
-      'enforced',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    organizationSlug: sdkRequired<String>(json['organizationSlug'] as String?, 'organizationSlug'),
-    previousEnforced: sdkRequired<UserEventPayloadWithOrganizationSlugPreviousEnforced>(
-      json['previousEnforced'] != null
-        ? UserEventPayloadWithOrganizationSlugPreviousEnforced.fromJson(json['previousEnforced'] as bool)
-        : null,
-      'previousEnforced',
-    ),
-  ), json);
+  factory UserEventPayloadWithOrganizationSlug.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOrganizationSlug(
+            enforced: sdkRequired<UserEventPayloadWithOrganizationSlugEnforced>(
+              json['enforced'] != null
+                  ? UserEventPayloadWithOrganizationSlugEnforced.fromJson(
+                      json['enforced'] as bool)
+                  : null,
+              'enforced',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            organizationSlug: sdkRequired<String>(
+                json['organizationSlug'] as String?, 'organizationSlug'),
+            previousEnforced: sdkRequired<
+                UserEventPayloadWithOrganizationSlugPreviousEnforced>(
+              json['previousEnforced'] != null
+                  ? UserEventPayloadWithOrganizationSlugPreviousEnforced
+                      .fromJson(json['previousEnforced'] as bool)
+                  : null,
+              'previousEnforced',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enforced': enforced.toJson(),
-    'organizationId': organizationId,
-    'organizationSlug': organizationSlug,
-    'previousEnforced': previousEnforced.toJson(),
-  };
+        'enforced': enforced.toJson(),
+        'organizationId': organizationId,
+        'organizationSlug': organizationSlug,
+        'previousEnforced': previousEnforced.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -327,42 +412,62 @@ class UserEventPayloadWithModeOrganization implements SdkJsonModel {
     Object? previousMode = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? teamName = sdkOmittedValue,
-  }) => UserEventPayloadWithModeOrganization(
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as UserEventPayloadWithModeOrganizationMode,
-    organizationId: identical(organizationId, sdkOmittedValue) ? this.organizationId : organizationId as String,
-    previousMode: identical(
-      previousMode,
-      sdkOmittedValue,
-    ) ? this.previousMode : previousMode as UserEventPayloadWithModeOrganizationPreviousMode,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    teamName: identical(teamName, sdkOmittedValue) ? this.teamName : teamName as String,
-  );
+  }) =>
+      UserEventPayloadWithModeOrganization(
+        mode: identical(mode, sdkOmittedValue)
+            ? this.mode
+            : mode as UserEventPayloadWithModeOrganizationMode,
+        organizationId: identical(organizationId, sdkOmittedValue)
+            ? this.organizationId
+            : organizationId as String,
+        previousMode: identical(
+          previousMode,
+          sdkOmittedValue,
+        )
+            ? this.previousMode
+            : previousMode as UserEventPayloadWithModeOrganizationPreviousMode,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        teamName: identical(teamName, sdkOmittedValue)
+            ? this.teamName
+            : teamName as String,
+      );
 
-  factory UserEventPayloadWithModeOrganization.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithModeOrganization(
-    mode: sdkRequired<UserEventPayloadWithModeOrganizationMode>(
-      json['mode'] != null ? UserEventPayloadWithModeOrganizationMode.fromJson(json['mode'] as String) : null,
-      'mode',
-    ),
-    organizationId: sdkRequired<String>(json['organizationId'] as String?, 'organizationId'),
-    previousMode: sdkRequired<UserEventPayloadWithModeOrganizationPreviousMode>(
-      json['previousMode'] != null
-        ? UserEventPayloadWithModeOrganizationPreviousMode.fromJson(json['previousMode'] as String)
-        : null,
-      'previousMode',
-    ),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    teamName: sdkRequired<String>(json['teamName'] as String?, 'teamName'),
-  ), json);
+  factory UserEventPayloadWithModeOrganization.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithModeOrganization(
+            mode: sdkRequired<UserEventPayloadWithModeOrganizationMode>(
+              json['mode'] != null
+                  ? UserEventPayloadWithModeOrganizationMode.fromJson(
+                      json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+            organizationId: sdkRequired<String>(
+                json['organizationId'] as String?, 'organizationId'),
+            previousMode:
+                sdkRequired<UserEventPayloadWithModeOrganizationPreviousMode>(
+              json['previousMode'] != null
+                  ? UserEventPayloadWithModeOrganizationPreviousMode.fromJson(
+                      json['previousMode'] as String)
+                  : null,
+              'previousMode',
+            ),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            teamName:
+                sdkRequired<String>(json['teamName'] as String?, 'teamName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-    'organizationId': organizationId,
-    'previousMode': previousMode.toJson(),
-    'teamId': teamId,
-    'teamName': teamName,
-  };
+        'mode': mode.toJson(),
+        'organizationId': organizationId,
+        'previousMode': previousMode.toJson(),
+        'teamId': teamId,
+        'teamName': teamName,
+      };
 }
 
 class UserEventPayloadWithSiftRouteSiftRoute implements SdkJsonModel {
@@ -370,23 +475,27 @@ class UserEventPayloadWithSiftRouteSiftRoute implements SdkJsonModel {
 
   const UserEventPayloadWithSiftRouteSiftRoute({required this.name});
 
-  UserEventPayloadWithSiftRouteSiftRoute Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithSiftRouteSiftRoute Function({String name}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadWithSiftRouteSiftRoute _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithSiftRouteSiftRoute(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithSiftRouteSiftRoute(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithSiftRouteSiftRoute.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithSiftRouteSiftRoute(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithSiftRouteSiftRoute.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithSiftRouteSiftRoute(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -419,34 +528,45 @@ class UserEventPayloadWithSiftRoute implements SdkJsonModel {
     Object? ownerId = sdkOmittedValue,
     Object? siftRoute = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UserEventPayloadWithSiftRoute(
-    blockReason: identical(blockReason, sdkOmittedValue) ? this.blockReason : blockReason as String?,
-    cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    siftRoute: identical(
-      siftRoute,
-      sdkOmittedValue,
-    ) ? this.siftRoute : siftRoute as UserEventPayloadWithSiftRouteSiftRoute?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-  );
+  }) =>
+      UserEventPayloadWithSiftRoute(
+        blockReason: identical(blockReason, sdkOmittedValue)
+            ? this.blockReason
+            : blockReason as String?,
+        cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        siftRoute: identical(
+          siftRoute,
+          sdkOmittedValue,
+        )
+            ? this.siftRoute
+            : siftRoute as UserEventPayloadWithSiftRouteSiftRoute?,
+        source:
+            identical(source, sdkOmittedValue) ? this.source : source as String,
+      );
 
   factory UserEventPayloadWithSiftRoute.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithSiftRoute(
-    blockReason: json['blockReason'] as String?,
-    cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    siftRoute: json['siftRoute'] != null ? UserEventPayloadWithSiftRouteSiftRoute.fromJson(
-      json['siftRoute'] as Map<String, dynamic>
-    ) : null,
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithSiftRoute(
+            blockReason: json['blockReason'] as String?,
+            cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            siftRoute: json['siftRoute'] != null
+                ? UserEventPayloadWithSiftRouteSiftRoute.fromJson(
+                    json['siftRoute'] as Map<String, dynamic>)
+                : null,
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blockReason case final value?) 'blockReason': value,
-    'cause': cause,
-    'ownerId': ownerId,
-    if (siftRoute case final value?) 'siftRoute': value.toJson(),
-    'source': source,
-  };
+        if (blockReason case final value?) 'blockReason': value,
+        'cause': cause,
+        'ownerId': ownerId,
+        if (siftRoute case final value?) 'siftRoute': value.toJson(),
+        'source': source,
+      };
 }

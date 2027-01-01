@@ -7,27 +7,34 @@ sealed class RemoveProjectEnvResponseWithoutSystemTarget extends SdkUnion {
   const RemoveProjectEnvResponseWithoutSystemTarget();
   factory RemoveProjectEnvResponseWithoutSystemTarget.fromJson(Object? json) {
     if (json is List) {
-      return RemoveProjectEnvResponseWithoutSystemTargetList(
-        json.map((item) => RemoveProjectEnvResponseWithoutSystemTargetItem.fromJson(item as String)).toList()
-      );
+      return RemoveProjectEnvResponseWithoutSystemTargetList(json
+          .map((item) =>
+              RemoveProjectEnvResponseWithoutSystemTargetItem.fromJson(
+                  item as String))
+          .toList());
     }
     try {
       return RemoveProjectEnvResponseWithoutSystemTargetPresetModel(
-        RemoveProjectEnvResponseWithoutSystemTargetPreset.fromJson(json as String)
-      );
+          RemoveProjectEnvResponseWithoutSystemTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for RemoveProjectEnvResponseWithoutSystemTarget");
+    throw FormatException(
+        "No variant matched for RemoveProjectEnvResponseWithoutSystemTarget");
   }
 }
 
-final class RemoveProjectEnvResponseWithoutSystemTargetList extends RemoveProjectEnvResponseWithoutSystemTarget {
+final class RemoveProjectEnvResponseWithoutSystemTargetList
+    extends RemoveProjectEnvResponseWithoutSystemTarget {
   final List<RemoveProjectEnvResponseWithoutSystemTargetItem> value;
   const RemoveProjectEnvResponseWithoutSystemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
-final class RemoveProjectEnvResponseWithoutSystemTargetPresetModel extends RemoveProjectEnvResponseWithoutSystemTarget {
+final class RemoveProjectEnvResponseWithoutSystemTargetPresetModel
+    extends RemoveProjectEnvResponseWithoutSystemTarget {
   final RemoveProjectEnvResponseWithoutSystemTargetPreset value;
   const RemoveProjectEnvResponseWithoutSystemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

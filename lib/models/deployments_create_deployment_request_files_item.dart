@@ -8,13 +8,16 @@ class CreateDeploymentRequestFilesItemInlinedFile implements SdkJsonModel {
   /// The file content, it could be either a `base64` (useful for images, etc.) of the files or the plain content for
   /// source code
   final String data;
+
   /// The file content encoding, it could be either a base64 (useful for images, etc.) of the files or the plain text
   /// for source code.
   final CreateDeploymentRequestFilesItemInlinedFileEncoding? encoding;
+
   /// The file name including the whole path
   final String file;
 
-  const CreateDeploymentRequestFilesItemInlinedFile({required this.data, this.encoding, required this.file});
+  const CreateDeploymentRequestFilesItemInlinedFile(
+      {required this.data, this.encoding, required this.file});
 
   CreateDeploymentRequestFilesItemInlinedFile Function({
     String data,
@@ -26,42 +29,52 @@ class CreateDeploymentRequestFilesItemInlinedFile implements SdkJsonModel {
     Object? data = sdkOmittedValue,
     Object? encoding = sdkOmittedValue,
     Object? file = sdkOmittedValue,
-  }) => CreateDeploymentRequestFilesItemInlinedFile(
-    data: identical(data, sdkOmittedValue) ? this.data : data as String,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as CreateDeploymentRequestFilesItemInlinedFileEncoding?,
-    file: identical(file, sdkOmittedValue) ? this.file : file as String,
-  );
+  }) =>
+      CreateDeploymentRequestFilesItemInlinedFile(
+        data: identical(data, sdkOmittedValue) ? this.data : data as String,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding as CreateDeploymentRequestFilesItemInlinedFileEncoding?,
+        file: identical(file, sdkOmittedValue) ? this.file : file as String,
+      );
 
-  factory CreateDeploymentRequestFilesItemInlinedFile.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestFilesItemInlinedFile(
-    data: sdkRequired<String>(json['data'] as String?, 'data'),
-    encoding: json['encoding'] != null
-      ? CreateDeploymentRequestFilesItemInlinedFileEncoding.fromJson(json['encoding'] as String)
-      : null,
-    file: sdkRequired<String>(json['file'] as String?, 'file'),
-  ), json);
+  factory CreateDeploymentRequestFilesItemInlinedFile.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestFilesItemInlinedFile(
+            data: sdkRequired<String>(json['data'] as String?, 'data'),
+            encoding: json['encoding'] != null
+                ? CreateDeploymentRequestFilesItemInlinedFileEncoding.fromJson(
+                    json['encoding'] as String)
+                : null,
+            file: sdkRequired<String>(json['file'] as String?, 'file'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data,
-    if (encoding case final value?) 'encoding': value.toJson(),
-    'file': file,
-  };
+        'data': data,
+        if (encoding case final value?) 'encoding': value.toJson(),
+        'file': file,
+      };
 }
 
 /// Used in the case you want to reference a file that was already uploaded
 class CreateDeploymentRequestFilesItemUploadedFile implements SdkJsonModel {
   /// The file path relative to the project root
   final String file;
+
   /// The file contents hashed with SHA1, used to check the integrity
   final String? sha;
+
   /// The file size in bytes
   final int? size;
 
-  const CreateDeploymentRequestFilesItemUploadedFile({required this.file, this.sha, this.size});
+  const CreateDeploymentRequestFilesItemUploadedFile(
+      {required this.file, this.sha, this.size});
 
   CreateDeploymentRequestFilesItemUploadedFile Function({
     String file,
@@ -73,25 +86,29 @@ class CreateDeploymentRequestFilesItemUploadedFile implements SdkJsonModel {
     Object? file = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? size = sdkOmittedValue,
-  }) => CreateDeploymentRequestFilesItemUploadedFile(
-    file: identical(file, sdkOmittedValue) ? this.file : file as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    size: identical(size, sdkOmittedValue) ? this.size : size as int?,
-  );
+  }) =>
+      CreateDeploymentRequestFilesItemUploadedFile(
+        file: identical(file, sdkOmittedValue) ? this.file : file as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        size: identical(size, sdkOmittedValue) ? this.size : size as int?,
+      );
 
-  factory CreateDeploymentRequestFilesItemUploadedFile.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestFilesItemUploadedFile(
-    file: sdkRequired<String>(json['file'] as String?, 'file'),
-    sha: json['sha'] as String?,
-    size: (json['size'] as num?)?.toInt(),
-  ), json);
+  factory CreateDeploymentRequestFilesItemUploadedFile.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestFilesItemUploadedFile(
+            file: sdkRequired<String>(json['file'] as String?, 'file'),
+            sha: json['sha'] as String?,
+            size: (json['size'] as num?)?.toInt(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'file': file,
-    if (sha case final value?) 'sha': value,
-    if (size case final value?) 'size': value,
-  };
+        'file': file,
+        if (sha case final value?) 'sha': value,
+        if (size case final value?) 'size': value,
+      };
 }
 
 sealed class CreateDeploymentRequestFilesItem extends SdkUnion {
@@ -100,26 +117,31 @@ sealed class CreateDeploymentRequestFilesItem extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<CreateDeploymentRequestFilesItem>(json, [
         () => CreateDeploymentRequestFilesItemInlinedFileModel(
-          CreateDeploymentRequestFilesItemInlinedFile.fromJson(json)
-        ),
+            CreateDeploymentRequestFilesItemInlinedFile.fromJson(json)),
         () => CreateDeploymentRequestFilesItemUploadedFileModel(
-          CreateDeploymentRequestFilesItemUploadedFile.fromJson(json)
-        ),
+            CreateDeploymentRequestFilesItemUploadedFile.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateDeploymentRequestFilesItem");
+    throw FormatException(
+        "No variant matched for CreateDeploymentRequestFilesItem");
   }
 }
 
-final class CreateDeploymentRequestFilesItemInlinedFileModel extends CreateDeploymentRequestFilesItem {
+final class CreateDeploymentRequestFilesItemInlinedFileModel
+    extends CreateDeploymentRequestFilesItem {
   final CreateDeploymentRequestFilesItemInlinedFile value;
   const CreateDeploymentRequestFilesItemInlinedFileModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentRequestFilesItemUploadedFileModel extends CreateDeploymentRequestFilesItem {
+final class CreateDeploymentRequestFilesItemUploadedFileModel
+    extends CreateDeploymentRequestFilesItem {
   final CreateDeploymentRequestFilesItemUploadedFile value;
   const CreateDeploymentRequestFilesItemUploadedFileModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

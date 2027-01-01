@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/dns.dart' as dns_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -59,8 +60,10 @@ void main() {
         type: UpdateRecordRequestBodyType.fromJson('A'),
         ttl: 60,
         mxPriority: 1,
-        srv: UpdateRecordRequestBodySrv.fromJson({'target': 'example2.com.', 'weight': 1, 'port': 1, 'priority': 1}),
-        https: UpdateRecordRequestBodyHttps.fromJson({'priority': 1, 'target': 'example2.com.', 'params': 'params'}),
+        srv: UpdateRecordRequestBodySrv.fromJson(
+            {'target': 'example2.com.', 'weight': 1, 'port': 1, 'priority': 1}),
+        https: UpdateRecordRequestBodyHttps.fromJson(
+            {'priority': 1, 'target': 'example2.com.', 'params': 'params'}),
         comment: 'used to verify ownership of domain',
       );
       example.expectAnswer(actual);

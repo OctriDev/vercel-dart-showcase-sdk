@@ -4,7 +4,7 @@
 part of 'deployments_get_deployment_response.dart';
 
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? cookie;
   final Map<String, String>? redirect;
 
@@ -13,96 +13,130 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWi
     this.redirect,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
+      Function({
     String? cookie,
     Map<String, String>? redirect,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
+      _copyWith({
     Object? cookie = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
-    cookie: identical(cookie, sdkOmittedValue) ? this.cookie : cookie as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as Map<String, String>?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
+            cookie: identical(cookie, sdkOmittedValue)
+                ? this.cookie
+                : cookie as String?,
+            redirect: identical(redirect, sdkOmittedValue)
+                ? this.redirect
+                : redirect as Map<String, String>?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
-    cookie: json['cookie'] as String?,
-    redirect: json['redirect'] == null ? null : Map<String, dynamic>.from(json['redirect'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale(
+            cookie: json['cookie'] as String?,
+            redirect: json['redirect'] == null
+                ? null
+                : Map<String, dynamic>.from(json['redirect'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cookie case final value?) 'cookie': value,
-    if (redirect case final value?) 'redirect': value,
-  };
+        if (cookie case final value?) 'cookie': value,
+        if (redirect case final value?) 'redirect': value,
+      };
 }
 
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate
-  implements SdkJsonModel {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction action;
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
+      action;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
-    {required this.action}
-  );
+      {required this.action});
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate Function({
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction action
-  }) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate Function(
+      {GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
+          action}) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction,
-  );
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate
+      _copyWith({Object? action = sdkOmittedValue}) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
-    action: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction>(
-      json['action'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate(
+            action: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction>(
+              json['action'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
-  implements SdkJsonModel {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive? caseSensitive;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck? check;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue? continue_;
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?
+      caseSensitive;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?
+      check;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?
+      continue_;
   final String? dest;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination? destination;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?
+      destination;
   final List<String>? env;
-  final List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>? has;
+  final List<
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?
+      has;
   final Map<String, String>? headers;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant? important;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale? locale;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?
+      important;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?
+      locale;
   final List<String>? methods;
+
   /// A middleware index in the `middleware` key under the build result
   final double? middleware;
+
   /// A middleware key within the `output` key under the build result. Overrides a `middleware` definition.
   final String? middlewarePath;
+
   /// The original middleware matchers.
   final List<String>? middlewareRawSrc;
-  final List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>? missing;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate? mitigate;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride? override_;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl? respectOriginCacheControl;
+  final List<
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?
+      missing;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?
+      mitigate;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?
+      override_;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?
+      respectOriginCacheControl;
+
   /// Aliases for `src`, `dest`, and `status`. These provide consistency with the `rewrites`, `redirects`, and `headers`
   /// fields which use `source`, `destination`, and `statusCode`. During normalization, the string forms are converted
   /// to their canonical forms (`src`, `dest`, `status`) and stripped from the route object. `destination` may also be a
@@ -112,7 +146,9 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWi
   final String src;
   final double? status;
   final double? statusCode;
-  final List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>? transforms;
+  final List<
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?
+      transforms;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive({
     this.caseSensitive,
@@ -140,33 +176,47 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWi
     this.transforms,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive Function({
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive? caseSensitive,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck? check,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue? continue_,
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+      Function({
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?
+        caseSensitive,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?
+        check,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?
+        continue_,
     String? dest,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination? destination,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?
+        destination,
     List<String>? env,
-    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>? has,
+    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?
+        has,
     Map<String, String>? headers,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant? important,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale? locale,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?
+        important,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?
+        locale,
     List<String>? methods,
     double? middleware,
     String? middlewarePath,
     List<String>? middlewareRawSrc,
-    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>? missing,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate? mitigate,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride? override_,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl? respectOriginCacheControl,
+    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?
+        missing,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?
+        mitigate,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?
+        override_,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?
+        respectOriginCacheControl,
     String? source,
     String src,
     double? status,
     double? statusCode,
-    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>? transforms,
+    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?
+        transforms,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+      _copyWith({
     Object? caseSensitive = sdkOmittedValue,
     Object? check = sdkOmittedValue,
     Object? continue_ = sdkOmittedValue,
@@ -190,174 +240,236 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWi
     Object? status = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
-    caseSensitive: identical(
-      caseSensitive,
-      sdkOmittedValue,
-    )
-      ? this.caseSensitive
-      : caseSensitive as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?,
-    check: identical(
-      check,
-      sdkOmittedValue,
-    )
-      ? this.check
-      : check as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?,
-    continue_: identical(
-      continue_,
-      sdkOmittedValue,
-    )
-      ? this.continue_
-      : continue_ as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?,
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    destination: identical(
-      destination,
-      sdkOmittedValue,
-    )
-      ? this.destination
-      : destination as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    has: identical(
-      has,
-      sdkOmittedValue,
-    )
-      ? this.has
-      : has as List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>?,
-    important: identical(important, sdkOmittedValue) ? this.important : important as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?,
-    locale: identical(
-      locale,
-      sdkOmittedValue,
-    )
-      ? this.locale
-      : locale as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?,
-    methods: identical(methods, sdkOmittedValue) ? this.methods : methods as List<String>?,
-    middleware: identical(middleware, sdkOmittedValue) ? this.middleware : middleware as double?,
-    middlewarePath: identical(middlewarePath, sdkOmittedValue) ? this.middlewarePath : middlewarePath as String?,
-    middlewareRawSrc: identical(
-      middlewareRawSrc,
-      sdkOmittedValue,
-    ) ? this.middlewareRawSrc : middlewareRawSrc as List<String>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    )
-      ? this.missing
-      : missing as List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    )
-      ? this.mitigate
-      : mitigate as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?,
-    override_: identical(
-      override_,
-      sdkOmittedValue,
-    )
-      ? this.override_
-      : override_ as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?,
-    respectOriginCacheControl: identical(
-      respectOriginCacheControl,
-      sdkOmittedValue,
-    )
-      ? this.respectOriginCacheControl
-      : respectOriginCacheControl as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double?,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    )
-      ? this.transforms
-      : transforms as List<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
+            caseSensitive: identical(
+              caseSensitive,
+              sdkOmittedValue,
+            )
+                ? this.caseSensitive
+                : caseSensitive
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive?,
+            check: identical(
+              check,
+              sdkOmittedValue,
+            )
+                ? this.check
+                : check
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck?,
+            continue_: identical(
+              continue_,
+              sdkOmittedValue,
+            )
+                ? this.continue_
+                : continue_
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue?,
+            dest:
+                identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+            destination: identical(
+              destination,
+              sdkOmittedValue,
+            )
+                ? this.destination
+                : destination
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination?,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>?,
+            headers: identical(headers, sdkOmittedValue)
+                ? this.headers
+                : headers as Map<String, String>?,
+            important: identical(important, sdkOmittedValue)
+                ? this.important
+                : important
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant?,
+            locale: identical(
+              locale,
+              sdkOmittedValue,
+            )
+                ? this.locale
+                : locale
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale?,
+            methods: identical(methods, sdkOmittedValue)
+                ? this.methods
+                : methods as List<String>?,
+            middleware: identical(middleware, sdkOmittedValue)
+                ? this.middleware
+                : middleware as double?,
+            middlewarePath: identical(middlewarePath, sdkOmittedValue)
+                ? this.middlewarePath
+                : middlewarePath as String?,
+            middlewareRawSrc: identical(
+              middlewareRawSrc,
+              sdkOmittedValue,
+            )
+                ? this.middlewareRawSrc
+                : middlewareRawSrc as List<String>?,
+            missing: identical(
+              missing,
+              sdkOmittedValue,
+            )
+                ? this.missing
+                : missing as List<
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem>?,
+            mitigate: identical(
+              mitigate,
+              sdkOmittedValue,
+            )
+                ? this.mitigate
+                : mitigate
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate?,
+            override_: identical(
+              override_,
+              sdkOmittedValue,
+            )
+                ? this.override_
+                : override_
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride?,
+            respectOriginCacheControl: identical(
+              respectOriginCacheControl,
+              sdkOmittedValue,
+            )
+                ? this.respectOriginCacheControl
+                : respectOriginCacheControl
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl?,
+            source: identical(source, sdkOmittedValue)
+                ? this.source
+                : source as String?,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double?,
+            statusCode: identical(statusCode, sdkOmittedValue)
+                ? this.statusCode
+                : statusCode as double?,
+            transforms: identical(
+              transforms,
+              sdkOmittedValue,
+            )
+                ? this.transforms
+                : transforms as List<
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem>?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
-    caseSensitive: json['caseSensitive'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive.fromJson(json['caseSensitive'] as bool)
-      : null,
-    check: json['check'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck.fromJson(json['check'] as bool)
-      : null,
-    continue_: json['continue'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue.fromJson(json['continue'] as bool)
-      : null,
-    dest: json['dest'] as String?,
-    destination: json['destination'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination.fromJson(json['destination'])
-      : null,
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    has: (json['has'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem.fromJson(e)
-    ).toList(),
-    headers: json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    important: json['important'] != null ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant.fromJson(json['important'] as bool) : null,
-    locale: json['locale'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale.fromJson(json['locale'] as Map<String, dynamic>)
-      : null,
-    methods: (json['methods'] as List?)?.map((e) => e as String).toList(),
-    middleware: (json['middleware'] as num?)?.toDouble(),
-    middlewarePath: json['middlewarePath'] as String?,
-    middlewareRawSrc: (json['middlewareRawSrc'] as List?)?.map((e) => e as String).toList(),
-    missing: (json['missing'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem.fromJson(e)
-    ).toList(),
-    mitigate: json['mitigate'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-    override_: json['override'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride.fromJson(json['override'] as bool)
-      : null,
-    respectOriginCacheControl: json['respectOriginCacheControl'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl.fromJson(
-      json['respectOriginCacheControl'] as bool
-    ) : null,
-    source: json['source'] as String?,
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: (json['status'] as num?)?.toDouble(),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem.fromJson(e)
-    ).toList(),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive(
+            caseSensitive: json['caseSensitive'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCaseSensitive
+                    .fromJson(json['caseSensitive'] as bool)
+                : null,
+            check: json['check'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveCheck
+                    .fromJson(json['check'] as bool)
+                : null,
+            continue_: json['continue'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveContinue
+                    .fromJson(json['continue'] as bool)
+                : null,
+            dest: json['dest'] as String?,
+            destination: json['destination'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestination
+                    .fromJson(json['destination'])
+                : null,
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            has: (json['has'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem
+                        .fromJson(e))
+                .toList(),
+            headers: json['headers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['headers'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            important: json['important'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveImportant
+                    .fromJson(json['important'] as bool)
+                : null,
+            locale: json['locale'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
+                    .fromJson(json['locale'] as Map<String, dynamic>)
+                : null,
+            methods:
+                (json['methods'] as List?)?.map((e) => e as String).toList(),
+            middleware: (json['middleware'] as num?)?.toDouble(),
+            middlewarePath: json['middlewarePath'] as String?,
+            middlewareRawSrc: (json['middlewareRawSrc'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMissingItem
+                        .fromJson(e))
+                .toList(),
+            mitigate: json['mitigate'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigate
+                    .fromJson(json['mitigate'] as Map<String, dynamic>)
+                : null,
+            override_: json['override'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveOverride
+                    .fromJson(json['override'] as bool)
+                : null,
+            respectOriginCacheControl: json['respectOriginCacheControl'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveRespectOriginCacheControl
+                    .fromJson(json['respectOriginCacheControl'] as bool)
+                : null,
+            source: json['source'] as String?,
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: (json['status'] as num?)?.toDouble(),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+            transforms: (json['transforms'] as List?)
+                ?.map((e) =>
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveTransformsItem
+                        .fromJson(e))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
-    if (check case final value?) 'check': value.toJson(),
-    if (continue_ case final value?) 'continue': value.toJson(),
-    if (dest case final value?) 'dest': value,
-    if (destination case final value?) 'destination': value.toJson(),
-    if (env case final value?) 'env': value,
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (headers case final value?) 'headers': value,
-    if (important case final value?) 'important': value.toJson(),
-    if (locale case final value?) 'locale': value.toJson(),
-    if (methods case final value?) 'methods': value,
-    if (middleware case final value?) 'middleware': value,
-    if (middlewarePath case final value?) 'middlewarePath': value,
-    if (middlewareRawSrc case final value?) 'middlewareRawSrc': value,
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-    if (override_ case final value?) 'override': value.toJson(),
-    if (respectOriginCacheControl case final value?) 'respectOriginCacheControl': value.toJson(),
-    if (source case final value?) 'source': value,
-    'src': src,
-    if (status case final value?) 'status': value,
-    if (statusCode case final value?) 'statusCode': value,
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-  };
+        if (caseSensitive case final value?) 'caseSensitive': value.toJson(),
+        if (check case final value?) 'check': value.toJson(),
+        if (continue_ case final value?) 'continue': value.toJson(),
+        if (dest case final value?) 'dest': value,
+        if (destination case final value?) 'destination': value.toJson(),
+        if (env case final value?) 'env': value,
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (headers case final value?) 'headers': value,
+        if (important case final value?) 'important': value.toJson(),
+        if (locale case final value?) 'locale': value.toJson(),
+        if (methods case final value?) 'methods': value,
+        if (middleware case final value?) 'middleware': value,
+        if (middlewarePath case final value?) 'middlewarePath': value,
+        if (middlewareRawSrc case final value?) 'middlewareRawSrc': value,
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+        if (override_ case final value?) 'override': value.toJson(),
+        if (respectOriginCacheControl case final value?)
+          'respectOriginCacheControl': value.toJson(),
+        if (source case final value?) 'source': value,
+        'src': src,
+        if (status case final value?) 'status': value,
+        if (statusCode case final value?) 'statusCode': value,
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle implements SdkJsonModel {
+class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle
+    implements SdkJsonModel {
   final String? dest;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle handle;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle
+      handle;
   final String? src;
   final double? status;
 
@@ -368,82 +480,106 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWi
     this.status,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle
+      Function({
     String? dest,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle handle,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle
+        handle,
     String? src,
     double? status,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle
+      _copyWith({
     Object? dest = sdkOmittedValue,
     Object? handle = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle(
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    handle: identical(
-      handle,
-      sdkOmittedValue,
-    )
-      ? this.handle
-      : handle as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle(
+            dest:
+                identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+            handle: identical(
+              handle,
+              sdkOmittedValue,
+            )
+                ? this.handle
+                : handle
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle(
-    dest: json['dest'] as String?,
-    handle: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle>(
-      json['handle'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle.fromJson(json['handle'] as String)
-        : null,
-      'handle',
-    ),
-    src: json['src'] as String?,
-    status: (json['status'] as num?)?.toDouble(),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle(
+            dest: json['dest'] as String?,
+            handle: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle>(
+              json['handle'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleHandle
+                      .fromJson(json['handle'] as String)
+                  : null,
+              'handle',
+            ),
+            src: json['src'] as String?,
+            status: (json['status'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dest case final value?) 'dest': value,
-    'handle': handle.toJson(),
-    if (src case final value?) 'src': value,
-    if (status case final value?) 'status': value,
-  };
+        if (dest case final value?) 'dest': value,
+        'handle': handle.toJson(),
+        if (src case final value?) 'src': value,
+        if (status case final value?) 'status': value,
+      };
 }
 
-sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem extends SdkUnion {
+sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>(json, [
+      final closest = sdkClosestMember<
+              GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>(
+          json, [
         () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
-          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+                .fromJson(json)),
         () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
-          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(json)
-        ),
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle
+      value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class AliasesNamespace {
   final ClientConfig _config;
   AliasesNamespace(ClientConfig config) : _config = config;
+
   /// Lists aliases assigned to a deployment. Use `teamId` or `slug` to specify the team context, and provide the
   /// deployment ID in `id`. The authenticated user or team must own the deployment.
   ///
@@ -148,5 +149,4 @@ class AliasesNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

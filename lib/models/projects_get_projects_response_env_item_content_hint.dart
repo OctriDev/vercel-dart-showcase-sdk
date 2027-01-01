@@ -7,7 +7,8 @@ class GetProjectsResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintRedisUrlType type;
 
-  const GetProjectsResponseEnvItemContentHintRedisUrl({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintRedisUrl(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintRedisUrl Function({
     String storeId,
@@ -17,32 +18,46 @@ class GetProjectsResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
   GetProjectsResponseEnvItemContentHintRedisUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintRedisUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectsResponseEnvItemContentHintRedisUrlType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintRedisUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectsResponseEnvItemContentHintRedisUrlType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintRedisUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintRedisUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintRedisUrlType>(
-      json['type'] != null ? GetProjectsResponseEnvItemContentHintRedisUrlType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintRedisUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintRedisUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type:
+                sdkRequired<GetProjectsResponseEnvItemContentHintRedisUrlType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintRedisUrlType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintRedisRestApiUrl implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintRedisRestApiUrl
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintRedisRestApiUrlType type;
 
-  const GetProjectsResponseEnvItemContentHintRedisRestApiUrl({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintRedisRestApiUrl(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintRedisRestApiUrl Function({
     String storeId,
@@ -52,37 +67,49 @@ class GetProjectsResponseEnvItemContentHintRedisRestApiUrl implements SdkJsonMod
   GetProjectsResponseEnvItemContentHintRedisRestApiUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintRedisRestApiUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintRedisRestApiUrlType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintRedisRestApiUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as GetProjectsResponseEnvItemContentHintRedisRestApiUrlType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintRedisRestApiUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintRedisRestApiUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintRedisRestApiUrlType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintRedisRestApiUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintRedisRestApiUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintRedisRestApiUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintRedisRestApiUrlType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintRedisRestApiUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintRedisRestApiToken implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintRedisRestApiToken
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintRedisRestApiTokenType type;
 
-  const GetProjectsResponseEnvItemContentHintRedisRestApiToken({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintRedisRestApiToken(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintRedisRestApiToken Function({
     String storeId,
@@ -92,37 +119,50 @@ class GetProjectsResponseEnvItemContentHintRedisRestApiToken implements SdkJsonM
   GetProjectsResponseEnvItemContentHintRedisRestApiToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintRedisRestApiToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintRedisRestApiTokenType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintRedisRestApiToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectsResponseEnvItemContentHintRedisRestApiTokenType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintRedisRestApiToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintRedisRestApiToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintRedisRestApiTokenType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintRedisRestApiTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintRedisRestApiToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintRedisRestApiToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintRedisRestApiTokenType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintRedisRestApiTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType type;
 
-  const GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken Function({
     String storeId,
@@ -132,37 +172,50 @@ class GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken implements 
   GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintBlobReadWriteToken implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintBlobReadWriteToken
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType type;
 
-  const GetProjectsResponseEnvItemContentHintBlobReadWriteToken({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintBlobReadWriteToken(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintBlobReadWriteToken Function({
     String storeId,
@@ -172,37 +225,49 @@ class GetProjectsResponseEnvItemContentHintBlobReadWriteToken implements SdkJson
   GetProjectsResponseEnvItemContentHintBlobReadWriteToken _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintBlobReadWriteToken(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintBlobReadWriteToken(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintBlobReadWriteToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintBlobReadWriteToken(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintBlobReadWriteToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintBlobReadWriteToken(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintBlobReadWriteTokenType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
 class GetProjectsResponseEnvItemContentHintBlobStoreId implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintBlobStoreIdType type;
 
-  const GetProjectsResponseEnvItemContentHintBlobStoreId({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintBlobStoreId(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintBlobStoreId Function({
     String storeId,
@@ -212,34 +277,46 @@ class GetProjectsResponseEnvItemContentHintBlobStoreId implements SdkJsonModel {
   GetProjectsResponseEnvItemContentHintBlobStoreId _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintBlobStoreId(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectsResponseEnvItemContentHintBlobStoreIdType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintBlobStoreId(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectsResponseEnvItemContentHintBlobStoreIdType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintBlobStoreId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintBlobStoreId(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintBlobStoreIdType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintBlobStoreIdType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintBlobStoreId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintBlobStoreId(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintBlobStoreIdType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintBlobStoreIdType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType type;
 
-  const GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey Function({
     String storeId,
@@ -249,37 +326,49 @@ class GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey implements SdkJs
   GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintBlobWebhookPublicKey(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintBlobWebhookPublicKeyType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
 class GetProjectsResponseEnvItemContentHintPostgresUrl implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintPostgresUrlType type;
 
-  const GetProjectsResponseEnvItemContentHintPostgresUrl({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintPostgresUrl(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintPostgresUrl Function({
     String storeId,
@@ -289,34 +378,46 @@ class GetProjectsResponseEnvItemContentHintPostgresUrl implements SdkJsonModel {
   GetProjectsResponseEnvItemContentHintPostgresUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintPostgresUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectsResponseEnvItemContentHintPostgresUrlType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintPostgresUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectsResponseEnvItemContentHintPostgresUrlType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintPostgresUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintPostgresUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintPostgresUrlType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintPostgresUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintPostgresUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintPostgresUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintPostgresUrlType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintPostgresUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType type;
 
-  const GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling Function({
     String storeId,
@@ -326,37 +427,50 @@ class GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling implements SdkJ
   GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintPostgresUrlNonPooling(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintPostgresUrlNonPoolingType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintPostgresPrismaUrl implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintPostgresPrismaUrl
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType type;
 
-  const GetProjectsResponseEnvItemContentHintPostgresPrismaUrl({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintPostgresPrismaUrl(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintPostgresPrismaUrl Function({
     String storeId,
@@ -366,37 +480,50 @@ class GetProjectsResponseEnvItemContentHintPostgresPrismaUrl implements SdkJsonM
   GetProjectsResponseEnvItemContentHintPostgresPrismaUrl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintPostgresPrismaUrl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintPostgresPrismaUrl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintPostgresPrismaUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintPostgresPrismaUrl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintPostgresPrismaUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintPostgresPrismaUrl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintPostgresPrismaUrlType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectsResponseEnvItemContentHintPostgresUser implements SdkJsonModel {
+class GetProjectsResponseEnvItemContentHintPostgresUser
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectsResponseEnvItemContentHintPostgresUserType type;
 
-  const GetProjectsResponseEnvItemContentHintPostgresUser({required this.storeId, required this.type});
+  const GetProjectsResponseEnvItemContentHintPostgresUser(
+      {required this.storeId, required this.type});
 
   GetProjectsResponseEnvItemContentHintPostgresUser Function({
     String storeId,
@@ -406,25 +533,35 @@ class GetProjectsResponseEnvItemContentHintPostgresUser implements SdkJsonModel 
   GetProjectsResponseEnvItemContentHintPostgresUser _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectsResponseEnvItemContentHintPostgresUser(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectsResponseEnvItemContentHintPostgresUserType,
-  );
+  }) =>
+      GetProjectsResponseEnvItemContentHintPostgresUser(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectsResponseEnvItemContentHintPostgresUserType,
+      );
 
-  factory GetProjectsResponseEnvItemContentHintPostgresUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseEnvItemContentHintPostgresUser(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectsResponseEnvItemContentHintPostgresUserType>(
-      json['type'] != null
-        ? GetProjectsResponseEnvItemContentHintPostgresUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectsResponseEnvItemContentHintPostgresUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseEnvItemContentHintPostgresUser(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectsResponseEnvItemContentHintPostgresUserType>(
+              json['type'] != null
+                  ? GetProjectsResponseEnvItemContentHintPostgresUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }

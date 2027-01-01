@@ -16,12 +16,14 @@ class GetProjectEnvResponseWithoutValue implements SdkJsonModel {
   final String? gitBranch;
   final String? id;
   final String key;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final GetProjectEnvResponseWithoutValueTarget? target;
   final GetProjectEnvResponseWithoutValueType type;
   final double? updatedAt;
   final String? updatedBy;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final GetProjectEnvResponseWithoutValueVisibility? visibility;
@@ -87,95 +89,145 @@ class GetProjectEnvResponseWithoutValue implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? updatedBy = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValue(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as GetProjectEnvResponseWithoutValueContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as GetProjectEnvResponseWithoutValueDecrypted,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as GetProjectEnvResponseWithoutValueTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectEnvResponseWithoutValueType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as GetProjectEnvResponseWithoutValueVisibility?,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValue(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as GetProjectEnvResponseWithoutValueContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as GetProjectEnvResponseWithoutValueDecrypted,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as GetProjectEnvResponseWithoutValueTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectEnvResponseWithoutValueType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as GetProjectEnvResponseWithoutValueVisibility?,
+      );
 
-  factory GetProjectEnvResponseWithoutValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValue(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? GetProjectEnvResponseWithoutValueContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: sdkRequired<GetProjectEnvResponseWithoutValueDecrypted>(
-      json['decrypted'] != null ? GetProjectEnvResponseWithoutValueDecrypted.fromJson(json['decrypted'] as bool) : null,
-      'decrypted',
-    ),
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? GetProjectEnvResponseWithoutValueTarget.fromJson(json['target']) : null,
-    type: sdkRequired<GetProjectEnvResponseWithoutValueType>(
-      json['type'] != null ? GetProjectEnvResponseWithoutValueType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    visibility: json['visibility'] != null
-      ? GetProjectEnvResponseWithoutValueVisibility.fromJson(json['visibility'] as String)
-      : null,
-  ), json);
+  factory GetProjectEnvResponseWithoutValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValue(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? GetProjectEnvResponseWithoutValueContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: sdkRequired<GetProjectEnvResponseWithoutValueDecrypted>(
+              json['decrypted'] != null
+                  ? GetProjectEnvResponseWithoutValueDecrypted.fromJson(
+                      json['decrypted'] as bool)
+                  : null,
+              'decrypted',
+            ),
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? GetProjectEnvResponseWithoutValueTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<GetProjectEnvResponseWithoutValueType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            visibility: json['visibility'] != null
+                ? GetProjectEnvResponseWithoutValueVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    'decrypted': decrypted.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    'key': key,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        'decrypted': decrypted.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        'key': key,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+      };
 }
 
 class GetProjectEnvResponseWithValueAndDecrypted implements SdkJsonModel {
@@ -191,6 +243,7 @@ class GetProjectEnvResponseWithValueAndDecrypted implements SdkJsonModel {
   final String? gitBranch;
   final String? id;
   final String key;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final GetProjectEnvResponseWithValueAndDecryptedTarget? target;
@@ -198,6 +251,7 @@ class GetProjectEnvResponseWithValueAndDecrypted implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final GetProjectEnvResponseWithValueAndDecryptedVisibility? visibility;
@@ -266,111 +320,164 @@ class GetProjectEnvResponseWithValueAndDecrypted implements SdkJsonModel {
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithValueAndDecrypted(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as GetProjectEnvResponseWithValueAndDecryptedContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as GetProjectEnvResponseWithValueAndDecryptedDecrypted,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetProjectEnvResponseWithValueAndDecryptedTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetProjectEnvResponseWithValueAndDecryptedType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as GetProjectEnvResponseWithValueAndDecryptedVisibility?,
-  );
+  }) =>
+      GetProjectEnvResponseWithValueAndDecrypted(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint
+                as GetProjectEnvResponseWithValueAndDecryptedContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as GetProjectEnvResponseWithValueAndDecryptedDecrypted,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target as GetProjectEnvResponseWithValueAndDecryptedTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetProjectEnvResponseWithValueAndDecryptedType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility
+                as GetProjectEnvResponseWithValueAndDecryptedVisibility?,
+      );
 
-  factory GetProjectEnvResponseWithValueAndDecrypted.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithValueAndDecrypted(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? GetProjectEnvResponseWithValueAndDecryptedContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: sdkRequired<GetProjectEnvResponseWithValueAndDecryptedDecrypted>(
-      json['decrypted'] != null
-        ? GetProjectEnvResponseWithValueAndDecryptedDecrypted.fromJson(json['decrypted'] as bool)
-        : null,
-      'decrypted',
-    ),
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? GetProjectEnvResponseWithValueAndDecryptedTarget.fromJson(json['target']) : null,
-    type: sdkRequired<GetProjectEnvResponseWithValueAndDecryptedType>(
-      json['type'] != null ? GetProjectEnvResponseWithValueAndDecryptedType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? GetProjectEnvResponseWithValueAndDecryptedVisibility.fromJson(json['visibility'] as String)
-      : null,
-  ), json);
+  factory GetProjectEnvResponseWithValueAndDecrypted.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithValueAndDecrypted(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? GetProjectEnvResponseWithValueAndDecryptedContentHint
+                    .fromJson(json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: sdkRequired<
+                GetProjectEnvResponseWithValueAndDecryptedDecrypted>(
+              json['decrypted'] != null
+                  ? GetProjectEnvResponseWithValueAndDecryptedDecrypted
+                      .fromJson(json['decrypted'] as bool)
+                  : null,
+              'decrypted',
+            ),
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? GetProjectEnvResponseWithValueAndDecryptedTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<GetProjectEnvResponseWithValueAndDecryptedType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithValueAndDecryptedType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? GetProjectEnvResponseWithValueAndDecryptedVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    'decrypted': decrypted.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    'key': key,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        'decrypted': decrypted.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        'key': key,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
-class GetProjectEnvResponseWithInternalContentHintInternalContentHint implements SdkJsonModel {
+class GetProjectEnvResponseWithInternalContentHintInternalContentHint
+    implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
   /// subscriber Lambda.
   final String encryptedValue;
-  final GetProjectEnvResponseWithInternalContentHintInternalContentHintType type;
+  final GetProjectEnvResponseWithInternalContentHintInternalContentHintType
+      type;
 
   const GetProjectEnvResponseWithInternalContentHintInternalContentHint({
     required this.encryptedValue,
@@ -385,28 +492,40 @@ class GetProjectEnvResponseWithInternalContentHintInternalContentHint implements
   GetProjectEnvResponseWithInternalContentHintInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithInternalContentHintInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithInternalContentHintInternalContentHintType,
-  );
+  }) =>
+      GetProjectEnvResponseWithInternalContentHintInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithInternalContentHintInternalContentHintType,
+      );
 
-  factory GetProjectEnvResponseWithInternalContentHintInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithInternalContentHintInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<GetProjectEnvResponseWithInternalContentHintInternalContentHintType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithInternalContentHintInternalContentHintType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithInternalContentHintInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithInternalContentHintInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithInternalContentHintInternalContentHintType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithInternalContentHintInternalContentHintType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }

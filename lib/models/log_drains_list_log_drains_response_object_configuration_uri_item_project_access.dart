@@ -4,66 +4,84 @@
 part of 'log_drains.dart';
 
 class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess access;
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy managedBy;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess
+      access;
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy
+      managedBy;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll({
     required this.access,
     required this.managedBy,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess access,
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy managedBy,
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess
+        access,
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy
+        managedBy,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll
+      _copyWith({
     Object? access = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    )
-      ? this.access
-      : access as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess,
-    managedBy: identical(
-      managedBy,
-      sdkOmittedValue,
-    )
-      ? this.managedBy
-      : managedBy as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll(
+            access: identical(
+              access,
+              sdkOmittedValue,
+            )
+                ? this.access
+                : access
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess,
+            managedBy: identical(
+              managedBy,
+              sdkOmittedValue,
+            )
+                ? this.managedBy
+                : managedBy
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll(
-    access: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess>(
-      json['access'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    managedBy: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy>(
-      json['managedBy'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy.fromJson(json['managedBy'] as String)
-        : null,
-      'managedBy',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll(
+            access: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess>(
+              json['access'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllAccess
+                      .fromJson(json['access'] as String)
+                  : null,
+              'access',
+            ),
+            managedBy: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy>(
+              json['managedBy'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy
+                      .fromJson(json['managedBy'] as String)
+                  : null,
+              'managedBy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'managedBy': managedBy.toJson(),
-  };
+        'access': access.toJson(),
+        'managedBy': managedBy.toJson(),
+      };
 }
 
 class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome
-  implements SdkJsonModel {
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess access;
+    implements SdkJsonModel {
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess
+      access;
   final List<String> projectIds;
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy managedBy;
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy
+      managedBy;
 
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome({
     required this.access,
@@ -71,93 +89,117 @@ class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfiguratio
     required this.managedBy,
   });
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome Function({
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess access,
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome
+      Function({
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess
+        access,
     List<String> projectIds,
-    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy managedBy,
+    ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy
+        managedBy,
   }) get copyWith => _copyWith;
 
-  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome _copyWith({
+  ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome
+      _copyWith({
     Object? access = sdkOmittedValue,
     Object? projectIds = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    )
-      ? this.access
-      : access as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>,
-    managedBy: identical(
-      managedBy,
-      sdkOmittedValue,
-    )
-      ? this.managedBy
-      : managedBy as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy,
-  );
+  }) =>
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome(
+            access: identical(
+              access,
+              sdkOmittedValue,
+            )
+                ? this.access
+                : access
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess,
+            projectIds: identical(projectIds, sdkOmittedValue)
+                ? this.projectIds
+                : projectIds as List<String>,
+            managedBy: identical(
+              managedBy,
+              sdkOmittedValue,
+            )
+                ? this.managedBy
+                : managedBy
+                    as ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy,
+          );
 
-  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome(
-    access: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess>(
-      json['access'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    projectIds: sdkRequired<List<String>>(
-      (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-      'projectIds',
-    ),
-    managedBy: sdkRequired<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy>(
-      json['managedBy'] != null
-        ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy.fromJson(json['managedBy'] as String)
-        : null,
-      'managedBy',
-    ),
-  ), json);
+  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome(
+            access: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess>(
+              json['access'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeAccess
+                      .fromJson(json['access'] as String)
+                  : null,
+              'access',
+            ),
+            projectIds: sdkRequired<List<String>>(
+              (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+              'projectIds',
+            ),
+            managedBy: sdkRequired<
+                ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy>(
+              json['managedBy'] != null
+                  ? ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy
+                      .fromJson(json['managedBy'] as String)
+                  : null,
+              'managedBy',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'projectIds': projectIds,
-    'managedBy': managedBy.toJson(),
-  };
+        'access': access.toJson(),
+        'projectIds': projectIds,
+        'managedBy': managedBy.toJson(),
+      };
 }
 
 sealed class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess
-  extends SdkUnion {
+    extends SdkUnion {
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess();
-  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess.fromJson(Object? json) {
+  factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess>(
-        json,
-        [
-          () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllModel(
-            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll.fromJson(json)
-          ),
-          () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeModel(
-            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess>(
+          json, [
+        () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll
+                .fromJson(json)),
+        () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess"
-    );
+        "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess");
   }
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess {
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess {
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAll
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeModel
-  extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess {
-  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome value;
-  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccess {
+  final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSome
+      value;
+  const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

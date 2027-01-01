@@ -3,29 +3,38 @@
 
 part of 'projects_list_projects_response.dart';
 
-sealed class ListProjectsResponseItemTargetsValueAliasAssigned extends SdkUnion {
+sealed class ListProjectsResponseItemTargetsValueAliasAssigned
+    extends SdkUnion {
   const ListProjectsResponseItemTargetsValueAliasAssigned();
-  factory ListProjectsResponseItemTargetsValueAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return ListProjectsResponseItemTargetsValueAliasAssignedDouble(json.toDouble()); }
+  factory ListProjectsResponseItemTargetsValueAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return ListProjectsResponseItemTargetsValueAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return ListProjectsResponseItemTargetsValueAliasAssignedPresetModel(
-        ListProjectsResponseItemTargetsValueAliasAssignedPreset.fromJson(json as bool)
-      );
+          ListProjectsResponseItemTargetsValueAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for ListProjectsResponseItemTargetsValueAliasAssigned");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemTargetsValueAliasAssigned");
   }
 }
 
 final class ListProjectsResponseItemTargetsValueAliasAssignedDouble
-  extends ListProjectsResponseItemTargetsValueAliasAssigned {
+    extends ListProjectsResponseItemTargetsValueAliasAssigned {
   final double value;
   const ListProjectsResponseItemTargetsValueAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseItemTargetsValueAliasAssignedPresetModel
-  extends ListProjectsResponseItemTargetsValueAliasAssigned {
+    extends ListProjectsResponseItemTargetsValueAliasAssigned {
   final ListProjectsResponseItemTargetsValueAliasAssignedPreset value;
-  const ListProjectsResponseItemTargetsValueAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseItemTargetsValueAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

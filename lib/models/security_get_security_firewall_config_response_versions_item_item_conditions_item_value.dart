@@ -4,43 +4,50 @@
 part of 'security_get_security.dart';
 
 sealed class GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue();
-  factory GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueString(json);
+      return GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueString
-  extends GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue {
   final String value;
-  const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueDouble
-  extends GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue {
   final double value;
-  const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueList
-  extends GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue {
+    extends GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetSecurityFirewallConfigResponseVersionsItemConditionsItemConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

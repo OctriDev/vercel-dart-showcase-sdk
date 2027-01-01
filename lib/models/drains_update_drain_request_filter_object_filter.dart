@@ -3,92 +3,119 @@
 
 part of 'drains_update.dart';
 
-class UpdateDrainRequestFilterObjectFilterWithProjectProject implements SdkJsonModel {
+class UpdateDrainRequestFilterObjectFilterWithProjectProject
+    implements SdkJsonModel {
   final List<String>? ids;
 
   const UpdateDrainRequestFilterObjectFilterWithProjectProject({this.ids});
 
-  UpdateDrainRequestFilterObjectFilterWithProjectProject Function({List<String>? ids}) get copyWith => _copyWith;
+  UpdateDrainRequestFilterObjectFilterWithProjectProject Function(
+      {List<String>? ids}) get copyWith => _copyWith;
 
   UpdateDrainRequestFilterObjectFilterWithProjectProject _copyWith(
-    {Object? ids = sdkOmittedValue}
-  ) => UpdateDrainRequestFilterObjectFilterWithProjectProject(
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
-  );
+          {Object? ids = sdkOmittedValue}) =>
+      UpdateDrainRequestFilterObjectFilterWithProjectProject(
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
+      );
 
-  factory UpdateDrainRequestFilterObjectFilterWithProjectProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestFilterObjectFilterWithProjectProject(
-    ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateDrainRequestFilterObjectFilterWithProjectProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestFilterObjectFilterWithProjectProject(
+            ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ids case final value?) 'ids': value,
-  };
+        if (ids case final value?) 'ids': value,
+      };
 }
 
-class UpdateDrainRequestFilterObjectFilterWithProjectLog implements SdkJsonModel {
-  final List<UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem>? sources;
+class UpdateDrainRequestFilterObjectFilterWithProjectLog
+    implements SdkJsonModel {
+  final List<UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem>?
+      sources;
 
   const UpdateDrainRequestFilterObjectFilterWithProjectLog({this.sources});
 
-  UpdateDrainRequestFilterObjectFilterWithProjectLog Function({
-    List<UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem>? sources
-  }) get copyWith => _copyWith;
+  UpdateDrainRequestFilterObjectFilterWithProjectLog Function(
+      {List<UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem>?
+          sources}) get copyWith => _copyWith;
 
   UpdateDrainRequestFilterObjectFilterWithProjectLog _copyWith(
-    {Object? sources = sdkOmittedValue}
-  ) => UpdateDrainRequestFilterObjectFilterWithProjectLog(
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem>?,
-  );
+          {Object? sources = sdkOmittedValue}) =>
+      UpdateDrainRequestFilterObjectFilterWithProjectLog(
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem>?,
+      );
 
-  factory UpdateDrainRequestFilterObjectFilterWithProjectLog.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestFilterObjectFilterWithProjectLog(
-    sources: (json['sources'] as List?)?.map(
-      (e) => UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory UpdateDrainRequestFilterObjectFilterWithProjectLog.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestFilterObjectFilterWithProjectLog(
+            sources: (json['sources'] as List?)
+                ?.map((e) =>
+                    UpdateDrainRequestFilterObjectFilterWithProjectLogSourcesItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (sources case final value?) 'sources': value.map((item) => item.toJson()).toList(),
-  };
+        if (sources case final value?)
+          'sources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class UpdateDrainRequestFilterObjectFilterWithProjectDeployment implements SdkJsonModel {
-  final List<UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem>? environments;
+class UpdateDrainRequestFilterObjectFilterWithProjectDeployment
+    implements SdkJsonModel {
+  final List<
+          UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem>?
+      environments;
 
-  const UpdateDrainRequestFilterObjectFilterWithProjectDeployment({this.environments});
+  const UpdateDrainRequestFilterObjectFilterWithProjectDeployment(
+      {this.environments});
 
-  UpdateDrainRequestFilterObjectFilterWithProjectDeployment Function({
-    List<UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem>? environments
-  }) get copyWith => _copyWith;
+  UpdateDrainRequestFilterObjectFilterWithProjectDeployment Function(
+      {List<UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem>?
+          environments}) get copyWith => _copyWith;
 
   UpdateDrainRequestFilterObjectFilterWithProjectDeployment _copyWith(
-    {Object? environments = sdkOmittedValue}
-  ) => UpdateDrainRequestFilterObjectFilterWithProjectDeployment(
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem>?,
-  );
+          {Object? environments = sdkOmittedValue}) =>
+      UpdateDrainRequestFilterObjectFilterWithProjectDeployment(
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem>?,
+      );
 
-  factory UpdateDrainRequestFilterObjectFilterWithProjectDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestFilterObjectFilterWithProjectDeployment(
-    environments: (json['environments'] as List?)?.map(
-      (e) => UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory UpdateDrainRequestFilterObjectFilterWithProjectDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestFilterObjectFilterWithProjectDeployment(
+            environments: (json['environments'] as List?)
+                ?.map((e) =>
+                    UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (environments case final value?) 'environments': value.map((item) => item.toJson()).toList(),
-  };
+        if (environments case final value?)
+          'environments': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateDrainRequestFilterObjectFilterWithProject implements SdkJsonModel {
@@ -97,7 +124,8 @@ class UpdateDrainRequestFilterObjectFilterWithProject implements SdkJsonModel {
   final UpdateDrainRequestFilterObjectFilterWithProjectLog? log;
   final UpdateDrainRequestFilterObjectFilterWithProjectDeployment? deployment;
 
-  const UpdateDrainRequestFilterObjectFilterWithProject({required this.type, this.project, this.log, this.deployment});
+  const UpdateDrainRequestFilterObjectFilterWithProject(
+      {required this.type, this.project, this.log, this.deployment});
 
   UpdateDrainRequestFilterObjectFilterWithProject Function({
     String type,
@@ -111,97 +139,124 @@ class UpdateDrainRequestFilterObjectFilterWithProject implements SdkJsonModel {
     Object? project = sdkOmittedValue,
     Object? log = sdkOmittedValue,
     Object? deployment = sdkOmittedValue,
-  }) => UpdateDrainRequestFilterObjectFilterWithProject(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UpdateDrainRequestFilterObjectFilterWithProjectProject?,
-    log: identical(log, sdkOmittedValue) ? this.log : log as UpdateDrainRequestFilterObjectFilterWithProjectLog?,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as UpdateDrainRequestFilterObjectFilterWithProjectDeployment?,
-  );
+  }) =>
+      UpdateDrainRequestFilterObjectFilterWithProject(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project
+                as UpdateDrainRequestFilterObjectFilterWithProjectProject?,
+        log: identical(log, sdkOmittedValue)
+            ? this.log
+            : log as UpdateDrainRequestFilterObjectFilterWithProjectLog?,
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment
+                as UpdateDrainRequestFilterObjectFilterWithProjectDeployment?,
+      );
 
-  factory UpdateDrainRequestFilterObjectFilterWithProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestFilterObjectFilterWithProject(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    project: json['project'] != null
-      ? UpdateDrainRequestFilterObjectFilterWithProjectProject.fromJson(json['project'] as Map<String, dynamic>)
-      : null,
-    log: json['log'] != null
-      ? UpdateDrainRequestFilterObjectFilterWithProjectLog.fromJson(json['log'] as Map<String, dynamic>)
-      : null,
-    deployment: json['deployment'] != null ? UpdateDrainRequestFilterObjectFilterWithProjectDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateDrainRequestFilterObjectFilterWithProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestFilterObjectFilterWithProject(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            project: json['project'] != null
+                ? UpdateDrainRequestFilterObjectFilterWithProjectProject
+                    .fromJson(json['project'] as Map<String, dynamic>)
+                : null,
+            log: json['log'] != null
+                ? UpdateDrainRequestFilterObjectFilterWithProjectLog.fromJson(
+                    json['log'] as Map<String, dynamic>)
+                : null,
+            deployment: json['deployment'] != null
+                ? UpdateDrainRequestFilterObjectFilterWithProjectDeployment
+                    .fromJson(json['deployment'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    if (project case final value?) 'project': value.toJson(),
-    if (log case final value?) 'log': value.toJson(),
-    if (deployment case final value?) 'deployment': value.toJson(),
-  };
+        'type': type,
+        if (project case final value?) 'project': value.toJson(),
+        if (log case final value?) 'log': value.toJson(),
+        if (deployment case final value?) 'deployment': value.toJson(),
+      };
 }
 
 class UpdateDrainRequestFilterObjectFilterWithText implements SdkJsonModel {
   final String type;
   final String text;
 
-  const UpdateDrainRequestFilterObjectFilterWithText({required this.type, required this.text});
+  const UpdateDrainRequestFilterObjectFilterWithText(
+      {required this.type, required this.text});
 
-  UpdateDrainRequestFilterObjectFilterWithText Function({String type, String text}) get copyWith => _copyWith;
+  UpdateDrainRequestFilterObjectFilterWithText Function(
+      {String type, String text}) get copyWith => _copyWith;
 
   UpdateDrainRequestFilterObjectFilterWithText _copyWith({
     Object? type = sdkOmittedValue,
     Object? text = sdkOmittedValue,
-  }) => UpdateDrainRequestFilterObjectFilterWithText(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    text: identical(text, sdkOmittedValue) ? this.text : text as String,
-  );
+  }) =>
+      UpdateDrainRequestFilterObjectFilterWithText(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        text: identical(text, sdkOmittedValue) ? this.text : text as String,
+      );
 
-  factory UpdateDrainRequestFilterObjectFilterWithText.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainRequestFilterObjectFilterWithText(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    text: sdkRequired<String>(json['text'] as String?, 'text'),
-  ), json);
+  factory UpdateDrainRequestFilterObjectFilterWithText.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainRequestFilterObjectFilterWithText(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            text: sdkRequired<String>(json['text'] as String?, 'text'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'text': text,
-  };
+        'type': type,
+        'text': text,
+      };
 }
 
 sealed class UpdateDrainRequestFilterObjectFilter extends SdkUnion {
   const UpdateDrainRequestFilterObjectFilter();
   factory UpdateDrainRequestFilterObjectFilter.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateDrainRequestFilterObjectFilter>(json, [
+      final closest =
+          sdkClosestMember<UpdateDrainRequestFilterObjectFilter>(json, [
         () => UpdateDrainRequestFilterObjectFilterWithProjectModel(
-          UpdateDrainRequestFilterObjectFilterWithProject.fromJson(json)
-        ),
+            UpdateDrainRequestFilterObjectFilterWithProject.fromJson(json)),
         () => UpdateDrainRequestFilterObjectFilterWithTextModel(
-          UpdateDrainRequestFilterObjectFilterWithText.fromJson(json)
-        ),
+            UpdateDrainRequestFilterObjectFilterWithText.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateDrainRequestFilterObjectFilter");
+    throw FormatException(
+        "No variant matched for UpdateDrainRequestFilterObjectFilter");
   }
 }
 
-final class UpdateDrainRequestFilterObjectFilterWithProjectModel extends UpdateDrainRequestFilterObjectFilter {
+final class UpdateDrainRequestFilterObjectFilterWithProjectModel
+    extends UpdateDrainRequestFilterObjectFilter {
   final UpdateDrainRequestFilterObjectFilterWithProject value;
   const UpdateDrainRequestFilterObjectFilterWithProjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateDrainRequestFilterObjectFilterWithTextModel extends UpdateDrainRequestFilterObjectFilter {
+final class UpdateDrainRequestFilterObjectFilterWithTextModel
+    extends UpdateDrainRequestFilterObjectFilter {
   final UpdateDrainRequestFilterObjectFilterWithText value;
   const UpdateDrainRequestFilterObjectFilterWithTextModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

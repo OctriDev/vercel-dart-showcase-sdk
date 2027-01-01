@@ -3,46 +3,61 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget implements SdkJsonModel {
-  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey key;
+class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget
+    implements SdkJsonModel {
+  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey
+      key;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget({required this.key});
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget(
+      {required this.key});
 
-  GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget Function({
-    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey key
-  }) get copyWith => _copyWith;
+  GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget Function(
+      {GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey
+          key}) get copyWith => _copyWith;
 
-  GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget _copyWith(
-    {Object? key = sdkOmittedValue}
-  ) => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey,
-  );
+  GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget
+      _copyWith({Object? key = sdkOmittedValue}) =>
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey,
+          );
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget(
-    key: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey>(
-      json['key'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey.fromJson(json['key'])
-        : null,
-      'key',
-    ),
-  ), json);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget(
+            key: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey>(
+              json['key'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey
+                      .fromJson(json['key'])
+                  : null,
+              'key',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-  };
+        'key': key.toJson(),
+      };
 }
 
-class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget implements SdkJsonModel {
-  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs? args;
+class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget
+    implements SdkJsonModel {
+  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs?
+      args;
   final List<String>? env;
   final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp op;
-  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget target;
-  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType type;
+  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget
+      target;
+  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType
+      type;
 
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget({
     this.args,
@@ -56,7 +71,8 @@ class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget implemen
     GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs? args,
     List<String>? env,
     GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp op,
-    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget target,
+    GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget
+        target,
     GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType type,
   }) get copyWith => _copyWith;
 
@@ -66,67 +82,92 @@ class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget implemen
     Object? op = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget(
-    args: identical(
-      args,
-      sdkOmittedValue,
-    ) ? this.args : args as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType,
-  );
+  }) =>
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget(
+        args: identical(
+          args,
+          sdkOmittedValue,
+        )
+            ? this.args
+            : args
+                as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs?,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
+        op: identical(
+          op,
+          sdkOmittedValue,
+        )
+            ? this.op
+            : op
+                as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp,
+        target: identical(
+          target,
+          sdkOmittedValue,
+        )
+            ? this.target
+            : target
+                as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType,
+      );
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget(
-    args: json['args'] != null
-      ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs.fromJson(json['args'])
-      : null,
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp>(
-      json['op'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    target: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget>(
-      json['target'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget.fromJson(json['target'] as Map<String, dynamic>)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType>(
-      json['type'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget(
+            args: json['args'] != null
+                ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs
+                    .fromJson(json['args'])
+                : null,
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp>(
+              json['op'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            target: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget>(
+              json['target'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget
+                      .fromJson(json['target'] as Map<String, dynamic>)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType>(
+              json['type'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (args case final value?) 'args': value.toJson(),
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        if (args case final value?) 'args': value.toJson(),
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath implements SdkJsonModel {
+class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath
+    implements SdkJsonModel {
   final String args;
   final List<String>? env;
   final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp op;
-  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType type;
+  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType
+      type;
 
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath({
     required this.args,
@@ -147,74 +188,99 @@ class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath impleme
     Object? env = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath(
-    args: identical(args, sdkOmittedValue) ? this.args : args as String,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType,
-  );
+  }) =>
+      GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath(
+        args: identical(args, sdkOmittedValue) ? this.args : args as String,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
+        op: identical(
+          op,
+          sdkOmittedValue,
+        )
+            ? this.op
+            : op
+                as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType,
+      );
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath(
-    args: sdkRequired<String>(json['args'] as String?, 'args'),
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp>(
-      json['op'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    type: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType>(
-      json['type'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath(
+            args: sdkRequired<String>(json['args'] as String?, 'args'),
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp>(
+              json['op'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            type: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType>(
+              json['type'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'args': args,
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'type': type.toJson(),
-  };
+        'args': args,
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItem extends SdkUnion {
+sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItem
+    extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItem();
-  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItem.fromJson(Object? json) {
+  factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetRoutesResponseWithLimitRoutesItemRouteTransformsItem>(json, [
+      final closest = sdkClosestMember<
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItem>(json, [
         () => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget(
-          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget.fromJson(json)
-        ),
+            GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget
+                .fromJson(json)),
         () => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel(
-          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath.fromJson(json)
-        ),
+            GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItem");
+    throw FormatException(
+        "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItem");
   }
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget
-  extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItem {
+    extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItem {
   final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget value;
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel
-  extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItem {
-  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath value;
-  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetRoutesResponseWithLimitRoutesItemRouteTransformsItem {
+  final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath
+      value;
+  const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

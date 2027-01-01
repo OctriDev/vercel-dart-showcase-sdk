@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ArtifactsNamespace {
   final ClientConfig _config;
   ArtifactsNamespace(ClientConfig config) : _config = config;
+
   /// Records artifact cache usage events for a team or user. Send an array of events, each with a `sessionId`,
   /// `source`, `hash`, and `event`; include `duration` for `HIT` events. Use the client headers to identify the CI
   /// environment and whether the client is interactive.
@@ -39,7 +40,8 @@ class ArtifactsNamespace {
   /// is enabled, disabled, or disabled due to usage limits.
   Future<StatusResponse> status(
       {String? teamId, String? slug, RequestOptions? requestOptions}) async {
-    return artifacts_methods.status(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return artifacts_methods.status(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Uploads an artifact to the cache using its hash. Send the artifact as an octet-stream body and provide its size in
@@ -144,7 +146,7 @@ class ArtifactsNamespace {
   /// builds will re-populate the cache.
   Future<DeleteAllArtifactsResponse> deleteAll(
       {String? teamId, String? slug, RequestOptions? requestOptions}) async {
-    return artifacts_methods.deleteAllArtifacts(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return artifacts_methods.deleteAllArtifacts(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
-
 }

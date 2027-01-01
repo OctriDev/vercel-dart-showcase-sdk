@@ -4,11 +4,13 @@
 part of 'aliases.dart';
 
 /// The protection bypass for the alias
-class ListAliasesResponseAliasesItemProtectionBypassValueShareableLink implements SdkJsonModel {
+class ListAliasesResponseAliasesItemProtectionBypassValueShareableLink
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
   final double? expires;
-  final ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope scope;
+  final ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope
+      scope;
 
   const ListAliasesResponseAliasesItemProtectionBypassValueShareableLink({
     required this.createdAt,
@@ -29,40 +31,58 @@ class ListAliasesResponseAliasesItemProtectionBypassValueShareableLink implement
     Object? createdBy = sdkOmittedValue,
     Object? expires = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => ListAliasesResponseAliasesItemProtectionBypassValueShareableLink(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    expires: identical(expires, sdkOmittedValue) ? this.expires : expires as double?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope,
-  );
+  }) =>
+      ListAliasesResponseAliasesItemProtectionBypassValueShareableLink(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        expires: identical(expires, sdkOmittedValue)
+            ? this.expires
+            : expires as double?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope,
+      );
 
-  factory ListAliasesResponseAliasesItemProtectionBypassValueShareableLink.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAliasesResponseAliasesItemProtectionBypassValueShareableLink(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    expires: (json['expires'] as num?)?.toDouble(),
-    scope: sdkRequired<ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope>(
-      json['scope'] != null
-        ? ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory ListAliasesResponseAliasesItemProtectionBypassValueShareableLink.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAliasesResponseAliasesItemProtectionBypassValueShareableLink(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            expires: (json['expires'] as num?)?.toDouble(),
+            scope: sdkRequired<
+                ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope>(
+              json['scope'] != null
+                  ? ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (expires case final value?) 'expires': value,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (expires case final value?) 'expires': value,
+        'scope': scope.toJson(),
+      };
 }
 
 /// The protection bypass for the alias
-class ListAliasesResponseAliasesItemProtectionBypassValueUser implements SdkJsonModel {
+class ListAliasesResponseAliasesItemProtectionBypassValueUser
+    implements SdkJsonModel {
   final ListAliasesResponseAliasesItemProtectionBypassValueUserAccess access;
   final double createdAt;
   final double lastUpdatedAt;
@@ -91,54 +111,79 @@ class ListAliasesResponseAliasesItemProtectionBypassValueUser implements SdkJson
     Object? lastUpdatedAt = sdkOmittedValue,
     Object? lastUpdatedBy = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => ListAliasesResponseAliasesItemProtectionBypassValueUser(
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as ListAliasesResponseAliasesItemProtectionBypassValueUserAccess,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue) ? this.lastUpdatedAt : lastUpdatedAt as double,
-    lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue) ? this.lastUpdatedBy : lastUpdatedBy as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as ListAliasesResponseAliasesItemProtectionBypassValueUserScope,
-  );
+  }) =>
+      ListAliasesResponseAliasesItemProtectionBypassValueUser(
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access
+                as ListAliasesResponseAliasesItemProtectionBypassValueUserAccess,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue)
+            ? this.lastUpdatedAt
+            : lastUpdatedAt as double,
+        lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue)
+            ? this.lastUpdatedBy
+            : lastUpdatedBy as String,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as ListAliasesResponseAliasesItemProtectionBypassValueUserScope,
+      );
 
-  factory ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAliasesResponseAliasesItemProtectionBypassValueUser(
-    access: sdkRequired<ListAliasesResponseAliasesItemProtectionBypassValueUserAccess>(
-      json['access'] != null
-        ? ListAliasesResponseAliasesItemProtectionBypassValueUserAccess.fromJson(json['access'] as String)
-        : null,
-      'access',
-    ),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    lastUpdatedAt: sdkRequired<double>((json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
-    lastUpdatedBy: sdkRequired<String>(json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
-    scope: sdkRequired<ListAliasesResponseAliasesItemProtectionBypassValueUserScope>(
-      json['scope'] != null
-        ? ListAliasesResponseAliasesItemProtectionBypassValueUserScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAliasesResponseAliasesItemProtectionBypassValueUser(
+            access: sdkRequired<
+                ListAliasesResponseAliasesItemProtectionBypassValueUserAccess>(
+              json['access'] != null
+                  ? ListAliasesResponseAliasesItemProtectionBypassValueUserAccess
+                      .fromJson(json['access'] as String)
+                  : null,
+              'access',
+            ),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            lastUpdatedAt: sdkRequired<double>(
+                (json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
+            lastUpdatedBy: sdkRequired<String>(
+                json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
+            scope: sdkRequired<
+                ListAliasesResponseAliasesItemProtectionBypassValueUserScope>(
+              json['scope'] != null
+                  ? ListAliasesResponseAliasesItemProtectionBypassValueUserScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access': access.toJson(),
-    'createdAt': createdAt,
-    'lastUpdatedAt': lastUpdatedAt,
-    'lastUpdatedBy': lastUpdatedBy,
-    'scope': scope.toJson(),
-  };
+        'access': access.toJson(),
+        'createdAt': createdAt,
+        'lastUpdatedAt': lastUpdatedAt,
+        'lastUpdatedBy': lastUpdatedBy,
+        'scope': scope.toJson(),
+      };
 }
 
 /// The protection bypass for the alias
-class ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride implements SdkJsonModel {
+class ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
-  final ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope scope;
+  final ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+      scope;
 
   const ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride({
     required this.createdAt,
@@ -146,51 +191,71 @@ class ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride
     required this.scope,
   });
 
-  ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride Function({
+  ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride
+      Function({
     double createdAt,
     String createdBy,
-    ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope scope,
+    ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+        scope,
   }) get copyWith => _copyWith;
 
-  ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride _copyWith({
+  ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope,
-  );
+  }) =>
+          ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope,
+          );
 
-  factory ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    scope: sdkRequired<ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope>(
-      json['scope'] != null
-        ? ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            scope: sdkRequired<
+                ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope>(
+              json['scope'] != null
+                  ? ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverrideScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'scope': scope.toJson(),
+      };
 }
 
 /// The protection bypass for the alias
-class ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite implements SdkJsonModel {
+class ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite
+    implements SdkJsonModel {
   final double createdAt;
   final double lastUpdatedAt;
   final String lastUpdatedBy;
-  final ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope scope;
+  final ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope
+      scope;
 
   const ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite({
     required this.createdAt,
@@ -211,86 +276,122 @@ class ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite implements 
     Object? lastUpdatedAt = sdkOmittedValue,
     Object? lastUpdatedBy = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue) ? this.lastUpdatedAt : lastUpdatedAt as double,
-    lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue) ? this.lastUpdatedBy : lastUpdatedBy as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope,
-  );
+  }) =>
+      ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        lastUpdatedAt: identical(lastUpdatedAt, sdkOmittedValue)
+            ? this.lastUpdatedAt
+            : lastUpdatedAt as double,
+        lastUpdatedBy: identical(lastUpdatedBy, sdkOmittedValue)
+            ? this.lastUpdatedBy
+            : lastUpdatedBy as String,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope,
+      );
 
-  factory ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    lastUpdatedAt: sdkRequired<double>((json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
-    lastUpdatedBy: sdkRequired<String>(json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
-    scope: sdkRequired<ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope>(
-      json['scope'] != null
-        ? ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            lastUpdatedAt: sdkRequired<double>(
+                (json['lastUpdatedAt'] as num?)?.toDouble(), 'lastUpdatedAt'),
+            lastUpdatedBy: sdkRequired<String>(
+                json['lastUpdatedBy'] as String?, 'lastUpdatedBy'),
+            scope: sdkRequired<
+                ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope>(
+              json['scope'] != null
+                  ? ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'lastUpdatedAt': lastUpdatedAt,
-    'lastUpdatedBy': lastUpdatedBy,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'lastUpdatedAt': lastUpdatedAt,
+        'lastUpdatedBy': lastUpdatedBy,
+        'scope': scope.toJson(),
+      };
 }
 
-sealed class ListAliasesResponseAliasesItemProtectionBypassValue extends SdkUnion {
+sealed class ListAliasesResponseAliasesItemProtectionBypassValue
+    extends SdkUnion {
   const ListAliasesResponseAliasesItemProtectionBypassValue();
-  factory ListAliasesResponseAliasesItemProtectionBypassValue.fromJson(Object? json) {
+  factory ListAliasesResponseAliasesItemProtectionBypassValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListAliasesResponseAliasesItemProtectionBypassValue>(json, [
-        () => ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(
-          ListAliasesResponseAliasesItemProtectionBypassValueShareableLink.fromJson(json)
-        ),
+      final closest =
+          sdkClosestMember<ListAliasesResponseAliasesItemProtectionBypassValue>(
+              json, [
+        () =>
+            ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(
+                ListAliasesResponseAliasesItemProtectionBypassValueShareableLink
+                    .fromJson(json)),
         () => ListAliasesResponseAliasesItemProtectionBypassValueUserModel(
-          ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(json)
-        ),
+            ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(
+                json)),
         () => ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride(
-          ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride.fromJson(json)
-        ),
-        () => ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(
-          ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite.fromJson(json)
-        ),
+            ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride
+                .fromJson(json)),
+        () =>
+            ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(
+                ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListAliasesResponseAliasesItemProtectionBypassValue");
+    throw FormatException(
+        "No variant matched for ListAliasesResponseAliasesItemProtectionBypassValue");
   }
 }
 
 final class ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel
-  extends ListAliasesResponseAliasesItemProtectionBypassValue {
+    extends ListAliasesResponseAliasesItemProtectionBypassValue {
   final ListAliasesResponseAliasesItemProtectionBypassValueShareableLink value;
-  const ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListAliasesResponseAliasesItemProtectionBypassValueUserModel
-  extends ListAliasesResponseAliasesItemProtectionBypassValue {
+    extends ListAliasesResponseAliasesItemProtectionBypassValue {
   final ListAliasesResponseAliasesItemProtectionBypassValueUser value;
-  const ListAliasesResponseAliasesItemProtectionBypassValueUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListAliasesResponseAliasesItemProtectionBypassValueUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride
-  extends ListAliasesResponseAliasesItemProtectionBypassValue {
-  final ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride value;
-  const ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListAliasesResponseAliasesItemProtectionBypassValue {
+  final ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride
+      value;
+  const ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel
-  extends ListAliasesResponseAliasesItemProtectionBypassValue {
+    extends ListAliasesResponseAliasesItemProtectionBypassValue {
   final ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite value;
-  const ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

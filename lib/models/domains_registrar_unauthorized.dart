@@ -9,7 +9,11 @@ class Unauthorized implements SdkJsonModel {
   final String message;
   final String? reason;
 
-  const Unauthorized({required this.status, required this.code, required this.message, this.reason});
+  const Unauthorized(
+      {required this.status,
+      required this.code,
+      required this.message,
+      this.reason});
 
   Unauthorized Function({
     UnauthorizedStatus status,
@@ -23,31 +27,46 @@ class Unauthorized implements SdkJsonModel {
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => Unauthorized(
-    status: identical(status, sdkOmittedValue) ? this.status : status as UnauthorizedStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as UnauthorizedCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-  );
+  }) =>
+      Unauthorized(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as UnauthorizedStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as UnauthorizedCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+      );
 
-  factory Unauthorized.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Unauthorized(
-    status: sdkRequired<UnauthorizedStatus>(
-      json['status'] != null ? UnauthorizedStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<UnauthorizedCode>(
-      json['code'] != null ? UnauthorizedCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    reason: json['reason'] as String?,
-  ), json);
+  factory Unauthorized.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Unauthorized(
+        status: sdkRequired<UnauthorizedStatus>(
+          json['status'] != null
+              ? UnauthorizedStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<UnauthorizedCode>(
+          json['code'] != null
+              ? UnauthorizedCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+        reason: json['reason'] as String?,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-    if (reason case final value?) 'reason': value,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+        if (reason case final value?) 'reason': value,
+      };
 }

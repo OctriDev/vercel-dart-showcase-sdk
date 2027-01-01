@@ -9,7 +9,8 @@ class ExpectedPriceMismatch implements SdkJsonModel {
   final ExpectedPriceMismatchCode code;
   final String message;
 
-  const ExpectedPriceMismatch({required this.status, required this.code, required this.message});
+  const ExpectedPriceMismatch(
+      {required this.status, required this.code, required this.message});
 
   ExpectedPriceMismatch Function({
     ExpectedPriceMismatchStatus status,
@@ -21,28 +22,43 @@ class ExpectedPriceMismatch implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ExpectedPriceMismatch(
-    status: identical(status, sdkOmittedValue) ? this.status : status as ExpectedPriceMismatchStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as ExpectedPriceMismatchCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ExpectedPriceMismatch(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as ExpectedPriceMismatchStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as ExpectedPriceMismatchCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ExpectedPriceMismatch.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ExpectedPriceMismatch(
-    status: sdkRequired<ExpectedPriceMismatchStatus>(
-      json['status'] != null ? ExpectedPriceMismatchStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<ExpectedPriceMismatchCode>(
-      json['code'] != null ? ExpectedPriceMismatchCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ExpectedPriceMismatch.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ExpectedPriceMismatch(
+            status: sdkRequired<ExpectedPriceMismatchStatus>(
+              json['status'] != null
+                  ? ExpectedPriceMismatchStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<ExpectedPriceMismatchCode>(
+              json['code'] != null
+                  ? ExpectedPriceMismatchCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

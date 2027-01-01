@@ -7,29 +7,37 @@ class ListVercelCiJobRunsUnauthorizedErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiJobRunsUnauthorizedErrorError({required this.code, required this.message});
+  const ListVercelCiJobRunsUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiJobRunsUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiJobRunsUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiJobRunsUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiJobRunsUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiJobRunsUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiJobRunsUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobRunsUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiJobRunsUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobRunsUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiJobRunsUnauthorizedError implements SdkJsonModel {
@@ -37,28 +45,34 @@ class ListVercelCiJobRunsUnauthorizedError implements SdkJsonModel {
 
   const ListVercelCiJobRunsUnauthorizedError({required this.error});
 
-  ListVercelCiJobRunsUnauthorizedError Function({
-    ListVercelCiJobRunsUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiJobRunsUnauthorizedError Function(
+          {ListVercelCiJobRunsUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiJobRunsUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiJobRunsUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiJobRunsUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiJobRunsUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiJobRunsUnauthorizedErrorError,
+      );
 
-  factory ListVercelCiJobRunsUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiJobRunsUnauthorizedError(
-    error: sdkRequired<ListVercelCiJobRunsUnauthorizedErrorError>(
-      json['error'] != null
-        ? ListVercelCiJobRunsUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiJobRunsUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiJobRunsUnauthorizedError(
+            error: sdkRequired<ListVercelCiJobRunsUnauthorizedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiJobRunsUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

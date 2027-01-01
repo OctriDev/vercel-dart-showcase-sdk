@@ -6,9 +6,11 @@ part of 'projects_upload.dart';
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
-class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg implements SdkJsonModel {
+class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+    implements SdkJsonModel {
   final String org;
-  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider;
+  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+      provider;
   final String? repo;
 
   const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg({
@@ -17,52 +19,67 @@ class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOr
     this.repo,
   });
 
-  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg Function({
+  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      Function({
     String org,
-    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider,
+    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+        provider,
     String? repo,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg _copyWith({
+  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      _copyWith({
     Object? org = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-  );
+  }) =>
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
+            org: identical(org, sdkOmittedValue) ? this.org : org as String,
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider,
+            repo:
+                identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+          );
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    provider: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider>(
-      json['provider'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    repo: json['repo'] as String?,
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            provider: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider>(
+              json['provider'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            repo: json['repo'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'org': org,
-    'provider': provider.toJson(),
-    if (repo case final value?) 'repo': value,
-  };
+        'org': org,
+        'provider': provider.toJson(),
+        if (repo case final value?) 'repo': value,
+      };
 }
 
 /// Allowlist entry for GitLab, which uses nested groups rather than a flat org/repo. `namespace` is the full group path
 /// (e.g. `group` or `group/subgroup`); `project` is the leaf project name. Omit `project` to match any project under
 /// the namespace. Namespace is matched case-insensitively.
-class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab implements SdkJsonModel {
+class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+    implements SdkJsonModel {
   final String namespace;
   final String? project;
-  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider;
+  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+      provider;
 
   const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab({
     required this.namespace,
@@ -70,75 +87,103 @@ class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
     required this.provider,
   });
 
-  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab Function({
+  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      Function({
     String namespace,
     String? project,
-    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider,
+    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+        provider,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab _copyWith({
+  UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      _copyWith({
     Object? namespace = sdkOmittedValue,
     Object? project = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider,
-  );
+  }) =>
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
+            namespace: identical(namespace, sdkOmittedValue)
+                ? this.namespace
+                : namespace as String,
+            project: identical(project, sdkOmittedValue)
+                ? this.project
+                : project as String?,
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider,
+          );
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    project: json['project'] as String?,
-    provider: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider>(
-      json['provider'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            project: json['project'] as String?,
+            provider: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider>(
+              json['provider'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'namespace': namespace,
-    if (project case final value?) 'project': value,
-    'provider': provider.toJson(),
-  };
+        'namespace': namespace,
+        if (project case final value?) 'project': value,
+        'provider': provider.toJson(),
+      };
 }
 
-sealed class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem extends SdkUnion {
+sealed class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem
+    extends SdkUnion {
   const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem();
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+      final closest = sdkClosestMember<
+              UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>(
+          json, [
         () => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
-        ),
+            UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+                .fromJson(json)),
         () => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
-        ),
+            UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem"
-    );
+        "No variant matched for UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem");
   }
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel
-  extends UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem {
-  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg value;
-  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem {
+  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      value;
+  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel
-  extends UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem {
-  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab value;
-  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem {
+  final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      value;
+  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

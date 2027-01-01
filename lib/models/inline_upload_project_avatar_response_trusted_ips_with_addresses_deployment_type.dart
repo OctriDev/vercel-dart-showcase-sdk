@@ -5,239 +5,309 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(this.value);
+  const UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(value);
+  factory UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(value);
 
-  static const all = UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('all');
+  static const all =
+      UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('all');
   static const allExceptCustomDomains =
-    UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('all_except_custom_domains');
-  static const preview = UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('preview');
+      UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._('production');
+      UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(this.value);
+  const UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(value);
+  factory UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(value);
 
-  static const additional = UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._('additional');
-  static const exclusive = UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
+  static const additional =
+      UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(
+          'additional');
+  static const exclusive =
+      UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode._(
+          'exclusive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(this.value);
+  const UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(value);
+  factory UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._(value);
 
-  static const all = UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all');
+  static const all =
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('all');
   static const allExceptCustomDomains =
-    UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all_except_custom_domains');
-  static const preview = UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('preview');
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('all_except_custom_domains');
+  static const preview =
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('production');
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('prod_deployment_urls_and_all_previews');
+  static const production =
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(this.value);
+  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(value);
+  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The categories that group this event with related event types. An event can belong to multiple categories (e.g. a
 /// firewall event is both Firewall and Security). The first entry is the "primary" category. Use the `/events/types`
 /// endpoint to discover the full list of categories.
 final class UserEventCategoriesItem {
-
   final String value;
 
   const UserEventCategoriesItem._(this.value);
 
-  factory UserEventCategoriesItem.fromJson(String value) => UserEventCategoriesItem._(value);
+  factory UserEventCategoriesItem.fromJson(String value) =>
+      UserEventCategoriesItem._(value);
 
   static const account = UserEventCategoriesItem._('account');
   static const ai = UserEventCategoriesItem._('ai');
@@ -265,29 +335,33 @@ final class UserEventCategoriesItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventCategoriesItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventCategoriesItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of entity.
 final class UserEventEntitiesItemType {
-
   final String value;
 
   const UserEventEntitiesItemType._(this.value);
 
-  factory UserEventEntitiesItemType.fromJson(String value) => UserEventEntitiesItemType._(value);
+  factory UserEventEntitiesItemType.fromJson(String value) =>
+      UserEventEntitiesItemType._(value);
 
   static const app = UserEventEntitiesItemType._('app');
   static const author = UserEventEntitiesItemType._('author');
   static const bitbucketLogin = UserEventEntitiesItemType._('bitbucket_login');
   static const bold = UserEventEntitiesItemType._('bold');
   static const deploymentHost = UserEventEntitiesItemType._('deployment_host');
-  static const deploymentInspector = UserEventEntitiesItemType._('deployment_inspector');
+  static const deploymentInspector =
+      UserEventEntitiesItemType._('deployment_inspector');
   static const dnsRecord = UserEventEntitiesItemType._('dns_record');
   static const edgeConfig = UserEventEntitiesItemType._('edge-config');
   static const envVarName = UserEventEntitiesItemType._('env_var_name');
@@ -308,10 +382,13 @@ final class UserEventEntitiesItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventEntitiesItemType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventEntitiesItemType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

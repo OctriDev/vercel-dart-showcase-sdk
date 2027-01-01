@@ -7,32 +7,41 @@ class UploadProjectAvatarResponseCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
-  const UploadProjectAvatarResponseCreatorUserViaAppApp({this.clientId, required this.id});
+  const UploadProjectAvatarResponseCreatorUserViaAppApp(
+      {this.clientId, required this.id});
 
-  UploadProjectAvatarResponseCreatorUserViaAppApp Function({String? clientId, String id}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseCreatorUserViaAppApp Function(
+      {String? clientId, String id}) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseCreatorUserViaAppApp _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCreatorUserViaAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UploadProjectAvatarResponseCreatorUserViaAppApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UploadProjectAvatarResponseCreatorUserViaAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCreatorUserViaAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UploadProjectAvatarResponseCreatorUserViaAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCreatorUserViaAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
@@ -42,7 +51,8 @@ class UploadProjectAvatarResponseCreatorUserViaApp implements SdkJsonModel {
   final UploadProjectAvatarResponseCreatorUserViaAppApp app;
   final UploadProjectAvatarResponseCreatorUserViaAppType type;
 
-  const UploadProjectAvatarResponseCreatorUserViaApp({required this.app, required this.type});
+  const UploadProjectAvatarResponseCreatorUserViaApp(
+      {required this.app, required this.type});
 
   UploadProjectAvatarResponseCreatorUserViaApp Function({
     UploadProjectAvatarResponseCreatorUserViaAppApp app,
@@ -52,33 +62,46 @@ class UploadProjectAvatarResponseCreatorUserViaApp implements SdkJsonModel {
   UploadProjectAvatarResponseCreatorUserViaApp _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCreatorUserViaApp(
-    app: identical(app, sdkOmittedValue) ? this.app : app as UploadProjectAvatarResponseCreatorUserViaAppApp,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UploadProjectAvatarResponseCreatorUserViaAppType,
-  );
+  }) =>
+      UploadProjectAvatarResponseCreatorUserViaApp(
+        app: identical(app, sdkOmittedValue)
+            ? this.app
+            : app as UploadProjectAvatarResponseCreatorUserViaAppApp,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UploadProjectAvatarResponseCreatorUserViaAppType,
+      );
 
-  factory UploadProjectAvatarResponseCreatorUserViaApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCreatorUserViaApp(
-    app: sdkRequired<UploadProjectAvatarResponseCreatorUserViaAppApp>(
-      json['app'] != null
-        ? UploadProjectAvatarResponseCreatorUserViaAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<UploadProjectAvatarResponseCreatorUserViaAppType>(
-      json['type'] != null ? UploadProjectAvatarResponseCreatorUserViaAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseCreatorUserViaApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCreatorUserViaApp(
+            app: sdkRequired<UploadProjectAvatarResponseCreatorUserViaAppApp>(
+              json['app'] != null
+                  ? UploadProjectAvatarResponseCreatorUserViaAppApp.fromJson(
+                      json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<UploadProjectAvatarResponseCreatorUserViaAppType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseCreatorUserViaAppType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration implements SdkJsonModel {
+class UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -95,32 +118,45 @@ class UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration implements
   UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+      UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+      );
 
-  factory UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
-class UploadProjectAvatarResponseCreatorUserViaIntegration implements SdkJsonModel {
-  final UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration integration;
+class UploadProjectAvatarResponseCreatorUserViaIntegration
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration
+      integration;
   final UploadProjectAvatarResponseCreatorUserViaIntegrationType type;
 
-  const UploadProjectAvatarResponseCreatorUserViaIntegration({required this.integration, required this.type});
+  const UploadProjectAvatarResponseCreatorUserViaIntegration(
+      {required this.integration, required this.type});
 
   UploadProjectAvatarResponseCreatorUserViaIntegration Function({
     UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration integration,
@@ -130,67 +166,86 @@ class UploadProjectAvatarResponseCreatorUserViaIntegration implements SdkJsonMod
   UploadProjectAvatarResponseCreatorUserViaIntegration _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCreatorUserViaIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    ) ? this.integration : integration as UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseCreatorUserViaIntegrationType,
-  );
+  }) =>
+      UploadProjectAvatarResponseCreatorUserViaIntegration(
+        integration: identical(
+          integration,
+          sdkOmittedValue,
+        )
+            ? this.integration
+            : integration
+                as UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as UploadProjectAvatarResponseCreatorUserViaIntegrationType,
+      );
 
-  factory UploadProjectAvatarResponseCreatorUserViaIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCreatorUserViaIntegration(
-    integration: sdkRequired<UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration>(
-      json['integration'] != null ? UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<UploadProjectAvatarResponseCreatorUserViaIntegrationType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseCreatorUserViaIntegrationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseCreatorUserViaIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCreatorUserViaIntegration(
+            integration: sdkRequired<
+                UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration>(
+              json['integration'] != null
+                  ? UploadProjectAvatarResponseCreatorUserViaIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<
+                UploadProjectAvatarResponseCreatorUserViaIntegrationType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseCreatorUserViaIntegrationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 sealed class UploadProjectAvatarResponseCreatorUserVia extends SdkUnion {
   const UploadProjectAvatarResponseCreatorUserVia();
   factory UploadProjectAvatarResponseCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseCreatorUserVia>(json, [
+      final closest =
+          sdkClosestMember<UploadProjectAvatarResponseCreatorUserVia>(json, [
         () => UploadProjectAvatarResponseCreatorUserViaAppModel(
-          UploadProjectAvatarResponseCreatorUserViaApp.fromJson(json)
-        ),
+            UploadProjectAvatarResponseCreatorUserViaApp.fromJson(json)),
         () => UploadProjectAvatarResponseCreatorUserViaIntegrationModel(
-          UploadProjectAvatarResponseCreatorUserViaIntegration.fromJson(json)
-        ),
+            UploadProjectAvatarResponseCreatorUserViaIntegration.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UploadProjectAvatarResponseCreatorUserVia");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseCreatorUserVia");
   }
 }
 
-final class UploadProjectAvatarResponseCreatorUserViaAppModel extends UploadProjectAvatarResponseCreatorUserVia {
+final class UploadProjectAvatarResponseCreatorUserViaAppModel
+    extends UploadProjectAvatarResponseCreatorUserVia {
   final UploadProjectAvatarResponseCreatorUserViaApp value;
   const UploadProjectAvatarResponseCreatorUserViaAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseCreatorUserViaIntegrationModel
-  extends UploadProjectAvatarResponseCreatorUserVia {
+    extends UploadProjectAvatarResponseCreatorUserVia {
   final UploadProjectAvatarResponseCreatorUserViaIntegration value;
   const UploadProjectAvatarResponseCreatorUserViaIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -3,31 +3,38 @@
 
 part of 'feature_flags_create.dart';
 
-class CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType implements SdkJsonModel {
+class CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType
+    implements SdkJsonModel {
   final dynamic type;
 
-  const CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType({required this.type});
+  const CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType(
+      {required this.type});
 
-  CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType Function({dynamic type}) get copyWith => _copyWith;
+  CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType Function(
+      {dynamic type}) get copyWith => _copyWith;
 
   CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType(
-    type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType(
+        type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
+      );
 
-  factory CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType(
-    type: json['type'],
-  ), json);
+  factory CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType(
+            type: json['type'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-  };
+        'type': type,
+      };
 }
 
-class CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase implements SdkJsonModel {
+class CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase
+    implements SdkJsonModel {
   final dynamic type;
   final String kind;
   final String attribute;
@@ -48,28 +55,36 @@ class CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase implements SdkJso
     Object? type = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? attribute = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase(
-    type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-  );
+  }) =>
+      CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase(
+        type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+      );
 
-  factory CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase(
-    type: json['type'],
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-  ), json);
+  factory CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase(
+            type: json['type'],
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'kind': kind,
-    'attribute': attribute,
-  };
+        'type': type,
+        'kind': kind,
+        'attribute': attribute,
+      };
 }
 
-class CreateFlagSegmentRequestDataRulesItemOutcomeWithBase implements SdkJsonModel {
+class CreateFlagSegmentRequestDataRulesItemOutcomeWithBase
+    implements SdkJsonModel {
   final dynamic type;
   final CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase base;
   final double passPromille;
@@ -90,63 +105,81 @@ class CreateFlagSegmentRequestDataRulesItemOutcomeWithBase implements SdkJsonMod
     Object? type = sdkOmittedValue,
     Object? base = sdkOmittedValue,
     Object? passPromille = sdkOmittedValue,
-  }) => CreateFlagSegmentRequestDataRulesItemOutcomeWithBase(
-    type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
-    base: identical(
-      base,
-      sdkOmittedValue,
-    ) ? this.base : base as CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase,
-    passPromille: identical(passPromille, sdkOmittedValue) ? this.passPromille : passPromille as double,
-  );
+  }) =>
+      CreateFlagSegmentRequestDataRulesItemOutcomeWithBase(
+        type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
+        base: identical(
+          base,
+          sdkOmittedValue,
+        )
+            ? this.base
+            : base as CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase,
+        passPromille: identical(passPromille, sdkOmittedValue)
+            ? this.passPromille
+            : passPromille as double,
+      );
 
-  factory CreateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateFlagSegmentRequestDataRulesItemOutcomeWithBase(
-    type: json['type'],
-    base: sdkRequired<CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase>(
-      json['base'] != null
-        ? CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase.fromJson(json['base'] as Map<String, dynamic>)
-        : null,
-      'base',
-    ),
-    passPromille: sdkRequired<double>((json['passPromille'] as num?)?.toDouble(), 'passPromille'),
-  ), json);
+  factory CreateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateFlagSegmentRequestDataRulesItemOutcomeWithBase(
+            type: json['type'],
+            base: sdkRequired<
+                CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase>(
+              json['base'] != null
+                  ? CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseBase
+                      .fromJson(json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            passPromille: sdkRequired<double>(
+                (json['passPromille'] as num?)?.toDouble(), 'passPromille'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'base': base.toJson(),
-    'passPromille': passPromille,
-  };
+        'type': type,
+        'base': base.toJson(),
+        'passPromille': passPromille,
+      };
 }
 
 sealed class CreateFlagSegmentRequestDataRulesItemOutcome extends SdkUnion {
   const CreateFlagSegmentRequestDataRulesItemOutcome();
   factory CreateFlagSegmentRequestDataRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateFlagSegmentRequestDataRulesItemOutcome>(json, [
+      final closest =
+          sdkClosestMember<CreateFlagSegmentRequestDataRulesItemOutcome>(json, [
         () => CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel(
-          CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(json)
-        ),
+            CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(
+                json)),
         () => CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseModel(
-          CreateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(json)
-        ),
+            CreateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CreateFlagSegmentRequestDataRulesItemOutcome");
+    throw FormatException(
+        "No variant matched for CreateFlagSegmentRequestDataRulesItemOutcome");
   }
 }
 
 final class CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel
-  extends CreateFlagSegmentRequestDataRulesItemOutcome {
+    extends CreateFlagSegmentRequestDataRulesItemOutcome {
   final CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType value;
-  const CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseModel
-  extends CreateFlagSegmentRequestDataRulesItemOutcome {
+    extends CreateFlagSegmentRequestDataRulesItemOutcome {
   final CreateFlagSegmentRequestDataRulesItemOutcomeWithBase value;
   const CreateFlagSegmentRequestDataRulesItemOutcomeWithBaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

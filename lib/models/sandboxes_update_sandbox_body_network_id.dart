@@ -6,13 +6,17 @@ part of 'sandboxes_update.dart';
 sealed class UpdateSandboxBodyNetworkId extends SdkUnion {
   const UpdateSandboxBodyNetworkId();
   factory UpdateSandboxBodyNetworkId.fromJson(Object? json) {
-    if (json is String) { return UpdateSandboxBodyNetworkIdString(json); }
+    if (json is String) {
+      return UpdateSandboxBodyNetworkIdString(json);
+    }
     throw FormatException("No variant matched for UpdateSandboxBodyNetworkId");
   }
 }
 
-final class UpdateSandboxBodyNetworkIdString extends UpdateSandboxBodyNetworkId {
+final class UpdateSandboxBodyNetworkIdString
+    extends UpdateSandboxBodyNetworkId {
   final String value;
   const UpdateSandboxBodyNetworkIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

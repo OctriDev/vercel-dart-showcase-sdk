@@ -3,27 +3,37 @@
 
 part of 'project_routes_edit.dart';
 
-sealed class EditRouteResponseRouteRouteTransformsItemWithTargetArgs extends SdkUnion {
+sealed class EditRouteResponseRouteRouteTransformsItemWithTargetArgs
+    extends SdkUnion {
   const EditRouteResponseRouteRouteTransformsItemWithTargetArgs();
-  factory EditRouteResponseRouteRouteTransformsItemWithTargetArgs.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteTransformsItemWithTargetArgsString(json); }
-    if (json is List) {
-      return EditRouteResponseRouteRouteTransformsItemWithTargetArgsList(json.map((item) => item as String).toList());
+  factory EditRouteResponseRouteRouteTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
+    if (json is String) {
+      return EditRouteResponseRouteRouteTransformsItemWithTargetArgsString(
+          json);
     }
-    throw FormatException("No variant matched for EditRouteResponseRouteRouteTransformsItemWithTargetArgs");
+    if (json is List) {
+      return EditRouteResponseRouteRouteTransformsItemWithTargetArgsList(
+          json.map((item) => item as String).toList());
+    }
+    throw FormatException(
+        "No variant matched for EditRouteResponseRouteRouteTransformsItemWithTargetArgs");
   }
 }
 
 final class EditRouteResponseRouteRouteTransformsItemWithTargetArgsString
-  extends EditRouteResponseRouteRouteTransformsItemWithTargetArgs {
+    extends EditRouteResponseRouteRouteTransformsItemWithTargetArgs {
   final String value;
-  const EditRouteResponseRouteRouteTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const EditRouteResponseRouteRouteTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class EditRouteResponseRouteRouteTransformsItemWithTargetArgsList
-  extends EditRouteResponseRouteRouteTransformsItemWithTargetArgs {
+    extends EditRouteResponseRouteRouteTransformsItemWithTargetArgs {
   final List<String> value;
   const EditRouteResponseRouteRouteTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

@@ -3,25 +3,35 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-sealed class CancelDeploymentResponseGitSourceGithubLimitedRepoId extends SdkUnion {
+sealed class CancelDeploymentResponseGitSourceGithubLimitedRepoId
+    extends SdkUnion {
   const CancelDeploymentResponseGitSourceGithubLimitedRepoId();
-  factory CancelDeploymentResponseGitSourceGithubLimitedRepoId.fromJson(Object? json) {
-    if (json is String) { return CancelDeploymentResponseGitSourceGithubLimitedRepoIdString(json); }
-    if (json is num) { return CancelDeploymentResponseGitSourceGithubLimitedRepoIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CancelDeploymentResponseGitSourceGithubLimitedRepoId");
+  factory CancelDeploymentResponseGitSourceGithubLimitedRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CancelDeploymentResponseGitSourceGithubLimitedRepoIdString(json);
+    }
+    if (json is num) {
+      return CancelDeploymentResponseGitSourceGithubLimitedRepoIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseGitSourceGithubLimitedRepoId");
   }
 }
 
 final class CancelDeploymentResponseGitSourceGithubLimitedRepoIdString
-  extends CancelDeploymentResponseGitSourceGithubLimitedRepoId {
+    extends CancelDeploymentResponseGitSourceGithubLimitedRepoId {
   final String value;
   const CancelDeploymentResponseGitSourceGithubLimitedRepoIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseGitSourceGithubLimitedRepoIdDouble
-  extends CancelDeploymentResponseGitSourceGithubLimitedRepoId {
+    extends CancelDeploymentResponseGitSourceGithubLimitedRepoId {
   final double value;
   const CancelDeploymentResponseGitSourceGithubLimitedRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

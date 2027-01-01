@@ -3,9 +3,12 @@
 
 part of 'user.dart';
 
-class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy implements SdkJsonModel {
-  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy? legacy;
-  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin origin;
+class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy
+    implements SdkJsonModel {
+  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy?
+      legacy;
+  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin
+      origin;
   final String? ssoType;
   final String? teamId;
   final String? username;
@@ -19,8 +22,10 @@ class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy implement
   });
 
   UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy Function({
-    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy? legacy,
-    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin origin,
+    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy?
+        legacy,
+    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin
+        origin,
     String? ssoType,
     String? teamId,
     String? username,
@@ -32,108 +37,149 @@ class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy implement
     Object? ssoType = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy(
-    legacy: identical(
-      legacy,
-      sdkOmittedValue,
-    ) ? this.legacy : legacy as UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy?,
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin,
-    ssoType: identical(ssoType, sdkOmittedValue) ? this.ssoType : ssoType as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy(
+        legacy: identical(
+          legacy,
+          sdkOmittedValue,
+        )
+            ? this.legacy
+            : legacy
+                as UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy?,
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin
+                as UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin,
+        ssoType: identical(ssoType, sdkOmittedValue)
+            ? this.ssoType
+            : ssoType as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy(
-    legacy: json['legacy'] != null
-      ? UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy.fromJson(json['legacy'] as bool)
-      : null,
-    origin: sdkRequired<UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin>(
-      json['origin'] != null
-        ? UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    ssoType: json['ssoType'] as String?,
-    teamId: json['teamId'] as String?,
-    username: json['username'] as String?,
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    if (legacy case final value?) 'legacy': value.toJson(),
-    'origin': origin.toJson(),
-    if (ssoType case final value?) 'ssoType': value,
-    if (teamId case final value?) 'teamId': value,
-    if (username case final value?) 'username': value,
-  };
-}
-
-class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode implements SdkJsonModel {
-  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin origin;
-
-  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode({required this.origin});
-
-  UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode Function({
-    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin origin
-  }) get copyWith => _copyWith;
-
-  UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode _copyWith(
-    {Object? origin = sdkOmittedValue}
-  ) => UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode(
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin,
-  );
-
-  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode(
-    origin: sdkRequired<UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin>(
-      json['origin'] != null
-        ? UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy(
+            legacy: json['legacy'] != null
+                ? UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy
+                    .fromJson(json['legacy'] as bool)
+                : null,
+            origin: sdkRequired<
+                UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin>(
+              json['origin'] != null
+                  ? UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            ssoType: json['ssoType'] as String?,
+            teamId: json['teamId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'origin': origin.toJson(),
-  };
+        if (legacy case final value?) 'legacy': value.toJson(),
+        'origin': origin.toJson(),
+        if (ssoType case final value?) 'ssoType': value,
+        if (teamId case final value?) 'teamId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
-sealed class UserEventPayloadWithChoiceFactorsFactorsChoiceListItem extends SdkUnion {
+class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode
+    implements SdkJsonModel {
+  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+      origin;
+
+  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode(
+      {required this.origin});
+
+  UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode Function(
+      {UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+          origin}) get copyWith => _copyWith;
+
+  UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode
+      _copyWith({Object? origin = sdkOmittedValue}) =>
+          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode(
+            origin: identical(
+              origin,
+              sdkOmittedValue,
+            )
+                ? this.origin
+                : origin
+                    as UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin,
+          );
+
+  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode(
+            origin: sdkRequired<
+                UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin>(
+              json['origin'] != null
+                  ? UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'origin': origin.toJson(),
+      };
+}
+
+sealed class UserEventPayloadWithChoiceFactorsFactorsChoiceListItem
+    extends SdkUnion {
   const UserEventPayloadWithChoiceFactorsFactorsChoiceListItem();
-  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItem.fromJson(Object? json) {
+  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UserEventPayloadWithChoiceFactorsFactorsChoiceListItem>(json, [
+      final closest = sdkClosestMember<
+          UserEventPayloadWithChoiceFactorsFactorsChoiceListItem>(json, [
         () => UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy(
-          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy
+                .fromJson(json)),
         () => UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode(
-          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceFactorsFactorsChoiceListItem");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceFactorsFactorsChoiceListItem");
   }
 }
 
 final class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy
-  extends UserEventPayloadWithChoiceFactorsFactorsChoiceListItem {
+    extends UserEventPayloadWithChoiceFactorsFactorsChoiceListItem {
   final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy value;
-  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy(this.value);
-  @override Object? toJson() => value.toJson();
+  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode
-  extends UserEventPayloadWithChoiceFactorsFactorsChoiceListItem {
-  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode value;
-  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UserEventPayloadWithChoiceFactorsFactorsChoiceListItem {
+  final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode
+      value;
+  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

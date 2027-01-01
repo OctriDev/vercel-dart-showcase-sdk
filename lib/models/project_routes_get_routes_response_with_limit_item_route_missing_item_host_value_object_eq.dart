@@ -3,29 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq();
-  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqString(json); }
+  factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqString(
+          json);
+    }
     if (json is num) {
-      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqString
-  extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq {
+    extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq {
   final String value;
-  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqDouble
-  extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq {
+    extends GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq {
   final double value;
-  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

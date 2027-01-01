@@ -5,326 +5,430 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate
+          ._(value);
 
-  static const create = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate._('create');
-  static const update = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate._('update');
+  static const create =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate
+          ._('create');
+  static const update =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiDisabledPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate
+          ._(value);
 
-  static const create = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate._('create');
-  static const update = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate._('update');
+  static const create =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate
+          ._('create');
+  static const update =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiHiddenPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate
+          ._(value);
 
-  static const create = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate._('create');
-  static const update = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate._('update');
+  static const create =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate
+          ._('create');
+  static const update =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate
+          ._(value);
 
-  static const create = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate._('create');
-  static const update = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate._('update');
+  static const create =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate
+          ._('create');
+  static const update =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiDisabledPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate
+          ._(value);
 
-  static const create = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate._('create');
-  static const update = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate._('update');
+  static const create =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate
+          ._('create');
+  static const update =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiHiddenPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate
+          ._(value);
 
-  static const create = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate._('create');
-  static const update = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate._('update');
+  static const create =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate
+          ._('create');
+  static const update =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate
+          ._('update');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse
-      && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabledPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

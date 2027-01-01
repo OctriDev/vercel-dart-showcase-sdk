@@ -32,50 +32,69 @@ class UpdateProjectCheckResponseSourceIntegration implements SdkJsonModel {
     Object? integrationId = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => UpdateProjectCheckResponseSourceIntegration(
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String?,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UpdateProjectCheckResponseSourceIntegrationKind,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-  );
+  }) =>
+      UpdateProjectCheckResponseSourceIntegration(
+        externalResourceId: identical(
+          externalResourceId,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceId
+            : externalResourceId as String?,
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UpdateProjectCheckResponseSourceIntegrationKind,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+      );
 
-  factory UpdateProjectCheckResponseSourceIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectCheckResponseSourceIntegration(
-    externalResourceId: json['externalResourceId'] as String?,
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    kind: sdkRequired<UpdateProjectCheckResponseSourceIntegrationKind>(
-      json['kind'] != null ? UpdateProjectCheckResponseSourceIntegrationKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    resourceId: json['resourceId'] as String?,
-  ), json);
+  factory UpdateProjectCheckResponseSourceIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectCheckResponseSourceIntegration(
+            externalResourceId: json['externalResourceId'] as String?,
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            kind: sdkRequired<UpdateProjectCheckResponseSourceIntegrationKind>(
+              json['kind'] != null
+                  ? UpdateProjectCheckResponseSourceIntegrationKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            resourceId: json['resourceId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalResourceId case final value?) 'externalResourceId': value,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'kind': kind.toJson(),
-    if (resourceId case final value?) 'resourceId': value,
-  };
+        if (externalResourceId case final value?) 'externalResourceId': value,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'kind': kind.toJson(),
+        if (resourceId case final value?) 'resourceId': value,
+      };
 }
 
 class UpdateProjectCheckResponseSourceWebhook implements SdkJsonModel {
   final UpdateProjectCheckResponseSourceWebhookKind kind;
   final String? webhookId;
 
-  const UpdateProjectCheckResponseSourceWebhook({required this.kind, this.webhookId});
+  const UpdateProjectCheckResponseSourceWebhook(
+      {required this.kind, this.webhookId});
 
   UpdateProjectCheckResponseSourceWebhook Function({
     UpdateProjectCheckResponseSourceWebhookKind kind,
@@ -85,25 +104,36 @@ class UpdateProjectCheckResponseSourceWebhook implements SdkJsonModel {
   UpdateProjectCheckResponseSourceWebhook _copyWith({
     Object? kind = sdkOmittedValue,
     Object? webhookId = sdkOmittedValue,
-  }) => UpdateProjectCheckResponseSourceWebhook(
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UpdateProjectCheckResponseSourceWebhookKind,
-    webhookId: identical(webhookId, sdkOmittedValue) ? this.webhookId : webhookId as String?,
-  );
+  }) =>
+      UpdateProjectCheckResponseSourceWebhook(
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UpdateProjectCheckResponseSourceWebhookKind,
+        webhookId: identical(webhookId, sdkOmittedValue)
+            ? this.webhookId
+            : webhookId as String?,
+      );
 
-  factory UpdateProjectCheckResponseSourceWebhook.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectCheckResponseSourceWebhook(
-    kind: sdkRequired<UpdateProjectCheckResponseSourceWebhookKind>(
-      json['kind'] != null ? UpdateProjectCheckResponseSourceWebhookKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    webhookId: json['webhookId'] as String?,
-  ), json);
+  factory UpdateProjectCheckResponseSourceWebhook.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectCheckResponseSourceWebhook(
+            kind: sdkRequired<UpdateProjectCheckResponseSourceWebhookKind>(
+              json['kind'] != null
+                  ? UpdateProjectCheckResponseSourceWebhookKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            webhookId: json['webhookId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-    if (webhookId case final value?) 'webhookId': value,
-  };
+        'kind': kind.toJson(),
+        if (webhookId case final value?) 'webhookId': value,
+      };
 }
 
 class UpdateProjectCheckResponseSourceGitProvider implements SdkJsonModel {
@@ -127,39 +157,55 @@ class UpdateProjectCheckResponseSourceGitProvider implements SdkJsonModel {
     Object? externalCheckName = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => UpdateProjectCheckResponseSourceGitProvider(
-    externalCheckName: identical(
-      externalCheckName,
-      sdkOmittedValue,
-    ) ? this.externalCheckName : externalCheckName as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UpdateProjectCheckResponseSourceGitProviderKind,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UpdateProjectCheckResponseSourceGitProviderProvider,
-  );
+  }) =>
+      UpdateProjectCheckResponseSourceGitProvider(
+        externalCheckName: identical(
+          externalCheckName,
+          sdkOmittedValue,
+        )
+            ? this.externalCheckName
+            : externalCheckName as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UpdateProjectCheckResponseSourceGitProviderKind,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider as UpdateProjectCheckResponseSourceGitProviderProvider,
+      );
 
-  factory UpdateProjectCheckResponseSourceGitProvider.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectCheckResponseSourceGitProvider(
-    externalCheckName: sdkRequired<String>(json['externalCheckName'] as String?, 'externalCheckName'),
-    kind: sdkRequired<UpdateProjectCheckResponseSourceGitProviderKind>(
-      json['kind'] != null ? UpdateProjectCheckResponseSourceGitProviderKind.fromJson(json['kind'] as String) : null,
-      'kind',
-    ),
-    provider: sdkRequired<UpdateProjectCheckResponseSourceGitProviderProvider>(
-      json['provider'] != null
-        ? UpdateProjectCheckResponseSourceGitProviderProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-  ), json);
+  factory UpdateProjectCheckResponseSourceGitProvider.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectCheckResponseSourceGitProvider(
+            externalCheckName: sdkRequired<String>(
+                json['externalCheckName'] as String?, 'externalCheckName'),
+            kind: sdkRequired<UpdateProjectCheckResponseSourceGitProviderKind>(
+              json['kind'] != null
+                  ? UpdateProjectCheckResponseSourceGitProviderKind.fromJson(
+                      json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            provider: sdkRequired<
+                UpdateProjectCheckResponseSourceGitProviderProvider>(
+              json['provider'] != null
+                  ? UpdateProjectCheckResponseSourceGitProviderProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'externalCheckName': externalCheckName,
-    'kind': kind.toJson(),
-    'provider': provider.toJson(),
-  };
+        'externalCheckName': externalCheckName,
+        'kind': kind.toJson(),
+        'provider': provider.toJson(),
+      };
 }
 
 sealed class UpdateProjectCheckResponseSource extends SdkUnion {
@@ -168,33 +214,41 @@ sealed class UpdateProjectCheckResponseSource extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateProjectCheckResponseSource>(json, [
         () => UpdateProjectCheckResponseSourceIntegrationModel(
-          UpdateProjectCheckResponseSourceIntegration.fromJson(json)
-        ),
-        () => UpdateProjectCheckResponseSourceWebhookModel(UpdateProjectCheckResponseSourceWebhook.fromJson(json)),
+            UpdateProjectCheckResponseSourceIntegration.fromJson(json)),
+        () => UpdateProjectCheckResponseSourceWebhookModel(
+            UpdateProjectCheckResponseSourceWebhook.fromJson(json)),
         () => UpdateProjectCheckResponseSourceGitProviderModel(
-          UpdateProjectCheckResponseSourceGitProvider.fromJson(json)
-        ),
+            UpdateProjectCheckResponseSourceGitProvider.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateProjectCheckResponseSource");
+    throw FormatException(
+        "No variant matched for UpdateProjectCheckResponseSource");
   }
 }
 
-final class UpdateProjectCheckResponseSourceIntegrationModel extends UpdateProjectCheckResponseSource {
+final class UpdateProjectCheckResponseSourceIntegrationModel
+    extends UpdateProjectCheckResponseSource {
   final UpdateProjectCheckResponseSourceIntegration value;
   const UpdateProjectCheckResponseSourceIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectCheckResponseSourceWebhookModel extends UpdateProjectCheckResponseSource {
+final class UpdateProjectCheckResponseSourceWebhookModel
+    extends UpdateProjectCheckResponseSource {
   final UpdateProjectCheckResponseSourceWebhook value;
   const UpdateProjectCheckResponseSourceWebhookModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectCheckResponseSourceGitProviderModel extends UpdateProjectCheckResponseSource {
+final class UpdateProjectCheckResponseSourceGitProviderModel
+    extends UpdateProjectCheckResponseSource {
   final UpdateProjectCheckResponseSourceGitProvider value;
   const UpdateProjectCheckResponseSourceGitProviderModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

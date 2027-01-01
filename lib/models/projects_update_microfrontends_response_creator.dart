@@ -8,23 +8,27 @@ class UpdateMicrofrontendsResponseCreatorUserUser implements SdkJsonModel {
 
   const UpdateMicrofrontendsResponseCreatorUserUser({required this.id});
 
-  UpdateMicrofrontendsResponseCreatorUserUser Function({String id}) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseCreatorUserUser Function({String id})
+      get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseCreatorUserUser _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseCreatorUserUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+          {Object? id = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseCreatorUserUser(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorUserUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorUserUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorUserUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorUserUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
 class UpdateMicrofrontendsResponseCreatorUser implements SdkJsonModel {
@@ -32,7 +36,8 @@ class UpdateMicrofrontendsResponseCreatorUser implements SdkJsonModel {
   final UpdateMicrofrontendsResponseCreatorUserVia? via;
   final UpdateMicrofrontendsResponseCreatorUserUser user;
 
-  const UpdateMicrofrontendsResponseCreatorUser({required this.type, required this.via, required this.user});
+  const UpdateMicrofrontendsResponseCreatorUser(
+      {required this.type, required this.via, required this.user});
 
   UpdateMicrofrontendsResponseCreatorUser Function({
     UpdateMicrofrontendsResponseCreatorUserType type,
@@ -44,72 +49,99 @@ class UpdateMicrofrontendsResponseCreatorUser implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? via = sdkOmittedValue,
     Object? user = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseCreatorUser(
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateMicrofrontendsResponseCreatorUserType,
-    via: identical(via, sdkOmittedValue) ? this.via : via as UpdateMicrofrontendsResponseCreatorUserVia?,
-    user: identical(user, sdkOmittedValue) ? this.user : user as UpdateMicrofrontendsResponseCreatorUserUser,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseCreatorUser(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateMicrofrontendsResponseCreatorUserType,
+        via: identical(via, sdkOmittedValue)
+            ? this.via
+            : via as UpdateMicrofrontendsResponseCreatorUserVia?,
+        user: identical(user, sdkOmittedValue)
+            ? this.user
+            : user as UpdateMicrofrontendsResponseCreatorUserUser,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorUser(
-    type: sdkRequired<UpdateMicrofrontendsResponseCreatorUserType>(
-      json['type'] != null ? UpdateMicrofrontendsResponseCreatorUserType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    via: json['via'] != null ? UpdateMicrofrontendsResponseCreatorUserVia.fromJson(json['via']) : null,
-    user: sdkRequired<UpdateMicrofrontendsResponseCreatorUserUser>(
-      json['user'] != null
-        ? UpdateMicrofrontendsResponseCreatorUserUser.fromJson(json['user'] as Map<String, dynamic>)
-        : null,
-      'user',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorUser(
+            type: sdkRequired<UpdateMicrofrontendsResponseCreatorUserType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseCreatorUserType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            via: json['via'] != null
+                ? UpdateMicrofrontendsResponseCreatorUserVia.fromJson(
+                    json['via'])
+                : null,
+            user: sdkRequired<UpdateMicrofrontendsResponseCreatorUserUser>(
+              json['user'] != null
+                  ? UpdateMicrofrontendsResponseCreatorUserUser.fromJson(
+                      json['user'] as Map<String, dynamic>)
+                  : null,
+              'user',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'via': via?.toJson(),
-    'user': user.toJson(),
-  };
+        'type': type.toJson(),
+        'via': via?.toJson(),
+        'user': user.toJson(),
+      };
 }
 
 class UpdateMicrofrontendsResponseCreatorAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
-  const UpdateMicrofrontendsResponseCreatorAppApp({this.clientId, required this.id});
+  const UpdateMicrofrontendsResponseCreatorAppApp(
+      {this.clientId, required this.id});
 
-  UpdateMicrofrontendsResponseCreatorAppApp Function({String? clientId, String id}) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseCreatorAppApp Function(
+      {String? clientId, String id}) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseCreatorAppApp _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseCreatorAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseCreatorAppApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 class UpdateMicrofrontendsResponseCreatorApp implements SdkJsonModel {
   final UpdateMicrofrontendsResponseCreatorAppApp app;
   final UpdateMicrofrontendsResponseCreatorAppType type;
 
-  const UpdateMicrofrontendsResponseCreatorApp({required this.app, required this.type});
+  const UpdateMicrofrontendsResponseCreatorApp(
+      {required this.app, required this.type});
 
   UpdateMicrofrontendsResponseCreatorApp Function({
     UpdateMicrofrontendsResponseCreatorAppApp app,
@@ -119,33 +151,46 @@ class UpdateMicrofrontendsResponseCreatorApp implements SdkJsonModel {
   UpdateMicrofrontendsResponseCreatorApp _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseCreatorApp(
-    app: identical(app, sdkOmittedValue) ? this.app : app as UpdateMicrofrontendsResponseCreatorAppApp,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateMicrofrontendsResponseCreatorAppType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseCreatorApp(
+        app: identical(app, sdkOmittedValue)
+            ? this.app
+            : app as UpdateMicrofrontendsResponseCreatorAppApp,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateMicrofrontendsResponseCreatorAppType,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorApp(
-    app: sdkRequired<UpdateMicrofrontendsResponseCreatorAppApp>(
-      json['app'] != null
-        ? UpdateMicrofrontendsResponseCreatorAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<UpdateMicrofrontendsResponseCreatorAppType>(
-      json['type'] != null ? UpdateMicrofrontendsResponseCreatorAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorApp(
+            app: sdkRequired<UpdateMicrofrontendsResponseCreatorAppApp>(
+              json['app'] != null
+                  ? UpdateMicrofrontendsResponseCreatorAppApp.fromJson(
+                      json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<UpdateMicrofrontendsResponseCreatorAppType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseCreatorAppType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseCreatorIntegrationIntegration implements SdkJsonModel {
+class UpdateMicrofrontendsResponseCreatorIntegrationIntegration
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -162,29 +207,40 @@ class UpdateMicrofrontendsResponseCreatorIntegrationIntegration implements SdkJs
   UpdateMicrofrontendsResponseCreatorIntegrationIntegration _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseCreatorIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseCreatorIntegrationIntegration(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 class UpdateMicrofrontendsResponseCreatorIntegration implements SdkJsonModel {
   final UpdateMicrofrontendsResponseCreatorIntegrationIntegration integration;
   final UpdateMicrofrontendsResponseCreatorIntegrationType type;
 
-  const UpdateMicrofrontendsResponseCreatorIntegration({required this.integration, required this.type});
+  const UpdateMicrofrontendsResponseCreatorIntegration(
+      {required this.integration, required this.type});
 
   UpdateMicrofrontendsResponseCreatorIntegration Function({
     UpdateMicrofrontendsResponseCreatorIntegrationIntegration integration,
@@ -194,33 +250,48 @@ class UpdateMicrofrontendsResponseCreatorIntegration implements SdkJsonModel {
   UpdateMicrofrontendsResponseCreatorIntegration _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseCreatorIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    ) ? this.integration : integration as UpdateMicrofrontendsResponseCreatorIntegrationIntegration,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateMicrofrontendsResponseCreatorIntegrationType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseCreatorIntegration(
+        integration: identical(
+          integration,
+          sdkOmittedValue,
+        )
+            ? this.integration
+            : integration
+                as UpdateMicrofrontendsResponseCreatorIntegrationIntegration,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateMicrofrontendsResponseCreatorIntegrationType,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorIntegration(
-    integration: sdkRequired<UpdateMicrofrontendsResponseCreatorIntegrationIntegration>(
-      json['integration'] != null ? UpdateMicrofrontendsResponseCreatorIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<UpdateMicrofrontendsResponseCreatorIntegrationType>(
-      json['type'] != null ? UpdateMicrofrontendsResponseCreatorIntegrationType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorIntegration(
+            integration: sdkRequired<
+                UpdateMicrofrontendsResponseCreatorIntegrationIntegration>(
+              json['integration'] != null
+                  ? UpdateMicrofrontendsResponseCreatorIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type:
+                sdkRequired<UpdateMicrofrontendsResponseCreatorIntegrationType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseCreatorIntegrationType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class UpdateMicrofrontendsResponseCreatorSystem implements SdkJsonModel {
@@ -228,68 +299,90 @@ class UpdateMicrofrontendsResponseCreatorSystem implements SdkJsonModel {
 
   const UpdateMicrofrontendsResponseCreatorSystem({required this.type});
 
-  UpdateMicrofrontendsResponseCreatorSystem Function({
-    UpdateMicrofrontendsResponseCreatorSystemType type
-  }) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseCreatorSystem Function(
+          {UpdateMicrofrontendsResponseCreatorSystemType type})
+      get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseCreatorSystem _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseCreatorSystem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateMicrofrontendsResponseCreatorSystemType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      UpdateMicrofrontendsResponseCreatorSystem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateMicrofrontendsResponseCreatorSystemType,
+      );
 
-  factory UpdateMicrofrontendsResponseCreatorSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseCreatorSystem(
-    type: sdkRequired<UpdateMicrofrontendsResponseCreatorSystemType>(
-      json['type'] != null ? UpdateMicrofrontendsResponseCreatorSystemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseCreatorSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseCreatorSystem(
+            type: sdkRequired<UpdateMicrofrontendsResponseCreatorSystemType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseCreatorSystemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 sealed class UpdateMicrofrontendsResponseCreator extends SdkUnion {
   const UpdateMicrofrontendsResponseCreator();
   factory UpdateMicrofrontendsResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateMicrofrontendsResponseCreator>(json, [
-        () => UpdateMicrofrontendsResponseCreatorUserModel(UpdateMicrofrontendsResponseCreatorUser.fromJson(json)),
-        () => UpdateMicrofrontendsResponseCreatorAppModel(UpdateMicrofrontendsResponseCreatorApp.fromJson(json)),
+      final closest =
+          sdkClosestMember<UpdateMicrofrontendsResponseCreator>(json, [
+        () => UpdateMicrofrontendsResponseCreatorUserModel(
+            UpdateMicrofrontendsResponseCreatorUser.fromJson(json)),
+        () => UpdateMicrofrontendsResponseCreatorAppModel(
+            UpdateMicrofrontendsResponseCreatorApp.fromJson(json)),
         () => UpdateMicrofrontendsResponseCreatorIntegrationModel(
-          UpdateMicrofrontendsResponseCreatorIntegration.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseCreatorSystemModel(UpdateMicrofrontendsResponseCreatorSystem.fromJson(json)),
+            UpdateMicrofrontendsResponseCreatorIntegration.fromJson(json)),
+        () => UpdateMicrofrontendsResponseCreatorSystemModel(
+            UpdateMicrofrontendsResponseCreatorSystem.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseCreator");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseCreator");
   }
 }
 
-final class UpdateMicrofrontendsResponseCreatorUserModel extends UpdateMicrofrontendsResponseCreator {
+final class UpdateMicrofrontendsResponseCreatorUserModel
+    extends UpdateMicrofrontendsResponseCreator {
   final UpdateMicrofrontendsResponseCreatorUser value;
   const UpdateMicrofrontendsResponseCreatorUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseCreatorAppModel extends UpdateMicrofrontendsResponseCreator {
+final class UpdateMicrofrontendsResponseCreatorAppModel
+    extends UpdateMicrofrontendsResponseCreator {
   final UpdateMicrofrontendsResponseCreatorApp value;
   const UpdateMicrofrontendsResponseCreatorAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseCreatorIntegrationModel extends UpdateMicrofrontendsResponseCreator {
+final class UpdateMicrofrontendsResponseCreatorIntegrationModel
+    extends UpdateMicrofrontendsResponseCreator {
   final UpdateMicrofrontendsResponseCreatorIntegration value;
   const UpdateMicrofrontendsResponseCreatorIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateMicrofrontendsResponseCreatorSystemModel extends UpdateMicrofrontendsResponseCreator {
+final class UpdateMicrofrontendsResponseCreatorSystemModel
+    extends UpdateMicrofrontendsResponseCreator {
   final UpdateMicrofrontendsResponseCreatorSystem value;
   const UpdateMicrofrontendsResponseCreatorSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

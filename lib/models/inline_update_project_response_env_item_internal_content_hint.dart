@@ -11,7 +11,8 @@ class UpdateProjectResponseEnvItemInternalContentHint implements SdkJsonModel {
   final String encryptedValue;
   final UpdateProjectResponseEnvItemInternalContentHintType type;
 
-  const UpdateProjectResponseEnvItemInternalContentHint({required this.encryptedValue, required this.type});
+  const UpdateProjectResponseEnvItemInternalContentHint(
+      {required this.encryptedValue, required this.type});
 
   UpdateProjectResponseEnvItemInternalContentHint Function({
     String encryptedValue,
@@ -21,27 +22,38 @@ class UpdateProjectResponseEnvItemInternalContentHint implements SdkJsonModel {
   UpdateProjectResponseEnvItemInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItemInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseEnvItemInternalContentHintType,
-  );
+  }) =>
+      UpdateProjectResponseEnvItemInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseEnvItemInternalContentHintType,
+      );
 
-  factory UpdateProjectResponseEnvItemInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItemInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<UpdateProjectResponseEnvItemInternalContentHintType>(
-      json['type'] != null
-        ? UpdateProjectResponseEnvItemInternalContentHintType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseEnvItemInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItemInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<
+                UpdateProjectResponseEnvItemInternalContentHintType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemInternalContentHintType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }
 
 class UpdateProjectResponseEnvItem implements SdkJsonModel {
@@ -56,11 +68,14 @@ class UpdateProjectResponseEnvItem implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
   final UpdateProjectResponseEnvItemInternalContentHint? internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final UpdateProjectResponseEnvItemTarget? target;
@@ -68,6 +83,7 @@ class UpdateProjectResponseEnvItem implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final UpdateProjectResponseEnvItemVisibility? visibility;
@@ -146,111 +162,166 @@ class UpdateProjectResponseEnvItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
     Object? vsmValue = sdkOmittedValue,
-  }) => UpdateProjectResponseEnvItem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as UpdateProjectResponseEnvItemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as UpdateProjectResponseEnvItemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as UpdateProjectResponseEnvItemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as UpdateProjectResponseEnvItemTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseEnvItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as UpdateProjectResponseEnvItemVisibility?,
-    vsmValue: identical(vsmValue, sdkOmittedValue) ? this.vsmValue : vsmValue as String?,
-  );
+  }) =>
+      UpdateProjectResponseEnvItem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as UpdateProjectResponseEnvItemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as UpdateProjectResponseEnvItemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as UpdateProjectResponseEnvItemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as UpdateProjectResponseEnvItemTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseEnvItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as UpdateProjectResponseEnvItemVisibility?,
+        vsmValue: identical(vsmValue, sdkOmittedValue)
+            ? this.vsmValue
+            : vsmValue as String?,
+      );
 
   factory UpdateProjectResponseEnvItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseEnvItem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? UpdateProjectResponseEnvItemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? UpdateProjectResponseEnvItemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null ? UpdateProjectResponseEnvItemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? UpdateProjectResponseEnvItemTarget.fromJson(json['target']) : null,
-    type: sdkRequired<UpdateProjectResponseEnvItemType>(
-      json['type'] != null ? UpdateProjectResponseEnvItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? UpdateProjectResponseEnvItemVisibility.fromJson(json['visibility'] as String)
-      : null,
-    vsmValue: json['vsmValue'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseEnvItem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? UpdateProjectResponseEnvItemContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? UpdateProjectResponseEnvItemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? UpdateProjectResponseEnvItemInternalContentHint.fromJson(
+                    json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? UpdateProjectResponseEnvItemTarget.fromJson(json['target'])
+                : null,
+            type: sdkRequired<UpdateProjectResponseEnvItemType>(
+              json['type'] != null
+                  ? UpdateProjectResponseEnvItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? UpdateProjectResponseEnvItemVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+            vsmValue: json['vsmValue'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-    if (vsmValue case final value?) 'vsmValue': value,
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+        if (vsmValue case final value?) 'vsmValue': value,
+      };
 }
 
 class UpdateProjectResponseFeatures implements SdkJsonModel {
@@ -258,37 +329,46 @@ class UpdateProjectResponseFeatures implements SdkJsonModel {
 
   const UpdateProjectResponseFeatures({this.webAnalytics});
 
-  UpdateProjectResponseFeatures Function({
-    UpdateProjectResponseFeaturesWebAnalytics? webAnalytics
-  }) get copyWith => _copyWith;
+  UpdateProjectResponseFeatures Function(
+          {UpdateProjectResponseFeaturesWebAnalytics? webAnalytics})
+      get copyWith => _copyWith;
 
-  UpdateProjectResponseFeatures _copyWith({Object? webAnalytics = sdkOmittedValue}) => UpdateProjectResponseFeatures(
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as UpdateProjectResponseFeaturesWebAnalytics?,
-  );
+  UpdateProjectResponseFeatures _copyWith(
+          {Object? webAnalytics = sdkOmittedValue}) =>
+      UpdateProjectResponseFeatures(
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as UpdateProjectResponseFeaturesWebAnalytics?,
+      );
 
   factory UpdateProjectResponseFeatures.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseFeatures(
-    webAnalytics: json['webAnalytics'] != null
-      ? UpdateProjectResponseFeaturesWebAnalytics.fromJson(json['webAnalytics'] as bool)
-      : null,
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseFeatures(
+            webAnalytics: json['webAnalytics'] != null
+                ? UpdateProjectResponseFeaturesWebAnalytics.fromJson(
+                    json['webAnalytics'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }
 
 class UpdateProjectResponseGitComments implements SdkJsonModel {
   /// Whether the Vercel bot should comment on commits
   final UpdateProjectResponseGitCommentsOnCommit onCommit;
+
   /// Whether the Vercel bot should comment on PRs
   final UpdateProjectResponseGitCommentsOnPullRequest onPullRequest;
 
-  const UpdateProjectResponseGitComments({required this.onCommit, required this.onPullRequest});
+  const UpdateProjectResponseGitComments(
+      {required this.onCommit, required this.onPullRequest});
 
   UpdateProjectResponseGitComments Function({
     UpdateProjectResponseGitCommentsOnCommit onCommit,
@@ -298,45 +378,62 @@ class UpdateProjectResponseGitComments implements SdkJsonModel {
   UpdateProjectResponseGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => UpdateProjectResponseGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as UpdateProjectResponseGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    ) ? this.onPullRequest : onPullRequest as UpdateProjectResponseGitCommentsOnPullRequest,
-  );
+  }) =>
+      UpdateProjectResponseGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit as UpdateProjectResponseGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest as UpdateProjectResponseGitCommentsOnPullRequest,
+      );
 
-  factory UpdateProjectResponseGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseGitComments(
-    onCommit: sdkRequired<UpdateProjectResponseGitCommentsOnCommit>(
-      json['onCommit'] != null ? UpdateProjectResponseGitCommentsOnCommit.fromJson(json['onCommit'] as bool) : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<UpdateProjectResponseGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? UpdateProjectResponseGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory UpdateProjectResponseGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseGitComments(
+            onCommit: sdkRequired<UpdateProjectResponseGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? UpdateProjectResponseGitCommentsOnCommit.fromJson(
+                      json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest:
+                sdkRequired<UpdateProjectResponseGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? UpdateProjectResponseGitCommentsOnPullRequest.fromJson(
+                      json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
 /// commit status instead of individual statuses for each deployment.
-class UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus implements SdkJsonModel {
+class UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus
+    implements SdkJsonModel {
   /// Whether consolidated commit status is enabled.
-  final UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled;
+  final UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+      enabled;
+
   /// Whether to propagate individual deployment failures to the consolidated status.
-  final UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures;
+  final UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+      propagateFailures;
 
   const UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus({
     required this.enabled,
@@ -344,69 +441,91 @@ class UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus impleme
   });
 
   UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus Function({
-    UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled,
-    UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures,
+    UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+        enabled,
+    UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+        propagateFailures,
   }) get copyWith => _copyWith;
 
   UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? propagateFailures = sdkOmittedValue,
-  }) => UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled,
-    propagateFailures: identical(
-      propagateFailures,
-      sdkOmittedValue,
-    )
-      ? this.propagateFailures
-      : propagateFailures as UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
-  );
+  }) =>
+      UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled,
+        propagateFailures: identical(
+          propagateFailures,
+          sdkOmittedValue,
+        )
+            ? this.propagateFailures
+            : propagateFailures
+                as UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
+      );
 
-  factory UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: sdkRequired<UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
-      json['enabled'] != null
-        ? UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    propagateFailures: sdkRequired<UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
-      json['propagateFailures'] != null
-        ? UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(json['propagateFailures'] as bool)
-        : null,
-      'propagateFailures',
-    ),
-  ), json);
+  factory UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: sdkRequired<
+                UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
+              json['enabled'] != null
+                  ? UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            propagateFailures: sdkRequired<
+                UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
+              json['propagateFailures'] != null
+                  ? UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+                      .fromJson(json['propagateFailures'] as bool)
+                  : null,
+              'propagateFailures',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'propagateFailures': propagateFailures.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'propagateFailures': propagateFailures.toJson(),
+      };
 }
 
 class UpdateProjectResponseGitProviderOptions implements SdkJsonModel {
   /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
   /// commit status instead of individual statuses for each deployment.
-  final UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus;
+  final UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus?
+      consolidatedGitCommitStatus;
+
   /// Whether the Vercel bot should automatically create GitHub deployments
   /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should
   /// be used instead
-  final UpdateProjectResponseGitProviderOptionsCreateDeployments createDeployments;
+  final UpdateProjectResponseGitProviderOptionsCreateDeployments
+      createDeployments;
+
   /// Whether the Vercel bot should not automatically create GitHub repository-dispatch events on deployment events.
   /// https://vercel.com/docs/git/vercel-for-github#repository-dispatch-events - `true`: disable repository-dispatch
   /// events for this project (explicit override of the team setting). - `false`: enable repository-dispatch events for
   /// this project (explicit override of the team setting). - absent: inherit from
   /// `team.disableRepositoryDispatchEvents`.
-  final UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents;
+  final UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents?
+      disableRepositoryDispatchEvents;
+
   /// Whether Vercel should post commit statuses for this project. When omitted, commit statuses remain enabled.
   final UpdateProjectResponseGitProviderOptionsGitCommitStatus? gitCommitStatus;
+
   /// Whether the project requires commits to be signed & verified before deployments will be created. - `true`: require
   /// verified commits for this project (explicit override of the team setting). - `false`: do not require verified
   /// commits (explicit override of the team setting). - absent: inherit from `team.requireVerifiedCommits`.
-  final UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits;
+  final UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits?
+      requireVerifiedCommits;
 
   const UpdateProjectResponseGitProviderOptions({
     this.consolidatedGitCommitStatus,
@@ -417,11 +536,14 @@ class UpdateProjectResponseGitProviderOptions implements SdkJsonModel {
   });
 
   UpdateProjectResponseGitProviderOptions Function({
-    UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus,
+    UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus?
+        consolidatedGitCommitStatus,
     UpdateProjectResponseGitProviderOptionsCreateDeployments createDeployments,
-    UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents,
+    UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents?
+        disableRepositoryDispatchEvents,
     UpdateProjectResponseGitProviderOptionsGitCommitStatus? gitCommitStatus,
-    UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits,
+    UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits?
+        requireVerifiedCommits,
   }) get copyWith => _copyWith;
 
   UpdateProjectResponseGitProviderOptions _copyWith({
@@ -430,67 +552,92 @@ class UpdateProjectResponseGitProviderOptions implements SdkJsonModel {
     Object? disableRepositoryDispatchEvents = sdkOmittedValue,
     Object? gitCommitStatus = sdkOmittedValue,
     Object? requireVerifiedCommits = sdkOmittedValue,
-  }) => UpdateProjectResponseGitProviderOptions(
-    consolidatedGitCommitStatus: identical(
-      consolidatedGitCommitStatus,
-      sdkOmittedValue,
-    )
-      ? this.consolidatedGitCommitStatus
-      : consolidatedGitCommitStatus as UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus?,
-    createDeployments: identical(
-      createDeployments,
-      sdkOmittedValue,
-    ) ? this.createDeployments : createDeployments as UpdateProjectResponseGitProviderOptionsCreateDeployments,
-    disableRepositoryDispatchEvents: identical(
-      disableRepositoryDispatchEvents,
-      sdkOmittedValue,
-    )
-      ? this.disableRepositoryDispatchEvents
-      : disableRepositoryDispatchEvents as UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents?,
-    gitCommitStatus: identical(
-      gitCommitStatus,
-      sdkOmittedValue,
-    ) ? this.gitCommitStatus : gitCommitStatus as UpdateProjectResponseGitProviderOptionsGitCommitStatus?,
-    requireVerifiedCommits: identical(
-      requireVerifiedCommits,
-      sdkOmittedValue,
-    )
-      ? this.requireVerifiedCommits
-      : requireVerifiedCommits as UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits?,
-  );
+  }) =>
+      UpdateProjectResponseGitProviderOptions(
+        consolidatedGitCommitStatus: identical(
+          consolidatedGitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.consolidatedGitCommitStatus
+            : consolidatedGitCommitStatus
+                as UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus?,
+        createDeployments: identical(
+          createDeployments,
+          sdkOmittedValue,
+        )
+            ? this.createDeployments
+            : createDeployments
+                as UpdateProjectResponseGitProviderOptionsCreateDeployments,
+        disableRepositoryDispatchEvents: identical(
+          disableRepositoryDispatchEvents,
+          sdkOmittedValue,
+        )
+            ? this.disableRepositoryDispatchEvents
+            : disableRepositoryDispatchEvents
+                as UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents?,
+        gitCommitStatus: identical(
+          gitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.gitCommitStatus
+            : gitCommitStatus
+                as UpdateProjectResponseGitProviderOptionsGitCommitStatus?,
+        requireVerifiedCommits: identical(
+          requireVerifiedCommits,
+          sdkOmittedValue,
+        )
+            ? this.requireVerifiedCommits
+            : requireVerifiedCommits
+                as UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits?,
+      );
 
-  factory UpdateProjectResponseGitProviderOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseGitProviderOptions(
-    consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] != null
-      ? UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
-      json['consolidatedGitCommitStatus'] as Map<String, dynamic>
-    ) : null,
-    createDeployments: sdkRequired<UpdateProjectResponseGitProviderOptionsCreateDeployments>(
-      json['createDeployments'] != null
-        ? UpdateProjectResponseGitProviderOptionsCreateDeployments.fromJson(json['createDeployments'] as String)
-        : null,
-      'createDeployments',
-    ),
-    disableRepositoryDispatchEvents: json['disableRepositoryDispatchEvents'] != null
-      ? UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(
-      json['disableRepositoryDispatchEvents'] as bool
-    ) : null,
-    gitCommitStatus: json['gitCommitStatus'] != null
-      ? UpdateProjectResponseGitProviderOptionsGitCommitStatus.fromJson(json['gitCommitStatus'] as bool)
-      : null,
-    requireVerifiedCommits: json['requireVerifiedCommits'] != null
-      ? UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits.fromJson(json['requireVerifiedCommits'] as bool)
-      : null,
-  ), json);
+  factory UpdateProjectResponseGitProviderOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseGitProviderOptions(
+            consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] !=
+                    null
+                ? UpdateProjectResponseGitProviderOptionsConsolidatedGitCommitStatus
+                    .fromJson(json['consolidatedGitCommitStatus']
+                        as Map<String, dynamic>)
+                : null,
+            createDeployments: sdkRequired<
+                UpdateProjectResponseGitProviderOptionsCreateDeployments>(
+              json['createDeployments'] != null
+                  ? UpdateProjectResponseGitProviderOptionsCreateDeployments
+                      .fromJson(json['createDeployments'] as String)
+                  : null,
+              'createDeployments',
+            ),
+            disableRepositoryDispatchEvents: json[
+                        'disableRepositoryDispatchEvents'] !=
+                    null
+                ? UpdateProjectResponseGitProviderOptionsDisableRepositoryDispatchEvents
+                    .fromJson(json['disableRepositoryDispatchEvents'] as bool)
+                : null,
+            gitCommitStatus: json['gitCommitStatus'] != null
+                ? UpdateProjectResponseGitProviderOptionsGitCommitStatus
+                    .fromJson(json['gitCommitStatus'] as bool)
+                : null,
+            requireVerifiedCommits: json['requireVerifiedCommits'] != null
+                ? UpdateProjectResponseGitProviderOptionsRequireVerifiedCommits
+                    .fromJson(json['requireVerifiedCommits'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (consolidatedGitCommitStatus case final value?) 'consolidatedGitCommitStatus': value.toJson(),
-    'createDeployments': createDeployments.toJson(),
-    if (disableRepositoryDispatchEvents case final value?) 'disableRepositoryDispatchEvents': value.toJson(),
-    if (gitCommitStatus case final value?) 'gitCommitStatus': value.toJson(),
-    if (requireVerifiedCommits case final value?) 'requireVerifiedCommits': value.toJson(),
-  };
+        if (consolidatedGitCommitStatus case final value?)
+          'consolidatedGitCommitStatus': value.toJson(),
+        'createDeployments': createDeployments.toJson(),
+        if (disableRepositoryDispatchEvents case final value?)
+          'disableRepositoryDispatchEvents': value.toJson(),
+        if (gitCommitStatus case final value?)
+          'gitCommitStatus': value.toJson(),
+        if (requireVerifiedCommits case final value?)
+          'requireVerifiedCommits': value.toJson(),
+      };
 }
 
 class UpdateProjectResponseIpBucketsItem implements SdkJsonModel {
@@ -498,7 +645,8 @@ class UpdateProjectResponseIpBucketsItem implements SdkJsonModel {
   final UpdateProjectResponseIpBucketsItemDefault? default_;
   final double? supportUntil;
 
-  const UpdateProjectResponseIpBucketsItem({required this.bucket, this.default_, this.supportUntil});
+  const UpdateProjectResponseIpBucketsItem(
+      {required this.bucket, this.default_, this.supportUntil});
 
   UpdateProjectResponseIpBucketsItem Function({
     String bucket,
@@ -510,28 +658,38 @@ class UpdateProjectResponseIpBucketsItem implements SdkJsonModel {
     Object? bucket = sdkOmittedValue,
     Object? default_ = sdkOmittedValue,
     Object? supportUntil = sdkOmittedValue,
-  }) => UpdateProjectResponseIpBucketsItem(
-    bucket: identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
-    default_: identical(
-      default_,
-      sdkOmittedValue,
-    ) ? this.default_ : default_ as UpdateProjectResponseIpBucketsItemDefault?,
-    supportUntil: identical(supportUntil, sdkOmittedValue) ? this.supportUntil : supportUntil as double?,
-  );
+  }) =>
+      UpdateProjectResponseIpBucketsItem(
+        bucket:
+            identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
+        default_: identical(
+          default_,
+          sdkOmittedValue,
+        )
+            ? this.default_
+            : default_ as UpdateProjectResponseIpBucketsItemDefault?,
+        supportUntil: identical(supportUntil, sdkOmittedValue)
+            ? this.supportUntil
+            : supportUntil as double?,
+      );
 
-  factory UpdateProjectResponseIpBucketsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseIpBucketsItem(
-    bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
-    default_: json['default'] != null
-      ? UpdateProjectResponseIpBucketsItemDefault.fromJson(json['default'] as bool)
-      : null,
-    supportUntil: (json['supportUntil'] as num?)?.toDouble(),
-  ), json);
+  factory UpdateProjectResponseIpBucketsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseIpBucketsItem(
+            bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
+            default_: json['default'] != null
+                ? UpdateProjectResponseIpBucketsItemDefault.fromJson(
+                    json['default'] as bool)
+                : null,
+            supportUntil: (json['supportUntil'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bucket': bucket,
-    if (default_ case final value?) 'default': value.toJson(),
-    if (supportUntil case final value?) 'supportUntil': value,
-  };
+        'bucket': bucket,
+        if (default_ case final value?) 'default': value.toJson(),
+        if (supportUntil case final value?) 'supportUntil': value,
+      };
 }

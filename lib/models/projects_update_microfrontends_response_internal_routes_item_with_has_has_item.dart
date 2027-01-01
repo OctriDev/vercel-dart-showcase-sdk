@@ -3,36 +3,44 @@
 
 part of 'projects_update_microfrontends.dart';
 
-class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
+class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue
+    implements SdkJsonModel {
   final String eq;
 
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue({required this.eq});
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue(
+      {required this.eq});
 
-  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue Function(
-    {String eq}
-  ) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
-class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey key;
-  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType type;
-  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue value;
+class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey
+      key;
+  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType
+      type;
+  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue
+      value;
 
   const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader({
     required this.key,
@@ -43,87 +51,117 @@ class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader impleme
   UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader Function({
     UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey key,
     UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType type,
-    UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue value,
+    UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue
+        value,
   }) get copyWith => _copyWith;
 
   UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader(
+        key: identical(
+          key,
+          sdkOmittedValue,
+        )
+            ? this.key
+            : key
+                as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue,
+      );
 
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader(
-    key: sdkRequired<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey>(
-      json['key'] != null
-        ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey.fromJson(json['key'] as String)
-        : null,
-      'key',
-    ),
-    type: sdkRequired<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue>(
-      json['value'] != null
-        ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader(
+            key: sdkRequired<
+                UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey>(
+              json['key'] != null
+                  ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderKey
+                      .fromJson(json['key'] as String)
+                  : null,
+              'key',
+            ),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue>(
+              json['value'] != null
+                  ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'key': key.toJson(),
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue implements SdkJsonModel {
+class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue
+    implements SdkJsonModel {
   final String eq;
 
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue({required this.eq});
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue(
+      {required this.eq});
 
-  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue Function({String eq}) get copyWith => _copyWith;
+  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
-class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType type;
-  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue value;
+class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType
+      type;
+  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue
+      value;
 
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost({required this.type, required this.value});
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost(
+      {required this.type, required this.value});
 
   UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost Function({
     UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType type,
@@ -133,68 +171,94 @@ class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost implement
   UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost(
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue,
+      );
 
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost(
-    type: sdkRequired<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue>(
-      json['value'] != null
-        ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost(
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue>(
+              json['value'] != null
+                  ? UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-sealed class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem();
-  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
+  factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem>(json, [
+      final closest = sdkClosestMember<
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem>(json, [
         () => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel(
-          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(
-          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader
+                .fromJson(json)),
+        () =>
+            UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(
+                UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem");
   }
 }
 
 final class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel
-  extends UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem {
-  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader value;
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem {
+  final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader
+      value;
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel
-  extends UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem {
+    extends UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem {
   final UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost value;
-  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

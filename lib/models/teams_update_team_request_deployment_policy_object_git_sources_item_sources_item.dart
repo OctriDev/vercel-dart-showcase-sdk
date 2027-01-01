@@ -3,8 +3,10 @@
 
 part of 'teams.dart';
 
-class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg implements SdkJsonModel {
-  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider provider;
+class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg
+    implements SdkJsonModel {
+  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider
+      provider;
   final String org;
   final String? repo;
 
@@ -14,47 +16,62 @@ class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg im
     this.repo,
   });
 
-  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg Function({
-    UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider provider,
+  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg
+      Function({
+    UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider
+        provider,
     String org,
     String? repo,
   }) get copyWith => _copyWith;
 
-  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg _copyWith({
+  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg
+      _copyWith({
     Object? provider = sdkOmittedValue,
     Object? org = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
-  }) => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg(
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-  );
+  }) =>
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg(
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider,
+            org: identical(org, sdkOmittedValue) ? this.org : org as String,
+            repo:
+                identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+          );
 
-  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg(
-    provider: sdkRequired<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider>(
-      json['provider'] != null
-        ? UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    repo: json['repo'] as String?,
-  ), json);
+  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg(
+            provider: sdkRequired<
+                UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider>(
+              json['provider'] != null
+                  ? UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            repo: json['repo'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'provider': provider.toJson(),
-    'org': org,
-    if (repo case final value?) 'repo': value,
-  };
+        'provider': provider.toJson(),
+        'org': org,
+        if (repo case final value?) 'repo': value,
+      };
 }
 
-class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab implements SdkJsonModel {
-  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider provider;
+class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab
+    implements SdkJsonModel {
+  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider
+      provider;
   final String namespace;
   final String? project;
 
@@ -64,73 +81,103 @@ class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab imp
     this.project,
   });
 
-  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab Function({
-    UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider provider,
+  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab
+      Function({
+    UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider
+        provider,
     String namespace,
     String? project,
   }) get copyWith => _copyWith;
 
-  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab _copyWith({
+  UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab
+      _copyWith({
     Object? provider = sdkOmittedValue,
     Object? namespace = sdkOmittedValue,
     Object? project = sdkOmittedValue,
-  }) => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab(
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider,
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-  );
+  }) =>
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab(
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider,
+            namespace: identical(namespace, sdkOmittedValue)
+                ? this.namespace
+                : namespace as String,
+            project: identical(project, sdkOmittedValue)
+                ? this.project
+                : project as String?,
+          );
 
-  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab(
-    provider: sdkRequired<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider>(
-      json['provider'] != null
-        ? UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    project: json['project'] as String?,
-  ), json);
+  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab(
+            provider: sdkRequired<
+                UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider>(
+              json['provider'] != null
+                  ? UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            project: json['project'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'provider': provider.toJson(),
-    'namespace': namespace,
-    if (project case final value?) 'project': value,
-  };
+        'provider': provider.toJson(),
+        'namespace': namespace,
+        if (project case final value?) 'project': value,
+      };
 }
 
-sealed class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem extends SdkUnion {
+sealed class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem
+    extends SdkUnion {
   const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem();
-  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem.fromJson(Object? json) {
+  factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>(json, [
+      final closest = sdkClosestMember<
+              UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>(
+          json, [
         () => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(
-          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json)
-        ),
+            UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg
+                .fromJson(json)),
         () => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(
-          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json)
-        ),
+            UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem");
+    throw FormatException(
+        "No variant matched for UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem");
   }
 }
 
 final class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel
-  extends UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem {
-  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg value;
-  const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem {
+  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg
+      value;
+  const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel
-  extends UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem {
-  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab value;
-  const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem {
+  final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab
+      value;
+  const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

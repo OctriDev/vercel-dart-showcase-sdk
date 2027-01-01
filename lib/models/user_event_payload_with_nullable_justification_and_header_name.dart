@@ -4,7 +4,8 @@
 part of 'user.dart';
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithNullableJustificationAndHeaderName implements SdkJsonModel {
+class UserEventPayloadWithNullableJustificationAndHeaderName
+    implements SdkJsonModel {
   final String headerName;
   final String? justification;
   final String previousStatus;
@@ -29,34 +30,50 @@ class UserEventPayloadWithNullableJustificationAndHeaderName implements SdkJsonM
     Object? justification = sdkOmittedValue,
     Object? previousStatus = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => UserEventPayloadWithNullableJustificationAndHeaderName(
-    headerName: identical(headerName, sdkOmittedValue) ? this.headerName : headerName as String,
-    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String?,
-    previousStatus: identical(previousStatus, sdkOmittedValue) ? this.previousStatus : previousStatus as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      UserEventPayloadWithNullableJustificationAndHeaderName(
+        headerName: identical(headerName, sdkOmittedValue)
+            ? this.headerName
+            : headerName as String,
+        justification: identical(justification, sdkOmittedValue)
+            ? this.justification
+            : justification as String?,
+        previousStatus: identical(previousStatus, sdkOmittedValue)
+            ? this.previousStatus
+            : previousStatus as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory UserEventPayloadWithNullableJustificationAndHeaderName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNullableJustificationAndHeaderName(
-    headerName: sdkRequired<String>(json['headerName'] as String?, 'headerName'),
-    justification: json['justification'] as String?,
-    previousStatus: sdkRequired<String>(json['previousStatus'] as String?, 'previousStatus'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory UserEventPayloadWithNullableJustificationAndHeaderName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNullableJustificationAndHeaderName(
+            headerName: sdkRequired<String>(
+                json['headerName'] as String?, 'headerName'),
+            justification: json['justification'] as String?,
+            previousStatus: sdkRequired<String>(
+                json['previousStatus'] as String?, 'previousStatus'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'headerName': headerName,
-    'justification': justification,
-    'previousStatus': previousStatus,
-    'projectId': projectId,
-  };
+        'headerName': headerName,
+        'justification': justification,
+        'previousStatus': previousStatus,
+        'projectId': projectId,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithConnectSrcCount implements SdkJsonModel {
   final double connectSrcCount;
-  final UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared? connectSrcNormalizationRulesCleared;
+  final UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared?
+      connectSrcNormalizationRulesCleared;
   final double connectSrcOriginCount;
   final double? connectSrcUserNormalizationRuleCount;
   final double deletedCount;
@@ -79,7 +96,8 @@ class UserEventPayloadWithConnectSrcCount implements SdkJsonModel {
 
   UserEventPayloadWithConnectSrcCount Function({
     double connectSrcCount,
-    UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared? connectSrcNormalizationRulesCleared,
+    UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared?
+        connectSrcNormalizationRulesCleared,
     double connectSrcOriginCount,
     double? connectSrcUserNormalizationRuleCount,
     double deletedCount,
@@ -99,60 +117,95 @@ class UserEventPayloadWithConnectSrcCount implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? scriptCount = sdkOmittedValue,
-  }) => UserEventPayloadWithConnectSrcCount(
-    connectSrcCount: identical(connectSrcCount, sdkOmittedValue) ? this.connectSrcCount : connectSrcCount as double,
-    connectSrcNormalizationRulesCleared: identical(
-      connectSrcNormalizationRulesCleared,
-      sdkOmittedValue,
-    )
-      ? this.connectSrcNormalizationRulesCleared
-      : connectSrcNormalizationRulesCleared as UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared?,
-    connectSrcOriginCount: identical(
-      connectSrcOriginCount,
-      sdkOmittedValue,
-    ) ? this.connectSrcOriginCount : connectSrcOriginCount as double,
-    connectSrcUserNormalizationRuleCount: identical(
-      connectSrcUserNormalizationRuleCount,
-      sdkOmittedValue,
-    ) ? this.connectSrcUserNormalizationRuleCount : connectSrcUserNormalizationRuleCount as double?,
-    deletedCount: identical(deletedCount, sdkOmittedValue) ? this.deletedCount : deletedCount as double,
-    headerCount: identical(headerCount, sdkOmittedValue) ? this.headerCount : headerCount as double,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    scriptCount: identical(scriptCount, sdkOmittedValue) ? this.scriptCount : scriptCount as double,
-  );
+  }) =>
+      UserEventPayloadWithConnectSrcCount(
+        connectSrcCount: identical(connectSrcCount, sdkOmittedValue)
+            ? this.connectSrcCount
+            : connectSrcCount as double,
+        connectSrcNormalizationRulesCleared: identical(
+          connectSrcNormalizationRulesCleared,
+          sdkOmittedValue,
+        )
+            ? this.connectSrcNormalizationRulesCleared
+            : connectSrcNormalizationRulesCleared
+                as UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared?,
+        connectSrcOriginCount: identical(
+          connectSrcOriginCount,
+          sdkOmittedValue,
+        )
+            ? this.connectSrcOriginCount
+            : connectSrcOriginCount as double,
+        connectSrcUserNormalizationRuleCount: identical(
+          connectSrcUserNormalizationRuleCount,
+          sdkOmittedValue,
+        )
+            ? this.connectSrcUserNormalizationRuleCount
+            : connectSrcUserNormalizationRuleCount as double?,
+        deletedCount: identical(deletedCount, sdkOmittedValue)
+            ? this.deletedCount
+            : deletedCount as double,
+        headerCount: identical(headerCount, sdkOmittedValue)
+            ? this.headerCount
+            : headerCount as double,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        scriptCount: identical(scriptCount, sdkOmittedValue)
+            ? this.scriptCount
+            : scriptCount as double,
+      );
 
-  factory UserEventPayloadWithConnectSrcCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithConnectSrcCount(
-    connectSrcCount: sdkRequired<double>((json['connectSrcCount'] as num?)?.toDouble(), 'connectSrcCount'),
-    connectSrcNormalizationRulesCleared: json['connectSrcNormalizationRulesCleared'] != null
-      ? UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared.fromJson(
-      json['connectSrcNormalizationRulesCleared'] as bool
-    ) : null,
-    connectSrcOriginCount: sdkRequired<double>(
-      (json['connectSrcOriginCount'] as num?)?.toDouble(),
-      'connectSrcOriginCount',
-    ),
-    connectSrcUserNormalizationRuleCount: (json['connectSrcUserNormalizationRuleCount'] as num?)?.toDouble(),
-    deletedCount: sdkRequired<double>((json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
-    headerCount: sdkRequired<double>((json['headerCount'] as num?)?.toDouble(), 'headerCount'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    scriptCount: sdkRequired<double>((json['scriptCount'] as num?)?.toDouble(), 'scriptCount'),
-  ), json);
+  factory UserEventPayloadWithConnectSrcCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithConnectSrcCount(
+            connectSrcCount: sdkRequired<double>(
+                (json['connectSrcCount'] as num?)?.toDouble(),
+                'connectSrcCount'),
+            connectSrcNormalizationRulesCleared: json[
+                        'connectSrcNormalizationRulesCleared'] !=
+                    null
+                ? UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared
+                    .fromJson(
+                        json['connectSrcNormalizationRulesCleared'] as bool)
+                : null,
+            connectSrcOriginCount: sdkRequired<double>(
+              (json['connectSrcOriginCount'] as num?)?.toDouble(),
+              'connectSrcOriginCount',
+            ),
+            connectSrcUserNormalizationRuleCount:
+                (json['connectSrcUserNormalizationRuleCount'] as num?)
+                    ?.toDouble(),
+            deletedCount: sdkRequired<double>(
+                (json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
+            headerCount: sdkRequired<double>(
+                (json['headerCount'] as num?)?.toDouble(), 'headerCount'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            scriptCount: sdkRequired<double>(
+                (json['scriptCount'] as num?)?.toDouble(), 'scriptCount'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectSrcCount': connectSrcCount,
-    if (connectSrcNormalizationRulesCleared case final value?) 'connectSrcNormalizationRulesCleared': value.toJson(),
-    'connectSrcOriginCount': connectSrcOriginCount,
-    if (connectSrcUserNormalizationRuleCount case final value?) 'connectSrcUserNormalizationRuleCount': value,
-    'deletedCount': deletedCount,
-    'headerCount': headerCount,
-    'projectId': projectId,
-    'projectName': projectName,
-    'scriptCount': scriptCount,
-  };
+        'connectSrcCount': connectSrcCount,
+        if (connectSrcNormalizationRulesCleared case final value?)
+          'connectSrcNormalizationRulesCleared': value.toJson(),
+        'connectSrcOriginCount': connectSrcOriginCount,
+        if (connectSrcUserNormalizationRuleCount case final value?)
+          'connectSrcUserNormalizationRuleCount': value,
+        'deletedCount': deletedCount,
+        'headerCount': headerCount,
+        'projectId': projectId,
+        'projectName': projectName,
+        'scriptCount': scriptCount,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -189,39 +242,60 @@ class UserEventPayloadWithApprovalScope implements SdkJsonModel {
     Object? previousStatus = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithApprovalScope(
-    approvalScope: identical(
-      approvalScope,
-      sdkOmittedValue,
-    ) ? this.approvalScope : approvalScope as UserEventPayloadWithApprovalScopeApprovalScope?,
-    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UserEventPayloadWithApprovalScopeKind?,
-    previousStatus: identical(previousStatus, sdkOmittedValue) ? this.previousStatus : previousStatus as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadWithApprovalScope(
+        approvalScope: identical(
+          approvalScope,
+          sdkOmittedValue,
+        )
+            ? this.approvalScope
+            : approvalScope as UserEventPayloadWithApprovalScopeApprovalScope?,
+        justification: identical(justification, sdkOmittedValue)
+            ? this.justification
+            : justification as String,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UserEventPayloadWithApprovalScopeKind?,
+        previousStatus: identical(previousStatus, sdkOmittedValue)
+            ? this.previousStatus
+            : previousStatus as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadWithApprovalScope.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithApprovalScope(
-    approvalScope: json['approvalScope'] != null
-      ? UserEventPayloadWithApprovalScopeApprovalScope.fromJson(json['approvalScope'] as String)
-      : null,
-    justification: sdkRequired<String>(json['justification'] as String?, 'justification'),
-    kind: json['kind'] != null ? UserEventPayloadWithApprovalScopeKind.fromJson(json['kind'] as String) : null,
-    previousStatus: sdkRequired<String>(json['previousStatus'] as String?, 'previousStatus'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadWithApprovalScope.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithApprovalScope(
+            approvalScope: json['approvalScope'] != null
+                ? UserEventPayloadWithApprovalScopeApprovalScope.fromJson(
+                    json['approvalScope'] as String)
+                : null,
+            justification: sdkRequired<String>(
+                json['justification'] as String?, 'justification'),
+            kind: json['kind'] != null
+                ? UserEventPayloadWithApprovalScopeKind.fromJson(
+                    json['kind'] as String)
+                : null,
+            previousStatus: sdkRequired<String>(
+                json['previousStatus'] as String?, 'previousStatus'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (approvalScope case final value?) 'approvalScope': value.toJson(),
-    'justification': justification,
-    if (kind case final value?) 'kind': value.toJson(),
-    'previousStatus': previousStatus,
-    'projectId': projectId,
-    'url': url,
-  };
+        if (approvalScope case final value?) 'approvalScope': value.toJson(),
+        'justification': justification,
+        if (kind case final value?) 'kind': value.toJson(),
+        'previousStatus': previousStatus,
+        'projectId': projectId,
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -230,7 +304,8 @@ class UserEventPayloadScript implements SdkJsonModel {
   final String resourceUrl;
   final UserEventPayloadScriptType type;
 
-  const UserEventPayloadScript({required this.projectId, required this.resourceUrl, required this.type});
+  const UserEventPayloadScript(
+      {required this.projectId, required this.resourceUrl, required this.type});
 
   UserEventPayloadScript Function({
     String projectId,
@@ -242,27 +317,41 @@ class UserEventPayloadScript implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? resourceUrl = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadScript(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    resourceUrl: identical(resourceUrl, sdkOmittedValue) ? this.resourceUrl : resourceUrl as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadScriptType,
-  );
+  }) =>
+      UserEventPayloadScript(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        resourceUrl: identical(resourceUrl, sdkOmittedValue)
+            ? this.resourceUrl
+            : resourceUrl as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadScriptType,
+      );
 
-  factory UserEventPayloadScript.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadScript(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    resourceUrl: sdkRequired<String>(json['resourceUrl'] as String?, 'resourceUrl'),
-    type: sdkRequired<UserEventPayloadScriptType>(
-      json['type'] != null ? UserEventPayloadScriptType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadScript.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadScript(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            resourceUrl: sdkRequired<String>(
+                json['resourceUrl'] as String?, 'resourceUrl'),
+            type: sdkRequired<UserEventPayloadScriptType>(
+              json['type'] != null
+                  ? UserEventPayloadScriptType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'resourceUrl': resourceUrl,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'resourceUrl': resourceUrl,
+        'type': type.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -271,7 +360,8 @@ class UserEventPayloadHeader implements SdkJsonModel {
   final String projectId;
   final UserEventPayloadHeaderType type;
 
-  const UserEventPayloadHeader({required this.headerName, required this.projectId, required this.type});
+  const UserEventPayloadHeader(
+      {required this.headerName, required this.projectId, required this.type});
 
   UserEventPayloadHeader Function({
     String headerName,
@@ -283,27 +373,41 @@ class UserEventPayloadHeader implements SdkJsonModel {
     Object? headerName = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadHeader(
-    headerName: identical(headerName, sdkOmittedValue) ? this.headerName : headerName as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadHeaderType,
-  );
+  }) =>
+      UserEventPayloadHeader(
+        headerName: identical(headerName, sdkOmittedValue)
+            ? this.headerName
+            : headerName as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadHeaderType,
+      );
 
-  factory UserEventPayloadHeader.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadHeader(
-    headerName: sdkRequired<String>(json['headerName'] as String?, 'headerName'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<UserEventPayloadHeaderType>(
-      json['type'] != null ? UserEventPayloadHeaderType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadHeader.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadHeader(
+            headerName: sdkRequired<String>(
+                json['headerName'] as String?, 'headerName'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<UserEventPayloadHeaderType>(
+              json['type'] != null
+                  ? UserEventPayloadHeaderType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'headerName': headerName,
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'headerName': headerName,
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -312,7 +416,8 @@ class UserEventPayloadConnectSrc implements SdkJsonModel {
   final String resourceUrl;
   final UserEventPayloadConnectSrcType type;
 
-  const UserEventPayloadConnectSrc({required this.projectId, required this.resourceUrl, required this.type});
+  const UserEventPayloadConnectSrc(
+      {required this.projectId, required this.resourceUrl, required this.type});
 
   UserEventPayloadConnectSrc Function({
     String projectId,
@@ -324,27 +429,42 @@ class UserEventPayloadConnectSrc implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? resourceUrl = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadConnectSrc(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    resourceUrl: identical(resourceUrl, sdkOmittedValue) ? this.resourceUrl : resourceUrl as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPayloadConnectSrcType,
-  );
+  }) =>
+      UserEventPayloadConnectSrc(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        resourceUrl: identical(resourceUrl, sdkOmittedValue)
+            ? this.resourceUrl
+            : resourceUrl as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPayloadConnectSrcType,
+      );
 
-  factory UserEventPayloadConnectSrc.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadConnectSrc(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    resourceUrl: sdkRequired<String>(json['resourceUrl'] as String?, 'resourceUrl'),
-    type: sdkRequired<UserEventPayloadConnectSrcType>(
-      json['type'] != null ? UserEventPayloadConnectSrcType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadConnectSrc.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadConnectSrc(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            resourceUrl: sdkRequired<String>(
+                json['resourceUrl'] as String?, 'resourceUrl'),
+            type: sdkRequired<UserEventPayloadConnectSrcType>(
+              json['type'] != null
+                  ? UserEventPayloadConnectSrcType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'resourceUrl': resourceUrl,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'resourceUrl': resourceUrl,
+        'type': type.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -381,32 +501,51 @@ class UserEventPayloadWithOptionalHeaderName implements SdkJsonModel {
     Object? previousStatus = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalHeaderName(
-    headerName: identical(headerName, sdkOmittedValue) ? this.headerName : headerName as String?,
-    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String?,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UserEventPayloadWithOptionalHeaderNameKind?,
-    previousStatus: identical(previousStatus, sdkOmittedValue) ? this.previousStatus : previousStatus as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalHeaderName(
+        headerName: identical(headerName, sdkOmittedValue)
+            ? this.headerName
+            : headerName as String?,
+        justification: identical(justification, sdkOmittedValue)
+            ? this.justification
+            : justification as String?,
+        kind: identical(kind, sdkOmittedValue)
+            ? this.kind
+            : kind as UserEventPayloadWithOptionalHeaderNameKind?,
+        previousStatus: identical(previousStatus, sdkOmittedValue)
+            ? this.previousStatus
+            : previousStatus as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+      );
 
-  factory UserEventPayloadWithOptionalHeaderName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalHeaderName(
-    headerName: json['headerName'] as String?,
-    justification: json['justification'] as String?,
-    kind: json['kind'] != null ? UserEventPayloadWithOptionalHeaderNameKind.fromJson(json['kind'] as String) : null,
-    previousStatus: sdkRequired<String>(json['previousStatus'] as String?, 'previousStatus'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    url: json['url'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalHeaderName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalHeaderName(
+            headerName: json['headerName'] as String?,
+            justification: json['justification'] as String?,
+            kind: json['kind'] != null
+                ? UserEventPayloadWithOptionalHeaderNameKind.fromJson(
+                    json['kind'] as String)
+                : null,
+            previousStatus: sdkRequired<String>(
+                json['previousStatus'] as String?, 'previousStatus'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            url: json['url'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (headerName case final value?) 'headerName': value,
-    'justification': justification,
-    if (kind case final value?) 'kind': value.toJson(),
-    'previousStatus': previousStatus,
-    'projectId': projectId,
-    if (url case final value?) 'url': value,
-  };
+        if (headerName case final value?) 'headerName': value,
+        'justification': justification,
+        if (kind case final value?) 'kind': value.toJson(),
+        'previousStatus': previousStatus,
+        'projectId': projectId,
+        if (url case final value?) 'url': value,
+      };
 }

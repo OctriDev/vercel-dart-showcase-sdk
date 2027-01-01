@@ -3,38 +3,50 @@
 
 part of 'projects_delete.dart';
 
-class DeleteProjectAvatarResponseExpirationWithExpiresAt implements SdkJsonModel {
+class DeleteProjectAvatarResponseExpirationWithExpiresAt
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
 
-  const DeleteProjectAvatarResponseExpirationWithExpiresAt({required this.expiresAt});
+  const DeleteProjectAvatarResponseExpirationWithExpiresAt(
+      {required this.expiresAt});
 
-  DeleteProjectAvatarResponseExpirationWithExpiresAt Function({double expiresAt}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseExpirationWithExpiresAt Function(
+      {double expiresAt}) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseExpirationWithExpiresAt _copyWith(
-    {Object? expiresAt = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseExpirationWithExpiresAt(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-  );
+          {Object? expiresAt = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseExpirationWithExpiresAt(
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+      );
 
-  factory DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseExpirationWithExpiresAt(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-  ), json);
+  factory DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseExpirationWithExpiresAt(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-  };
+        'expiresAt': expiresAt,
+      };
 }
 
-class DeleteProjectAvatarResponseExpirationWithLockedAt implements SdkJsonModel {
+class DeleteProjectAvatarResponseExpirationWithLockedAt
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project was locked.
   final double lockedAt;
+
   /// userId of the actor that triggered the lock (system or admin).
   final String lockedBy;
 
-  const DeleteProjectAvatarResponseExpirationWithLockedAt({required this.lockedAt, required this.lockedBy});
+  const DeleteProjectAvatarResponseExpirationWithLockedAt(
+      {required this.lockedAt, required this.lockedBy});
 
   DeleteProjectAvatarResponseExpirationWithLockedAt Function({
     double lockedAt,
@@ -44,50 +56,66 @@ class DeleteProjectAvatarResponseExpirationWithLockedAt implements SdkJsonModel 
   DeleteProjectAvatarResponseExpirationWithLockedAt _copyWith({
     Object? lockedAt = sdkOmittedValue,
     Object? lockedBy = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseExpirationWithLockedAt(
-    lockedAt: identical(lockedAt, sdkOmittedValue) ? this.lockedAt : lockedAt as double,
-    lockedBy: identical(lockedBy, sdkOmittedValue) ? this.lockedBy : lockedBy as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseExpirationWithLockedAt(
+        lockedAt: identical(lockedAt, sdkOmittedValue)
+            ? this.lockedAt
+            : lockedAt as double,
+        lockedBy: identical(lockedBy, sdkOmittedValue)
+            ? this.lockedBy
+            : lockedBy as String,
+      );
 
-  factory DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseExpirationWithLockedAt(
-    lockedAt: sdkRequired<double>((json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
-    lockedBy: sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
-  ), json);
+  factory DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseExpirationWithLockedAt(
+            lockedAt: sdkRequired<double>(
+                (json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
+            lockedBy:
+                sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lockedAt': lockedAt,
-    'lockedBy': lockedBy,
-  };
+        'lockedAt': lockedAt,
+        'lockedBy': lockedBy,
+      };
 }
 
 sealed class DeleteProjectAvatarResponseExpiration extends SdkUnion {
   const DeleteProjectAvatarResponseExpiration();
   factory DeleteProjectAvatarResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<DeleteProjectAvatarResponseExpiration>(json, [
+      final closest =
+          sdkClosestMember<DeleteProjectAvatarResponseExpiration>(json, [
         () => DeleteProjectAvatarResponseExpirationWithExpiresAtModel(
-          DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(json)),
         () => DeleteProjectAvatarResponseExpirationWithLockedAtModel(
-          DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseExpiration");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseExpiration");
   }
 }
 
-final class DeleteProjectAvatarResponseExpirationWithExpiresAtModel extends DeleteProjectAvatarResponseExpiration {
+final class DeleteProjectAvatarResponseExpirationWithExpiresAtModel
+    extends DeleteProjectAvatarResponseExpiration {
   final DeleteProjectAvatarResponseExpirationWithExpiresAt value;
   const DeleteProjectAvatarResponseExpirationWithExpiresAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseExpirationWithLockedAtModel extends DeleteProjectAvatarResponseExpiration {
+final class DeleteProjectAvatarResponseExpirationWithLockedAtModel
+    extends DeleteProjectAvatarResponseExpiration {
   final DeleteProjectAvatarResponseExpirationWithLockedAt value;
   const DeleteProjectAvatarResponseExpirationWithLockedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

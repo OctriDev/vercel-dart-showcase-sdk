@@ -11,38 +11,45 @@ class GetAccountInfoResponseContact implements SdkJsonModel {
 
   const GetAccountInfoResponseContact({required this.email, this.name});
 
-  GetAccountInfoResponseContact Function({String email, String? name}) get copyWith => _copyWith;
+  GetAccountInfoResponseContact Function({String email, String? name})
+      get copyWith => _copyWith;
 
   GetAccountInfoResponseContact _copyWith({
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetAccountInfoResponseContact(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      GetAccountInfoResponseContact(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
   factory GetAccountInfoResponseContact.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetAccountInfoResponseContact(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: json['name'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          GetAccountInfoResponseContact(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (name case final value?) 'name': value,
-  };
+        'email': email,
+        if (name case final value?) 'name': value,
+      };
 }
 
 class GetAccountInfoResponse implements SdkJsonModel {
   /// The best contact for the integration, which can change as team members and their roles change.
   final GetAccountInfoResponseContact? contact;
+
   /// The name of the team the installation is tied to.
   final String? name;
+
   /// A URL linking to the installation in the Vercel Dashboard.
   final String url;
 
-  const GetAccountInfoResponse({required this.contact, this.name, required this.url});
+  const GetAccountInfoResponse(
+      {required this.contact, this.name, required this.url});
 
   GetAccountInfoResponse Function({
     GetAccountInfoResponseContact? contact,
@@ -54,38 +61,50 @@ class GetAccountInfoResponse implements SdkJsonModel {
     Object? contact = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetAccountInfoResponse(
-    contact: identical(contact, sdkOmittedValue) ? this.contact : contact as GetAccountInfoResponseContact?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      GetAccountInfoResponse(
+        contact: identical(contact, sdkOmittedValue)
+            ? this.contact
+            : contact as GetAccountInfoResponseContact?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory GetAccountInfoResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetAccountInfoResponse(
-    contact: json['contact'] != null
-      ? GetAccountInfoResponseContact.fromJson(json['contact'] as Map<String, dynamic>)
-      : null,
-    name: json['name'] as String?,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetAccountInfoResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetAccountInfoResponse(
+            contact: json['contact'] != null
+                ? GetAccountInfoResponseContact.fromJson(
+                    json['contact'] as Map<String, dynamic>)
+                : null,
+            name: json['name'] as String?,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'contact': contact?.toJson(),
-    if (name case final value?) 'name': value,
-    'url': url,
-  };
+        'contact': contact?.toJson(),
+        if (name case final value?) 'name': value,
+        'url': url,
+      };
 }
 
 class GetMemberResponse implements SdkJsonModel {
   final String? globalUserId;
   final String id;
+
   /// "The `ADMIN` role, by default, is provided to users capable of installing integrations, while the `USER` role can
   /// be granted to Vercel users with the Vercel `Billing` or Vercel `Viewer` role, which are considered to be Read-Only
   /// roles."
   final GetMemberResponseRole role;
   final String? userEmail;
 
-  const GetMemberResponse({this.globalUserId, required this.id, required this.role, this.userEmail});
+  const GetMemberResponse(
+      {this.globalUserId,
+      required this.id,
+      required this.role,
+      this.userEmail});
 
   GetMemberResponse Function({
     String? globalUserId,
@@ -99,59 +118,82 @@ class GetMemberResponse implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? role = sdkOmittedValue,
     Object? userEmail = sdkOmittedValue,
-  }) => GetMemberResponse(
-    globalUserId: identical(globalUserId, sdkOmittedValue) ? this.globalUserId : globalUserId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as GetMemberResponseRole,
-    userEmail: identical(userEmail, sdkOmittedValue) ? this.userEmail : userEmail as String?,
-  );
+  }) =>
+      GetMemberResponse(
+        globalUserId: identical(globalUserId, sdkOmittedValue)
+            ? this.globalUserId
+            : globalUserId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as GetMemberResponseRole,
+        userEmail: identical(userEmail, sdkOmittedValue)
+            ? this.userEmail
+            : userEmail as String?,
+      );
 
-  factory GetMemberResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetMemberResponse(
-    globalUserId: json['globalUserId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    role: sdkRequired<GetMemberResponseRole>(
-      json['role'] != null ? GetMemberResponseRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    userEmail: json['userEmail'] as String?,
-  ), json);
+  factory GetMemberResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMemberResponse(
+            globalUserId: json['globalUserId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            role: sdkRequired<GetMemberResponseRole>(
+              json['role'] != null
+                  ? GetMemberResponseRole.fromJson(json['role'] as String)
+                  : null,
+              'role',
+            ),
+            userEmail: json['userEmail'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (globalUserId case final value?) 'globalUserId': value,
-    'id': id,
-    'role': role.toJson(),
-    if (userEmail case final value?) 'userEmail': value,
-  };
+        if (globalUserId case final value?) 'globalUserId': value,
+        'id': id,
+        'role': role.toJson(),
+        if (userEmail case final value?) 'userEmail': value,
+      };
 }
 
 class RotateInstallationCredentialRequestBody implements SdkJsonModel {
   final String clientSecret;
   final String? clientId;
 
-  const RotateInstallationCredentialRequestBody({required this.clientSecret, this.clientId});
+  const RotateInstallationCredentialRequestBody(
+      {required this.clientSecret, this.clientId});
 
-  RotateInstallationCredentialRequestBody Function({String clientSecret, String? clientId}) get copyWith => _copyWith;
+  RotateInstallationCredentialRequestBody Function(
+      {String clientSecret, String? clientId}) get copyWith => _copyWith;
 
   RotateInstallationCredentialRequestBody _copyWith({
     Object? clientSecret = sdkOmittedValue,
     Object? clientId = sdkOmittedValue,
-  }) => RotateInstallationCredentialRequestBody(
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-  );
+  }) =>
+      RotateInstallationCredentialRequestBody(
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+      );
 
-  factory RotateInstallationCredentialRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RotateInstallationCredentialRequestBody(
-    clientSecret: sdkRequired<String>(json['client_secret'] as String?, 'client_secret'),
-    clientId: json['client_id'] as String?,
-  ), json);
+  factory RotateInstallationCredentialRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RotateInstallationCredentialRequestBody(
+            clientSecret: sdkRequired<String>(
+                json['client_secret'] as String?, 'client_secret'),
+            clientId: json['client_id'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'client_secret': clientSecret,
-    if (clientId case final value?) 'client_id': value,
-  };
+        'client_secret': clientSecret,
+        if (clientId case final value?) 'client_id': value,
+      };
 }
 
 class RotateInstallationCredentialResponse implements SdkJsonModel {
@@ -179,36 +221,50 @@ class RotateInstallationCredentialResponse implements SdkJsonModel {
     Object? expiresIn = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? tokenType = sdkOmittedValue,
-  }) => RotateInstallationCredentialResponse(
-    accessToken: identical(accessToken, sdkOmittedValue) ? this.accessToken : accessToken as String,
-    expiresIn: identical(expiresIn, sdkOmittedValue) ? this.expiresIn : expiresIn as double,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    tokenType: identical(
-      tokenType,
-      sdkOmittedValue,
-    ) ? this.tokenType : tokenType as RotateInstallationCredentialResponseTokenType,
-  );
+  }) =>
+      RotateInstallationCredentialResponse(
+        accessToken: identical(accessToken, sdkOmittedValue)
+            ? this.accessToken
+            : accessToken as String,
+        expiresIn: identical(expiresIn, sdkOmittedValue)
+            ? this.expiresIn
+            : expiresIn as double,
+        scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+        tokenType: identical(
+          tokenType,
+          sdkOmittedValue,
+        )
+            ? this.tokenType
+            : tokenType as RotateInstallationCredentialResponseTokenType,
+      );
 
-  factory RotateInstallationCredentialResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RotateInstallationCredentialResponse(
-    accessToken: sdkRequired<String>(json['access_token'] as String?, 'access_token'),
-    expiresIn: sdkRequired<double>((json['expires_in'] as num?)?.toDouble(), 'expires_in'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    tokenType: sdkRequired<RotateInstallationCredentialResponseTokenType>(
-      json['token_type'] != null
-        ? RotateInstallationCredentialResponseTokenType.fromJson(json['token_type'] as String)
-        : null,
-      'token_type',
-    ),
-  ), json);
+  factory RotateInstallationCredentialResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RotateInstallationCredentialResponse(
+            accessToken: sdkRequired<String>(
+                json['access_token'] as String?, 'access_token'),
+            expiresIn: sdkRequired<double>(
+                (json['expires_in'] as num?)?.toDouble(), 'expires_in'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            tokenType:
+                sdkRequired<RotateInstallationCredentialResponseTokenType>(
+              json['token_type'] != null
+                  ? RotateInstallationCredentialResponseTokenType.fromJson(
+                      json['token_type'] as String)
+                  : null,
+              'token_type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access_token': accessToken,
-    'expires_in': expiresIn,
-    'scope': scope,
-    'token_type': tokenType.toJson(),
-  };
+        'access_token': accessToken,
+        'expires_in': expiresIn,
+        'scope': scope,
+        'token_type': tokenType.toJson(),
+      };
 }
 
 class RevokeInstallationCredentialRequestBody implements SdkJsonModel {
@@ -216,7 +272,8 @@ class RevokeInstallationCredentialRequestBody implements SdkJsonModel {
   final String clientSecret;
   final String? clientId;
 
-  const RevokeInstallationCredentialRequestBody({required this.token, required this.clientSecret, this.clientId});
+  const RevokeInstallationCredentialRequestBody(
+      {required this.token, required this.clientSecret, this.clientId});
 
   RevokeInstallationCredentialRequestBody Function({
     String token,
@@ -228,32 +285,42 @@ class RevokeInstallationCredentialRequestBody implements SdkJsonModel {
     Object? token = sdkOmittedValue,
     Object? clientSecret = sdkOmittedValue,
     Object? clientId = sdkOmittedValue,
-  }) => RevokeInstallationCredentialRequestBody(
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-  );
+  }) =>
+      RevokeInstallationCredentialRequestBody(
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+      );
 
-  factory RevokeInstallationCredentialRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RevokeInstallationCredentialRequestBody(
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-    clientSecret: sdkRequired<String>(json['client_secret'] as String?, 'client_secret'),
-    clientId: json['client_id'] as String?,
-  ), json);
+  factory RevokeInstallationCredentialRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RevokeInstallationCredentialRequestBody(
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+            clientSecret: sdkRequired<String>(
+                json['client_secret'] as String?, 'client_secret'),
+            clientId: json['client_id'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'token': token,
-    'client_secret': clientSecret,
-    if (clientId case final value?) 'client_id': value,
-  };
+        'token': token,
+        'client_secret': clientSecret,
+        if (clientId case final value?) 'client_id': value,
+      };
 }
 
 class RevokeInstallationCredentialResponse implements SdkJsonModel {
   final RevokeInstallationCredentialResponseAlreadyRevoked alreadyRevoked;
   final RevokeInstallationCredentialResponseRevoked revoked;
 
-  const RevokeInstallationCredentialResponse({required this.alreadyRevoked, required this.revoked});
+  const RevokeInstallationCredentialResponse(
+      {required this.alreadyRevoked, required this.revoked});
 
   RevokeInstallationCredentialResponse Function({
     RevokeInstallationCredentialResponseAlreadyRevoked alreadyRevoked,
@@ -263,36 +330,50 @@ class RevokeInstallationCredentialResponse implements SdkJsonModel {
   RevokeInstallationCredentialResponse _copyWith({
     Object? alreadyRevoked = sdkOmittedValue,
     Object? revoked = sdkOmittedValue,
-  }) => RevokeInstallationCredentialResponse(
-    alreadyRevoked: identical(
-      alreadyRevoked,
-      sdkOmittedValue,
-    ) ? this.alreadyRevoked : alreadyRevoked as RevokeInstallationCredentialResponseAlreadyRevoked,
-    revoked: identical(
-      revoked,
-      sdkOmittedValue,
-    ) ? this.revoked : revoked as RevokeInstallationCredentialResponseRevoked,
-  );
+  }) =>
+      RevokeInstallationCredentialResponse(
+        alreadyRevoked: identical(
+          alreadyRevoked,
+          sdkOmittedValue,
+        )
+            ? this.alreadyRevoked
+            : alreadyRevoked
+                as RevokeInstallationCredentialResponseAlreadyRevoked,
+        revoked: identical(
+          revoked,
+          sdkOmittedValue,
+        )
+            ? this.revoked
+            : revoked as RevokeInstallationCredentialResponseRevoked,
+      );
 
-  factory RevokeInstallationCredentialResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RevokeInstallationCredentialResponse(
-    alreadyRevoked: sdkRequired<RevokeInstallationCredentialResponseAlreadyRevoked>(
-      json['already_revoked'] != null
-        ? RevokeInstallationCredentialResponseAlreadyRevoked.fromJson(json['already_revoked'] as bool)
-        : null,
-      'already_revoked',
-    ),
-    revoked: sdkRequired<RevokeInstallationCredentialResponseRevoked>(
-      json['revoked'] != null ? RevokeInstallationCredentialResponseRevoked.fromJson(json['revoked'] as bool) : null,
-      'revoked',
-    ),
-  ), json);
+  factory RevokeInstallationCredentialResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RevokeInstallationCredentialResponse(
+            alreadyRevoked:
+                sdkRequired<RevokeInstallationCredentialResponseAlreadyRevoked>(
+              json['already_revoked'] != null
+                  ? RevokeInstallationCredentialResponseAlreadyRevoked.fromJson(
+                      json['already_revoked'] as bool)
+                  : null,
+              'already_revoked',
+            ),
+            revoked: sdkRequired<RevokeInstallationCredentialResponseRevoked>(
+              json['revoked'] != null
+                  ? RevokeInstallationCredentialResponseRevoked.fromJson(
+                      json['revoked'] as bool)
+                  : null,
+              'revoked',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'already_revoked': alreadyRevoked.toJson(),
-    'revoked': revoked.toJson(),
-  };
+        'already_revoked': alreadyRevoked.toJson(),
+        'revoked': revoked.toJson(),
+      };
 }
 
 class CreateEventRequestBody implements SdkJsonModel {
@@ -300,27 +381,37 @@ class CreateEventRequestBody implements SdkJsonModel {
 
   const CreateEventRequestBody({required this.event});
 
-  CreateEventRequestBody Function({CreateEventRequestEvent event}) get copyWith => _copyWith;
+  CreateEventRequestBody Function({CreateEventRequestEvent event})
+      get copyWith => _copyWith;
 
-  CreateEventRequestBody _copyWith({Object? event = sdkOmittedValue}) => CreateEventRequestBody(
-    event: identical(event, sdkOmittedValue) ? this.event : event as CreateEventRequestEvent,
-  );
+  CreateEventRequestBody _copyWith({Object? event = sdkOmittedValue}) =>
+      CreateEventRequestBody(
+        event: identical(event, sdkOmittedValue)
+            ? this.event
+            : event as CreateEventRequestEvent,
+      );
 
-  factory CreateEventRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateEventRequestBody(
-    event: sdkRequired<CreateEventRequestEvent>(
-      json['event'] != null ? CreateEventRequestEvent.fromJson(json['event']) : null,
-      'event',
-    ),
-  ), json);
+  factory CreateEventRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateEventRequestBody(
+            event: sdkRequired<CreateEventRequestEvent>(
+              json['event'] != null
+                  ? CreateEventRequestEvent.fromJson(json['event'])
+                  : null,
+              'event',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'event': event.toJson(),
-  };
+        'event': event.toJson(),
+      };
 }
 
 /// The notification, if set, displayed to the user when viewing the resource in Vercel
-class GetIntegrationResourcesResponseResourcesItemNotification implements SdkJsonModel {
+class GetIntegrationResourcesResponseResourcesItemNotification
+    implements SdkJsonModel {
   final String? href;
   final GetIntegrationResourcesResponseResourcesItemNotificationLevel level;
   final String? message;
@@ -345,40 +436,53 @@ class GetIntegrationResourcesResponseResourcesItemNotification implements SdkJso
     Object? level = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? title = sdkOmittedValue,
-  }) => GetIntegrationResourcesResponseResourcesItemNotification(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String?,
-    level: identical(
-      level,
-      sdkOmittedValue,
-    ) ? this.level : level as GetIntegrationResourcesResponseResourcesItemNotificationLevel,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-  );
+  }) =>
+      GetIntegrationResourcesResponseResourcesItemNotification(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String?,
+        level: identical(
+          level,
+          sdkOmittedValue,
+        )
+            ? this.level
+            : level
+                as GetIntegrationResourcesResponseResourcesItemNotificationLevel,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+      );
 
-  factory GetIntegrationResourcesResponseResourcesItemNotification.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponseResourcesItemNotification(
-    href: json['href'] as String?,
-    level: sdkRequired<GetIntegrationResourcesResponseResourcesItemNotificationLevel>(
-      json['level'] != null
-        ? GetIntegrationResourcesResponseResourcesItemNotificationLevel.fromJson(json['level'] as String)
-        : null,
-      'level',
-    ),
-    message: json['message'] as String?,
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-  ), json);
+  factory GetIntegrationResourcesResponseResourcesItemNotification.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponseResourcesItemNotification(
+            href: json['href'] as String?,
+            level: sdkRequired<
+                GetIntegrationResourcesResponseResourcesItemNotificationLevel>(
+              json['level'] != null
+                  ? GetIntegrationResourcesResponseResourcesItemNotificationLevel
+                      .fromJson(json['level'] as String)
+                  : null,
+              'level',
+            ),
+            message: json['message'] as String?,
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (href case final value?) 'href': value,
-    'level': level.toJson(),
-    if (message case final value?) 'message': value,
-    'title': title,
-  };
+        if (href case final value?) 'href': value,
+        'level': level.toJson(),
+        if (message case final value?) 'message': value,
+        'title': title,
+      };
 }
 
-class GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem implements SdkJsonModel {
-  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget target;
+class GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem
+    implements SdkJsonModel {
+  final GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget
+      target;
   final String url;
 
   const GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem({
@@ -386,38 +490,48 @@ class GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthentication
     required this.url,
   });
 
-  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem Function({
-    GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget target,
+  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem
+      Function({
+    GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget
+        target,
     String url,
   }) get copyWith => _copyWith;
 
-  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem _copyWith({
+  GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem
+      _copyWith({
     Object? target = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    )
-      ? this.target
-      : target as GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem(
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget,
+            url: identical(url, sdkOmittedValue) ? this.url : url as String,
+          );
 
-  factory GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem(
-    target: sdkRequired<GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget>(
-      json['target'] != null
-        ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItem(
+            target: sdkRequired<
+                GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget>(
+              json['target'] != null
+                  ? GetIntegrationResourcesResponseResourcesItemProtocolSettingsAuthenticationAppUrlsItemTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'url': url,
-  };
+        'target': target.toJson(),
+        'url': url,
+      };
 }

@@ -9,34 +9,47 @@ class RateLimitNotice implements SdkJsonModel {
   final int resetMs;
   final int total;
 
-  const RateLimitNotice({required this.remaining, required this.reset, required this.resetMs, required this.total});
+  const RateLimitNotice(
+      {required this.remaining,
+      required this.reset,
+      required this.resetMs,
+      required this.total});
 
-  RateLimitNotice Function({int remaining, int reset, int resetMs, int total}) get copyWith => _copyWith;
+  RateLimitNotice Function({int remaining, int reset, int resetMs, int total})
+      get copyWith => _copyWith;
 
   RateLimitNotice _copyWith({
     Object? remaining = sdkOmittedValue,
     Object? reset = sdkOmittedValue,
     Object? resetMs = sdkOmittedValue,
     Object? total = sdkOmittedValue,
-  }) => RateLimitNotice(
-    remaining: identical(remaining, sdkOmittedValue) ? this.remaining : remaining as int,
-    reset: identical(reset, sdkOmittedValue) ? this.reset : reset as int,
-    resetMs: identical(resetMs, sdkOmittedValue) ? this.resetMs : resetMs as int,
-    total: identical(total, sdkOmittedValue) ? this.total : total as int,
-  );
+  }) =>
+      RateLimitNotice(
+        remaining: identical(remaining, sdkOmittedValue)
+            ? this.remaining
+            : remaining as int,
+        reset: identical(reset, sdkOmittedValue) ? this.reset : reset as int,
+        resetMs:
+            identical(resetMs, sdkOmittedValue) ? this.resetMs : resetMs as int,
+        total: identical(total, sdkOmittedValue) ? this.total : total as int,
+      );
 
-  factory RateLimitNotice.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RateLimitNotice(
-    remaining: sdkRequired<int>((json['remaining'] as num?)?.toInt(), 'remaining'),
-    reset: sdkRequired<int>((json['reset'] as num?)?.toInt(), 'reset'),
-    resetMs: sdkRequired<int>((json['resetMs'] as num?)?.toInt(), 'resetMs'),
-    total: sdkRequired<int>((json['total'] as num?)?.toInt(), 'total'),
-  ), json);
+  factory RateLimitNotice.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      RateLimitNotice(
+        remaining:
+            sdkRequired<int>((json['remaining'] as num?)?.toInt(), 'remaining'),
+        reset: sdkRequired<int>((json['reset'] as num?)?.toInt(), 'reset'),
+        resetMs:
+            sdkRequired<int>((json['resetMs'] as num?)?.toInt(), 'resetMs'),
+        total: sdkRequired<int>((json['total'] as num?)?.toInt(), 'total'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'remaining': remaining,
-    'reset': reset,
-    'resetMs': resetMs,
-    'total': total,
-  };
+        'remaining': remaining,
+        'reset': reset,
+        'resetMs': resetMs,
+        'total': total,
+      };
 }

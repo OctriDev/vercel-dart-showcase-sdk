@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType: $value'
-      );
+      case 'postgres-url':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType
+            .postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -29,18 +34,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlType {
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType {
   postgresUrlNonPooling;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType: $value'
-      );
+      case 'postgres-url-non-pooling':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 
@@ -51,18 +61,23 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoo
 enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType fromJson(String value) {
+  static FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-prisma-url': return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError(
-        'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType: $value'
-      );
+      case 'postgres-prisma-url':
+        return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -71,188 +86,233 @@ enum FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem {
-
   final String value;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._(this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem.fromJson(String value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._(value);
 
-  static const development = FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._('development');
-  static const preview = FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._('preview');
-  static const production = FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._('production');
+  static const development =
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._(
+          'development');
+  static const preview =
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._('preview');
+  static const production =
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem && other.value == value;
+      other is FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset {
-
   final String value;
 
-  const FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._(this.value);
+  const FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset.fromJson(String value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._(value);
 
-  static const development = FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._('development');
-  static const preview = FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._('preview');
-  static const production = FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._('production');
+  static const development =
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._(
+          'development');
+  static const preview =
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._('preview');
+  static const production =
+      FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset && other.value == value;
+      other is FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagEnvironmentsValueActive {
-
   final bool value;
 
   const FlagEnvironmentsValueActive._(this.value);
 
-  factory FlagEnvironmentsValueActive.fromJson(bool value) => FlagEnvironmentsValueActive._(value);
+  factory FlagEnvironmentsValueActive.fromJson(bool value) =>
+      FlagEnvironmentsValueActive._(value);
 
   static const false_ = FlagEnvironmentsValueActive._(false);
   static const true_ = FlagEnvironmentsValueActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagEnvironmentsValueActive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagEnvironmentsValueActive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagEnvironmentsValuePausedOutcomeType {
-
   final String value;
 
   const FlagEnvironmentsValuePausedOutcomeType._(this.value);
 
   factory FlagEnvironmentsValuePausedOutcomeType.fromJson(String value) =>
-    FlagEnvironmentsValuePausedOutcomeType._(value);
+      FlagEnvironmentsValuePausedOutcomeType._(value);
 
   static const variant = FlagEnvironmentsValuePausedOutcomeType._('variant');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagEnvironmentsValuePausedOutcomeType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagEnvironmentsValuePausedOutcomeType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagEnvironmentsValueReuseActive {
-
   final bool value;
 
   const FlagEnvironmentsValueReuseActive._(this.value);
 
-  factory FlagEnvironmentsValueReuseActive.fromJson(bool value) => FlagEnvironmentsValueReuseActive._(value);
+  factory FlagEnvironmentsValueReuseActive.fromJson(bool value) =>
+      FlagEnvironmentsValueReuseActive._(value);
 
   static const false_ = FlagEnvironmentsValueReuseActive._(false);
   static const true_ = FlagEnvironmentsValueReuseActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagEnvironmentsValueReuseActive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagEnvironmentsValueReuseActive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagEnvironmentsValueRulesItemConditionsItemCmp {
-
   final String value;
 
   const FlagEnvironmentsValueRulesItemConditionsItemCmp._(this.value);
 
-  factory FlagEnvironmentsValueRulesItemConditionsItemCmp.fromJson(String value) =>
-    FlagEnvironmentsValueRulesItemConditionsItemCmp._(value);
+  factory FlagEnvironmentsValueRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._(value);
 
-  static const contains = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!contains');
-  static const endswith = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!endsWith');
+  static const contains =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!contains');
+  static const endswith =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!endsWith');
   static const eq = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!eq');
   static const ex = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!ex');
-  static const oneof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
-  static const regex = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
-  static const startswith = FlagEnvironmentsValueRulesItemConditionsItemCmp._('!startsWith');
-  static const after = FlagEnvironmentsValueRulesItemConditionsItemCmp._('after');
-  static const before = FlagEnvironmentsValueRulesItemConditionsItemCmp._('before');
-  static const contains2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('contains');
-  static const containsallof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsNoneOf');
-  static const endswith2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('endsWith');
+  static const oneof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!oneOf');
+  static const regex =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!regex');
+  static const startswith =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('!startsWith');
+  static const after =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('after');
+  static const before =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('before');
+  static const contains2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('contains');
+  static const containsallof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAllOf');
+  static const containsanyof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsAnyOf');
+  static const containsnoneof =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('containsNoneOf');
+  static const endswith2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('endsWith');
   static const eq2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('eq');
   static const ex2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('ex');
   static const gt = FlagEnvironmentsValueRulesItemConditionsItemCmp._('gt');
   static const gte = FlagEnvironmentsValueRulesItemConditionsItemCmp._('gte');
   static const lt = FlagEnvironmentsValueRulesItemConditionsItemCmp._('lt');
   static const lte = FlagEnvironmentsValueRulesItemConditionsItemCmp._('lte');
-  static const oneof2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
-  static const regex2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = FlagEnvironmentsValueRulesItemConditionsItemCmp._('startsWith');
+  static const oneof2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('oneOf');
+  static const regex2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('regex');
+  static const startswith2 =
+      FlagEnvironmentsValueRulesItemConditionsItemCmp._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is FlagEnvironmentsValueRulesItemConditionsItemCmp && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase {
-
-  final bool value;
-
-  const FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
-
-  factory FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
-
-  static const false_ = FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase && other.value == value;
+      other is FlagEnvironmentsValueRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase {
+  final bool value;
+
+  const FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(
+      this.value);
+
+  factory FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+
+  static const false_ =
+      FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
+  static const true_ =
+      FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is FlagEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagKind {
-
   final String value;
 
   const FlagKind._(this.value);
@@ -266,16 +326,17 @@ final class FlagKind {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagKind && other.value == value;
+  @override
+  bool operator ==(Object other) => other is FlagKind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagPermanent {
-
   final bool value;
 
   const FlagPermanent._(this.value);
@@ -287,10 +348,13 @@ final class FlagPermanent {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagPermanent && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagPermanent && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -3,59 +3,81 @@
 
 part of 'marketplace.dart';
 
-sealed class UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue extends SdkUnion {
+sealed class UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue
+    extends SdkUnion {
   const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue();
-  factory UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue.fromJson(Object? json) {
-    if (json is String) { return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueString(json); }
-    if (json is num) { return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(json.toDouble()); }
-    if (json is bool) { return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueBool(json); }
-    if (json is List) {
-      return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueList(json.map((item) => item as String).toList());
+  factory UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueString(
+          json);
     }
-    throw FormatException("No variant matched for UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue");
+    if (json is num) {
+      return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(
+          json.toDouble());
+    }
+    if (json is bool) {
+      return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueBool(json);
+    }
+    if (json is List) {
+      return UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueList(
+          json.map((item) => item as String).toList());
+    }
+    throw FormatException(
+        "No variant matched for UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue");
   }
 }
 
 final class UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueString
-  extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final String value;
-  const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueString(this.value);
-  @override Object? toJson() => value;
+  const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble
-  extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final double value;
-  const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueBool
-  extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final bool value;
   const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueList
-  extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
+    extends UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValue {
   final List<String> value;
   const UpdateResourceBodyCustomClaimsClaimRulesItemClaimsValueList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 /// A map of environments to override values for the secret, used for setting different values across deployments in
 /// production, preview, and development environments. Note: the same value will be used for all deployments in the
 /// given environment.
-class UpdateResourceBodySecretsItemEnvironmentOverrides implements SdkJsonModel {
+class UpdateResourceBodySecretsItemEnvironmentOverrides
+    implements SdkJsonModel {
   /// Value used for development environment.
   final String? development;
+
   /// Value used for preview environment.
   final String? preview;
+
   /// Value used for production environment.
   final String? production;
 
-  const UpdateResourceBodySecretsItemEnvironmentOverrides({this.development, this.preview, this.production});
+  const UpdateResourceBodySecretsItemEnvironmentOverrides(
+      {this.development, this.preview, this.production});
 
   UpdateResourceBodySecretsItemEnvironmentOverrides Function({
     String? development,
@@ -67,31 +89,42 @@ class UpdateResourceBodySecretsItemEnvironmentOverrides implements SdkJsonModel 
     Object? development = sdkOmittedValue,
     Object? preview = sdkOmittedValue,
     Object? production = sdkOmittedValue,
-  }) => UpdateResourceBodySecretsItemEnvironmentOverrides(
-    development: identical(development, sdkOmittedValue) ? this.development : development as String?,
-    preview: identical(preview, sdkOmittedValue) ? this.preview : preview as String?,
-    production: identical(production, sdkOmittedValue) ? this.production : production as String?,
-  );
+  }) =>
+      UpdateResourceBodySecretsItemEnvironmentOverrides(
+        development: identical(development, sdkOmittedValue)
+            ? this.development
+            : development as String?,
+        preview: identical(preview, sdkOmittedValue)
+            ? this.preview
+            : preview as String?,
+        production: identical(production, sdkOmittedValue)
+            ? this.production
+            : production as String?,
+      );
 
-  factory UpdateResourceBodySecretsItemEnvironmentOverrides.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceBodySecretsItemEnvironmentOverrides(
-    development: json['development'] as String?,
-    preview: json['preview'] as String?,
-    production: json['production'] as String?,
-  ), json);
+  factory UpdateResourceBodySecretsItemEnvironmentOverrides.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceBodySecretsItemEnvironmentOverrides(
+            development: json['development'] as String?,
+            preview: json['preview'] as String?,
+            production: json['production'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (development case final value?) 'development': value,
-    if (preview case final value?) 'preview': value,
-    if (production case final value?) 'production': value,
-  };
+        if (development case final value?) 'development': value,
+        if (preview case final value?) 'preview': value,
+        if (production case final value?) 'production': value,
+      };
 }
 
 class UpdateResourceBodySecretsItem implements SdkJsonModel {
   final String name;
   final String value;
   final String? prefix;
+
   /// A map of environments to override values for the secret, used for setting different values across deployments in
   /// production, preview, and development environments. Note: the same value will be used for all deployments in the
   /// given environment.
@@ -116,44 +149,56 @@ class UpdateResourceBodySecretsItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? prefix = sdkOmittedValue,
     Object? environmentOverrides = sdkOmittedValue,
-  }) => UpdateResourceBodySecretsItem(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    prefix: identical(prefix, sdkOmittedValue) ? this.prefix : prefix as String?,
-    environmentOverrides: identical(
-      environmentOverrides,
-      sdkOmittedValue,
-    ) ? this.environmentOverrides : environmentOverrides as UpdateResourceBodySecretsItemEnvironmentOverrides?,
-  );
+  }) =>
+      UpdateResourceBodySecretsItem(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        prefix: identical(prefix, sdkOmittedValue)
+            ? this.prefix
+            : prefix as String?,
+        environmentOverrides: identical(
+          environmentOverrides,
+          sdkOmittedValue,
+        )
+            ? this.environmentOverrides
+            : environmentOverrides
+                as UpdateResourceBodySecretsItemEnvironmentOverrides?,
+      );
 
   factory UpdateResourceBodySecretsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceBodySecretsItem(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    prefix: json['prefix'] as String?,
-    environmentOverrides: json['environmentOverrides'] != null
-      ? UpdateResourceBodySecretsItemEnvironmentOverrides.fromJson(
-      json['environmentOverrides'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          UpdateResourceBodySecretsItem(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            prefix: json['prefix'] as String?,
+            environmentOverrides: json['environmentOverrides'] != null
+                ? UpdateResourceBodySecretsItemEnvironmentOverrides.fromJson(
+                    json['environmentOverrides'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'value': value,
-    if (prefix case final value?) 'prefix': value,
-    if (environmentOverrides case final value?) 'environmentOverrides': value.toJson(),
-  };
+        'name': name,
+        'value': value,
+        if (prefix case final value?) 'prefix': value,
+        if (environmentOverrides case final value?)
+          'environmentOverrides': value.toJson(),
+      };
 }
 
 /// A map of environments to override values for the secret, used for setting different values across deployments in
 /// production, preview, and development environments. Note: the same value will be used for all deployments in the
 /// given environment.
-class UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides implements SdkJsonModel {
+class UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides
+    implements SdkJsonModel {
   /// Value used for development environment.
   final String? development;
+
   /// Value used for preview environment.
   final String? preview;
+
   /// Value used for production environment.
   final String? production;
 
@@ -173,35 +218,47 @@ class UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides implements 
     Object? development = sdkOmittedValue,
     Object? preview = sdkOmittedValue,
     Object? production = sdkOmittedValue,
-  }) => UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides(
-    development: identical(development, sdkOmittedValue) ? this.development : development as String?,
-    preview: identical(preview, sdkOmittedValue) ? this.preview : preview as String?,
-    production: identical(production, sdkOmittedValue) ? this.production : production as String?,
-  );
+  }) =>
+      UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides(
+        development: identical(development, sdkOmittedValue)
+            ? this.development
+            : development as String?,
+        preview: identical(preview, sdkOmittedValue)
+            ? this.preview
+            : preview as String?,
+        production: identical(production, sdkOmittedValue)
+            ? this.production
+            : production as String?,
+      );
 
-  factory UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides(
-    development: json['development'] as String?,
-    preview: json['preview'] as String?,
-    production: json['production'] as String?,
-  ), json);
+  factory UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides(
+            development: json['development'] as String?,
+            preview: json['preview'] as String?,
+            production: json['production'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (development case final value?) 'development': value,
-    if (preview case final value?) 'preview': value,
-    if (production case final value?) 'production': value,
-  };
+        if (development case final value?) 'development': value,
+        if (preview case final value?) 'preview': value,
+        if (production case final value?) 'production': value,
+      };
 }
 
 class UpdateResourceBodySecretsObjectSecretsItem implements SdkJsonModel {
   final String name;
   final String value;
   final String? prefix;
+
   /// A map of environments to override values for the secret, used for setting different values across deployments in
   /// production, preview, and development environments. Note: the same value will be used for all deployments in the
   /// given environment.
-  final UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides? environmentOverrides;
+  final UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides?
+      environmentOverrides;
 
   const UpdateResourceBodySecretsObjectSecretsItem({
     required this.name,
@@ -214,7 +271,8 @@ class UpdateResourceBodySecretsObjectSecretsItem implements SdkJsonModel {
     String name,
     String value,
     String? prefix,
-    UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides? environmentOverrides,
+    UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides?
+        environmentOverrides,
   }) get copyWith => _copyWith;
 
   UpdateResourceBodySecretsObjectSecretsItem _copyWith({
@@ -222,40 +280,50 @@ class UpdateResourceBodySecretsObjectSecretsItem implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? prefix = sdkOmittedValue,
     Object? environmentOverrides = sdkOmittedValue,
-  }) => UpdateResourceBodySecretsObjectSecretsItem(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    prefix: identical(prefix, sdkOmittedValue) ? this.prefix : prefix as String?,
-    environmentOverrides: identical(
-      environmentOverrides,
-      sdkOmittedValue,
-    )
-      ? this.environmentOverrides
-      : environmentOverrides as UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides?,
-  );
+  }) =>
+      UpdateResourceBodySecretsObjectSecretsItem(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        prefix: identical(prefix, sdkOmittedValue)
+            ? this.prefix
+            : prefix as String?,
+        environmentOverrides: identical(
+          environmentOverrides,
+          sdkOmittedValue,
+        )
+            ? this.environmentOverrides
+            : environmentOverrides
+                as UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides?,
+      );
 
-  factory UpdateResourceBodySecretsObjectSecretsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceBodySecretsObjectSecretsItem(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    prefix: json['prefix'] as String?,
-    environmentOverrides: json['environmentOverrides'] != null
-      ? UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides.fromJson(
-      json['environmentOverrides'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateResourceBodySecretsObjectSecretsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceBodySecretsObjectSecretsItem(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            prefix: json['prefix'] as String?,
+            environmentOverrides: json['environmentOverrides'] != null
+                ? UpdateResourceBodySecretsObjectSecretsItemEnvironmentOverrides
+                    .fromJson(
+                        json['environmentOverrides'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    'value': value,
-    if (prefix case final value?) 'prefix': value,
-    if (environmentOverrides case final value?) 'environmentOverrides': value.toJson(),
-  };
+        'name': name,
+        'value': value,
+        if (prefix case final value?) 'prefix': value,
+        if (environmentOverrides case final value?)
+          'environmentOverrides': value.toJson(),
+      };
 }
 
 class UpdateResourceBodySecretsObject implements SdkJsonModel {
   final List<UpdateResourceBodySecretsObjectSecretsItem> secrets;
+
   /// If true, will only overwrite the provided secrets instead of replacing all secrets.
   final bool? partial;
 
@@ -269,42 +337,53 @@ class UpdateResourceBodySecretsObject implements SdkJsonModel {
   UpdateResourceBodySecretsObject _copyWith({
     Object? secrets = sdkOmittedValue,
     Object? partial = sdkOmittedValue,
-  }) => UpdateResourceBodySecretsObject(
-    secrets: identical(
-      secrets,
-      sdkOmittedValue,
-    ) ? this.secrets : secrets as List<UpdateResourceBodySecretsObjectSecretsItem>,
-    partial: identical(partial, sdkOmittedValue) ? this.partial : partial as bool?,
-  );
+  }) =>
+      UpdateResourceBodySecretsObject(
+        secrets: identical(
+          secrets,
+          sdkOmittedValue,
+        )
+            ? this.secrets
+            : secrets as List<UpdateResourceBodySecretsObjectSecretsItem>,
+        partial: identical(partial, sdkOmittedValue)
+            ? this.partial
+            : partial as bool?,
+      );
 
   factory UpdateResourceBodySecretsObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceBodySecretsObject(
-    secrets: sdkRequired<List<UpdateResourceBodySecretsObjectSecretsItem>>(
-      (json['secrets'] as List?)?.map(
-        (e) => UpdateResourceBodySecretsObjectSecretsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'secrets',
-    ),
-    partial: json['partial'] as bool?,
-  ), json);
+      sdkKeepRawJson(
+          UpdateResourceBodySecretsObject(
+            secrets:
+                sdkRequired<List<UpdateResourceBodySecretsObjectSecretsItem>>(
+              (json['secrets'] as List?)
+                  ?.map((e) =>
+                      UpdateResourceBodySecretsObjectSecretsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'secrets',
+            ),
+            partial: json['partial'] as bool?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'secrets': secrets.map((item) => item.toJson()).toList(),
-    if (partial case final value?) 'partial': value,
-  };
+        'secrets': secrets.map((item) => item.toJson()).toList(),
+        if (partial case final value?) 'partial': value,
+      };
 }
 
 sealed class UpdateResourceBodySecrets extends SdkUnion {
   const UpdateResourceBodySecrets();
   factory UpdateResourceBodySecrets.fromJson(Object? json) {
     if (json is List) {
-      return UpdateResourceBodySecretsList(json.map((item) => item as Map<String, dynamic>).toList());
+      return UpdateResourceBodySecretsList(
+          json.map((item) => item as Map<String, dynamic>).toList());
     }
     try {
       return UpdateResourceBodySecretsObjectModel(
-        UpdateResourceBodySecretsObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateResourceBodySecretsObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UpdateResourceBodySecrets");
   }
@@ -313,13 +392,16 @@ sealed class UpdateResourceBodySecrets extends SdkUnion {
 final class UpdateResourceBodySecretsList extends UpdateResourceBodySecrets {
   final List<Map<String, dynamic>> value;
   const UpdateResourceBodySecretsList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateResourceBodySecretsObjectModel extends UpdateResourceBodySecrets {
+final class UpdateResourceBodySecretsObjectModel
+    extends UpdateResourceBodySecrets {
   final UpdateResourceBodySecretsObject value;
   const UpdateResourceBodySecretsObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 class UpdateResourceRequestNotificationObject implements SdkJsonModel {
@@ -328,7 +410,8 @@ class UpdateResourceRequestNotificationObject implements SdkJsonModel {
   final String? message;
   final String? href;
 
-  const UpdateResourceRequestNotificationObject({required this.level, required this.title, this.message, this.href});
+  const UpdateResourceRequestNotificationObject(
+      {required this.level, required this.title, this.message, this.href});
 
   UpdateResourceRequestNotificationObject Function({
     UpdateResourceRequestNotificationObjectLevel level,
@@ -342,54 +425,72 @@ class UpdateResourceRequestNotificationObject implements SdkJsonModel {
     Object? title = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? href = sdkOmittedValue,
-  }) => UpdateResourceRequestNotificationObject(
-    level: identical(level, sdkOmittedValue) ? this.level : level as UpdateResourceRequestNotificationObjectLevel,
-    title: identical(title, sdkOmittedValue) ? this.title : title as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String?,
-    href: identical(href, sdkOmittedValue) ? this.href : href as String?,
-  );
+  }) =>
+      UpdateResourceRequestNotificationObject(
+        level: identical(level, sdkOmittedValue)
+            ? this.level
+            : level as UpdateResourceRequestNotificationObjectLevel,
+        title: identical(title, sdkOmittedValue) ? this.title : title as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String?,
+        href: identical(href, sdkOmittedValue) ? this.href : href as String?,
+      );
 
-  factory UpdateResourceRequestNotificationObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateResourceRequestNotificationObject(
-    level: sdkRequired<UpdateResourceRequestNotificationObjectLevel>(
-      json['level'] != null ? UpdateResourceRequestNotificationObjectLevel.fromJson(json['level'] as String) : null,
-      'level',
-    ),
-    title: sdkRequired<String>(json['title'] as String?, 'title'),
-    message: json['message'] as String?,
-    href: json['href'] as String?,
-  ), json);
+  factory UpdateResourceRequestNotificationObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateResourceRequestNotificationObject(
+            level: sdkRequired<UpdateResourceRequestNotificationObjectLevel>(
+              json['level'] != null
+                  ? UpdateResourceRequestNotificationObjectLevel.fromJson(
+                      json['level'] as String)
+                  : null,
+              'level',
+            ),
+            title: sdkRequired<String>(json['title'] as String?, 'title'),
+            message: json['message'] as String?,
+            href: json['href'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'level': level.toJson(),
-    'title': title,
-    if (message case final value?) 'message': value,
-    if (href case final value?) 'href': value,
-  };
+        'level': level.toJson(),
+        'title': title,
+        if (message case final value?) 'message': value,
+        if (href case final value?) 'href': value,
+      };
 }
 
 sealed class UpdateResourceRequestNotification extends SdkUnion {
   const UpdateResourceRequestNotification();
   factory UpdateResourceRequestNotification.fromJson(Object? json) {
-    if (json is String) { return UpdateResourceRequestNotificationString(json); }
+    if (json is String) {
+      return UpdateResourceRequestNotificationString(json);
+    }
     try {
       return UpdateResourceRequestNotificationObjectModel(
-        UpdateResourceRequestNotificationObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateResourceRequestNotificationObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateResourceRequestNotification");
+    throw FormatException(
+        "No variant matched for UpdateResourceRequestNotification");
   }
 }
 
-final class UpdateResourceRequestNotificationObjectModel extends UpdateResourceRequestNotification {
+final class UpdateResourceRequestNotificationObjectModel
+    extends UpdateResourceRequestNotification {
   final UpdateResourceRequestNotificationObject value;
   const UpdateResourceRequestNotificationObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateResourceRequestNotificationString extends UpdateResourceRequestNotification {
+final class UpdateResourceRequestNotificationString
+    extends UpdateResourceRequestNotification {
   final String value;
   const UpdateResourceRequestNotificationString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

@@ -3,54 +3,72 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode mode;
+class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode
+      mode;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity({required this.mode});
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity(
+      {required this.mode});
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode mode
-  }) get copyWith => _copyWith;
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity Function(
+      {CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode
+          mode}) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity _copyWith(
-    {Object? mode = sdkOmittedValue}
-  ) => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity(
-    mode: identical(
-      mode,
-      sdkOmittedValue,
-    ) ? this.mode : mode as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode,
-  );
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity
+      _copyWith({Object? mode = sdkOmittedValue}) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity(
+            mode: identical(
+              mode,
+              sdkOmittedValue,
+            )
+                ? this.mode
+                : mode
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity(
-    mode: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode>(
-      json['mode'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode.fromJson(json['mode'] as String)
-        : null,
-      'mode',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity(
+            mode: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode>(
+              json['mode'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinityMode
+                      .fromJson(json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-  };
+        'mode': mode.toJson(),
+      };
 }
 
 /// Function configuration scoped to this service.
-class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue implements SdkJsonModel {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity? affinity;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture? architecture;
+class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue
+    implements SdkJsonModel {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity?
+      affinity;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture?
+      architecture;
   final String? excludeFiles;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>? experimentalTriggers;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>?
+      experimentalTriggers;
   final List<String>? functionFailoverRegions;
   final String? includeFiles;
   final double? maxConcurrency;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration? maxDuration;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration?
+      maxDuration;
   final double? memory;
   final List<String>? regions;
   final String? runtime;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation? supportsCancellation;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation?
+      supportsCancellation;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue({
     this.affinity,
@@ -67,22 +85,29 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue i
     this.supportsCancellation,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue Function({
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity? affinity,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture? architecture,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue
+      Function({
+    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity?
+        affinity,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture?
+        architecture,
     String? excludeFiles,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>? experimentalTriggers,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>?
+        experimentalTriggers,
     List<String>? functionFailoverRegions,
     String? includeFiles,
     double? maxConcurrency,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration? maxDuration,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration?
+        maxDuration,
     double? memory,
     List<String>? regions,
     String? runtime,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation? supportsCancellation,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation?
+        supportsCancellation,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue
+      _copyWith({
     Object? affinity = sdkOmittedValue,
     Object? architecture = sdkOmittedValue,
     Object? excludeFiles = sdkOmittedValue,
@@ -95,101 +120,143 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue i
     Object? regions = sdkOmittedValue,
     Object? runtime = sdkOmittedValue,
     Object? supportsCancellation = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue(
-    affinity: identical(
-      affinity,
-      sdkOmittedValue,
-    ) ? this.affinity : affinity as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity?,
-    architecture: identical(
-      architecture,
-      sdkOmittedValue,
-    )
-      ? this.architecture
-      : architecture as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture?,
-    excludeFiles: identical(excludeFiles, sdkOmittedValue) ? this.excludeFiles : excludeFiles as String?,
-    experimentalTriggers: identical(
-      experimentalTriggers,
-      sdkOmittedValue,
-    )
-      ? this.experimentalTriggers
-      : experimentalTriggers as List<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>?,
-    functionFailoverRegions: identical(
-      functionFailoverRegions,
-      sdkOmittedValue,
-    ) ? this.functionFailoverRegions : functionFailoverRegions as List<String>?,
-    includeFiles: identical(includeFiles, sdkOmittedValue) ? this.includeFiles : includeFiles as String?,
-    maxConcurrency: identical(maxConcurrency, sdkOmittedValue) ? this.maxConcurrency : maxConcurrency as double?,
-    maxDuration: identical(
-      maxDuration,
-      sdkOmittedValue,
-    )
-      ? this.maxDuration
-      : maxDuration as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration?,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as String?,
-    supportsCancellation: identical(
-      supportsCancellation,
-      sdkOmittedValue,
-    )
-      ? this.supportsCancellation
-      : supportsCancellation as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue(
+            affinity: identical(
+              affinity,
+              sdkOmittedValue,
+            )
+                ? this.affinity
+                : affinity
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity?,
+            architecture: identical(
+              architecture,
+              sdkOmittedValue,
+            )
+                ? this.architecture
+                : architecture
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture?,
+            excludeFiles: identical(excludeFiles, sdkOmittedValue)
+                ? this.excludeFiles
+                : excludeFiles as String?,
+            experimentalTriggers: identical(
+              experimentalTriggers,
+              sdkOmittedValue,
+            )
+                ? this.experimentalTriggers
+                : experimentalTriggers as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>?,
+            functionFailoverRegions: identical(
+              functionFailoverRegions,
+              sdkOmittedValue,
+            )
+                ? this.functionFailoverRegions
+                : functionFailoverRegions as List<String>?,
+            includeFiles: identical(includeFiles, sdkOmittedValue)
+                ? this.includeFiles
+                : includeFiles as String?,
+            maxConcurrency: identical(maxConcurrency, sdkOmittedValue)
+                ? this.maxConcurrency
+                : maxConcurrency as double?,
+            maxDuration: identical(
+              maxDuration,
+              sdkOmittedValue,
+            )
+                ? this.maxDuration
+                : maxDuration
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration?,
+            memory: identical(memory, sdkOmittedValue)
+                ? this.memory
+                : memory as double?,
+            regions: identical(regions, sdkOmittedValue)
+                ? this.regions
+                : regions as List<String>?,
+            runtime: identical(runtime, sdkOmittedValue)
+                ? this.runtime
+                : runtime as String?,
+            supportsCancellation: identical(
+              supportsCancellation,
+              sdkOmittedValue,
+            )
+                ? this.supportsCancellation
+                : supportsCancellation
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue(
-    affinity: json['affinity'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity.fromJson(
-      json['affinity'] as Map<String, dynamic>
-    ) : null,
-    architecture: json['architecture'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture.fromJson(json['architecture'] as String)
-      : null,
-    excludeFiles: json['excludeFiles'] as String?,
-    experimentalTriggers: (json['experimentalTriggers'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem.fromJson(e)
-    ).toList(),
-    functionFailoverRegions: (json['functionFailoverRegions'] as List?)?.map((e) => e as String).toList(),
-    includeFiles: json['includeFiles'] as String?,
-    maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
-    maxDuration: json['maxDuration'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration.fromJson(json['maxDuration'])
-      : null,
-    memory: (json['memory'] as num?)?.toDouble(),
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-    runtime: json['runtime'] as String?,
-    supportsCancellation: json['supportsCancellation'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation.fromJson(json['supportsCancellation'] as bool)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValue(
+            affinity: json['affinity'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueAffinity
+                    .fromJson(json['affinity'] as Map<String, dynamic>)
+                : null,
+            architecture: json['architecture'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture
+                    .fromJson(json['architecture'] as String)
+                : null,
+            excludeFiles: json['excludeFiles'] as String?,
+            experimentalTriggers: (json['experimentalTriggers'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem
+                        .fromJson(e))
+                .toList(),
+            functionFailoverRegions: (json['functionFailoverRegions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            includeFiles: json['includeFiles'] as String?,
+            maxConcurrency: (json['maxConcurrency'] as num?)?.toDouble(),
+            maxDuration: json['maxDuration'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration
+                    .fromJson(json['maxDuration'])
+                : null,
+            memory: (json['memory'] as num?)?.toDouble(),
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+            runtime: json['runtime'] as String?,
+            supportsCancellation: json['supportsCancellation'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueSupportsCancellation
+                    .fromJson(json['supportsCancellation'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (affinity case final value?) 'affinity': value.toJson(),
-    if (architecture case final value?) 'architecture': value.toJson(),
-    if (excludeFiles case final value?) 'excludeFiles': value,
-    if (experimentalTriggers case final value?) 'experimentalTriggers': value.map((item) => item.toJson()).toList(),
-    if (functionFailoverRegions case final value?) 'functionFailoverRegions': value,
-    if (includeFiles case final value?) 'includeFiles': value,
-    if (maxConcurrency case final value?) 'maxConcurrency': value,
-    if (maxDuration case final value?) 'maxDuration': value.toJson(),
-    if (memory case final value?) 'memory': value,
-    if (regions case final value?) 'regions': value,
-    if (runtime case final value?) 'runtime': value,
-    if (supportsCancellation case final value?) 'supportsCancellation': value.toJson(),
-  };
+        if (affinity case final value?) 'affinity': value.toJson(),
+        if (architecture case final value?) 'architecture': value.toJson(),
+        if (excludeFiles case final value?) 'excludeFiles': value,
+        if (experimentalTriggers case final value?)
+          'experimentalTriggers': value.map((item) => item.toJson()).toList(),
+        if (functionFailoverRegions case final value?)
+          'functionFailoverRegions': value,
+        if (includeFiles case final value?) 'includeFiles': value,
+        if (maxConcurrency case final value?) 'maxConcurrency': value,
+        if (maxDuration case final value?) 'maxDuration': value.toJson(),
+        if (memory case final value?) 'memory': value,
+        if (regions case final value?) 'regions': value,
+        if (runtime case final value?) 'runtime': value,
+        if (supportsCancellation case final value?)
+          'supportsCancellation': value.toJson(),
+      };
 }
 
 /// Caller-side bindings to other services.
-class CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem
+    implements SdkJsonModel {
   /// Environment variable name that will store the generated value
   final String env;
+
   /// Generated value shape, must be `"url"`.
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat format;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat
+      format;
+
   /// Target service name from `services`.
   final String service;
+
   /// If present, must be `"service"` for Service-to-Service HTTP bindings.
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType? type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType?
+      type;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem({
     required this.env,
@@ -198,56 +265,76 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem imp
     this.type,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem
+      Function({
     String env,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat format,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat
+        format,
     String service,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType? type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType?
+        type,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem
+      _copyWith({
     Object? env = sdkOmittedValue,
     Object? format = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem(
-    env: identical(env, sdkOmittedValue) ? this.env : env as String,
-    format: identical(
-      format,
-      sdkOmittedValue,
-    ) ? this.format : format as CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem(
+            env: identical(env, sdkOmittedValue) ? this.env : env as String,
+            format: identical(
+              format,
+              sdkOmittedValue,
+            )
+                ? this.format
+                : format
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat,
+            service: identical(service, sdkOmittedValue)
+                ? this.service
+                : service as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem(
-    env: sdkRequired<String>(json['env'] as String?, 'env'),
-    format: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat>(
-      json['format'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat.fromJson(json['format'] as String)
-        : null,
-      'format',
-    ),
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItem(
+            env: sdkRequired<String>(json['env'] as String?, 'env'),
+            format: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat>(
+              json['format'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemFormat
+                      .fromJson(json['format'] as String)
+                  : null,
+              'format',
+            ),
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2BindingsItemType
+                    .fromJson(json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'env': env,
-    'format': format.toJson(),
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        'env': env,
+        'format': format.toJson(),
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem
+    implements SdkJsonModel {
   final String key;
   final String value;
 
@@ -256,36 +343,51 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeade
     required this.value,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem
+      Function({
     String key,
     String value,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-    'value': value,
-  };
+        'key': key,
+        'value': value,
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem implements SdkJsonModel {
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem>? has;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem> headers;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem>? missing;
+class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem
+    implements SdkJsonModel {
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem>?
+      has;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem>
+      headers;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem>?
+      missing;
   final String source;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem({
@@ -295,70 +397,102 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem impl
     required this.source,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem Function({
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem>? has,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem> headers,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem>? missing,
+  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem
+      Function({
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem>?
+        has,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem>
+        headers,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem>?
+        missing,
     String source,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem
+      _copyWith({
     Object? has = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? missing = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem(
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem>?,
-    headers: identical(
-      headers,
-      sdkOmittedValue,
-    )
-      ? this.headers
-      : headers as List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem>,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    )
-      ? this.missing
-      : missing as List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem>?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem(
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem>?,
+            headers: identical(
+              headers,
+              sdkOmittedValue,
+            )
+                ? this.headers
+                : headers as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem>,
+            missing: identical(
+              missing,
+              sdkOmittedValue,
+            )
+                ? this.missing
+                : missing as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem>?,
+            source: identical(source, sdkOmittedValue)
+                ? this.source
+                : source as String,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem(
-    has: (json['has'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem.fromJson(e)
-    ).toList(),
-    headers: sdkRequired<List<CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem>>(
-      (json['headers'] as List?)?.map(
-        (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'headers',
-    ),
-    missing: (json['missing'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem.fromJson(e)
-    ).toList(),
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItem(
+            has: (json['has'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHasItem
+                        .fromJson(e))
+                .toList(),
+            headers: sdkRequired<
+                List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem>>(
+              (json['headers'] as List?)
+                  ?.map((e) =>
+                      CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemHeadersItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'headers',
+            ),
+            missing: (json['missing'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2HeadersItemMissingItem
+                        .fromJson(e))
+                .toList(),
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    'headers': headers.map((item) => item.toJson()).toList(),
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    'source': source,
-  };
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        'headers': headers.map((item) => item.toJson()).toList(),
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        'source': source,
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem
+    implements SdkJsonModel {
   final String destination;
   final List<String>? env;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem>? has;
-  final List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>? missing;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent? permanent;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem>?
+      has;
+  final List<
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>?
+      missing;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent?
+      permanent;
   final String source;
   final double? statusCode;
 
@@ -372,17 +506,22 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem im
     this.statusCode,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem
+      Function({
     String destination,
     List<String>? env,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem>? has,
-    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>? missing,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent? permanent,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem>?
+        has,
+    List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>?
+        missing,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent?
+        permanent,
     String source,
     double? statusCode,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem
+      _copyWith({
     Object? destination = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? has = sdkOmittedValue,
@@ -390,61 +529,91 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem im
     Object? permanent = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? statusCode = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem(
-    destination: identical(destination, sdkOmittedValue) ? this.destination : destination as String,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    )
-      ? this.missing
-      : missing as List<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>?,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-    statusCode: identical(statusCode, sdkOmittedValue) ? this.statusCode : statusCode as double?,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem(
+            destination: identical(destination, sdkOmittedValue)
+                ? this.destination
+                : destination as String,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem>?,
+            missing: identical(
+              missing,
+              sdkOmittedValue,
+            )
+                ? this.missing
+                : missing as List<
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>?,
+            permanent: identical(
+              permanent,
+              sdkOmittedValue,
+            )
+                ? this.permanent
+                : permanent
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent?,
+            source: identical(source, sdkOmittedValue)
+                ? this.source
+                : source as String,
+            statusCode: identical(statusCode, sdkOmittedValue)
+                ? this.statusCode
+                : statusCode as double?,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem(
-    destination: sdkRequired<String>(json['destination'] as String?, 'destination'),
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    has: (json['has'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem.fromJson(e)
-    ).toList(),
-    missing: (json['missing'] as List?)?.map(
-      (e) => CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem.fromJson(e)
-    ).toList(),
-    permanent: json['permanent'] != null
-      ? CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent.fromJson(json['permanent'] as bool)
-      : null,
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-    statusCode: (json['statusCode'] as num?)?.toDouble(),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItem(
+            destination: sdkRequired<String>(
+                json['destination'] as String?, 'destination'),
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            has: (json['has'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemHasItem
+                        .fromJson(e))
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) =>
+                    CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem
+                        .fromJson(e))
+                .toList(),
+            permanent: json['permanent'] != null
+                ? CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemPermanent
+                    .fromJson(json['permanent'] as bool)
+                : null,
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+            statusCode: (json['statusCode'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'destination': destination,
-    if (env case final value?) 'env': value,
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (permanent case final value?) 'permanent': value.toJson(),
-    'source': source,
-    if (statusCode case final value?) 'statusCode': value,
-  };
+        'destination': destination,
+        if (env case final value?) 'env': value,
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (permanent case final value?) 'permanent': value.toJson(),
+        'source': source,
+        if (statusCode case final value?) 'statusCode': value,
+      };
 }
 
-class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem implements SdkJsonModel {
+class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem
+    implements SdkJsonModel {
   final String args;
   final List<String>? env;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp op;
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType type;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp
+      op;
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType
+      type;
 
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem({
     required this.args,
@@ -453,54 +622,74 @@ class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTran
     required this.type,
   });
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem Function({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem
+      Function({
     String args,
     List<String>? env,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp op,
-    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType type,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp
+        op,
+    CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType
+        type,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem _copyWith({
+  CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem
+      _copyWith({
     Object? args = sdkOmittedValue,
     Object? env = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem(
-    args: identical(args, sdkOmittedValue) ? this.args : args as String,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType,
-  );
+  }) =>
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem(
+            args: identical(args, sdkOmittedValue) ? this.args : args as String,
+            env: identical(env, sdkOmittedValue)
+                ? this.env
+                : env as List<String>?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType,
+          );
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem(
-    args: sdkRequired<String>(json['args'] as String?, 'args'),
-    env: (json['env'] as List?)?.map((e) => e as String).toList(),
-    op: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp>(
-      json['op'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    type: sdkRequired<CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType>(
-      json['type'] != null
-        ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItem(
+            args: sdkRequired<String>(json['args'] as String?, 'args'),
+            env: (json['env'] as List?)?.map((e) => e as String).toList(),
+            op: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp>(
+              json['op'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            type: sdkRequired<
+                CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemTransformsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'args': args,
-    if (env case final value?) 'env': value,
-    'op': op.toJson(),
-    'type': type.toJson(),
-  };
+        'args': args,
+        if (env case final value?) 'env': value,
+        'op': op.toJson(),
+        'type': type.toJson(),
+      };
 }

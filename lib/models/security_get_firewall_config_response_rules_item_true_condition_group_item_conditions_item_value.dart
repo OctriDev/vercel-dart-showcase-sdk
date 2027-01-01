@@ -3,43 +3,51 @@
 
 part of 'security_get_firewall.dart';
 
-sealed class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue extends SdkUnion {
+sealed class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue
+    extends SdkUnion {
   const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue();
-  factory GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueString(json);
+      return GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue");
   }
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueString
-  extends GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue {
+    extends GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue {
   final String value;
-  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueDouble
-  extends GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue {
+    extends GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue {
   final double value;
-  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueList
-  extends GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue {
+    extends GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

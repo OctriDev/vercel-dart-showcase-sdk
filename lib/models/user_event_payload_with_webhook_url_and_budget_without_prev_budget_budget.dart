@@ -4,38 +4,58 @@
 part of 'user.dart';
 
 /// Represents a budget for tracking and notifying teams on their spending.
-class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget implements SdkJsonModel {
+class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget
+    implements SdkJsonModel {
   /// Date time when budget is created
   final double createdAt;
+
   /// Budget amount (USD / dollars)
   final double fixedBudget;
+
   /// Sort key that needs to be unique per teamId
   final String id;
+
   /// Is the budget currently active for a customer
-  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive isActive;
+  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive
+      isActive;
+
   /// Array of 50, 75, 100 to keep track of notifications sent out
   final List<double> notifiedAt;
+
   /// Should all projects be paused if budget is exceeded
-  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects? pauseProjects;
+  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects?
+      pauseProjects;
+
   /// Array of the last 3 months of spend data
   final List<double> previousSpend;
+
   /// The acive pricing plan the team is billed with
-  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan? pricingPlan;
+  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan?
+      pricingPlan;
+
   /// Which budget this is. Matches Copper SDK `BudgetScope`. Omitted on events published before team/org/project scopes
   /// existed (treat as team).
-  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope? scope;
+  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope?
+      scope;
+
   /// Project id when `scope` is `project`.
   final String? scopeId;
+
   /// Partition key
   final String teamId;
+
   /// The budget type
   final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType type;
+
   /// Date time when budget is updated last
   final double? updatedAt;
+
   /// Webhook id that corresponds to a webhook in Cosmos webhook collection
   final String? webhookId;
+
   /// Keep track if the webhook has been called for the month
-  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified? webhookNotified;
+  final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified?
+      webhookNotified;
 
   const UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget({
     required this.createdAt,
@@ -59,18 +79,22 @@ class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget implements 
     double createdAt,
     double fixedBudget,
     String id,
-    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive isActive,
+    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive
+        isActive,
     List<double> notifiedAt,
-    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects? pauseProjects,
+    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects?
+        pauseProjects,
     List<double> previousSpend,
-    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan? pricingPlan,
+    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan?
+        pricingPlan,
     UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope? scope,
     String? scopeId,
     String teamId,
     UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType type,
     double? updatedAt,
     String? webhookId,
-    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified? webhookNotified,
+    UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified?
+        webhookNotified,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget _copyWith({
@@ -89,113 +113,163 @@ class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget implements 
     Object? updatedAt = sdkOmittedValue,
     Object? webhookId = sdkOmittedValue,
     Object? webhookNotified = sdkOmittedValue,
-  }) => UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    fixedBudget: identical(fixedBudget, sdkOmittedValue) ? this.fixedBudget : fixedBudget as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isActive: identical(
-      isActive,
-      sdkOmittedValue,
-    ) ? this.isActive : isActive as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive,
-    notifiedAt: identical(notifiedAt, sdkOmittedValue) ? this.notifiedAt : notifiedAt as List<double>,
-    pauseProjects: identical(
-      pauseProjects,
-      sdkOmittedValue,
-    )
-      ? this.pauseProjects
-      : pauseProjects as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects?,
-    previousSpend: identical(previousSpend, sdkOmittedValue) ? this.previousSpend : previousSpend as List<double>,
-    pricingPlan: identical(
-      pricingPlan,
-      sdkOmittedValue,
-    ) ? this.pricingPlan : pricingPlan as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope?,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    webhookId: identical(webhookId, sdkOmittedValue) ? this.webhookId : webhookId as String?,
-    webhookNotified: identical(
-      webhookNotified,
-      sdkOmittedValue,
-    )
-      ? this.webhookNotified
-      : webhookNotified as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified?,
-  );
+  }) =>
+      UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        fixedBudget: identical(fixedBudget, sdkOmittedValue)
+            ? this.fixedBudget
+            : fixedBudget as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isActive: identical(
+          isActive,
+          sdkOmittedValue,
+        )
+            ? this.isActive
+            : isActive
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive,
+        notifiedAt: identical(notifiedAt, sdkOmittedValue)
+            ? this.notifiedAt
+            : notifiedAt as List<double>,
+        pauseProjects: identical(
+          pauseProjects,
+          sdkOmittedValue,
+        )
+            ? this.pauseProjects
+            : pauseProjects
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects?,
+        previousSpend: identical(previousSpend, sdkOmittedValue)
+            ? this.previousSpend
+            : previousSpend as List<double>,
+        pricingPlan: identical(
+          pricingPlan,
+          sdkOmittedValue,
+        )
+            ? this.pricingPlan
+            : pricingPlan
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope?,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        webhookId: identical(webhookId, sdkOmittedValue)
+            ? this.webhookId
+            : webhookId as String?,
+        webhookNotified: identical(
+          webhookNotified,
+          sdkOmittedValue,
+        )
+            ? this.webhookNotified
+            : webhookNotified
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified?,
+      );
 
-  factory UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    fixedBudget: sdkRequired<double>((json['fixedBudget'] as num?)?.toDouble(), 'fixedBudget'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isActive: sdkRequired<UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive>(
-      json['isActive'] != null
-        ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive.fromJson(json['isActive'] as bool)
-        : null,
-      'isActive',
-    ),
-    notifiedAt: sdkRequired<List<double>>(
-      (json['notifiedAt'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'notifiedAt',
-    ),
-    pauseProjects: json['pauseProjects'] != null
-      ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects.fromJson(json['pauseProjects'] as bool)
-      : null,
-    previousSpend: sdkRequired<List<double>>(
-      (json['previousSpend'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'previousSpend',
-    ),
-    pricingPlan: json['pricingPlan'] != null
-      ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan.fromJson(json['pricingPlan'] as String)
-      : null,
-    scope: json['scope'] != null
-      ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope.fromJson(json['scope'] as String)
-      : null,
-    scopeId: json['scopeId'] as String?,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    type: sdkRequired<UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType>(
-      json['type'] != null
-        ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    webhookId: json['webhookId'] as String?,
-    webhookNotified: json['webhookNotified'] != null
-      ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified.fromJson(json['webhookNotified'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            fixedBudget: sdkRequired<double>(
+                (json['fixedBudget'] as num?)?.toDouble(), 'fixedBudget'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isActive: sdkRequired<
+                UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive>(
+              json['isActive'] != null
+                  ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetIsActive
+                      .fromJson(json['isActive'] as bool)
+                  : null,
+              'isActive',
+            ),
+            notifiedAt: sdkRequired<List<double>>(
+              (json['notifiedAt'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'notifiedAt',
+            ),
+            pauseProjects: json['pauseProjects'] != null
+                ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPauseProjects
+                    .fromJson(json['pauseProjects'] as bool)
+                : null,
+            previousSpend: sdkRequired<List<double>>(
+              (json['previousSpend'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'previousSpend',
+            ),
+            pricingPlan: json['pricingPlan'] != null
+                ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetPricingPlan
+                    .fromJson(json['pricingPlan'] as String)
+                : null,
+            scope: json['scope'] != null
+                ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetScope
+                    .fromJson(json['scope'] as String)
+                : null,
+            scopeId: json['scopeId'] as String?,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            type: sdkRequired<
+                UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType>(
+              json['type'] != null
+                  ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            webhookId: json['webhookId'] as String?,
+            webhookNotified: json['webhookNotified'] != null
+                ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudgetWebhookNotified
+                    .fromJson(json['webhookNotified'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'fixedBudget': fixedBudget,
-    'id': id,
-    'isActive': isActive.toJson(),
-    'notifiedAt': notifiedAt,
-    if (pauseProjects case final value?) 'pauseProjects': value.toJson(),
-    'previousSpend': previousSpend,
-    if (pricingPlan case final value?) 'pricingPlan': value.toJson(),
-    if (scope case final value?) 'scope': value.toJson(),
-    if (scopeId case final value?) 'scopeId': value,
-    'teamId': teamId,
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (webhookId case final value?) 'webhookId': value,
-    if (webhookNotified case final value?) 'webhookNotified': value.toJson(),
-  };
+        'createdAt': createdAt,
+        'fixedBudget': fixedBudget,
+        'id': id,
+        'isActive': isActive.toJson(),
+        'notifiedAt': notifiedAt,
+        if (pauseProjects case final value?) 'pauseProjects': value.toJson(),
+        'previousSpend': previousSpend,
+        if (pricingPlan case final value?) 'pricingPlan': value.toJson(),
+        if (scope case final value?) 'scope': value.toJson(),
+        if (scopeId case final value?) 'scopeId': value,
+        'teamId': teamId,
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (webhookId case final value?) 'webhookId': value,
+        if (webhookNotified case final value?)
+          'webhookNotified': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget implements SdkJsonModel {
+class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget
+    implements SdkJsonModel {
   /// Represents a budget for tracking and notifying teams on their spending.
   final UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget budget;
+
   /// Stored for project budgets. Same value as `budget.scopeId`.
   final String? projectId;
   final String? projectName;
@@ -220,71 +294,105 @@ class UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget implements SdkJso
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? webhookUrl = sdkOmittedValue,
-  }) => UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget(
-    budget: identical(
-      budget,
-      sdkOmittedValue,
-    ) ? this.budget : budget as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    webhookUrl: identical(webhookUrl, sdkOmittedValue) ? this.webhookUrl : webhookUrl as String?,
-  );
+  }) =>
+      UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget(
+        budget: identical(
+          budget,
+          sdkOmittedValue,
+        )
+            ? this.budget
+            : budget
+                as UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        webhookUrl: identical(webhookUrl, sdkOmittedValue)
+            ? this.webhookUrl
+            : webhookUrl as String?,
+      );
 
-  factory UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget(
-    budget: sdkRequired<UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget>(
-      json['budget'] != null
-        ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget.fromJson(json['budget'] as Map<String, dynamic>)
-        : null,
-      'budget',
-    ),
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    webhookUrl: json['webhookUrl'] as String?,
-  ), json);
+  factory UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget(
+            budget: sdkRequired<
+                UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget>(
+              json['budget'] != null
+                  ? UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetBudget
+                      .fromJson(json['budget'] as Map<String, dynamic>)
+                  : null,
+              'budget',
+            ),
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            webhookUrl: json['webhookUrl'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'budget': budget.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    if (webhookUrl case final value?) 'webhookUrl': value,
-  };
+        'budget': budget.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        if (webhookUrl case final value?) 'webhookUrl': value,
+      };
 }
 
 /// Represents a budget for tracking and notifying teams on their spending.
-class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget implements SdkJsonModel {
+class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget
+    implements SdkJsonModel {
   /// Date time when budget is created
   final double createdAt;
+
   /// Budget amount (USD / dollars)
   final double fixedBudget;
+
   /// Sort key that needs to be unique per teamId
   final String id;
+
   /// Is the budget currently active for a customer
-  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive isActive;
+  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive
+      isActive;
+
   /// Array of 50, 75, 100 to keep track of notifications sent out
   final List<double> notifiedAt;
+
   /// Should all projects be paused if budget is exceeded
-  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects? pauseProjects;
+  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects?
+      pauseProjects;
+
   /// Array of the last 3 months of spend data
   final List<double> previousSpend;
+
   /// The acive pricing plan the team is billed with
-  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan? pricingPlan;
+  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan?
+      pricingPlan;
+
   /// Which budget this is. Matches Copper SDK `BudgetScope`. Omitted on events published before team/org/project scopes
   /// existed (treat as team).
   final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope? scope;
+
   /// Project id when `scope` is `project`.
   final String? scopeId;
+
   /// Partition key
   final String teamId;
+
   /// The budget type
   final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType type;
+
   /// Date time when budget is updated last
   final double? updatedAt;
+
   /// Webhook id that corresponds to a webhook in Cosmos webhook collection
   final String? webhookId;
+
   /// Keep track if the webhook has been called for the month
-  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified? webhookNotified;
+  final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified?
+      webhookNotified;
 
   const UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget({
     required this.createdAt,
@@ -310,16 +418,19 @@ class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget implements SdkJ
     String id,
     UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive isActive,
     List<double> notifiedAt,
-    UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects? pauseProjects,
+    UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects?
+        pauseProjects,
     List<double> previousSpend,
-    UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan? pricingPlan,
+    UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan?
+        pricingPlan,
     UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope? scope,
     String? scopeId,
     String teamId,
     UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType type,
     double? updatedAt,
     String? webhookId,
-    UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified? webhookNotified,
+    UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified?
+        webhookNotified,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget _copyWith({
@@ -338,116 +449,169 @@ class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget implements SdkJ
     Object? updatedAt = sdkOmittedValue,
     Object? webhookId = sdkOmittedValue,
     Object? webhookNotified = sdkOmittedValue,
-  }) => UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    fixedBudget: identical(fixedBudget, sdkOmittedValue) ? this.fixedBudget : fixedBudget as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isActive: identical(
-      isActive,
-      sdkOmittedValue,
-    ) ? this.isActive : isActive as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive,
-    notifiedAt: identical(notifiedAt, sdkOmittedValue) ? this.notifiedAt : notifiedAt as List<double>,
-    pauseProjects: identical(
-      pauseProjects,
-      sdkOmittedValue,
-    ) ? this.pauseProjects : pauseProjects as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects?,
-    previousSpend: identical(previousSpend, sdkOmittedValue) ? this.previousSpend : previousSpend as List<double>,
-    pricingPlan: identical(
-      pricingPlan,
-      sdkOmittedValue,
-    ) ? this.pricingPlan : pricingPlan as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope?,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    webhookId: identical(webhookId, sdkOmittedValue) ? this.webhookId : webhookId as String?,
-    webhookNotified: identical(
-      webhookNotified,
-      sdkOmittedValue,
-    )
-      ? this.webhookNotified
-      : webhookNotified as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified?,
-  );
+  }) =>
+      UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        fixedBudget: identical(fixedBudget, sdkOmittedValue)
+            ? this.fixedBudget
+            : fixedBudget as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isActive: identical(
+          isActive,
+          sdkOmittedValue,
+        )
+            ? this.isActive
+            : isActive
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive,
+        notifiedAt: identical(notifiedAt, sdkOmittedValue)
+            ? this.notifiedAt
+            : notifiedAt as List<double>,
+        pauseProjects: identical(
+          pauseProjects,
+          sdkOmittedValue,
+        )
+            ? this.pauseProjects
+            : pauseProjects
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects?,
+        previousSpend: identical(previousSpend, sdkOmittedValue)
+            ? this.previousSpend
+            : previousSpend as List<double>,
+        pricingPlan: identical(
+          pricingPlan,
+          sdkOmittedValue,
+        )
+            ? this.pricingPlan
+            : pricingPlan
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope?,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        webhookId: identical(webhookId, sdkOmittedValue)
+            ? this.webhookId
+            : webhookId as String?,
+        webhookNotified: identical(
+          webhookNotified,
+          sdkOmittedValue,
+        )
+            ? this.webhookNotified
+            : webhookNotified
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified?,
+      );
 
-  factory UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    fixedBudget: sdkRequired<double>((json['fixedBudget'] as num?)?.toDouble(), 'fixedBudget'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isActive: sdkRequired<UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive>(
-      json['isActive'] != null
-        ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive.fromJson(json['isActive'] as bool)
-        : null,
-      'isActive',
-    ),
-    notifiedAt: sdkRequired<List<double>>(
-      (json['notifiedAt'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'notifiedAt',
-    ),
-    pauseProjects: json['pauseProjects'] != null
-      ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects.fromJson(json['pauseProjects'] as bool)
-      : null,
-    previousSpend: sdkRequired<List<double>>(
-      (json['previousSpend'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'previousSpend',
-    ),
-    pricingPlan: json['pricingPlan'] != null
-      ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan.fromJson(json['pricingPlan'] as String)
-      : null,
-    scope: json['scope'] != null
-      ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope.fromJson(json['scope'] as String)
-      : null,
-    scopeId: json['scopeId'] as String?,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    type: sdkRequired<UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType>(
-      json['type'] != null
-        ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    webhookId: json['webhookId'] as String?,
-    webhookNotified: json['webhookNotified'] != null
-      ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified.fromJson(json['webhookNotified'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            fixedBudget: sdkRequired<double>(
+                (json['fixedBudget'] as num?)?.toDouble(), 'fixedBudget'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isActive: sdkRequired<
+                UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive>(
+              json['isActive'] != null
+                  ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetIsActive
+                      .fromJson(json['isActive'] as bool)
+                  : null,
+              'isActive',
+            ),
+            notifiedAt: sdkRequired<List<double>>(
+              (json['notifiedAt'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'notifiedAt',
+            ),
+            pauseProjects: json['pauseProjects'] != null
+                ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPauseProjects
+                    .fromJson(json['pauseProjects'] as bool)
+                : null,
+            previousSpend: sdkRequired<List<double>>(
+              (json['previousSpend'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'previousSpend',
+            ),
+            pricingPlan: json['pricingPlan'] != null
+                ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetPricingPlan
+                    .fromJson(json['pricingPlan'] as String)
+                : null,
+            scope: json['scope'] != null
+                ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetScope
+                    .fromJson(json['scope'] as String)
+                : null,
+            scopeId: json['scopeId'] as String?,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            type: sdkRequired<
+                UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType>(
+              json['type'] != null
+                  ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            webhookId: json['webhookId'] as String?,
+            webhookNotified: json['webhookNotified'] != null
+                ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudgetWebhookNotified
+                    .fromJson(json['webhookNotified'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'fixedBudget': fixedBudget,
-    'id': id,
-    'isActive': isActive.toJson(),
-    'notifiedAt': notifiedAt,
-    if (pauseProjects case final value?) 'pauseProjects': value.toJson(),
-    'previousSpend': previousSpend,
-    if (pricingPlan case final value?) 'pricingPlan': value.toJson(),
-    if (scope case final value?) 'scope': value.toJson(),
-    if (scopeId case final value?) 'scopeId': value,
-    'teamId': teamId,
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (webhookId case final value?) 'webhookId': value,
-    if (webhookNotified case final value?) 'webhookNotified': value.toJson(),
-  };
+        'createdAt': createdAt,
+        'fixedBudget': fixedBudget,
+        'id': id,
+        'isActive': isActive.toJson(),
+        'notifiedAt': notifiedAt,
+        if (pauseProjects case final value?) 'pauseProjects': value.toJson(),
+        'previousSpend': previousSpend,
+        if (pricingPlan case final value?) 'pricingPlan': value.toJson(),
+        if (scope case final value?) 'scope': value.toJson(),
+        if (scopeId case final value?) 'scopeId': value,
+        'teamId': teamId,
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (webhookId case final value?) 'webhookId': value,
+        if (webhookNotified case final value?)
+          'webhookNotified': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl implements SdkJsonModel {
+class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl
+    implements SdkJsonModel {
   /// Represents a budget for tracking and notifying teams on their spending.
   final UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget budget;
+
   /// Stored for project budgets. Same value as `budget.scopeId`.
   final String? projectId;
   final String? projectName;
 
-  const UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl({required this.budget, this.projectId, this.projectName});
+  const UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl(
+      {required this.budget, this.projectId, this.projectName});
 
   UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl Function({
     UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget budget,
@@ -459,31 +623,44 @@ class UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl implements SdkJsonMod
     Object? budget = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl(
-    budget: identical(
-      budget,
-      sdkOmittedValue,
-    ) ? this.budget : budget as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-  );
+  }) =>
+      UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl(
+        budget: identical(
+          budget,
+          sdkOmittedValue,
+        )
+            ? this.budget
+            : budget
+                as UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+      );
 
-  factory UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl(
-    budget: sdkRequired<UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget>(
-      json['budget'] != null
-        ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget.fromJson(json['budget'] as Map<String, dynamic>)
-        : null,
-      'budget',
-    ),
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-  ), json);
+  factory UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl(
+            budget: sdkRequired<
+                UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget>(
+              json['budget'] != null
+                  ? UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlBudget
+                      .fromJson(json['budget'] as Map<String, dynamic>)
+                  : null,
+              'budget',
+            ),
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'budget': budget.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-  };
+        'budget': budget.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+      };
 }

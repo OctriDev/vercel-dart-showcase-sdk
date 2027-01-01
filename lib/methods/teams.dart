@@ -52,7 +52,8 @@ Future<GetTeamMembersResponse> getTeamMembers(ClientConfig config,
             'slug': slug
           },
           operationId: 'getTeamMembers',
-          fromJsonRaw: (value) => GetTeamMembersResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetTeamMembersResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -76,7 +77,8 @@ Future<InvitedTeamMember> inviteUserToTeam(ClientConfig config,
           query: {'slug': slug},
           body: SdkUtils.optional(body),
           operationId: 'inviteUserToTeam',
-          fromJsonRaw: (value) => InvitedTeamMember.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              InvitedTeamMember.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -96,7 +98,8 @@ Future<RequestAccessToTeamResponse> requestAccessToTeam(ClientConfig config,
           config: config,
           body: {'joinedFrom': joinedFrom},
           operationId: 'requestAccessToTeam',
-          fromJsonRaw: (value) => RequestAccessToTeamResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RequestAccessToTeamResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -111,12 +114,14 @@ Future<GetTeamAccessRequestResponse> getTeamAccessRequest(ClientConfig config,
     {required String userId,
     required String teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetTeamAccessRequestResponse>('GET',
+  return (await sdkRequest<GetTeamAccessRequestResponse>(
+          'GET',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/request'
               '/${SdkUtils.pathSegment('userId', userId)}',
           config: config,
           operationId: 'getTeamAccessRequest',
-          fromJsonRaw: (value) => GetTeamAccessRequestResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetTeamAccessRequestResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -132,13 +137,15 @@ Future<JoinTeamResponse> joinTeam(ClientConfig config,
     {required String teamId,
     String? inviteCode,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<JoinTeamResponse>('POST',
+  return (await sdkRequest<JoinTeamResponse>(
+          'POST',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/members/teams'
               '/join',
           config: config,
           body: {'inviteCode': SdkUtils.optional(inviteCode)},
           operationId: 'joinTeam',
-          fromJsonRaw: (value) => JoinTeamResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              JoinTeamResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -165,7 +172,8 @@ Future<UpdateTeamMemberResponse> updateTeamMember(ClientConfig config,
     List<UpdateTeamMemberRequestBodyProjectsItem>? projects,
     UpdateTeamMemberRequestBodyJoinedFrom? joinedFrom,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateTeamMemberResponse>('PATCH',
+  return (await sdkRequest<UpdateTeamMemberResponse>(
+          'PATCH',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/members'
               '/${SdkUtils.pathSegment('uid', uid)}',
           config: config,
@@ -177,7 +185,8 @@ Future<UpdateTeamMemberResponse> updateTeamMember(ClientConfig config,
             'joinedFrom': SdkUtils.optional(joinedFrom)
           },
           operationId: 'updateTeamMember',
-          fromJsonRaw: (value) => UpdateTeamMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateTeamMemberResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -198,13 +207,15 @@ Future<RemoveTeamMemberResponse> removeTeamMember(ClientConfig config,
     required String teamId,
     String? newDefaultTeamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RemoveTeamMemberResponse>('DELETE',
+  return (await sdkRequest<RemoveTeamMemberResponse>(
+          'DELETE',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/members'
               '/${SdkUtils.pathSegment('uid', uid)}',
           config: config,
           query: {'newDefaultTeamId': newDefaultTeamId},
           operationId: 'removeTeamMember',
-          fromJsonRaw: (value) => RemoveTeamMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              RemoveTeamMemberResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -297,13 +308,16 @@ Future<Team> updateTeam(ClientConfig config,
     UpdateTeamRequestBodyDpAccessRequestsMode? dpAccessRequestsMode,
     bool? requireVerifiedCommits,
     bool? disableRepositoryDispatchEvents,
-    UpdateTeamRequestBodyDefaultDeploymentProtection? defaultDeploymentProtection,
+    UpdateTeamRequestBodyDefaultDeploymentProtection?
+        defaultDeploymentProtection,
     UpdateTeamRequestBodyDefaultPassport? defaultPassport,
     UpdateTeamRequestBodyDefaultExpirationSettings? defaultExpirationSettings,
     UpdateTeamRequestDeploymentPolicy? deploymentPolicy,
-    UpdateTeamRequestBodyStrictDeploymentProtectionSettings? strictDeploymentProtectionSettings,
+    UpdateTeamRequestBodyStrictDeploymentProtectionSettings?
+        strictDeploymentProtectionSettings,
     UpdateTeamRequestBodyStrictShareableLinks? strictShareableLinks,
-    UpdateTeamRequestBodyStrictPasswordProtectionSettings? strictPasswordProtectionSettings,
+    UpdateTeamRequestBodyStrictPasswordProtectionSettings?
+        strictPasswordProtectionSettings,
     UpdateTeamRequestBodyStrictConnectors? strictConnectors,
     UpdateTeamRequestNsnbConfig? nsnbConfig,
     UpdateTeamRequestDefaultProjectJobs? defaultProjectJobs,
@@ -329,27 +343,37 @@ Future<Team> updateTeam(ClientConfig config,
             'description': SdkUtils.optional(description),
             'emailDomain': SdkUtils.optional(emailDomain),
             'name': SdkUtils.optional(name),
-            'previewDeploymentSuffix': SdkUtils.optional(previewDeploymentSuffix),
+            'previewDeploymentSuffix':
+                SdkUtils.optional(previewDeploymentSuffix),
             'regenerateInviteCode': SdkUtils.optional(regenerateInviteCode),
             'saml': SdkUtils.optional(saml),
             'slug': SdkUtils.optional(slug_2),
             'enablePreviewFeedback': SdkUtils.optional(enablePreviewFeedback),
-            'enableProductionFeedback': SdkUtils.optional(enableProductionFeedback),
-            'sensitiveEnvironmentVariablePolicy': SdkUtils.optional(sensitiveEnvironmentVariablePolicy),
-            'disjunctiveProductionSecretPolicy': SdkUtils.optional(disjunctiveProductionSecretPolicy),
+            'enableProductionFeedback':
+                SdkUtils.optional(enableProductionFeedback),
+            'sensitiveEnvironmentVariablePolicy':
+                SdkUtils.optional(sensitiveEnvironmentVariablePolicy),
+            'disjunctiveProductionSecretPolicy':
+                SdkUtils.optional(disjunctiveProductionSecretPolicy),
             'remoteCaching': SdkUtils.optional(remoteCaching),
             'hideIpAddresses': SdkUtils.optional(hideIpAddresses),
-            'hideIpAddressesInLogDrains': SdkUtils.optional(hideIpAddressesInLogDrains),
+            'hideIpAddressesInLogDrains':
+                SdkUtils.optional(hideIpAddressesInLogDrains),
             'dpAccessRequestsMode': SdkUtils.optional(dpAccessRequestsMode),
             'requireVerifiedCommits': SdkUtils.optional(requireVerifiedCommits),
-            'disableRepositoryDispatchEvents': SdkUtils.optional(disableRepositoryDispatchEvents),
-            'defaultDeploymentProtection': SdkUtils.optional(defaultDeploymentProtection),
+            'disableRepositoryDispatchEvents':
+                SdkUtils.optional(disableRepositoryDispatchEvents),
+            'defaultDeploymentProtection':
+                SdkUtils.optional(defaultDeploymentProtection),
             'defaultPassport': SdkUtils.optional(defaultPassport),
-            'defaultExpirationSettings': SdkUtils.optional(defaultExpirationSettings),
+            'defaultExpirationSettings':
+                SdkUtils.optional(defaultExpirationSettings),
             'deploymentPolicy': SdkUtils.optional(deploymentPolicy),
-            'strictDeploymentProtectionSettings': SdkUtils.optional(strictDeploymentProtectionSettings),
+            'strictDeploymentProtectionSettings':
+                SdkUtils.optional(strictDeploymentProtectionSettings),
             'strictShareableLinks': SdkUtils.optional(strictShareableLinks),
-            'strictPasswordProtectionSettings': SdkUtils.optional(strictPasswordProtectionSettings),
+            'strictPasswordProtectionSettings':
+                SdkUtils.optional(strictPasswordProtectionSettings),
             'strictConnectors': SdkUtils.optional(strictConnectors),
             'nsnbConfig': SdkUtils.optional(nsnbConfig),
             'defaultProjectJobs': SdkUtils.optional(defaultProjectJobs),
@@ -380,7 +404,8 @@ Future<ListTeamsResponse> listTeams(ClientConfig config,
           config: config,
           query: {'limit': limit, 'since': since, 'until': until},
           operationId: 'listTeams',
-          fromJsonRaw: (value) => ListTeamsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListTeamsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -413,7 +438,8 @@ Future<CreateTeamResponse> createTeam(ClientConfig config,
             'attribution': SdkUtils.optional(attribution)
           },
           operationId: 'createTeam',
-          fromJsonRaw: (value) => CreateTeamResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateTeamResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -438,7 +464,8 @@ Future<PostTeamDsyncRolesResponse> postTeamDsyncRoles(ClientConfig config,
           query: {'slug': slug},
           body: {'roles': roles},
           operationId: 'postTeamDsyncRoles',
-          fromJsonRaw: (value) => PostTeamDsyncRolesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => PostTeamDsyncRolesResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -468,7 +495,8 @@ Future<DeleteTeamResponse> deleteTeam(ClientConfig config,
           query: {'newDefaultTeamId': newDefaultTeamId, 'slug': slug},
           body: {'reasons': SdkUtils.optional(reasons)},
           operationId: 'deleteTeam',
-          fromJsonRaw: (value) => DeleteTeamResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteTeamResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -483,12 +511,14 @@ Future<DeleteTeamInviteCodeResponse> deleteTeamInviteCode(ClientConfig config,
     {required String inviteId,
     required String teamId,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<DeleteTeamInviteCodeResponse>('DELETE',
+  return (await sdkRequest<DeleteTeamInviteCodeResponse>(
+          'DELETE',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/invites'
               '/${SdkUtils.pathSegment('inviteId', inviteId)}',
           config: config,
           operationId: 'deleteTeamInviteCode',
-          fromJsonRaw: (value) => DeleteTeamInviteCodeResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => DeleteTeamInviteCodeResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -506,16 +536,17 @@ Future<DeleteTeamInviteCodeResponse> deleteTeamInviteCode(ClientConfig config,
 ///   from the default app.
 /// [enablePolyrepoBranchRouting] Whether Preview Deployments can link to
 ///   branches with the same name in other Git repositories.
-Future<UpdateMicrofrontendsGroupResponse>
-    updateMicrofrontendsGroup(ClientConfig config,
-        {required String groupId,
-        required String teamId,
-        String? slug,
-        String? name,
-        String? fallbackEnvironment,
-        bool? enablePolyrepoBranchRouting,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateMicrofrontendsGroupResponse>('PATCH',
+Future<UpdateMicrofrontendsGroupResponse> updateMicrofrontendsGroup(
+    ClientConfig config,
+    {required String groupId,
+    required String teamId,
+    String? slug,
+    String? name,
+    String? fallbackEnvironment,
+    bool? enablePolyrepoBranchRouting,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<UpdateMicrofrontendsGroupResponse>(
+          'PATCH',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/microfrontends'
               '/${SdkUtils.pathSegment('groupId', groupId)}',
           config: config,
@@ -523,10 +554,12 @@ Future<UpdateMicrofrontendsGroupResponse>
           body: {
             'name': SdkUtils.optional(name),
             'fallbackEnvironment': SdkUtils.optional(fallbackEnvironment),
-            'enablePolyrepoBranchRouting': SdkUtils.optional(enablePolyrepoBranchRouting)
+            'enablePolyrepoBranchRouting':
+                SdkUtils.optional(enablePolyrepoBranchRouting)
           },
           operationId: 'updateMicrofrontendsGroup',
-          fromJsonRaw: (value) => UpdateMicrofrontendsGroupResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateMicrofrontendsGroupResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -544,7 +577,8 @@ Future<Map<String, dynamic>> deleteMicrofrontendsGroup(ClientConfig config,
     required String teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<Map<String, dynamic>>('DELETE',
+  return (await sdkRequest<Map<String, dynamic>>(
+          'DELETE',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/microfrontends'
               '/${SdkUtils.pathSegment('groupId', groupId)}',
           config: config,

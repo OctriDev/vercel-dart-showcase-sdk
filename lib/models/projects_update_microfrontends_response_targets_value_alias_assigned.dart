@@ -3,29 +3,38 @@
 
 part of 'projects_update_microfrontends.dart';
 
-sealed class UpdateMicrofrontendsResponseTargetsValueAliasAssigned extends SdkUnion {
+sealed class UpdateMicrofrontendsResponseTargetsValueAliasAssigned
+    extends SdkUnion {
   const UpdateMicrofrontendsResponseTargetsValueAliasAssigned();
-  factory UpdateMicrofrontendsResponseTargetsValueAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return UpdateMicrofrontendsResponseTargetsValueAliasAssignedDouble(json.toDouble()); }
+  factory UpdateMicrofrontendsResponseTargetsValueAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return UpdateMicrofrontendsResponseTargetsValueAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return UpdateMicrofrontendsResponseTargetsValueAliasAssignedPresetModel(
-        UpdateMicrofrontendsResponseTargetsValueAliasAssignedPreset.fromJson(json as bool)
-      );
+          UpdateMicrofrontendsResponseTargetsValueAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseTargetsValueAliasAssigned");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseTargetsValueAliasAssigned");
   }
 }
 
 final class UpdateMicrofrontendsResponseTargetsValueAliasAssignedDouble
-  extends UpdateMicrofrontendsResponseTargetsValueAliasAssigned {
+    extends UpdateMicrofrontendsResponseTargetsValueAliasAssigned {
   final double value;
   const UpdateMicrofrontendsResponseTargetsValueAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateMicrofrontendsResponseTargetsValueAliasAssignedPresetModel
-  extends UpdateMicrofrontendsResponseTargetsValueAliasAssigned {
+    extends UpdateMicrofrontendsResponseTargetsValueAliasAssigned {
   final UpdateMicrofrontendsResponseTargetsValueAliasAssignedPreset value;
-  const UpdateMicrofrontendsResponseTargetsValueAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseTargetsValueAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,9 +6,11 @@ part of 'projects_get.dart';
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
-class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg implements SdkJsonModel {
+class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+    implements SdkJsonModel {
   final String org;
-  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider;
+  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+      provider;
   final String? repo;
 
   const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg({
@@ -19,50 +21,64 @@ class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg implem
 
   GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg Function({
     String org,
-    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider,
+    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+        provider,
     String? repo,
   }) get copyWith => _copyWith;
 
-  GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg _copyWith({
+  GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      _copyWith({
     Object? org = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
-  }) => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-  );
+  }) =>
+          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
+            org: identical(org, sdkOmittedValue) ? this.org : org as String,
+            provider: identical(
+              provider,
+              sdkOmittedValue,
+            )
+                ? this.provider
+                : provider
+                    as GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider,
+            repo:
+                identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+          );
 
-  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    provider: sdkRequired<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider>(
-      json['provider'] != null
-        ? GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    repo: json['repo'] as String?,
-  ), json);
+  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg(
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            provider: sdkRequired<
+                GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider>(
+              json['provider'] != null
+                  ? GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            repo: json['repo'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'org': org,
-    'provider': provider.toJson(),
-    if (repo case final value?) 'repo': value,
-  };
+        'org': org,
+        'provider': provider.toJson(),
+        if (repo case final value?) 'repo': value,
+      };
 }
 
 /// Allowlist entry for GitLab, which uses nested groups rather than a flat org/repo. `namespace` is the full group path
 /// (e.g. `group` or `group/subgroup`); `project` is the leaf project name. Omit `project` to match any project under
 /// the namespace. Namespace is matched case-insensitively.
-class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab implements SdkJsonModel {
+class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+    implements SdkJsonModel {
   final String namespace;
   final String? project;
-  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider;
+  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+      provider;
 
   const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab({
     required this.namespace,
@@ -73,70 +89,97 @@ class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab impleme
   GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab Function({
     String namespace,
     String? project,
-    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider,
+    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+        provider,
   }) get copyWith => _copyWith;
 
   GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab _copyWith({
     Object? namespace = sdkOmittedValue,
     Object? project = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider,
-  );
+  }) =>
+      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
+        namespace: identical(namespace, sdkOmittedValue)
+            ? this.namespace
+            : namespace as String,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String?,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider,
+      );
 
-  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    project: json['project'] as String?,
-    provider: sdkRequired<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider>(
-      json['provider'] != null
-        ? GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-  ), json);
+  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab(
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            project: json['project'] as String?,
+            provider: sdkRequired<
+                GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider>(
+              json['provider'] != null
+                  ? GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'namespace': namespace,
-    if (project case final value?) 'project': value,
-    'provider': provider.toJson(),
-  };
+        'namespace': namespace,
+        if (project case final value?) 'project': value,
+        'provider': provider.toJson(),
+      };
 }
 
-sealed class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem extends SdkUnion {
+sealed class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem
+    extends SdkUnion {
   const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem();
-  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
+  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+      final closest = sdkClosestMember<
+          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
         () => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
-        ),
+            GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+                .fromJson(json)),
         () => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
-        ),
+            GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem");
   }
 }
 
 final class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel
-  extends GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem {
-  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg value;
-  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem {
+  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg
+      value;
+  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel
-  extends GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem {
-  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab value;
-  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem {
+  final GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab
+      value;
+  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

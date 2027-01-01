@@ -30,39 +30,53 @@ class AiGatewayBudgetListDefaultCoveredCounts implements SdkJsonModel {
     Object? project = sdkOmittedValue,
     Object? team = sdkOmittedValue,
     Object? user = sdkOmittedValue,
-  }) => AiGatewayBudgetListDefaultCoveredCounts(
-    apiKey: identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as double,
-    project: identical(project, sdkOmittedValue) ? this.project : project as double,
-    team: identical(team, sdkOmittedValue) ? this.team : team as double,
-    user: identical(user, sdkOmittedValue) ? this.user : user as double,
-  );
+  }) =>
+      AiGatewayBudgetListDefaultCoveredCounts(
+        apiKey:
+            identical(apiKey, sdkOmittedValue) ? this.apiKey : apiKey as double,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as double,
+        team: identical(team, sdkOmittedValue) ? this.team : team as double,
+        user: identical(user, sdkOmittedValue) ? this.user : user as double,
+      );
 
-  factory AiGatewayBudgetListDefaultCoveredCounts.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayBudgetListDefaultCoveredCounts(
-    apiKey: sdkRequired<double>((json['api-key'] as num?)?.toDouble(), 'api-key'),
-    project: sdkRequired<double>((json['project'] as num?)?.toDouble(), 'project'),
-    team: sdkRequired<double>((json['team'] as num?)?.toDouble(), 'team'),
-    user: sdkRequired<double>((json['user'] as num?)?.toDouble(), 'user'),
-  ), json);
+  factory AiGatewayBudgetListDefaultCoveredCounts.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayBudgetListDefaultCoveredCounts(
+            apiKey: sdkRequired<double>(
+                (json['api-key'] as num?)?.toDouble(), 'api-key'),
+            project: sdkRequired<double>(
+                (json['project'] as num?)?.toDouble(), 'project'),
+            team:
+                sdkRequired<double>((json['team'] as num?)?.toDouble(), 'team'),
+            user:
+                sdkRequired<double>((json['user'] as num?)?.toDouble(), 'user'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'api-key': apiKey,
-    'project': project,
-    'team': team,
-    'user': user,
-  };
+        'api-key': apiKey,
+        'project': project,
+        'team': team,
+        'user': user,
+      };
 }
 
 class AiGatewayBudgetList implements SdkJsonModel {
   final List<AiGatewayBudget> budgets;
+
   /// Paged requests only: `source: 'default'` rows per scope type across the whole `scopeType`-filtered list,
   /// independent of the page and of `includeDefaultCovered`.
   final AiGatewayBudgetListDefaultCoveredCounts? defaultCoveredCounts;
+
   /// Paged requests only (`limit` or `cursor` set): pass as `cursor` to read the next page; null on the last page.
   final String? nextCursor;
 
-  const AiGatewayBudgetList({required this.budgets, this.defaultCoveredCounts, this.nextCursor});
+  const AiGatewayBudgetList(
+      {required this.budgets, this.defaultCoveredCounts, this.nextCursor});
 
   AiGatewayBudgetList Function({
     List<AiGatewayBudget> budgets,
@@ -74,66 +88,83 @@ class AiGatewayBudgetList implements SdkJsonModel {
     Object? budgets = sdkOmittedValue,
     Object? defaultCoveredCounts = sdkOmittedValue,
     Object? nextCursor = sdkOmittedValue,
-  }) => AiGatewayBudgetList(
-    budgets: identical(budgets, sdkOmittedValue) ? this.budgets : budgets as List<AiGatewayBudget>,
-    defaultCoveredCounts: identical(
-      defaultCoveredCounts,
-      sdkOmittedValue,
-    ) ? this.defaultCoveredCounts : defaultCoveredCounts as AiGatewayBudgetListDefaultCoveredCounts?,
-    nextCursor: identical(nextCursor, sdkOmittedValue) ? this.nextCursor : nextCursor as String?,
-  );
+  }) =>
+      AiGatewayBudgetList(
+        budgets: identical(budgets, sdkOmittedValue)
+            ? this.budgets
+            : budgets as List<AiGatewayBudget>,
+        defaultCoveredCounts: identical(
+          defaultCoveredCounts,
+          sdkOmittedValue,
+        )
+            ? this.defaultCoveredCounts
+            : defaultCoveredCounts as AiGatewayBudgetListDefaultCoveredCounts?,
+        nextCursor: identical(nextCursor, sdkOmittedValue)
+            ? this.nextCursor
+            : nextCursor as String?,
+      );
 
-  factory AiGatewayBudgetList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayBudgetList(
-    budgets: sdkRequired<List<AiGatewayBudget>>(
-      (json['budgets'] as List?)?.map((e) => AiGatewayBudget.fromJson(e as Map<String, dynamic>)).toList(),
-      'budgets',
-    ),
-    defaultCoveredCounts: json['defaultCoveredCounts'] != null ? AiGatewayBudgetListDefaultCoveredCounts.fromJson(
-      json['defaultCoveredCounts'] as Map<String, dynamic>
-    ) : null,
-    nextCursor: json['nextCursor'] as String?,
-  ), json);
+  factory AiGatewayBudgetList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayBudgetList(
+            budgets: sdkRequired<List<AiGatewayBudget>>(
+              (json['budgets'] as List?)
+                  ?.map((e) =>
+                      AiGatewayBudget.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'budgets',
+            ),
+            defaultCoveredCounts: json['defaultCoveredCounts'] != null
+                ? AiGatewayBudgetListDefaultCoveredCounts.fromJson(
+                    json['defaultCoveredCounts'] as Map<String, dynamic>)
+                : null,
+            nextCursor: json['nextCursor'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'budgets': budgets.map((item) => item.toJson()).toList(),
-    if (defaultCoveredCounts case final value?) 'defaultCoveredCounts': value.toJson(),
-    if (nextCursor case final value?) 'nextCursor': value,
-  };
+        'budgets': budgets.map((item) => item.toJson()).toList(),
+        if (defaultCoveredCounts case final value?)
+          'defaultCoveredCounts': value.toJson(),
+        if (nextCursor case final value?) 'nextCursor': value,
+      };
 }
 
 /// Whether to include rows inherited from a budget default (`source: "default"`). Defaults to true.
 final class ListAiGatewayBudgetsIncludeDefaultCovered {
-
   final String value;
 
   const ListAiGatewayBudgetsIncludeDefaultCovered._(this.value);
 
   factory ListAiGatewayBudgetsIncludeDefaultCovered.fromJson(String value) =>
-    ListAiGatewayBudgetsIncludeDefaultCovered._(value);
+      ListAiGatewayBudgetsIncludeDefaultCovered._(value);
 
   static const true_ = ListAiGatewayBudgetsIncludeDefaultCovered._('true');
   static const false_ = ListAiGatewayBudgetsIncludeDefaultCovered._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListAiGatewayBudgetsIncludeDefaultCovered && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListAiGatewayBudgetsIncludeDefaultCovered &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Restrict the list to a single budget scope.
 final class ListAiGatewayBudgetsScopeType {
-
   final String value;
 
   const ListAiGatewayBudgetsScopeType._(this.value);
 
-  factory ListAiGatewayBudgetsScopeType.fromJson(String value) => ListAiGatewayBudgetsScopeType._(value);
+  factory ListAiGatewayBudgetsScopeType.fromJson(String value) =>
+      ListAiGatewayBudgetsScopeType._(value);
 
   static const team = ListAiGatewayBudgetsScopeType._('team');
   static const project = ListAiGatewayBudgetsScopeType._('project');
@@ -142,10 +173,13 @@ final class ListAiGatewayBudgetsScopeType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListAiGatewayBudgetsScopeType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListAiGatewayBudgetsScopeType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

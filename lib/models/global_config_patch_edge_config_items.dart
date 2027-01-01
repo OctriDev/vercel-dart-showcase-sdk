@@ -8,6 +8,7 @@ class PatchEdgeConfigItemsRequestItemsItemCreate implements SdkJsonModel {
   final String key;
   final dynamic value;
   final String? description;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -31,45 +32,59 @@ class PatchEdgeConfigItemsRequestItemsItemCreate implements SdkJsonModel {
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => PatchEdgeConfigItemsRequestItemsItemCreate(
-    operation: identical(
-      operation,
-      sdkOmittedValue,
-    ) ? this.operation : operation as PatchEdgeConfigItemsRequestItemsItemCreateOperation,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as dynamic,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    clear: clear,
-  );
+  }) =>
+      PatchEdgeConfigItemsRequestItemsItemCreate(
+        operation: identical(
+          operation,
+          sdkOmittedValue,
+        )
+            ? this.operation
+            : operation as PatchEdgeConfigItemsRequestItemsItemCreateOperation,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as dynamic,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        clear: clear,
+      );
 
-  factory PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigItemsRequestItemsItemCreate(
-    operation: sdkRequired<PatchEdgeConfigItemsRequestItemsItemCreateOperation>(
-      json['operation'] != null
-        ? PatchEdgeConfigItemsRequestItemsItemCreateOperation.fromJson(json['operation'] as String)
-        : null,
-      'operation',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'],
-    description: json['description'] as String?,
-  ), json);
+  factory PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchEdgeConfigItemsRequestItemsItemCreate(
+            operation: sdkRequired<
+                PatchEdgeConfigItemsRequestItemsItemCreateOperation>(
+              json['operation'] != null
+                  ? PatchEdgeConfigItemsRequestItemsItemCreateOperation
+                      .fromJson(json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'],
+            description: json['description'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'description'}),
-    'operation': operation.toJson(),
-    'key': key,
-    'value': value,
-    if (description case final value?) 'description': value,
-  };
+        ...sdkClearedFields(clear, const {'description'}),
+        'operation': operation.toJson(),
+        'key': key,
+        'value': value,
+        if (description case final value?) 'description': value,
+      };
 }
 
-class PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate implements SdkJsonModel {
-  final PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation operation;
+class PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate
+    implements SdkJsonModel {
+  final PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
+      operation;
   final String key;
   final dynamic value;
   final String? description;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -82,7 +97,8 @@ class PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate implements
   });
 
   PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate Function({
-    PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation operation,
+    PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
+        operation,
     String key,
     dynamic value,
     String? description,
@@ -93,41 +109,54 @@ class PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate implements
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate(
-    operation: identical(
-      operation,
-      sdkOmittedValue,
-    ) ? this.operation : operation as PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as dynamic,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    clear: clear,
-  );
+  }) =>
+      PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate(
+        operation: identical(
+          operation,
+          sdkOmittedValue,
+        )
+            ? this.operation
+            : operation
+                as PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as dynamic,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        clear: clear,
+      );
 
-  factory PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate(
-    operation: sdkRequired<PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation>(
-      json['operation'] != null
-        ? PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation.fromJson(json['operation'] as String)
-        : null,
-      'operation',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'],
-    description: json['description'] as String?,
-  ), json);
+  factory PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate(
+            operation: sdkRequired<
+                PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation>(
+              json['operation'] != null
+                  ? PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
+                      .fromJson(json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'],
+            description: json['description'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'description'}),
-    'operation': operation.toJson(),
-    'key': key,
-    'value': value,
-    if (description case final value?) 'description': value,
-  };
+        ...sdkClearedFields(clear, const {'description'}),
+        'operation': operation.toJson(),
+        'key': key,
+        'value': value,
+        if (description case final value?) 'description': value,
+      };
 }
 
-class PatchEdgeConfigItemsRequestItemsItemWithDescription implements SdkJsonModel {
+class PatchEdgeConfigItemsRequestItemsItemWithDescription
+    implements SdkJsonModel {
   final PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation operation;
   final String key;
   final dynamic value;
@@ -152,36 +181,48 @@ class PatchEdgeConfigItemsRequestItemsItemWithDescription implements SdkJsonMode
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => PatchEdgeConfigItemsRequestItemsItemWithDescription(
-    operation: identical(
-      operation,
-      sdkOmittedValue,
-    ) ? this.operation : operation as PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as dynamic,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-  );
+  }) =>
+      PatchEdgeConfigItemsRequestItemsItemWithDescription(
+        operation: identical(
+          operation,
+          sdkOmittedValue,
+        )
+            ? this.operation
+            : operation
+                as PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as dynamic,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+      );
 
-  factory PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigItemsRequestItemsItemWithDescription(
-    operation: sdkRequired<PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation>(
-      json['operation'] != null
-        ? PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation.fromJson(json['operation'] as String)
-        : null,
-      'operation',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'],
-    description: json['description'] as String?,
-  ), json);
+  factory PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchEdgeConfigItemsRequestItemsItemWithDescription(
+            operation: sdkRequired<
+                PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation>(
+              json['operation'] != null
+                  ? PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation
+                      .fromJson(json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'],
+            description: json['description'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'operation': operation.toJson(),
-    'key': key,
-    if (value case final value?) 'value': value,
-    'description': description,
-  };
+        'operation': operation.toJson(),
+        'key': key,
+        if (value case final value?) 'value': value,
+        'description': description,
+      };
 }
 
 class PatchEdgeConfigItemsRequestItemsItemDelete implements SdkJsonModel {
@@ -189,6 +230,7 @@ class PatchEdgeConfigItemsRequestItemsItemDelete implements SdkJsonModel {
   final String key;
   final dynamic value;
   final String? description;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -212,85 +254,106 @@ class PatchEdgeConfigItemsRequestItemsItemDelete implements SdkJsonModel {
     Object? key = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => PatchEdgeConfigItemsRequestItemsItemDelete(
-    operation: identical(
-      operation,
-      sdkOmittedValue,
-    ) ? this.operation : operation as PatchEdgeConfigItemsRequestItemsItemDeleteOperation,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as dynamic,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    clear: clear,
-  );
+  }) =>
+      PatchEdgeConfigItemsRequestItemsItemDelete(
+        operation: identical(
+          operation,
+          sdkOmittedValue,
+        )
+            ? this.operation
+            : operation as PatchEdgeConfigItemsRequestItemsItemDeleteOperation,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as dynamic,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        clear: clear,
+      );
 
-  factory PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchEdgeConfigItemsRequestItemsItemDelete(
-    operation: sdkRequired<PatchEdgeConfigItemsRequestItemsItemDeleteOperation>(
-      json['operation'] != null
-        ? PatchEdgeConfigItemsRequestItemsItemDeleteOperation.fromJson(json['operation'] as String)
-        : null,
-      'operation',
-    ),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: json['value'],
-    description: json['description'] as String?,
-  ), json);
+  factory PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchEdgeConfigItemsRequestItemsItemDelete(
+            operation: sdkRequired<
+                PatchEdgeConfigItemsRequestItemsItemDeleteOperation>(
+              json['operation'] != null
+                  ? PatchEdgeConfigItemsRequestItemsItemDeleteOperation
+                      .fromJson(json['operation'] as String)
+                  : null,
+              'operation',
+            ),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: json['value'],
+            description: json['description'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'description'}),
-    'operation': operation.toJson(),
-    'key': key,
-    if (value case final value?) 'value': value,
-    if (description case final value?) 'description': value,
-  };
+        ...sdkClearedFields(clear, const {'description'}),
+        'operation': operation.toJson(),
+        'key': key,
+        if (value case final value?) 'value': value,
+        if (description case final value?) 'description': value,
+      };
 }
 
 sealed class PatchEdgeConfigItemsRequestItemsItem extends SdkUnion {
   const PatchEdgeConfigItemsRequestItemsItem();
   factory PatchEdgeConfigItemsRequestItemsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<PatchEdgeConfigItemsRequestItemsItem>(json, [
+      final closest =
+          sdkClosestMember<PatchEdgeConfigItemsRequestItemsItem>(json, [
         () => PatchEdgeConfigItemsRequestItemsItemCreateModel(
-          PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(json)
-        ),
-        () => PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(
-          PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate.fromJson(json)
-        ),
+            PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(json)),
+        () =>
+            PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(
+                PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate
+                    .fromJson(json)),
         () => PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel(
-          PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(json)
-        ),
+            PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(json)),
         () => PatchEdgeConfigItemsRequestItemsItemDeleteModel(
-          PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(json)
-        ),
+            PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for PatchEdgeConfigItemsRequestItemsItem");
+    throw FormatException(
+        "No variant matched for PatchEdgeConfigItemsRequestItemsItem");
   }
 }
 
-final class PatchEdgeConfigItemsRequestItemsItemCreateModel extends PatchEdgeConfigItemsRequestItemsItem {
+final class PatchEdgeConfigItemsRequestItemsItemCreateModel
+    extends PatchEdgeConfigItemsRequestItemsItem {
   final PatchEdgeConfigItemsRequestItemsItemCreate value;
   const PatchEdgeConfigItemsRequestItemsItemCreateModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel
-  extends PatchEdgeConfigItemsRequestItemsItem {
+    extends PatchEdgeConfigItemsRequestItemsItem {
   final PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate value;
-  const PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel extends PatchEdgeConfigItemsRequestItemsItem {
+final class PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel
+    extends PatchEdgeConfigItemsRequestItemsItem {
   final PatchEdgeConfigItemsRequestItemsItemWithDescription value;
   const PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class PatchEdgeConfigItemsRequestItemsItemDeleteModel extends PatchEdgeConfigItemsRequestItemsItem {
+final class PatchEdgeConfigItemsRequestItemsItemDeleteModel
+    extends PatchEdgeConfigItemsRequestItemsItem {
   final PatchEdgeConfigItemsRequestItemsItemDelete value;
   const PatchEdgeConfigItemsRequestItemsItemDeleteModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

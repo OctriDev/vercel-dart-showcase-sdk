@@ -36,37 +36,53 @@ class UserEventPayloadNetworkEndpoint implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? privateDnsNames = sdkOmittedValue,
     Object? vercelRegion = sdkOmittedValue,
-  }) => UserEventPayloadNetworkEndpoint(
-    awsServiceName: identical(awsServiceName, sdkOmittedValue) ? this.awsServiceName : awsServiceName as String,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    privateDnsNames: identical(
-      privateDnsNames,
-      sdkOmittedValue,
-    ) ? this.privateDnsNames : privateDnsNames as List<String>?,
-    vercelRegion: identical(vercelRegion, sdkOmittedValue) ? this.vercelRegion : vercelRegion as String,
-  );
+  }) =>
+      UserEventPayloadNetworkEndpoint(
+        awsServiceName: identical(awsServiceName, sdkOmittedValue)
+            ? this.awsServiceName
+            : awsServiceName as String,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        privateDnsNames: identical(
+          privateDnsNames,
+          sdkOmittedValue,
+        )
+            ? this.privateDnsNames
+            : privateDnsNames as List<String>?,
+        vercelRegion: identical(vercelRegion, sdkOmittedValue)
+            ? this.vercelRegion
+            : vercelRegion as String,
+      );
 
   factory UserEventPayloadNetworkEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadNetworkEndpoint(
-    awsServiceName: sdkRequired<String>(json['awsServiceName'] as String?, 'awsServiceName'),
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    privateDnsNames: (json['privateDnsNames'] as List?)?.map((e) => e as String).toList(),
-    vercelRegion: sdkRequired<String>(json['vercelRegion'] as String?, 'vercelRegion'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadNetworkEndpoint(
+            awsServiceName: sdkRequired<String>(
+                json['awsServiceName'] as String?, 'awsServiceName'),
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            privateDnsNames: (json['privateDnsNames'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            vercelRegion: sdkRequired<String>(
+                json['vercelRegion'] as String?, 'vercelRegion'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'awsServiceName': awsServiceName,
-    'configurationId': configurationId,
-    'id': id,
-    'name': name,
-    if (privateDnsNames case final value?) 'privateDnsNames': value,
-    'vercelRegion': vercelRegion,
-  };
+        'awsServiceName': awsServiceName,
+        'configurationId': configurationId,
+        'id': id,
+        'name': name,
+        if (privateDnsNames case final value?) 'privateDnsNames': value,
+        'vercelRegion': vercelRegion,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -75,7 +91,8 @@ class UserEventPayloadNetwork implements SdkJsonModel {
   final String? networkName;
   final UserEventPayloadNetworkScope scope;
 
-  const UserEventPayloadNetwork({required this.endpoint, this.networkName, required this.scope});
+  const UserEventPayloadNetwork(
+      {required this.endpoint, this.networkName, required this.scope});
 
   UserEventPayloadNetwork Function({
     UserEventPayloadNetworkEndpoint endpoint,
@@ -87,32 +104,46 @@ class UserEventPayloadNetwork implements SdkJsonModel {
     Object? endpoint = sdkOmittedValue,
     Object? networkName = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UserEventPayloadNetwork(
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as UserEventPayloadNetworkEndpoint,
-    networkName: identical(networkName, sdkOmittedValue) ? this.networkName : networkName as String?,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadNetworkScope,
-  );
+  }) =>
+      UserEventPayloadNetwork(
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as UserEventPayloadNetworkEndpoint,
+        networkName: identical(networkName, sdkOmittedValue)
+            ? this.networkName
+            : networkName as String?,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadNetworkScope,
+      );
 
-  factory UserEventPayloadNetwork.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadNetwork(
-    endpoint: sdkRequired<UserEventPayloadNetworkEndpoint>(
-      json['endpoint'] != null ? UserEventPayloadNetworkEndpoint.fromJson(
-        json['endpoint'] as Map<String, dynamic>
-      ) : null,
-      'endpoint',
-    ),
-    networkName: json['networkName'] as String?,
-    scope: sdkRequired<UserEventPayloadNetworkScope>(
-      json['scope'] != null ? UserEventPayloadNetworkScope.fromJson(json['scope'] as String) : null,
-      'scope',
-    ),
-  ), json);
+  factory UserEventPayloadNetwork.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadNetwork(
+            endpoint: sdkRequired<UserEventPayloadNetworkEndpoint>(
+              json['endpoint'] != null
+                  ? UserEventPayloadNetworkEndpoint.fromJson(
+                      json['endpoint'] as Map<String, dynamic>)
+                  : null,
+              'endpoint',
+            ),
+            networkName: json['networkName'] as String?,
+            scope: sdkRequired<UserEventPayloadNetworkScope>(
+              json['scope'] != null
+                  ? UserEventPayloadNetworkScope.fromJson(
+                      json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endpoint': endpoint.toJson(),
-    if (networkName case final value?) 'networkName': value,
-    'scope': scope.toJson(),
-  };
+        'endpoint': endpoint.toJson(),
+        if (networkName case final value?) 'networkName': value,
+        'scope': scope.toJson(),
+      };
 }
 
 class UserEventPayloadProjectEndpoint implements SdkJsonModel {
@@ -148,37 +179,53 @@ class UserEventPayloadProjectEndpoint implements SdkJsonModel {
     Object? privateDnsNames = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? vercelRegion = sdkOmittedValue,
-  }) => UserEventPayloadProjectEndpoint(
-    awsServiceName: identical(awsServiceName, sdkOmittedValue) ? this.awsServiceName : awsServiceName as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    privateDnsNames: identical(
-      privateDnsNames,
-      sdkOmittedValue,
-    ) ? this.privateDnsNames : privateDnsNames as List<String>?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    vercelRegion: identical(vercelRegion, sdkOmittedValue) ? this.vercelRegion : vercelRegion as String,
-  );
+  }) =>
+      UserEventPayloadProjectEndpoint(
+        awsServiceName: identical(awsServiceName, sdkOmittedValue)
+            ? this.awsServiceName
+            : awsServiceName as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        privateDnsNames: identical(
+          privateDnsNames,
+          sdkOmittedValue,
+        )
+            ? this.privateDnsNames
+            : privateDnsNames as List<String>?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        vercelRegion: identical(vercelRegion, sdkOmittedValue)
+            ? this.vercelRegion
+            : vercelRegion as String,
+      );
 
   factory UserEventPayloadProjectEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadProjectEndpoint(
-    awsServiceName: sdkRequired<String>(json['awsServiceName'] as String?, 'awsServiceName'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    privateDnsNames: (json['privateDnsNames'] as List?)?.map((e) => e as String).toList(),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    vercelRegion: sdkRequired<String>(json['vercelRegion'] as String?, 'vercelRegion'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadProjectEndpoint(
+            awsServiceName: sdkRequired<String>(
+                json['awsServiceName'] as String?, 'awsServiceName'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            privateDnsNames: (json['privateDnsNames'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            vercelRegion: sdkRequired<String>(
+                json['vercelRegion'] as String?, 'vercelRegion'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'awsServiceName': awsServiceName,
-    'id': id,
-    'name': name,
-    if (privateDnsNames case final value?) 'privateDnsNames': value,
-    'projectId': projectId,
-    'vercelRegion': vercelRegion,
-  };
+        'awsServiceName': awsServiceName,
+        'id': id,
+        'name': name,
+        if (privateDnsNames case final value?) 'privateDnsNames': value,
+        'projectId': projectId,
+        'vercelRegion': vercelRegion,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -187,7 +234,8 @@ class UserEventPayloadProject implements SdkJsonModel {
   final String? projectName;
   final UserEventPayloadProjectScope? scope;
 
-  const UserEventPayloadProject({required this.endpoint, this.projectName, this.scope});
+  const UserEventPayloadProject(
+      {required this.endpoint, this.projectName, this.scope});
 
   UserEventPayloadProject Function({
     UserEventPayloadProjectEndpoint endpoint,
@@ -199,32 +247,46 @@ class UserEventPayloadProject implements SdkJsonModel {
     Object? endpoint = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UserEventPayloadProject(
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as UserEventPayloadProjectEndpoint,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as UserEventPayloadProjectScope?,
-  );
+  }) =>
+      UserEventPayloadProject(
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as UserEventPayloadProjectEndpoint,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as UserEventPayloadProjectScope?,
+      );
 
-  factory UserEventPayloadProject.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadProject(
-    endpoint: sdkRequired<UserEventPayloadProjectEndpoint>(
-      json['endpoint'] != null ? UserEventPayloadProjectEndpoint.fromJson(
-        json['endpoint'] as Map<String, dynamic>
-      ) : null,
-      'endpoint',
-    ),
-    projectName: json['projectName'] as String?,
-    scope: json['scope'] != null ? UserEventPayloadProjectScope.fromJson(json['scope'] as String) : null,
-  ), json);
+  factory UserEventPayloadProject.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadProject(
+            endpoint: sdkRequired<UserEventPayloadProjectEndpoint>(
+              json['endpoint'] != null
+                  ? UserEventPayloadProjectEndpoint.fromJson(
+                      json['endpoint'] as Map<String, dynamic>)
+                  : null,
+              'endpoint',
+            ),
+            projectName: json['projectName'] as String?,
+            scope: json['scope'] != null
+                ? UserEventPayloadProjectScope.fromJson(json['scope'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endpoint': endpoint.toJson(),
-    if (projectName case final value?) 'projectName': value,
-    if (scope case final value?) 'scope': value.toJson(),
-  };
+        'endpoint': endpoint.toJson(),
+        if (projectName case final value?) 'projectName': value,
+        if (scope case final value?) 'scope': value.toJson(),
+      };
 }
 
-class UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint implements SdkJsonModel {
+class UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint
+    implements SdkJsonModel {
   final String id;
   final String name;
 
@@ -233,38 +295,47 @@ class UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPriva
     required this.name,
   });
 
-  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint Function({
+  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint
+      Function({
     String id,
     String name,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint _copyWith({
+  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint
+      _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint(
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint implements SdkJsonModel {
-  final UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint privateLinkEndpoint;
+class UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint
+    implements SdkJsonModel {
+  final UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint
+      privateLinkEndpoint;
   final String projectId;
   final String? projectName;
-  final UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope? scope;
+  final UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope?
+      scope;
 
   const UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint({
     required this.privateLinkEndpoint,
@@ -273,56 +344,76 @@ class UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint impl
     this.scope,
   });
 
-  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint Function({
-    UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint privateLinkEndpoint,
+  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint
+      Function({
+    UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint
+        privateLinkEndpoint,
     String projectId,
     String? projectName,
-    UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope? scope,
+    UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope?
+        scope,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint _copyWith({
+  UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint
+      _copyWith({
     Object? privateLinkEndpoint = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint(
-    privateLinkEndpoint: identical(
-      privateLinkEndpoint,
-      sdkOmittedValue,
-    )
-      ? this.privateLinkEndpoint
-      : privateLinkEndpoint as UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope?,
-  );
+  }) =>
+          UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint(
+            privateLinkEndpoint: identical(
+              privateLinkEndpoint,
+              sdkOmittedValue,
+            )
+                ? this.privateLinkEndpoint
+                : privateLinkEndpoint
+                    as UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            projectName: identical(projectName, sdkOmittedValue)
+                ? this.projectName
+                : projectName as String?,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope?,
+          );
 
-  factory UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint(
-    privateLinkEndpoint: sdkRequired<UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint>(
-      json['privateLinkEndpoint'] != null
-        ? UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint.fromJson(
-        json['privateLinkEndpoint'] as Map<String, dynamic>
-      ) : null,
-      'privateLinkEndpoint',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: json['projectName'] as String?,
-    scope: json['scope'] != null
-      ? UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope.fromJson(json['scope'] as String)
-      : null,
-  ), json);
+  factory UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint(
+            privateLinkEndpoint: sdkRequired<
+                UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint>(
+              json['privateLinkEndpoint'] != null
+                  ? UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointPrivateLinkEndpoint
+                      .fromJson(
+                          json['privateLinkEndpoint'] as Map<String, dynamic>)
+                  : null,
+              'privateLinkEndpoint',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: json['projectName'] as String?,
+            scope: json['scope'] != null
+                ? UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointScope
+                    .fromJson(json['scope'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'privateLinkEndpoint': privateLinkEndpoint.toJson(),
-    'projectId': projectId,
-    if (projectName case final value?) 'projectName': value,
-    if (scope case final value?) 'scope': value.toJson(),
-  };
+        'privateLinkEndpoint': privateLinkEndpoint.toJson(),
+        'projectId': projectId,
+        if (projectName case final value?) 'projectName': value,
+        if (scope case final value?) 'scope': value.toJson(),
+      };
 }
 
 class UserEventPayloadNetworkWithCurrentCurrent implements SdkJsonModel {
@@ -358,37 +449,54 @@ class UserEventPayloadNetworkWithCurrentCurrent implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? privateDnsNames = sdkOmittedValue,
     Object? vercelRegion = sdkOmittedValue,
-  }) => UserEventPayloadNetworkWithCurrentCurrent(
-    awsServiceName: identical(awsServiceName, sdkOmittedValue) ? this.awsServiceName : awsServiceName as String,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    privateDnsNames: identical(
-      privateDnsNames,
-      sdkOmittedValue,
-    ) ? this.privateDnsNames : privateDnsNames as List<String>?,
-    vercelRegion: identical(vercelRegion, sdkOmittedValue) ? this.vercelRegion : vercelRegion as String,
-  );
+  }) =>
+      UserEventPayloadNetworkWithCurrentCurrent(
+        awsServiceName: identical(awsServiceName, sdkOmittedValue)
+            ? this.awsServiceName
+            : awsServiceName as String,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        privateDnsNames: identical(
+          privateDnsNames,
+          sdkOmittedValue,
+        )
+            ? this.privateDnsNames
+            : privateDnsNames as List<String>?,
+        vercelRegion: identical(vercelRegion, sdkOmittedValue)
+            ? this.vercelRegion
+            : vercelRegion as String,
+      );
 
-  factory UserEventPayloadNetworkWithCurrentCurrent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadNetworkWithCurrentCurrent(
-    awsServiceName: sdkRequired<String>(json['awsServiceName'] as String?, 'awsServiceName'),
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    privateDnsNames: (json['privateDnsNames'] as List?)?.map((e) => e as String).toList(),
-    vercelRegion: sdkRequired<String>(json['vercelRegion'] as String?, 'vercelRegion'),
-  ), json);
+  factory UserEventPayloadNetworkWithCurrentCurrent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadNetworkWithCurrentCurrent(
+            awsServiceName: sdkRequired<String>(
+                json['awsServiceName'] as String?, 'awsServiceName'),
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            privateDnsNames: (json['privateDnsNames'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            vercelRegion: sdkRequired<String>(
+                json['vercelRegion'] as String?, 'vercelRegion'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'awsServiceName': awsServiceName,
-    'configurationId': configurationId,
-    'id': id,
-    'name': name,
-    if (privateDnsNames case final value?) 'privateDnsNames': value,
-    'vercelRegion': vercelRegion,
-  };
+        'awsServiceName': awsServiceName,
+        'configurationId': configurationId,
+        'id': id,
+        'name': name,
+        if (privateDnsNames case final value?) 'privateDnsNames': value,
+        'vercelRegion': vercelRegion,
+      };
 }
 
 class UserEventPayloadNetworkWithCurrentPrev implements SdkJsonModel {
@@ -424,35 +532,52 @@ class UserEventPayloadNetworkWithCurrentPrev implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? privateDnsNames = sdkOmittedValue,
     Object? vercelRegion = sdkOmittedValue,
-  }) => UserEventPayloadNetworkWithCurrentPrev(
-    awsServiceName: identical(awsServiceName, sdkOmittedValue) ? this.awsServiceName : awsServiceName as String,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    privateDnsNames: identical(
-      privateDnsNames,
-      sdkOmittedValue,
-    ) ? this.privateDnsNames : privateDnsNames as List<String>?,
-    vercelRegion: identical(vercelRegion, sdkOmittedValue) ? this.vercelRegion : vercelRegion as String,
-  );
+  }) =>
+      UserEventPayloadNetworkWithCurrentPrev(
+        awsServiceName: identical(awsServiceName, sdkOmittedValue)
+            ? this.awsServiceName
+            : awsServiceName as String,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        privateDnsNames: identical(
+          privateDnsNames,
+          sdkOmittedValue,
+        )
+            ? this.privateDnsNames
+            : privateDnsNames as List<String>?,
+        vercelRegion: identical(vercelRegion, sdkOmittedValue)
+            ? this.vercelRegion
+            : vercelRegion as String,
+      );
 
-  factory UserEventPayloadNetworkWithCurrentPrev.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadNetworkWithCurrentPrev(
-    awsServiceName: sdkRequired<String>(json['awsServiceName'] as String?, 'awsServiceName'),
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    privateDnsNames: (json['privateDnsNames'] as List?)?.map((e) => e as String).toList(),
-    vercelRegion: sdkRequired<String>(json['vercelRegion'] as String?, 'vercelRegion'),
-  ), json);
+  factory UserEventPayloadNetworkWithCurrentPrev.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadNetworkWithCurrentPrev(
+            awsServiceName: sdkRequired<String>(
+                json['awsServiceName'] as String?, 'awsServiceName'),
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            privateDnsNames: (json['privateDnsNames'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            vercelRegion: sdkRequired<String>(
+                json['vercelRegion'] as String?, 'vercelRegion'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'awsServiceName': awsServiceName,
-    'configurationId': configurationId,
-    'id': id,
-    'name': name,
-    if (privateDnsNames case final value?) 'privateDnsNames': value,
-    'vercelRegion': vercelRegion,
-  };
+        'awsServiceName': awsServiceName,
+        'configurationId': configurationId,
+        'id': id,
+        'name': name,
+        if (privateDnsNames case final value?) 'privateDnsNames': value,
+        'vercelRegion': vercelRegion,
+      };
 }

@@ -37,37 +37,59 @@ class CreateAccessGroupProjectResponse implements SdkJsonModel {
     Object? role = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateAccessGroupProjectResponse(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as CreateAccessGroupProjectResponseRole,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      CreateAccessGroupProjectResponse(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as CreateAccessGroupProjectResponseRole,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory CreateAccessGroupProjectResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateAccessGroupProjectResponse(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    role: sdkRequired<CreateAccessGroupProjectResponseRole>(
-      json['role'] != null ? CreateAccessGroupProjectResponseRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory CreateAccessGroupProjectResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateAccessGroupProjectResponse(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            role: sdkRequired<CreateAccessGroupProjectResponseRole>(
+              json['role'] != null
+                  ? CreateAccessGroupProjectResponseRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-    'createdAt': createdAt,
-    'projectId': projectId,
-    'role': role.toJson(),
-    'teamId': teamId,
-    'updatedAt': updatedAt,
-  };
+        'accessGroupId': accessGroupId,
+        'createdAt': createdAt,
+        'projectId': projectId,
+        'role': role.toJson(),
+        'teamId': teamId,
+        'updatedAt': updatedAt,
+      };
 }
 
 class ReadAccessGroupProjectResponse implements SdkJsonModel {
@@ -103,37 +125,58 @@ class ReadAccessGroupProjectResponse implements SdkJsonModel {
     Object? role = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ReadAccessGroupProjectResponse(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as ReadAccessGroupProjectResponseRole,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ReadAccessGroupProjectResponse(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as ReadAccessGroupProjectResponseRole,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
   factory ReadAccessGroupProjectResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ReadAccessGroupProjectResponse(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    role: sdkRequired<ReadAccessGroupProjectResponseRole>(
-      json['role'] != null ? ReadAccessGroupProjectResponseRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+      sdkKeepRawJson(
+          ReadAccessGroupProjectResponse(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            role: sdkRequired<ReadAccessGroupProjectResponseRole>(
+              json['role'] != null
+                  ? ReadAccessGroupProjectResponseRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-    'createdAt': createdAt,
-    'projectId': projectId,
-    'role': role.toJson(),
-    'teamId': teamId,
-    'updatedAt': updatedAt,
-  };
+        'accessGroupId': accessGroupId,
+        'createdAt': createdAt,
+        'projectId': projectId,
+        'role': role.toJson(),
+        'teamId': teamId,
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpdateAccessGroupProjectRequestBody implements SdkJsonModel {
@@ -142,28 +185,35 @@ class UpdateAccessGroupProjectRequestBody implements SdkJsonModel {
 
   const UpdateAccessGroupProjectRequestBody({required this.role});
 
-  UpdateAccessGroupProjectRequestBody Function({
-    UpdateAccessGroupProjectRequestBodyRole role
-  }) get copyWith => _copyWith;
+  UpdateAccessGroupProjectRequestBody Function(
+      {UpdateAccessGroupProjectRequestBodyRole role}) get copyWith => _copyWith;
 
   UpdateAccessGroupProjectRequestBody _copyWith(
-    {Object? role = sdkOmittedValue}
-  ) => UpdateAccessGroupProjectRequestBody(
-    role: identical(role, sdkOmittedValue) ? this.role : role as UpdateAccessGroupProjectRequestBodyRole,
-  );
+          {Object? role = sdkOmittedValue}) =>
+      UpdateAccessGroupProjectRequestBody(
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UpdateAccessGroupProjectRequestBodyRole,
+      );
 
-  factory UpdateAccessGroupProjectRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateAccessGroupProjectRequestBody(
-    role: sdkRequired<UpdateAccessGroupProjectRequestBodyRole>(
-      json['role'] != null ? UpdateAccessGroupProjectRequestBodyRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-  ), json);
+  factory UpdateAccessGroupProjectRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateAccessGroupProjectRequestBody(
+            role: sdkRequired<UpdateAccessGroupProjectRequestBodyRole>(
+              json['role'] != null
+                  ? UpdateAccessGroupProjectRequestBodyRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'role': role.toJson(),
-  };
+        'role': role.toJson(),
+      };
 }
 
 class UpdateAccessGroupProjectResponse implements SdkJsonModel {
@@ -199,51 +249,78 @@ class UpdateAccessGroupProjectResponse implements SdkJsonModel {
     Object? role = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateAccessGroupProjectResponse(
-    accessGroupId: identical(accessGroupId, sdkOmittedValue) ? this.accessGroupId : accessGroupId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    role: identical(role, sdkOmittedValue) ? this.role : role as UpdateAccessGroupProjectResponseRole,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      UpdateAccessGroupProjectResponse(
+        accessGroupId: identical(accessGroupId, sdkOmittedValue)
+            ? this.accessGroupId
+            : accessGroupId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as UpdateAccessGroupProjectResponseRole,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory UpdateAccessGroupProjectResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateAccessGroupProjectResponse(
-    accessGroupId: sdkRequired<String>(json['accessGroupId'] as String?, 'accessGroupId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    role: sdkRequired<UpdateAccessGroupProjectResponseRole>(
-      json['role'] != null ? UpdateAccessGroupProjectResponseRole.fromJson(json['role'] as String) : null,
-      'role',
-    ),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory UpdateAccessGroupProjectResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateAccessGroupProjectResponse(
+            accessGroupId: sdkRequired<String>(
+                json['accessGroupId'] as String?, 'accessGroupId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            role: sdkRequired<UpdateAccessGroupProjectResponseRole>(
+              json['role'] != null
+                  ? UpdateAccessGroupProjectResponseRole.fromJson(
+                      json['role'] as String)
+                  : null,
+              'role',
+            ),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroupId': accessGroupId,
-    'createdAt': createdAt,
-    'projectId': projectId,
-    'role': role.toJson(),
-    'teamId': teamId,
-    'updatedAt': updatedAt,
-  };
+        'accessGroupId': accessGroupId,
+        'createdAt': createdAt,
+        'projectId': projectId,
+        'role': role.toJson(),
+        'teamId': teamId,
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpsertAiGatewayBudgetRequestBody implements SdkJsonModel {
   final UpsertAiGatewayBudgetRequestBodyScopeType scopeType;
+
   /// Required when scopeType is "project".
   final String? projectId;
+
   /// Required when scopeType is "user".
   final String? userId;
+
   /// Budget limit in dollars.
   final double limitAmount;
   final UpsertAiGatewayBudgetRequestBodyRefreshPeriod? refreshPeriod;
+
   /// Whether BYOK usage counts toward this budget.
   final bool? includeByokInQuota;
-  final List<UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem>? alertThresholds;
+  final List<UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem>?
+      alertThresholds;
 
   const UpsertAiGatewayBudgetRequestBody({
     required this.scopeType,
@@ -273,66 +350,92 @@ class UpsertAiGatewayBudgetRequestBody implements SdkJsonModel {
     Object? refreshPeriod = sdkOmittedValue,
     Object? includeByokInQuota = sdkOmittedValue,
     Object? alertThresholds = sdkOmittedValue,
-  }) => UpsertAiGatewayBudgetRequestBody(
-    scopeType: identical(
-      scopeType,
-      sdkOmittedValue,
-    ) ? this.scopeType : scopeType as UpsertAiGatewayBudgetRequestBodyScopeType,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as UpsertAiGatewayBudgetRequestBodyRefreshPeriod?,
-    includeByokInQuota: identical(
-      includeByokInQuota,
-      sdkOmittedValue,
-    ) ? this.includeByokInQuota : includeByokInQuota as bool?,
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem>?,
-  );
+  }) =>
+      UpsertAiGatewayBudgetRequestBody(
+        scopeType: identical(
+          scopeType,
+          sdkOmittedValue,
+        )
+            ? this.scopeType
+            : scopeType as UpsertAiGatewayBudgetRequestBodyScopeType,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod as UpsertAiGatewayBudgetRequestBodyRefreshPeriod?,
+        includeByokInQuota: identical(
+          includeByokInQuota,
+          sdkOmittedValue,
+        )
+            ? this.includeByokInQuota
+            : includeByokInQuota as bool?,
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds
+                as List<UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem>?,
+      );
 
-  factory UpsertAiGatewayBudgetRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpsertAiGatewayBudgetRequestBody(
-    scopeType: sdkRequired<UpsertAiGatewayBudgetRequestBodyScopeType>(
-      json['scopeType'] != null
-        ? UpsertAiGatewayBudgetRequestBodyScopeType.fromJson(json['scopeType'] as String)
-        : null,
-      'scopeType',
-    ),
-    projectId: json['projectId'] as String?,
-    userId: json['userId'] as String?,
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    refreshPeriod: json['refreshPeriod'] != null
-      ? UpsertAiGatewayBudgetRequestBodyRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-      : null,
-    includeByokInQuota: json['includeByokInQuota'] as bool?,
-    alertThresholds: (json['alertThresholds'] as List?)?.map(
-      (e) => UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem.fromJson((e as num).toInt())
-    ).toList(),
-  ), json);
+  factory UpsertAiGatewayBudgetRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpsertAiGatewayBudgetRequestBody(
+            scopeType: sdkRequired<UpsertAiGatewayBudgetRequestBodyScopeType>(
+              json['scopeType'] != null
+                  ? UpsertAiGatewayBudgetRequestBodyScopeType.fromJson(
+                      json['scopeType'] as String)
+                  : null,
+              'scopeType',
+            ),
+            projectId: json['projectId'] as String?,
+            userId: json['userId'] as String?,
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            refreshPeriod: json['refreshPeriod'] != null
+                ? UpsertAiGatewayBudgetRequestBodyRefreshPeriod.fromJson(
+                    json['refreshPeriod'] as String)
+                : null,
+            includeByokInQuota: json['includeByokInQuota'] as bool?,
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) => UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem
+                    .fromJson((e as num).toInt()))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'scopeType': scopeType.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (userId case final value?) 'userId': value,
-    'limitAmount': limitAmount,
-    if (refreshPeriod case final value?) 'refreshPeriod': value.toJson(),
-    if (includeByokInQuota case final value?) 'includeByokInQuota': value,
-    if (alertThresholds case final value?) 'alertThresholds': value.map((item) => item.toJson()).toList(),
-  };
+        'scopeType': scopeType.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (userId case final value?) 'userId': value,
+        'limitAmount': limitAmount,
+        if (refreshPeriod case final value?) 'refreshPeriod': value.toJson(),
+        if (includeByokInQuota case final value?) 'includeByokInQuota': value,
+        if (alertThresholds case final value?)
+          'alertThresholds': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpsertAiGatewayBudgetDefaultRequestBody implements SdkJsonModel {
   final UpsertAiGatewayBudgetDefaultRequestBodyScopeType scopeType;
+
   /// Default budget limit in dollars.
   final double limitAmount;
   final UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod? refreshPeriod;
-  final List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>? alertThresholds;
+  final List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?
+      alertThresholds;
 
   const UpsertAiGatewayBudgetDefaultRequestBody({
     required this.scopeType,
@@ -345,7 +448,8 @@ class UpsertAiGatewayBudgetDefaultRequestBody implements SdkJsonModel {
     UpsertAiGatewayBudgetDefaultRequestBodyScopeType scopeType,
     double limitAmount,
     UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod? refreshPeriod,
-    List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>? alertThresholds,
+    List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?
+        alertThresholds,
   }) get copyWith => _copyWith;
 
   UpsertAiGatewayBudgetDefaultRequestBody _copyWith({
@@ -353,59 +457,84 @@ class UpsertAiGatewayBudgetDefaultRequestBody implements SdkJsonModel {
     Object? limitAmount = sdkOmittedValue,
     Object? refreshPeriod = sdkOmittedValue,
     Object? alertThresholds = sdkOmittedValue,
-  }) => UpsertAiGatewayBudgetDefaultRequestBody(
-    scopeType: identical(
-      scopeType,
-      sdkOmittedValue,
-    ) ? this.scopeType : scopeType as UpsertAiGatewayBudgetDefaultRequestBodyScopeType,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod?,
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?,
-  );
+  }) =>
+      UpsertAiGatewayBudgetDefaultRequestBody(
+        scopeType: identical(
+          scopeType,
+          sdkOmittedValue,
+        )
+            ? this.scopeType
+            : scopeType as UpsertAiGatewayBudgetDefaultRequestBodyScopeType,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod
+                as UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod?,
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<
+                UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem>?,
+      );
 
-  factory UpsertAiGatewayBudgetDefaultRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpsertAiGatewayBudgetDefaultRequestBody(
-    scopeType: sdkRequired<UpsertAiGatewayBudgetDefaultRequestBodyScopeType>(
-      json['scopeType'] != null
-        ? UpsertAiGatewayBudgetDefaultRequestBodyScopeType.fromJson(json['scopeType'] as String)
-        : null,
-      'scopeType',
-    ),
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    refreshPeriod: json['refreshPeriod'] != null
-      ? UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-      : null,
-    alertThresholds: (json['alertThresholds'] as List?)?.map(
-      (e) => UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem.fromJson((e as num).toInt())
-    ).toList(),
-  ), json);
+  factory UpsertAiGatewayBudgetDefaultRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpsertAiGatewayBudgetDefaultRequestBody(
+            scopeType:
+                sdkRequired<UpsertAiGatewayBudgetDefaultRequestBodyScopeType>(
+              json['scopeType'] != null
+                  ? UpsertAiGatewayBudgetDefaultRequestBodyScopeType.fromJson(
+                      json['scopeType'] as String)
+                  : null,
+              'scopeType',
+            ),
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            refreshPeriod: json['refreshPeriod'] != null
+                ? UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod.fromJson(
+                    json['refreshPeriod'] as String)
+                : null,
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) =>
+                    UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem
+                        .fromJson((e as num).toInt()))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'scopeType': scopeType.toJson(),
-    'limitAmount': limitAmount,
-    if (refreshPeriod case final value?) 'refreshPeriod': value.toJson(),
-    if (alertThresholds case final value?) 'alertThresholds': value.map((item) => item.toJson()).toList(),
-  };
+        'scopeType': scopeType.toJson(),
+        'limitAmount': limitAmount,
+        if (refreshPeriod case final value?) 'refreshPeriod': value.toJson(),
+        if (alertThresholds case final value?)
+          'alertThresholds': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class RecordEventsRequestBodyItem implements SdkJsonModel {
   /// A UUID (universally unique identifer) for the session that generated this event.
   final String sessionId;
+
   /// One of `LOCAL` or `REMOTE`. `LOCAL` specifies that the cache event was from the user's filesystem cache. `REMOTE`
   /// specifies that the cache event is from a remote cache.
   final RecordEventsRequestBodyItemSource source;
+
   /// One of `HIT` or `MISS`. `HIT` specifies that a cached artifact for `hash` was found in the cache. `MISS` specifies
   /// that a cached artifact with `hash` was not found.
   final RecordEventsRequestBodyItemEvent event;
+
   /// The artifact hash
   final String hash;
+
   /// The time taken to generate the artifact. This should be sent as a body parameter on `HIT` events.
   final double? duration;
 
@@ -431,36 +560,55 @@ class RecordEventsRequestBodyItem implements SdkJsonModel {
     Object? event = sdkOmittedValue,
     Object? hash = sdkOmittedValue,
     Object? duration = sdkOmittedValue,
-  }) => RecordEventsRequestBodyItem(
-    sessionId: identical(sessionId, sdkOmittedValue) ? this.sessionId : sessionId as String,
-    source: identical(source, sdkOmittedValue) ? this.source : source as RecordEventsRequestBodyItemSource,
-    event: identical(event, sdkOmittedValue) ? this.event : event as RecordEventsRequestBodyItemEvent,
-    hash: identical(hash, sdkOmittedValue) ? this.hash : hash as String,
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-  );
+  }) =>
+      RecordEventsRequestBodyItem(
+        sessionId: identical(sessionId, sdkOmittedValue)
+            ? this.sessionId
+            : sessionId as String,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as RecordEventsRequestBodyItemSource,
+        event: identical(event, sdkOmittedValue)
+            ? this.event
+            : event as RecordEventsRequestBodyItemEvent,
+        hash: identical(hash, sdkOmittedValue) ? this.hash : hash as String,
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as double?,
+      );
 
-  factory RecordEventsRequestBodyItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RecordEventsRequestBodyItem(
-    sessionId: sdkRequired<String>(json['sessionId'] as String?, 'sessionId'),
-    source: sdkRequired<RecordEventsRequestBodyItemSource>(
-      json['source'] != null ? RecordEventsRequestBodyItemSource.fromJson(json['source'] as String) : null,
-      'source',
-    ),
-    event: sdkRequired<RecordEventsRequestBodyItemEvent>(
-      json['event'] != null ? RecordEventsRequestBodyItemEvent.fromJson(json['event'] as String) : null,
-      'event',
-    ),
-    hash: sdkRequired<String>(json['hash'] as String?, 'hash'),
-    duration: (json['duration'] as num?)?.toDouble(),
-  ), json);
+  factory RecordEventsRequestBodyItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RecordEventsRequestBodyItem(
+            sessionId:
+                sdkRequired<String>(json['sessionId'] as String?, 'sessionId'),
+            source: sdkRequired<RecordEventsRequestBodyItemSource>(
+              json['source'] != null
+                  ? RecordEventsRequestBodyItemSource.fromJson(
+                      json['source'] as String)
+                  : null,
+              'source',
+            ),
+            event: sdkRequired<RecordEventsRequestBodyItemEvent>(
+              json['event'] != null
+                  ? RecordEventsRequestBodyItemEvent.fromJson(
+                      json['event'] as String)
+                  : null,
+              'event',
+            ),
+            hash: sdkRequired<String>(json['hash'] as String?, 'hash'),
+            duration: (json['duration'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'sessionId': sessionId,
-    'source': source.toJson(),
-    'event': event.toJson(),
-    'hash': hash,
-    if (duration case final value?) 'duration': value,
-  };
+        'sessionId': sessionId,
+        'source': source.toJson(),
+        'event': event.toJson(),
+        'hash': hash,
+        if (duration case final value?) 'duration': value,
+      };
 }
 
 class UploadArtifactResponse implements SdkJsonModel {
@@ -468,18 +616,26 @@ class UploadArtifactResponse implements SdkJsonModel {
 
   const UploadArtifactResponse({required this.urls});
 
-  UploadArtifactResponse Function({List<String> urls}) get copyWith => _copyWith;
+  UploadArtifactResponse Function({List<String> urls}) get copyWith =>
+      _copyWith;
 
-  UploadArtifactResponse _copyWith({Object? urls = sdkOmittedValue}) => UploadArtifactResponse(
-    urls: identical(urls, sdkOmittedValue) ? this.urls : urls as List<String>,
-  );
+  UploadArtifactResponse _copyWith({Object? urls = sdkOmittedValue}) =>
+      UploadArtifactResponse(
+        urls:
+            identical(urls, sdkOmittedValue) ? this.urls : urls as List<String>,
+      );
 
-  factory UploadArtifactResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UploadArtifactResponse(
-    urls: sdkRequired<List<String>>((json['urls'] as List?)?.map((e) => e as String).toList(), 'urls'),
-  ), json);
+  factory UploadArtifactResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadArtifactResponse(
+            urls: sdkRequired<List<String>>(
+                (json['urls'] as List?)?.map((e) => e as String).toList(),
+                'urls'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'urls': urls,
-  };
+        'urls': urls,
+      };
 }

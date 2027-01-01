@@ -6,14 +6,19 @@ part of 'authentication.dart';
 class ExchangeSsoTokenBodyAuthorizationCode implements SdkJsonModel {
   /// The sensitive code received from Vercel
   final String code;
+
   /// The state received from the initialization request
   final String? state;
+
   /// The integration client id
   final String clientId;
+
   /// The integration client secret
   final String clientSecret;
+
   /// The integration redirect URI
   final String? redirectUri;
+
   /// The grant type, when using x-www-form-urlencoded content type
   final ExchangeSsoTokenBodyAuthorizationCodeGrantType grantType;
 
@@ -42,51 +47,71 @@ class ExchangeSsoTokenBodyAuthorizationCode implements SdkJsonModel {
     Object? clientSecret = sdkOmittedValue,
     Object? redirectUri = sdkOmittedValue,
     Object? grantType = sdkOmittedValue,
-  }) => ExchangeSsoTokenBodyAuthorizationCode(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String?,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String,
-    redirectUri: identical(redirectUri, sdkOmittedValue) ? this.redirectUri : redirectUri as String?,
-    grantType: identical(
-      grantType,
-      sdkOmittedValue,
-    ) ? this.grantType : grantType as ExchangeSsoTokenBodyAuthorizationCodeGrantType,
-  );
+  }) =>
+      ExchangeSsoTokenBodyAuthorizationCode(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        state:
+            identical(state, sdkOmittedValue) ? this.state : state as String?,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String,
+        redirectUri: identical(redirectUri, sdkOmittedValue)
+            ? this.redirectUri
+            : redirectUri as String?,
+        grantType: identical(
+          grantType,
+          sdkOmittedValue,
+        )
+            ? this.grantType
+            : grantType as ExchangeSsoTokenBodyAuthorizationCodeGrantType,
+      );
 
-  factory ExchangeSsoTokenBodyAuthorizationCode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ExchangeSsoTokenBodyAuthorizationCode(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    state: json['state'] as String?,
-    clientId: sdkRequired<String>(json['client_id'] as String?, 'client_id'),
-    clientSecret: sdkRequired<String>(json['client_secret'] as String?, 'client_secret'),
-    redirectUri: json['redirect_uri'] as String?,
-    grantType: sdkRequired<ExchangeSsoTokenBodyAuthorizationCodeGrantType>(
-      json['grant_type'] != null
-        ? ExchangeSsoTokenBodyAuthorizationCodeGrantType.fromJson(json['grant_type'] as String)
-        : null,
-      'grant_type',
-    ),
-  ), json);
+  factory ExchangeSsoTokenBodyAuthorizationCode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ExchangeSsoTokenBodyAuthorizationCode(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            state: json['state'] as String?,
+            clientId:
+                sdkRequired<String>(json['client_id'] as String?, 'client_id'),
+            clientSecret: sdkRequired<String>(
+                json['client_secret'] as String?, 'client_secret'),
+            redirectUri: json['redirect_uri'] as String?,
+            grantType:
+                sdkRequired<ExchangeSsoTokenBodyAuthorizationCodeGrantType>(
+              json['grant_type'] != null
+                  ? ExchangeSsoTokenBodyAuthorizationCodeGrantType.fromJson(
+                      json['grant_type'] as String)
+                  : null,
+              'grant_type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    if (state case final value?) 'state': value,
-    'client_id': clientId,
-    'client_secret': clientSecret,
-    if (redirectUri case final value?) 'redirect_uri': value,
-    'grant_type': grantType.toJson(),
-  };
+        'code': code,
+        if (state case final value?) 'state': value,
+        'client_id': clientId,
+        'client_secret': clientSecret,
+        if (redirectUri case final value?) 'redirect_uri': value,
+        'grant_type': grantType.toJson(),
+      };
 }
 
 class ExchangeSsoTokenBodyRefreshToken implements SdkJsonModel {
   /// The refresh token received from previous token exchange
   final String refreshToken;
+
   /// The integration client id
   final String clientId;
+
   /// The integration client secret
   final String clientSecret;
+
   /// The grant type, when using x-www-form-urlencoded content type
   final ExchangeSsoTokenBodyRefreshTokenGrantType grantType;
 
@@ -109,36 +134,52 @@ class ExchangeSsoTokenBodyRefreshToken implements SdkJsonModel {
     Object? clientId = sdkOmittedValue,
     Object? clientSecret = sdkOmittedValue,
     Object? grantType = sdkOmittedValue,
-  }) => ExchangeSsoTokenBodyRefreshToken(
-    refreshToken: identical(refreshToken, sdkOmittedValue) ? this.refreshToken : refreshToken as String,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    clientSecret: identical(clientSecret, sdkOmittedValue) ? this.clientSecret : clientSecret as String,
-    grantType: identical(
-      grantType,
-      sdkOmittedValue,
-    ) ? this.grantType : grantType as ExchangeSsoTokenBodyRefreshTokenGrantType,
-  );
+  }) =>
+      ExchangeSsoTokenBodyRefreshToken(
+        refreshToken: identical(refreshToken, sdkOmittedValue)
+            ? this.refreshToken
+            : refreshToken as String,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        clientSecret: identical(clientSecret, sdkOmittedValue)
+            ? this.clientSecret
+            : clientSecret as String,
+        grantType: identical(
+          grantType,
+          sdkOmittedValue,
+        )
+            ? this.grantType
+            : grantType as ExchangeSsoTokenBodyRefreshTokenGrantType,
+      );
 
-  factory ExchangeSsoTokenBodyRefreshToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ExchangeSsoTokenBodyRefreshToken(
-    refreshToken: sdkRequired<String>(json['refresh_token'] as String?, 'refresh_token'),
-    clientId: sdkRequired<String>(json['client_id'] as String?, 'client_id'),
-    clientSecret: sdkRequired<String>(json['client_secret'] as String?, 'client_secret'),
-    grantType: sdkRequired<ExchangeSsoTokenBodyRefreshTokenGrantType>(
-      json['grant_type'] != null
-        ? ExchangeSsoTokenBodyRefreshTokenGrantType.fromJson(json['grant_type'] as String)
-        : null,
-      'grant_type',
-    ),
-  ), json);
+  factory ExchangeSsoTokenBodyRefreshToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ExchangeSsoTokenBodyRefreshToken(
+            refreshToken: sdkRequired<String>(
+                json['refresh_token'] as String?, 'refresh_token'),
+            clientId:
+                sdkRequired<String>(json['client_id'] as String?, 'client_id'),
+            clientSecret: sdkRequired<String>(
+                json['client_secret'] as String?, 'client_secret'),
+            grantType: sdkRequired<ExchangeSsoTokenBodyRefreshTokenGrantType>(
+              json['grant_type'] != null
+                  ? ExchangeSsoTokenBodyRefreshTokenGrantType.fromJson(
+                      json['grant_type'] as String)
+                  : null,
+              'grant_type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'refresh_token': refreshToken,
-    'client_id': clientId,
-    'client_secret': clientSecret,
-    'grant_type': grantType.toJson(),
-  };
+        'refresh_token': refreshToken,
+        'client_id': clientId,
+        'client_secret': clientSecret,
+        'grant_type': grantType.toJson(),
+      };
 }
 
 sealed class ExchangeSsoTokenBody extends SdkUnion {
@@ -146,25 +187,32 @@ sealed class ExchangeSsoTokenBody extends SdkUnion {
   factory ExchangeSsoTokenBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ExchangeSsoTokenBody>(json, [
-        () => ExchangeSsoTokenBodyAuthorizationCodeModel(ExchangeSsoTokenBodyAuthorizationCode.fromJson(json)),
-        () => ExchangeSsoTokenBodyRefresh(ExchangeSsoTokenBodyRefreshToken.fromJson(json)),
+        () => ExchangeSsoTokenBodyAuthorizationCodeModel(
+            ExchangeSsoTokenBodyAuthorizationCode.fromJson(json)),
+        () => ExchangeSsoTokenBodyRefresh(
+            ExchangeSsoTokenBodyRefreshToken.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for ExchangeSsoTokenBody");
   }
 }
 
-final class ExchangeSsoTokenBodyAuthorizationCodeModel extends ExchangeSsoTokenBody {
+final class ExchangeSsoTokenBodyAuthorizationCodeModel
+    extends ExchangeSsoTokenBody {
   final ExchangeSsoTokenBodyAuthorizationCode value;
   const ExchangeSsoTokenBodyAuthorizationCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ExchangeSsoTokenBodyRefresh extends ExchangeSsoTokenBody {
   final ExchangeSsoTokenBodyRefreshToken value;
   const ExchangeSsoTokenBodyRefresh(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 class ExchangeSsoTokenResponseWithOptionalExpiresIn implements SdkJsonModel {
@@ -196,31 +244,46 @@ class ExchangeSsoTokenResponseWithOptionalExpiresIn implements SdkJsonModel {
     Object? idToken = sdkOmittedValue,
     Object? refreshToken = sdkOmittedValue,
     Object? tokenType = sdkOmittedValue,
-  }) => ExchangeSsoTokenResponseWithOptionalExpiresIn(
-    accessToken: identical(accessToken, sdkOmittedValue) ? this.accessToken : accessToken as String?,
-    expiresIn: identical(expiresIn, sdkOmittedValue) ? this.expiresIn : expiresIn as double?,
-    idToken: identical(idToken, sdkOmittedValue) ? this.idToken : idToken as String,
-    refreshToken: identical(refreshToken, sdkOmittedValue) ? this.refreshToken : refreshToken as String?,
-    tokenType: identical(tokenType, sdkOmittedValue) ? this.tokenType : tokenType as String?,
-  );
+  }) =>
+      ExchangeSsoTokenResponseWithOptionalExpiresIn(
+        accessToken: identical(accessToken, sdkOmittedValue)
+            ? this.accessToken
+            : accessToken as String?,
+        expiresIn: identical(expiresIn, sdkOmittedValue)
+            ? this.expiresIn
+            : expiresIn as double?,
+        idToken: identical(idToken, sdkOmittedValue)
+            ? this.idToken
+            : idToken as String,
+        refreshToken: identical(refreshToken, sdkOmittedValue)
+            ? this.refreshToken
+            : refreshToken as String?,
+        tokenType: identical(tokenType, sdkOmittedValue)
+            ? this.tokenType
+            : tokenType as String?,
+      );
 
-  factory ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ExchangeSsoTokenResponseWithOptionalExpiresIn(
-    accessToken: json['access_token'] as String?,
-    expiresIn: (json['expires_in'] as num?)?.toDouble(),
-    idToken: sdkRequired<String>(json['id_token'] as String?, 'id_token'),
-    refreshToken: json['refresh_token'] as String?,
-    tokenType: json['token_type'] as String?,
-  ), json);
+  factory ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ExchangeSsoTokenResponseWithOptionalExpiresIn(
+            accessToken: json['access_token'] as String?,
+            expiresIn: (json['expires_in'] as num?)?.toDouble(),
+            idToken:
+                sdkRequired<String>(json['id_token'] as String?, 'id_token'),
+            refreshToken: json['refresh_token'] as String?,
+            tokenType: json['token_type'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access_token': accessToken,
-    if (expiresIn case final value?) 'expires_in': value,
-    'id_token': idToken,
-    if (refreshToken case final value?) 'refresh_token': value,
-    'token_type': tokenType,
-  };
+        'access_token': accessToken,
+        if (expiresIn case final value?) 'expires_in': value,
+        'id_token': idToken,
+        if (refreshToken case final value?) 'refresh_token': value,
+        'token_type': tokenType,
+      };
 }
 
 class ExchangeSsoTokenResponseWithExpiresIn implements SdkJsonModel {
@@ -252,31 +315,50 @@ class ExchangeSsoTokenResponseWithExpiresIn implements SdkJsonModel {
     Object? idToken = sdkOmittedValue,
     Object? refreshToken = sdkOmittedValue,
     Object? tokenType = sdkOmittedValue,
-  }) => ExchangeSsoTokenResponseWithExpiresIn(
-    accessToken: identical(accessToken, sdkOmittedValue) ? this.accessToken : accessToken as String,
-    expiresIn: identical(expiresIn, sdkOmittedValue) ? this.expiresIn : expiresIn as double,
-    idToken: identical(idToken, sdkOmittedValue) ? this.idToken : idToken as String,
-    refreshToken: identical(refreshToken, sdkOmittedValue) ? this.refreshToken : refreshToken as String,
-    tokenType: identical(tokenType, sdkOmittedValue) ? this.tokenType : tokenType as String,
-  );
+  }) =>
+      ExchangeSsoTokenResponseWithExpiresIn(
+        accessToken: identical(accessToken, sdkOmittedValue)
+            ? this.accessToken
+            : accessToken as String,
+        expiresIn: identical(expiresIn, sdkOmittedValue)
+            ? this.expiresIn
+            : expiresIn as double,
+        idToken: identical(idToken, sdkOmittedValue)
+            ? this.idToken
+            : idToken as String,
+        refreshToken: identical(refreshToken, sdkOmittedValue)
+            ? this.refreshToken
+            : refreshToken as String,
+        tokenType: identical(tokenType, sdkOmittedValue)
+            ? this.tokenType
+            : tokenType as String,
+      );
 
-  factory ExchangeSsoTokenResponseWithExpiresIn.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ExchangeSsoTokenResponseWithExpiresIn(
-    accessToken: sdkRequired<String>(json['access_token'] as String?, 'access_token'),
-    expiresIn: sdkRequired<double>((json['expires_in'] as num?)?.toDouble(), 'expires_in'),
-    idToken: sdkRequired<String>(json['id_token'] as String?, 'id_token'),
-    refreshToken: sdkRequired<String>(json['refresh_token'] as String?, 'refresh_token'),
-    tokenType: sdkRequired<String>(json['token_type'] as String?, 'token_type'),
-  ), json);
+  factory ExchangeSsoTokenResponseWithExpiresIn.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ExchangeSsoTokenResponseWithExpiresIn(
+            accessToken: sdkRequired<String>(
+                json['access_token'] as String?, 'access_token'),
+            expiresIn: sdkRequired<double>(
+                (json['expires_in'] as num?)?.toDouble(), 'expires_in'),
+            idToken:
+                sdkRequired<String>(json['id_token'] as String?, 'id_token'),
+            refreshToken: sdkRequired<String>(
+                json['refresh_token'] as String?, 'refresh_token'),
+            tokenType: sdkRequired<String>(
+                json['token_type'] as String?, 'token_type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'access_token': accessToken,
-    'expires_in': expiresIn,
-    'id_token': idToken,
-    'refresh_token': refreshToken,
-    'token_type': tokenType,
-  };
+        'access_token': accessToken,
+        'expires_in': expiresIn,
+        'id_token': idToken,
+        'refresh_token': refreshToken,
+        'token_type': tokenType,
+      };
 }
 
 sealed class ExchangeSsoTokenResponse extends SdkUnion {
@@ -285,24 +367,30 @@ sealed class ExchangeSsoTokenResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ExchangeSsoTokenResponse>(json, [
         () => ExchangeSsoTokenResponseWithOptionalExpiresInModel(
-          ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(json)
-        ),
-        () => ExchangeSsoTokenResponseWithExpiresInModel(ExchangeSsoTokenResponseWithExpiresIn.fromJson(json)),
+            ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(json)),
+        () => ExchangeSsoTokenResponseWithExpiresInModel(
+            ExchangeSsoTokenResponseWithExpiresIn.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for ExchangeSsoTokenResponse");
   }
 }
 
-final class ExchangeSsoTokenResponseWithOptionalExpiresInModel extends ExchangeSsoTokenResponse {
+final class ExchangeSsoTokenResponseWithOptionalExpiresInModel
+    extends ExchangeSsoTokenResponse {
   final ExchangeSsoTokenResponseWithOptionalExpiresIn value;
   const ExchangeSsoTokenResponseWithOptionalExpiresInModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ExchangeSsoTokenResponseWithExpiresInModel extends ExchangeSsoTokenResponse {
+final class ExchangeSsoTokenResponseWithExpiresInModel
+    extends ExchangeSsoTokenResponse {
   final ExchangeSsoTokenResponseWithExpiresIn value;
   const ExchangeSsoTokenResponseWithExpiresInModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

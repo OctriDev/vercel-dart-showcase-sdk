@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class NetworkingNamespace {
   final ClientConfig _config;
   NetworkingNamespace(ClientConfig config) : _config = config;
+
   /// Lists Secure Compute networks. Use the inclusion parameters to control whether hosted zones, peering connections,
   /// and associated projects appear in the results, and use `search` to filter networks. The inclusion parameters
   /// default to `true` when omitted.
@@ -247,5 +248,4 @@ class NetworkingNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

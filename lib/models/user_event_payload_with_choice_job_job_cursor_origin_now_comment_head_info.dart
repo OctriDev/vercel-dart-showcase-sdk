@@ -4,14 +4,18 @@
 part of 'user.dart';
 
 /// Cursor Origin
-class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo
+    implements SdkJsonModel {
   /// Owner (namespace) slug, e.g. `acme`.
   final String owner;
+
   /// Origin namespace id (`ns_…`).
   final String ownerId;
   final String ref;
+
   /// Repository name, e.g. `api`.
   final String repo;
+
   /// Origin repository id.
   final String repoId;
   final String sha;
@@ -41,43 +45,55 @@ class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo implements 
     Object? repo = sdkOmittedValue,
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo(
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo(
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo(
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'owner': owner,
-    'ownerId': ownerId,
-    'ref': ref,
-    'repo': repo,
-    'repoId': repoId,
-    'sha': sha,
-  };
+        'owner': owner,
+        'ownerId': ownerId,
+        'ref': ref,
+        'repo': repo,
+        'repoId': repoId,
+        'sha': sha,
+      };
 }
 
-class UserEventPayloadWithChoiceJobJobCursorOriginNowComment implements SdkJsonModel {
+class UserEventPayloadWithChoiceJobJobCursorOriginNowComment
+    implements SdkJsonModel {
   final double? createdAt;
   final dynamic customEnvId;
-  final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful? eventful;
-  final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments? gitComments;
+  final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful?
+      eventful;
+  final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments?
+      gitComments;
+
   /// Cursor Origin
   final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo headInfo;
+
   /// Origin installation id (`i_…`) used to resolve the credential.
   final String installationId;
   final String? linkedProjectId;
@@ -110,7 +126,8 @@ class UserEventPayloadWithChoiceJobJobCursorOriginNowComment implements SdkJsonM
     double? createdAt,
     dynamic customEnvId,
     UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful? eventful,
-    UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments? gitComments,
+    UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments?
+        gitComments,
     UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo headInfo,
     String installationId,
     String? linkedProjectId,
@@ -138,93 +155,132 @@ class UserEventPayloadWithChoiceJobJobCursorOriginNowComment implements SdkJsonM
     Object? repo = sdkOmittedValue,
     Object? repoId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceJobJobCursorOriginNowComment(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvId: identical(customEnvId, sdkOmittedValue) ? this.customEnvId : customEnvId as dynamic,
-    eventful: identical(
-      eventful,
-      sdkOmittedValue,
-    ) ? this.eventful : eventful as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful?,
-    gitComments: identical(
-      gitComments,
-      sdkOmittedValue,
-    ) ? this.gitComments : gitComments as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments?,
-    headInfo: identical(
-      headInfo,
-      sdkOmittedValue,
-    ) ? this.headInfo : headInfo as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo,
-    installationId: identical(installationId, sdkOmittedValue) ? this.installationId : installationId as String,
-    linkedProjectId: identical(linkedProjectId, sdkOmittedValue) ? this.linkedProjectId : linkedProjectId as String?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as dynamic,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType,
-  );
+  }) =>
+      UserEventPayloadWithChoiceJobJobCursorOriginNowComment(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvId: identical(customEnvId, sdkOmittedValue)
+            ? this.customEnvId
+            : customEnvId as dynamic,
+        eventful: identical(
+          eventful,
+          sdkOmittedValue,
+        )
+            ? this.eventful
+            : eventful
+                as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful?,
+        gitComments: identical(
+          gitComments,
+          sdkOmittedValue,
+        )
+            ? this.gitComments
+            : gitComments
+                as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments?,
+        headInfo: identical(
+          headInfo,
+          sdkOmittedValue,
+        )
+            ? this.headInfo
+            : headInfo
+                as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo,
+        installationId: identical(installationId, sdkOmittedValue)
+            ? this.installationId
+            : installationId as String,
+        linkedProjectId: identical(linkedProjectId, sdkOmittedValue)
+            ? this.linkedProjectId
+            : linkedProjectId as String?,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as dynamic,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType,
+      );
 
-  factory UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobCursorOriginNowComment(
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvId: json['customEnvId'],
-    eventful: json['eventful'] != null
-      ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful.fromJson(json['eventful'] as bool)
-      : null,
-    gitComments: json['gitComments'] != null
-      ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments.fromJson(
-      json['gitComments'] as Map<String, dynamic>
-    ) : null,
-    headInfo: sdkRequired<UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo>(
-      json['headInfo'] != null ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo.fromJson(
-        json['headInfo'] as Map<String, dynamic>
-      ) : null,
-      'headInfo',
-    ),
-    installationId: sdkRequired<String>(json['installationId'] as String?, 'installationId'),
-    linkedProjectId: json['linkedProjectId'] as String?,
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    prId: sdkRequired<double>((json['prId'] as num?)?.toDouble(), 'prId'),
-    projectId: json['projectId'],
-    provider: sdkRequired<UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider>(
-      json['provider'] != null
-        ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    type: sdkRequired<UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType>(
-      json['type'] != null
-        ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJobJobCursorOriginNowComment(
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvId: json['customEnvId'],
+            eventful: json['eventful'] != null
+                ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful
+                    .fromJson(json['eventful'] as bool)
+                : null,
+            gitComments: json['gitComments'] != null
+                ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments
+                    .fromJson(json['gitComments'] as Map<String, dynamic>)
+                : null,
+            headInfo: sdkRequired<
+                UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo>(
+              json['headInfo'] != null
+                  ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo
+                      .fromJson(json['headInfo'] as Map<String, dynamic>)
+                  : null,
+              'headInfo',
+            ),
+            installationId: sdkRequired<String>(
+                json['installationId'] as String?, 'installationId'),
+            linkedProjectId: json['linkedProjectId'] as String?,
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            prId:
+                sdkRequired<double>((json['prId'] as num?)?.toDouble(), 'prId'),
+            projectId: json['projectId'],
+            provider: sdkRequired<
+                UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider>(
+              json['provider'] != null
+                  ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            type: sdkRequired<
+                UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType>(
+              json['type'] != null
+                  ? UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvId case final value?) 'customEnvId': value,
-    if (eventful case final value?) 'eventful': value.toJson(),
-    if (gitComments case final value?) 'gitComments': value.toJson(),
-    'headInfo': headInfo.toJson(),
-    'installationId': installationId,
-    if (linkedProjectId case final value?) 'linkedProjectId': value,
-    'owner': owner,
-    'prId': prId,
-    'projectId': projectId,
-    'provider': provider.toJson(),
-    'repo': repo,
-    'repoId': repoId,
-    'type': type.toJson(),
-  };
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvId case final value?) 'customEnvId': value,
+        if (eventful case final value?) 'eventful': value.toJson(),
+        if (gitComments case final value?) 'gitComments': value.toJson(),
+        'headInfo': headInfo.toJson(),
+        'installationId': installationId,
+        if (linkedProjectId case final value?) 'linkedProjectId': value,
+        'owner': owner,
+        'prId': prId,
+        'projectId': projectId,
+        'provider': provider.toJson(),
+        'repo': repo,
+        'repoId': repoId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class UserEventPayloadWithChoiceJobJob extends SdkUnion {
@@ -233,94 +289,112 @@ sealed class UserEventPayloadWithChoiceJobJob extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UserEventPayloadWithChoiceJobJob>(json, [
         () => UserEventPayloadWithChoiceJobJobBitbucketPushModel(
-          UserEventPayloadWithChoiceJobJobBitbucketPush.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobBitbucketPush.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel(
-          UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(json)
-        ),
-        () => UserEventPayloadWithChoiceJobJobPrModel(UserEventPayloadWithChoiceJobJobPr.fromJson(json)),
-        () => UserEventPayloadWithChoiceJobJobPushModel(UserEventPayloadWithChoiceJobJobPush.fromJson(json)),
+            UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(json)),
+        () => UserEventPayloadWithChoiceJobJobPrModel(
+            UserEventPayloadWithChoiceJobJobPr.fromJson(json)),
+        () => UserEventPayloadWithChoiceJobJobPushModel(
+            UserEventPayloadWithChoiceJobJobPush.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobNowCommentModel(
-          UserEventPayloadWithChoiceJobJobNowComment.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobNowComment.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobGitlabPushModel(
-          UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobGitlabNowCommentModel(
-          UserEventPayloadWithChoiceJobJobGitlabNowComment.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobGitlabNowComment.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobVercelPushModel(
-          UserEventPayloadWithChoiceJobJobVercelPush.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobVercelPush.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobCursorOriginPushModel(
-          UserEventPayloadWithChoiceJobJobCursorOriginPush.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobCursorOriginPush.fromJson(json)),
         () => UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel(
-          UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(json)
-        ),
+            UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UserEventPayloadWithChoiceJobJob");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithChoiceJobJob");
   }
 }
 
-final class UserEventPayloadWithChoiceJobJobBitbucketPushModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobBitbucketPushModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobBitbucketPush value;
   const UserEventPayloadWithChoiceJobJobBitbucketPushModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobBitbucketNowComment value;
   const UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobPrModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobPrModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobPr value;
   const UserEventPayloadWithChoiceJobJobPrModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobPushModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobPushModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobPush value;
   const UserEventPayloadWithChoiceJobJobPushModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobNowCommentModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobNowCommentModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobNowComment value;
   const UserEventPayloadWithChoiceJobJobNowCommentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobGitlabPushModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobGitlabPushModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobGitlabPush value;
   const UserEventPayloadWithChoiceJobJobGitlabPushModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobGitlabNowCommentModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobGitlabNowCommentModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobGitlabNowComment value;
   const UserEventPayloadWithChoiceJobJobGitlabNowCommentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobVercelPushModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobVercelPushModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobVercelPush value;
   const UserEventPayloadWithChoiceJobJobVercelPushModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobCursorOriginPushModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobCursorOriginPushModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobCursorOriginPush value;
   const UserEventPayloadWithChoiceJobJobCursorOriginPushModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel extends UserEventPayloadWithChoiceJobJob {
+final class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel
+    extends UserEventPayloadWithChoiceJobJob {
   final UserEventPayloadWithChoiceJobJobCursorOriginNowComment value;
   const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

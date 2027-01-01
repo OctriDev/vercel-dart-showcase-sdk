@@ -3,31 +3,38 @@
 
 part of 'projects_list_projects_response.dart';
 
-sealed class ListProjectsResponseItemSecurityRulesetsValueLogHeaders extends SdkUnion {
+sealed class ListProjectsResponseItemSecurityRulesetsValueLogHeaders
+    extends SdkUnion {
   const ListProjectsResponseItemSecurityRulesetsValueLogHeaders();
-  factory ListProjectsResponseItemSecurityRulesetsValueLogHeaders.fromJson(Object? json) {
+  factory ListProjectsResponseItemSecurityRulesetsValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return ListProjectsResponseItemSecurityRulesetsValueLogHeadersList(json.map((item) => item as String).toList());
+      return ListProjectsResponseItemSecurityRulesetsValueLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return ListProjectsResponseItemSecurityRulesetsValueLogHeadersPresetModel(
-        ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset.fromJson(json as String)
-      );
+          ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for ListProjectsResponseItemSecurityRulesetsValueLogHeaders");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemSecurityRulesetsValueLogHeaders");
   }
 }
 
 final class ListProjectsResponseItemSecurityRulesetsValueLogHeadersList
-  extends ListProjectsResponseItemSecurityRulesetsValueLogHeaders {
+    extends ListProjectsResponseItemSecurityRulesetsValueLogHeaders {
   final List<String> value;
   const ListProjectsResponseItemSecurityRulesetsValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseItemSecurityRulesetsValueLogHeadersPresetModel
-  extends ListProjectsResponseItemSecurityRulesetsValueLogHeaders {
+    extends ListProjectsResponseItemSecurityRulesetsValueLogHeaders {
   final ListProjectsResponseItemSecurityRulesetsValueLogHeadersPreset value;
-  const ListProjectsResponseItemSecurityRulesetsValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseItemSecurityRulesetsValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,323 +5,431 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigBundle &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory
+          ._(value);
 
-  static const v1gi = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._('1Gi');
-  static const v2gi = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._('2Gi');
-  static const v4gi = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._('4Gi');
-  static const v8gi = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory._('8Gi');
+  static const v1gi =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory
+          ._('1Gi');
+  static const v2gi =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory
+          ._('2Gi');
+  static const v4gi =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory
+          ._('4Gi');
+  static const v8gi =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory
+          ._('8Gi');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDaemonResourcesRequestsMemory &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigDebug &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode
+          ._(value);
 
-  static const strict = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode._('strict');
+  static const strict =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode
+          ._('strict');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueAffinityMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture
+          ._(value);
 
-  static const arm64 = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture._('arm64');
-  static const x8664 = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture._('x86_64');
+  static const arm64 =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture
+          ._('arm64');
+  static const x8664 =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture
+          ._('x86_64');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigFunctionsValueSupportsCancellation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigHelpers &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddleware &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Enforced runtime for explicitly configured Routing Middleware.
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime {
-
   final String value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime.fromJson(String value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime.fromJson(
+          String value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime
+          ._(value);
 
-  static const nodejs = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime._('nodejs');
+  static const nodejs =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime
+          ._('nodejs');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsAutoExposeSystemEnvs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsDirectoryListing &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsGitForkProtection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory {
-
   final bool value;
 
-  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory._(this.value);
+  const CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory._(
+      this.value);
 
-  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory.fromJson(bool value) =>
-    CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory._(value);
+  factory CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory.fromJson(
+          bool value) =>
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory
+          ._(value);
 
-  static const false_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory._(false);
-  static const true_ = CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory._(true);
+  static const false_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory
+          ._(false);
+  static const true_ =
+      CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory
-      && other.value == value;
+      other
+          is CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigProjectSettingsSourceFilesOutsideRootDirectory &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

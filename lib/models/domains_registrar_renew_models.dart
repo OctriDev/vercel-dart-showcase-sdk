@@ -10,58 +10,79 @@ sealed class RenewDomainBadRequestError extends SdkUnion {
       final closest = sdkClosestMember<RenewDomainBadRequestError>(json, [
         () => RenewDomainBadRequestErrorBadRequest(BadRequest.fromJson(json)),
         () => RenewDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
-        () => RenewDomainBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json)),
-        () => RenewDomainBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
-        () => RenewDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json)),
-        () => RenewDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
-        () => RenewDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+        () => RenewDomainBadRequestErrorNotRegistered(
+            DomainNotRegistered.fromJson(json)),
+        () => RenewDomainBadRequestErrorExpectedPriceMismatch(
+            ExpectedPriceMismatch.fromJson(json)),
+        () => RenewDomainBadRequestErrorNotAvailable(
+            DomainNotAvailable.fromJson(json)),
+        () => RenewDomainBadRequestErrorTldNotSupported(
+            TldNotSupported.fromJson(json)),
+        () => RenewDomainBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for RenewDomainBadRequestError");
   }
 }
 
-final class RenewDomainBadRequestErrorBadRequest extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorBadRequest
+    extends RenewDomainBadRequestError {
   final BadRequest value;
   const RenewDomainBadRequestErrorBadRequest(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainBadRequestErrorTooShort extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorTooShort
+    extends RenewDomainBadRequestError {
   final DomainTooShort value;
   const RenewDomainBadRequestErrorTooShort(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainBadRequestErrorNotRegistered extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorNotRegistered
+    extends RenewDomainBadRequestError {
   final DomainNotRegistered value;
   const RenewDomainBadRequestErrorNotRegistered(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainBadRequestErrorExpectedPriceMismatch extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorExpectedPriceMismatch
+    extends RenewDomainBadRequestError {
   final ExpectedPriceMismatch value;
   const RenewDomainBadRequestErrorExpectedPriceMismatch(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainBadRequestErrorNotAvailable extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorNotAvailable
+    extends RenewDomainBadRequestError {
   final DomainNotAvailable value;
   const RenewDomainBadRequestErrorNotAvailable(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainBadRequestErrorTldNotSupported extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorTldNotSupported
+    extends RenewDomainBadRequestError {
   final TldNotSupported value;
   const RenewDomainBadRequestErrorTldNotSupported(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainBadRequestErrorHttpApiDecode extends RenewDomainBadRequestError {
+final class RenewDomainBadRequestErrorHttpApiDecode
+    extends RenewDomainBadRequestError {
   final HttpApiDecodeError value;
   const RenewDomainBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class RenewDomainPermissionDeniedError extends SdkUnion {
@@ -69,39 +90,51 @@ sealed class RenewDomainPermissionDeniedError extends SdkUnion {
   factory RenewDomainPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<RenewDomainPermissionDeniedError>(json, [
-        () => RenewDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
-        () => RenewDomainPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+        () =>
+            RenewDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => RenewDomainPermissionDeniedErrorNotAuthorizedForScope(
+            NotAuthorizedForScope.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownRenewDomainPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for RenewDomainPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for RenewDomainPermissionDeniedError");
   }
 }
 
-final class RenewDomainPermissionDeniedErrorForbidden extends RenewDomainPermissionDeniedError {
+final class RenewDomainPermissionDeniedErrorForbidden
+    extends RenewDomainPermissionDeniedError {
   final Forbidden value;
   const RenewDomainPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RenewDomainPermissionDeniedErrorNotAuthorizedForScope extends RenewDomainPermissionDeniedError {
+final class RenewDomainPermissionDeniedErrorNotAuthorizedForScope
+    extends RenewDomainPermissionDeniedError {
   final NotAuthorizedForScope value;
   const RenewDomainPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [RenewDomainPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownRenewDomainPermissionDeniedError extends RenewDomainPermissionDeniedError {
+final class UnknownRenewDomainPermissionDeniedError
+    extends RenewDomainPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownRenewDomainPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

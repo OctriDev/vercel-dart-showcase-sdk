@@ -4,33 +4,39 @@
 part of 'projects_list_projects_response.dart';
 
 sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned
-  extends SdkUnion {
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
     if (json is num) {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedDouble(json.toDouble());
+      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
     }
     try {
       return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPresetModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedDouble
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned {
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned {
   final double value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPresetModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPreset value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPreset
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

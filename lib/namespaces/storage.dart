@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class StorageNamespace {
   final ClientConfig _config;
   StorageNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves a storage store by its identifier. Use `skip-metadata` to control whether project metadata is included
   /// and `include-guides` to control whether guides are included in the response.
   Future<GetStorageStoresByIdResponse> getStoresById(
@@ -45,7 +46,7 @@ class StorageNamespace {
   /// must be accessible to the authenticated user.
   Future<DeleteStorageStoresBlobByIdResponse> deleteStoresBlobById(
       {required String id, RequestOptions? requestOptions}) async {
-    return storage_methods.deleteStorageStoresBlobById(_config, id: id, requestOptions: requestOptions);
+    return storage_methods.deleteStorageStoresBlobById(_config,
+        id: id, requestOptions: requestOptions);
   }
-
 }

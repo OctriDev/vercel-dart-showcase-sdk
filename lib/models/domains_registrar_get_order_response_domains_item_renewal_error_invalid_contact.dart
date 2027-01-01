@@ -3,11 +3,13 @@
 
 part of 'domains_registrar_get.dart';
 
-class GetOrderResponseDomainsItemRenewalErrorInvalidContact implements SdkJsonModel {
+class GetOrderResponseDomainsItemRenewalErrorInvalidContact
+    implements SdkJsonModel {
   final GetOrderResponseDomainsItemRenewalErrorInvalidContactCode code;
   final GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails details;
 
-  const GetOrderResponseDomainsItemRenewalErrorInvalidContact({required this.code, required this.details});
+  const GetOrderResponseDomainsItemRenewalErrorInvalidContact(
+      {required this.code, required this.details});
 
   GetOrderResponseDomainsItemRenewalErrorInvalidContact Function({
     GetOrderResponseDomainsItemRenewalErrorInvalidContactCode code,
@@ -17,45 +19,60 @@ class GetOrderResponseDomainsItemRenewalErrorInvalidContact implements SdkJsonMo
   GetOrderResponseDomainsItemRenewalErrorInvalidContact _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemRenewalErrorInvalidContact(
-    code: identical(
-      code,
-      sdkOmittedValue,
-    ) ? this.code : code as GetOrderResponseDomainsItemRenewalErrorInvalidContactCode,
-    details: identical(
-      details,
-      sdkOmittedValue,
-    ) ? this.details : details as GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails,
-  );
+  }) =>
+      GetOrderResponseDomainsItemRenewalErrorInvalidContact(
+        code: identical(
+          code,
+          sdkOmittedValue,
+        )
+            ? this.code
+            : code as GetOrderResponseDomainsItemRenewalErrorInvalidContactCode,
+        details: identical(
+          details,
+          sdkOmittedValue,
+        )
+            ? this.details
+            : details
+                as GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails,
+      );
 
-  factory GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemRenewalErrorInvalidContact(
-    code: sdkRequired<GetOrderResponseDomainsItemRenewalErrorInvalidContactCode>(
-      json['code'] != null
-        ? GetOrderResponseDomainsItemRenewalErrorInvalidContactCode.fromJson(json['code'] as String)
-        : null,
-      'code',
-    ),
-    details: sdkRequired<GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails>(
-      json['details'] != null
-        ? GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails.fromJson(json['details'] as Map<String, dynamic>)
-        : null,
-      'details',
-    ),
-  ), json);
+  factory GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemRenewalErrorInvalidContact(
+            code: sdkRequired<
+                GetOrderResponseDomainsItemRenewalErrorInvalidContactCode>(
+              json['code'] != null
+                  ? GetOrderResponseDomainsItemRenewalErrorInvalidContactCode
+                      .fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            details: sdkRequired<
+                GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails>(
+              json['details'] != null
+                  ? GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails
+                      .fromJson(json['details'] as Map<String, dynamic>)
+                  : null,
+              'details',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'details': details.toJson(),
-  };
+        'code': code.toJson(),
+        'details': details.toJson(),
+      };
 }
 
-class GetOrderResponseDomainsItemRenewalErrorWithStringCode implements SdkJsonModel {
+class GetOrderResponseDomainsItemRenewalErrorWithStringCode
+    implements SdkJsonModel {
   final String code;
   final dynamic details;
 
-  const GetOrderResponseDomainsItemRenewalErrorWithStringCode({required this.code, this.details});
+  const GetOrderResponseDomainsItemRenewalErrorWithStringCode(
+      {required this.code, this.details});
 
   GetOrderResponseDomainsItemRenewalErrorWithStringCode Function({
     String code,
@@ -65,139 +82,173 @@ class GetOrderResponseDomainsItemRenewalErrorWithStringCode implements SdkJsonMo
   GetOrderResponseDomainsItemRenewalErrorWithStringCode _copyWith({
     Object? code = sdkOmittedValue,
     Object? details = sdkOmittedValue,
-  }) => GetOrderResponseDomainsItemRenewalErrorWithStringCode(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as dynamic,
-  );
+  }) =>
+      GetOrderResponseDomainsItemRenewalErrorWithStringCode(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as dynamic,
+      );
 
-  factory GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetOrderResponseDomainsItemRenewalErrorWithStringCode(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    details: json['details'],
-  ), json);
+  factory GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetOrderResponseDomainsItemRenewalErrorWithStringCode(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            details: json['details'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    if (details case final value?) 'details': value,
-  };
+        'code': code,
+        if (details case final value?) 'details': value,
+      };
 }
 
 sealed class GetOrderResponseDomainsItemRenewalError extends SdkUnion {
   const GetOrderResponseDomainsItemRenewalError();
   factory GetOrderResponseDomainsItemRenewalError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetOrderResponseDomainsItemRenewalError>(json, [
-        () => GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(
-          GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode.fromJson(json)
-        ),
+      final closest =
+          sdkClosestMember<GetOrderResponseDomainsItemRenewalError>(json, [
+        () =>
+            GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(
+                GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode
+                    .fromJson(json)),
         () => GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel(
-          GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode.fromJson(json)
-        ),
-        () => GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(
-          GetOrderResponseDomainsItemRenewalErrorClientTransferProhibited.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode
+                .fromJson(json)),
+        () =>
+            GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(
+                GetOrderResponseDomainsItemRenewalErrorClientTransferProhibited
+                    .fromJson(json)),
         () => GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel(
-          GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode.fromJson(
+                json)),
         () => GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel(
-          GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired
+                .fromJson(json)),
         () => GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel(
-          GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil.fromJson(json)
-        ),
-        () => GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(
-          GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil
+                .fromJson(json)),
+        () =>
+            GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(
+                GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired
+                    .fromJson(json)),
         () => GetOrderResponseDomainsItemRenewalErrorPriceChangeModel(
-          GetOrderResponseDomainsItemRenewalErrorPriceChange.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorPriceChange.fromJson(json)),
         () => GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel(
-          GetOrderResponseDomainsItemRenewalErrorUnavailableLegal.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorUnavailableLegal.fromJson(
+                json)),
         () => GetOrderResponseDomainsItemRenewalErrorInvalidContactModel(
-          GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(
+                json)),
         () => GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel(
-          GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(json)
-        ),
+            GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetOrderResponseDomainsItemRenewalError");
+    throw FormatException(
+        "No variant matched for GetOrderResponseDomainsItemRenewalError");
   }
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode value;
-  const GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode value;
-  const GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorClientTransferProhibited value;
-  const GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode value;
-  const GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired value;
-  const GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil value;
-  const GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired value;
-  const GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemRenewalErrorPriceChangeModel extends GetOrderResponseDomainsItemRenewalError {
+final class GetOrderResponseDomainsItemRenewalErrorPriceChangeModel
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorPriceChange value;
   const GetOrderResponseDomainsItemRenewalErrorPriceChangeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel
-  extends GetOrderResponseDomainsItemRenewalError {
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorUnavailableLegal value;
-  const GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemRenewalErrorInvalidContactModel extends GetOrderResponseDomainsItemRenewalError {
+final class GetOrderResponseDomainsItemRenewalErrorInvalidContactModel
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorInvalidContact value;
   const GetOrderResponseDomainsItemRenewalErrorInvalidContactModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel extends GetOrderResponseDomainsItemRenewalError {
+final class GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel
+    extends GetOrderResponseDomainsItemRenewalError {
   final GetOrderResponseDomainsItemRenewalErrorWithStringCode value;
   const GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

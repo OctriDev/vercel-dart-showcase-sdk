@@ -13,9 +13,11 @@ class UpdateMicrofrontendsResponseTargetsValue implements SdkJsonModel {
   final UpdateMicrofrontendsResponseTargetsValueBranchMatcher? branchMatcher;
   final double? buildingAt;
   final List<UpdateMicrofrontendsResponseTargetsValueBuildsItem>? builds;
-  final UpdateMicrofrontendsResponseTargetsValueChecksConclusion? checksConclusion;
+  final UpdateMicrofrontendsResponseTargetsValueChecksConclusion?
+      checksConclusion;
   final UpdateMicrofrontendsResponseTargetsValueChecksState? checksState;
-  final UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled? connectBuildsEnabled;
+  final UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled?
+      connectBuildsEnabled;
   final String? connectConfigurationId;
   final double createdAt;
   final String createdIn;
@@ -27,10 +29,13 @@ class UpdateMicrofrontendsResponseTargetsValue implements SdkJsonModel {
   final Map<String, String>? meta;
   final String? monorepoManager;
   final String name;
-  final UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims? oidcTokenClaims;
+  final UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims?
+      oidcTokenClaims;
   final UpdateMicrofrontendsResponseTargetsValuePlan plan;
+
   /// Whether or not preview comments are enabled for the deployment
-  final UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled? previewCommentsEnabled;
+  final UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled?
+      previewCommentsEnabled;
   final UpdateMicrofrontendsResponseTargetsValuePrivate private;
   final double? readyAt;
   final UpdateMicrofrontendsResponseTargetsValueReadyState readyState;
@@ -40,6 +45,7 @@ class UpdateMicrofrontendsResponseTargetsValue implements SdkJsonModel {
   final String? teamId;
   final UpdateMicrofrontendsResponseTargetsValueType type;
   final String url;
+
   /// Present for user creators; omitted for app/integration/system creators.
   final String? userId;
   final UpdateMicrofrontendsResponseTargetsValueWithCache? withCache;
@@ -94,7 +100,8 @@ class UpdateMicrofrontendsResponseTargetsValue implements SdkJsonModel {
     List<UpdateMicrofrontendsResponseTargetsValueBuildsItem>? builds,
     UpdateMicrofrontendsResponseTargetsValueChecksConclusion? checksConclusion,
     UpdateMicrofrontendsResponseTargetsValueChecksState? checksState,
-    UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled? connectBuildsEnabled,
+    UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled?
+        connectBuildsEnabled,
     String? connectConfigurationId,
     double createdAt,
     String createdIn,
@@ -108,7 +115,8 @@ class UpdateMicrofrontendsResponseTargetsValue implements SdkJsonModel {
     String name,
     UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims? oidcTokenClaims,
     UpdateMicrofrontendsResponseTargetsValuePlan plan,
-    UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled? previewCommentsEnabled,
+    UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled?
+        previewCommentsEnabled,
     UpdateMicrofrontendsResponseTargetsValuePrivate private,
     double? readyAt,
     UpdateMicrofrontendsResponseTargetsValueReadyState readyState,
@@ -159,233 +167,346 @@ class UpdateMicrofrontendsResponseTargetsValue implements SdkJsonModel {
     Object? url = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? withCache = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTargetsValue(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as UpdateMicrofrontendsResponseTargetsValueAliasAssigned?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as UpdateMicrofrontendsResponseTargetsValueAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    ) ? this.branchMatcher : branchMatcher as UpdateMicrofrontendsResponseTargetsValueBranchMatcher?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as List<UpdateMicrofrontendsResponseTargetsValueBuildsItem>?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    ) ? this.checksConclusion : checksConclusion as UpdateMicrofrontendsResponseTargetsValueChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as UpdateMicrofrontendsResponseTargetsValueChecksState?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectBuildsEnabled
-      : connectBuildsEnabled as UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as UpdateMicrofrontendsResponseTargetsValueCreator?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deploymentHostname: identical(
-      deploymentHostname,
-      sdkOmittedValue,
-    ) ? this.deploymentHostname : deploymentHostname as String,
-    forced: identical(
-      forced,
-      sdkOmittedValue,
-    ) ? this.forced : forced as UpdateMicrofrontendsResponseTargetsValueForced?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    ) ? this.oidcTokenClaims : oidcTokenClaims as UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as UpdateMicrofrontendsResponseTargetsValuePlan,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.previewCommentsEnabled
-      : previewCommentsEnabled as UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled?,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as UpdateMicrofrontendsResponseTargetsValuePrivate,
-    readyAt: identical(readyAt, sdkOmittedValue) ? this.readyAt : readyAt as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as UpdateMicrofrontendsResponseTargetsValueReadyState,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    ) ? this.readySubstate : readySubstate as UpdateMicrofrontendsResponseTargetsValueReadySubstate?,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateMicrofrontendsResponseTargetsValueType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    withCache: identical(
-      withCache,
-      sdkOmittedValue,
-    ) ? this.withCache : withCache as UpdateMicrofrontendsResponseTargetsValueWithCache?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseTargetsValue(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned
+                as UpdateMicrofrontendsResponseTargetsValueAliasAssigned?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError as UpdateMicrofrontendsResponseTargetsValueAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as UpdateMicrofrontendsResponseTargetsValueBranchMatcher?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds
+                as List<UpdateMicrofrontendsResponseTargetsValueBuildsItem>?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion
+                as UpdateMicrofrontendsResponseTargetsValueChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState
+                as UpdateMicrofrontendsResponseTargetsValueChecksState?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as UpdateMicrofrontendsResponseTargetsValueCreator?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deploymentHostname: identical(
+          deploymentHostname,
+          sdkOmittedValue,
+        )
+            ? this.deploymentHostname
+            : deploymentHostname as String,
+        forced: identical(
+          forced,
+          sdkOmittedValue,
+        )
+            ? this.forced
+            : forced as UpdateMicrofrontendsResponseTargetsValueForced?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims
+                as UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims?,
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as UpdateMicrofrontendsResponseTargetsValuePlan,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled?,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as UpdateMicrofrontendsResponseTargetsValuePrivate,
+        readyAt: identical(readyAt, sdkOmittedValue)
+            ? this.readyAt
+            : readyAt as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState as UpdateMicrofrontendsResponseTargetsValueReadyState,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate
+                as UpdateMicrofrontendsResponseTargetsValueReadySubstate?,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateMicrofrontendsResponseTargetsValueType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        withCache: identical(
+          withCache,
+          sdkOmittedValue,
+        )
+            ? this.withCache
+            : withCache as UpdateMicrofrontendsResponseTargetsValueWithCache?,
+      );
 
-  factory UpdateMicrofrontendsResponseTargetsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTargetsValue(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: json['aliasAssigned'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueAliasAssigned.fromJson(json['aliasAssigned'])
-      : null,
-    aliasError: json['aliasError'] != null ? UpdateMicrofrontendsResponseTargetsValueAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    branchMatcher: json['branchMatcher'] != null ? UpdateMicrofrontendsResponseTargetsValueBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    buildingAt: (json['buildingAt'] as num?)?.toDouble(),
-    builds: (json['builds'] as List?)?.map(
-      (e) => UpdateMicrofrontendsResponseTargetsValueBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    checksConclusion: json['checksConclusion'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueChecksState.fromJson(json['checksState'] as String)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: json['creator'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueCreator.fromJson(json['creator'] as Map<String, dynamic>)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deploymentHostname: sdkRequired<String>(json['deploymentHostname'] as String?, 'deploymentHostname'),
-    forced: json['forced'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueForced.fromJson(json['forced'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    oidcTokenClaims: json['oidcTokenClaims'] != null ? UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    plan: sdkRequired<UpdateMicrofrontendsResponseTargetsValuePlan>(
-      json['plan'] != null ? UpdateMicrofrontendsResponseTargetsValuePlan.fromJson(json['plan'] as String) : null,
-      'plan',
-    ),
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    private: sdkRequired<UpdateMicrofrontendsResponseTargetsValuePrivate>(
-      json['private'] != null
-        ? UpdateMicrofrontendsResponseTargetsValuePrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    readyAt: (json['readyAt'] as num?)?.toDouble(),
-    readyState: sdkRequired<UpdateMicrofrontendsResponseTargetsValueReadyState>(
-      json['readyState'] != null
-        ? UpdateMicrofrontendsResponseTargetsValueReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readySubstate: json['readySubstate'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    requestedAt: (json['requestedAt'] as num?)?.toDouble(),
-    target: json['target'] as String?,
-    teamId: json['teamId'] as String?,
-    type: sdkRequired<UpdateMicrofrontendsResponseTargetsValueType>(
-      json['type'] != null ? UpdateMicrofrontendsResponseTargetsValueType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userId: json['userId'] as String?,
-    withCache: json['withCache'] != null
-      ? UpdateMicrofrontendsResponseTargetsValueWithCache.fromJson(json['withCache'] as bool)
-      : null,
-  ), json);
+  factory UpdateMicrofrontendsResponseTargetsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTargetsValue(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: json['aliasAssigned'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueAliasAssigned
+                    .fromJson(json['aliasAssigned'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueAliasError.fromJson(
+                    json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            branchMatcher: json['branchMatcher'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            buildingAt: (json['buildingAt'] as num?)?.toDouble(),
+            builds: (json['builds'] as List?)
+                ?.map((e) =>
+                    UpdateMicrofrontendsResponseTargetsValueBuildsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            checksConclusion: json['checksConclusion'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueChecksConclusion
+                    .fromJson(json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueChecksState.fromJson(
+                    json['checksState'] as String)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueConnectBuildsEnabled
+                    .fromJson(json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: json['creator'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueCreator.fromJson(
+                    json['creator'] as Map<String, dynamic>)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deploymentHostname: sdkRequired<String>(
+                json['deploymentHostname'] as String?, 'deploymentHostname'),
+            forced: json['forced'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueForced.fromJson(
+                    json['forced'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueOidcTokenClaims
+                    .fromJson(json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            plan: sdkRequired<UpdateMicrofrontendsResponseTargetsValuePlan>(
+              json['plan'] != null
+                  ? UpdateMicrofrontendsResponseTargetsValuePlan.fromJson(
+                      json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? UpdateMicrofrontendsResponseTargetsValuePreviewCommentsEnabled
+                    .fromJson(json['previewCommentsEnabled'] as bool)
+                : null,
+            private:
+                sdkRequired<UpdateMicrofrontendsResponseTargetsValuePrivate>(
+              json['private'] != null
+                  ? UpdateMicrofrontendsResponseTargetsValuePrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            readyAt: (json['readyAt'] as num?)?.toDouble(),
+            readyState:
+                sdkRequired<UpdateMicrofrontendsResponseTargetsValueReadyState>(
+              json['readyState'] != null
+                  ? UpdateMicrofrontendsResponseTargetsValueReadyState.fromJson(
+                      json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readySubstate: json['readySubstate'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueReadySubstate
+                    .fromJson(json['readySubstate'] as String)
+                : null,
+            requestedAt: (json['requestedAt'] as num?)?.toDouble(),
+            target: json['target'] as String?,
+            teamId: json['teamId'] as String?,
+            type: sdkRequired<UpdateMicrofrontendsResponseTargetsValueType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseTargetsValueType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userId: json['userId'] as String?,
+            withCache: json['withCache'] != null
+                ? UpdateMicrofrontendsResponseTargetsValueWithCache.fromJson(
+                    json['withCache'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    if (buildingAt case final value?) 'buildingAt': value,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator?.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    'deploymentHostname': deploymentHostname,
-    if (forced case final value?) 'forced': value.toJson(),
-    'id': id,
-    if (meta case final value?) 'meta': value,
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    'plan': plan.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    'private': private.toJson(),
-    if (readyAt case final value?) 'readyAt': value,
-    'readyState': readyState.toJson(),
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    if (requestedAt case final value?) 'requestedAt': value,
-    if (target case final value?) 'target': value,
-    if (teamId case final value?) 'teamId': value,
-    'type': type.toJson(),
-    'url': url,
-    if (userId case final value?) 'userId': value,
-    if (withCache case final value?) 'withCache': value.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        if (buildingAt case final value?) 'buildingAt': value,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator?.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        'deploymentHostname': deploymentHostname,
+        if (forced case final value?) 'forced': value.toJson(),
+        'id': id,
+        if (meta case final value?) 'meta': value,
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        'plan': plan.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        'private': private.toJson(),
+        if (readyAt case final value?) 'readyAt': value,
+        'readyState': readyState.toJson(),
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        if (requestedAt case final value?) 'requestedAt': value,
+        if (target case final value?) 'target': value,
+        if (teamId case final value?) 'teamId': value,
+        'type': type.toJson(),
+        'url': url,
+        if (userId case final value?) 'userId': value,
+        if (withCache case final value?) 'withCache': value.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseTracingSamplingRulesItem implements SdkJsonModel {
+class UpdateMicrofrontendsResponseTracingSamplingRulesItem
+    implements SdkJsonModel {
   /// Which tracing destination this rule applies to. `internal` is the hidden Vercel production-tracing drain (internal
   /// delivery); `external` is any customer-configured drain. Derived from the owning drain's delivery type when project
   /// tracing is computed; absent on configs persisted before this field existed.
-  final UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination? destination;
+  final UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination?
+      destination;
   final UpdateMicrofrontendsResponseTracingSamplingRulesItemEnv? env;
   final double rate;
   final String? requestPath;
@@ -398,7 +519,8 @@ class UpdateMicrofrontendsResponseTracingSamplingRulesItem implements SdkJsonMod
   });
 
   UpdateMicrofrontendsResponseTracingSamplingRulesItem Function({
-    UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination? destination,
+    UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination?
+        destination,
     UpdateMicrofrontendsResponseTracingSamplingRulesItemEnv? env,
     double rate,
     String? requestPath,
@@ -409,43 +531,59 @@ class UpdateMicrofrontendsResponseTracingSamplingRulesItem implements SdkJsonMod
     Object? env = sdkOmittedValue,
     Object? rate = sdkOmittedValue,
     Object? requestPath = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTracingSamplingRulesItem(
-    destination: identical(
-      destination,
-      sdkOmittedValue,
-    ) ? this.destination : destination as UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination?,
-    env: identical(env, sdkOmittedValue) ? this.env : env as UpdateMicrofrontendsResponseTracingSamplingRulesItemEnv?,
-    rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseTracingSamplingRulesItem(
+        destination: identical(
+          destination,
+          sdkOmittedValue,
+        )
+            ? this.destination
+            : destination
+                as UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination?,
+        env: identical(env, sdkOmittedValue)
+            ? this.env
+            : env as UpdateMicrofrontendsResponseTracingSamplingRulesItemEnv?,
+        rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String?,
+      );
 
-  factory UpdateMicrofrontendsResponseTracingSamplingRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTracingSamplingRulesItem(
-    destination: json['destination'] != null
-      ? UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination.fromJson(json['destination'] as String)
-      : null,
-    env: json['env'] != null
-      ? UpdateMicrofrontendsResponseTracingSamplingRulesItemEnv.fromJson(json['env'] as String)
-      : null,
-    rate: sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
-    requestPath: json['requestPath'] as String?,
-  ), json);
+  factory UpdateMicrofrontendsResponseTracingSamplingRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTracingSamplingRulesItem(
+            destination: json['destination'] != null
+                ? UpdateMicrofrontendsResponseTracingSamplingRulesItemDestination
+                    .fromJson(json['destination'] as String)
+                : null,
+            env: json['env'] != null
+                ? UpdateMicrofrontendsResponseTracingSamplingRulesItemEnv
+                    .fromJson(json['env'] as String)
+                : null,
+            rate:
+                sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
+            requestPath: json['requestPath'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (destination case final value?) 'destination': value.toJson(),
-    if (env case final value?) 'env': value.toJson(),
-    'rate': rate,
-    if (requestPath case final value?) 'requestPath': value,
-  };
+        if (destination case final value?) 'destination': value.toJson(),
+        if (env case final value?) 'env': value.toJson(),
+        'rate': rate,
+        if (requestPath case final value?) 'requestPath': value,
+      };
 }
 
 class UpdateMicrofrontendsResponseTracing implements SdkJsonModel {
   final String? domains;
   final List<String>? ignorePaths;
-  final List<UpdateMicrofrontendsResponseTracingSamplingRulesItem>? samplingRules;
+  final List<UpdateMicrofrontendsResponseTracingSamplingRulesItem>?
+      samplingRules;
 
-  const UpdateMicrofrontendsResponseTracing({this.domains, this.ignorePaths, this.samplingRules});
+  const UpdateMicrofrontendsResponseTracing(
+      {this.domains, this.ignorePaths, this.samplingRules});
 
   UpdateMicrofrontendsResponseTracing Function({
     String? domains,
@@ -457,33 +595,50 @@ class UpdateMicrofrontendsResponseTracing implements SdkJsonModel {
     Object? domains = sdkOmittedValue,
     Object? ignorePaths = sdkOmittedValue,
     Object? samplingRules = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTracing(
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as String?,
-    ignorePaths: identical(ignorePaths, sdkOmittedValue) ? this.ignorePaths : ignorePaths as List<String>?,
-    samplingRules: identical(
-      samplingRules,
-      sdkOmittedValue,
-    ) ? this.samplingRules : samplingRules as List<UpdateMicrofrontendsResponseTracingSamplingRulesItem>?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseTracing(
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as String?,
+        ignorePaths: identical(ignorePaths, sdkOmittedValue)
+            ? this.ignorePaths
+            : ignorePaths as List<String>?,
+        samplingRules: identical(
+          samplingRules,
+          sdkOmittedValue,
+        )
+            ? this.samplingRules
+            : samplingRules
+                as List<UpdateMicrofrontendsResponseTracingSamplingRulesItem>?,
+      );
 
-  factory UpdateMicrofrontendsResponseTracing.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTracing(
-    domains: json['domains'] as String?,
-    ignorePaths: (json['ignorePaths'] as List?)?.map((e) => e as String).toList(),
-    samplingRules: (json['samplingRules'] as List?)?.map(
-      (e) => UpdateMicrofrontendsResponseTracingSamplingRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UpdateMicrofrontendsResponseTracing.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTracing(
+            domains: json['domains'] as String?,
+            ignorePaths: (json['ignorePaths'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            samplingRules: (json['samplingRules'] as List?)
+                ?.map((e) =>
+                    UpdateMicrofrontendsResponseTracingSamplingRulesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (domains case final value?) 'domains': value,
-    if (ignorePaths case final value?) 'ignorePaths': value,
-    if (samplingRules case final value?) 'samplingRules': value.map((item) => item.toJson()).toList(),
-  };
+        if (domains case final value?) 'domains': value,
+        if (ignorePaths case final value?) 'ignorePaths': value,
+        if (samplingRules case final value?)
+          'samplingRules': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem implements SdkJsonModel {
+class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem
+    implements SdkJsonModel {
   final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo to;
   final Map<String, List<String>> claims;
   final String? label;
@@ -504,86 +659,124 @@ class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem implement
     Object? to = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
     Object? label = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem(
-    to: identical(
-      to,
-      sdkOmittedValue,
-    ) ? this.to : to as UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo,
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as Map<String, List<String>>,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem(
+        to: identical(
+          to,
+          sdkOmittedValue,
+        )
+            ? this.to
+            : to
+                as UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo,
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as Map<String, List<String>>,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+      );
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem(
-    to: sdkRequired<UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo>(
-      json['to'] != null
-        ? UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(json['to'])
-        : null,
-      'to',
-    ),
-    claims: sdkRequired<Map<String, List<String>>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(key, (value as List).map((item) => item as String).toList())
-      ),
-      'claims',
-    ),
-    label: json['label'] as String?,
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItem(
+            to: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo>(
+              json['to'] != null
+                  ? UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo
+                      .fromJson(json['to'])
+                  : null,
+              'to',
+            ),
+            claims: sdkRequired<Map<String, List<String>>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          (value as List)
+                              .map((item) => item as String)
+                              .toList())),
+              'claims',
+            ),
+            label: json['label'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'to': to.toJson(),
-    'claims': claims,
-    if (label case final value?) 'label': value,
-  };
+        'to': to.toJson(),
+        'claims': claims,
+        if (label case final value?) 'label': value,
+      };
 }
 
 /// Optional overrides for the default same-env-by-slug matching. Provide explicit rules to allow cross-env access or
 /// presets. An empty array denies all access and is only allowed for the current project.
-class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem implements SdkJsonModel {
-  final UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom from;
-  final UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo to;
+class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem
+    implements SdkJsonModel {
+  final UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom
+      from;
+  final UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo
+      to;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem({required this.from, required this.to});
+  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem(
+      {required this.from, required this.to});
 
-  UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem Function({
-    UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom from,
+  UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem
+      Function({
+    UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom
+        from,
     UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo to,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem _copyWith({
+  UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem
+      _copyWith({
     Object? from = sdkOmittedValue,
     Object? to = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem(
-    from: identical(
-      from,
-      sdkOmittedValue,
-    ) ? this.from : from as UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom,
-    to: identical(
-      to,
-      sdkOmittedValue,
-    ) ? this.to : to as UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem(
+            from: identical(
+              from,
+              sdkOmittedValue,
+            )
+                ? this.from
+                : from
+                    as UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom,
+            to: identical(
+              to,
+              sdkOmittedValue,
+            )
+                ? this.to
+                : to
+                    as UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo,
+          );
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem(
-    from: sdkRequired<UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
-      json['from'] != null
-        ? UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(json['from'])
-        : null,
-      'from',
-    ),
-    to: sdkRequired<UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo>(
-      json['to'] != null
-        ? UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(json['to'])
-        : null,
-      'to',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItem(
+            from: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
+              json['from'] != null
+                  ? UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom
+                      .fromJson(json['from'])
+                  : null,
+              'from',
+            ),
+            to: sdkRequired<
+                UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo>(
+              json['to'] != null
+                  ? UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemTo
+                      .fromJson(json['to'])
+                  : null,
+              'to',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'from': from.toJson(),
-    'to': to.toJson(),
-  };
+        'from': from.toJson(),
+        'to': to.toJson(),
+      };
 }

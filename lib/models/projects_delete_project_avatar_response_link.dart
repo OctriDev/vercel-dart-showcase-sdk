@@ -8,71 +8,92 @@ sealed class DeleteProjectAvatarResponseLink extends SdkUnion {
   factory DeleteProjectAvatarResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<DeleteProjectAvatarResponseLink>(json, [
-        () => DeleteProjectAvatarResponseLinkGithubModel(DeleteProjectAvatarResponseLinkGithub.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkGithubModel(
+            DeleteProjectAvatarResponseLinkGithub.fromJson(json)),
         () => DeleteProjectAvatarResponseLinkGithubLimitedModel(
-          DeleteProjectAvatarResponseLinkGithubLimited.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseLinkGithubLimited.fromJson(json)),
         () => DeleteProjectAvatarResponseLinkGithubCustomHostModel(
-          DeleteProjectAvatarResponseLinkGithubCustomHost.fromJson(json)
-        ),
-        () => DeleteProjectAvatarResponseLinkGitlabModel(DeleteProjectAvatarResponseLinkGitlab.fromJson(json)),
-        () => DeleteProjectAvatarResponseLinkBitbucketModel(DeleteProjectAvatarResponseLinkBitbucket.fromJson(json)),
-        () => DeleteProjectAvatarResponseLinkVercelModel(DeleteProjectAvatarResponseLinkVercel.fromJson(json)),
-        () => DeleteProjectAvatarResponseLinkV0Model(DeleteProjectAvatarResponseLinkV0.fromJson(json)),
+            DeleteProjectAvatarResponseLinkGithubCustomHost.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkGitlabModel(
+            DeleteProjectAvatarResponseLinkGitlab.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkBitbucketModel(
+            DeleteProjectAvatarResponseLinkBitbucket.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkVercelModel(
+            DeleteProjectAvatarResponseLinkVercel.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkV0Model(
+            DeleteProjectAvatarResponseLinkV0.fromJson(json)),
         () => DeleteProjectAvatarResponseLinkCursorOriginModel(
-          DeleteProjectAvatarResponseLinkCursorOrigin.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseLinkCursorOrigin.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseLink");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseLink");
   }
 }
 
-final class DeleteProjectAvatarResponseLinkGithubModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkGithubModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkGithub value;
   const DeleteProjectAvatarResponseLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkGithubLimitedModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkGithubLimitedModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkGithubLimited value;
   const DeleteProjectAvatarResponseLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkGithubCustomHostModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkGithubCustomHostModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkGithubCustomHost value;
   const DeleteProjectAvatarResponseLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkGitlabModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkGitlabModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkGitlab value;
   const DeleteProjectAvatarResponseLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkBitbucketModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkBitbucketModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkBitbucket value;
   const DeleteProjectAvatarResponseLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkVercelModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkVercelModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkVercel value;
   const DeleteProjectAvatarResponseLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkV0Model extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkV0Model
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkV0 value;
   const DeleteProjectAvatarResponseLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteProjectAvatarResponseLinkCursorOriginModel extends DeleteProjectAvatarResponseLink {
+final class DeleteProjectAvatarResponseLinkCursorOriginModel
+    extends DeleteProjectAvatarResponseLink {
   final DeleteProjectAvatarResponseLinkCursorOrigin value;
   const DeleteProjectAvatarResponseLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,29 +7,35 @@ class UserEventPayloadWithNextRoleAccessGroup implements SdkJsonModel {
   final String id;
   final String name;
 
-  const UserEventPayloadWithNextRoleAccessGroup({required this.id, required this.name});
+  const UserEventPayloadWithNextRoleAccessGroup(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithNextRoleAccessGroup Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNextRoleAccessGroup Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextRoleAccessGroup _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithNextRoleAccessGroup(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithNextRoleAccessGroup(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNextRoleAccessGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRoleAccessGroup(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNextRoleAccessGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRoleAccessGroup(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 class UserEventPayloadWithNextRoleProject implements SdkJsonModel {
@@ -38,27 +44,32 @@ class UserEventPayloadWithNextRoleProject implements SdkJsonModel {
 
   const UserEventPayloadWithNextRoleProject({required this.id, this.name});
 
-  UserEventPayloadWithNextRoleProject Function({String id, String? name}) get copyWith => _copyWith;
+  UserEventPayloadWithNextRoleProject Function({String id, String? name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextRoleProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithNextRoleProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithNextRoleProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithNextRoleProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRoleProject(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithNextRoleProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRoleProject(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -87,77 +98,98 @@ class UserEventPayloadWithNextRole implements SdkJsonModel {
     Object? nextRole = sdkOmittedValue,
     Object? previousRole = sdkOmittedValue,
     Object? project = sdkOmittedValue,
-  }) => UserEventPayloadWithNextRole(
-    accessGroup: identical(
-      accessGroup,
-      sdkOmittedValue,
-    ) ? this.accessGroup : accessGroup as UserEventPayloadWithNextRoleAccessGroup,
-    nextRole: identical(nextRole, sdkOmittedValue) ? this.nextRole : nextRole as UserEventPayloadWithNextRoleNextRole?,
-    previousRole: identical(
-      previousRole,
-      sdkOmittedValue,
-    ) ? this.previousRole : previousRole as UserEventPayloadWithNextRolePreviousRole?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as UserEventPayloadWithNextRoleProject,
-  );
+  }) =>
+      UserEventPayloadWithNextRole(
+        accessGroup: identical(
+          accessGroup,
+          sdkOmittedValue,
+        )
+            ? this.accessGroup
+            : accessGroup as UserEventPayloadWithNextRoleAccessGroup,
+        nextRole: identical(nextRole, sdkOmittedValue)
+            ? this.nextRole
+            : nextRole as UserEventPayloadWithNextRoleNextRole?,
+        previousRole: identical(
+          previousRole,
+          sdkOmittedValue,
+        )
+            ? this.previousRole
+            : previousRole as UserEventPayloadWithNextRolePreviousRole?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as UserEventPayloadWithNextRoleProject,
+      );
 
   factory UserEventPayloadWithNextRole.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRole(
-    accessGroup: sdkRequired<UserEventPayloadWithNextRoleAccessGroup>(
-      json['accessGroup'] != null ? UserEventPayloadWithNextRoleAccessGroup.fromJson(
-        json['accessGroup'] as Map<String, dynamic>
-      ) : null,
-      'accessGroup',
-    ),
-    nextRole: json['next_role'] != null
-      ? UserEventPayloadWithNextRoleNextRole.fromJson(json['next_role'] as String)
-      : null,
-    previousRole: json['previous_role'] != null
-      ? UserEventPayloadWithNextRolePreviousRole.fromJson(json['previous_role'] as String)
-      : null,
-    project: sdkRequired<UserEventPayloadWithNextRoleProject>(
-      json['project'] != null
-        ? UserEventPayloadWithNextRoleProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRole(
+            accessGroup: sdkRequired<UserEventPayloadWithNextRoleAccessGroup>(
+              json['accessGroup'] != null
+                  ? UserEventPayloadWithNextRoleAccessGroup.fromJson(
+                      json['accessGroup'] as Map<String, dynamic>)
+                  : null,
+              'accessGroup',
+            ),
+            nextRole: json['next_role'] != null
+                ? UserEventPayloadWithNextRoleNextRole.fromJson(
+                    json['next_role'] as String)
+                : null,
+            previousRole: json['previous_role'] != null
+                ? UserEventPayloadWithNextRolePreviousRole.fromJson(
+                    json['previous_role'] as String)
+                : null,
+            project: sdkRequired<UserEventPayloadWithNextRoleProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithNextRoleProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroup': accessGroup.toJson(),
-    if (nextRole case final value?) 'next_role': value.toJson(),
-    if (previousRole case final value?) 'previous_role': value.toJson(),
-    'project': project.toJson(),
-  };
+        'accessGroup': accessGroup.toJson(),
+        if (nextRole case final value?) 'next_role': value.toJson(),
+        if (previousRole case final value?) 'previous_role': value.toJson(),
+        'project': project.toJson(),
+      };
 }
 
 class UserEventPayloadWithEntitlementsAddedAccessGroup implements SdkJsonModel {
   final String id;
   final String name;
 
-  const UserEventPayloadWithEntitlementsAddedAccessGroup({required this.id, required this.name});
+  const UserEventPayloadWithEntitlementsAddedAccessGroup(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithEntitlementsAddedAccessGroup Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithEntitlementsAddedAccessGroup Function(
+      {String id, String name}) get copyWith => _copyWith;
 
   UserEventPayloadWithEntitlementsAddedAccessGroup _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithEntitlementsAddedAccessGroup(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithEntitlementsAddedAccessGroup(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithEntitlementsAddedAccessGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEntitlementsAddedAccessGroup(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithEntitlementsAddedAccessGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEntitlementsAddedAccessGroup(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -206,124 +238,173 @@ class UserEventPayloadWithEntitlementsAdded implements SdkJsonModel {
     Object? previousTeamRoles = sdkOmittedValue,
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
-  }) => UserEventPayloadWithEntitlementsAdded(
-    accessGroup: identical(
-      accessGroup,
-      sdkOmittedValue,
-    ) ? this.accessGroup : accessGroup as UserEventPayloadWithEntitlementsAddedAccessGroup,
-    entitlementsAdded: identical(
-      entitlementsAdded,
-      sdkOmittedValue,
-    ) ? this.entitlementsAdded : entitlementsAdded as List<String>?,
-    entitlementsRemoved: identical(
-      entitlementsRemoved,
-      sdkOmittedValue,
-    ) ? this.entitlementsRemoved : entitlementsRemoved as List<String>?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    previousName: identical(previousName, sdkOmittedValue) ? this.previousName : previousName as String?,
-    previousTeamPermissions: identical(
-      previousTeamPermissions,
-      sdkOmittedValue,
-    ) ? this.previousTeamPermissions : previousTeamPermissions as List<String>?,
-    previousTeamRoles: identical(
-      previousTeamRoles,
-      sdkOmittedValue,
-    ) ? this.previousTeamRoles : previousTeamRoles as List<String>?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<String>?,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithEntitlementsAdded(
+        accessGroup: identical(
+          accessGroup,
+          sdkOmittedValue,
+        )
+            ? this.accessGroup
+            : accessGroup as UserEventPayloadWithEntitlementsAddedAccessGroup,
+        entitlementsAdded: identical(
+          entitlementsAdded,
+          sdkOmittedValue,
+        )
+            ? this.entitlementsAdded
+            : entitlementsAdded as List<String>?,
+        entitlementsRemoved: identical(
+          entitlementsRemoved,
+          sdkOmittedValue,
+        )
+            ? this.entitlementsRemoved
+            : entitlementsRemoved as List<String>?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        previousName: identical(previousName, sdkOmittedValue)
+            ? this.previousName
+            : previousName as String?,
+        previousTeamPermissions: identical(
+          previousTeamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.previousTeamPermissions
+            : previousTeamPermissions as List<String>?,
+        previousTeamRoles: identical(
+          previousTeamRoles,
+          sdkOmittedValue,
+        )
+            ? this.previousTeamRoles
+            : previousTeamRoles as List<String>?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<String>?,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+      );
 
-  factory UserEventPayloadWithEntitlementsAdded.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEntitlementsAdded(
-    accessGroup: sdkRequired<UserEventPayloadWithEntitlementsAddedAccessGroup>(
-      json['accessGroup'] != null ? UserEventPayloadWithEntitlementsAddedAccessGroup.fromJson(
-        json['accessGroup'] as Map<String, dynamic>
-      ) : null,
-      'accessGroup',
-    ),
-    entitlementsAdded: (json['entitlementsAdded'] as List?)?.map((e) => e as String).toList(),
-    entitlementsRemoved: (json['entitlementsRemoved'] as List?)?.map((e) => e as String).toList(),
-    name: json['name'] as String?,
-    previousName: json['previousName'] as String?,
-    previousTeamPermissions: (json['previousTeamPermissions'] as List?)?.map((e) => e as String).toList(),
-    previousTeamRoles: (json['previousTeamRoles'] as List?)?.map((e) => e as String).toList(),
-    teamPermissions: (json['teamPermissions'] as List?)?.map((e) => e as String).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithEntitlementsAdded.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEntitlementsAdded(
+            accessGroup:
+                sdkRequired<UserEventPayloadWithEntitlementsAddedAccessGroup>(
+              json['accessGroup'] != null
+                  ? UserEventPayloadWithEntitlementsAddedAccessGroup.fromJson(
+                      json['accessGroup'] as Map<String, dynamic>)
+                  : null,
+              'accessGroup',
+            ),
+            entitlementsAdded: (json['entitlementsAdded'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            entitlementsRemoved: (json['entitlementsRemoved'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            name: json['name'] as String?,
+            previousName: json['previousName'] as String?,
+            previousTeamPermissions: (json['previousTeamPermissions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            previousTeamRoles: (json['previousTeamRoles'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroup': accessGroup.toJson(),
-    if (entitlementsAdded case final value?) 'entitlementsAdded': value,
-    if (entitlementsRemoved case final value?) 'entitlementsRemoved': value,
-    if (name case final value?) 'name': value,
-    if (previousName case final value?) 'previousName': value,
-    if (previousTeamPermissions case final value?) 'previousTeamPermissions': value,
-    if (previousTeamRoles case final value?) 'previousTeamRoles': value,
-    if (teamPermissions case final value?) 'teamPermissions': value,
-    if (teamRoles case final value?) 'teamRoles': value,
-  };
+        'accessGroup': accessGroup.toJson(),
+        if (entitlementsAdded case final value?) 'entitlementsAdded': value,
+        if (entitlementsRemoved case final value?) 'entitlementsRemoved': value,
+        if (name case final value?) 'name': value,
+        if (previousName case final value?) 'previousName': value,
+        if (previousTeamPermissions case final value?)
+          'previousTeamPermissions': value,
+        if (previousTeamRoles case final value?) 'previousTeamRoles': value,
+        if (teamPermissions case final value?) 'teamPermissions': value,
+        if (teamRoles case final value?) 'teamRoles': value,
+      };
 }
 
-class UserEventPayloadWithOptionalAccessGroupNameAccessGroup implements SdkJsonModel {
+class UserEventPayloadWithOptionalAccessGroupNameAccessGroup
+    implements SdkJsonModel {
   final String id;
   final String? name;
 
-  const UserEventPayloadWithOptionalAccessGroupNameAccessGroup({required this.id, this.name});
+  const UserEventPayloadWithOptionalAccessGroupNameAccessGroup(
+      {required this.id, this.name});
 
-  UserEventPayloadWithOptionalAccessGroupNameAccessGroup Function({String id, String? name}) get copyWith => _copyWith;
+  UserEventPayloadWithOptionalAccessGroupNameAccessGroup Function(
+      {String id, String? name}) get copyWith => _copyWith;
 
   UserEventPayloadWithOptionalAccessGroupNameAccessGroup _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalAccessGroupNameAccessGroup(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalAccessGroupNameAccessGroup(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithOptionalAccessGroupNameAccessGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalAccessGroupNameAccessGroup(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalAccessGroupNameAccessGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalAccessGroupNameAccessGroup(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 class UserEventPayloadWithOptionalAccessGroupNameUser implements SdkJsonModel {
   final String id;
   final String? username;
 
-  const UserEventPayloadWithOptionalAccessGroupNameUser({required this.id, this.username});
+  const UserEventPayloadWithOptionalAccessGroupNameUser(
+      {required this.id, this.username});
 
-  UserEventPayloadWithOptionalAccessGroupNameUser Function({String id, String? username}) get copyWith => _copyWith;
+  UserEventPayloadWithOptionalAccessGroupNameUser Function(
+      {String id, String? username}) get copyWith => _copyWith;
 
   UserEventPayloadWithOptionalAccessGroupNameUser _copyWith({
     Object? id = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalAccessGroupNameUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalAccessGroupNameUser(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithOptionalAccessGroupNameUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalAccessGroupNameUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalAccessGroupNameUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalAccessGroupNameUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (username case final value?) 'username': value,
-  };
+        'id': id,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -348,38 +429,52 @@ class UserEventPayloadWithOptionalAccessGroupName implements SdkJsonModel {
     Object? accessGroup = sdkOmittedValue,
     Object? directoryType = sdkOmittedValue,
     Object? user = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalAccessGroupName(
-    accessGroup: identical(
-      accessGroup,
-      sdkOmittedValue,
-    ) ? this.accessGroup : accessGroup as UserEventPayloadWithOptionalAccessGroupNameAccessGroup,
-    directoryType: identical(directoryType, sdkOmittedValue) ? this.directoryType : directoryType as String?,
-    user: identical(user, sdkOmittedValue) ? this.user : user as UserEventPayloadWithOptionalAccessGroupNameUser,
-  );
+  }) =>
+      UserEventPayloadWithOptionalAccessGroupName(
+        accessGroup: identical(
+          accessGroup,
+          sdkOmittedValue,
+        )
+            ? this.accessGroup
+            : accessGroup
+                as UserEventPayloadWithOptionalAccessGroupNameAccessGroup,
+        directoryType: identical(directoryType, sdkOmittedValue)
+            ? this.directoryType
+            : directoryType as String?,
+        user: identical(user, sdkOmittedValue)
+            ? this.user
+            : user as UserEventPayloadWithOptionalAccessGroupNameUser,
+      );
 
-  factory UserEventPayloadWithOptionalAccessGroupName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalAccessGroupName(
-    accessGroup: sdkRequired<UserEventPayloadWithOptionalAccessGroupNameAccessGroup>(
-      json['accessGroup'] != null ? UserEventPayloadWithOptionalAccessGroupNameAccessGroup.fromJson(
-        json['accessGroup'] as Map<String, dynamic>
-      ) : null,
-      'accessGroup',
-    ),
-    directoryType: json['directoryType'] as String?,
-    user: sdkRequired<UserEventPayloadWithOptionalAccessGroupNameUser>(
-      json['user'] != null
-        ? UserEventPayloadWithOptionalAccessGroupNameUser.fromJson(json['user'] as Map<String, dynamic>)
-        : null,
-      'user',
-    ),
-  ), json);
+  factory UserEventPayloadWithOptionalAccessGroupName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalAccessGroupName(
+            accessGroup: sdkRequired<
+                UserEventPayloadWithOptionalAccessGroupNameAccessGroup>(
+              json['accessGroup'] != null
+                  ? UserEventPayloadWithOptionalAccessGroupNameAccessGroup
+                      .fromJson(json['accessGroup'] as Map<String, dynamic>)
+                  : null,
+              'accessGroup',
+            ),
+            directoryType: json['directoryType'] as String?,
+            user: sdkRequired<UserEventPayloadWithOptionalAccessGroupNameUser>(
+              json['user'] != null
+                  ? UserEventPayloadWithOptionalAccessGroupNameUser.fromJson(
+                      json['user'] as Map<String, dynamic>)
+                  : null,
+              'user',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroup': accessGroup.toJson(),
-    if (directoryType case final value?) 'directoryType': value,
-    'user': user.toJson(),
-  };
+        'accessGroup': accessGroup.toJson(),
+        if (directoryType case final value?) 'directoryType': value,
+        'user': user.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -389,25 +484,33 @@ class UserEventPayloadWithOnlyCurrencyAndPrice implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyCurrencyAndPrice({this.currency, this.price});
 
-  UserEventPayloadWithOnlyCurrencyAndPrice Function({String? currency, double? price}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyCurrencyAndPrice Function(
+      {String? currency, double? price}) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyCurrencyAndPrice _copyWith({
     Object? currency = sdkOmittedValue,
     Object? price = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyCurrencyAndPrice(
-    currency: identical(currency, sdkOmittedValue) ? this.currency : currency as String?,
-    price: identical(price, sdkOmittedValue) ? this.price : price as double?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyCurrencyAndPrice(
+        currency: identical(currency, sdkOmittedValue)
+            ? this.currency
+            : currency as String?,
+        price:
+            identical(price, sdkOmittedValue) ? this.price : price as double?,
+      );
 
-  factory UserEventPayloadWithOnlyCurrencyAndPrice.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyCurrencyAndPrice(
-    currency: json['currency'] as String?,
-    price: (json['price'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithOnlyCurrencyAndPrice.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyCurrencyAndPrice(
+            currency: json['currency'] as String?,
+            price: (json['price'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (currency case final value?) 'currency': value,
-    if (price case final value?) 'price': value,
-  };
+        if (currency case final value?) 'currency': value,
+        if (price case final value?) 'price': value,
+      };
 }

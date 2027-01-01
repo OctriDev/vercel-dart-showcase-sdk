@@ -9,40 +9,49 @@ class CreateProjectResponseOptionsAllowlist implements SdkJsonModel {
 
   const CreateProjectResponseOptionsAllowlist({required this.paths});
 
-  CreateProjectResponseOptionsAllowlist Function({
-    List<CreateProjectResponseOptionsAllowlistPathsItem> paths
-  }) get copyWith => _copyWith;
+  CreateProjectResponseOptionsAllowlist Function(
+          {List<CreateProjectResponseOptionsAllowlistPathsItem> paths})
+      get copyWith => _copyWith;
 
   CreateProjectResponseOptionsAllowlist _copyWith(
-    {Object? paths = sdkOmittedValue}
-  ) => CreateProjectResponseOptionsAllowlist(
-    paths: identical(
-      paths,
-      sdkOmittedValue,
-    ) ? this.paths : paths as List<CreateProjectResponseOptionsAllowlistPathsItem>,
-  );
+          {Object? paths = sdkOmittedValue}) =>
+      CreateProjectResponseOptionsAllowlist(
+        paths: identical(
+          paths,
+          sdkOmittedValue,
+        )
+            ? this.paths
+            : paths as List<CreateProjectResponseOptionsAllowlistPathsItem>,
+      );
 
-  factory CreateProjectResponseOptionsAllowlist.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseOptionsAllowlist(
-    paths: sdkRequired<List<CreateProjectResponseOptionsAllowlistPathsItem>>(
-      (json['paths'] as List?)?.map(
-        (e) => CreateProjectResponseOptionsAllowlistPathsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'paths',
-    ),
-  ), json);
+  factory CreateProjectResponseOptionsAllowlist.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseOptionsAllowlist(
+            paths: sdkRequired<
+                List<CreateProjectResponseOptionsAllowlistPathsItem>>(
+              (json['paths'] as List?)
+                  ?.map((e) =>
+                      CreateProjectResponseOptionsAllowlistPathsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'paths',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'paths': paths.map((item) => item.toJson()).toList(),
-  };
+        'paths': paths.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateProjectResponsePassport implements SdkJsonModel {
   final String connectorId;
   final CreateProjectResponsePassportDeploymentType deploymentType;
 
-  const CreateProjectResponsePassport({required this.connectorId, required this.deploymentType});
+  const CreateProjectResponsePassport(
+      {required this.connectorId, required this.deploymentType});
 
   CreateProjectResponsePassport Function({
     String connectorId,
@@ -52,30 +61,40 @@ class CreateProjectResponsePassport implements SdkJsonModel {
   CreateProjectResponsePassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => CreateProjectResponsePassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as CreateProjectResponsePassportDeploymentType,
-  );
+  }) =>
+      CreateProjectResponsePassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType as CreateProjectResponsePassportDeploymentType,
+      );
 
   factory CreateProjectResponsePassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponsePassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<CreateProjectResponsePassportDeploymentType>(
-      json['deploymentType'] != null
-        ? CreateProjectResponsePassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateProjectResponsePassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType:
+                sdkRequired<CreateProjectResponsePassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? CreateProjectResponsePassportDeploymentType.fromJson(
+                      json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Password protection settings returned without the secret password hash.
@@ -84,31 +103,39 @@ class CreateProjectResponsePasswordProtection implements SdkJsonModel {
 
   const CreateProjectResponsePasswordProtection({required this.deploymentType});
 
-  CreateProjectResponsePasswordProtection Function({
-    CreateProjectResponsePasswordProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  CreateProjectResponsePasswordProtection Function(
+      {CreateProjectResponsePasswordProtectionDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  CreateProjectResponsePasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => CreateProjectResponsePasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as CreateProjectResponsePasswordProtectionDeploymentType,
-  );
+  CreateProjectResponsePasswordProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      CreateProjectResponsePasswordProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as CreateProjectResponsePasswordProtectionDeploymentType,
+      );
 
-  factory CreateProjectResponsePasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponsePasswordProtection(
-    deploymentType: sdkRequired<CreateProjectResponsePasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? CreateProjectResponsePasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory CreateProjectResponsePasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponsePasswordProtection(
+            deploymentType: sdkRequired<
+                CreateProjectResponsePasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? CreateProjectResponsePasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }

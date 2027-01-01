@@ -4,116 +4,166 @@
 part of 'projects_upload.dart';
 
 /// The target envs on the current project that may be accessed.
-class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
-  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
+class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
 
-  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs({this.preset, required this.slugs});
+  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
+      {this.preset, required this.slugs});
 
-  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs Function({
-    UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset,
+  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+      Function({
+    UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs _copyWith({
+  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: json['preset'] != null
-      ? UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: json['preset'] != null
+                ? UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The target envs on the current project that may be accessed.
-class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset implements SdkJsonModel {
-  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset;
+class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
 
-  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset({required this.preset, this.slugs});
+  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
+      {required this.preset, this.slugs});
 
-  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset Function({
-    UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset,
+  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+      Function({
+    UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset _copyWith({
+  UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: sdkRequired<UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
-      json['preset'] != null
-        ? UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: sdkRequired<
+                UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
+              json['preset'] != null
+                  ? UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo extends SdkUnion {
+sealed class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo
+    extends SdkUnion {
   const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo();
-  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
+  factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo>(json, [
+      final closest = sdkClosestMember<
+              UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo>(
+          json, [
         () => UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
-        ),
+            UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+                .fromJson(json)),
         () => UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
-        ),
+            UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo");
   }
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel
-  extends UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo {
-  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs value;
-  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo {
+  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs
+      value;
+  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel
-  extends UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo {
-  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset value;
-  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo {
+  final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset
+      value;
+  const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

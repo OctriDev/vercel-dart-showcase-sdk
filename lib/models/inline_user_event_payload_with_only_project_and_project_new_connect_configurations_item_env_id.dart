@@ -5,320 +5,425 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId {
-
   final String value;
 
-  const UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId._(this.value);
+  const UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId._(
+      this.value);
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId.fromJson(String value) =>
-    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId._(value);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId.fromJson(
+          String value) =>
+      UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId
+          ._(value);
 
-  static const preview = UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId._('preview');
-  static const production = UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId._('production');
+  static const preview =
+      UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId
+          ._('preview');
+  static const production =
+      UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId && other.value == value;
+      other
+          is UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive {
-
   final bool value;
 
-  const UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive._(this.value);
+  const UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive._(
+      this.value);
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive.fromJson(bool value) =>
-    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive._(value);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive.fromJson(
+          bool value) =>
+      UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive
+          ._(value);
 
-  static const false_ = UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive._(false);
-  static const true_ = UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive._(true);
+  static const false_ =
+      UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive && other.value == value;
+      other
+          is UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled._(this.value);
+  const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled.fromJson(bool value) =>
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled._(value);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
+          ._(value);
 
-  static const false_ = UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled._(false);
-  static const true_ = UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
-      && other.value == value;
+      other
+          is UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId {
-
   final String value;
 
-  const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId._(this.value);
+  const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId._(
+      this.value);
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId.fromJson(String value) =>
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId._(value);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId.fromJson(
+          String value) =>
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId
+          ._(value);
 
-  static const preview = UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId._('preview');
-  static const production = UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId._('production');
+  static const preview =
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId
+          ._('preview');
+  static const production =
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId && other.value == value;
+      other
+          is UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive {
-
   final bool value;
 
-  const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive._(this.value);
+  const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive._(
+      this.value);
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive.fromJson(bool value) =>
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive._(value);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive.fromJson(
+          bool value) =>
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive
+          ._(value);
 
-  static const false_ = UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive._(false);
-  static const true_ = UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive._(true);
+  static const false_ =
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive && other.value == value;
+      other
+          is UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithActionDisabledWithoutIsEnvVarAction {
-
   final String value;
 
   const UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._(this.value);
 
-  factory UserEventPayloadWithActionDisabledWithoutIsEnvVarAction.fromJson(String value) =>
-    UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._(value);
+  factory UserEventPayloadWithActionDisabledWithoutIsEnvVarAction.fromJson(
+          String value) =>
+      UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._(value);
 
-  static const disabled = UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._('disabled');
-  static const enabled = UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._('enabled');
+  static const disabled =
+      UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._('disabled');
+  static const enabled =
+      UserEventPayloadWithActionDisabledWithoutIsEnvVarAction._('enabled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithActionDisabledWithoutIsEnvVarAction && other.value == value;
+      other is UserEventPayloadWithActionDisabledWithoutIsEnvVarAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration {
-
   final String value;
 
-  const UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._(this.value);
+  const UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._(
+      this.value);
 
-  factory UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration.fromJson(String value) =>
-    UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._(value);
+  factory UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration.fromJson(
+          String value) =>
+      UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._(
+          value);
 
   static const skipNamespaceQueue =
-    UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+      UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._(
+          'SKIP_NAMESPACE_QUEUE');
   static const waitForNamespaceQueue =
-    UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+      UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration._(
+          'WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration && other.value == value;
+      other
+          is UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(this.value);
+  const UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled.fromJson(bool value) =>
-    UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(value);
+  factory UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(
+          value);
 
-  static const false_ = UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(false);
-  static const true_ = UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(
+          false);
+  static const true_ =
+      UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled && other.value == value;
+      other
+          is UserEventPayloadWithElasticConcurrencyEnabledElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration {
-
   final String value;
 
-  const UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._(this.value);
+  const UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._(
+      this.value);
 
-  factory UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration.fromJson(String value) =>
-    UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._(value);
+  factory UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration.fromJson(
+          String value) =>
+      UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._(
+          value);
 
   static const skipNamespaceQueue =
-    UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+      UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._(
+          'SKIP_NAMESPACE_QUEUE');
   static const waitForNamespaceQueue =
-    UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+      UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration._(
+          'WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration && other.value == value;
+      other
+          is UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled._(this.value);
+  const UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled.fromJson(bool value) =>
-    UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled._(value);
+  factory UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled
+          ._(value);
 
-  static const false_ = UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled._(false);
-  static const true_ = UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled && other.value == value;
+      other
+          is UserEventPayloadWithElasticConcurrencyEnabledOldElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains {
-
   final bool value;
 
-  const UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(this.value);
+  const UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(
+      this.value);
 
-  factory UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains.fromJson(bool value) =>
-    UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(value);
+  factory UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains.fromJson(
+          bool value) =>
+      UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(
+          value);
 
-  static const false_ = UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(false);
-  static const true_ = UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(true);
+  static const false_ =
+      UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(
+          false);
+  static const true_ =
+      UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains && other.value == value;
+      other
+          is UserEventPayloadWithAutoAssignCustomDomainsAutoAssignCustomDomains &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(this.value);
+  const UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled.fromJson(bool value) =>
-    UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(value);
+  factory UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(
+          value);
 
-  static const false_ = UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(false);
-  static const true_ = UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(
+          false);
+  static const true_ =
+      UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled && other.value == value;
+      other
+          is UserEventPayloadWithPreviewDeploymentsEnabledPreviewDeploymentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class UserEventPayloadWithNextBranchMatcherNextBranchMatcherType {
-
   final String value;
 
-  const UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._(this.value);
+  const UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._(
+      this.value);
 
-  factory UserEventPayloadWithNextBranchMatcherNextBranchMatcherType.fromJson(String value) =>
-    UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._(value);
+  factory UserEventPayloadWithNextBranchMatcherNextBranchMatcherType.fromJson(
+          String value) =>
+      UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._(value);
 
-  static const endswith = UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._('endsWith');
-  static const equals = UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._('equals');
-  static const startswith = UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._('startsWith');
+  static const endswith =
+      UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._('endsWith');
+  static const equals =
+      UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._('equals');
+  static const startswith =
+      UserEventPayloadWithNextBranchMatcherNextBranchMatcherType._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextBranchMatcherNextBranchMatcherType && other.value == value;
+      other is UserEventPayloadWithNextBranchMatcherNextBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

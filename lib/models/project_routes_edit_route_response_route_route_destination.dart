@@ -7,11 +7,13 @@ class EditRouteResponseRouteRouteDestinationService implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;
   final String service;
+
   /// Optional explicit format marker. The destination is identified by the presence of `service`, so `type` is no
   /// longer required.
   final EditRouteResponseRouteRouteDestinationServiceType? type;
 
-  const EditRouteResponseRouteRouteDestinationService({this.path, required this.service, this.type});
+  const EditRouteResponseRouteRouteDestinationService(
+      {this.path, required this.service, this.type});
 
   EditRouteResponseRouteRouteDestinationService Function({
     String? path,
@@ -23,50 +25,66 @@ class EditRouteResponseRouteRouteDestinationService implements SdkJsonModel {
     Object? path = sdkOmittedValue,
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditRouteResponseRouteRouteDestinationService(
-    path: identical(path, sdkOmittedValue) ? this.path : path as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditRouteResponseRouteRouteDestinationServiceType?,
-  );
+  }) =>
+      EditRouteResponseRouteRouteDestinationService(
+        path: identical(path, sdkOmittedValue) ? this.path : path as String?,
+        service: identical(service, sdkOmittedValue)
+            ? this.service
+            : service as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditRouteResponseRouteRouteDestinationServiceType?,
+      );
 
-  factory EditRouteResponseRouteRouteDestinationService.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditRouteResponseRouteRouteDestinationService(
-    path: json['path'] as String?,
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: json['type'] != null
-      ? EditRouteResponseRouteRouteDestinationServiceType.fromJson(json['type'] as String)
-      : null,
-  ), json);
+  factory EditRouteResponseRouteRouteDestinationService.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditRouteResponseRouteRouteDestinationService(
+            path: json['path'] as String?,
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: json['type'] != null
+                ? EditRouteResponseRouteRouteDestinationServiceType.fromJson(
+                    json['type'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (path case final value?) 'path': value,
-    'service': service,
-    if (type case final value?) 'type': value.toJson(),
-  };
+        if (path case final value?) 'path': value,
+        'service': service,
+        if (type case final value?) 'type': value.toJson(),
+      };
 }
 
 sealed class EditRouteResponseRouteRouteDestination extends SdkUnion {
   const EditRouteResponseRouteRouteDestination();
   factory EditRouteResponseRouteRouteDestination.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteDestinationString(json); }
+    if (json is String) {
+      return EditRouteResponseRouteRouteDestinationString(json);
+    }
     try {
       return EditRouteResponseRouteRouteDestinationServiceModel(
-        EditRouteResponseRouteRouteDestinationService.fromJson(json as Map<String, dynamic>)
-      );
+          EditRouteResponseRouteRouteDestinationService.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for EditRouteResponseRouteRouteDestination");
+    throw FormatException(
+        "No variant matched for EditRouteResponseRouteRouteDestination");
   }
 }
 
-final class EditRouteResponseRouteRouteDestinationString extends EditRouteResponseRouteRouteDestination {
+final class EditRouteResponseRouteRouteDestinationString
+    extends EditRouteResponseRouteRouteDestination {
   final String value;
   const EditRouteResponseRouteRouteDestinationString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class EditRouteResponseRouteRouteDestinationServiceModel extends EditRouteResponseRouteRouteDestination {
+final class EditRouteResponseRouteRouteDestinationServiceModel
+    extends EditRouteResponseRouteRouteDestination {
   final EditRouteResponseRouteRouteDestinationService value;
   const EditRouteResponseRouteRouteDestinationServiceModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -3,11 +3,13 @@
 
 part of 'projects_update_microfrontends.dart';
 
-class UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost
+    implements SdkJsonModel {
   final String storeId;
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType type;
 
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost({required this.storeId, required this.type});
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost(
+      {required this.storeId, required this.type});
 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost Function({
     String storeId,
@@ -17,37 +19,50 @@ class UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost implements SdkJ
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType,
+      );
 
-  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword
+    implements SdkJsonModel {
   final String storeId;
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType type;
 
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword({required this.storeId, required this.type});
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword(
+      {required this.storeId, required this.type});
 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword Function({
     String storeId,
@@ -57,37 +72,50 @@ class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword implements 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType,
+      );
 
-  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase
+    implements SdkJsonModel {
   final String storeId;
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType type;
 
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase({required this.storeId, required this.type});
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase(
+      {required this.storeId, required this.type});
 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase Function({
     String storeId,
@@ -97,37 +125,50 @@ class UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase implements 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType,
+      );
 
-  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl
+    implements SdkJsonModel {
   final String storeId;
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType type;
 
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl({required this.storeId, required this.type});
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl(
+      {required this.storeId, required this.type});
 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl Function({
     String storeId,
@@ -137,38 +178,51 @@ class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl implements 
   UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType,
-  );
+  }) =>
+      UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType,
+      );
 
-  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret
+    implements SdkJsonModel {
   final String integrationConfigurationId;
   final String integrationId;
   final String integrationProductId;
   final String storeId;
-  final UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType type;
+  final UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType
+      type;
 
   const UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret({
     required this.integrationConfigurationId,
@@ -178,67 +232,92 @@ class UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret imple
     required this.type,
   });
 
-  UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret Function({
+  UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret
+      Function({
     String integrationConfigurationId,
     String integrationId,
     String integrationProductId,
     String storeId,
-    UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType type,
+    UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret _copyWith({
+  UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret
+      _copyWith({
     Object? integrationConfigurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? integrationProductId = sdkOmittedValue,
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductId: identical(
-      integrationProductId,
-      sdkOmittedValue,
-    ) ? this.integrationProductId : integrationProductId as String,
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: identical(
+              integrationConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.integrationConfigurationId
+                : integrationConfigurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            integrationProductId: identical(
+              integrationProductId,
+              sdkOmittedValue,
+            )
+                ? this.integrationProductId
+                : integrationProductId as String,
+            storeId: identical(storeId, sdkOmittedValue)
+                ? this.storeId
+                : storeId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType,
+          );
 
-  factory UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret(
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductId: sdkRequired<String>(json['integrationProductId'] as String?, 'integrationProductId'),
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret(
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductId: sdkRequired<String>(
+                json['integrationProductId'] as String?,
+                'integrationProductId'),
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'integrationProductId': integrationProductId,
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'integrationProductId': integrationProductId,
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString implements SdkJsonModel {
+class UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString
+    implements SdkJsonModel {
   final String projectId;
-  final UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType type;
+  final UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType
+      type;
 
   const UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString({
     required this.projectId,
@@ -247,195 +326,252 @@ class UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString implem
 
   UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString Function({
     String projectId,
-    UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType type,
+    UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString _copyWith({
+  UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString
+      _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType,
-  );
+  }) =>
+          UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString(
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType,
+          );
 
-  factory UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType>(
-      json['type'] != null
-        ? UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<
+                UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType>(
+              json['type'] != null
+                  ? UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class UpdateMicrofrontendsResponseEnvItemContentHint extends SdkUnion {
   const UpdateMicrofrontendsResponseEnvItemContentHint();
-  factory UpdateMicrofrontendsResponseEnvItemContentHint.fromJson(Object? json) {
+  factory UpdateMicrofrontendsResponseEnvItemContentHint.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateMicrofrontendsResponseEnvItemContentHint>(json, [
+      final closest =
+          sdkClosestMember<UpdateMicrofrontendsResponseEnvItemContentHint>(
+              json, [
         () => UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl.fromJson(
+                json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl
+                    .fromJson(json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken
+                    .fromJson(json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken
+                .fromJson(json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken
+                    .fromJson(json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreId.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreId.fromJson(
+                json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey
+                .fromJson(json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrl.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrl.fromJson(
+                json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling
+                .fromJson(json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrl
+                    .fromJson(json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser.fromJson(
+                json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase.fromJson(json)
-        ),
-        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(
+                json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword
+                    .fromJson(json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase
+                    .fromJson(json)),
+        () =>
+            UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(
+                UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl
+                    .fromJson(json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret
+                .fromJson(json)),
         () => UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(
-          UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString.fromJson(json)
-        ),
+            UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateMicrofrontendsResponseEnvItemContentHint");
+    throw FormatException(
+        "No variant matched for UpdateMicrofrontendsResponseEnvItemContentHint");
   }
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl value;
   const UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreId value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrl value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrl value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

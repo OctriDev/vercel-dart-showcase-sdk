@@ -5,338 +5,464 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin {
-
   final String value;
 
-  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(this.value);
+  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin.fromJson(String value) =>
-    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(value);
+  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          value);
 
-  static const apple = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('apple');
-  static const bitbucket = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('bitbucket');
-  static const chatgpt = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('chatgpt');
-  static const email = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('email');
-  static const emuRecovery = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('emu-recovery');
-  static const github = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('github');
-  static const gitlab = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('gitlab');
-  static const google = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('google');
-  static const invite = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('invite');
-  static const magicLink = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('magic-link');
-  static const otp = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('otp');
-  static const otpLink = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('otp-link');
-  static const saml = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('saml');
-  static const webauthn = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._('webauthn');
+  static const apple =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'apple');
+  static const bitbucket =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'bitbucket');
+  static const chatgpt =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'chatgpt');
+  static const email =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'email');
+  static const emuRecovery =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'emu-recovery');
+  static const github =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'github');
+  static const gitlab =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'gitlab');
+  static const google =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'google');
+  static const invite =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'invite');
+  static const magicLink =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'magic-link');
+  static const otp =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'otp');
+  static const otpLink =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'otp-link');
+  static const saml =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'saml');
+  static const webauthn =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin._(
+          'webauthn');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin && other.value == value;
+      other
+          is UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin {
-
   final String value;
 
-  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin._(this.value);
+  const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin.fromJson(String value) =>
-    UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin._(value);
+  factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+          ._(value);
 
-  static const recoveryCode = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin._('recovery-code');
-  static const totp = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin._('totp');
-  static const webauthn = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin._('webauthn');
+  static const recoveryCode =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+          ._('recovery-code');
+  static const totp =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+          ._('totp');
+  static const webauthn =
+      UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin
+          ._('webauthn');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin && other.value == value;
+      other
+          is UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobBitbucketPushAuthorized &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Since 6 Nov 2025 The verification status of the commit. - 'verified' if the commit is verified - 'unverified' if the
 /// commit is not verified - 'unknown' if the commit verification status is unknown or not supported
 final class UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(this.value);
+  const UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(value);
 
-  static const unknown = UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._('unknown');
-  static const unverified = UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._('unverified');
-  static const verified = UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._('verified');
+  static const unknown =
+      UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(
+          'unknown');
+  static const unverified =
+      UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(
+          'unverified');
+  static const verified =
+      UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification._(
+          'verified');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushEventful {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushEventful.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushEventful.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushEventful._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushEventful && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobBitbucketPushEventful &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushForceNew {
-
   final bool value;
 
   const UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushForceNew.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushForceNew.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushForceNew._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushForceNew && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobBitbucketPushForceNew &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(this.value);
+  const UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(this.value);
+  const UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(
+          value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(
+          false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobBitbucketPushGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Since February 2022 All the hashtag-vercel tags found in the commit message triggering the deploy. For example, #VERCEL_DO_SOMETHING
 final class UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(this.value);
+  const UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          value);
 
   static const vercelBuildMachineTurbo =
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_MACHINE=TURBO');
-  static const vercelBuildPrio1 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_1');
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_MACHINE=TURBO');
+  static const vercelBuildPrio1 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_1');
   static const vercelBuildPrio10 =
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_10');
-  static const vercelBuildPrio2 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_2');
-  static const vercelBuildPrio3 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_3');
-  static const vercelBuildPrio4 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_4');
-  static const vercelBuildPrio5 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_5');
-  static const vercelBuildPrio6 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_6');
-  static const vercelBuildPrio7 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_7');
-  static const vercelBuildPrio8 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_8');
-  static const vercelBuildPrio9 = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_BUILD_PRIO_9');
-  static const vercelSddjAfterGetRepoForceCancel = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_CANCEL'
-  );
-  static const vercelSddjAfterGetRepoForceError = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_ERROR'
-  );
-  static const vercelSddjAfterVerifyForceCancel = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_AFTER_VERIFY_FORCE_CANCEL'
-  );
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_10');
+  static const vercelBuildPrio2 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_2');
+  static const vercelBuildPrio3 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_3');
+  static const vercelBuildPrio4 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_4');
+  static const vercelBuildPrio5 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_5');
+  static const vercelBuildPrio6 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_6');
+  static const vercelBuildPrio7 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_7');
+  static const vercelBuildPrio8 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_8');
+  static const vercelBuildPrio9 =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_BUILD_PRIO_9');
+  static const vercelSddjAfterGetRepoForceCancel =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_CANCEL');
+  static const vercelSddjAfterGetRepoForceError =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_GET_REPO_FORCE_ERROR');
+  static const vercelSddjAfterVerifyForceCancel =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_VERIFY_FORCE_CANCEL');
   static const vercelSddjAfterVerifyForceError =
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_SDDJ_AFTER_VERIFY_FORCE_ERROR');
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_AFTER_VERIFY_FORCE_ERROR');
   static const vercelSddjBeforeBuildJobQueuedError =
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
-    '#VERCEL_SDDJ_BEFORE_BUILD_JOB_QUEUED_ERROR'
-  );
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_BEFORE_BUILD_JOB_QUEUED_ERROR');
   static const vercelSddjForceGitForkError =
-    UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_SDDJ_FORCE_GIT_FORK_ERROR');
-  static const vercelSkip = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_SKIP');
-  static const vercelV0Message = UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._('#VERCEL_V0_MESSAGE');
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SDDJ_FORCE_GIT_FORK_ERROR');
+  static const vercelSkip =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_SKIP');
+  static const vercelV0Message =
+      UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem._(
+          '#VERCEL_V0_MESSAGE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobBitbucketPushGitHashtagVercelItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Since 28 Feb 2024 If set to true, identifies that the git job was created for a manual git deployment
 final class UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy {
-
   final bool value;
 
-  const UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(this.value);
+  const UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy.fromJson(bool value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy.fromJson(
+          bool value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(value);
 
-  static const false_ = UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(false);
-  static const true_ = UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(true);
+  static const false_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(false);
+  static const true_ =
+      UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobBitbucketPushIsManualGitDeploy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction {
-
   final String value;
 
-  const UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._(this.value);
+  const UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._(
+      this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._(
+          value);
 
   static const autoApprovedMember =
-    UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._('auto-approved-member');
+      UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._(
+          'auto-approved-member');
   static const autoApprovedPendingInvite =
-    UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._('auto-approved-pending-invite');
+      UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction._(
+          'auto-approved-pending-invite');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction && other.value == value;
+      other
+          is UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChoiceJobJobBitbucketPushProvider {
-
   final String value;
 
   const UserEventPayloadWithChoiceJobJobBitbucketPushProvider._(this.value);
 
-  factory UserEventPayloadWithChoiceJobJobBitbucketPushProvider.fromJson(String value) =>
-    UserEventPayloadWithChoiceJobJobBitbucketPushProvider._(value);
+  factory UserEventPayloadWithChoiceJobJobBitbucketPushProvider.fromJson(
+          String value) =>
+      UserEventPayloadWithChoiceJobJobBitbucketPushProvider._(value);
 
-  static const bitbucket = UserEventPayloadWithChoiceJobJobBitbucketPushProvider._('bitbucket');
+  static const bitbucket =
+      UserEventPayloadWithChoiceJobJobBitbucketPushProvider._('bitbucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithChoiceJobJobBitbucketPushProvider && other.value == value;
+      other is UserEventPayloadWithChoiceJobJobBitbucketPushProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

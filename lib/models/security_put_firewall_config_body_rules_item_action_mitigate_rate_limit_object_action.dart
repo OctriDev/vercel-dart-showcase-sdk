@@ -3,21 +3,27 @@
 
 part of 'security_put.dart';
 
-sealed class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction extends SdkUnion {
+sealed class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction
+    extends SdkUnion {
   const PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction();
-  factory PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction.fromJson(Object? json) {
+  factory PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction.fromJson(
+      Object? json) {
     try {
       return PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPresetModel(
-        PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPreset.fromJson(json as String)
-      );
+          PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction");
   }
 }
 
 final class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPresetModel
-  extends PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction {
-  final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPreset value;
-  const PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction {
+  final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPreset
+      value;
+  const PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectActionPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

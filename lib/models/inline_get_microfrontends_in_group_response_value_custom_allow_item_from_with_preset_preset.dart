@@ -5,90 +5,113 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetOrderResponseDomainsItemPurchasePurchaseType {
   purchase;
 
-  static GetOrderResponseDomainsItemPurchasePurchaseType fromJson(String value) {
+  static GetOrderResponseDomainsItemPurchasePurchaseType fromJson(
+      String value) {
     switch (value) {
-      case 'purchase': return GetOrderResponseDomainsItemPurchasePurchaseType.purchase;
-      default: throw ArgumentError('Unknown GetOrderResponseDomainsItemPurchasePurchaseType: $value');
+      case 'purchase':
+        return GetOrderResponseDomainsItemPurchasePurchaseType.purchase;
+      default:
+        throw ArgumentError(
+            'Unknown GetOrderResponseDomainsItemPurchasePurchaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetOrderResponseDomainsItemPurchasePurchaseType.purchase: return 'purchase';
+      case GetOrderResponseDomainsItemPurchasePurchaseType.purchase:
+        return 'purchase';
     }
   }
 
@@ -97,29 +120,34 @@ enum GetOrderResponseDomainsItemPurchasePurchaseType {
 }
 
 final class GetOrderResponseDomainsItemPurchaseStatus {
-
   final String value;
 
   const GetOrderResponseDomainsItemPurchaseStatus._(this.value);
 
   factory GetOrderResponseDomainsItemPurchaseStatus.fromJson(String value) =>
-    GetOrderResponseDomainsItemPurchaseStatus._(value);
+      GetOrderResponseDomainsItemPurchaseStatus._(value);
 
   static const pending = GetOrderResponseDomainsItemPurchaseStatus._('pending');
-  static const completed = GetOrderResponseDomainsItemPurchaseStatus._('completed');
+  static const completed =
+      GetOrderResponseDomainsItemPurchaseStatus._('completed');
   static const failed = GetOrderResponseDomainsItemPurchaseStatus._('failed');
-  static const refunded = GetOrderResponseDomainsItemPurchaseStatus._('refunded');
-  static const refundFailed = GetOrderResponseDomainsItemPurchaseStatus._('refund-failed');
+  static const refunded =
+      GetOrderResponseDomainsItemPurchaseStatus._('refunded');
+  static const refundFailed =
+      GetOrderResponseDomainsItemPurchaseStatus._('refund-failed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetOrderResponseDomainsItemPurchaseStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetOrderResponseDomainsItemPurchaseStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetOrderResponseDomainsItemRenewalPurchaseType {
@@ -127,14 +155,18 @@ enum GetOrderResponseDomainsItemRenewalPurchaseType {
 
   static GetOrderResponseDomainsItemRenewalPurchaseType fromJson(String value) {
     switch (value) {
-      case 'renewal': return GetOrderResponseDomainsItemRenewalPurchaseType.renewal;
-      default: throw ArgumentError('Unknown GetOrderResponseDomainsItemRenewalPurchaseType: $value');
+      case 'renewal':
+        return GetOrderResponseDomainsItemRenewalPurchaseType.renewal;
+      default:
+        throw ArgumentError(
+            'Unknown GetOrderResponseDomainsItemRenewalPurchaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetOrderResponseDomainsItemRenewalPurchaseType.renewal: return 'renewal';
+      case GetOrderResponseDomainsItemRenewalPurchaseType.renewal:
+        return 'renewal';
     }
   }
 
@@ -143,43 +175,53 @@ enum GetOrderResponseDomainsItemRenewalPurchaseType {
 }
 
 final class GetOrderResponseDomainsItemRenewalStatus {
-
   final String value;
 
   const GetOrderResponseDomainsItemRenewalStatus._(this.value);
 
   factory GetOrderResponseDomainsItemRenewalStatus.fromJson(String value) =>
-    GetOrderResponseDomainsItemRenewalStatus._(value);
+      GetOrderResponseDomainsItemRenewalStatus._(value);
 
   static const pending = GetOrderResponseDomainsItemRenewalStatus._('pending');
-  static const completed = GetOrderResponseDomainsItemRenewalStatus._('completed');
+  static const completed =
+      GetOrderResponseDomainsItemRenewalStatus._('completed');
   static const failed = GetOrderResponseDomainsItemRenewalStatus._('failed');
-  static const refunded = GetOrderResponseDomainsItemRenewalStatus._('refunded');
-  static const refundFailed = GetOrderResponseDomainsItemRenewalStatus._('refund-failed');
+  static const refunded =
+      GetOrderResponseDomainsItemRenewalStatus._('refunded');
+  static const refundFailed =
+      GetOrderResponseDomainsItemRenewalStatus._('refund-failed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetOrderResponseDomainsItemRenewalStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetOrderResponseDomainsItemRenewalStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetOrderResponseDomainsItemTransferPurchaseType {
   transfer;
 
-  static GetOrderResponseDomainsItemTransferPurchaseType fromJson(String value) {
+  static GetOrderResponseDomainsItemTransferPurchaseType fromJson(
+      String value) {
     switch (value) {
-      case 'transfer': return GetOrderResponseDomainsItemTransferPurchaseType.transfer;
-      default: throw ArgumentError('Unknown GetOrderResponseDomainsItemTransferPurchaseType: $value');
+      case 'transfer':
+        return GetOrderResponseDomainsItemTransferPurchaseType.transfer;
+      default:
+        throw ArgumentError(
+            'Unknown GetOrderResponseDomainsItemTransferPurchaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetOrderResponseDomainsItemTransferPurchaseType.transfer: return 'transfer';
+      case GetOrderResponseDomainsItemTransferPurchaseType.transfer:
+        return 'transfer';
     }
   }
 
@@ -188,123 +230,150 @@ enum GetOrderResponseDomainsItemTransferPurchaseType {
 }
 
 final class GetOrderResponseDomainsItemTransferStatus {
-
   final String value;
 
   const GetOrderResponseDomainsItemTransferStatus._(this.value);
 
   factory GetOrderResponseDomainsItemTransferStatus.fromJson(String value) =>
-    GetOrderResponseDomainsItemTransferStatus._(value);
+      GetOrderResponseDomainsItemTransferStatus._(value);
 
   static const pending = GetOrderResponseDomainsItemTransferStatus._('pending');
-  static const completed = GetOrderResponseDomainsItemTransferStatus._('completed');
+  static const completed =
+      GetOrderResponseDomainsItemTransferStatus._('completed');
   static const failed = GetOrderResponseDomainsItemTransferStatus._('failed');
-  static const refunded = GetOrderResponseDomainsItemTransferStatus._('refunded');
-  static const refundFailed = GetOrderResponseDomainsItemTransferStatus._('refund-failed');
+  static const refunded =
+      GetOrderResponseDomainsItemTransferStatus._('refunded');
+  static const refundFailed =
+      GetOrderResponseDomainsItemTransferStatus._('refund-failed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetOrderResponseDomainsItemTransferStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetOrderResponseDomainsItemTransferStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode._(this.value);
+  const GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode._(value);
+  factory GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode._(
+          value);
 
   static const unsupportedLanguageCode =
-    GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode._('unsupported-language-code');
+      GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode._(
+          'unsupported-language-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemPurchaseErrorUnsupportedLanguageCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode._(this.value);
+  const GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode._(value);
+  factory GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode._(
+          value);
 
   static const incorrectLanguageCode =
-    GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode._('incorrect-language-code');
+      GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode._(
+          'incorrect-language-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemPurchaseErrorIncorrectLanguageCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode._(this.value);
+  const GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode._(value);
+  factory GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode._(
+          value);
 
   static const clientTransferProhibited =
-    GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode._('client-transfer-prohibited');
+      GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode._(
+          'client-transfer-prohibited');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode && other.value == value;
+      other
+          is GetOrderResponseDomainsItemPurchaseErrorClientTransferProhibitedCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode {
-
   final String value;
 
-  const GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode._(this.value);
+  const GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode._(
+      this.value);
 
-  factory GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode.fromJson(String value) =>
-    GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode._(value);
+  factory GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode.fromJson(
+          String value) =>
+      GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode._(value);
 
   static const incorrectAuthCode =
-    GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode._('incorrect-auth-code');
+      GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode._(
+          'incorrect-auth-code');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode && other.value == value;
+      other is GetOrderResponseDomainsItemPurchaseErrorIncorrectAuthCodeCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

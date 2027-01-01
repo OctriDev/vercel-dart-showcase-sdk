@@ -4,22 +4,30 @@
 part of 'projects_remove.dart';
 
 final class RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSslModel
-  extends RemoveProjectEnvResponseWithSystemContentHint {
+    extends RemoveProjectEnvResponseWithSystemContentHint {
   final RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSsl value;
-  const RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecretModel
-  extends RemoveProjectEnvResponseWithSystemContentHint {
-  final RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecret value;
-  const RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends RemoveProjectEnvResponseWithSystemContentHint {
+  final RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecret
+      value;
+  const RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionStringModel
-  extends RemoveProjectEnvResponseWithSystemContentHint {
-  final RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionString value;
-  const RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends RemoveProjectEnvResponseWithSystemContentHint {
+  final RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionString
+      value;
+  const RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

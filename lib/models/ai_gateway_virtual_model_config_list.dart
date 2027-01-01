@@ -6,10 +6,12 @@ part of 'ai_gateway.dart';
 class AiGatewayVirtualModelConfigList implements SdkJsonModel {
   /// Cursor for the next page, or null when no more pages remain.
   final String? cursor;
+
   /// The page of VMCs.
   final List<AiGatewayVirtualModelConfig> virtualModelConfigs;
 
-  const AiGatewayVirtualModelConfigList({required this.cursor, required this.virtualModelConfigs});
+  const AiGatewayVirtualModelConfigList(
+      {required this.cursor, required this.virtualModelConfigs});
 
   AiGatewayVirtualModelConfigList Function({
     String? cursor,
@@ -19,28 +21,37 @@ class AiGatewayVirtualModelConfigList implements SdkJsonModel {
   AiGatewayVirtualModelConfigList _copyWith({
     Object? cursor = sdkOmittedValue,
     Object? virtualModelConfigs = sdkOmittedValue,
-  }) => AiGatewayVirtualModelConfigList(
-    cursor: identical(cursor, sdkOmittedValue) ? this.cursor : cursor as String?,
-    virtualModelConfigs: identical(
-      virtualModelConfigs,
-      sdkOmittedValue,
-    ) ? this.virtualModelConfigs : virtualModelConfigs as List<AiGatewayVirtualModelConfig>,
-  );
+  }) =>
+      AiGatewayVirtualModelConfigList(
+        cursor: identical(cursor, sdkOmittedValue)
+            ? this.cursor
+            : cursor as String?,
+        virtualModelConfigs: identical(
+          virtualModelConfigs,
+          sdkOmittedValue,
+        )
+            ? this.virtualModelConfigs
+            : virtualModelConfigs as List<AiGatewayVirtualModelConfig>,
+      );
 
   factory AiGatewayVirtualModelConfigList.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayVirtualModelConfigList(
-    cursor: json['cursor'] as String?,
-    virtualModelConfigs: sdkRequired<List<AiGatewayVirtualModelConfig>>(
-      (json['virtualModelConfigs'] as List?)?.map(
-        (e) => AiGatewayVirtualModelConfig.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'virtualModelConfigs',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          AiGatewayVirtualModelConfigList(
+            cursor: json['cursor'] as String?,
+            virtualModelConfigs: sdkRequired<List<AiGatewayVirtualModelConfig>>(
+              (json['virtualModelConfigs'] as List?)
+                  ?.map((e) => AiGatewayVirtualModelConfig.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'virtualModelConfigs',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cursor': cursor,
-    'virtualModelConfigs': virtualModelConfigs.map((item) => item.toJson()).toList(),
-  };
+        'cursor': cursor,
+        'virtualModelConfigs':
+            virtualModelConfigs.map((item) => item.toJson()).toList(),
+      };
 }

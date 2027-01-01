@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType {
   host;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType
+      fromJson(String value) {
     switch (value) {
-      case 'host': return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType.host;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType: $value'
-      );
+      case 'host':
+        return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType
+            .host;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType.host: return 'host';
+      case GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType
+            .host:
+        return 'host';
     }
   }
 
@@ -27,67 +32,87 @@ enum GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasIte
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssignedPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLinkGithubSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType {
   github;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType fromJson(
+      String value) {
     switch (value) {
-      case 'github': return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType.github;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType: $value');
+      case 'github':
+        return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType
+            .github;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType.github: return 'github';
+      case GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType.github:
+        return 'github';
     }
   }
 
@@ -96,42 +121,58 @@ enum GetMicrofrontendsInGroupResponseProjectsItemLinkGithubType {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(
+          value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(
+          false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType {
   githubLimited;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType
+      fromJson(String value) {
     switch (value) {
-      case 'github-limited': return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType.githubLimited;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType: $value');
+      case 'github-limited':
+        return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType
+            .githubLimited;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType.githubLimited: return 'github-limited';
+      case GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType
+            .githubLimited:
+        return 'github-limited';
     }
   }
 
@@ -140,44 +181,58 @@ enum GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedType {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless
+          ._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless
+          ._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType {
   githubCustomHost;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType
+      fromJson(String value) {
     switch (value) {
-      case 'github-custom-host': return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType.githubCustomHost;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType: $value'
-      );
+      case 'github-custom-host':
+        return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType
+            .githubCustomHost;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType.githubCustomHost: return 'github-custom-host';
+      case GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType
+            .githubCustomHost:
+        return 'github-custom-host';
     }
   }
 
@@ -186,42 +241,54 @@ enum GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostType {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType {
   gitlab;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType fromJson(
+      String value) {
     switch (value) {
-      case 'gitlab': return GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType.gitlab;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType: $value');
+      case 'gitlab':
+        return GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType
+            .gitlab;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType.gitlab: return 'gitlab';
+      case GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType.gitlab:
+        return 'gitlab';
     }
   }
 
@@ -230,42 +297,58 @@ enum GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabType {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(
+          value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(
+          false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType {
   bitbucket;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType fromJson(
+      String value) {
     switch (value) {
-      case 'bitbucket': return GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType.bitbucket;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType: $value');
+      case 'bitbucket':
+        return GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType
+            .bitbucket;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType.bitbucket: return 'bitbucket';
+      case GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType
+            .bitbucket:
+        return 'bitbucket';
     }
   }
 
@@ -274,42 +357,54 @@ enum GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketType {
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless {
-
   final bool value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless.fromJson(bool value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless.fromJson(
+          bool value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(value);
 
-  static const false_ = GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(false);
-  static const true_ = GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(true);
+  static const false_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(false);
+  static const true_ =
+      GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType {
   vercel;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType fromJson(
+      String value) {
     switch (value) {
-      case 'vercel': return GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType.vercel;
-      default: throw ArgumentError('Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType: $value');
+      case 'vercel':
+        return GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType
+            .vercel;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType.vercel: return 'vercel';
+      case GetMicrofrontendsInGroupResponseProjectsItemLinkVercelType.vercel:
+        return 'vercel';
     }
   }
 

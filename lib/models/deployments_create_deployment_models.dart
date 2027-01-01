@@ -6,48 +6,54 @@ part of 'deployments_create_deployment.dart';
 /// Forces a new deployment even if there is a previous similar deployment. Set to `1` to bypass deployment
 /// deduplication and always trigger a fresh build.
 final class CreateDeploymentForceNew {
-
   final String value;
 
   const CreateDeploymentForceNew._(this.value);
 
-  factory CreateDeploymentForceNew.fromJson(String value) => CreateDeploymentForceNew._(value);
+  factory CreateDeploymentForceNew.fromJson(String value) =>
+      CreateDeploymentForceNew._(value);
 
   static const v0 = CreateDeploymentForceNew._('0');
   static const v1 = CreateDeploymentForceNew._('1');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateDeploymentForceNew && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateDeploymentForceNew && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Set to `1` to skip framework auto-detection and proceed without confirmation. By default, if Vercel detects a
 /// framework that differs from the project setting, the API returns a `400` asking you to confirm. Use this to suppress
 /// that check in automated pipelines.
 final class CreateDeploymentSkipAutoDetectionConfirmation {
-
   final String value;
 
   const CreateDeploymentSkipAutoDetectionConfirmation._(this.value);
 
-  factory CreateDeploymentSkipAutoDetectionConfirmation.fromJson(String value) =>
-    CreateDeploymentSkipAutoDetectionConfirmation._(value);
+  factory CreateDeploymentSkipAutoDetectionConfirmation.fromJson(
+          String value) =>
+      CreateDeploymentSkipAutoDetectionConfirmation._(value);
 
   static const v0 = CreateDeploymentSkipAutoDetectionConfirmation._('0');
   static const v1 = CreateDeploymentSkipAutoDetectionConfirmation._('1');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateDeploymentSkipAutoDetectionConfirmation && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateDeploymentSkipAutoDetectionConfirmation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

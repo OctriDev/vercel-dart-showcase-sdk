@@ -7,41 +7,54 @@ sealed class GetDomainTransferInPermissionDeniedError extends SdkUnion {
   const GetDomainTransferInPermissionDeniedError();
   factory GetDomainTransferInPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDomainTransferInPermissionDeniedError>(json, [
-        () => GetDomainTransferInPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
-        () => GetDomainTransferInPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      final closest =
+          sdkClosestMember<GetDomainTransferInPermissionDeniedError>(json, [
+        () => GetDomainTransferInPermissionDeniedErrorForbidden(
+            Forbidden.fromJson(json)),
+        () => GetDomainTransferInPermissionDeniedErrorNotAuthorizedForScope(
+            NotAuthorizedForScope.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["code"] is String && !const {
-        "forbidden",
-        "not_authorized_for_scope",
-      }.contains(json["code"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["code"] is String &&
+        !const {
+          "forbidden",
+          "not_authorized_for_scope",
+        }.contains(json["code"])) {
       return UnknownGetDomainTransferInPermissionDeniedError(json);
     }
-    throw FormatException("No variant matched for GetDomainTransferInPermissionDeniedError");
+    throw FormatException(
+        "No variant matched for GetDomainTransferInPermissionDeniedError");
   }
 }
 
-final class GetDomainTransferInPermissionDeniedErrorForbidden extends GetDomainTransferInPermissionDeniedError {
+final class GetDomainTransferInPermissionDeniedErrorForbidden
+    extends GetDomainTransferInPermissionDeniedError {
   final Forbidden value;
   const GetDomainTransferInPermissionDeniedErrorForbidden(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDomainTransferInPermissionDeniedErrorNotAuthorizedForScope
-  extends GetDomainTransferInPermissionDeniedError {
+    extends GetDomainTransferInPermissionDeniedError {
   final NotAuthorizedForScope value;
-  const GetDomainTransferInPermissionDeniedErrorNotAuthorizedForScope(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDomainTransferInPermissionDeniedErrorNotAuthorizedForScope(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [GetDomainTransferInPermissionDeniedError] whose `code` names no branch this SDK knows, kept as received.
-final class UnknownGetDomainTransferInPermissionDeniedError extends GetDomainTransferInPermissionDeniedError {
+final class UnknownGetDomainTransferInPermissionDeniedError
+    extends GetDomainTransferInPermissionDeniedError {
   final Map<String, dynamic> raw;
   const UnknownGetDomainTransferInPermissionDeniedError(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }

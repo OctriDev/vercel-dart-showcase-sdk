@@ -3,33 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs.fromJson(Object? json) {
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsString(json);
+      return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsString(
+          json);
     }
     if (json is List) {
       return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs"
-    );
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsString
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs {
   final String value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsList
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs {
   final List<String> value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgsList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

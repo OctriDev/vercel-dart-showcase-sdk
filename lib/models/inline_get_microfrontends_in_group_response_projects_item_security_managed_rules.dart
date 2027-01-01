@@ -4,12 +4,18 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots aiBots;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter botFilter;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp owasp;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources trafficSources;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset vercelRuleset;
+class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots
+      aiBots;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter
+      botFilter;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp
+      owasp;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources
+      trafficSources;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset
+      vercelRuleset;
 
   const GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules({
     required this.aiBots,
@@ -20,11 +26,15 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules implement
   });
 
   GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules Function({
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots aiBots,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter botFilter,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots
+        aiBots,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter
+        botFilter,
     GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp owasp,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources trafficSources,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset vercelRuleset,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources
+        trafficSources,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset
+        vercelRuleset,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules _copyWith({
@@ -33,82 +43,108 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules implement
     Object? owasp = sdkOmittedValue,
     Object? trafficSources = sdkOmittedValue,
     Object? vercelRuleset = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules(
-    aiBots: identical(
-      aiBots,
-      sdkOmittedValue,
-    ) ? this.aiBots : aiBots as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots,
-    botFilter: identical(
-      botFilter,
-      sdkOmittedValue,
-    ) ? this.botFilter : botFilter as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter,
-    owasp: identical(
-      owasp,
-      sdkOmittedValue,
-    ) ? this.owasp : owasp as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp,
-    trafficSources: identical(
-      trafficSources,
-      sdkOmittedValue,
-    )
-      ? this.trafficSources
-      : trafficSources as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources,
-    vercelRuleset: identical(
-      vercelRuleset,
-      sdkOmittedValue,
-    )
-      ? this.vercelRuleset
-      : vercelRuleset as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules(
+        aiBots: identical(
+          aiBots,
+          sdkOmittedValue,
+        )
+            ? this.aiBots
+            : aiBots
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots,
+        botFilter: identical(
+          botFilter,
+          sdkOmittedValue,
+        )
+            ? this.botFilter
+            : botFilter
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter,
+        owasp: identical(
+          owasp,
+          sdkOmittedValue,
+        )
+            ? this.owasp
+            : owasp
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp,
+        trafficSources: identical(
+          trafficSources,
+          sdkOmittedValue,
+        )
+            ? this.trafficSources
+            : trafficSources
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources,
+        vercelRuleset: identical(
+          vercelRuleset,
+          sdkOmittedValue,
+        )
+            ? this.vercelRuleset
+            : vercelRuleset
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules(
-    aiBots: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots>(
-      json['ai_bots'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots.fromJson(json['ai_bots'] as Map<String, dynamic>)
-        : null,
-      'ai_bots',
-    ),
-    botFilter: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter>(
-      json['bot_filter'] != null ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter.fromJson(
-        json['bot_filter'] as Map<String, dynamic>
-      ) : null,
-      'bot_filter',
-    ),
-    owasp: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp>(
-      json['owasp'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp.fromJson(json['owasp'] as Map<String, dynamic>)
-        : null,
-      'owasp',
-    ),
-    trafficSources: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources>(
-      json['traffic_sources'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources.fromJson(
-        json['traffic_sources'] as Map<String, dynamic>
-      ) : null,
-      'traffic_sources',
-    ),
-    vercelRuleset: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset>(
-      json['vercel_ruleset'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset.fromJson(
-        json['vercel_ruleset'] as Map<String, dynamic>
-      ) : null,
-      'vercel_ruleset',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules(
+            aiBots: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots>(
+              json['ai_bots'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesAiBots
+                      .fromJson(json['ai_bots'] as Map<String, dynamic>)
+                  : null,
+              'ai_bots',
+            ),
+            botFilter: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter>(
+              json['bot_filter'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesBotFilter
+                      .fromJson(json['bot_filter'] as Map<String, dynamic>)
+                  : null,
+              'bot_filter',
+            ),
+            owasp: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp>(
+              json['owasp'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesOwasp
+                      .fromJson(json['owasp'] as Map<String, dynamic>)
+                  : null,
+              'owasp',
+            ),
+            trafficSources: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources>(
+              json['traffic_sources'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesTrafficSources
+                      .fromJson(json['traffic_sources'] as Map<String, dynamic>)
+                  : null,
+              'traffic_sources',
+            ),
+            vercelRuleset: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset>(
+              json['vercel_ruleset'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRulesVercelRuleset
+                      .fromJson(json['vercel_ruleset'] as Map<String, dynamic>)
+                  : null,
+              'vercel_ruleset',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ai_bots': aiBots.toJson(),
-    'bot_filter': botFilter.toJson(),
-    'owasp': owasp.toJson(),
-    'traffic_sources': trafficSources.toJson(),
-    'vercel_ruleset': vercelRuleset.toJson(),
-  };
+        'ai_bots': aiBots.toJson(),
+        'bot_filter': botFilter.toJson(),
+        'owasp': owasp.toJson(),
+        'traffic_sources': trafficSources.toJson(),
+        'vercel_ruleset': vercelRuleset.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction? action;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo algo;
+class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction?
+      action;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo
+      algo;
   final List<String> keys;
   final double limit;
   final double window;
@@ -121,112 +157,160 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit
     required this.window,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit Function({
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction? action,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo algo,
+  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction?
+        action,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo
+        algo,
     List<String> keys,
     double limit,
     double window,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? algo = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction?,
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction?,
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit(
-    action: json['action'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction.fromJson(json['action'] as String)
-      : null,
-    algo: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo>(
-      json['algo'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit(
+            action: json['action'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAction
+                    .fromJson(json['action'] as String)
+                : null,
+            algo: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo>(
+              json['algo'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect
+    implements SdkJsonModel {
   final String location;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent permanent;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent
+      permanent;
 
   const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect({
     required this.location,
     required this.permanent,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect Function({
+  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect
+      Function({
     String location,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent permanent,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent
+        permanent,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect
+      _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    )
-      ? this.permanent
-      : permanent as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect(
+            location: identical(location, sdkOmittedValue)
+                ? this.location
+                : location as String,
+            permanent: identical(
+              permanent,
+              sdkOmittedValue,
+            )
+                ? this.permanent
+                : permanent
+                    as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent>(
-      json['permanent'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent>(
+              json['permanent'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction action;
+class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction
+      action;
   final String? actionDuration;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem? bypassSystem;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders? logHeaders;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit? rateLimit;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect? redirect;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem?
+      bypassSystem;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders?
+      logHeaders;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit?
+      rateLimit;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect?
+      redirect;
 
   const GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue({
     required this.action,
@@ -238,12 +322,17 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue implemen
   });
 
   GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue Function({
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction action,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction
+        action,
     String? actionDuration,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem? bypassSystem,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders? logHeaders,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit? rateLimit,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect? redirect,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem?
+        bypassSystem,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders?
+        logHeaders,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit?
+        rateLimit,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect?
+        redirect,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue _copyWith({
@@ -253,86 +342,122 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue implemen
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    )
-      ? this.bypassSystem
-      : bypassSystem as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    ) ? this.logHeaders : logHeaders as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    ) ? this.rateLimit : rateLimit as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    ) ? this.redirect : redirect as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction,
+        actionDuration: identical(actionDuration, sdkOmittedValue)
+            ? this.actionDuration
+            : actionDuration as String?,
+        bypassSystem: identical(
+          bypassSystem,
+          sdkOmittedValue,
+        )
+            ? this.bypassSystem
+            : bypassSystem
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem?,
+        logHeaders: identical(
+          logHeaders,
+          sdkOmittedValue,
+        )
+            ? this.logHeaders
+            : logHeaders
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders?,
+        rateLimit: identical(
+          rateLimit,
+          sdkOmittedValue,
+        )
+            ? this.rateLimit
+            : rateLimit
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit?,
+        redirect: identical(
+          redirect,
+          sdkOmittedValue,
+        )
+            ? this.redirect
+            : redirect
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue(
-    action: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction>(
-      json['action'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue(
+            action: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction>(
+              json['action'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValueRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemSecurity implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemSecurity
+    implements SdkJsonModel {
   final double? attackModeActiveUntil;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled? attackModeEnabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled?
+      attackModeEnabled;
   final double? attackModeUpdatedAt;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled? botIdEnabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled?
+      botIdEnabled;
   final List<String>? firewallBypassIps;
   final double? firewallConfigVersion;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled? firewallEnabled;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled? firewallSeawallEnabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled?
+      firewallEnabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled?
+      firewallSeawallEnabled;
   final double? firewallUpdatedAt;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled? ja3Enabled;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled? ja4Enabled;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders? logHeaders;
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules? managedRules;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled?
+      ja3Enabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled?
+      ja4Enabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders?
+      logHeaders;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules?
+      managedRules;
+
   /// Whether Page Integrity is enabled for this project. Used by the metadata service to gate DynamoDB lookups against
   /// the page-integrity-inventory table.
-  final GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled? pageIntegrityEnabled;
-  final Map<String, GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue>? rulesets;
+  final GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled?
+      pageIntegrityEnabled;
+  final Map<String,
+          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue>?
+      rulesets;
 
   const GetMicrofrontendsInGroupResponseProjectsItemSecurity({
     this.attackModeActiveUntil,
@@ -354,20 +479,28 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurity implements SdkJsonMod
 
   GetMicrofrontendsInGroupResponseProjectsItemSecurity Function({
     double? attackModeActiveUntil,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled? attackModeEnabled,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled?
+        attackModeEnabled,
     double? attackModeUpdatedAt,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled? botIdEnabled,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled?
+        botIdEnabled,
     List<String>? firewallBypassIps,
     double? firewallConfigVersion,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled? firewallEnabled,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled? firewallSeawallEnabled,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled?
+        firewallEnabled,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled?
+        firewallSeawallEnabled,
     double? firewallUpdatedAt,
     GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled? ja3Enabled,
     GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled? ja4Enabled,
     GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders? logHeaders,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules? managedRules,
-    GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled? pageIntegrityEnabled,
-    Map<String, GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue>? rulesets,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules?
+        managedRules,
+    GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled?
+        pageIntegrityEnabled,
+    Map<String,
+            GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue>?
+        rulesets,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemSecurity _copyWith({
@@ -386,147 +519,213 @@ class GetMicrofrontendsInGroupResponseProjectsItemSecurity implements SdkJsonMod
     Object? managedRules = sdkOmittedValue,
     Object? pageIntegrityEnabled = sdkOmittedValue,
     Object? rulesets = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemSecurity(
-    attackModeActiveUntil: identical(
-      attackModeActiveUntil,
-      sdkOmittedValue,
-    ) ? this.attackModeActiveUntil : attackModeActiveUntil as double?,
-    attackModeEnabled: identical(
-      attackModeEnabled,
-      sdkOmittedValue,
-    )
-      ? this.attackModeEnabled
-      : attackModeEnabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled?,
-    attackModeUpdatedAt: identical(
-      attackModeUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.attackModeUpdatedAt : attackModeUpdatedAt as double?,
-    botIdEnabled: identical(
-      botIdEnabled,
-      sdkOmittedValue,
-    ) ? this.botIdEnabled : botIdEnabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled?,
-    firewallBypassIps: identical(
-      firewallBypassIps,
-      sdkOmittedValue,
-    ) ? this.firewallBypassIps : firewallBypassIps as List<String>?,
-    firewallConfigVersion: identical(
-      firewallConfigVersion,
-      sdkOmittedValue,
-    ) ? this.firewallConfigVersion : firewallConfigVersion as double?,
-    firewallEnabled: identical(
-      firewallEnabled,
-      sdkOmittedValue,
-    ) ? this.firewallEnabled : firewallEnabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled?,
-    firewallSeawallEnabled: identical(
-      firewallSeawallEnabled,
-      sdkOmittedValue,
-    )
-      ? this.firewallSeawallEnabled
-      : firewallSeawallEnabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled?,
-    firewallUpdatedAt: identical(
-      firewallUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.firewallUpdatedAt : firewallUpdatedAt as double?,
-    ja3Enabled: identical(
-      ja3Enabled,
-      sdkOmittedValue,
-    ) ? this.ja3Enabled : ja3Enabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled?,
-    ja4Enabled: identical(
-      ja4Enabled,
-      sdkOmittedValue,
-    ) ? this.ja4Enabled : ja4Enabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    ) ? this.logHeaders : logHeaders as GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders?,
-    managedRules: identical(
-      managedRules,
-      sdkOmittedValue,
-    ) ? this.managedRules : managedRules as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules?,
-    pageIntegrityEnabled: identical(
-      pageIntegrityEnabled,
-      sdkOmittedValue,
-    )
-      ? this.pageIntegrityEnabled
-      : pageIntegrityEnabled as GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled?,
-    rulesets: identical(
-      rulesets,
-      sdkOmittedValue,
-    ) ? this.rulesets : rulesets as Map<String, GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue>?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemSecurity(
+        attackModeActiveUntil: identical(
+          attackModeActiveUntil,
+          sdkOmittedValue,
+        )
+            ? this.attackModeActiveUntil
+            : attackModeActiveUntil as double?,
+        attackModeEnabled: identical(
+          attackModeEnabled,
+          sdkOmittedValue,
+        )
+            ? this.attackModeEnabled
+            : attackModeEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled?,
+        attackModeUpdatedAt: identical(
+          attackModeUpdatedAt,
+          sdkOmittedValue,
+        )
+            ? this.attackModeUpdatedAt
+            : attackModeUpdatedAt as double?,
+        botIdEnabled: identical(
+          botIdEnabled,
+          sdkOmittedValue,
+        )
+            ? this.botIdEnabled
+            : botIdEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled?,
+        firewallBypassIps: identical(
+          firewallBypassIps,
+          sdkOmittedValue,
+        )
+            ? this.firewallBypassIps
+            : firewallBypassIps as List<String>?,
+        firewallConfigVersion: identical(
+          firewallConfigVersion,
+          sdkOmittedValue,
+        )
+            ? this.firewallConfigVersion
+            : firewallConfigVersion as double?,
+        firewallEnabled: identical(
+          firewallEnabled,
+          sdkOmittedValue,
+        )
+            ? this.firewallEnabled
+            : firewallEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled?,
+        firewallSeawallEnabled: identical(
+          firewallSeawallEnabled,
+          sdkOmittedValue,
+        )
+            ? this.firewallSeawallEnabled
+            : firewallSeawallEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled?,
+        firewallUpdatedAt: identical(
+          firewallUpdatedAt,
+          sdkOmittedValue,
+        )
+            ? this.firewallUpdatedAt
+            : firewallUpdatedAt as double?,
+        ja3Enabled: identical(
+          ja3Enabled,
+          sdkOmittedValue,
+        )
+            ? this.ja3Enabled
+            : ja3Enabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled?,
+        ja4Enabled: identical(
+          ja4Enabled,
+          sdkOmittedValue,
+        )
+            ? this.ja4Enabled
+            : ja4Enabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled?,
+        logHeaders: identical(
+          logHeaders,
+          sdkOmittedValue,
+        )
+            ? this.logHeaders
+            : logHeaders
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders?,
+        managedRules: identical(
+          managedRules,
+          sdkOmittedValue,
+        )
+            ? this.managedRules
+            : managedRules
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules?,
+        pageIntegrityEnabled: identical(
+          pageIntegrityEnabled,
+          sdkOmittedValue,
+        )
+            ? this.pageIntegrityEnabled
+            : pageIntegrityEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled?,
+        rulesets: identical(
+          rulesets,
+          sdkOmittedValue,
+        )
+            ? this.rulesets
+            : rulesets as Map<String,
+                GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue>?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemSecurity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemSecurity(
-    attackModeActiveUntil: (json['attackModeActiveUntil'] as num?)?.toDouble(),
-    attackModeEnabled: json['attackModeEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled.fromJson(json['attackModeEnabled'] as bool)
-      : null,
-    attackModeUpdatedAt: (json['attackModeUpdatedAt'] as num?)?.toDouble(),
-    botIdEnabled: json['botIdEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled.fromJson(json['botIdEnabled'] as bool)
-      : null,
-    firewallBypassIps: (json['firewallBypassIps'] as List?)?.map((e) => e as String).toList(),
-    firewallConfigVersion: (json['firewallConfigVersion'] as num?)?.toDouble(),
-    firewallEnabled: json['firewallEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled.fromJson(json['firewallEnabled'] as bool)
-      : null,
-    firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled.fromJson(json['firewallSeawallEnabled'] as bool)
-      : null,
-    firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
-    ja3Enabled: json['ja3Enabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled.fromJson(json['ja3Enabled'] as bool)
-      : null,
-    ja4Enabled: json['ja4Enabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled.fromJson(json['ja4Enabled'] as bool)
-      : null,
-    logHeaders: json['log_headers'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders.fromJson(json['log_headers'])
-      : null,
-    managedRules: json['managedRules'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules.fromJson(
-      json['managedRules'] as Map<String, dynamic>
-    ) : null,
-    pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled.fromJson(json['pageIntegrityEnabled'] as bool)
-      : null,
-    rulesets: json['rulesets'] == null ? null : Map<String, dynamic>.from(json['rulesets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemSecurity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemSecurity(
+            attackModeActiveUntil:
+                (json['attackModeActiveUntil'] as num?)?.toDouble(),
+            attackModeEnabled: json['attackModeEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityAttackModeEnabled
+                    .fromJson(json['attackModeEnabled'] as bool)
+                : null,
+            attackModeUpdatedAt:
+                (json['attackModeUpdatedAt'] as num?)?.toDouble(),
+            botIdEnabled: json['botIdEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityBotIdEnabled
+                    .fromJson(json['botIdEnabled'] as bool)
+                : null,
+            firewallBypassIps: (json['firewallBypassIps'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            firewallConfigVersion:
+                (json['firewallConfigVersion'] as num?)?.toDouble(),
+            firewallEnabled: json['firewallEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallEnabled
+                    .fromJson(json['firewallEnabled'] as bool)
+                : null,
+            firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityFirewallSeawallEnabled
+                    .fromJson(json['firewallSeawallEnabled'] as bool)
+                : null,
+            firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
+            ja3Enabled: json['ja3Enabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityJa3Enabled
+                    .fromJson(json['ja3Enabled'] as bool)
+                : null,
+            ja4Enabled: json['ja4Enabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityJa4Enabled
+                    .fromJson(json['ja4Enabled'] as bool)
+                : null,
+            logHeaders: json['log_headers'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders
+                    .fromJson(json['log_headers'])
+                : null,
+            managedRules: json['managedRules'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityManagedRules
+                    .fromJson(json['managedRules'] as Map<String, dynamic>)
+                : null,
+            pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled
+                    .fromJson(json['pageIntegrityEnabled'] as bool)
+                : null,
+            rulesets: json['rulesets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['rulesets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          GetMicrofrontendsInGroupResponseProjectsItemSecurityRulesetsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (attackModeActiveUntil case final value?) 'attackModeActiveUntil': value,
-    if (attackModeEnabled case final value?) 'attackModeEnabled': value.toJson(),
-    if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
-    if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
-    if (firewallBypassIps case final value?) 'firewallBypassIps': value,
-    if (firewallConfigVersion case final value?) 'firewallConfigVersion': value,
-    if (firewallEnabled case final value?) 'firewallEnabled': value.toJson(),
-    if (firewallSeawallEnabled case final value?) 'firewallSeawallEnabled': value.toJson(),
-    if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
-    if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
-    if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
-    if (logHeaders case final value?) 'log_headers': value.toJson(),
-    if (managedRules case final value?) 'managedRules': value.toJson(),
-    if (pageIntegrityEnabled case final value?) 'pageIntegrityEnabled': value.toJson(),
-    if (rulesets case final value?) 'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (attackModeActiveUntil case final value?)
+          'attackModeActiveUntil': value,
+        if (attackModeEnabled case final value?)
+          'attackModeEnabled': value.toJson(),
+        if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
+        if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
+        if (firewallBypassIps case final value?) 'firewallBypassIps': value,
+        if (firewallConfigVersion case final value?)
+          'firewallConfigVersion': value,
+        if (firewallEnabled case final value?)
+          'firewallEnabled': value.toJson(),
+        if (firewallSeawallEnabled case final value?)
+          'firewallSeawallEnabled': value.toJson(),
+        if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
+        if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
+        if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
+        if (logHeaders case final value?) 'log_headers': value.toJson(),
+        if (managedRules case final value?) 'managedRules': value.toJson(),
+        if (pageIntegrityEnabled case final value?)
+          'pageIntegrityEnabled': value.toJson(),
+        if (rulesets case final value?)
+          'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemServicesItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemServicesItem
+    implements SdkJsonModel {
   /// Framework slug, when the service has one (omitted otherwise).
-  final GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework? framework;
+  final GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework?
+      framework;
+
   /// Generic runtime, e.g. 'node' | 'python' | 'go' | 'ruby' | 'rust' (Service.runtime). Omitted for static builds.
   final String? runtime;
+
   /// Service name from the deployment (Service.name).
   final String serviceName;
+
   /// Service kind (Service.type). Omitted for schemas that do not define one.
-  final GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType? serviceType;
+  final GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType?
+      serviceType;
 
   const GetMicrofrontendsInGroupResponseProjectsItemServicesItem({
     this.framework,
@@ -536,10 +735,12 @@ class GetMicrofrontendsInGroupResponseProjectsItemServicesItem implements SdkJso
   });
 
   GetMicrofrontendsInGroupResponseProjectsItemServicesItem Function({
-    GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework? framework,
+    GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework?
+        framework,
     String? runtime,
     String serviceName,
-    GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType? serviceType,
+    GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType?
+        serviceType,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemServicesItem _copyWith({
@@ -547,36 +748,53 @@ class GetMicrofrontendsInGroupResponseProjectsItemServicesItem implements SdkJso
     Object? runtime = sdkOmittedValue,
     Object? serviceName = sdkOmittedValue,
     Object? serviceType = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemServicesItem(
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as String?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String,
-    serviceType: identical(
-      serviceType,
-      sdkOmittedValue,
-    ) ? this.serviceType : serviceType as GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemServicesItem(
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as String?,
+        serviceName: identical(serviceName, sdkOmittedValue)
+            ? this.serviceName
+            : serviceName as String,
+        serviceType: identical(
+          serviceType,
+          sdkOmittedValue,
+        )
+            ? this.serviceType
+            : serviceType
+                as GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemServicesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemServicesItem(
-    framework: json['framework'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework.fromJson(json['framework'] as String)
-      : null,
-    runtime: json['runtime'] as String?,
-    serviceName: sdkRequired<String>(json['serviceName'] as String?, 'serviceName'),
-    serviceType: json['serviceType'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType.fromJson(json['serviceType'] as String)
-      : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemServicesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemServicesItem(
+            framework: json['framework'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemServicesItemFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            runtime: json['runtime'] as String?,
+            serviceName: sdkRequired<String>(
+                json['serviceName'] as String?, 'serviceName'),
+            serviceType: json['serviceType'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemServicesItemServiceType
+                    .fromJson(json['serviceType'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value.toJson(),
-    if (runtime case final value?) 'runtime': value,
-    'serviceName': serviceName,
-    if (serviceType case final value?) 'serviceType': value.toJson(),
-  };
+        if (framework case final value?) 'framework': value.toJson(),
+        if (runtime case final value?) 'runtime': value,
+        'serviceName': serviceName,
+        if (serviceType case final value?) 'serviceType': value.toJson(),
+      };
 }

@@ -9,4352 +9,5535 @@ sealed class UserEventPayload extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UserEventPayloadWithSlackConfigured.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSlackConfiguredModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSlackConfiguredModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithActionArchived.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithActionArchivedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithActionArchivedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithState.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithStateModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStateModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithActionAdded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithActionAddedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithActionAddedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadRead.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadReadModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadReadModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPolicyId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPolicyIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPolicyIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyBoardIdAndOperationId.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyBoardIdAndOperationId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyBoardIdAndOperationIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSpaceIdWithoutFields.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSpaceIdWithoutFieldsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSpaceIdWithoutFieldsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithFields.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFieldsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFieldsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithVisibilityPrivate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithVisibilityPrivateModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithVisibilityPrivateModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSchemaId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSchemaIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSchemaIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAccountRequestId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAccountRequestIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAccountRequestIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisation.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisation
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisationModel(value);
+          return UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisationModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTeamSlugAndProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTeamSlugAndProviderModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTeamSlugAndProviderModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBlockCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBlockCodeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBlockCodeModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithResourceIdAndProjectName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithResourceIdAndProjectNameModel(value); }
+        final value =
+            UserEventPayloadWithResourceIdAndProjectName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithResourceIdAndProjectNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdmin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithFromPlan.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFromPlanModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFromPlanModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAccessPolicy.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyAccessPolicyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyAccessPolicyModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyAccessPolicyAndPreviousName.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyAccessPolicyAndPreviousName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyAccessPolicyAndPreviousNameModel(value);
+          return UserEventPayloadWithOnlyAccessPolicyAndPreviousNameModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMember.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMemberModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMemberModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBypassAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBypassAllModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBypassAllModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyApiKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyApiKeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyApiKeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithApiKeyAndChange.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithApiKeyAndChangeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithApiKeyAndChangeModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCommitment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCommitmentModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCommitmentModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithScopeTypeApiKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithScopeTypeApiKeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithScopeTypeApiKeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithUserName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithName(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithName(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyCredential.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyCredentialModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyCredentialModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithChanged.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChangedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChangedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyEnabledAndEnabledFalse.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyEnabledAndEnabledFalse.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyEnabledAndEnabledFalseModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPurchaseIntentId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPurchaseIntentIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPurchaseIntentIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAddedAndRemoved.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyAddedAndRemovedModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPrivateModelProviderSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrivateModelProviderSlugModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlug.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlugModel(value);
+          return UserEventPayloadWithOnlyAddedAndRemovedModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithPrivateModelProviderSlug.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrivateModelProviderSlugModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlug
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlugModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPrivateProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrivateProviderModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrivateProviderModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithModerationPolicyCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithModerationPolicyCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithModerationPolicyCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRegions.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRegionsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRegionsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRetention.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRetentionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRetentionModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRuleRewriteModel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRuleRewriteModelModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRuleRewriteModelModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelModel(value);
+          return UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyRuleAndEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyRuleAndEnabledModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyVirtualModelConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyVirtualModelConfigModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsModel(value);
+          return UserEventPayloadWithOnlyRuleAndEnabledModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEntitlementsAndAccessGroup.fromJson(json);
+        final value = UserEventPayloadWithOnlyVirtualModelConfig.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyVirtualModelConfigModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithEntitlementsAndAccessGroup.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithEntitlementsAndAccessGroupModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAuthor.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAuthorModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAuthorModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextRole.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextRoleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextRoleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEntitlementsAdded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEntitlementsAddedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEntitlementsAddedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalAccessGroupName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalAccessGroupNameModel(value); }
+        final value =
+            UserEventPayloadWithOptionalAccessGroupName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalAccessGroupNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyCurrencyAndPrice.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyCurrencyAndPriceModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyCurrencyAndPriceModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAliasUpdatedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAliasUpdatedAtModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAliasUpdatedAtModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAliasCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAliasCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAliasCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewTeamAndAlias.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewTeamAndAliasModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewTeamAndAliasModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAliasId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAliasIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAliasIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalEmailAndUsername.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalEmailAndUsernameModel(value); }
+        final value =
+            UserEventPayloadWithOptionalEmailAndUsername.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalEmailAndUsernameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAlias.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyAliasModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyAliasModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAliasAndEmail.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyAliasAndEmailModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyAliasAndEmailModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalAliasIdAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalAliasIdAndProjectId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalAliasIdAndProjectIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithActionRemoved.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithActionRemovedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithActionRemovedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyAliasAndDeploymentUrl.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyAliasAndDeploymentUrl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyAliasAndDeploymentUrlModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalIdAndAliasWithoutAliasId(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalAliasIdAndUserId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalAliasIdAndId(value); }
+        final value =
+            UserEventPayloadWithOptionalAliasIdAndUserId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalAliasIdAndId(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithScopes.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithScopesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithScopesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAppNameAndAppId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyAppNameAndAppIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyAppNameAndAppIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextScopes.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextScopesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextScopesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOptionalAfter.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalAfterModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalAfterModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithResources.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithResourcesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithResourcesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSecretLastFourChars.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSecretLastFourCharsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSecretLastFourCharsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithIssuedBefore.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithIssuedBeforeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithIssuedBeforeModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAttackModeEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAttackModeEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAttackModeEnabledModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAutoExposeSystemEnvs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAutoExposeSystemEnvsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAutoExposeSystemEnvsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAvatar.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyAvatarModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyAvatarModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithLineItemCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithLineItemCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithLineItemCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewInvoiceId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewInvoiceIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewInvoiceIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlySubscriptionId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlySubscriptionIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlySubscriptionIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionId.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionIdModel(value);
+          return UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBrand.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBrandModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBrandModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithChangedFields.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChangedFieldsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChangedFieldsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPlanSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPlanSlugModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPlanSlugModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadCancelPlan.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadCancelPlanModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadCancelPlanModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadResumePlan.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadResumePlanModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadResumePlanModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadMutate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadMutateModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadMutateModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithProductAliases.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithProductAliasesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithProductAliasesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBulkRedirectsLimit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBulkRedirectsLimitModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBulkRedirectsLimitModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithVersionId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithVersionIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithVersionIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCustomAndCn.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCustomAndCnModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCustomAndCnModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCns.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCnsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCnsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithCnAndOptionalIdWithoutCustom.fromJson(json);
+        final value =
+            UserEventPayloadWithCnAndOptionalIdWithoutCustom.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithCnAndOptionalIdWithoutCustomModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewTeamAndId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewTeamAndIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewTeamAndIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDst.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDstModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDstModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCnAndId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCnAndIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCnAndIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyCnAndCns.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyCnAndCnsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyCnAndCnsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitOwnerName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitOwnerNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitOwnerNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDocumentId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDocumentIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDocumentIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyConfiguration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyConfigurationModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyConfigurationModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithBuildsEnabledWithoutPassive.fromJson(json);
+        final value =
+            UserEventPayloadWithBuildsEnabledWithoutPassive.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithBuildsEnabledWithoutPassiveModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPassive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPassiveModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabled.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabledModel(value);
+          return UserEventPayloadWithPassiveModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNewNameAndConfiguration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewNameAndConfigurationModel(value); }
+        final value =
+            UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabled
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabledModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithNewNameAndConfiguration.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewNameAndConfigurationModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOptionalHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalHostModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyGithubLogin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyGithubLoginModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithHostAndGithubLogin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithHostAndGithubLoginModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOptionalGitlabName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalGitlabNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithGitlabUserId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitlabId(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOptionalBitbucketName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalBitbucketNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithBitbucketAccountId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBitbucketAccountIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithAcceptedTokenCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAcceptedTokenCountModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPrevPurchasedAmount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrevPurchasedAmountModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithMetricName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMetricNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlySuffixAndReason.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlySuffixAndReasonModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithStatusModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlySuffix.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlySuffixModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadTeam.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadTeamModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithObjectOldSsoProtection.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithObjectOldSsoProtectionModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithHookName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithHookNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithObjectJob.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithObjectJobModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithCheckIdWithoutNext.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCheckIdWithoutNextModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeploymentCheckUpdatedPayload.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadDeploymentCheckUpdated(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadExternalToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadExternalTokenModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJob.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceJobModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNewTeamAndUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewTeamAndUrlModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadIpAllowList.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadIpAllowListModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithDeployment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDeploymentModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithRuleProvenance.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRuleProvenanceModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadOrganization.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadOrganizationModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithModeAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithModeAllModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithDeploymentName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDeploymentNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopes.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopesModel(value);
+          return UserEventPayloadWithOptionalHostModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithMxPriorityWithoutAction.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMxPriorityWithoutActionModel(value); }
+        final value = UserEventPayloadWithOnlyGithubLogin.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyGithubLoginModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithHostAndGithubLogin.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithHostAndGithubLoginModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOptionalGitlabName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalGitlabNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithGitlabUserId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitlabId(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOptionalBitbucketName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalBitbucketNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithBitbucketAccountId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBitbucketAccountIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithAcceptedTokenCount.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAcceptedTokenCountModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithPrevPurchasedAmount.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrevPurchasedAmountModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithMetricName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMetricNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlySuffixAndReason.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlySuffixAndReasonModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithStatus.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStatusModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlySuffix.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlySuffixModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadTeam.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadTeamModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithObjectOldSsoProtection.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithObjectOldSsoProtectionModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithHookName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithHookNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithObjectJob.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithObjectJobModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithCheckIdWithoutNext.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCheckIdWithoutNextModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = DeploymentCheckUpdatedPayload.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadDeploymentCheckUpdated(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadExternalToken.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadExternalTokenModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithChoiceJob.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChoiceJobModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithNewTeamAndUrl.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewTeamAndUrlModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadIpAllowList.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadIpAllowListModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithDeployment.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDeploymentModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithRuleProvenance.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRuleProvenanceModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadOrganization.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadOrganizationModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithModeAll.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithModeAllModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithDeploymentName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDeploymentNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopes
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopesModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithMxPriorityWithoutAction.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMxPriorityWithoutActionModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPreviousValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPreviousValueModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPreviousValueModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithValueWithoutMxPriority.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithValueWithoutMxPriorityModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithValueWithoutMxPriorityModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyNameAndZone.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyNameAndZoneModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyNameAndZoneModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPrice.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPriceModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPriceModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCdnEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCdnEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCdnEnabledModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewTeamAndName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewTeamAndNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewTeamAndNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOwnerName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOwnerNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOwnerNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDomainId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDomainIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDomainIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNameservers.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNameserversModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNameserversModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCustomNameservers.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCustomNameserversModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCustomNameserversModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyDomain.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyDomainModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyDomainModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEchMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEchModeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEchModeModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyDomainAndZone.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyDomainAndZoneModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyDomainAndZoneModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPreviousZone.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPreviousZoneModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPreviousZoneModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithFromId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFromIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFromIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNullableDestinationId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNullableDestinationIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNullableDestinationIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithDestinationIdAndNonNullDestinationId.fromJson(json);
+        final value =
+            UserEventPayloadWithDestinationIdAndNonNullDestinationId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel(value);
+          return UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRenew.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRenewModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRenewModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOptionalPriceAndName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalPriceAndNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalPriceAndNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyNameAndName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyNameAndNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyNameAndNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDrainName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDrainNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDrainNameModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyDrainUrlAndIntegrationName.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyDrainUrlAndIntegrationName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyDrainUrlAndIntegrationNameModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSrcImages.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSrcImagesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSrcImagesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTags.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTagsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTagsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPath.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPathModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel(value);
+          return UserEventPayloadWithPathModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel(value);
+          return UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEdgeConfigBackupVersionId.fromJson(json);
+        final value =
+            UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithEdgeConfigBackupVersionId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithEdgeConfigBackupVersionIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEdgeConfigSchema.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEdgeConfigSchemaModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEdgeConfigSchemaModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalEdgeConfigDigest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalEdgeConfigDigestModel(value); }
+        final value =
+            UserEventPayloadWithOptionalEdgeConfigDigest.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalEdgeConfigDigestModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEdgeConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEdgeConfigModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEdgeConfigModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEdgeConfigTokenId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEdgeConfigTokenIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEdgeConfigTokenIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEdgeConfigTokenIds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEdgeConfigTokenIdsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEdgeConfigTokenIdsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEmailAndName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEmailAndNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEmailAndNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPreviousRule.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPreviousRuleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPreviousRuleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextRule.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextRuleModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithDeletedUidAndEmailDomain.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDeletedUidAndEmailDomainModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdModel(value);
+          return UserEventPayloadWithNextRuleModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs.fromJson(json);
+        final value =
+            UserEventPayloadWithDeletedUidAndEmailDomain.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel(value);
+          return UserEventPayloadWithDeletedUidAndEmailDomainModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId.fromJson(json);
+        final value =
+            UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel(value);
+          return UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithVisibilityConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithVisibilityConfigModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithVisibilityConfigModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithApplyToAllCustomEnvironments.fromJson(json);
+        final value =
+            UserEventPayloadWithApplyToAllCustomEnvironments.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithApplyToAllCustomEnvironmentsModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEnvId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEnvIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNewEnvVar.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewEnvVarModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNullableExpiresAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNullableExpiresAtModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAt.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAtModel(value);
+          return UserEventPayloadWithEnvIdModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithChoiceConfigVersionAndProjectId.fromJson(json);
+        final value = UserEventPayloadWithNewEnvVar.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceConfigVersionAndProjectIdModel(value);
+          return UserEventPayloadWithNewEnvVarModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithNullableExpiresAt.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNullableExpiresAtModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAt
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAtModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithChoiceConfigVersionAndProjectId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChoiceConfigVersionAndProjectIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyConfigVersion.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyConfigVersionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyConfigVersionModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalConfigChangeCount.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalConfigChangeCount.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalConfigChangeCountModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRestore.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRestoreModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRestoreModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRuleGroups.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRuleGroupsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRuleGroupsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithActive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithActiveModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithActiveModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithConsumerProjectId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConsumerProjectIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConsumerProjectIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewOwnerId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewOwnerIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewOwnerIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyAction.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyActionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyActionModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSourceCreate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSourceCreateModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSourceCreateModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithActorAccountId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithActorAccountIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithActorAccountIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithFromDeploymentId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFromDeploymentIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFromDeploymentIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationId.fromJson(json);
+        final value =
+            UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationId
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationIdModel(value);
+          return UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewOwner.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewOwnerModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithConfirmedScopes.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConfirmedScopesModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithDestinationTeamIdAndIntegration.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithDestinationTeamIdAndIntegrationModel(value);
+          return UserEventPayloadWithNewOwnerModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithIntegrationAndOriginTeamId.fromJson(json);
+        final value = UserEventPayloadWithConfirmedScopes.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConfirmedScopesModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithDestinationTeamIdAndIntegration.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDestinationTeamIdAndIntegrationModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithIntegrationAndOriginTeamId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithIntegrationAndOriginTeamIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithConfigurations.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConfigurationsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConfigurationsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBillingPlanId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBillingPlanIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBillingPlanIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithChoiceProjectIds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceProjectIdsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChoiceProjectIdsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDatabaseName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDatabaseNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDatabaseNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadRawCommands.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadRawCommandsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadRawCommandsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadListKeys.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadListKeysModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadListKeysModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadGetKeysMetadata.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadGetKeysMetadataModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadGetKeysMetadataModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadGetKeyData.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadGetKeyDataModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadGetKeyDataModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithIntegrationNameWithoutConfigurationId.fromJson(json);
+        final value =
+            UserEventPayloadWithIntegrationNameWithoutConfigurationId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithIntegrationNameWithoutConfigurationIdModel(value);
+          return UserEventPayloadWithIntegrationNameWithoutConfigurationIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAlgorithm.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAlgorithmModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAlgorithmModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithManagedByWithoutAlgorithm.fromJson(json);
+        final value =
+            UserEventPayloadWithManagedByWithoutAlgorithm.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithManagedByWithoutAlgorithmModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOptionalKeyId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalKeyIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalKeyIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithClientIdAndIssuerId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithClientIdAndIssuerIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithClientIdAndIssuerIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPolicyKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPolicyKeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPolicyKeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNullableLogDrainUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNullableLogDrainUrlModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNullableLogDrainUrlModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrl.fromJson(json);
+        final value =
+            UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrl.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrlModel(value);
+          return UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrlModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithLogin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithLoginModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithLoginModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyProviderModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyProviderModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithChoiceFactors.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceFactorsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChoiceFactorsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithToDeploymentIdWithoutFromDeploymentId.fromJson(json);
+        final value =
+            UserEventPayloadWithToDeploymentIdWithoutFromDeploymentId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithToDeploymentIdWithoutFromDeploymentIdModel(value);
+          return UserEventPayloadWithToDeploymentIdWithoutFromDeploymentIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithInvoiceCollection.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithInvoiceCollectionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithInvoiceCollectionModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPeriods.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPeriodsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPeriodsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithAllowedIntegrationCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAllowedIntegrationCountModel(value); }
+        final value =
+            UserEventPayloadWithAllowedIntegrationCount.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAllowedIntegrationCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSlugAndIdWithoutAction.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSlugAndIdWithoutActionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSlugAndIdWithoutActionModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEnablePolyrepoBranchRouting.fromJson(json);
+        final value =
+            UserEventPayloadWithEnablePolyrepoBranchRouting.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithEnablePolyrepoBranchRoutingModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyGroupAndProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyGroupAndProjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyGroupAndProjectModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPrevProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrevProjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrevProjectModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAlertId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAlertIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAlertIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectIdModel(value);
+          return UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAvatar.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAvatarModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAvatarModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRootTeamId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRootTeamIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRootTeamIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyDirectoryIdAndOrganizationId.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyDirectoryIdAndOrganizationId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyDirectoryIdAndOrganizationIdModel(value);
+          return UserEventPayloadWithOnlyDirectoryIdAndOrganizationIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGroupName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGroupNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGroupNameModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithDirectoryGroupIdWithoutGroupName.fromJson(json);
+        final value =
+            UserEventPayloadWithDirectoryGroupIdWithoutGroupName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithDirectoryGroupIdWithoutGroupNameModel(value);
+          return UserEventPayloadWithDirectoryGroupIdWithoutGroupNameModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCopiedDomains.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCopiedDomainsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCopiedDomainsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEnforcedTeamIds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEnforcedTeamIdsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEnforcedTeamIdsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTeamSlugAndEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTeamSlugAndEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTeamSlugAndEnabledModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyOrganizationIdAndSlug.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyOrganizationIdAndSlug.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyOrganizationIdAndSlugModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBillingPlan.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBillingPlanModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBillingPlanModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOrganizationSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOrganizationSlugModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOrganizationSlugModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithModeOrganization.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithModeOrganizationModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithModeOrganizationModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSiftRoute.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSiftRouteModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSiftRouteModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNullableReason.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNullableReasonModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNullableReasonModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithBlockReasonWithoutSiftRoute.fromJson(json);
+        final value =
+            UserEventPayloadWithBlockReasonWithoutSiftRoute.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithBlockReasonWithoutSiftRouteModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithCauseWithoutBlockReasonWithoutReason.fromJson(json);
+        final value =
+            UserEventPayloadWithCauseWithoutBlockReasonWithoutReason.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithCauseWithoutBlockReasonWithoutReasonModel(value);
+          return UserEventPayloadWithCauseWithoutBlockReasonWithoutReasonModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords.fromJson(json);
+        final value =
+            UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsModel(value);
+          return UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification.fromJson(json);
+        final value =
+            UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustificationModel(value);
+          return UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustificationModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNullableJustificationAndHeaderName.fromJson(json);
+        final value =
+            UserEventPayloadWithNullableJustificationAndHeaderName.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNullableJustificationAndHeaderNameModel(value);
+          return UserEventPayloadWithNullableJustificationAndHeaderNameModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithConnectSrcCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConnectSrcCountModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithApprovalScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithApprovalScopeModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadScript.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadScriptModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadHeaderModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadConnectSrc.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadConnectSrcModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOptionalHeaderName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalHeaderNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPattern.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPatternModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyNewNameAndOldName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyNewNameAndOldNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithConnectorId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConnectorIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNextPassportAndProjectId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextPassportAndProjectIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNextPassportAndOnlyNextAndPrevious.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextPassportAndOnlyNextAndPreviousModel(value);
+          return UserEventPayloadWithConnectSrcCountModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithIsDowngradeWithoutActorId.fromJson(json);
+        final value = UserEventPayloadWithApprovalScope.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithApprovalScopeModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadScript.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadScriptModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadHeader.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadHeaderModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadConnectSrc.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadConnectSrcModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOptionalHeaderName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalHeaderNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithPattern.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPatternModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlyNewNameAndOldName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyNewNameAndOldNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithConnectorId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConnectorIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithNextPassportAndProjectId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextPassportAndProjectIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithNextPassportAndOnlyNextAndPrevious.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextPassportAndOnlyNextAndPreviousModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithIsDowngradeWithoutActorId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithIsDowngradeWithoutActorIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithPlan.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithPlanModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithPlanModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalEnabledAndCurrency.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalEnabledAndCurrency.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalEnabledAndCurrencyModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithPreviousPreviewDeploymentSuffix.fromJson(json);
+        final value =
+            UserEventPayloadWithPreviousPreviewDeploymentSuffix.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithPreviousPreviewDeploymentSuffixModel(value);
+          return UserEventPayloadWithPreviousPreviewDeploymentSuffixModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadAdminWithPreviousTeamSuffix.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithPreviousTeamSuffixModel(value); }
+        final value =
+            UserEventPayloadAdminWithPreviousTeamSuffix.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithPreviousTeamSuffixModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadNetwork.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadNetworkModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadNetworkModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadProjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadProjectModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint.fromJson(json);
+        final value =
+            UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointModel(value);
+          return UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadNetworkWithCurrent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadNetworkWithCurrentModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadNetworkWithCurrentModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadProjectWithCurrent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadProjectWithCurrentModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadProjectWithCurrentModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadProjectWithPreviousEndpoint.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadProjectWithPreviousEndpointModel(value); }
+        final value =
+            UserEventPayloadProjectWithPreviousEndpoint.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadProjectWithPreviousEndpointModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBranch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBranchModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBranchModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDirectoryListing.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDirectoryListingModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDirectoryListingModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPrevProjectAnalytics.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrevProjectAnalyticsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrevProjectAnalyticsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithMapPrevProjectAnalytics.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMapPrevProjectAnalyticsModel(value); }
+        final value =
+            UserEventPayloadWithMapPrevProjectAnalytics.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMapPrevProjectAnalyticsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithIsEnvVar.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithIsEnvVarModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithIsEnvVarModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalAvatarAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalAvatarAndProjectId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalAvatarAndProjectIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAvatarDarkMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAvatarDarkModeModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithEnableAffectedProjectsDeployments.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithEnableAffectedProjectsDeploymentsModel(value);
+          return UserEventPayloadWithAvatarDarkModeModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEnableExternalRewriteCaching.fromJson(json);
+        final value =
+            UserEventPayloadWithEnableAffectedProjectsDeployments.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEnableAffectedProjectsDeploymentsModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithEnableExternalRewriteCaching.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithEnableExternalRewriteCachingModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMapNext.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMapNextModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMapNextModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithProductionDeploymentsFastLane.fromJson(json);
+        final value =
+            UserEventPayloadWithProductionDeploymentsFastLane.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithProductionDeploymentsFastLaneModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithSourceFilesOutsideRootDirectory.fromJson(json);
+        final value =
+            UserEventPayloadWithSourceFilesOutsideRootDirectory.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithSourceFilesOutsideRootDirectoryModel(value);
+          return UserEventPayloadWithSourceFilesOutsideRootDirectoryModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextBuildMachineSelection.fromJson(json);
+        final value =
+            UserEventPayloadWithNextBuildMachineSelection.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNextBuildMachineSelectionModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithWidget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithWidgetModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithCertId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCertIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithUpdated.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithUpdatedModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyProjectAndTeam.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyProjectAndTeamModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectNameModel(value);
+          return UserEventPayloadWithWidgetModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithActionDisabledWithoutIsEnvVar.fromJson(json);
+        final value = UserEventPayloadWithCertId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCertIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithUpdated.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithUpdatedModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlyProjectAndTeam.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyProjectAndTeamModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectNameModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithActionDisabledWithoutIsEnvVar.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithActionDisabledWithoutIsEnvVarModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyNameAndOwnerId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyNameAndOwnerIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyNameAndOwnerIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithElasticConcurrencyEnabled.fromJson(json);
+        final value =
+            UserEventPayloadWithElasticConcurrencyEnabled.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithElasticConcurrencyEnabledModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithAutoAssignCustomDomains.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAutoAssignCustomDomainsModel(value); }
+        final value =
+            UserEventPayloadWithAutoAssignCustomDomains.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAutoAssignCustomDomainsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithPreviewDeploymentsEnabled.fromJson(json);
+        final value =
+            UserEventPayloadWithPreviewDeploymentsEnabled.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithPreviewDeploymentsEnabledModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextBranchMatcher.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextBranchMatcherModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithEnableSchedulesByDefault.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEnableSchedulesByDefaultModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOptionalEnableSchedulesByDefault.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOptionalEnableSchedulesByDefaultModel(value);
+          return UserEventPayloadWithNextBranchMatcherModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext.fromJson(json);
+        final value =
+            UserEventPayloadWithEnableSchedulesByDefault.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNextModel(value);
+          return UserEventPayloadWithEnableSchedulesByDefaultModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithOptionalEnableSchedulesByDefault.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalEnableSchedulesByDefaultModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNextModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEnableFunctionsBeta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEnableFunctionsBetaModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEnableFunctionsBetaModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextFunctionDefaultTimeout.fromJson(json);
+        final value =
+            UserEventPayloadWithNextFunctionDefaultTimeout.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNextFunctionDefaultTimeoutModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextFunctionDefaultMemoryType.fromJson(json);
+        final value =
+            UserEventPayloadWithNextFunctionDefaultMemoryType.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNextFunctionDefaultMemoryTypeModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextFunctionDefaultRegions.fromJson(json);
+        final value =
+            UserEventPayloadWithNextFunctionDefaultRegions.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNextFunctionDefaultRegionsModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextFunctionZeroConfigFailover.fromJson(json);
+        final value =
+            UserEventPayloadWithNextFunctionZeroConfigFailover.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNextFunctionZeroConfigFailoverModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithPreviewDeploymentSuffix.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPreviewDeploymentSuffixModel(value); }
+        final value =
+            UserEventPayloadWithPreviewDeploymentSuffix.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPreviewDeploymentSuffixModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNewProjectNameAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithNewProjectNameAndProjectId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNewProjectNameAndProjectIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextGitProviderModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextGitProviderModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitRepoId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitRepoIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitRepoIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnPullRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnPullRequestModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnPullRequestModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnCommit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnCommitModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnCommitModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectId
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdModel(value);
+          return UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCreateDeployments.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCreateDeploymentsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCreateDeploymentsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNullableRequireVerifiedCommits.fromJson(json);
+        final value =
+            UserEventPayloadWithNullableRequireVerifiedCommits.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNullableRequireVerifiedCommitsModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyRequireVerifiedCommits.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyRequireVerifiedCommits.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyRequireVerifiedCommitsModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyDisableRepositoryDispatchEvents.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyDisableRepositoryDispatchEvents.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyDisableRepositoryDispatchEventsModel(value);
+          return UserEventPayloadWithOnlyDisableRepositoryDispatchEventsModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitCommitStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitCommitStatusModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitCommitStatusModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitLFS.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitLFSModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitLFSModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithConsolidatedGitCommitStatus.fromJson(json);
+        final value =
+            UserEventPayloadWithConsolidatedGitCommitStatus.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithConsolidatedGitCommitStatusModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextCommandForIgnoringBuildStep.fromJson(json);
+        final value =
+            UserEventPayloadWithNextCommandForIgnoringBuildStep.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextCommandForIgnoringBuildStepModel(value);
+          return UserEventPayloadWithNextCommandForIgnoringBuildStepModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitBranch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitBranchModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitBranchModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalRedirectAndTarget.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalRedirectAndTarget.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalRedirectAndTargetModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOldProjectId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOldProjectIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOldProjectIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOptionalRedirectWithoutTarget.fromJson(json);
+        final value =
+            UserEventPayloadWithOptionalRedirectWithoutTarget.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOptionalRedirectWithoutTargetModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithProjects.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithProjectsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithProjectsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPrevConfiguredBy.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrevConfiguredByModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrevConfiguredByModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNullableProjectMembership.fromJson(json);
+        final value =
+            UserEventPayloadWithNullableProjectMembership.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNullableProjectMembershipModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyProjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyProjectModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRemovedMembership.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRemovedMembershipModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRemovedMembershipModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithProjectMembershipPreviousRole.fromJson(json);
+        final value =
+            UserEventPayloadWithProjectMembershipPreviousRole.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithProjectMembershipPreviousRoleModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOriginAccountNameAndNewProjectName.fromJson(json);
+        final value =
+            UserEventPayloadWithOriginAccountNameAndNewProjectName.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOriginAccountNameAndNewProjectNameModel(value);
+          return UserEventPayloadWithOriginAccountNameAndNewProjectNameModel(
+              value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNullableDestinationAccountName.fromJson(json);
+        final value =
+            UserEventPayloadWithNullableDestinationAccountName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNullableDestinationAccountNameModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDestinationAccountId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDestinationAccountIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPreviousProjectNameAndDestinationAccountName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithPreviousProjectNameAndDestinationAccountNameModel(value);
+          return UserEventPayloadWithDestinationAccountIdModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithSourceAndProjectNameAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithPreviousProjectNameAndDestinationAccountName
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithSourceAndProjectNameAndProjectIdModel(value);
+          return UserEventPayloadWithPreviousProjectNameAndDestinationAccountNameModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithSourceAndProjectNameAndProjectId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSourceAndProjectNameAndProjectIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOldOptionsAllowlist.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOldOptionsAllowlistModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOldOptionsAllowlistModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithChoiceOldPasswordProtection.fromJson(json);
+        final value =
+            UserEventPayloadWithChoiceOldPasswordProtection.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithChoiceOldPasswordProtectionModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyProjectId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyProjectIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyProjectIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyExpiresAtAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyExpiresAtAndProjectId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithOnlyExpiresAtAndProjectIdModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithReasonCodeBudgetReached.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithReasonCodeBudgetReachedModel(value); }
+        final value =
+            UserEventPayloadWithReasonCodeBudgetReached.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithReasonCodeBudgetReachedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithConsentAndProjectName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConsentAndProjectNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConsentAndProjectNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithProjectAccountId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithProjectAccountIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithProjectAccountIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutAction.fromJson(json);
+        final value =
+            UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutAction
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutActionModel(value);
+          return UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutActionModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewTargetPercentage.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewTargetPercentageModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewTargetPercentageModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithStringAction.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithStringActionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStringActionModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextDeploymentSourcesAndProjectId.fromJson(json);
+        final value =
+            UserEventPayloadWithNextDeploymentSourcesAndProjectId.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextDeploymentSourcesAndProjectIdModel(value);
+          return UserEventPayloadWithNextDeploymentSourcesAndProjectIdModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithFailoverRegions.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFailoverRegionsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFailoverRegionsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextIssuerMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextIssuerModeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextIssuerModeModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithCustomerSupportCodeVisibility.fromJson(json);
+        final value =
+            UserEventPayloadWithCustomerSupportCodeVisibility.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithCustomerSupportCodeVisibilityModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitForkProtection.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitForkProtectionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitForkProtectionModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithProtectedSourcemaps.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithProtectedSourcemapsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithProtectedSourcemapsModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithInheritDeploymentProtection.fromJson(json);
+        final value =
+            UserEventPayloadWithInheritDeploymentProtection.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithInheritDeploymentProtectionModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPublicSource.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPublicSourceModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPublicSourceModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextExpiration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextExpirationModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextExpirationModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextSkewProtectionBoundaryAt.fromJson(json);
+        final value =
+            UserEventPayloadWithNextSkewProtectionBoundaryAt.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithNextSkewProtectionBoundaryAtModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextSkewProtectionMaxAge.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextSkewProtectionMaxAgeModel(value); }
+        final value =
+            UserEventPayloadWithNextSkewProtectionMaxAge.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextSkewProtectionMaxAgeModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(json);
+        final value =
+            UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextSkewProtectionAllowedDomainsModel(value);
+          return UserEventPayloadWithNextSkewProtectionAllowedDomainsModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithChoiceOldSsoProtection.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceOldSsoProtectionModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNextProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextProjectModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithAddedAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAddedAddressesModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithAddedProjects.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAddedProjectsModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReached.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedModel(value);
+          return UserEventPayloadWithChoiceOldSsoProtectionModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithPrevProjectWebAnalytics.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrevProjectWebAnalyticsModel(value); }
+        final value = UserEventPayloadWithNextProject.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextProjectModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithGitProviderGroupDescriptor.fromJson(json);
+        final value = UserEventPayloadWithAddedAddresses.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAddedAddressesModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithAddedProjects.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAddedProjectsModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReached
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithPrevProjectWebAnalytics.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrevProjectWebAnalyticsModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithGitProviderGroupDescriptor.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithGitProviderGroupDescriptorModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithConnectionType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConnectionTypeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConnectionTypeModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreated.fromJson(json);
+        final value =
+            UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreated
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreatedModel(value);
+          return UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreatedModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithCreated.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithCreatedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithCreatedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadAdminWithKeyIdWithoutSigningEnabled.fromJson(json);
+        final value =
+            UserEventPayloadAdminWithKeyIdWithoutSigningEnabled.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadAdminWithKeyIdWithoutSigningEnabledModel(value);
+          return UserEventPayloadAdminWithKeyIdWithoutSigningEnabledModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithSigningEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithSigningEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithSigningEnabledModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSandboxName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSandboxNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSandboxNameModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithDriveNameWithoutSnapshotId.fromJson(json);
+        final value =
+            UserEventPayloadWithDriveNameWithoutSnapshotId.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithDriveNameWithoutSnapshotIdModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSnapshotName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSnapshotNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSnapshotNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTargetRegions.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTargetRegionsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTargetRegionsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSandboxId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSandboxIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSandboxIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithInstances.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithInstancesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithInstancesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEmailAndVerified.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEmailAndVerifiedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEmailAndVerifiedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithVerified.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithVerifiedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithVerifiedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEmail.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEmailModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEmailModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithUid.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithUidModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithUidModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOldNameAndUid.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOldNameAndUidModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOldNameAndUidModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithFirstEnabledAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFirstEnabledAtModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFirstEnabledAtModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBio.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBioModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBioModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMax.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMaxModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMaxModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithObjectListFactors.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithObjectListFactorsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithObjectListFactorsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBitbucketName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBitbucketNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBitbucketNameModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithZeitAccountAndGithubLogin.fromJson(json);
+        final value =
+            UserEventPayloadWithZeitAccountAndGithubLogin.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithZeitAccountAndGithubLoginModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitlabName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitlabNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithSampleRatePercent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSampleRatePercentModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithBudgetBudgetItem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithBudgetBudgetItemModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetModel(value);
+          return UserEventPayloadWithGitlabNameModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl.fromJson(json);
+        final value = UserEventPayloadWithSampleRatePercent.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlModel(value);
+          return UserEventPayloadWithSampleRatePercentModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithBudgetBudgetItem.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBudgetBudgetItemModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget.fromJson(
+                json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPrevBudget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPrevBudgetModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPrevBudgetModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithWebhookUrlWithoutBudget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithWebhookUrlWithoutBudgetModel(value); }
+        final value =
+            UserEventPayloadWithWebhookUrlWithoutBudget.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithWebhookUrlWithoutBudgetModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithStoreType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithStoreTypeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStoreTypeModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyStore.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyStoreModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyStoreModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithDestinationTeamIdAndStore.fromJson(json);
+        final value =
+            UserEventPayloadWithDestinationTeamIdAndStore.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithDestinationTeamIdAndStoreModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOriginTeamIdAndStore.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOriginTeamIdAndStoreModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOriginTeamIdAndStoreModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAccessWithoutLocked.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAccessWithoutLockedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAccessWithoutLockedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyStoreAndOwnerId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyStoreAndOwnerIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyStoreAndOwnerIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithLocked.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithLockedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithLockedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCaseNumber.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCaseNumberModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCaseNumberModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlySlugAndSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlySlugAndSlugModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlySlugAndSlugModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextIncludeDrafts.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextIncludeDraftsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextIncludeDraftsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTrialCreditsIssuedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTrialCreditsIssuedAtModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTrialCreditsIssuedAtModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEventIdWithoutElevatedScopeCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithIdWithoutElevatedScopeCount(value); }
+        final value =
+            UserEventPayloadWithEventIdWithoutElevatedScopeCount.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithIdWithoutElevatedScopeCount(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithElevatedScopeCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithElevatedScopeCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithElevatedScopeCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextAutoApproval.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextAutoApprovalModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextAutoApprovalModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextBasic.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextBasicModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextBasicModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithBy.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithByModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithByModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadOrganizationWithEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadOrganizationWithEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadOrganizationWithEnabledModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPrevious.fromJson(json);
+        final value =
+            UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPrevious
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousModel(value);
+          return UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEnabledAndDomain.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEnabledAndDomainModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEnabledAndDomainModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNullableEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNullableEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNullableEnabledModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEnabledDefaultForce.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEnabledDefaultForceModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEnabledDefaultForceModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEmailDomain.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEmailDomainModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEmailDomainModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithInviteIds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithInviteIdsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithInviteIdsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithInvitationRole.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithInvitationRoleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithInvitationRoleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithGitUsernameAndTeamId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithGitUsernameAndTeamIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithGitUsernameAndTeamIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNullableGitUsername.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNullableGitUsernameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNullableGitUsernameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNewPlan.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNewPlanModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNewPlanModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEntitlementAndUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEntitlementAnd(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEntitlementAnd(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPreviousCanceledAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPreviousCanceledAtModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPreviousCanceledAtModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithInvitedBy.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithInvitedByModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithInvitedByModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRequestedTeamName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRequestedTeamNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRequestedTeamNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPreviousRole.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPreviousRoleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPreviousRoleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAuthorized.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAuthorizedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAuthorizedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEnforced.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEnforcedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEnforcedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMaxUses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMaxUsesModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMaxUsesModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyPublicIdAndName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyPublicIdAndNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyPublicIdAndNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextConcurrentBuilds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextConcurrentBuildsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextConcurrentBuildsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTrial.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTrialModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTrialModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithConvertedFromTrial.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithConvertedFromTrialModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithConvertedFromTrialModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithInviteCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithInviteCodeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithInviteCodeModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyNameAndOptionalName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyNameAndOptionalNameModel(value); }
+        final value =
+            UserEventPayloadWithOnlyNameAndOptionalName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyNameAndOptionalNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithVersion.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithVersionModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithVersionModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyConsent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyConsentModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyConsentModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRemoteCaching.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRemoteCachingModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRemoteCachingModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyDeletedCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyDeletedCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyDeletedCountModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithEnabledDefaultAndOnlyEnabled.fromJson(json);
+        final value =
+            UserEventPayloadWithEnabledDefaultAndOnlyEnabled.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithEnabledDefaultAndOnlyEnabledModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithScopeDashboard.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithScopeDashboardModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceMapNext.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceMapNextModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithIps.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithIpsModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithTokenTypes.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTokenTypesModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithExportId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithExportIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithFileId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithFileIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlySlugAndOptionalSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlySlugAndOptionalSlugModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadAdminWithSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithSlugModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithSampling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSamplingModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadLimitsExceeded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadLimitsExceededModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyOrganizationId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyOrganizationIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithTeamIds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTeamIdsModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOptionalTeamName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalTeamNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithRecoveryCodes.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRecoveryCodesModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyUsernameAndDeletedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyUsernameAndDeletedAtModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadAdminWithDeletedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithDeletedAtModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyUsername.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyUsernameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyTeamNameAndTeamName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyTeamNameAndTeamNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithOnlyTeamIdAndTeamName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyTeamIdAndTeamNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedModel(value);
+          return UserEventPayloadWithScopeDashboardModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadAdminWithOnlyActorIdAndActorType.fromJson(json);
+        final value = UserEventPayloadWithChoiceMapNext.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithChoiceMapNextModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithIps.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithIpsModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithTokenTypes.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTokenTypesModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithExportId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithExportIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithFileId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithFileIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithOnlySlugAndOptionalSlug.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlySlugAndOptionalSlugModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadAdminWithSlug.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithSlugModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithSampling.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSamplingModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadLimitsExceeded.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadLimitsExceededModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlyOrganizationId.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyOrganizationIdModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithTeamIds.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTeamIdsModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOptionalTeamName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalTeamNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithRecoveryCodes.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRecoveryCodesModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithOnlyUsernameAndDeletedAt.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyUsernameAndDeletedAtModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadAdminWithDeletedAt.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithDeletedAtModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlyUsername.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyUsernameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadWithOnlyTeamNameAndTeamName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyTeamNameAndTeamNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value = UserEventPayloadWithOnlyTeamIdAndTeamName.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyTeamIdAndTeamNameModel(value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented
+                .fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedModel(
+              value);
+        }
+      } catch (_) {}
+      try {
+        final value =
+            UserEventPayloadAdminWithOnlyActorIdAndActorType.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadAdminWithOnlyActorIdAndActorTypeModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithEnabledModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadAdminWithAutoBlockPrevented.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithAutoBlockPreventedModel(value); }
+        final value =
+            UserEventPayloadAdminWithAutoBlockPrevented.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithAutoBlockPreventedModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMethod.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMethodModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMethodModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAllowedMethods.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAllowedMethodsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAllowedMethodsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithActionAddPasskey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithActionAddPasskeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithActionAddPasskeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMethodPasskey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMethodPasskeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMethodPasskeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRemaining.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRemainingModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRemainingModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMfaEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMfaEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMfaEnabledModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMfa.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMfaModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMfaModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTotpVerified.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTotpVerifiedModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTotpVerifiedModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious.fromJson(json);
+        final value =
+            UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious.fromJson(
+                json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousModel(value);
+          return UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadGoogle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadGoogleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadGoogleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyEmailAndPrevEmail.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyEmailAndPrevEmailModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyEmailAndPrevEmailModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadAdminWithPrevEmail.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadAdminWithPrevEmailModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadAdminWithPrevEmailModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadAdminWithUsernameWithoutDeletedAt.fromJson(json);
+        final value =
+            UserEventPayloadAdminWithUsernameWithoutDeletedAt.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadAdminWithUsernameWithoutDeletedAtModel(value);
         }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName.fromJson(json);
+        final value =
+            UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryNameModel(value);
+          return UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryNameModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithDigest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithDigestModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithDigestModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithReferenceWithoutDigest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithReferenceWithoutDigestModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithReferenceWithoutDigestModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithSharedWithTeamSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithSharedWithTeamSlugModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithSharedWithTeamSlugModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug.fromJson(json);
+        final value =
+            UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug
+                .fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlugModel(value);
+          return UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlugModel(
+              value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPublic.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPublicModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPublicModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRemovedTeamIds.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRemovedTeamIdsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRemovedTeamIdsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithStringRuleName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithStringRuleNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithStringRuleNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithNextProjectCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithNextProjectCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithNextProjectCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCustomAlertTitle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCustomAlertTitleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCustomAlertTitleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithCiEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithCiEnabledModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithCiEnabledModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithProtectedProjectCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithProtectedProjectCountModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithProtectedProjectCountModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPeeringAccountId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPeeringAccountIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPeeringAccountIdModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithPeeringNameWithoutNewName.fromJson(json);
+        final value =
+            UserEventPayloadWithPeeringNameWithoutNewName.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithPeeringNameWithoutNewNameModel(value);
         }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOptionalNewName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOptionalNewNameModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOptionalNewNameModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithTier.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithTierModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithTierModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyIdAndUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyIdAndUrlModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyIdAndUrlModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyChatIdAndChatTitle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyChatIdAndChatTitleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyChatIdAndChatTitleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithEvents.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithEventsModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithEventsModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithMessageIdAndChatTitle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithMessageIdAndChatTitleModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithMessageIdAndChatTitleModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithRunId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithRunIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithRunIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadVcr.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadVcrModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadVcrModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithOnlyDomainAndProjectId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithOnlyDomainAndProjectIdModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithOnlyDomainAndProjectIdModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithPolicy.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithPolicyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithPolicyModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadWithAfter.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithAfterModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadWithAfterModel(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadV0Model(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadV0Model(value);
+        }
       } catch (_) {}
       try {
         final value = UserEventPayloadLogout.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadLogoutModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UserEventPayloadLogoutModel(value);
+        }
       } catch (_) {}
       try {
-        final value = UserEventPayloadWithActorTokenIdAndDeletedCount.fromJson(json);
+        final value =
+            UserEventPayloadWithActorTokenIdAndDeletedCount.fromJson(json);
         if (sdkKeepsEveryKey(json, value.toJson())) {
           return UserEventPayloadWithActorTokenIdAndDeletedCountModel(value);
         }
       } catch (_) {}
     }
-    if (json is Map) { return UserEventPayloadMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return UserEventPayloadMap(Map<String, Object?>.from(json));
+    }
     try {
       return UserEventPayloadWithSlackConfiguredModel(
-        UserEventPayloadWithSlackConfigured.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSlackConfigured.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActionArchivedModel(
-        UserEventPayloadWithActionArchived.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActionArchived.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithStateModel(UserEventPayloadWithState.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithStateModel(
+          UserEventPayloadWithState.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActionAddedModel(
-        UserEventPayloadWithActionAdded.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActionAdded.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    try { return UserEventPayloadReadModel(UserEventPayloadRead.fromJson(json as Map<String, dynamic>)); } catch (_) {}
     try {
-      return UserEventPayloadWithPolicyIdModel(UserEventPayloadWithPolicyId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadReadModel(
+          UserEventPayloadRead.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
+    try {
+      return UserEventPayloadWithPolicyIdModel(
+          UserEventPayloadWithPolicyId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyBoardIdAndOperationIdModel(
-        UserEventPayloadWithOnlyBoardIdAndOperationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyBoardIdAndOperationId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSpaceIdWithoutFieldsModel(
-        UserEventPayloadWithSpaceIdWithoutFields.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSpaceIdWithoutFields.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithFieldsModel(UserEventPayloadWithFields.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithFieldsModel(
+          UserEventPayloadWithFields.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithVisibilityPrivateModel(
-        UserEventPayloadWithVisibilityPrivate.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithVisibilityPrivate.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithSchemaIdModel(UserEventPayloadWithSchemaId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithSchemaIdModel(
+          UserEventPayloadWithSchemaId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAccountRequestIdModel(
-        UserEventPayloadWithAccountRequestId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAccountRequestId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisationModel(
-        UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisation.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisation
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithTeamSlugAndProviderModel(
-        UserEventPayloadWithTeamSlugAndProvider.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithTeamSlugAndProvider.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithBlockCodeModel(UserEventPayloadWithBlockCode.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithBlockCodeModel(
+          UserEventPayloadWithBlockCode.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithResourceIdAndProjectNameModel(
-        UserEventPayloadWithResourceIdAndProjectName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithResourceIdAndProjectName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadAdminModel(UserEventPayloadAdmin.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadAdminModel(
+          UserEventPayloadAdmin.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithFromPlanModel(UserEventPayloadWithFromPlan.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithFromPlanModel(
+          UserEventPayloadWithFromPlan.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyAccessPolicyModel(
-        UserEventPayloadWithOnlyAccessPolicy.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyAccessPolicy.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyAccessPolicyAndPreviousNameModel(
-        UserEventPayloadWithOnlyAccessPolicyAndPreviousName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyAccessPolicyAndPreviousName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMemberModel(UserEventPayloadWithMember.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMemberModel(
+          UserEventPayloadWithMember.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithBypassAllModel(UserEventPayloadWithBypassAll.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithBypassAllModel(
+          UserEventPayloadWithBypassAll.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyApiKeyModel(UserEventPayloadWithOnlyApiKey.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyApiKeyModel(
+          UserEventPayloadWithOnlyApiKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithApiKeyAndChangeModel(
-        UserEventPayloadWithApiKeyAndChange.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithApiKeyAndChange.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCommitmentModel(UserEventPayloadWithCommitment.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCommitmentModel(
+          UserEventPayloadWithCommitment.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithScopeTypeApiKeyModel(
-        UserEventPayloadWithScopeTypeApiKey.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithScopeTypeApiKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithName(UserEventPayloadWithUserName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithName(
+          UserEventPayloadWithUserName.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyCredentialModel(
-        UserEventPayloadWithOnlyCredential.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyCredential.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithChangedModel(UserEventPayloadWithChanged.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithChangedModel(
+          UserEventPayloadWithChanged.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEnabledAndEnabledFalseModel(
-        UserEventPayloadWithOnlyEnabledAndEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEnabledAndEnabledFalse.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPurchaseIntentIdModel(
-        UserEventPayloadWithPurchaseIntentId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPurchaseIntentId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyAddedAndRemovedModel(
-        UserEventPayloadWithOnlyAddedAndRemoved.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyAddedAndRemoved.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrivateModelProviderSlugModel(
-        UserEventPayloadWithPrivateModelProviderSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrivateModelProviderSlug.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlugModel(
-        UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrivateModelWithoutPrivateModelProviderSlug
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrivateProviderModel(
-        UserEventPayloadWithPrivateProvider.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrivateProvider.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithModerationPolicyCountModel(
-        UserEventPayloadWithModerationPolicyCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithModerationPolicyCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRegionsModel(UserEventPayloadWithRegions.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRegionsModel(
+          UserEventPayloadWithRegions.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRetentionModel(UserEventPayloadWithRetention.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRetentionModel(
+          UserEventPayloadWithRetention.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRuleRewriteModelModel(
-        UserEventPayloadWithRuleRewriteModel.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRuleRewriteModel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelModel(
-        UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyRuleAndEnabledModel(
-        UserEventPayloadWithOnlyRuleAndEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyRuleAndEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyVirtualModelConfigModel(
-        UserEventPayloadWithOnlyVirtualModelConfig.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyVirtualModelConfig.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsModel(
-        UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEntitlementsAndAccessGroupModel(
-        UserEventPayloadWithEntitlementsAndAccessGroup.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEntitlementsAndAccessGroup.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAuthorModel(UserEventPayloadWithAuthor.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAuthorModel(
+          UserEventPayloadWithAuthor.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNextRoleModel(UserEventPayloadWithNextRole.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNextRoleModel(
+          UserEventPayloadWithNextRole.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEntitlementsAddedModel(
-        UserEventPayloadWithEntitlementsAdded.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEntitlementsAdded.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalAccessGroupNameModel(
-        UserEventPayloadWithOptionalAccessGroupName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalAccessGroupName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyCurrencyAndPriceModel(
-        UserEventPayloadWithOnlyCurrencyAndPrice.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyCurrencyAndPrice.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAliasUpdatedAtModel(
-        UserEventPayloadWithAliasUpdatedAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAliasUpdatedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAliasCountModel(UserEventPayloadWithAliasCount.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAliasCountModel(
+          UserEventPayloadWithAliasCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewTeamAndAliasModel(
-        UserEventPayloadWithNewTeamAndAlias.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewTeamAndAlias.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAliasIdModel(UserEventPayloadWithAliasId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAliasIdModel(
+          UserEventPayloadWithAliasId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalEmailAndUsernameModel(
-        UserEventPayloadWithOptionalEmailAndUsername.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalEmailAndUsername.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyAliasModel(UserEventPayloadWithOnlyAlias.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyAliasModel(
+          UserEventPayloadWithOnlyAlias.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyAliasAndEmailModel(
-        UserEventPayloadWithOnlyAliasAndEmail.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyAliasAndEmail.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalAliasIdAndProjectIdModel(
-        UserEventPayloadWithOptionalAliasIdAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalAliasIdAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActionRemovedModel(
-        UserEventPayloadWithActionRemoved.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActionRemoved.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyAliasAndDeploymentUrlModel(
-        UserEventPayloadWithOnlyAliasAndDeploymentUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyAliasAndDeploymentUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalIdAndAliasWithoutAliasId(
-        UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalAliasIdAndId(
-        UserEventPayloadWithOptionalAliasIdAndUserId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalAliasIdAndUserId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithScopesModel(UserEventPayloadWithScopes.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithScopesModel(
+          UserEventPayloadWithScopes.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyAppNameAndAppIdModel(
-        UserEventPayloadWithOnlyAppNameAndAppId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyAppNameAndAppId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNextScopesModel(UserEventPayloadWithNextScopes.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNextScopesModel(
+          UserEventPayloadWithNextScopes.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalAfterModel(
-        UserEventPayloadWithOptionalAfter.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalAfter.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithResourcesModel(UserEventPayloadWithResources.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithResourcesModel(
+          UserEventPayloadWithResources.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSecretLastFourCharsModel(
-        UserEventPayloadWithSecretLastFourChars.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSecretLastFourChars.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithIssuedBeforeModel(
-        UserEventPayloadWithIssuedBefore.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithIssuedBefore.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAttackModeEnabledModel(
-        UserEventPayloadWithAttackModeEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAttackModeEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAutoExposeSystemEnvsModel(
-        UserEventPayloadWithAutoExposeSystemEnvs.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAutoExposeSystemEnvs.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyAvatarModel(UserEventPayloadWithOnlyAvatar.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyAvatarModel(
+          UserEventPayloadWithOnlyAvatar.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithLineItemCountModel(
-        UserEventPayloadWithLineItemCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithLineItemCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewInvoiceIdModel(
-        UserEventPayloadWithNewInvoiceId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewInvoiceId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlySubscriptionIdModel(
-        UserEventPayloadWithOnlySubscriptionId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlySubscriptionId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionIdModel(
-        UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyPaymentMethodIdAndSubscriptionId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithBrandModel(UserEventPayloadWithBrand.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithBrandModel(
+          UserEventPayloadWithBrand.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChangedFieldsModel(
-        UserEventPayloadWithChangedFields.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChangedFields.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPlanSlugModel(UserEventPayloadWithPlanSlug.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPlanSlugModel(
+          UserEventPayloadWithPlanSlug.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadCancelPlanModel(UserEventPayloadCancelPlan.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadCancelPlanModel(
+          UserEventPayloadCancelPlan.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadResumePlanModel(UserEventPayloadResumePlan.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadResumePlanModel(
+          UserEventPayloadResumePlan.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadMutateModel(UserEventPayloadMutate.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadMutateModel(
+          UserEventPayloadMutate.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithProductAliasesModel(
-        UserEventPayloadWithProductAliases.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithProductAliases.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBulkRedirectsLimitModel(
-        UserEventPayloadWithBulkRedirectsLimit.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBulkRedirectsLimit.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithVersionIdModel(UserEventPayloadWithVersionId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithVersionIdModel(
+          UserEventPayloadWithVersionId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomAndCnModel(
-        UserEventPayloadWithCustomAndCn.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomAndCn.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCnsModel(UserEventPayloadWithCns.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCnsModel(
+          UserEventPayloadWithCns.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCnAndOptionalIdWithoutCustomModel(
-        UserEventPayloadWithCnAndOptionalIdWithoutCustom.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCnAndOptionalIdWithoutCustom.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewTeamAndIdModel(
-        UserEventPayloadWithNewTeamAndId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewTeamAndId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithDstModel(UserEventPayloadWithDst.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithDstModel(
+          UserEventPayloadWithDst.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCnAndIdModel(UserEventPayloadWithCnAndId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCnAndIdModel(
+          UserEventPayloadWithCnAndId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyCnAndCnsModel(
-        UserEventPayloadWithOnlyCnAndCns.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyCnAndCns.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithGitOwnerNameModel(
-        UserEventPayloadWithGitOwnerName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithGitOwnerName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithDocumentIdModel(UserEventPayloadWithDocumentId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithDocumentIdModel(
+          UserEventPayloadWithDocumentId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCountModel(UserEventPayloadWithCount.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCountModel(
+          UserEventPayloadWithCount.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyConfigurationModel(
-        UserEventPayloadWithOnlyConfiguration.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyConfiguration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBuildsEnabledWithoutPassiveModel(
-        UserEventPayloadWithBuildsEnabledWithoutPassive.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBuildsEnabledWithoutPassive.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPassiveModel(UserEventPayloadWithPassive.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPassiveModel(
+          UserEventPayloadWithPassive.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabledModel(
-        UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalProjectNameAndConfigurationWithoutBuildsEnabled
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewNameAndConfigurationModel(
-        UserEventPayloadWithNewNameAndConfiguration.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewNameAndConfiguration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalHostModel(
-        UserEventPayloadWithOptionalHost.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalHost.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyGithubLoginModel(
-        UserEventPayloadWithOnlyGithubLogin.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyGithubLogin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithHostAndGithubLoginModel(
-        UserEventPayloadWithHostAndGithubLogin.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithHostAndGithubLogin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalGitlabNameModel(
-        UserEventPayloadWithOptionalGitlabName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalGitlabName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithGitlabId(UserEventPayloadWithGitlabUserId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithGitlabId(
+          UserEventPayloadWithGitlabUserId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalBitbucketNameModel(
-        UserEventPayloadWithOptionalBitbucketName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalBitbucketName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBitbucketAccountIdModel(
-        UserEventPayloadWithBitbucketAccountId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBitbucketAccountId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAcceptedTokenCountModel(
-        UserEventPayloadWithAcceptedTokenCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAcceptedTokenCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrevPurchasedAmountModel(
-        UserEventPayloadWithPrevPurchasedAmount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrevPurchasedAmount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMetricNameModel(UserEventPayloadWithMetricName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMetricNameModel(
+          UserEventPayloadWithMetricName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlySuffixAndReasonModel(
-        UserEventPayloadWithOnlySuffixAndReason.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlySuffixAndReason.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithStatusModel(UserEventPayloadWithStatus.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithStatusModel(
+          UserEventPayloadWithStatus.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlySuffixModel(UserEventPayloadWithOnlySuffix.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlySuffixModel(
+          UserEventPayloadWithOnlySuffix.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    try { return UserEventPayloadTeamModel(UserEventPayloadTeam.fromJson(json as Map<String, dynamic>)); } catch (_) {}
+    try {
+      return UserEventPayloadTeamModel(
+          UserEventPayloadTeam.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
     try {
       return UserEventPayloadWithObjectOldSsoProtectionModel(
-        UserEventPayloadWithObjectOldSsoProtection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithObjectOldSsoProtection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithHookNameModel(UserEventPayloadWithHookName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithHookNameModel(
+          UserEventPayloadWithHookName.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithObjectJobModel(UserEventPayloadWithObjectJob.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithObjectJobModel(
+          UserEventPayloadWithObjectJob.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCheckIdWithoutNextModel(
-        UserEventPayloadWithCheckIdWithoutNext.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCheckIdWithoutNext.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadDeploymentCheckUpdated(
-        DeploymentCheckUpdatedPayload.fromJson(json as Map<String, dynamic>)
-      );
+          DeploymentCheckUpdatedPayload.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadExternalTokenModel(UserEventPayloadExternalToken.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadExternalTokenModel(
+          UserEventPayloadExternalToken.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithChoiceJobModel(UserEventPayloadWithChoiceJob.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithChoiceJobModel(
+          UserEventPayloadWithChoiceJob.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewTeamAndUrlModel(
-        UserEventPayloadWithNewTeamAndUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewTeamAndUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadIpAllowListModel(UserEventPayloadIpAllowList.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadIpAllowListModel(
+          UserEventPayloadIpAllowList.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithDeploymentModel(UserEventPayloadWithDeployment.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithDeploymentModel(
+          UserEventPayloadWithDeployment.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRuleProvenanceModel(
-        UserEventPayloadWithRuleProvenance.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRuleProvenance.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadOrganizationModel(UserEventPayloadOrganization.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadOrganizationModel(
+          UserEventPayloadOrganization.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithModeAllModel(UserEventPayloadWithModeAll.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithModeAllModel(
+          UserEventPayloadWithModeAll.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDeploymentNameModel(
-        UserEventPayloadWithDeploymentName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDeploymentName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopesModel(
-        UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopes.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithStringListProjectIdsWithoutConfirmedScopes
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithMxPriorityWithoutActionModel(
-        UserEventPayloadWithMxPriorityWithoutAction.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithMxPriorityWithoutAction.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousValueModel(
-        UserEventPayloadWithPreviousValue.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousValue.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithValueWithoutMxPriorityModel(
-        UserEventPayloadWithValueWithoutMxPriority.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithValueWithoutMxPriority.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyNameAndZoneModel(
-        UserEventPayloadWithOnlyNameAndZone.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyNameAndZone.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPriceModel(UserEventPayloadWithPrice.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPriceModel(
+          UserEventPayloadWithPrice.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCdnEnabledModel(UserEventPayloadWithCdnEnabled.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCdnEnabledModel(
+          UserEventPayloadWithCdnEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewTeamAndNameModel(
-        UserEventPayloadWithNewTeamAndName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewTeamAndName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOwnerNameModel(UserEventPayloadWithOwnerName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOwnerNameModel(
+          UserEventPayloadWithOwnerName.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithDomainIdModel(UserEventPayloadWithDomainId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithDomainIdModel(
+          UserEventPayloadWithDomainId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNameserversModel(
-        UserEventPayloadWithNameservers.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNameservers.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomNameserversModel(
-        UserEventPayloadWithCustomNameservers.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomNameservers.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyDomainModel(UserEventPayloadWithOnlyDomain.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyDomainModel(
+          UserEventPayloadWithOnlyDomain.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithEchModeModel(UserEventPayloadWithEchMode.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithEchModeModel(
+          UserEventPayloadWithEchMode.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyDomainAndZoneModel(
-        UserEventPayloadWithOnlyDomainAndZone.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyDomainAndZone.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousZoneModel(
-        UserEventPayloadWithPreviousZone.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousZone.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithFromIdModel(UserEventPayloadWithFromId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithFromIdModel(
+          UserEventPayloadWithFromId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableDestinationIdModel(
-        UserEventPayloadWithNullableDestinationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableDestinationId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDestinationIdAndNonNullDestinationIdModel(
-        UserEventPayloadWithDestinationIdAndNonNullDestinationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDestinationIdAndNonNullDestinationId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRenewModel(UserEventPayloadWithRenew.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRenewModel(
+          UserEventPayloadWithRenew.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalPriceAndNameModel(
-        UserEventPayloadWithOptionalPriceAndName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalPriceAndName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyNameAndNameModel(
-        UserEventPayloadWithOnlyNameAndName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyNameAndName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithDrainNameModel(UserEventPayloadWithDrainName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithDrainNameModel(
+          UserEventPayloadWithDrainName.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyDrainUrlAndIntegrationNameModel(
-        UserEventPayloadWithOnlyDrainUrlAndIntegrationName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyDrainUrlAndIntegrationName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithSrcImagesModel(UserEventPayloadWithSrcImages.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithSrcImagesModel(
+          UserEventPayloadWithSrcImages.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithTagsModel(UserEventPayloadWithTags.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithTagsModel(
+          UserEventPayloadWithTags.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPathModel(UserEventPayloadWithPath.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPathModel(
+          UserEventPayloadWithPath.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectNameModel(
-        UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndProjectIdAndProjectName
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionIdModel(
-        UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEdgeConfigDigestWithoutEdgeConfigBackupVersionId
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEdgeConfigBackupVersionIdModel(
-        UserEventPayloadWithEdgeConfigBackupVersionId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEdgeConfigBackupVersionId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEdgeConfigSchemaModel(
-        UserEventPayloadWithEdgeConfigSchema.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEdgeConfigSchema.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalEdgeConfigDigestModel(
-        UserEventPayloadWithOptionalEdgeConfigDigest.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalEdgeConfigDigest.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithEdgeConfigModel(UserEventPayloadWithEdgeConfig.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithEdgeConfigModel(
+          UserEventPayloadWithEdgeConfig.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEdgeConfigTokenIdModel(
-        UserEventPayloadWithEdgeConfigTokenId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEdgeConfigTokenId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEdgeConfigTokenIdsModel(
-        UserEventPayloadWithEdgeConfigTokenIds.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEdgeConfigTokenIds.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEmailAndNameModel(
-        UserEventPayloadWithOnlyEmailAndName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEmailAndName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousRuleModel(
-        UserEventPayloadWithPreviousRule.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousRule.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNextRuleModel(UserEventPayloadWithNextRule.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNextRuleModel(
+          UserEventPayloadWithNextRule.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDeletedUidAndEmailDomainModel(
-        UserEventPayloadWithDeletedUidAndEmailDomain.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDeletedUidAndEmailDomain.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentIdModel(
-        UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomEnvironmentSlugsWithoutUpdateDiffWithoutDeploymentId
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsModel(
-        UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugs.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdModel(
-        UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithVisibilityConfigModel(
-        UserEventPayloadWithVisibilityConfig.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithVisibilityConfig.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithApplyToAllCustomEnvironmentsModel(
-        UserEventPayloadWithApplyToAllCustomEnvironments.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithApplyToAllCustomEnvironments.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithEnvIdModel(UserEventPayloadWithEnvId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithEnvIdModel(
+          UserEventPayloadWithEnvId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNewEnvVarModel(UserEventPayloadWithNewEnvVar.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNewEnvVarModel(
+          UserEventPayloadWithNewEnvVar.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableExpiresAtModel(
-        UserEventPayloadWithNullableExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableExpiresAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAtModel(
-        UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithStringScopeAndProjectIdWithoutExpiresAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceConfigVersionAndProjectIdModel(
-        UserEventPayloadWithChoiceConfigVersionAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceConfigVersionAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyConfigVersionModel(
-        UserEventPayloadWithOnlyConfigVersion.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyConfigVersion.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalConfigChangeCountModel(
-        UserEventPayloadWithOptionalConfigChangeCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalConfigChangeCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRestoreModel(UserEventPayloadWithRestore.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRestoreModel(
+          UserEventPayloadWithRestore.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRuleGroupsModel(UserEventPayloadWithRuleGroups.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRuleGroupsModel(
+          UserEventPayloadWithRuleGroups.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithActiveModel(UserEventPayloadWithActive.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithActiveModel(
+          UserEventPayloadWithActive.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConsumerProjectIdModel(
-        UserEventPayloadWithConsumerProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConsumerProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNewOwnerIdModel(UserEventPayloadWithNewOwnerId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNewOwnerIdModel(
+          UserEventPayloadWithNewOwnerId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyActionModel(UserEventPayloadWithOnlyAction.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyActionModel(
+          UserEventPayloadWithOnlyAction.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSourceCreateModel(
-        UserEventPayloadWithSourceCreate.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSourceCreate.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActorAccountIdModel(
-        UserEventPayloadWithActorAccountId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActorAccountId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithFromDeploymentIdModel(
-        UserEventPayloadWithFromDeploymentId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithFromDeploymentId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationIdModel(
-        UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithIntegrationNameWithoutOwnerIdAndConfigurationId
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNewOwnerModel(UserEventPayloadWithNewOwner.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNewOwnerModel(
+          UserEventPayloadWithNewOwner.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConfirmedScopesModel(
-        UserEventPayloadWithConfirmedScopes.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConfirmedScopes.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDestinationTeamIdAndIntegrationModel(
-        UserEventPayloadWithDestinationTeamIdAndIntegration.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDestinationTeamIdAndIntegration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithIntegrationAndOriginTeamIdModel(
-        UserEventPayloadWithIntegrationAndOriginTeamId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithIntegrationAndOriginTeamId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConfigurationsModel(
-        UserEventPayloadWithConfigurations.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConfigurations.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBillingPlanIdModel(
-        UserEventPayloadWithBillingPlanId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBillingPlanId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceProjectIdsModel(
-        UserEventPayloadWithChoiceProjectIds.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceProjectIds.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDatabaseNameModel(
-        UserEventPayloadWithDatabaseName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDatabaseName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadRawCommandsModel(UserEventPayloadRawCommands.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadRawCommandsModel(
+          UserEventPayloadRawCommands.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadListKeysModel(UserEventPayloadListKeys.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadListKeysModel(
+          UserEventPayloadListKeys.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadGetKeysMetadataModel(
-        UserEventPayloadGetKeysMetadata.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadGetKeysMetadata.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadGetKeyDataModel(UserEventPayloadGetKeyData.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadGetKeyDataModel(
+          UserEventPayloadGetKeyData.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithIntegrationNameWithoutConfigurationIdModel(
-        UserEventPayloadWithIntegrationNameWithoutConfigurationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithIntegrationNameWithoutConfigurationId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAlgorithmModel(UserEventPayloadWithAlgorithm.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAlgorithmModel(
+          UserEventPayloadWithAlgorithm.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithManagedByWithoutAlgorithmModel(
-        UserEventPayloadWithManagedByWithoutAlgorithm.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithManagedByWithoutAlgorithm.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalKeyIdModel(
-        UserEventPayloadWithOptionalKeyId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalKeyId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithClientIdAndIssuerIdModel(
-        UserEventPayloadWithClientIdAndIssuerId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithClientIdAndIssuerId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPolicyKeyModel(UserEventPayloadWithPolicyKey.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPolicyKeyModel(
+          UserEventPayloadWithPolicyKey.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableLogDrainUrlModel(
-        UserEventPayloadWithNullableLogDrainUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableLogDrainUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrlModel(
-        UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithLogDrainUrlAndNonNullLogDrainUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithLoginModel(UserEventPayloadWithLogin.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithLoginModel(
+          UserEventPayloadWithLogin.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProviderModel(
-        UserEventPayloadWithOnlyProvider.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProvider.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceFactorsModel(
-        UserEventPayloadWithChoiceFactors.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceFactors.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithToDeploymentIdWithoutFromDeploymentIdModel(
-        UserEventPayloadWithToDeploymentIdWithoutFromDeploymentId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithToDeploymentIdWithoutFromDeploymentId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithInvoiceCollectionModel(
-        UserEventPayloadWithInvoiceCollection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithInvoiceCollection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPeriodsModel(UserEventPayloadWithPeriods.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPeriodsModel(
+          UserEventPayloadWithPeriods.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAllowedIntegrationCountModel(
-        UserEventPayloadWithAllowedIntegrationCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAllowedIntegrationCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSlugAndIdWithoutActionModel(
-        UserEventPayloadWithSlugAndIdWithoutAction.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSlugAndIdWithoutAction.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnablePolyrepoBranchRoutingModel(
-        UserEventPayloadWithEnablePolyrepoBranchRouting.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnablePolyrepoBranchRouting.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyGroupAndProjectModel(
-        UserEventPayloadWithOnlyGroupAndProject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyGroupAndProject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrevProjectModel(
-        UserEventPayloadWithPrevProject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrevProject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAlertIdModel(UserEventPayloadWithAlertId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAlertIdModel(
+          UserEventPayloadWithAlertId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectIdModel(
-        UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProjectNameAndProjectIdAndOptionalProjectId
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAvatarModel(UserEventPayloadWithAvatar.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAvatarModel(
+          UserEventPayloadWithAvatar.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRootTeamIdModel(UserEventPayloadWithRootTeamId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRootTeamIdModel(
+          UserEventPayloadWithRootTeamId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyDirectoryIdAndOrganizationIdModel(
-        UserEventPayloadWithOnlyDirectoryIdAndOrganizationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyDirectoryIdAndOrganizationId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithGroupNameModel(UserEventPayloadWithGroupName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithGroupNameModel(
+          UserEventPayloadWithGroupName.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDirectoryGroupIdWithoutGroupNameModel(
-        UserEventPayloadWithDirectoryGroupIdWithoutGroupName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDirectoryGroupIdWithoutGroupName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCopiedDomainsModel(
-        UserEventPayloadWithCopiedDomains.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCopiedDomains.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnforcedTeamIdsModel(
-        UserEventPayloadWithEnforcedTeamIds.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnforcedTeamIds.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithTeamSlugAndEnabledModel(
-        UserEventPayloadWithTeamSlugAndEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithTeamSlugAndEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyOrganizationIdAndSlugModel(
-        UserEventPayloadWithOnlyOrganizationIdAndSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyOrganizationIdAndSlug.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBillingPlanModel(
-        UserEventPayloadWithBillingPlan.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBillingPlan.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOrganizationSlugModel(
-        UserEventPayloadWithOrganizationSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOrganizationSlug.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithModeOrganizationModel(
-        UserEventPayloadWithModeOrganization.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithModeOrganization.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithSiftRouteModel(UserEventPayloadWithSiftRoute.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithSiftRouteModel(
+          UserEventPayloadWithSiftRoute.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableReasonModel(
-        UserEventPayloadWithNullableReason.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableReason.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBlockReasonWithoutSiftRouteModel(
-        UserEventPayloadWithBlockReasonWithoutSiftRoute.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBlockReasonWithoutSiftRoute.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCauseWithoutBlockReasonWithoutReasonModel(
-        UserEventPayloadWithCauseWithoutBlockReasonWithoutReason.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCauseWithoutBlockReasonWithoutReason.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsModel(
-        UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustificationModel(
-        UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableJustificationAndHeaderNameModel(
-        UserEventPayloadWithNullableJustificationAndHeaderName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableJustificationAndHeaderName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConnectSrcCountModel(
-        UserEventPayloadWithConnectSrcCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConnectSrcCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithApprovalScopeModel(
-        UserEventPayloadWithApprovalScope.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithApprovalScope.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadScriptModel(UserEventPayloadScript.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadScriptModel(
+          UserEventPayloadScript.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadHeaderModel(UserEventPayloadHeader.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadHeaderModel(
+          UserEventPayloadHeader.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadConnectSrcModel(UserEventPayloadConnectSrc.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadConnectSrcModel(
+          UserEventPayloadConnectSrc.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalHeaderNameModel(
-        UserEventPayloadWithOptionalHeaderName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalHeaderName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPatternModel(UserEventPayloadWithPattern.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPatternModel(
+          UserEventPayloadWithPattern.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyNewNameAndOldNameModel(
-        UserEventPayloadWithOnlyNewNameAndOldName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyNewNameAndOldName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConnectorIdModel(
-        UserEventPayloadWithConnectorId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConnectorId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextPassportAndProjectIdModel(
-        UserEventPayloadWithNextPassportAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextPassportAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextPassportAndOnlyNextAndPreviousModel(
-        UserEventPayloadWithNextPassportAndOnlyNextAndPrevious.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextPassportAndOnlyNextAndPrevious.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithIsDowngradeWithoutActorIdModel(
-        UserEventPayloadWithIsDowngradeWithoutActorId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithIsDowngradeWithoutActorId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadAdminWithPlanModel(UserEventPayloadAdminWithPlan.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadAdminWithPlanModel(
+          UserEventPayloadAdminWithPlan.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalEnabledAndCurrencyModel(
-        UserEventPayloadWithOptionalEnabledAndCurrency.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalEnabledAndCurrency.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousPreviewDeploymentSuffixModel(
-        UserEventPayloadWithPreviousPreviewDeploymentSuffix.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousPreviewDeploymentSuffix.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithPreviousTeamSuffixModel(
-        UserEventPayloadAdminWithPreviousTeamSuffix.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithPreviousTeamSuffix.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadNetworkModel(UserEventPayloadNetwork.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadNetworkModel(
+          UserEventPayloadNetwork.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadProjectModel(UserEventPayloadProject.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadProjectModel(
+          UserEventPayloadProject.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpointModel(
-        UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadProjectWithPrivateLinkEndpointWithoutPreviousEndpoint
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadNetworkWithCurrentModel(
-        UserEventPayloadNetworkWithCurrent.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadNetworkWithCurrent.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadProjectWithCurrentModel(
-        UserEventPayloadProjectWithCurrent.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadProjectWithCurrent.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadProjectWithPreviousEndpointModel(
-        UserEventPayloadProjectWithPreviousEndpoint.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadProjectWithPreviousEndpoint.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithBranchModel(UserEventPayloadWithBranch.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithBranchModel(
+          UserEventPayloadWithBranch.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDirectoryListingModel(
-        UserEventPayloadWithDirectoryListing.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDirectoryListing.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrevProjectAnalyticsModel(
-        UserEventPayloadWithPrevProjectAnalytics.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrevProjectAnalytics.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithMapPrevProjectAnalyticsModel(
-        UserEventPayloadWithMapPrevProjectAnalytics.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithMapPrevProjectAnalytics.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithIsEnvVarModel(UserEventPayloadWithIsEnvVar.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithIsEnvVarModel(
+          UserEventPayloadWithIsEnvVar.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalAvatarAndProjectIdModel(
-        UserEventPayloadWithOptionalAvatarAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalAvatarAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAvatarDarkModeModel(
-        UserEventPayloadWithAvatarDarkMode.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAvatarDarkMode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnableAffectedProjectsDeploymentsModel(
-        UserEventPayloadWithEnableAffectedProjectsDeployments.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnableAffectedProjectsDeployments.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnableExternalRewriteCachingModel(
-        UserEventPayloadWithEnableExternalRewriteCaching.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnableExternalRewriteCaching.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMapNextModel(UserEventPayloadWithMapNext.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMapNextModel(
+          UserEventPayloadWithMapNext.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithProductionDeploymentsFastLaneModel(
-        UserEventPayloadWithProductionDeploymentsFastLane.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithProductionDeploymentsFastLane.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSourceFilesOutsideRootDirectoryModel(
-        UserEventPayloadWithSourceFilesOutsideRootDirectory.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSourceFilesOutsideRootDirectory.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextBuildMachineSelectionModel(
-        UserEventPayloadWithNextBuildMachineSelection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextBuildMachineSelection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithWidgetModel(UserEventPayloadWithWidget.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithWidgetModel(
+          UserEventPayloadWithWidget.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCertIdModel(UserEventPayloadWithCertId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCertIdModel(
+          UserEventPayloadWithCertId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithUpdatedModel(UserEventPayloadWithUpdated.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithUpdatedModel(
+          UserEventPayloadWithUpdated.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectAndTeamModel(
-        UserEventPayloadWithOnlyProjectAndTeam.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProjectAndTeam.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectNameModel(
-        UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActionDisabledWithoutIsEnvVarModel(
-        UserEventPayloadWithActionDisabledWithoutIsEnvVar.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActionDisabledWithoutIsEnvVar.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyNameAndOwnerIdModel(
-        UserEventPayloadWithOnlyNameAndOwnerId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyNameAndOwnerId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithElasticConcurrencyEnabledModel(
-        UserEventPayloadWithElasticConcurrencyEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithElasticConcurrencyEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAutoAssignCustomDomainsModel(
-        UserEventPayloadWithAutoAssignCustomDomains.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAutoAssignCustomDomains.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviewDeploymentsEnabledModel(
-        UserEventPayloadWithPreviewDeploymentsEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviewDeploymentsEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextBranchMatcherModel(
-        UserEventPayloadWithNextBranchMatcher.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextBranchMatcher.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnableSchedulesByDefaultModel(
-        UserEventPayloadWithEnableSchedulesByDefault.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnableSchedulesByDefault.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalEnableSchedulesByDefaultModel(
-        UserEventPayloadWithOptionalEnableSchedulesByDefault.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalEnableSchedulesByDefault.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNextModel(
-        UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomEnvironmentIdWithoutEnableSchedulesByDefaultWithoutNext
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnableFunctionsBetaModel(
-        UserEventPayloadWithEnableFunctionsBeta.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnableFunctionsBeta.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextFunctionDefaultTimeoutModel(
-        UserEventPayloadWithNextFunctionDefaultTimeout.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextFunctionDefaultTimeout.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextFunctionDefaultMemoryTypeModel(
-        UserEventPayloadWithNextFunctionDefaultMemoryType.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextFunctionDefaultMemoryType.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextFunctionDefaultRegionsModel(
-        UserEventPayloadWithNextFunctionDefaultRegions.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextFunctionDefaultRegions.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextFunctionZeroConfigFailoverModel(
-        UserEventPayloadWithNextFunctionZeroConfigFailover.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextFunctionZeroConfigFailover.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviewDeploymentSuffixModel(
-        UserEventPayloadWithPreviewDeploymentSuffix.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviewDeploymentSuffix.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewProjectNameAndProjectIdModel(
-        UserEventPayloadWithNewProjectNameAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewProjectNameAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextGitProviderModel(
-        UserEventPayloadWithNextGitProvider.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextGitProvider.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithGitRepoIdModel(UserEventPayloadWithGitRepoId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithGitRepoIdModel(
+          UserEventPayloadWithGitRepoId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnPullRequestModel(
-        UserEventPayloadWithOnPullRequest.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnPullRequest.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnCommitModel(UserEventPayloadWithOnCommit.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnCommitModel(
+          UserEventPayloadWithOnCommit.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdModel(
-        UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectId
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCreateDeploymentsModel(
-        UserEventPayloadWithCreateDeployments.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCreateDeployments.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableRequireVerifiedCommitsModel(
-        UserEventPayloadWithNullableRequireVerifiedCommits.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableRequireVerifiedCommits.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyRequireVerifiedCommitsModel(
-        UserEventPayloadWithOnlyRequireVerifiedCommits.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyRequireVerifiedCommits.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyDisableRepositoryDispatchEventsModel(
-        UserEventPayloadWithOnlyDisableRepositoryDispatchEvents.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyDisableRepositoryDispatchEvents.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithGitCommitStatusModel(
-        UserEventPayloadWithGitCommitStatus.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithGitCommitStatus.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithGitLFSModel(UserEventPayloadWithGitLFS.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithGitLFSModel(
+          UserEventPayloadWithGitLFS.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConsolidatedGitCommitStatusModel(
-        UserEventPayloadWithConsolidatedGitCommitStatus.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConsolidatedGitCommitStatus.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextCommandForIgnoringBuildStepModel(
-        UserEventPayloadWithNextCommandForIgnoringBuildStep.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextCommandForIgnoringBuildStep.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithGitBranchModel(UserEventPayloadWithGitBranch.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithGitBranchModel(
+          UserEventPayloadWithGitBranch.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalRedirectAndTargetModel(
-        UserEventPayloadWithOptionalRedirectAndTarget.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalRedirectAndTarget.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOldProjectIdModel(
-        UserEventPayloadWithOldProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOldProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalRedirectWithoutTargetModel(
-        UserEventPayloadWithOptionalRedirectWithoutTarget.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalRedirectWithoutTarget.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithProjectsModel(UserEventPayloadWithProjects.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithProjectsModel(
+          UserEventPayloadWithProjects.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrevConfiguredByModel(
-        UserEventPayloadWithPrevConfiguredBy.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrevConfiguredBy.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableProjectMembershipModel(
-        UserEventPayloadWithNullableProjectMembership.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableProjectMembership.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectModel(
-        UserEventPayloadWithOnlyProject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRemovedMembershipModel(
-        UserEventPayloadWithRemovedMembership.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRemovedMembership.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithProjectMembershipPreviousRoleModel(
-        UserEventPayloadWithProjectMembershipPreviousRole.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithProjectMembershipPreviousRole.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOriginAccountNameAndNewProjectNameModel(
-        UserEventPayloadWithOriginAccountNameAndNewProjectName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOriginAccountNameAndNewProjectName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableDestinationAccountNameModel(
-        UserEventPayloadWithNullableDestinationAccountName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableDestinationAccountName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDestinationAccountIdModel(
-        UserEventPayloadWithDestinationAccountId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDestinationAccountId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousProjectNameAndDestinationAccountNameModel(
-        UserEventPayloadWithPreviousProjectNameAndDestinationAccountName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousProjectNameAndDestinationAccountName
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSourceAndProjectNameAndProjectIdModel(
-        UserEventPayloadWithSourceAndProjectNameAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSourceAndProjectNameAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOldOptionsAllowlistModel(
-        UserEventPayloadWithOldOptionsAllowlist.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOldOptionsAllowlist.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceOldPasswordProtectionModel(
-        UserEventPayloadWithChoiceOldPasswordProtection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceOldPasswordProtection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectIdModel(
-        UserEventPayloadWithOnlyProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyExpiresAtAndProjectIdModel(
-        UserEventPayloadWithOnlyExpiresAtAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyExpiresAtAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithReasonCodeBudgetReachedModel(
-        UserEventPayloadWithReasonCodeBudgetReached.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithReasonCodeBudgetReached.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConsentAndProjectNameModel(
-        UserEventPayloadWithConsentAndProjectName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConsentAndProjectName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithProjectAccountIdModel(
-        UserEventPayloadWithProjectAccountId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithProjectAccountId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutActionModel(
-        UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutAction.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithTargetDeploymentIdWithoutNewTargetPercentageWithoutAction
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNewTargetPercentageModel(
-        UserEventPayloadWithNewTargetPercentage.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNewTargetPercentage.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithStringActionModel(
-        UserEventPayloadWithStringAction.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithStringAction.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextDeploymentSourcesAndProjectIdModel(
-        UserEventPayloadWithNextDeploymentSourcesAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextDeploymentSourcesAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithFailoverRegionsModel(
-        UserEventPayloadWithFailoverRegions.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithFailoverRegions.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextIssuerModeModel(
-        UserEventPayloadWithNextIssuerMode.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextIssuerMode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomerSupportCodeVisibilityModel(
-        UserEventPayloadWithCustomerSupportCodeVisibility.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomerSupportCodeVisibility.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithGitForkProtectionModel(
-        UserEventPayloadWithGitForkProtection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithGitForkProtection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithProtectedSourcemapsModel(
-        UserEventPayloadWithProtectedSourcemaps.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithProtectedSourcemaps.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithInheritDeploymentProtectionModel(
-        UserEventPayloadWithInheritDeploymentProtection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithInheritDeploymentProtection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPublicSourceModel(
-        UserEventPayloadWithPublicSource.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPublicSource.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextExpirationModel(
-        UserEventPayloadWithNextExpiration.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextExpiration.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextSkewProtectionBoundaryAtModel(
-        UserEventPayloadWithNextSkewProtectionBoundaryAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextSkewProtectionBoundaryAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextSkewProtectionMaxAgeModel(
-        UserEventPayloadWithNextSkewProtectionMaxAge.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextSkewProtectionMaxAge.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextSkewProtectionAllowedDomainsModel(
-        UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceOldSsoProtectionModel(
-        UserEventPayloadWithChoiceOldSsoProtection.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceOldSsoProtection.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextProjectModel(
-        UserEventPayloadWithNextProject.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextProject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAddedAddressesModel(
-        UserEventPayloadWithAddedAddresses.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAddedAddresses.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAddedProjectsModel(
-        UserEventPayloadWithAddedProjects.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAddedProjects.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedModel(
-        UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReached.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReached.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPrevProjectWebAnalyticsModel(
-        UserEventPayloadWithPrevProjectWebAnalytics.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPrevProjectWebAnalytics.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithGitProviderGroupDescriptorModel(
-        UserEventPayloadWithGitProviderGroupDescriptor.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithGitProviderGroupDescriptor.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConnectionTypeModel(
-        UserEventPayloadWithConnectionType.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConnectionType.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreatedModel(
-        UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreated.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithConnectionIdWithoutKeyIdWithoutCreated
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithCreatedModel(
-        UserEventPayloadAdminWithCreated.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithCreated.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithKeyIdWithoutSigningEnabledModel(
-        UserEventPayloadAdminWithKeyIdWithoutSigningEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithKeyIdWithoutSigningEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithSigningEnabledModel(
-        UserEventPayloadAdminWithSigningEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithSigningEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSandboxNameModel(
-        UserEventPayloadWithSandboxName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSandboxName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDriveNameWithoutSnapshotIdModel(
-        UserEventPayloadWithDriveNameWithoutSnapshotId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDriveNameWithoutSnapshotId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSnapshotNameModel(
-        UserEventPayloadWithSnapshotName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSnapshotName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithTargetRegionsModel(
-        UserEventPayloadWithTargetRegions.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithTargetRegions.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithSandboxIdModel(UserEventPayloadWithSandboxId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithSandboxIdModel(
+          UserEventPayloadWithSandboxId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithInstancesModel(UserEventPayloadWithInstances.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithInstancesModel(
+          UserEventPayloadWithInstances.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEmailAndVerifiedModel(
-        UserEventPayloadWithOnlyEmailAndVerified.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEmailAndVerified.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithVerifiedModel(
-        UserEventPayloadAdminWithVerified.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithVerified.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyEmailModel(UserEventPayloadWithOnlyEmail.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyEmailModel(
+          UserEventPayloadWithOnlyEmail.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithUidModel(UserEventPayloadWithUid.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithUidModel(
+          UserEventPayloadWithUid.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOldNameAndUidModel(
-        UserEventPayloadWithOldNameAndUid.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOldNameAndUid.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithFirstEnabledAtModel(
-        UserEventPayloadWithFirstEnabledAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithFirstEnabledAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithBioModel(UserEventPayloadWithBio.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithBioModel(
+          UserEventPayloadWithBio.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMaxModel(UserEventPayloadWithMax.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMaxModel(
+          UserEventPayloadWithMax.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithObjectListFactorsModel(
-        UserEventPayloadWithObjectListFactors.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithObjectListFactors.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBitbucketNameModel(
-        UserEventPayloadWithBitbucketName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBitbucketName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithZeitAccountAndGithubLoginModel(
-        UserEventPayloadWithZeitAccountAndGithubLogin.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithZeitAccountAndGithubLogin.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithGitlabNameModel(UserEventPayloadWithGitlabName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithGitlabNameModel(
+          UserEventPayloadWithGitlabName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSampleRatePercentModel(
-        UserEventPayloadWithSampleRatePercent.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSampleRatePercent.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBudgetBudgetItemModel(
-        UserEventPayloadWithBudgetBudgetItem.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBudgetBudgetItem.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudgetModel(
-        UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithWebhookUrlAndBudgetWithoutPrevBudget.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrlModel(
-        UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithBudgetCreatedAtWithoutWebhookUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPrevBudgetModel(UserEventPayloadWithPrevBudget.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPrevBudgetModel(
+          UserEventPayloadWithPrevBudget.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithWebhookUrlWithoutBudgetModel(
-        UserEventPayloadWithWebhookUrlWithoutBudget.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithWebhookUrlWithoutBudget.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithStoreTypeModel(UserEventPayloadWithStoreType.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithStoreTypeModel(
+          UserEventPayloadWithStoreType.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithOnlyStoreModel(UserEventPayloadWithOnlyStore.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithOnlyStoreModel(
+          UserEventPayloadWithOnlyStore.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithDestinationTeamIdAndStoreModel(
-        UserEventPayloadWithDestinationTeamIdAndStore.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithDestinationTeamIdAndStore.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOriginTeamIdAndStoreModel(
-        UserEventPayloadWithOriginTeamIdAndStore.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOriginTeamIdAndStore.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAccessWithoutLockedModel(
-        UserEventPayloadWithAccessWithoutLocked.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAccessWithoutLocked.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyStoreAndOwnerIdModel(
-        UserEventPayloadWithOnlyStoreAndOwnerId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyStoreAndOwnerId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithLockedModel(UserEventPayloadWithLocked.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithLockedModel(
+          UserEventPayloadWithLocked.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCaseNumberModel(UserEventPayloadWithCaseNumber.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCaseNumberModel(
+          UserEventPayloadWithCaseNumber.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlySlugAndSlugModel(
-        UserEventPayloadWithOnlySlugAndSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlySlugAndSlug.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextIncludeDraftsModel(
-        UserEventPayloadWithNextIncludeDrafts.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextIncludeDrafts.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithTrialCreditsIssuedAtModel(
-        UserEventPayloadWithTrialCreditsIssuedAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithTrialCreditsIssuedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithIdWithoutElevatedScopeCount(
-        UserEventPayloadWithEventIdWithoutElevatedScopeCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEventIdWithoutElevatedScopeCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithElevatedScopeCountModel(
-        UserEventPayloadWithElevatedScopeCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithElevatedScopeCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextAutoApprovalModel(
-        UserEventPayloadWithNextAutoApproval.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextAutoApproval.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNextBasicModel(UserEventPayloadWithNextBasic.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNextBasicModel(
+          UserEventPayloadWithNextBasic.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithByModel(UserEventPayloadWithBy.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithByModel(
+          UserEventPayloadWithBy.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadOrganizationWithEnabledModel(
-        UserEventPayloadOrganizationWithEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadOrganizationWithEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPreviousModel(
-        UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPrevious.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextDeploymentSourcesAndOnlyNextAndPrevious
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEnabledAndDomainModel(
-        UserEventPayloadWithOnlyEnabledAndDomain.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEnabledAndDomain.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableEnabledModel(
-        UserEventPayloadWithNullableEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnabledDefaultForceModel(
-        UserEventPayloadWithEnabledDefaultForce.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnabledDefaultForce.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEmailDomainModel(
-        UserEventPayloadWithOnlyEmailDomain.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEmailDomain.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithInviteIdsModel(UserEventPayloadWithInviteIds.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithInviteIdsModel(
+          UserEventPayloadWithInviteIds.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithInvitationRoleModel(
-        UserEventPayloadWithInvitationRole.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithInvitationRole.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithGitUsernameAndTeamIdModel(
-        UserEventPayloadWithGitUsernameAndTeamId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithGitUsernameAndTeamId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNullableGitUsernameModel(
-        UserEventPayloadWithNullableGitUsername.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNullableGitUsername.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithNewPlanModel(UserEventPayloadWithNewPlan.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithNewPlanModel(
+          UserEventPayloadWithNewPlan.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEntitlementAnd(
-        UserEventPayloadWithOnlyEntitlementAndUser.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEntitlementAndUser.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousCanceledAtModel(
-        UserEventPayloadWithPreviousCanceledAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousCanceledAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithInvitedByModel(UserEventPayloadWithInvitedBy.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithInvitedByModel(
+          UserEventPayloadWithInvitedBy.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRequestedTeamNameModel(
-        UserEventPayloadWithRequestedTeamName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRequestedTeamName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPreviousRoleModel(
-        UserEventPayloadWithPreviousRole.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPreviousRole.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAuthorizedModel(UserEventPayloadWithAuthorized.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAuthorizedModel(
+          UserEventPayloadWithAuthorized.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEnforcedModel(
-        UserEventPayloadWithOnlyEnforced.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEnforced.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMaxUsesModel(UserEventPayloadWithMaxUses.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMaxUsesModel(
+          UserEventPayloadWithMaxUses.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyPublicIdAndNameModel(
-        UserEventPayloadWithOnlyPublicIdAndName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyPublicIdAndName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextConcurrentBuildsModel(
-        UserEventPayloadWithNextConcurrentBuilds.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextConcurrentBuilds.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithTrialModel(UserEventPayloadWithTrial.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithTrialModel(
+          UserEventPayloadWithTrial.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithConvertedFromTrialModel(
-        UserEventPayloadWithConvertedFromTrial.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithConvertedFromTrial.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithInviteCodeModel(UserEventPayloadWithInviteCode.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithInviteCodeModel(
+          UserEventPayloadWithInviteCode.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyNameAndOptionalNameModel(
-        UserEventPayloadWithOnlyNameAndOptionalName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyNameAndOptionalName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadAdminWithNameModel(UserEventPayloadAdminWithName.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadAdminWithNameModel(
+          UserEventPayloadAdminWithName.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithVersionModel(UserEventPayloadWithVersion.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithVersionModel(
+          UserEventPayloadWithVersion.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyConsentModel(
-        UserEventPayloadWithOnlyConsent.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyConsent.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRemoteCachingModel(
-        UserEventPayloadWithRemoteCaching.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRemoteCaching.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyDeletedCountModel(
-        UserEventPayloadWithOnlyDeletedCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyDeletedCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithEnabledDefaultAndOnlyEnabledModel(
-        UserEventPayloadWithEnabledDefaultAndOnlyEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithEnabledDefaultAndOnlyEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithScopeDashboardModel(
-        UserEventPayloadWithScopeDashboard.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithScopeDashboard.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithChoiceMapNextModel(
-        UserEventPayloadWithChoiceMapNext.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithChoiceMapNext.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithIpsModel(UserEventPayloadWithIps.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithIpsModel(
+          UserEventPayloadWithIps.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithTokenTypesModel(UserEventPayloadWithTokenTypes.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithTokenTypesModel(
+          UserEventPayloadWithTokenTypes.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithExportIdModel(UserEventPayloadWithExportId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithExportIdModel(
+          UserEventPayloadWithExportId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithFileIdModel(UserEventPayloadWithFileId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithFileIdModel(
+          UserEventPayloadWithFileId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlySlugAndOptionalSlugModel(
-        UserEventPayloadWithOnlySlugAndOptionalSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlySlugAndOptionalSlug.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadAdminWithSlugModel(UserEventPayloadAdminWithSlug.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadAdminWithSlugModel(
+          UserEventPayloadAdminWithSlug.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithSamplingModel(UserEventPayloadWithSampling.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithSamplingModel(
+          UserEventPayloadWithSampling.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadLimitsExceededModel(UserEventPayloadLimitsExceeded.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadLimitsExceededModel(
+          UserEventPayloadLimitsExceeded.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyOrganizationIdModel(
-        UserEventPayloadWithOnlyOrganizationId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyOrganizationId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithTeamIdsModel(UserEventPayloadWithTeamIds.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithTeamIdsModel(
+          UserEventPayloadWithTeamIds.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalTeamNameModel(
-        UserEventPayloadWithOptionalTeamName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalTeamName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRecoveryCodesModel(
-        UserEventPayloadWithRecoveryCodes.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRecoveryCodes.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyUsernameAndDeletedAtModel(
-        UserEventPayloadWithOnlyUsernameAndDeletedAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyUsernameAndDeletedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithDeletedAtModel(
-        UserEventPayloadAdminWithDeletedAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithDeletedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyUsernameModel(
-        UserEventPayloadWithOnlyUsername.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyUsername.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyTeamNameAndTeamNameModel(
-        UserEventPayloadWithOnlyTeamNameAndTeamName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyTeamNameAndTeamName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyTeamIdAndTeamNameModel(
-        UserEventPayloadWithOnlyTeamIdAndTeamName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyTeamIdAndTeamName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedModel(
-        UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPrevented
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithOnlyActorIdAndActorTypeModel(
-        UserEventPayloadAdminWithOnlyActorIdAndActorType.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithOnlyActorIdAndActorType.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithEnabledModel(
-        UserEventPayloadAdminWithEnabled.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithAutoBlockPreventedModel(
-        UserEventPayloadAdminWithAutoBlockPrevented.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithAutoBlockPrevented.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMethodModel(UserEventPayloadWithMethod.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMethodModel(
+          UserEventPayloadWithMethod.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithAllowedMethodsModel(
-        UserEventPayloadWithAllowedMethods.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithAllowedMethods.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActionAddPasskeyModel(
-        UserEventPayloadWithActionAddPasskey.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActionAddPasskey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithMethodPasskeyModel(
-        UserEventPayloadWithMethodPasskey.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithMethodPasskey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRemainingModel(UserEventPayloadWithRemaining.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRemainingModel(
+          UserEventPayloadWithRemaining.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMfaEnabledModel(UserEventPayloadWithMfaEnabled.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMfaEnabledModel(
+          UserEventPayloadWithMfaEnabled.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithMfaModel(UserEventPayloadWithMfa.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithMfaModel(
+          UserEventPayloadWithMfa.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithTotpVerifiedModel(
-        UserEventPayloadWithTotpVerified.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithTotpVerified.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousModel(
-        UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPrevious.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadGoogleModel(UserEventPayloadGoogle.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadGoogleModel(
+          UserEventPayloadGoogle.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyEmailAndPrevEmailModel(
-        UserEventPayloadWithOnlyEmailAndPrevEmail.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyEmailAndPrevEmail.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithPrevEmailModel(
-        UserEventPayloadAdminWithPrevEmail.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithPrevEmail.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadAdminWithUsernameWithoutDeletedAtModel(
-        UserEventPayloadAdminWithUsernameWithoutDeletedAt.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadAdminWithUsernameWithoutDeletedAt.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryNameModel(
-        UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndRepositoryName
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithDigestModel(UserEventPayloadWithDigest.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithDigestModel(
+          UserEventPayloadWithDigest.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithReferenceWithoutDigestModel(
-        UserEventPayloadWithReferenceWithoutDigest.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithReferenceWithoutDigest.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSharedWithTeamSlugModel(
-        UserEventPayloadWithSharedWithTeamSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSharedWithTeamSlug.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlugModel(
-        UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithSharedWithTeamIdWithoutSharedWithTeamSlug
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPublicModel(UserEventPayloadWithPublic.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPublicModel(
+          UserEventPayloadWithPublic.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithRemovedTeamIdsModel(
-        UserEventPayloadWithRemovedTeamIds.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithRemovedTeamIds.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithStringRuleNameModel(
-        UserEventPayloadWithStringRuleName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithStringRuleName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithNextProjectCountModel(
-        UserEventPayloadWithNextProjectCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithNextProjectCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithCustomAlertTitleModel(
-        UserEventPayloadWithCustomAlertTitle.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithCustomAlertTitle.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithCiEnabledModel(UserEventPayloadWithCiEnabled.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithCiEnabledModel(
+          UserEventPayloadWithCiEnabled.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithProtectedProjectCountModel(
-        UserEventPayloadWithProtectedProjectCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithProtectedProjectCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPeeringAccountIdModel(
-        UserEventPayloadWithPeeringAccountId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPeeringAccountId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithPeeringNameWithoutNewNameModel(
-        UserEventPayloadWithPeeringNameWithoutNewName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithPeeringNameWithoutNewName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOptionalNewNameModel(
-        UserEventPayloadWithOptionalNewName.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOptionalNewName.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithTierModel(UserEventPayloadWithTier.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithTierModel(
+          UserEventPayloadWithTier.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyIdAndUrlModel(
-        UserEventPayloadWithOnlyIdAndUrl.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyIdAndUrl.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithOnlyChatIdAndChatTitleModel(
-        UserEventPayloadWithOnlyChatIdAndChatTitle.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyChatIdAndChatTitle.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithEventsModel(UserEventPayloadWithEvents.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithEventsModel(
+          UserEventPayloadWithEvents.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithMessageIdAndChatTitleModel(
-        UserEventPayloadWithMessageIdAndChatTitle.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithMessageIdAndChatTitle.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithRunIdModel(UserEventPayloadWithRunId.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithRunIdModel(
+          UserEventPayloadWithRunId.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    try { return UserEventPayloadVcrModel(UserEventPayloadVcr.fromJson(json as Map<String, dynamic>)); } catch (_) {}
+    try {
+      return UserEventPayloadVcrModel(
+          UserEventPayloadVcr.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
     try {
       return UserEventPayloadWithOnlyDomainAndProjectIdModel(
-        UserEventPayloadWithOnlyDomainAndProjectId.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithOnlyDomainAndProjectId.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithPolicyModel(UserEventPayloadWithPolicy.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithPolicyModel(
+          UserEventPayloadWithPolicy.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
-      return UserEventPayloadWithAfterModel(UserEventPayloadWithAfter.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadWithAfterModel(
+          UserEventPayloadWithAfter.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    try { return UserEventPayloadV0Model(UserEventPayloadV0.fromJson(json as Map<String, dynamic>)); } catch (_) {}
     try {
-      return UserEventPayloadLogoutModel(UserEventPayloadLogout.fromJson(json as Map<String, dynamic>));
+      return UserEventPayloadV0Model(
+          UserEventPayloadV0.fromJson(json as Map<String, dynamic>));
+    } catch (_) {}
+    try {
+      return UserEventPayloadLogoutModel(
+          UserEventPayloadLogout.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return UserEventPayloadWithActorTokenIdAndDeletedCountModel(
-        UserEventPayloadWithActorTokenIdAndDeletedCount.fromJson(json as Map<String, dynamic>)
-      );
+          UserEventPayloadWithActorTokenIdAndDeletedCount.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UserEventPayload");
   }

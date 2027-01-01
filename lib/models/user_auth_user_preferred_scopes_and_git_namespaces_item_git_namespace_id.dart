@@ -3,25 +3,38 @@
 
 part of 'user.dart';
 
-sealed class AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId extends SdkUnion {
+sealed class AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId
+    extends SdkUnion {
   const AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId();
-  factory AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId.fromJson(Object? json) {
-    if (json is String) { return AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdString(json); }
-    if (json is num) { return AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId");
+  factory AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdString(
+          json);
+    }
+    if (json is num) {
+      return AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId");
   }
 }
 
 final class AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdString
-  extends AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId {
+    extends AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId {
   final String value;
-  const AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdString(this.value);
-  @override Object? toJson() => value;
+  const AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdDouble
-  extends AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId {
+    extends AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId {
   final double value;
-  const AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdDouble(this.value);
-  @override Object? toJson() => value;
+  const AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

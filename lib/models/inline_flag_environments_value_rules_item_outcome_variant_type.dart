@@ -7,16 +7,21 @@ part of 'inline.dart';
 enum FlagEnvironmentsValueRulesItemOutcomeVariantType {
   variant;
 
-  static FlagEnvironmentsValueRulesItemOutcomeVariantType fromJson(String value) {
+  static FlagEnvironmentsValueRulesItemOutcomeVariantType fromJson(
+      String value) {
     switch (value) {
-      case 'variant': return FlagEnvironmentsValueRulesItemOutcomeVariantType.variant;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueRulesItemOutcomeVariantType: $value');
+      case 'variant':
+        return FlagEnvironmentsValueRulesItemOutcomeVariantType.variant;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueRulesItemOutcomeVariantType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueRulesItemOutcomeVariantType.variant: return 'variant';
+      case FlagEnvironmentsValueRulesItemOutcomeVariantType.variant:
+        return 'variant';
     }
   }
 
@@ -25,25 +30,29 @@ enum FlagEnvironmentsValueRulesItemOutcomeVariantType {
 }
 
 final class FlagEnvironmentsValueRulesItemOutcomeSplitBaseType {
-
   final String value;
 
   const FlagEnvironmentsValueRulesItemOutcomeSplitBaseType._(this.value);
 
-  factory FlagEnvironmentsValueRulesItemOutcomeSplitBaseType.fromJson(String value) =>
-    FlagEnvironmentsValueRulesItemOutcomeSplitBaseType._(value);
+  factory FlagEnvironmentsValueRulesItemOutcomeSplitBaseType.fromJson(
+          String value) =>
+      FlagEnvironmentsValueRulesItemOutcomeSplitBaseType._(value);
 
-  static const entity = FlagEnvironmentsValueRulesItemOutcomeSplitBaseType._('entity');
+  static const entity =
+      FlagEnvironmentsValueRulesItemOutcomeSplitBaseType._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is FlagEnvironmentsValueRulesItemOutcomeSplitBaseType && other.value == value;
+  bool operator ==(Object other) =>
+      other is FlagEnvironmentsValueRulesItemOutcomeSplitBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum FlagEnvironmentsValueRulesItemOutcomeSplitType {
@@ -51,14 +60,18 @@ enum FlagEnvironmentsValueRulesItemOutcomeSplitType {
 
   static FlagEnvironmentsValueRulesItemOutcomeSplitType fromJson(String value) {
     switch (value) {
-      case 'split': return FlagEnvironmentsValueRulesItemOutcomeSplitType.split;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueRulesItemOutcomeSplitType: $value');
+      case 'split':
+        return FlagEnvironmentsValueRulesItemOutcomeSplitType.split;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueRulesItemOutcomeSplitType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueRulesItemOutcomeSplitType.split: return 'split';
+      case FlagEnvironmentsValueRulesItemOutcomeSplitType.split:
+        return 'split';
     }
   }
 
@@ -67,41 +80,49 @@ enum FlagEnvironmentsValueRulesItemOutcomeSplitType {
 }
 
 final class FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType {
-
   final String value;
 
   const FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType._(this.value);
 
-  factory FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType.fromJson(String value) =>
-    FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType._(value);
+  factory FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType.fromJson(
+          String value) =>
+      FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType._(value);
 
-  static const entity = FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType._('entity');
+  static const entity =
+      FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType && other.value == value;
+      other is FlagEnvironmentsValueRulesItemOutcomeRolloutBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum FlagEnvironmentsValueRulesItemOutcomeRolloutType {
   rollout;
 
-  static FlagEnvironmentsValueRulesItemOutcomeRolloutType fromJson(String value) {
+  static FlagEnvironmentsValueRulesItemOutcomeRolloutType fromJson(
+      String value) {
     switch (value) {
-      case 'rollout': return FlagEnvironmentsValueRulesItemOutcomeRolloutType.rollout;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueRulesItemOutcomeRolloutType: $value');
+      case 'rollout':
+        return FlagEnvironmentsValueRulesItemOutcomeRolloutType.rollout;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueRulesItemOutcomeRolloutType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueRulesItemOutcomeRolloutType.rollout: return 'rollout';
+      case FlagEnvironmentsValueRulesItemOutcomeRolloutType.rollout:
+        return 'rollout';
     }
   }
 
@@ -112,16 +133,21 @@ enum FlagEnvironmentsValueRulesItemOutcomeRolloutType {
 enum FlagEnvironmentsValueRulesItemOutcomeExperimentType {
   experiment;
 
-  static FlagEnvironmentsValueRulesItemOutcomeExperimentType fromJson(String value) {
+  static FlagEnvironmentsValueRulesItemOutcomeExperimentType fromJson(
+      String value) {
     switch (value) {
-      case 'experiment': return FlagEnvironmentsValueRulesItemOutcomeExperimentType.experiment;
-      default: throw ArgumentError('Unknown FlagEnvironmentsValueRulesItemOutcomeExperimentType: $value');
+      case 'experiment':
+        return FlagEnvironmentsValueRulesItemOutcomeExperimentType.experiment;
+      default:
+        throw ArgumentError(
+            'Unknown FlagEnvironmentsValueRulesItemOutcomeExperimentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case FlagEnvironmentsValueRulesItemOutcomeExperimentType.experiment: return 'experiment';
+      case FlagEnvironmentsValueRulesItemOutcomeExperimentType.experiment:
+        return 'experiment';
     }
   }
 
@@ -130,33 +156,36 @@ enum FlagEnvironmentsValueRulesItemOutcomeExperimentType {
 }
 
 final class FlagJSONValuePreset {
-
   final bool value;
 
   const FlagJSONValuePreset._(this.value);
 
-  factory FlagJSONValuePreset.fromJson(bool value) => FlagJSONValuePreset._(value);
+  factory FlagJSONValuePreset.fromJson(bool value) =>
+      FlagJSONValuePreset._(value);
 
   static const false_ = FlagJSONValuePreset._(false);
   static const true_ = FlagJSONValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagJSONValuePreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagJSONValuePreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagsSdkKeyWithSecretsType {
-
   final String value;
 
   const FlagsSdkKeyWithSecretsType._(this.value);
 
-  factory FlagsSdkKeyWithSecretsType.fromJson(String value) => FlagsSdkKeyWithSecretsType._(value);
+  factory FlagsSdkKeyWithSecretsType.fromJson(String value) =>
+      FlagsSdkKeyWithSecretsType._(value);
 
   static const client = FlagsSdkKeyWithSecretsType._('client');
   static const mobile = FlagsSdkKeyWithSecretsType._('mobile');
@@ -164,33 +193,39 @@ final class FlagsSdkKeyWithSecretsType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagsSdkKeyWithSecretsType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagsSdkKeyWithSecretsType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FlagVariantsItemValuePreset {
-
   final bool value;
 
   const FlagVariantsItemValuePreset._(this.value);
 
-  factory FlagVariantsItemValuePreset.fromJson(bool value) => FlagVariantsItemValuePreset._(value);
+  factory FlagVariantsItemValuePreset.fromJson(bool value) =>
+      FlagVariantsItemValuePreset._(value);
 
   static const false_ = FlagVariantsItemValuePreset._(false);
   static const true_ = FlagVariantsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FlagVariantsItemValuePreset && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FlagVariantsItemValuePreset && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum ForbiddenCode {
@@ -198,14 +233,17 @@ enum ForbiddenCode {
 
   static ForbiddenCode fromJson(String value) {
     switch (value) {
-      case 'forbidden': return ForbiddenCode.forbidden;
-      default: throw ArgumentError('Unknown ForbiddenCode: $value');
+      case 'forbidden':
+        return ForbiddenCode.forbidden;
+      default:
+        throw ArgumentError('Unknown ForbiddenCode: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ForbiddenCode.forbidden: return 'forbidden';
+      case ForbiddenCode.forbidden:
+        return 'forbidden';
     }
   }
 
@@ -214,7 +252,6 @@ enum ForbiddenCode {
 }
 
 final class ForbiddenStatus {
-
   final int value;
 
   const ForbiddenStatus._(this.value);
@@ -225,27 +262,37 @@ final class ForbiddenStatus {
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ForbiddenStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ForbiddenStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetAliasResponseProtectionBypassValueShareableLinkScope {
   shareableLink;
 
-  static GetAliasResponseProtectionBypassValueShareableLinkScope fromJson(String value) {
+  static GetAliasResponseProtectionBypassValueShareableLinkScope fromJson(
+      String value) {
     switch (value) {
-      case 'shareable-link': return GetAliasResponseProtectionBypassValueShareableLinkScope.shareableLink;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueShareableLinkScope: $value');
+      case 'shareable-link':
+        return GetAliasResponseProtectionBypassValueShareableLinkScope
+            .shareableLink;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueShareableLinkScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueShareableLinkScope.shareableLink: return 'shareable-link';
+      case GetAliasResponseProtectionBypassValueShareableLinkScope
+            .shareableLink:
+        return 'shareable-link';
     }
   }
 
@@ -254,26 +301,31 @@ enum GetAliasResponseProtectionBypassValueShareableLinkScope {
 }
 
 final class GetAliasResponseProtectionBypassValueUserAccess {
-
   final String value;
 
   const GetAliasResponseProtectionBypassValueUserAccess._(this.value);
 
-  factory GetAliasResponseProtectionBypassValueUserAccess.fromJson(String value) =>
-    GetAliasResponseProtectionBypassValueUserAccess._(value);
+  factory GetAliasResponseProtectionBypassValueUserAccess.fromJson(
+          String value) =>
+      GetAliasResponseProtectionBypassValueUserAccess._(value);
 
-  static const granted = GetAliasResponseProtectionBypassValueUserAccess._('granted');
-  static const requested = GetAliasResponseProtectionBypassValueUserAccess._('requested');
+  static const granted =
+      GetAliasResponseProtectionBypassValueUserAccess._('granted');
+  static const requested =
+      GetAliasResponseProtectionBypassValueUserAccess._('requested');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetAliasResponseProtectionBypassValueUserAccess && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetAliasResponseProtectionBypassValueUserAccess &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetAliasResponseProtectionBypassValueUserScope {
@@ -281,14 +333,18 @@ enum GetAliasResponseProtectionBypassValueUserScope {
 
   static GetAliasResponseProtectionBypassValueUserScope fromJson(String value) {
     switch (value) {
-      case 'user': return GetAliasResponseProtectionBypassValueUserScope.user;
-      default: throw ArgumentError('Unknown GetAliasResponseProtectionBypassValueUserScope: $value');
+      case 'user':
+        return GetAliasResponseProtectionBypassValueUserScope.user;
+      default:
+        throw ArgumentError(
+            'Unknown GetAliasResponseProtectionBypassValueUserScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetAliasResponseProtectionBypassValueUserScope.user: return 'user';
+      case GetAliasResponseProtectionBypassValueUserScope.user:
+        return 'user';
     }
   }
 

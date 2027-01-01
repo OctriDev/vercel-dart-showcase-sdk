@@ -7,28 +7,40 @@ part of 'authentication.dart';
 class AuthToken implements SdkJsonModel {
   /// Timestamp (in milliseconds) of when the token was most recently used.
   final double activeAt;
+
   /// Timestamp (in milliseconds) of when the token was created.
   final double createdAt;
+
   /// Timestamp (in milliseconds) of when the token expires.
   final double? expiresAt;
+
   /// The unique identifier of the token.
   final String id;
+
   /// Timestamp (in milliseconds) of when the token was marked as leaked.
   final double? leakedAt;
+
   /// URL where the token was discovered as leaked.
   final String? leakedUrl;
+
   /// The human-readable name of the token.
   final String name;
+
   /// The origin of how the token was created.
   final String? origin;
+
   /// The token's prefix, for identification purposes.
   final String? prefix;
+
   /// Timestamp (in milliseconds) of when the token was revoked.
   final double? revokedAt;
+
   /// The access scopes granted to the token.
   final List<AuthTokenScopesItem>? scopes;
+
   /// The last few characters of the token, for identification purposes.
   final String? suffix;
+
   /// The type of the token.
   final String type;
 
@@ -78,63 +90,93 @@ class AuthToken implements SdkJsonModel {
     Object? scopes = sdkOmittedValue,
     Object? suffix = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => AuthToken(
-    activeAt: identical(activeAt, sdkOmittedValue) ? this.activeAt : activeAt as double,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    leakedAt: identical(leakedAt, sdkOmittedValue) ? this.leakedAt : leakedAt as double?,
-    leakedUrl: identical(leakedUrl, sdkOmittedValue) ? this.leakedUrl : leakedUrl as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String?,
-    prefix: identical(prefix, sdkOmittedValue) ? this.prefix : prefix as String?,
-    revokedAt: identical(revokedAt, sdkOmittedValue) ? this.revokedAt : revokedAt as double?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<AuthTokenScopesItem>?,
-    suffix: identical(suffix, sdkOmittedValue) ? this.suffix : suffix as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      AuthToken(
+        activeAt: identical(activeAt, sdkOmittedValue)
+            ? this.activeAt
+            : activeAt as double,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        leakedAt: identical(leakedAt, sdkOmittedValue)
+            ? this.leakedAt
+            : leakedAt as double?,
+        leakedUrl: identical(leakedUrl, sdkOmittedValue)
+            ? this.leakedUrl
+            : leakedUrl as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as String?,
+        prefix: identical(prefix, sdkOmittedValue)
+            ? this.prefix
+            : prefix as String?,
+        revokedAt: identical(revokedAt, sdkOmittedValue)
+            ? this.revokedAt
+            : revokedAt as double?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<AuthTokenScopesItem>?,
+        suffix: identical(suffix, sdkOmittedValue)
+            ? this.suffix
+            : suffix as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory AuthToken.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthToken(
-    activeAt: sdkRequired<double>((json['activeAt'] as num?)?.toDouble(), 'activeAt'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    leakedAt: (json['leakedAt'] as num?)?.toDouble(),
-    leakedUrl: json['leakedUrl'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    origin: json['origin'] as String?,
-    prefix: json['prefix'] as String?,
-    revokedAt: (json['revokedAt'] as num?)?.toDouble(),
-    scopes: (json['scopes'] as List?)?.map((e) => AuthTokenScopesItem.fromJson(e)).toList(),
-    suffix: json['suffix'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory AuthToken.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      AuthToken(
+        activeAt: sdkRequired<double>(
+            (json['activeAt'] as num?)?.toDouble(), 'activeAt'),
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        leakedAt: (json['leakedAt'] as num?)?.toDouble(),
+        leakedUrl: json['leakedUrl'] as String?,
+        name: sdkRequired<String>(json['name'] as String?, 'name'),
+        origin: json['origin'] as String?,
+        prefix: json['prefix'] as String?,
+        revokedAt: (json['revokedAt'] as num?)?.toDouble(),
+        scopes: (json['scopes'] as List?)
+            ?.map((e) => AuthTokenScopesItem.fromJson(e))
+            .toList(),
+        suffix: json['suffix'] as String?,
+        type: sdkRequired<String>(json['type'] as String?, 'type'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'activeAt': activeAt,
-    'createdAt': createdAt,
-    if (expiresAt case final value?) 'expiresAt': value,
-    'id': id,
-    if (leakedAt case final value?) 'leakedAt': value,
-    if (leakedUrl case final value?) 'leakedUrl': value,
-    'name': name,
-    if (origin case final value?) 'origin': value,
-    if (prefix case final value?) 'prefix': value,
-    if (revokedAt case final value?) 'revokedAt': value,
-    if (scopes case final value?) 'scopes': value.map((item) => item.toJson()).toList(),
-    if (suffix case final value?) 'suffix': value,
-    'type': type,
-  };
+        'activeAt': activeAt,
+        'createdAt': createdAt,
+        if (expiresAt case final value?) 'expiresAt': value,
+        'id': id,
+        if (leakedAt case final value?) 'leakedAt': value,
+        if (leakedUrl case final value?) 'leakedUrl': value,
+        'name': name,
+        if (origin case final value?) 'origin': value,
+        if (prefix case final value?) 'prefix': value,
+        if (revokedAt case final value?) 'revokedAt': value,
+        if (scopes case final value?)
+          'scopes': value.map((item) => item.toJson()).toList(),
+        if (suffix case final value?) 'suffix': value,
+        'type': type,
+      };
 }
 
 class AuthTokenScopesItemUserSudo implements SdkJsonModel {
   final double expiresAt;
+
   /// Possible step-up auth origins
   final AuthTokenScopesItemUserSudoOrigin origin;
   final double? verifiedAt;
 
-  const AuthTokenScopesItemUserSudo({required this.expiresAt, required this.origin, this.verifiedAt});
+  const AuthTokenScopesItemUserSudo(
+      {required this.expiresAt, required this.origin, this.verifiedAt});
 
   AuthTokenScopesItemUserSudo Function({
     double expiresAt,
@@ -146,27 +188,41 @@ class AuthTokenScopesItemUserSudo implements SdkJsonModel {
     Object? expiresAt = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
     Object? verifiedAt = sdkOmittedValue,
-  }) => AuthTokenScopesItemUserSudo(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as AuthTokenScopesItemUserSudoOrigin,
-    verifiedAt: identical(verifiedAt, sdkOmittedValue) ? this.verifiedAt : verifiedAt as double?,
-  );
+  }) =>
+      AuthTokenScopesItemUserSudo(
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as AuthTokenScopesItemUserSudoOrigin,
+        verifiedAt: identical(verifiedAt, sdkOmittedValue)
+            ? this.verifiedAt
+            : verifiedAt as double?,
+      );
 
-  factory AuthTokenScopesItemUserSudo.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthTokenScopesItemUserSudo(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-    origin: sdkRequired<AuthTokenScopesItemUserSudoOrigin>(
-      json['origin'] != null ? AuthTokenScopesItemUserSudoOrigin.fromJson(json['origin'] as String) : null,
-      'origin',
-    ),
-    verifiedAt: (json['verifiedAt'] as num?)?.toDouble(),
-  ), json);
+  factory AuthTokenScopesItemUserSudo.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthTokenScopesItemUserSudo(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+            origin: sdkRequired<AuthTokenScopesItemUserSudoOrigin>(
+              json['origin'] != null
+                  ? AuthTokenScopesItemUserSudoOrigin.fromJson(
+                      json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            verifiedAt: (json['verifiedAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-    'origin': origin.toJson(),
-    if (verifiedAt case final value?) 'verifiedAt': value,
-  };
+        'expiresAt': expiresAt,
+        'origin': origin.toJson(),
+        if (verifiedAt case final value?) 'verifiedAt': value,
+      };
 }
 
 /// The access scopes granted to the token.
@@ -177,7 +233,12 @@ class AuthTokenScopesItemUser implements SdkJsonModel {
   final AuthTokenScopesItemUserSudo? sudo;
   final AuthTokenScopesItemUserType type;
 
-  const AuthTokenScopesItemUser({required this.createdAt, this.expiresAt, this.origin, this.sudo, required this.type});
+  const AuthTokenScopesItemUser(
+      {required this.createdAt,
+      this.expiresAt,
+      this.origin,
+      this.sudo,
+      required this.type});
 
   AuthTokenScopesItemUser Function({
     double createdAt,
@@ -193,33 +254,56 @@ class AuthTokenScopesItemUser implements SdkJsonModel {
     Object? origin = sdkOmittedValue,
     Object? sudo = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => AuthTokenScopesItemUser(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as AuthTokenScopesItemUserOrigin?,
-    sudo: identical(sudo, sdkOmittedValue) ? this.sudo : sudo as AuthTokenScopesItemUserSudo?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as AuthTokenScopesItemUserType,
-  );
+  }) =>
+      AuthTokenScopesItemUser(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as AuthTokenScopesItemUserOrigin?,
+        sudo: identical(sudo, sdkOmittedValue)
+            ? this.sudo
+            : sudo as AuthTokenScopesItemUserSudo?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as AuthTokenScopesItemUserType,
+      );
 
-  factory AuthTokenScopesItemUser.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthTokenScopesItemUser(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    origin: json['origin'] != null ? AuthTokenScopesItemUserOrigin.fromJson(json['origin'] as String) : null,
-    sudo: json['sudo'] != null ? AuthTokenScopesItemUserSudo.fromJson(json['sudo'] as Map<String, dynamic>) : null,
-    type: sdkRequired<AuthTokenScopesItemUserType>(
-      json['type'] != null ? AuthTokenScopesItemUserType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory AuthTokenScopesItemUser.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthTokenScopesItemUser(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            origin: json['origin'] != null
+                ? AuthTokenScopesItemUserOrigin.fromJson(
+                    json['origin'] as String)
+                : null,
+            sudo: json['sudo'] != null
+                ? AuthTokenScopesItemUserSudo.fromJson(
+                    json['sudo'] as Map<String, dynamic>)
+                : null,
+            type: sdkRequired<AuthTokenScopesItemUserType>(
+              json['type'] != null
+                  ? AuthTokenScopesItemUserType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (expiresAt case final value?) 'expiresAt': value,
-    if (origin case final value?) 'origin': value.toJson(),
-    if (sudo case final value?) 'sudo': value.toJson(),
-    'type': type.toJson(),
-  };
+        'createdAt': createdAt,
+        if (expiresAt case final value?) 'expiresAt': value,
+        if (origin case final value?) 'origin': value.toJson(),
+        if (sudo case final value?) 'sudo': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 /// The access scopes granted to the token.
@@ -252,33 +336,52 @@ class AuthTokenScopesItemTeam implements SdkJsonModel {
     Object? origin = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => AuthTokenScopesItemTeam(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as AuthTokenScopesItemTeamOrigin?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as AuthTokenScopesItemTeamType,
-  );
+  }) =>
+      AuthTokenScopesItemTeam(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as AuthTokenScopesItemTeamOrigin?,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as AuthTokenScopesItemTeamType,
+      );
 
-  factory AuthTokenScopesItemTeam.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthTokenScopesItemTeam(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    origin: json['origin'] != null ? AuthTokenScopesItemTeamOrigin.fromJson(json['origin'] as String) : null,
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    type: sdkRequired<AuthTokenScopesItemTeamType>(
-      json['type'] != null ? AuthTokenScopesItemTeamType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory AuthTokenScopesItemTeam.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthTokenScopesItemTeam(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            origin: json['origin'] != null
+                ? AuthTokenScopesItemTeamOrigin.fromJson(
+                    json['origin'] as String)
+                : null,
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            type: sdkRequired<AuthTokenScopesItemTeamType>(
+              json['type'] != null
+                  ? AuthTokenScopesItemTeamType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (expiresAt case final value?) 'expiresAt': value,
-    if (origin case final value?) 'origin': value.toJson(),
-    'teamId': teamId,
-    'type': type.toJson(),
-  };
+        'createdAt': createdAt,
+        if (expiresAt case final value?) 'expiresAt': value,
+        if (origin case final value?) 'origin': value.toJson(),
+        'teamId': teamId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class AuthTokenScopesItem extends SdkUnion {
@@ -286,10 +389,14 @@ sealed class AuthTokenScopesItem extends SdkUnion {
   factory AuthTokenScopesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<AuthTokenScopesItem>(json, [
-        () => AuthTokenScopesItemUserModel(AuthTokenScopesItemUser.fromJson(json)),
-        () => AuthTokenScopesItemTeamModel(AuthTokenScopesItemTeam.fromJson(json)),
+        () => AuthTokenScopesItemUserModel(
+            AuthTokenScopesItemUser.fromJson(json)),
+        () => AuthTokenScopesItemTeamModel(
+            AuthTokenScopesItemTeam.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for AuthTokenScopesItem");
   }
@@ -298,11 +405,13 @@ sealed class AuthTokenScopesItem extends SdkUnion {
 final class AuthTokenScopesItemUserModel extends AuthTokenScopesItem {
   final AuthTokenScopesItemUser value;
   const AuthTokenScopesItemUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class AuthTokenScopesItemTeamModel extends AuthTokenScopesItem {
   final AuthTokenScopesItemTeam value;
   const AuthTokenScopesItemTeamModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

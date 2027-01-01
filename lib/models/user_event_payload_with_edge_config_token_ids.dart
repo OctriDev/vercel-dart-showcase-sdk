@@ -7,6 +7,7 @@ part of 'user.dart';
 class UserEventPayloadWithEdgeConfigTokenIds implements SdkJsonModel {
   final String edgeConfigId;
   final String edgeConfigSlug;
+
   /// ids of deleted tokens
   final List<String> edgeConfigTokenIds;
 
@@ -26,31 +27,45 @@ class UserEventPayloadWithEdgeConfigTokenIds implements SdkJsonModel {
     Object? edgeConfigId = sdkOmittedValue,
     Object? edgeConfigSlug = sdkOmittedValue,
     Object? edgeConfigTokenIds = sdkOmittedValue,
-  }) => UserEventPayloadWithEdgeConfigTokenIds(
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String,
-    edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue) ? this.edgeConfigSlug : edgeConfigSlug as String,
-    edgeConfigTokenIds: identical(
-      edgeConfigTokenIds,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenIds : edgeConfigTokenIds as List<String>,
-  );
+  }) =>
+      UserEventPayloadWithEdgeConfigTokenIds(
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String,
+        edgeConfigSlug: identical(edgeConfigSlug, sdkOmittedValue)
+            ? this.edgeConfigSlug
+            : edgeConfigSlug as String,
+        edgeConfigTokenIds: identical(
+          edgeConfigTokenIds,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenIds
+            : edgeConfigTokenIds as List<String>,
+      );
 
-  factory UserEventPayloadWithEdgeConfigTokenIds.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEdgeConfigTokenIds(
-    edgeConfigId: sdkRequired<String>(json['edgeConfigId'] as String?, 'edgeConfigId'),
-    edgeConfigSlug: sdkRequired<String>(json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
-    edgeConfigTokenIds: sdkRequired<List<String>>(
-      (json['edgeConfigTokenIds'] as List?)?.map((e) => e as String).toList(),
-      'edgeConfigTokenIds',
-    ),
-  ), json);
+  factory UserEventPayloadWithEdgeConfigTokenIds.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEdgeConfigTokenIds(
+            edgeConfigId: sdkRequired<String>(
+                json['edgeConfigId'] as String?, 'edgeConfigId'),
+            edgeConfigSlug: sdkRequired<String>(
+                json['edgeConfigSlug'] as String?, 'edgeConfigSlug'),
+            edgeConfigTokenIds: sdkRequired<List<String>>(
+              (json['edgeConfigTokenIds'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'edgeConfigTokenIds',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'edgeConfigId': edgeConfigId,
-    'edgeConfigSlug': edgeConfigSlug,
-    'edgeConfigTokenIds': edgeConfigTokenIds,
-  };
+        'edgeConfigId': edgeConfigId,
+        'edgeConfigSlug': edgeConfigSlug,
+        'edgeConfigTokenIds': edgeConfigTokenIds,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -58,29 +73,35 @@ class UserEventPayloadWithOnlyEmailAndName implements SdkJsonModel {
   final String email;
   final String name;
 
-  const UserEventPayloadWithOnlyEmailAndName({required this.email, required this.name});
+  const UserEventPayloadWithOnlyEmailAndName(
+      {required this.email, required this.name});
 
-  UserEventPayloadWithOnlyEmailAndName Function({String email, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyEmailAndName Function({String email, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyEmailAndName _copyWith({
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyEmailAndName(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyEmailAndName(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithOnlyEmailAndName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyEmailAndName(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithOnlyEmailAndName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyEmailAndName(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'name': name,
-  };
+        'email': email,
+        'name': name,
+      };
 }
 
 class UserEventPayloadWithPreviousRulePreviousRule implements SdkJsonModel {
@@ -88,23 +109,27 @@ class UserEventPayloadWithPreviousRulePreviousRule implements SdkJsonModel {
 
   const UserEventPayloadWithPreviousRulePreviousRule({required this.email});
 
-  UserEventPayloadWithPreviousRulePreviousRule Function({String email}) get copyWith => _copyWith;
+  UserEventPayloadWithPreviousRulePreviousRule Function({String email})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithPreviousRulePreviousRule _copyWith(
-    {Object? email = sdkOmittedValue}
-  ) => UserEventPayloadWithPreviousRulePreviousRule(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-  );
+          {Object? email = sdkOmittedValue}) =>
+      UserEventPayloadWithPreviousRulePreviousRule(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+      );
 
-  factory UserEventPayloadWithPreviousRulePreviousRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPreviousRulePreviousRule(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-  ), json);
+  factory UserEventPayloadWithPreviousRulePreviousRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPreviousRulePreviousRule(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-  };
+        'email': email,
+      };
 }
 
 class UserEventPayloadWithPreviousRuleTeam implements SdkJsonModel {
@@ -113,27 +138,32 @@ class UserEventPayloadWithPreviousRuleTeam implements SdkJsonModel {
 
   const UserEventPayloadWithPreviousRuleTeam({required this.id, this.name});
 
-  UserEventPayloadWithPreviousRuleTeam Function({String id, String? name}) get copyWith => _copyWith;
+  UserEventPayloadWithPreviousRuleTeam Function({String id, String? name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithPreviousRuleTeam _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithPreviousRuleTeam(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithPreviousRuleTeam(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithPreviousRuleTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPreviousRuleTeam(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithPreviousRuleTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPreviousRuleTeam(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -141,7 +171,8 @@ class UserEventPayloadWithPreviousRule implements SdkJsonModel {
   final UserEventPayloadWithPreviousRulePreviousRule previousRule;
   final UserEventPayloadWithPreviousRuleTeam team;
 
-  const UserEventPayloadWithPreviousRule({required this.previousRule, required this.team});
+  const UserEventPayloadWithPreviousRule(
+      {required this.previousRule, required this.team});
 
   UserEventPayloadWithPreviousRule Function({
     UserEventPayloadWithPreviousRulePreviousRule previousRule,
@@ -151,33 +182,46 @@ class UserEventPayloadWithPreviousRule implements SdkJsonModel {
   UserEventPayloadWithPreviousRule _copyWith({
     Object? previousRule = sdkOmittedValue,
     Object? team = sdkOmittedValue,
-  }) => UserEventPayloadWithPreviousRule(
-    previousRule: identical(
-      previousRule,
-      sdkOmittedValue,
-    ) ? this.previousRule : previousRule as UserEventPayloadWithPreviousRulePreviousRule,
-    team: identical(team, sdkOmittedValue) ? this.team : team as UserEventPayloadWithPreviousRuleTeam,
-  );
+  }) =>
+      UserEventPayloadWithPreviousRule(
+        previousRule: identical(
+          previousRule,
+          sdkOmittedValue,
+        )
+            ? this.previousRule
+            : previousRule as UserEventPayloadWithPreviousRulePreviousRule,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as UserEventPayloadWithPreviousRuleTeam,
+      );
 
-  factory UserEventPayloadWithPreviousRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPreviousRule(
-    previousRule: sdkRequired<UserEventPayloadWithPreviousRulePreviousRule>(
-      json['previousRule'] != null ? UserEventPayloadWithPreviousRulePreviousRule.fromJson(
-        json['previousRule'] as Map<String, dynamic>
-      ) : null,
-      'previousRule',
-    ),
-    team: sdkRequired<UserEventPayloadWithPreviousRuleTeam>(
-      json['team'] != null ? UserEventPayloadWithPreviousRuleTeam.fromJson(json['team'] as Map<String, dynamic>) : null,
-      'team',
-    ),
-  ), json);
+  factory UserEventPayloadWithPreviousRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPreviousRule(
+            previousRule:
+                sdkRequired<UserEventPayloadWithPreviousRulePreviousRule>(
+              json['previousRule'] != null
+                  ? UserEventPayloadWithPreviousRulePreviousRule.fromJson(
+                      json['previousRule'] as Map<String, dynamic>)
+                  : null,
+              'previousRule',
+            ),
+            team: sdkRequired<UserEventPayloadWithPreviousRuleTeam>(
+              json['team'] != null
+                  ? UserEventPayloadWithPreviousRuleTeam.fromJson(
+                      json['team'] as Map<String, dynamic>)
+                  : null,
+              'team',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'previousRule': previousRule.toJson(),
-    'team': team.toJson(),
-  };
+        'previousRule': previousRule.toJson(),
+        'team': team.toJson(),
+      };
 }
 
 class UserEventPayloadWithNextRuleNextRule implements SdkJsonModel {
@@ -185,23 +229,27 @@ class UserEventPayloadWithNextRuleNextRule implements SdkJsonModel {
 
   const UserEventPayloadWithNextRuleNextRule({required this.email});
 
-  UserEventPayloadWithNextRuleNextRule Function({String email}) get copyWith => _copyWith;
+  UserEventPayloadWithNextRuleNextRule Function({String email}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadWithNextRuleNextRule _copyWith(
-    {Object? email = sdkOmittedValue}
-  ) => UserEventPayloadWithNextRuleNextRule(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-  );
+          {Object? email = sdkOmittedValue}) =>
+      UserEventPayloadWithNextRuleNextRule(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+      );
 
-  factory UserEventPayloadWithNextRuleNextRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRuleNextRule(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-  ), json);
+  factory UserEventPayloadWithNextRuleNextRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRuleNextRule(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-  };
+        'email': email,
+      };
 }
 
 class UserEventPayloadWithNextRulePreviousRule implements SdkJsonModel {
@@ -209,23 +257,27 @@ class UserEventPayloadWithNextRulePreviousRule implements SdkJsonModel {
 
   const UserEventPayloadWithNextRulePreviousRule({required this.email});
 
-  UserEventPayloadWithNextRulePreviousRule Function({String email}) get copyWith => _copyWith;
+  UserEventPayloadWithNextRulePreviousRule Function({String email})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextRulePreviousRule _copyWith(
-    {Object? email = sdkOmittedValue}
-  ) => UserEventPayloadWithNextRulePreviousRule(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-  );
+          {Object? email = sdkOmittedValue}) =>
+      UserEventPayloadWithNextRulePreviousRule(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+      );
 
-  factory UserEventPayloadWithNextRulePreviousRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRulePreviousRule(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-  ), json);
+  factory UserEventPayloadWithNextRulePreviousRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRulePreviousRule(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-  };
+        'email': email,
+      };
 }
 
 class UserEventPayloadWithNextRuleTeam implements SdkJsonModel {
@@ -234,27 +286,32 @@ class UserEventPayloadWithNextRuleTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNextRuleTeam({required this.id, this.name});
 
-  UserEventPayloadWithNextRuleTeam Function({String id, String? name}) get copyWith => _copyWith;
+  UserEventPayloadWithNextRuleTeam Function({String id, String? name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNextRuleTeam _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithNextRuleTeam(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      UserEventPayloadWithNextRuleTeam(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory UserEventPayloadWithNextRuleTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRuleTeam(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory UserEventPayloadWithNextRuleTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRuleTeam(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -263,7 +320,8 @@ class UserEventPayloadWithNextRule implements SdkJsonModel {
   final UserEventPayloadWithNextRulePreviousRule? previousRule;
   final UserEventPayloadWithNextRuleTeam team;
 
-  const UserEventPayloadWithNextRule({this.nextRule, this.previousRule, required this.team});
+  const UserEventPayloadWithNextRule(
+      {this.nextRule, this.previousRule, required this.team});
 
   UserEventPayloadWithNextRule Function({
     UserEventPayloadWithNextRuleNextRule? nextRule,
@@ -275,42 +333,58 @@ class UserEventPayloadWithNextRule implements SdkJsonModel {
     Object? nextRule = sdkOmittedValue,
     Object? previousRule = sdkOmittedValue,
     Object? team = sdkOmittedValue,
-  }) => UserEventPayloadWithNextRule(
-    nextRule: identical(nextRule, sdkOmittedValue) ? this.nextRule : nextRule as UserEventPayloadWithNextRuleNextRule?,
-    previousRule: identical(
-      previousRule,
-      sdkOmittedValue,
-    ) ? this.previousRule : previousRule as UserEventPayloadWithNextRulePreviousRule?,
-    team: identical(team, sdkOmittedValue) ? this.team : team as UserEventPayloadWithNextRuleTeam,
-  );
+  }) =>
+      UserEventPayloadWithNextRule(
+        nextRule: identical(nextRule, sdkOmittedValue)
+            ? this.nextRule
+            : nextRule as UserEventPayloadWithNextRuleNextRule?,
+        previousRule: identical(
+          previousRule,
+          sdkOmittedValue,
+        )
+            ? this.previousRule
+            : previousRule as UserEventPayloadWithNextRulePreviousRule?,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as UserEventPayloadWithNextRuleTeam,
+      );
 
   factory UserEventPayloadWithNextRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextRule(
-    nextRule: json['nextRule'] != null ? UserEventPayloadWithNextRuleNextRule.fromJson(
-      json['nextRule'] as Map<String, dynamic>
-    ) : null,
-    previousRule: json['previousRule'] != null ? UserEventPayloadWithNextRulePreviousRule.fromJson(
-      json['previousRule'] as Map<String, dynamic>
-    ) : null,
-    team: sdkRequired<UserEventPayloadWithNextRuleTeam>(
-      json['team'] != null ? UserEventPayloadWithNextRuleTeam.fromJson(json['team'] as Map<String, dynamic>) : null,
-      'team',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithNextRule(
+            nextRule: json['nextRule'] != null
+                ? UserEventPayloadWithNextRuleNextRule.fromJson(
+                    json['nextRule'] as Map<String, dynamic>)
+                : null,
+            previousRule: json['previousRule'] != null
+                ? UserEventPayloadWithNextRulePreviousRule.fromJson(
+                    json['previousRule'] as Map<String, dynamic>)
+                : null,
+            team: sdkRequired<UserEventPayloadWithNextRuleTeam>(
+              json['team'] != null
+                  ? UserEventPayloadWithNextRuleTeam.fromJson(
+                      json['team'] as Map<String, dynamic>)
+                  : null,
+              'team',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (nextRule case final value?) 'nextRule': value.toJson(),
-    if (previousRule case final value?) 'previousRule': value.toJson(),
-    'team': team.toJson(),
-  };
+        if (nextRule case final value?) 'nextRule': value.toJson(),
+        if (previousRule case final value?) 'previousRule': value.toJson(),
+        'team': team.toJson(),
+      };
 }
 
-class UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser implements SdkJsonModel {
+class UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser
+    implements SdkJsonModel {
   final String email;
   final String username;
 
-  const UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser({required this.email, required this.username});
+  const UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser(
+      {required this.email, required this.username});
 
   UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser Function({
     String email,
@@ -320,22 +394,29 @@ class UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser implements SdkJson
   UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser _copyWith({
     Object? email = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'username': username,
-  };
+        'email': email,
+        'username': username,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -344,7 +425,8 @@ class UserEventPayloadWithDeletedUidAndEmailDomain implements SdkJsonModel {
   final UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser? deletedUser;
   final String? emailDomain;
 
-  const UserEventPayloadWithDeletedUidAndEmailDomain({this.deletedUid, this.deletedUser, this.emailDomain});
+  const UserEventPayloadWithDeletedUidAndEmailDomain(
+      {this.deletedUid, this.deletedUser, this.emailDomain});
 
   UserEventPayloadWithDeletedUidAndEmailDomain Function({
     String? deletedUid,
@@ -356,28 +438,40 @@ class UserEventPayloadWithDeletedUidAndEmailDomain implements SdkJsonModel {
     Object? deletedUid = sdkOmittedValue,
     Object? deletedUser = sdkOmittedValue,
     Object? emailDomain = sdkOmittedValue,
-  }) => UserEventPayloadWithDeletedUidAndEmailDomain(
-    deletedUid: identical(deletedUid, sdkOmittedValue) ? this.deletedUid : deletedUid as String?,
-    deletedUser: identical(
-      deletedUser,
-      sdkOmittedValue,
-    ) ? this.deletedUser : deletedUser as UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser?,
-    emailDomain: identical(emailDomain, sdkOmittedValue) ? this.emailDomain : emailDomain as String?,
-  );
+  }) =>
+      UserEventPayloadWithDeletedUidAndEmailDomain(
+        deletedUid: identical(deletedUid, sdkOmittedValue)
+            ? this.deletedUid
+            : deletedUid as String?,
+        deletedUser: identical(
+          deletedUser,
+          sdkOmittedValue,
+        )
+            ? this.deletedUser
+            : deletedUser
+                as UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser?,
+        emailDomain: identical(emailDomain, sdkOmittedValue)
+            ? this.emailDomain
+            : emailDomain as String?,
+      );
 
-  factory UserEventPayloadWithDeletedUidAndEmailDomain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithDeletedUidAndEmailDomain(
-    deletedUid: json['deletedUid'] as String?,
-    deletedUser: json['deletedUser'] != null ? UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser.fromJson(
-      json['deletedUser'] as Map<String, dynamic>
-    ) : null,
-    emailDomain: json['emailDomain'] as String?,
-  ), json);
+  factory UserEventPayloadWithDeletedUidAndEmailDomain.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithDeletedUidAndEmailDomain(
+            deletedUid: json['deletedUid'] as String?,
+            deletedUser: json['deletedUser'] != null
+                ? UserEventPayloadWithDeletedUidAndEmailDomainDeletedUser
+                    .fromJson(json['deletedUser'] as Map<String, dynamic>)
+                : null,
+            emailDomain: json['emailDomain'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deletedUid case final value?) 'deletedUid': value,
-    if (deletedUser case final value?) 'deletedUser': value.toJson(),
-    if (emailDomain case final value?) 'emailDomain': value,
-  };
+        if (deletedUid case final value?) 'deletedUid': value,
+        if (deletedUser case final value?) 'deletedUser': value.toJson(),
+        if (emailDomain case final value?) 'emailDomain': value,
+      };
 }

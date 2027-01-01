@@ -3,7 +3,8 @@
 
 part of 'authentication.dart';
 
-class ListAuthTokensResponseWithObjectPaginationPagination implements SdkJsonModel {
+class ListAuthTokensResponseWithObjectPaginationPagination
+    implements SdkJsonModel {
   final double count;
   final String? next;
   final String? prev;
@@ -24,32 +25,38 @@ class ListAuthTokensResponseWithObjectPaginationPagination implements SdkJsonMod
     Object? count = sdkOmittedValue,
     Object? next = sdkOmittedValue,
     Object? prev = sdkOmittedValue,
-  }) => ListAuthTokensResponseWithObjectPaginationPagination(
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-    next: identical(next, sdkOmittedValue) ? this.next : next as String?,
-    prev: identical(prev, sdkOmittedValue) ? this.prev : prev as String?,
-  );
+  }) =>
+      ListAuthTokensResponseWithObjectPaginationPagination(
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+        next: identical(next, sdkOmittedValue) ? this.next : next as String?,
+        prev: identical(prev, sdkOmittedValue) ? this.prev : prev as String?,
+      );
 
-  factory ListAuthTokensResponseWithObjectPaginationPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAuthTokensResponseWithObjectPaginationPagination(
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-    next: json['next'] as String?,
-    prev: json['prev'] as String?,
-  ), json);
+  factory ListAuthTokensResponseWithObjectPaginationPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAuthTokensResponseWithObjectPaginationPagination(
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+            next: json['next'] as String?,
+            prev: json['prev'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'count': count,
-    'next': next,
-    'prev': prev,
-  };
+        'count': count,
+        'next': next,
+        'prev': prev,
+      };
 }
 
 class ListAuthTokensResponseWithObjectPagination implements SdkJsonModel {
   final ListAuthTokensResponseWithObjectPaginationPagination pagination;
   final List<AuthToken> tokens;
 
-  const ListAuthTokensResponseWithObjectPagination({required this.pagination, required this.tokens});
+  const ListAuthTokensResponseWithObjectPagination(
+      {required this.pagination, required this.tokens});
 
   ListAuthTokensResponseWithObjectPagination Function({
     ListAuthTokensResponseWithObjectPaginationPagination pagination,
@@ -59,33 +66,46 @@ class ListAuthTokensResponseWithObjectPagination implements SdkJsonModel {
   ListAuthTokensResponseWithObjectPagination _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? tokens = sdkOmittedValue,
-  }) => ListAuthTokensResponseWithObjectPagination(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListAuthTokensResponseWithObjectPaginationPagination,
-    tokens: identical(tokens, sdkOmittedValue) ? this.tokens : tokens as List<AuthToken>,
-  );
+  }) =>
+      ListAuthTokensResponseWithObjectPagination(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination
+                as ListAuthTokensResponseWithObjectPaginationPagination,
+        tokens: identical(tokens, sdkOmittedValue)
+            ? this.tokens
+            : tokens as List<AuthToken>,
+      );
 
-  factory ListAuthTokensResponseWithObjectPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAuthTokensResponseWithObjectPagination(
-    pagination: sdkRequired<ListAuthTokensResponseWithObjectPaginationPagination>(
-      json['pagination'] != null ? ListAuthTokensResponseWithObjectPaginationPagination.fromJson(
-        json['pagination'] as Map<String, dynamic>
-      ) : null,
-      'pagination',
-    ),
-    tokens: sdkRequired<List<AuthToken>>(
-      (json['tokens'] as List?)?.map((e) => AuthToken.fromJson(e as Map<String, dynamic>)).toList(),
-      'tokens',
-    ),
-  ), json);
+  factory ListAuthTokensResponseWithObjectPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAuthTokensResponseWithObjectPagination(
+            pagination: sdkRequired<
+                ListAuthTokensResponseWithObjectPaginationPagination>(
+              json['pagination'] != null
+                  ? ListAuthTokensResponseWithObjectPaginationPagination
+                      .fromJson(json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            tokens: sdkRequired<List<AuthToken>>(
+              (json['tokens'] as List?)
+                  ?.map((e) => AuthToken.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'tokens',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'tokens': tokens.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'tokens': tokens.map((item) => item.toJson()).toList(),
+      };
 }
 
 class ListAuthTokensResponseWithPaginationPagination implements SdkJsonModel {
@@ -94,7 +114,8 @@ class ListAuthTokensResponseWithPaginationPagination implements SdkJsonModel {
   final Pagination pagination;
   final List<AuthToken> tokens;
 
-  const ListAuthTokensResponseWithPaginationPagination({required this.pagination, required this.tokens});
+  const ListAuthTokensResponseWithPaginationPagination(
+      {required this.pagination, required this.tokens});
 
   ListAuthTokensResponseWithPaginationPagination Function({
     Pagination pagination,
@@ -104,28 +125,41 @@ class ListAuthTokensResponseWithPaginationPagination implements SdkJsonModel {
   ListAuthTokensResponseWithPaginationPagination _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? tokens = sdkOmittedValue,
-  }) => ListAuthTokensResponseWithPaginationPagination(
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Pagination,
-    tokens: identical(tokens, sdkOmittedValue) ? this.tokens : tokens as List<AuthToken>,
-  );
+  }) =>
+      ListAuthTokensResponseWithPaginationPagination(
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Pagination,
+        tokens: identical(tokens, sdkOmittedValue)
+            ? this.tokens
+            : tokens as List<AuthToken>,
+      );
 
-  factory ListAuthTokensResponseWithPaginationPagination.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListAuthTokensResponseWithPaginationPagination(
-    pagination: sdkRequired<Pagination>(
-      json['pagination'] != null ? Pagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-    tokens: sdkRequired<List<AuthToken>>(
-      (json['tokens'] as List?)?.map((e) => AuthToken.fromJson(e as Map<String, dynamic>)).toList(),
-      'tokens',
-    ),
-  ), json);
+  factory ListAuthTokensResponseWithPaginationPagination.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListAuthTokensResponseWithPaginationPagination(
+            pagination: sdkRequired<Pagination>(
+              json['pagination'] != null
+                  ? Pagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            tokens: sdkRequired<List<AuthToken>>(
+              (json['tokens'] as List?)
+                  ?.map((e) => AuthToken.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'tokens',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'tokens': tokens.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'tokens': tokens.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class ListAuthTokensResponse extends SdkUnion {
@@ -134,26 +168,30 @@ sealed class ListAuthTokensResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListAuthTokensResponse>(json, [
         () => ListAuthTokensResponseWithObjectPaginationModel(
-          ListAuthTokensResponseWithObjectPagination.fromJson(json)
-        ),
+            ListAuthTokensResponseWithObjectPagination.fromJson(json)),
         () => ListAuthTokensResponseWithPaginationPaginationModel(
-          ListAuthTokensResponseWithPaginationPagination.fromJson(json)
-        ),
+            ListAuthTokensResponseWithPaginationPagination.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for ListAuthTokensResponse");
   }
 }
 
-final class ListAuthTokensResponseWithObjectPaginationModel extends ListAuthTokensResponse {
+final class ListAuthTokensResponseWithObjectPaginationModel
+    extends ListAuthTokensResponse {
   final ListAuthTokensResponseWithObjectPagination value;
   const ListAuthTokensResponseWithObjectPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListAuthTokensResponseWithPaginationPaginationModel extends ListAuthTokensResponse {
+final class ListAuthTokensResponseWithPaginationPaginationModel
+    extends ListAuthTokensResponse {
   final ListAuthTokensResponseWithPaginationPagination value;
   const ListAuthTokensResponseWithPaginationPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

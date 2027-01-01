@@ -5,22 +5,25 @@ part of 'projects_filter.dart';
 
 /// If true, the environment variable value will be decrypted
 final class FilterProjectEnvsDecrypt {
-
   final String value;
 
   const FilterProjectEnvsDecrypt._(this.value);
 
-  factory FilterProjectEnvsDecrypt.fromJson(String value) => FilterProjectEnvsDecrypt._(value);
+  factory FilterProjectEnvsDecrypt.fromJson(String value) =>
+      FilterProjectEnvsDecrypt._(value);
 
   static const true_ = FilterProjectEnvsDecrypt._('true');
   static const false_ = FilterProjectEnvsDecrypt._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FilterProjectEnvsDecrypt && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FilterProjectEnvsDecrypt && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -29,35 +29,51 @@ class UserEventPayloadWithCheckIdWithoutNext implements SdkJsonModel {
     Object? checkName = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithCheckIdWithoutNext(
-    checkId: identical(checkId, sdkOmittedValue) ? this.checkId : checkId as String,
-    checkName: identical(checkName, sdkOmittedValue) ? this.checkName : checkName as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithCheckIdWithoutNext(
+        checkId: identical(checkId, sdkOmittedValue)
+            ? this.checkId
+            : checkId as String,
+        checkName: identical(checkName, sdkOmittedValue)
+            ? this.checkName
+            : checkName as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithCheckIdWithoutNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCheckIdWithoutNext(
-    checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
-    checkName: sdkRequired<String>(json['checkName'] as String?, 'checkName'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithCheckIdWithoutNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCheckIdWithoutNext(
+            checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
+            checkName:
+                sdkRequired<String>(json['checkName'] as String?, 'checkName'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'checkId': checkId,
-    'checkName': checkName,
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'checkId': checkId,
+        'checkName': checkName,
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 class UserEventPayloadExternalTokenDeployment implements SdkJsonModel {
   /// A narrowed subset of the deployment's `readyStateReasonInternal` — only values in the public allowlist are
   /// permitted here. Callers should run their raw reason through `toAllowListedReadyStateReasonInternal` from
   /// `@api/events` before assigning. This keeps abuse / moderation / admin reasons out of the public activity log.
-  final UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal;
+  final UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?
+      allowListedReadyStateReasonInternal;
   final String id;
   final Map<String, String> meta;
   final String name;
@@ -74,7 +90,8 @@ class UserEventPayloadExternalTokenDeployment implements SdkJsonModel {
   });
 
   UserEventPayloadExternalTokenDeployment Function({
-    UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal? allowListedReadyStateReasonInternal,
+    UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?
+        allowListedReadyStateReasonInternal,
     String id,
     Map<String, String> meta,
     String name,
@@ -89,47 +106,61 @@ class UserEventPayloadExternalTokenDeployment implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? readyState = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadExternalTokenDeployment(
-    allowListedReadyStateReasonInternal: identical(
-      allowListedReadyStateReasonInternal,
-      sdkOmittedValue,
-    )
-      ? this.allowListedReadyStateReasonInternal
-      : allowListedReadyStateReasonInternal as UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    readyState: identical(readyState, sdkOmittedValue) ? this.readyState : readyState as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadExternalTokenDeployment(
+        allowListedReadyStateReasonInternal: identical(
+          allowListedReadyStateReasonInternal,
+          sdkOmittedValue,
+        )
+            ? this.allowListedReadyStateReasonInternal
+            : allowListedReadyStateReasonInternal
+                as UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        readyState: identical(readyState, sdkOmittedValue)
+            ? this.readyState
+            : readyState as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadExternalTokenDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadExternalTokenDeployment(
-    allowListedReadyStateReasonInternal: json['allowListedReadyStateReasonInternal'] != null
-      ? UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal.fromJson(
-      json['allowListedReadyStateReasonInternal'] as String
-    ) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: sdkRequired<Map<String, String>>(
-      json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'meta',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    readyState: json['readyState'] as String?,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadExternalTokenDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadExternalTokenDeployment(
+            allowListedReadyStateReasonInternal: json[
+                        'allowListedReadyStateReasonInternal'] !=
+                    null
+                ? UserEventPayloadExternalTokenDeploymentAllowListedReadyStateReasonInternal
+                    .fromJson(
+                        json['allowListedReadyStateReasonInternal'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: sdkRequired<Map<String, String>>(
+              json['meta'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['meta'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'meta',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            readyState: json['readyState'] as String?,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allowListedReadyStateReasonInternal case final value?) 'allowListedReadyStateReasonInternal': value.toJson(),
-    'id': id,
-    'meta': meta,
-    'name': name,
-    if (readyState case final value?) 'readyState': value,
-    'url': url,
-  };
+        if (allowListedReadyStateReasonInternal case final value?)
+          'allowListedReadyStateReasonInternal': value.toJson(),
+        'id': id,
+        'meta': meta,
+        'name': name,
+        if (readyState case final value?) 'readyState': value,
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -194,65 +225,94 @@ class UserEventPayloadExternalToken implements SdkJsonModel {
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadExternalToken(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as UserEventPayloadExternalTokenDeployment?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    forced: identical(forced, sdkOmittedValue) ? this.forced : forced as UserEventPayloadExternalTokenForced?,
-    gitCredentialSource: identical(
-      gitCredentialSource,
-      sdkOmittedValue,
-    ) ? this.gitCredentialSource : gitCredentialSource as UserEventPayloadExternalTokenGitCredentialSource?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadExternalToken(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment as UserEventPayloadExternalTokenDeployment?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        forced: identical(forced, sdkOmittedValue)
+            ? this.forced
+            : forced as UserEventPayloadExternalTokenForced?,
+        gitCredentialSource: identical(
+          gitCredentialSource,
+          sdkOmittedValue,
+        )
+            ? this.gitCredentialSource
+            : gitCredentialSource
+                as UserEventPayloadExternalTokenGitCredentialSource?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
   factory UserEventPayloadExternalToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadExternalToken(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    deployment: json['deployment'] != null ? UserEventPayloadExternalTokenDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    deploymentId: json['deploymentId'] as String?,
-    forced: json['forced'] != null ? UserEventPayloadExternalTokenForced.fromJson(json['forced'] as bool) : null,
-    gitCredentialSource: json['gitCredentialSource'] != null
-      ? UserEventPayloadExternalTokenGitCredentialSource.fromJson(json['gitCredentialSource'] as String)
-      : null,
-    name: json['name'] as String?,
-    plan: json['plan'] as String?,
-    project: json['project'] as String?,
-    projectId: json['projectId'] as String?,
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-    target: json['target'] as String?,
-    type: json['type'] as String?,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadExternalToken(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            deployment: json['deployment'] != null
+                ? UserEventPayloadExternalTokenDeployment.fromJson(
+                    json['deployment'] as Map<String, dynamic>)
+                : null,
+            deploymentId: json['deploymentId'] as String?,
+            forced: json['forced'] != null
+                ? UserEventPayloadExternalTokenForced.fromJson(
+                    json['forced'] as bool)
+                : null,
+            gitCredentialSource: json['gitCredentialSource'] != null
+                ? UserEventPayloadExternalTokenGitCredentialSource.fromJson(
+                    json['gitCredentialSource'] as String)
+                : null,
+            name: json['name'] as String?,
+            plan: json['plan'] as String?,
+            project: json['project'] as String?,
+            projectId: json['projectId'] as String?,
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+            target: json['target'] as String?,
+            type: json['type'] as String?,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (deployment case final value?) 'deployment': value.toJson(),
-    if (deploymentId case final value?) 'deploymentId': value,
-    if (forced case final value?) 'forced': value.toJson(),
-    if (gitCredentialSource case final value?) 'gitCredentialSource': value.toJson(),
-    if (name case final value?) 'name': value,
-    if (plan case final value?) 'plan': value,
-    if (project case final value?) 'project': value,
-    if (projectId case final value?) 'projectId': value,
-    if (regions case final value?) 'regions': value,
-    if (target case final value?) 'target': value,
-    if (type case final value?) 'type': value,
-    'url': url,
-  };
+        if (alias case final value?) 'alias': value,
+        if (deployment case final value?) 'deployment': value.toJson(),
+        if (deploymentId case final value?) 'deploymentId': value,
+        if (forced case final value?) 'forced': value.toJson(),
+        if (gitCredentialSource case final value?)
+          'gitCredentialSource': value.toJson(),
+        if (name case final value?) 'name': value,
+        if (plan case final value?) 'plan': value,
+        if (project case final value?) 'project': value,
+        if (projectId case final value?) 'projectId': value,
+        if (regions case final value?) 'regions': value,
+        if (target case final value?) 'target': value,
+        if (type case final value?) 'type': value,
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -261,24 +321,32 @@ class UserEventPayloadWithChoiceJob implements SdkJsonModel {
 
   const UserEventPayloadWithChoiceJob({required this.job});
 
-  UserEventPayloadWithChoiceJob Function({UserEventPayloadWithChoiceJobJob job}) get copyWith => _copyWith;
+  UserEventPayloadWithChoiceJob Function({UserEventPayloadWithChoiceJobJob job})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithChoiceJob _copyWith({Object? job = sdkOmittedValue}) => UserEventPayloadWithChoiceJob(
-    job: identical(job, sdkOmittedValue) ? this.job : job as UserEventPayloadWithChoiceJobJob,
-  );
+  UserEventPayloadWithChoiceJob _copyWith({Object? job = sdkOmittedValue}) =>
+      UserEventPayloadWithChoiceJob(
+        job: identical(job, sdkOmittedValue)
+            ? this.job
+            : job as UserEventPayloadWithChoiceJobJob,
+      );
 
   factory UserEventPayloadWithChoiceJob.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceJob(
-    job: sdkRequired<UserEventPayloadWithChoiceJobJob>(
-      json['job'] != null ? UserEventPayloadWithChoiceJobJob.fromJson(json['job']) : null,
-      'job',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceJob(
+            job: sdkRequired<UserEventPayloadWithChoiceJobJob>(
+              json['job'] != null
+                  ? UserEventPayloadWithChoiceJobJob.fromJson(json['job'])
+                  : null,
+              'job',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'job': job.toJson(),
-  };
+        'job': job.toJson(),
+      };
 }
 
 class UserEventPayloadWithNewTeamAndUrlNewTeam implements SdkJsonModel {
@@ -286,23 +354,27 @@ class UserEventPayloadWithNewTeamAndUrlNewTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNewTeamAndUrlNewTeam({required this.name});
 
-  UserEventPayloadWithNewTeamAndUrlNewTeam Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNewTeamAndUrlNewTeam Function({String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNewTeamAndUrlNewTeam _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithNewTeamAndUrlNewTeam(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithNewTeamAndUrlNewTeam(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndUrlNewTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndUrlNewTeam(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndUrlNewTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndUrlNewTeam(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 class UserEventPayloadWithNewTeamAndUrlOldTeam implements SdkJsonModel {
@@ -310,23 +382,27 @@ class UserEventPayloadWithNewTeamAndUrlOldTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNewTeamAndUrlOldTeam({required this.name});
 
-  UserEventPayloadWithNewTeamAndUrlOldTeam Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNewTeamAndUrlOldTeam Function({String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNewTeamAndUrlOldTeam _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithNewTeamAndUrlOldTeam(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithNewTeamAndUrlOldTeam(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndUrlOldTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndUrlOldTeam(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndUrlOldTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndUrlOldTeam(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -335,7 +411,8 @@ class UserEventPayloadWithNewTeamAndUrl implements SdkJsonModel {
   final UserEventPayloadWithNewTeamAndUrlOldTeam? oldTeam;
   final String url;
 
-  const UserEventPayloadWithNewTeamAndUrl({this.newTeam, this.oldTeam, required this.url});
+  const UserEventPayloadWithNewTeamAndUrl(
+      {this.newTeam, this.oldTeam, required this.url});
 
   UserEventPayloadWithNewTeamAndUrl Function({
     UserEventPayloadWithNewTeamAndUrlNewTeam? newTeam,
@@ -347,29 +424,39 @@ class UserEventPayloadWithNewTeamAndUrl implements SdkJsonModel {
     Object? newTeam = sdkOmittedValue,
     Object? oldTeam = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => UserEventPayloadWithNewTeamAndUrl(
-    newTeam: identical(newTeam, sdkOmittedValue) ? this.newTeam : newTeam as UserEventPayloadWithNewTeamAndUrlNewTeam?,
-    oldTeam: identical(oldTeam, sdkOmittedValue) ? this.oldTeam : oldTeam as UserEventPayloadWithNewTeamAndUrlOldTeam?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      UserEventPayloadWithNewTeamAndUrl(
+        newTeam: identical(newTeam, sdkOmittedValue)
+            ? this.newTeam
+            : newTeam as UserEventPayloadWithNewTeamAndUrlNewTeam?,
+        oldTeam: identical(oldTeam, sdkOmittedValue)
+            ? this.oldTeam
+            : oldTeam as UserEventPayloadWithNewTeamAndUrlOldTeam?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndUrl(
-    newTeam: json['newTeam'] != null
-      ? UserEventPayloadWithNewTeamAndUrlNewTeam.fromJson(json['newTeam'] as Map<String, dynamic>)
-      : null,
-    oldTeam: json['oldTeam'] != null
-      ? UserEventPayloadWithNewTeamAndUrlOldTeam.fromJson(json['oldTeam'] as Map<String, dynamic>)
-      : null,
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndUrl(
+            newTeam: json['newTeam'] != null
+                ? UserEventPayloadWithNewTeamAndUrlNewTeam.fromJson(
+                    json['newTeam'] as Map<String, dynamic>)
+                : null,
+            oldTeam: json['oldTeam'] != null
+                ? UserEventPayloadWithNewTeamAndUrlOldTeam.fromJson(
+                    json['oldTeam'] as Map<String, dynamic>)
+                : null,
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (newTeam case final value?) 'newTeam': value.toJson(),
-    if (oldTeam case final value?) 'oldTeam': value.toJson(),
-    'url': url,
-  };
+        if (newTeam case final value?) 'newTeam': value.toJson(),
+        if (oldTeam case final value?) 'oldTeam': value.toJson(),
+        'url': url,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -410,34 +497,55 @@ class UserEventPayloadIpAllowList implements SdkJsonModel {
     Object? reason = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UserEventPayloadIpAllowList(
-    gitCommitterName: identical(gitCommitterName, sdkOmittedValue) ? this.gitCommitterName : gitCommitterName as String,
-    gitUserPlatform: identical(gitUserPlatform, sdkOmittedValue) ? this.gitUserPlatform : gitUserPlatform as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as UserEventPayloadIpAllowListReason?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-  );
+  }) =>
+      UserEventPayloadIpAllowList(
+        gitCommitterName: identical(gitCommitterName, sdkOmittedValue)
+            ? this.gitCommitterName
+            : gitCommitterName as String,
+        gitUserPlatform: identical(gitUserPlatform, sdkOmittedValue)
+            ? this.gitUserPlatform
+            : gitUserPlatform as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as UserEventPayloadIpAllowListReason?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        source:
+            identical(source, sdkOmittedValue) ? this.source : source as String,
+      );
 
-  factory UserEventPayloadIpAllowList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadIpAllowList(
-    gitCommitterName: sdkRequired<String>(json['gitCommitterName'] as String?, 'gitCommitterName'),
-    gitUserPlatform: sdkRequired<String>(json['gitUserPlatform'] as String?, 'gitUserPlatform'),
-    projectId: json['projectId'] as String?,
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-    reason: json['reason'] != null ? UserEventPayloadIpAllowListReason.fromJson(json['reason'] as String) : null,
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-  ), json);
+  factory UserEventPayloadIpAllowList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadIpAllowList(
+            gitCommitterName: sdkRequired<String>(
+                json['gitCommitterName'] as String?, 'gitCommitterName'),
+            gitUserPlatform: sdkRequired<String>(
+                json['gitUserPlatform'] as String?, 'gitUserPlatform'),
+            projectId: json['projectId'] as String?,
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+            reason: json['reason'] != null
+                ? UserEventPayloadIpAllowListReason.fromJson(
+                    json['reason'] as String)
+                : null,
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitCommitterName': gitCommitterName,
-    'gitUserPlatform': gitUserPlatform,
-    if (projectId case final value?) 'projectId': value,
-    'projectName': projectName,
-    if (reason case final value?) 'reason': value.toJson(),
-    'sha': sha,
-    'source': source,
-  };
+        'gitCommitterName': gitCommitterName,
+        'gitUserPlatform': gitUserPlatform,
+        if (projectId case final value?) 'projectId': value,
+        'projectName': projectName,
+        if (reason case final value?) 'reason': value.toJson(),
+        'sha': sha,
+        'source': source,
+      };
 }

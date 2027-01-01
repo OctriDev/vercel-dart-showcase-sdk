@@ -6,20 +6,29 @@ part of 'deployments_cancel_deployment_response.dart';
 sealed class CancelDeploymentResponseSeatBlockGitUserId extends SdkUnion {
   const CancelDeploymentResponseSeatBlockGitUserId();
   factory CancelDeploymentResponseSeatBlockGitUserId.fromJson(Object? json) {
-    if (json is String) { return CancelDeploymentResponseSeatBlockGitUserIdString(json); }
-    if (json is num) { return CancelDeploymentResponseSeatBlockGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CancelDeploymentResponseSeatBlockGitUserId");
+    if (json is String) {
+      return CancelDeploymentResponseSeatBlockGitUserIdString(json);
+    }
+    if (json is num) {
+      return CancelDeploymentResponseSeatBlockGitUserIdDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseSeatBlockGitUserId");
   }
 }
 
-final class CancelDeploymentResponseSeatBlockGitUserIdString extends CancelDeploymentResponseSeatBlockGitUserId {
+final class CancelDeploymentResponseSeatBlockGitUserIdString
+    extends CancelDeploymentResponseSeatBlockGitUserId {
   final String value;
   const CancelDeploymentResponseSeatBlockGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class CancelDeploymentResponseSeatBlockGitUserIdDouble extends CancelDeploymentResponseSeatBlockGitUserId {
+final class CancelDeploymentResponseSeatBlockGitUserIdDouble
+    extends CancelDeploymentResponseSeatBlockGitUserId {
   final double value;
   const CancelDeploymentResponseSeatBlockGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

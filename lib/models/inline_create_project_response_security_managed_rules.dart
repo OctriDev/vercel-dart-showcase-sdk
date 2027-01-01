@@ -33,71 +33,97 @@ class CreateProjectResponseSecurityManagedRules implements SdkJsonModel {
     Object? owasp = sdkOmittedValue,
     Object? trafficSources = sdkOmittedValue,
     Object? vercelRuleset = sdkOmittedValue,
-  }) => CreateProjectResponseSecurityManagedRules(
-    aiBots: identical(
-      aiBots,
-      sdkOmittedValue,
-    ) ? this.aiBots : aiBots as CreateProjectResponseSecurityManagedRulesAiBots,
-    botFilter: identical(
-      botFilter,
-      sdkOmittedValue,
-    ) ? this.botFilter : botFilter as CreateProjectResponseSecurityManagedRulesBotFilter,
-    owasp: identical(owasp, sdkOmittedValue) ? this.owasp : owasp as CreateProjectResponseSecurityManagedRulesOwasp,
-    trafficSources: identical(
-      trafficSources,
-      sdkOmittedValue,
-    ) ? this.trafficSources : trafficSources as CreateProjectResponseSecurityManagedRulesTrafficSources,
-    vercelRuleset: identical(
-      vercelRuleset,
-      sdkOmittedValue,
-    ) ? this.vercelRuleset : vercelRuleset as CreateProjectResponseSecurityManagedRulesVercelRuleset,
-  );
+  }) =>
+      CreateProjectResponseSecurityManagedRules(
+        aiBots: identical(
+          aiBots,
+          sdkOmittedValue,
+        )
+            ? this.aiBots
+            : aiBots as CreateProjectResponseSecurityManagedRulesAiBots,
+        botFilter: identical(
+          botFilter,
+          sdkOmittedValue,
+        )
+            ? this.botFilter
+            : botFilter as CreateProjectResponseSecurityManagedRulesBotFilter,
+        owasp: identical(owasp, sdkOmittedValue)
+            ? this.owasp
+            : owasp as CreateProjectResponseSecurityManagedRulesOwasp,
+        trafficSources: identical(
+          trafficSources,
+          sdkOmittedValue,
+        )
+            ? this.trafficSources
+            : trafficSources
+                as CreateProjectResponseSecurityManagedRulesTrafficSources,
+        vercelRuleset: identical(
+          vercelRuleset,
+          sdkOmittedValue,
+        )
+            ? this.vercelRuleset
+            : vercelRuleset
+                as CreateProjectResponseSecurityManagedRulesVercelRuleset,
+      );
 
-  factory CreateProjectResponseSecurityManagedRules.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseSecurityManagedRules(
-    aiBots: sdkRequired<CreateProjectResponseSecurityManagedRulesAiBots>(
-      json['ai_bots'] != null
-        ? CreateProjectResponseSecurityManagedRulesAiBots.fromJson(json['ai_bots'] as Map<String, dynamic>)
-        : null,
-      'ai_bots',
-    ),
-    botFilter: sdkRequired<CreateProjectResponseSecurityManagedRulesBotFilter>(
-      json['bot_filter'] != null ? CreateProjectResponseSecurityManagedRulesBotFilter.fromJson(
-        json['bot_filter'] as Map<String, dynamic>
-      ) : null,
-      'bot_filter',
-    ),
-    owasp: sdkRequired<CreateProjectResponseSecurityManagedRulesOwasp>(
-      json['owasp'] != null
-        ? CreateProjectResponseSecurityManagedRulesOwasp.fromJson(json['owasp'] as Map<String, dynamic>)
-        : null,
-      'owasp',
-    ),
-    trafficSources: sdkRequired<CreateProjectResponseSecurityManagedRulesTrafficSources>(
-      json['traffic_sources'] != null ? CreateProjectResponseSecurityManagedRulesTrafficSources.fromJson(
-        json['traffic_sources'] as Map<String, dynamic>
-      ) : null,
-      'traffic_sources',
-    ),
-    vercelRuleset: sdkRequired<CreateProjectResponseSecurityManagedRulesVercelRuleset>(
-      json['vercel_ruleset'] != null ? CreateProjectResponseSecurityManagedRulesVercelRuleset.fromJson(
-        json['vercel_ruleset'] as Map<String, dynamic>
-      ) : null,
-      'vercel_ruleset',
-    ),
-  ), json);
+  factory CreateProjectResponseSecurityManagedRules.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseSecurityManagedRules(
+            aiBots:
+                sdkRequired<CreateProjectResponseSecurityManagedRulesAiBots>(
+              json['ai_bots'] != null
+                  ? CreateProjectResponseSecurityManagedRulesAiBots.fromJson(
+                      json['ai_bots'] as Map<String, dynamic>)
+                  : null,
+              'ai_bots',
+            ),
+            botFilter:
+                sdkRequired<CreateProjectResponseSecurityManagedRulesBotFilter>(
+              json['bot_filter'] != null
+                  ? CreateProjectResponseSecurityManagedRulesBotFilter.fromJson(
+                      json['bot_filter'] as Map<String, dynamic>)
+                  : null,
+              'bot_filter',
+            ),
+            owasp: sdkRequired<CreateProjectResponseSecurityManagedRulesOwasp>(
+              json['owasp'] != null
+                  ? CreateProjectResponseSecurityManagedRulesOwasp.fromJson(
+                      json['owasp'] as Map<String, dynamic>)
+                  : null,
+              'owasp',
+            ),
+            trafficSources: sdkRequired<
+                CreateProjectResponseSecurityManagedRulesTrafficSources>(
+              json['traffic_sources'] != null
+                  ? CreateProjectResponseSecurityManagedRulesTrafficSources
+                      .fromJson(json['traffic_sources'] as Map<String, dynamic>)
+                  : null,
+              'traffic_sources',
+            ),
+            vercelRuleset: sdkRequired<
+                CreateProjectResponseSecurityManagedRulesVercelRuleset>(
+              json['vercel_ruleset'] != null
+                  ? CreateProjectResponseSecurityManagedRulesVercelRuleset
+                      .fromJson(json['vercel_ruleset'] as Map<String, dynamic>)
+                  : null,
+              'vercel_ruleset',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ai_bots': aiBots.toJson(),
-    'bot_filter': botFilter.toJson(),
-    'owasp': owasp.toJson(),
-    'traffic_sources': trafficSources.toJson(),
-    'vercel_ruleset': vercelRuleset.toJson(),
-  };
+        'ai_bots': aiBots.toJson(),
+        'bot_filter': botFilter.toJson(),
+        'owasp': owasp.toJson(),
+        'traffic_sources': trafficSources.toJson(),
+        'vercel_ruleset': vercelRuleset.toJson(),
+      };
 }
 
-class CreateProjectResponseSecurityRulesetsValueRateLimit implements SdkJsonModel {
+class CreateProjectResponseSecurityRulesetsValueRateLimit
+    implements SdkJsonModel {
   final CreateProjectResponseSecurityRulesetsValueRateLimitAlgo algo;
   final List<String> keys;
   final double limit;
@@ -122,43 +148,59 @@ class CreateProjectResponseSecurityRulesetsValueRateLimit implements SdkJsonMode
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => CreateProjectResponseSecurityRulesetsValueRateLimit(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as CreateProjectResponseSecurityRulesetsValueRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+      CreateProjectResponseSecurityRulesetsValueRateLimit(
+        algo: identical(
+          algo,
+          sdkOmittedValue,
+        )
+            ? this.algo
+            : algo as CreateProjectResponseSecurityRulesetsValueRateLimitAlgo,
+        keys:
+            identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+        window:
+            identical(window, sdkOmittedValue) ? this.window : window as double,
+      );
 
-  factory CreateProjectResponseSecurityRulesetsValueRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseSecurityRulesetsValueRateLimit(
-    algo: sdkRequired<CreateProjectResponseSecurityRulesetsValueRateLimitAlgo>(
-      json['algo'] != null
-        ? CreateProjectResponseSecurityRulesetsValueRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory CreateProjectResponseSecurityRulesetsValueRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseSecurityRulesetsValueRateLimit(
+            algo: sdkRequired<
+                CreateProjectResponseSecurityRulesetsValueRateLimitAlgo>(
+              json['algo'] != null
+                  ? CreateProjectResponseSecurityRulesetsValueRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
-class CreateProjectResponseSecurityRulesetsValueRedirect implements SdkJsonModel {
+class CreateProjectResponseSecurityRulesetsValueRedirect
+    implements SdkJsonModel {
   final String location;
   final CreateProjectResponseSecurityRulesetsValueRedirectPermanent permanent;
 
-  const CreateProjectResponseSecurityRulesetsValueRedirect({required this.location, required this.permanent});
+  const CreateProjectResponseSecurityRulesetsValueRedirect(
+      {required this.location, required this.permanent});
 
   CreateProjectResponseSecurityRulesetsValueRedirect Function({
     String location,
@@ -168,30 +210,42 @@ class CreateProjectResponseSecurityRulesetsValueRedirect implements SdkJsonModel
   CreateProjectResponseSecurityRulesetsValueRedirect _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => CreateProjectResponseSecurityRulesetsValueRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as CreateProjectResponseSecurityRulesetsValueRedirectPermanent,
-  );
+  }) =>
+      CreateProjectResponseSecurityRulesetsValueRedirect(
+        location: identical(location, sdkOmittedValue)
+            ? this.location
+            : location as String,
+        permanent: identical(
+          permanent,
+          sdkOmittedValue,
+        )
+            ? this.permanent
+            : permanent
+                as CreateProjectResponseSecurityRulesetsValueRedirectPermanent,
+      );
 
-  factory CreateProjectResponseSecurityRulesetsValueRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseSecurityRulesetsValueRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<CreateProjectResponseSecurityRulesetsValueRedirectPermanent>(
-      json['permanent'] != null
-        ? CreateProjectResponseSecurityRulesetsValueRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory CreateProjectResponseSecurityRulesetsValueRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseSecurityRulesetsValueRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                CreateProjectResponseSecurityRulesetsValueRedirectPermanent>(
+              json['permanent'] != null
+                  ? CreateProjectResponseSecurityRulesetsValueRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
 class CreateProjectResponseSecurityRulesetsValue implements SdkJsonModel {
@@ -227,62 +281,86 @@ class CreateProjectResponseSecurityRulesetsValue implements SdkJsonModel {
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => CreateProjectResponseSecurityRulesetsValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as CreateProjectResponseSecurityRulesetsValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    ) ? this.bypassSystem : bypassSystem as CreateProjectResponseSecurityRulesetsValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    ) ? this.logHeaders : logHeaders as CreateProjectResponseSecurityRulesetsValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    ) ? this.rateLimit : rateLimit as CreateProjectResponseSecurityRulesetsValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    ) ? this.redirect : redirect as CreateProjectResponseSecurityRulesetsValueRedirect?,
-  );
+  }) =>
+      CreateProjectResponseSecurityRulesetsValue(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as CreateProjectResponseSecurityRulesetsValueAction,
+        actionDuration: identical(actionDuration, sdkOmittedValue)
+            ? this.actionDuration
+            : actionDuration as String?,
+        bypassSystem: identical(
+          bypassSystem,
+          sdkOmittedValue,
+        )
+            ? this.bypassSystem
+            : bypassSystem
+                as CreateProjectResponseSecurityRulesetsValueBypassSystem?,
+        logHeaders: identical(
+          logHeaders,
+          sdkOmittedValue,
+        )
+            ? this.logHeaders
+            : logHeaders
+                as CreateProjectResponseSecurityRulesetsValueLogHeaders?,
+        rateLimit: identical(
+          rateLimit,
+          sdkOmittedValue,
+        )
+            ? this.rateLimit
+            : rateLimit as CreateProjectResponseSecurityRulesetsValueRateLimit?,
+        redirect: identical(
+          redirect,
+          sdkOmittedValue,
+        )
+            ? this.redirect
+            : redirect as CreateProjectResponseSecurityRulesetsValueRedirect?,
+      );
 
-  factory CreateProjectResponseSecurityRulesetsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseSecurityRulesetsValue(
-    action: sdkRequired<CreateProjectResponseSecurityRulesetsValueAction>(
-      json['action'] != null
-        ? CreateProjectResponseSecurityRulesetsValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? CreateProjectResponseSecurityRulesetsValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? CreateProjectResponseSecurityRulesetsValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null ? CreateProjectResponseSecurityRulesetsValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null ? CreateProjectResponseSecurityRulesetsValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateProjectResponseSecurityRulesetsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseSecurityRulesetsValue(
+            action:
+                sdkRequired<CreateProjectResponseSecurityRulesetsValueAction>(
+              json['action'] != null
+                  ? CreateProjectResponseSecurityRulesetsValueAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? CreateProjectResponseSecurityRulesetsValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? CreateProjectResponseSecurityRulesetsValueLogHeaders.fromJson(
+                    json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? CreateProjectResponseSecurityRulesetsValueRateLimit.fromJson(
+                    json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? CreateProjectResponseSecurityRulesetsValueRedirect.fromJson(
+                    json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
 class CreateProjectResponseSecurity implements SdkJsonModel {
@@ -293,12 +371,14 @@ class CreateProjectResponseSecurity implements SdkJsonModel {
   final List<String>? firewallBypassIps;
   final double? firewallConfigVersion;
   final CreateProjectResponseSecurityFirewallEnabled? firewallEnabled;
-  final CreateProjectResponseSecurityFirewallSeawallEnabled? firewallSeawallEnabled;
+  final CreateProjectResponseSecurityFirewallSeawallEnabled?
+      firewallSeawallEnabled;
   final double? firewallUpdatedAt;
   final CreateProjectResponseSecurityJa3Enabled? ja3Enabled;
   final CreateProjectResponseSecurityJa4Enabled? ja4Enabled;
   final CreateProjectResponseSecurityLogHeaders? logHeaders;
   final CreateProjectResponseSecurityManagedRules? managedRules;
+
   /// Whether Page Integrity is enabled for this project. Used by the metadata service to gate DynamoDB lookups against
   /// the page-integrity-inventory table.
   final CreateProjectResponseSecurityPageIntegrityEnabled? pageIntegrityEnabled;
@@ -356,139 +436,208 @@ class CreateProjectResponseSecurity implements SdkJsonModel {
     Object? managedRules = sdkOmittedValue,
     Object? pageIntegrityEnabled = sdkOmittedValue,
     Object? rulesets = sdkOmittedValue,
-  }) => CreateProjectResponseSecurity(
-    attackModeActiveUntil: identical(
-      attackModeActiveUntil,
-      sdkOmittedValue,
-    ) ? this.attackModeActiveUntil : attackModeActiveUntil as double?,
-    attackModeEnabled: identical(
-      attackModeEnabled,
-      sdkOmittedValue,
-    ) ? this.attackModeEnabled : attackModeEnabled as CreateProjectResponseSecurityAttackModeEnabled?,
-    attackModeUpdatedAt: identical(
-      attackModeUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.attackModeUpdatedAt : attackModeUpdatedAt as double?,
-    botIdEnabled: identical(
-      botIdEnabled,
-      sdkOmittedValue,
-    ) ? this.botIdEnabled : botIdEnabled as CreateProjectResponseSecurityBotIdEnabled?,
-    firewallBypassIps: identical(
-      firewallBypassIps,
-      sdkOmittedValue,
-    ) ? this.firewallBypassIps : firewallBypassIps as List<String>?,
-    firewallConfigVersion: identical(
-      firewallConfigVersion,
-      sdkOmittedValue,
-    ) ? this.firewallConfigVersion : firewallConfigVersion as double?,
-    firewallEnabled: identical(
-      firewallEnabled,
-      sdkOmittedValue,
-    ) ? this.firewallEnabled : firewallEnabled as CreateProjectResponseSecurityFirewallEnabled?,
-    firewallSeawallEnabled: identical(
-      firewallSeawallEnabled,
-      sdkOmittedValue,
-    ) ? this.firewallSeawallEnabled : firewallSeawallEnabled as CreateProjectResponseSecurityFirewallSeawallEnabled?,
-    firewallUpdatedAt: identical(
-      firewallUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.firewallUpdatedAt : firewallUpdatedAt as double?,
-    ja3Enabled: identical(
-      ja3Enabled,
-      sdkOmittedValue,
-    ) ? this.ja3Enabled : ja3Enabled as CreateProjectResponseSecurityJa3Enabled?,
-    ja4Enabled: identical(
-      ja4Enabled,
-      sdkOmittedValue,
-    ) ? this.ja4Enabled : ja4Enabled as CreateProjectResponseSecurityJa4Enabled?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    ) ? this.logHeaders : logHeaders as CreateProjectResponseSecurityLogHeaders?,
-    managedRules: identical(
-      managedRules,
-      sdkOmittedValue,
-    ) ? this.managedRules : managedRules as CreateProjectResponseSecurityManagedRules?,
-    pageIntegrityEnabled: identical(
-      pageIntegrityEnabled,
-      sdkOmittedValue,
-    ) ? this.pageIntegrityEnabled : pageIntegrityEnabled as CreateProjectResponseSecurityPageIntegrityEnabled?,
-    rulesets: identical(
-      rulesets,
-      sdkOmittedValue,
-    ) ? this.rulesets : rulesets as Map<String, CreateProjectResponseSecurityRulesetsValue>?,
-  );
+  }) =>
+      CreateProjectResponseSecurity(
+        attackModeActiveUntil: identical(
+          attackModeActiveUntil,
+          sdkOmittedValue,
+        )
+            ? this.attackModeActiveUntil
+            : attackModeActiveUntil as double?,
+        attackModeEnabled: identical(
+          attackModeEnabled,
+          sdkOmittedValue,
+        )
+            ? this.attackModeEnabled
+            : attackModeEnabled
+                as CreateProjectResponseSecurityAttackModeEnabled?,
+        attackModeUpdatedAt: identical(
+          attackModeUpdatedAt,
+          sdkOmittedValue,
+        )
+            ? this.attackModeUpdatedAt
+            : attackModeUpdatedAt as double?,
+        botIdEnabled: identical(
+          botIdEnabled,
+          sdkOmittedValue,
+        )
+            ? this.botIdEnabled
+            : botIdEnabled as CreateProjectResponseSecurityBotIdEnabled?,
+        firewallBypassIps: identical(
+          firewallBypassIps,
+          sdkOmittedValue,
+        )
+            ? this.firewallBypassIps
+            : firewallBypassIps as List<String>?,
+        firewallConfigVersion: identical(
+          firewallConfigVersion,
+          sdkOmittedValue,
+        )
+            ? this.firewallConfigVersion
+            : firewallConfigVersion as double?,
+        firewallEnabled: identical(
+          firewallEnabled,
+          sdkOmittedValue,
+        )
+            ? this.firewallEnabled
+            : firewallEnabled as CreateProjectResponseSecurityFirewallEnabled?,
+        firewallSeawallEnabled: identical(
+          firewallSeawallEnabled,
+          sdkOmittedValue,
+        )
+            ? this.firewallSeawallEnabled
+            : firewallSeawallEnabled
+                as CreateProjectResponseSecurityFirewallSeawallEnabled?,
+        firewallUpdatedAt: identical(
+          firewallUpdatedAt,
+          sdkOmittedValue,
+        )
+            ? this.firewallUpdatedAt
+            : firewallUpdatedAt as double?,
+        ja3Enabled: identical(
+          ja3Enabled,
+          sdkOmittedValue,
+        )
+            ? this.ja3Enabled
+            : ja3Enabled as CreateProjectResponseSecurityJa3Enabled?,
+        ja4Enabled: identical(
+          ja4Enabled,
+          sdkOmittedValue,
+        )
+            ? this.ja4Enabled
+            : ja4Enabled as CreateProjectResponseSecurityJa4Enabled?,
+        logHeaders: identical(
+          logHeaders,
+          sdkOmittedValue,
+        )
+            ? this.logHeaders
+            : logHeaders as CreateProjectResponseSecurityLogHeaders?,
+        managedRules: identical(
+          managedRules,
+          sdkOmittedValue,
+        )
+            ? this.managedRules
+            : managedRules as CreateProjectResponseSecurityManagedRules?,
+        pageIntegrityEnabled: identical(
+          pageIntegrityEnabled,
+          sdkOmittedValue,
+        )
+            ? this.pageIntegrityEnabled
+            : pageIntegrityEnabled
+                as CreateProjectResponseSecurityPageIntegrityEnabled?,
+        rulesets: identical(
+          rulesets,
+          sdkOmittedValue,
+        )
+            ? this.rulesets
+            : rulesets
+                as Map<String, CreateProjectResponseSecurityRulesetsValue>?,
+      );
 
   factory CreateProjectResponseSecurity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseSecurity(
-    attackModeActiveUntil: (json['attackModeActiveUntil'] as num?)?.toDouble(),
-    attackModeEnabled: json['attackModeEnabled'] != null
-      ? CreateProjectResponseSecurityAttackModeEnabled.fromJson(json['attackModeEnabled'] as bool)
-      : null,
-    attackModeUpdatedAt: (json['attackModeUpdatedAt'] as num?)?.toDouble(),
-    botIdEnabled: json['botIdEnabled'] != null
-      ? CreateProjectResponseSecurityBotIdEnabled.fromJson(json['botIdEnabled'] as bool)
-      : null,
-    firewallBypassIps: (json['firewallBypassIps'] as List?)?.map((e) => e as String).toList(),
-    firewallConfigVersion: (json['firewallConfigVersion'] as num?)?.toDouble(),
-    firewallEnabled: json['firewallEnabled'] != null
-      ? CreateProjectResponseSecurityFirewallEnabled.fromJson(json['firewallEnabled'] as bool)
-      : null,
-    firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
-      ? CreateProjectResponseSecurityFirewallSeawallEnabled.fromJson(json['firewallSeawallEnabled'] as bool)
-      : null,
-    firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
-    ja3Enabled: json['ja3Enabled'] != null
-      ? CreateProjectResponseSecurityJa3Enabled.fromJson(json['ja3Enabled'] as bool)
-      : null,
-    ja4Enabled: json['ja4Enabled'] != null
-      ? CreateProjectResponseSecurityJa4Enabled.fromJson(json['ja4Enabled'] as bool)
-      : null,
-    logHeaders: json['log_headers'] != null
-      ? CreateProjectResponseSecurityLogHeaders.fromJson(json['log_headers'])
-      : null,
-    managedRules: json['managedRules'] != null ? CreateProjectResponseSecurityManagedRules.fromJson(
-      json['managedRules'] as Map<String, dynamic>
-    ) : null,
-    pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
-      ? CreateProjectResponseSecurityPageIntegrityEnabled.fromJson(json['pageIntegrityEnabled'] as bool)
-      : null,
-    rulesets: json['rulesets'] == null ? null : Map<String, dynamic>.from(json['rulesets'] as Map).map(
-      (key, value) => MapEntry(key, CreateProjectResponseSecurityRulesetsValue.fromJson(value as Map<String, dynamic>))
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateProjectResponseSecurity(
+            attackModeActiveUntil:
+                (json['attackModeActiveUntil'] as num?)?.toDouble(),
+            attackModeEnabled: json['attackModeEnabled'] != null
+                ? CreateProjectResponseSecurityAttackModeEnabled.fromJson(
+                    json['attackModeEnabled'] as bool)
+                : null,
+            attackModeUpdatedAt:
+                (json['attackModeUpdatedAt'] as num?)?.toDouble(),
+            botIdEnabled: json['botIdEnabled'] != null
+                ? CreateProjectResponseSecurityBotIdEnabled.fromJson(
+                    json['botIdEnabled'] as bool)
+                : null,
+            firewallBypassIps: (json['firewallBypassIps'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            firewallConfigVersion:
+                (json['firewallConfigVersion'] as num?)?.toDouble(),
+            firewallEnabled: json['firewallEnabled'] != null
+                ? CreateProjectResponseSecurityFirewallEnabled.fromJson(
+                    json['firewallEnabled'] as bool)
+                : null,
+            firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
+                ? CreateProjectResponseSecurityFirewallSeawallEnabled.fromJson(
+                    json['firewallSeawallEnabled'] as bool)
+                : null,
+            firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
+            ja3Enabled: json['ja3Enabled'] != null
+                ? CreateProjectResponseSecurityJa3Enabled.fromJson(
+                    json['ja3Enabled'] as bool)
+                : null,
+            ja4Enabled: json['ja4Enabled'] != null
+                ? CreateProjectResponseSecurityJa4Enabled.fromJson(
+                    json['ja4Enabled'] as bool)
+                : null,
+            logHeaders: json['log_headers'] != null
+                ? CreateProjectResponseSecurityLogHeaders.fromJson(
+                    json['log_headers'])
+                : null,
+            managedRules: json['managedRules'] != null
+                ? CreateProjectResponseSecurityManagedRules.fromJson(
+                    json['managedRules'] as Map<String, dynamic>)
+                : null,
+            pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
+                ? CreateProjectResponseSecurityPageIntegrityEnabled.fromJson(
+                    json['pageIntegrityEnabled'] as bool)
+                : null,
+            rulesets: json['rulesets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['rulesets'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        CreateProjectResponseSecurityRulesetsValue.fromJson(
+                            value as Map<String, dynamic>))),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (attackModeActiveUntil case final value?) 'attackModeActiveUntil': value,
-    if (attackModeEnabled case final value?) 'attackModeEnabled': value.toJson(),
-    if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
-    if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
-    if (firewallBypassIps case final value?) 'firewallBypassIps': value,
-    if (firewallConfigVersion case final value?) 'firewallConfigVersion': value,
-    if (firewallEnabled case final value?) 'firewallEnabled': value.toJson(),
-    if (firewallSeawallEnabled case final value?) 'firewallSeawallEnabled': value.toJson(),
-    if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
-    if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
-    if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
-    if (logHeaders case final value?) 'log_headers': value.toJson(),
-    if (managedRules case final value?) 'managedRules': value.toJson(),
-    if (pageIntegrityEnabled case final value?) 'pageIntegrityEnabled': value.toJson(),
-    if (rulesets case final value?) 'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (attackModeActiveUntil case final value?)
+          'attackModeActiveUntil': value,
+        if (attackModeEnabled case final value?)
+          'attackModeEnabled': value.toJson(),
+        if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
+        if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
+        if (firewallBypassIps case final value?) 'firewallBypassIps': value,
+        if (firewallConfigVersion case final value?)
+          'firewallConfigVersion': value,
+        if (firewallEnabled case final value?)
+          'firewallEnabled': value.toJson(),
+        if (firewallSeawallEnabled case final value?)
+          'firewallSeawallEnabled': value.toJson(),
+        if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
+        if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
+        if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
+        if (logHeaders case final value?) 'log_headers': value.toJson(),
+        if (managedRules case final value?) 'managedRules': value.toJson(),
+        if (pageIntegrityEnabled case final value?)
+          'pageIntegrityEnabled': value.toJson(),
+        if (rulesets case final value?)
+          'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class CreateProjectResponseServicesItem implements SdkJsonModel {
   /// Framework slug, when the service has one (omitted otherwise).
   final CreateProjectResponseServicesItemFramework? framework;
+
   /// Generic runtime, e.g. 'node' | 'python' | 'go' | 'ruby' | 'rust' (Service.runtime). Omitted for static builds.
   final String? runtime;
+
   /// Service name from the deployment (Service.name).
   final String serviceName;
+
   /// Service kind (Service.type). Omitted for schemas that do not define one.
   final CreateProjectResponseServicesItemServiceType? serviceType;
 
-  const CreateProjectResponseServicesItem({this.framework, this.runtime, required this.serviceName, this.serviceType});
+  const CreateProjectResponseServicesItem(
+      {this.framework,
+      this.runtime,
+      required this.serviceName,
+      this.serviceType});
 
   CreateProjectResponseServicesItem Function({
     CreateProjectResponseServicesItemFramework? framework,
@@ -502,36 +651,51 @@ class CreateProjectResponseServicesItem implements SdkJsonModel {
     Object? runtime = sdkOmittedValue,
     Object? serviceName = sdkOmittedValue,
     Object? serviceType = sdkOmittedValue,
-  }) => CreateProjectResponseServicesItem(
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as CreateProjectResponseServicesItemFramework?,
-    runtime: identical(runtime, sdkOmittedValue) ? this.runtime : runtime as String?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String,
-    serviceType: identical(
-      serviceType,
-      sdkOmittedValue,
-    ) ? this.serviceType : serviceType as CreateProjectResponseServicesItemServiceType?,
-  );
+  }) =>
+      CreateProjectResponseServicesItem(
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework as CreateProjectResponseServicesItemFramework?,
+        runtime: identical(runtime, sdkOmittedValue)
+            ? this.runtime
+            : runtime as String?,
+        serviceName: identical(serviceName, sdkOmittedValue)
+            ? this.serviceName
+            : serviceName as String,
+        serviceType: identical(
+          serviceType,
+          sdkOmittedValue,
+        )
+            ? this.serviceType
+            : serviceType as CreateProjectResponseServicesItemServiceType?,
+      );
 
-  factory CreateProjectResponseServicesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseServicesItem(
-    framework: json['framework'] != null
-      ? CreateProjectResponseServicesItemFramework.fromJson(json['framework'] as String)
-      : null,
-    runtime: json['runtime'] as String?,
-    serviceName: sdkRequired<String>(json['serviceName'] as String?, 'serviceName'),
-    serviceType: json['serviceType'] != null
-      ? CreateProjectResponseServicesItemServiceType.fromJson(json['serviceType'] as String)
-      : null,
-  ), json);
+  factory CreateProjectResponseServicesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseServicesItem(
+            framework: json['framework'] != null
+                ? CreateProjectResponseServicesItemFramework.fromJson(
+                    json['framework'] as String)
+                : null,
+            runtime: json['runtime'] as String?,
+            serviceName: sdkRequired<String>(
+                json['serviceName'] as String?, 'serviceName'),
+            serviceType: json['serviceType'] != null
+                ? CreateProjectResponseServicesItemServiceType.fromJson(
+                    json['serviceType'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value.toJson(),
-    if (runtime case final value?) 'runtime': value,
-    'serviceName': serviceName,
-    if (serviceType case final value?) 'serviceType': value.toJson(),
-  };
+        if (framework case final value?) 'framework': value.toJson(),
+        if (runtime case final value?) 'runtime': value,
+        'serviceName': serviceName,
+        if (serviceType case final value?) 'serviceType': value.toJson(),
+      };
 }

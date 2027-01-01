@@ -5,11 +5,13 @@ part of 'deployments_create_deployment_request.dart';
 
 class CreateDeploymentRequestGitSourceVercel implements SdkJsonModel {
   final CreateDeploymentRequestGitSourceVercelType type;
+
   /// The stable Vercel Git repository ID.
   final String repoId;
   final String sha;
 
-  const CreateDeploymentRequestGitSourceVercel({required this.type, required this.repoId, required this.sha});
+  const CreateDeploymentRequestGitSourceVercel(
+      {required this.type, required this.repoId, required this.sha});
 
   CreateDeploymentRequestGitSourceVercel Function({
     CreateDeploymentRequestGitSourceVercelType type,
@@ -21,28 +23,38 @@ class CreateDeploymentRequestGitSourceVercel implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceVercel(
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceVercelType,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceVercel(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceVercelType,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+      );
 
-  factory CreateDeploymentRequestGitSourceVercel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceVercel(
-    type: sdkRequired<CreateDeploymentRequestGitSourceVercelType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceVercelType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-  ), json);
+  factory CreateDeploymentRequestGitSourceVercel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceVercel(
+            type: sdkRequired<CreateDeploymentRequestGitSourceVercelType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceVercelType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'repoId': repoId,
-    'sha': sha,
-  };
+        'type': type.toJson(),
+        'repoId': repoId,
+        'sha': sha,
+      };
 }
 
 class CreateDeploymentRequestGitSourceGithub implements SdkJsonModel {
@@ -51,7 +63,8 @@ class CreateDeploymentRequestGitSourceGithub implements SdkJsonModel {
   final String? sha;
   final CreateDeploymentRequestGitSourceGithubType type;
 
-  const CreateDeploymentRequestGitSourceGithub({required this.ref, required this.repoId, this.sha, required this.type});
+  const CreateDeploymentRequestGitSourceGithub(
+      {required this.ref, required this.repoId, this.sha, required this.type});
 
   CreateDeploymentRequestGitSourceGithub Function({
     String ref,
@@ -65,34 +78,48 @@ class CreateDeploymentRequestGitSourceGithub implements SdkJsonModel {
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceGithub(
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as CreateDeploymentRequestGitSourceGithubRepoId,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceGithubType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceGithub(
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as CreateDeploymentRequestGitSourceGithubRepoId,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceGithubType,
+      );
 
-  factory CreateDeploymentRequestGitSourceGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceGithub(
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoId: sdkRequired<CreateDeploymentRequestGitSourceGithubRepoId>(
-      json['repoId'] != null ? CreateDeploymentRequestGitSourceGithubRepoId.fromJson(json['repoId']) : null,
-      'repoId',
-    ),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceGithubType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceGithubType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceGithub(
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoId: sdkRequired<CreateDeploymentRequestGitSourceGithubRepoId>(
+              json['repoId'] != null
+                  ? CreateDeploymentRequestGitSourceGithubRepoId.fromJson(
+                      json['repoId'])
+                  : null,
+              'repoId',
+            ),
+            sha: json['sha'] as String?,
+            type: sdkRequired<CreateDeploymentRequestGitSourceGithubType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceGithubType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ref': ref,
-    'repoId': repoId.toJson(),
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        'ref': ref,
+        'repoId': repoId.toJson(),
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }
 
 class CreateDeploymentRequestGitSourceGithubWithOrg implements SdkJsonModel {
@@ -124,34 +151,44 @@ class CreateDeploymentRequestGitSourceGithubWithOrg implements SdkJsonModel {
     Object? repo = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceGithubWithOrg(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceGithubWithOrgType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceGithubWithOrg(
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceGithubWithOrgType,
+      );
 
-  factory CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceGithubWithOrg(
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceGithubWithOrgType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceGithubWithOrgType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceGithubWithOrg(
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            sha: json['sha'] as String?,
+            type:
+                sdkRequired<CreateDeploymentRequestGitSourceGithubWithOrgType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceGithubWithOrgType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'org': org,
-    'ref': ref,
-    'repo': repo,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        'org': org,
+        'ref': ref,
+        'repo': repo,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }
 
 class CreateDeploymentRequestGitSourceGithubLimited implements SdkJsonModel {
@@ -179,40 +216,57 @@ class CreateDeploymentRequestGitSourceGithubLimited implements SdkJsonModel {
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceGithubLimited(
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoId: identical(
-      repoId,
-      sdkOmittedValue,
-    ) ? this.repoId : repoId as CreateDeploymentRequestGitSourceGithubLimitedRepoId,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceGithubLimitedType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceGithubLimited(
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoId: identical(
+          repoId,
+          sdkOmittedValue,
+        )
+            ? this.repoId
+            : repoId as CreateDeploymentRequestGitSourceGithubLimitedRepoId,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceGithubLimitedType,
+      );
 
-  factory CreateDeploymentRequestGitSourceGithubLimited.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceGithubLimited(
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoId: sdkRequired<CreateDeploymentRequestGitSourceGithubLimitedRepoId>(
-      json['repoId'] != null ? CreateDeploymentRequestGitSourceGithubLimitedRepoId.fromJson(json['repoId']) : null,
-      'repoId',
-    ),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceGithubLimitedType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceGithubLimitedType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceGithubLimited.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceGithubLimited(
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoId: sdkRequired<
+                CreateDeploymentRequestGitSourceGithubLimitedRepoId>(
+              json['repoId'] != null
+                  ? CreateDeploymentRequestGitSourceGithubLimitedRepoId
+                      .fromJson(json['repoId'])
+                  : null,
+              'repoId',
+            ),
+            sha: json['sha'] as String?,
+            type:
+                sdkRequired<CreateDeploymentRequestGitSourceGithubLimitedType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceGithubLimitedType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ref': ref,
-    'repoId': repoId.toJson(),
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        'ref': ref,
+        'repoId': repoId.toJson(),
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }
 
-class CreateDeploymentRequestGitSourceGithubLimitedWithOrg implements SdkJsonModel {
+class CreateDeploymentRequestGitSourceGithubLimitedWithOrg
+    implements SdkJsonModel {
   final String org;
   final String ref;
   final String repo;
@@ -241,39 +295,47 @@ class CreateDeploymentRequestGitSourceGithubLimitedWithOrg implements SdkJsonMod
     Object? repo = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceGithubLimitedWithOrg(
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDeploymentRequestGitSourceGithubLimitedWithOrgType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceGithubLimitedWithOrg(
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceGithubLimitedWithOrgType,
+      );
 
-  factory CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceGithubLimitedWithOrg(
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceGithubLimitedWithOrgType>(
-      json['type'] != null
-        ? CreateDeploymentRequestGitSourceGithubLimitedWithOrgType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceGithubLimitedWithOrg(
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            sha: json['sha'] as String?,
+            type: sdkRequired<
+                CreateDeploymentRequestGitSourceGithubLimitedWithOrgType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceGithubLimitedWithOrgType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'org': org,
-    'ref': ref,
-    'repo': repo,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        'org': org,
+        'ref': ref,
+        'repo': repo,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }
 
 class CreateDeploymentRequestGitSourceGitlab implements SdkJsonModel {
@@ -301,37 +363,52 @@ class CreateDeploymentRequestGitSourceGitlab implements SdkJsonModel {
     Object? ref = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceGitlab(
-    projectId: identical(
-      projectId,
-      sdkOmittedValue,
-    ) ? this.projectId : projectId as CreateDeploymentRequestGitSourceGitlabProjectId,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceGitlabType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceGitlab(
+        projectId: identical(
+          projectId,
+          sdkOmittedValue,
+        )
+            ? this.projectId
+            : projectId as CreateDeploymentRequestGitSourceGitlabProjectId,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceGitlabType,
+      );
 
-  factory CreateDeploymentRequestGitSourceGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceGitlab(
-    projectId: sdkRequired<CreateDeploymentRequestGitSourceGitlabProjectId>(
-      json['projectId'] != null ? CreateDeploymentRequestGitSourceGitlabProjectId.fromJson(json['projectId']) : null,
-      'projectId',
-    ),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceGitlabType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceGitlabType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceGitlab(
+            projectId:
+                sdkRequired<CreateDeploymentRequestGitSourceGitlabProjectId>(
+              json['projectId'] != null
+                  ? CreateDeploymentRequestGitSourceGitlabProjectId.fromJson(
+                      json['projectId'])
+                  : null,
+              'projectId',
+            ),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            sha: json['sha'] as String?,
+            type: sdkRequired<CreateDeploymentRequestGitSourceGitlabType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceGitlabType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId.toJson(),
-    'ref': ref,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        'projectId': projectId.toJson(),
+        'ref': ref,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }
 
 class CreateDeploymentRequestGitSourceBitbucket implements SdkJsonModel {
@@ -363,37 +440,52 @@ class CreateDeploymentRequestGitSourceBitbucket implements SdkJsonModel {
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? workspaceUuid = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceBitbucket(
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceBitbucketType,
-    workspaceUuid: identical(workspaceUuid, sdkOmittedValue) ? this.workspaceUuid : workspaceUuid as String?,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceBitbucket(
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceBitbucketType,
+        workspaceUuid: identical(workspaceUuid, sdkOmittedValue)
+            ? this.workspaceUuid
+            : workspaceUuid as String?,
+      );
 
-  factory CreateDeploymentRequestGitSourceBitbucket.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceBitbucket(
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<CreateDeploymentRequestGitSourceBitbucketType>(
-      json['type'] != null ? CreateDeploymentRequestGitSourceBitbucketType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    workspaceUuid: json['workspaceUuid'] as String?,
-  ), json);
+  factory CreateDeploymentRequestGitSourceBitbucket.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceBitbucket(
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            sha: json['sha'] as String?,
+            type: sdkRequired<CreateDeploymentRequestGitSourceBitbucketType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceBitbucketType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            workspaceUuid: json['workspaceUuid'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ref': ref,
-    'repoUuid': repoUuid,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-    if (workspaceUuid case final value?) 'workspaceUuid': value,
-  };
+        'ref': ref,
+        'repoUuid': repoUuid,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+        if (workspaceUuid case final value?) 'workspaceUuid': value,
+      };
 }
 
-class CreateDeploymentRequestGitSourceBitbucketWithOwner implements SdkJsonModel {
+class CreateDeploymentRequestGitSourceBitbucketWithOwner
+    implements SdkJsonModel {
   final String owner;
   final String ref;
   final String? sha;
@@ -422,34 +514,42 @@ class CreateDeploymentRequestGitSourceBitbucketWithOwner implements SdkJsonModel
     Object? sha = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDeploymentRequestGitSourceBitbucketWithOwner(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateDeploymentRequestGitSourceBitbucketWithOwnerType,
-  );
+  }) =>
+      CreateDeploymentRequestGitSourceBitbucketWithOwner(
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateDeploymentRequestGitSourceBitbucketWithOwnerType,
+      );
 
-  factory CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDeploymentRequestGitSourceBitbucketWithOwner(
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    sha: json['sha'] as String?,
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<CreateDeploymentRequestGitSourceBitbucketWithOwnerType>(
-      json['type'] != null
-        ? CreateDeploymentRequestGitSourceBitbucketWithOwnerType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDeploymentRequestGitSourceBitbucketWithOwner(
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            sha: json['sha'] as String?,
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<
+                CreateDeploymentRequestGitSourceBitbucketWithOwnerType>(
+              json['type'] != null
+                  ? CreateDeploymentRequestGitSourceBitbucketWithOwnerType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'owner': owner,
-    'ref': ref,
-    if (sha case final value?) 'sha': value,
-    'slug': slug,
-    'type': type.toJson(),
-  };
+        'owner': owner,
+        'ref': ref,
+        if (sha case final value?) 'sha': value,
+        'slug': slug,
+        'type': type.toJson(),
+      };
 }

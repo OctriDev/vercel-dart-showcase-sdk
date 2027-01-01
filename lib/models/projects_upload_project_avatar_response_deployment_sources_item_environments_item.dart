@@ -3,134 +3,179 @@
 
 part of 'projects_upload.dart';
 
-class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
-  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target;
-  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType type;
+class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+      target;
+  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+      type;
 
   const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem({
     required this.target,
     required this.type,
   });
 
-  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem Function({
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target,
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType type,
+  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+      Function({
+    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+        target,
+    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+        type,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem _copyWith({
+  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+      _copyWith({
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    )
-      ? this.target
-      : target as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType,
-  );
+  }) =>
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType,
+          );
 
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
-    target: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget>(
-      json['target'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem(
+            target: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget>(
+              json['target'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom implements SdkJsonModel {
+class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+    implements SdkJsonModel {
   final String environmentId;
-  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType type;
+  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+      type;
 
   const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom({
     required this.environmentId,
     required this.type,
   });
 
-  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom Function({
+  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+      Function({
     String environmentId,
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType type,
+    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+        type,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom _copyWith({
+  UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+      _copyWith({
     Object? environmentId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
-    environmentId: identical(environmentId, sdkOmittedValue) ? this.environmentId : environmentId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType,
-  );
+  }) =>
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
+            environmentId: identical(environmentId, sdkOmittedValue)
+                ? this.environmentId
+                : environmentId as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType,
+          );
 
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
-    environmentId: sdkRequired<String>(json['environmentId'] as String?, 'environmentId'),
-    type: sdkRequired<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom(
+            environmentId: sdkRequired<String>(
+                json['environmentId'] as String?, 'environmentId'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environmentId': environmentId,
-    'type': type.toJson(),
-  };
+        'environmentId': environmentId,
+        'type': type.toJson(),
+      };
 }
 
-sealed class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem extends SdkUnion {
+sealed class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+    extends SdkUnion {
   const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem();
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>(
-        json,
-        [
-          () => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
-            UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json)
-          ),
-          () => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
-            UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>(
+          json, [
+        () => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+            UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+                .fromJson(json)),
+        () => UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+            UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem"
-    );
+        "No variant matched for UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem");
   }
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel
-  extends UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
-  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem value;
-  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
+  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
+      value;
+  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel
-  extends UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
-  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom value;
-  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem {
+  final UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom
+      value;
+  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

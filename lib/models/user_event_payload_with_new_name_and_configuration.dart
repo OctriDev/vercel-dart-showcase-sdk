@@ -25,38 +25,52 @@ class UserEventPayloadWithNewNameAndConfiguration implements SdkJsonModel {
     Object? configuration = sdkOmittedValue,
     Object? newName = sdkOmittedValue,
     Object? team = sdkOmittedValue,
-  }) => UserEventPayloadWithNewNameAndConfiguration(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as UserEventPayloadWithNewNameAndConfigurationConfiguration,
-    newName: identical(newName, sdkOmittedValue) ? this.newName : newName as String,
-    team: identical(team, sdkOmittedValue) ? this.team : team as UserEventPayloadWithNewNameAndConfigurationTeam,
-  );
+  }) =>
+      UserEventPayloadWithNewNameAndConfiguration(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as UserEventPayloadWithNewNameAndConfigurationConfiguration,
+        newName: identical(newName, sdkOmittedValue)
+            ? this.newName
+            : newName as String,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as UserEventPayloadWithNewNameAndConfigurationTeam,
+      );
 
-  factory UserEventPayloadWithNewNameAndConfiguration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewNameAndConfiguration(
-    configuration: sdkRequired<UserEventPayloadWithNewNameAndConfigurationConfiguration>(
-      json['configuration'] != null ? UserEventPayloadWithNewNameAndConfigurationConfiguration.fromJson(
-        json['configuration'] as Map<String, dynamic>
-      ) : null,
-      'configuration',
-    ),
-    newName: sdkRequired<String>(json['newName'] as String?, 'newName'),
-    team: sdkRequired<UserEventPayloadWithNewNameAndConfigurationTeam>(
-      json['team'] != null
-        ? UserEventPayloadWithNewNameAndConfigurationTeam.fromJson(json['team'] as Map<String, dynamic>)
-        : null,
-      'team',
-    ),
-  ), json);
+  factory UserEventPayloadWithNewNameAndConfiguration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewNameAndConfiguration(
+            configuration: sdkRequired<
+                UserEventPayloadWithNewNameAndConfigurationConfiguration>(
+              json['configuration'] != null
+                  ? UserEventPayloadWithNewNameAndConfigurationConfiguration
+                      .fromJson(json['configuration'] as Map<String, dynamic>)
+                  : null,
+              'configuration',
+            ),
+            newName: sdkRequired<String>(json['newName'] as String?, 'newName'),
+            team: sdkRequired<UserEventPayloadWithNewNameAndConfigurationTeam>(
+              json['team'] != null
+                  ? UserEventPayloadWithNewNameAndConfigurationTeam.fromJson(
+                      json['team'] as Map<String, dynamic>)
+                  : null,
+              'team',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configuration': configuration.toJson(),
-    'newName': newName,
-    'team': team.toJson(),
-  };
+        'configuration': configuration.toJson(),
+        'newName': newName,
+        'team': team.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -64,29 +78,38 @@ class UserEventPayloadWithOptionalHost implements SdkJsonModel {
   final String githubLogin;
   final String? host;
 
-  const UserEventPayloadWithOptionalHost({required this.githubLogin, this.host});
+  const UserEventPayloadWithOptionalHost(
+      {required this.githubLogin, this.host});
 
-  UserEventPayloadWithOptionalHost Function({String githubLogin, String? host}) get copyWith => _copyWith;
+  UserEventPayloadWithOptionalHost Function({String githubLogin, String? host})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOptionalHost _copyWith({
     Object? githubLogin = sdkOmittedValue,
     Object? host = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalHost(
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalHost(
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String?,
+      );
 
-  factory UserEventPayloadWithOptionalHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalHost(
-    githubLogin: sdkRequired<String>(json['githubLogin'] as String?, 'githubLogin'),
-    host: json['host'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalHost(
+            githubLogin: sdkRequired<String>(
+                json['githubLogin'] as String?, 'githubLogin'),
+            host: json['host'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'githubLogin': githubLogin,
-    if (host case final value?) 'host': value,
-  };
+        'githubLogin': githubLogin,
+        if (host case final value?) 'host': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -95,23 +118,30 @@ class UserEventPayloadWithOnlyGithubLogin implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyGithubLogin({required this.githubLogin});
 
-  UserEventPayloadWithOnlyGithubLogin Function({String githubLogin}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyGithubLogin Function({String githubLogin})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyGithubLogin _copyWith(
-    {Object? githubLogin = sdkOmittedValue}
-  ) => UserEventPayloadWithOnlyGithubLogin(
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String,
-  );
+          {Object? githubLogin = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyGithubLogin(
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String,
+      );
 
-  factory UserEventPayloadWithOnlyGithubLogin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyGithubLogin(
-    githubLogin: sdkRequired<String>(json['githubLogin'] as String?, 'githubLogin'),
-  ), json);
+  factory UserEventPayloadWithOnlyGithubLogin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyGithubLogin(
+            githubLogin: sdkRequired<String>(
+                json['githubLogin'] as String?, 'githubLogin'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'githubLogin': githubLogin,
-  };
+        'githubLogin': githubLogin,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -119,29 +149,38 @@ class UserEventPayloadWithHostAndGithubLogin implements SdkJsonModel {
   final String githubLogin;
   final String host;
 
-  const UserEventPayloadWithHostAndGithubLogin({required this.githubLogin, required this.host});
+  const UserEventPayloadWithHostAndGithubLogin(
+      {required this.githubLogin, required this.host});
 
-  UserEventPayloadWithHostAndGithubLogin Function({String githubLogin, String host}) get copyWith => _copyWith;
+  UserEventPayloadWithHostAndGithubLogin Function(
+      {String githubLogin, String host}) get copyWith => _copyWith;
 
   UserEventPayloadWithHostAndGithubLogin _copyWith({
     Object? githubLogin = sdkOmittedValue,
     Object? host = sdkOmittedValue,
-  }) => UserEventPayloadWithHostAndGithubLogin(
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-  );
+  }) =>
+      UserEventPayloadWithHostAndGithubLogin(
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+      );
 
-  factory UserEventPayloadWithHostAndGithubLogin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithHostAndGithubLogin(
-    githubLogin: sdkRequired<String>(json['githubLogin'] as String?, 'githubLogin'),
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-  ), json);
+  factory UserEventPayloadWithHostAndGithubLogin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithHostAndGithubLogin(
+            githubLogin: sdkRequired<String>(
+                json['githubLogin'] as String?, 'githubLogin'),
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'githubLogin': githubLogin,
-    'host': host,
-  };
+        'githubLogin': githubLogin,
+        'host': host,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -174,31 +213,47 @@ class UserEventPayloadWithOptionalGitlabName implements SdkJsonModel {
     Object? gitlabName = sdkOmittedValue,
     Object? zeitAccount = sdkOmittedValue,
     Object? zeitAccountType = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalGitlabName(
-    gitlabEmail: identical(gitlabEmail, sdkOmittedValue) ? this.gitlabEmail : gitlabEmail as String,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String,
-    gitlabName: identical(gitlabName, sdkOmittedValue) ? this.gitlabName : gitlabName as String?,
-    zeitAccount: identical(zeitAccount, sdkOmittedValue) ? this.zeitAccount : zeitAccount as String?,
-    zeitAccountType: identical(zeitAccountType, sdkOmittedValue) ? this.zeitAccountType : zeitAccountType as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalGitlabName(
+        gitlabEmail: identical(gitlabEmail, sdkOmittedValue)
+            ? this.gitlabEmail
+            : gitlabEmail as String,
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String,
+        gitlabName: identical(gitlabName, sdkOmittedValue)
+            ? this.gitlabName
+            : gitlabName as String?,
+        zeitAccount: identical(zeitAccount, sdkOmittedValue)
+            ? this.zeitAccount
+            : zeitAccount as String?,
+        zeitAccountType: identical(zeitAccountType, sdkOmittedValue)
+            ? this.zeitAccountType
+            : zeitAccountType as String?,
+      );
 
-  factory UserEventPayloadWithOptionalGitlabName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalGitlabName(
-    gitlabEmail: sdkRequired<String>(json['gitlabEmail'] as String?, 'gitlabEmail'),
-    gitlabLogin: sdkRequired<String>(json['gitlabLogin'] as String?, 'gitlabLogin'),
-    gitlabName: json['gitlabName'] as String?,
-    zeitAccount: json['zeitAccount'] as String?,
-    zeitAccountType: json['zeitAccountType'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalGitlabName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalGitlabName(
+            gitlabEmail: sdkRequired<String>(
+                json['gitlabEmail'] as String?, 'gitlabEmail'),
+            gitlabLogin: sdkRequired<String>(
+                json['gitlabLogin'] as String?, 'gitlabLogin'),
+            gitlabName: json['gitlabName'] as String?,
+            zeitAccount: json['zeitAccount'] as String?,
+            zeitAccountType: json['zeitAccountType'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitlabEmail': gitlabEmail,
-    'gitlabLogin': gitlabLogin,
-    if (gitlabName case final value?) 'gitlabName': value,
-    if (zeitAccount case final value?) 'zeitAccount': value,
-    if (zeitAccountType case final value?) 'zeitAccountType': value,
-  };
+        'gitlabEmail': gitlabEmail,
+        'gitlabLogin': gitlabLogin,
+        if (gitlabName case final value?) 'gitlabName': value,
+        if (zeitAccount case final value?) 'zeitAccount': value,
+        if (zeitAccountType case final value?) 'zeitAccountType': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -206,29 +261,41 @@ class UserEventPayloadWithGitlabUserId implements SdkJsonModel {
   final String gitlabLogin;
   final double gitlabUserId;
 
-  const UserEventPayloadWithGitlabUserId({required this.gitlabLogin, required this.gitlabUserId});
+  const UserEventPayloadWithGitlabUserId(
+      {required this.gitlabLogin, required this.gitlabUserId});
 
-  UserEventPayloadWithGitlabUserId Function({String gitlabLogin, double gitlabUserId}) get copyWith => _copyWith;
+  UserEventPayloadWithGitlabUserId Function(
+      {String gitlabLogin, double gitlabUserId}) get copyWith => _copyWith;
 
   UserEventPayloadWithGitlabUserId _copyWith({
     Object? gitlabLogin = sdkOmittedValue,
     Object? gitlabUserId = sdkOmittedValue,
-  }) => UserEventPayloadWithGitlabUserId(
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String,
-    gitlabUserId: identical(gitlabUserId, sdkOmittedValue) ? this.gitlabUserId : gitlabUserId as double,
-  );
+  }) =>
+      UserEventPayloadWithGitlabUserId(
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String,
+        gitlabUserId: identical(gitlabUserId, sdkOmittedValue)
+            ? this.gitlabUserId
+            : gitlabUserId as double,
+      );
 
-  factory UserEventPayloadWithGitlabUserId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGitlabUserId(
-    gitlabLogin: sdkRequired<String>(json['gitlabLogin'] as String?, 'gitlabLogin'),
-    gitlabUserId: sdkRequired<double>((json['gitlabUserId'] as num?)?.toDouble(), 'gitlabUserId'),
-  ), json);
+  factory UserEventPayloadWithGitlabUserId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithGitlabUserId(
+            gitlabLogin: sdkRequired<String>(
+                json['gitlabLogin'] as String?, 'gitlabLogin'),
+            gitlabUserId: sdkRequired<double>(
+                (json['gitlabUserId'] as num?)?.toDouble(), 'gitlabUserId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'gitlabLogin': gitlabLogin,
-    'gitlabUserId': gitlabUserId,
-  };
+        'gitlabLogin': gitlabLogin,
+        'gitlabUserId': gitlabUserId,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -253,25 +320,37 @@ class UserEventPayloadWithOptionalBitbucketName implements SdkJsonModel {
     Object? bitbucketEmail = sdkOmittedValue,
     Object? bitbucketLogin = sdkOmittedValue,
     Object? bitbucketName = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalBitbucketName(
-    bitbucketEmail: identical(bitbucketEmail, sdkOmittedValue) ? this.bitbucketEmail : bitbucketEmail as String,
-    bitbucketLogin: identical(bitbucketLogin, sdkOmittedValue) ? this.bitbucketLogin : bitbucketLogin as String,
-    bitbucketName: identical(bitbucketName, sdkOmittedValue) ? this.bitbucketName : bitbucketName as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalBitbucketName(
+        bitbucketEmail: identical(bitbucketEmail, sdkOmittedValue)
+            ? this.bitbucketEmail
+            : bitbucketEmail as String,
+        bitbucketLogin: identical(bitbucketLogin, sdkOmittedValue)
+            ? this.bitbucketLogin
+            : bitbucketLogin as String,
+        bitbucketName: identical(bitbucketName, sdkOmittedValue)
+            ? this.bitbucketName
+            : bitbucketName as String?,
+      );
 
-  factory UserEventPayloadWithOptionalBitbucketName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalBitbucketName(
-    bitbucketEmail: sdkRequired<String>(json['bitbucketEmail'] as String?, 'bitbucketEmail'),
-    bitbucketLogin: sdkRequired<String>(json['bitbucketLogin'] as String?, 'bitbucketLogin'),
-    bitbucketName: json['bitbucketName'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalBitbucketName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalBitbucketName(
+            bitbucketEmail: sdkRequired<String>(
+                json['bitbucketEmail'] as String?, 'bitbucketEmail'),
+            bitbucketLogin: sdkRequired<String>(
+                json['bitbucketLogin'] as String?, 'bitbucketLogin'),
+            bitbucketName: json['bitbucketName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bitbucketEmail': bitbucketEmail,
-    'bitbucketLogin': bitbucketLogin,
-    if (bitbucketName case final value?) 'bitbucketName': value,
-  };
+        'bitbucketEmail': bitbucketEmail,
+        'bitbucketLogin': bitbucketLogin,
+        if (bitbucketName case final value?) 'bitbucketName': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -279,7 +358,8 @@ class UserEventPayloadWithBitbucketAccountId implements SdkJsonModel {
   final String bitbucketAccountId;
   final String bitbucketLogin;
 
-  const UserEventPayloadWithBitbucketAccountId({required this.bitbucketAccountId, required this.bitbucketLogin});
+  const UserEventPayloadWithBitbucketAccountId(
+      {required this.bitbucketAccountId, required this.bitbucketLogin});
 
   UserEventPayloadWithBitbucketAccountId Function({
     String bitbucketAccountId,
@@ -289,23 +369,33 @@ class UserEventPayloadWithBitbucketAccountId implements SdkJsonModel {
   UserEventPayloadWithBitbucketAccountId _copyWith({
     Object? bitbucketAccountId = sdkOmittedValue,
     Object? bitbucketLogin = sdkOmittedValue,
-  }) => UserEventPayloadWithBitbucketAccountId(
-    bitbucketAccountId: identical(
-      bitbucketAccountId,
-      sdkOmittedValue,
-    ) ? this.bitbucketAccountId : bitbucketAccountId as String,
-    bitbucketLogin: identical(bitbucketLogin, sdkOmittedValue) ? this.bitbucketLogin : bitbucketLogin as String,
-  );
+  }) =>
+      UserEventPayloadWithBitbucketAccountId(
+        bitbucketAccountId: identical(
+          bitbucketAccountId,
+          sdkOmittedValue,
+        )
+            ? this.bitbucketAccountId
+            : bitbucketAccountId as String,
+        bitbucketLogin: identical(bitbucketLogin, sdkOmittedValue)
+            ? this.bitbucketLogin
+            : bitbucketLogin as String,
+      );
 
-  factory UserEventPayloadWithBitbucketAccountId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBitbucketAccountId(
-    bitbucketAccountId: sdkRequired<String>(json['bitbucketAccountId'] as String?, 'bitbucketAccountId'),
-    bitbucketLogin: sdkRequired<String>(json['bitbucketLogin'] as String?, 'bitbucketLogin'),
-  ), json);
+  factory UserEventPayloadWithBitbucketAccountId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBitbucketAccountId(
+            bitbucketAccountId: sdkRequired<String>(
+                json['bitbucketAccountId'] as String?, 'bitbucketAccountId'),
+            bitbucketLogin: sdkRequired<String>(
+                json['bitbucketLogin'] as String?, 'bitbucketLogin'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bitbucketAccountId': bitbucketAccountId,
-    'bitbucketLogin': bitbucketLogin,
-  };
+        'bitbucketAccountId': bitbucketAccountId,
+        'bitbucketLogin': bitbucketLogin,
+      };
 }

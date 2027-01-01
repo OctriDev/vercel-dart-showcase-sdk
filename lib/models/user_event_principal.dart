@@ -37,45 +37,62 @@ class UserEventPrincipalUser implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPrincipalUser(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPrincipalUserType?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UserEventPrincipalUser(
+        avatar:
+            identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPrincipalUserType?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPrincipalUser.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPrincipalUser(
-    avatar: sdkRequired<String>(json['avatar'] as String?, 'avatar'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    slug: json['slug'] as String?,
-    type: json['type'] != null ? UserEventPrincipalUserType.fromJson(json['type'] as String) : null,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPrincipalUser.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPrincipalUser(
+            avatar: sdkRequired<String>(json['avatar'] as String?, 'avatar'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            slug: json['slug'] as String?,
+            type: json['type'] != null
+                ? UserEventPrincipalUserType.fromJson(json['type'] as String)
+                : null,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'avatar': avatar,
-    'email': email,
-    if (slug case final value?) 'slug': value,
-    if (type case final value?) 'type': value.toJson(),
-    'uid': uid,
-    'username': username,
-  };
+        'avatar': avatar,
+        'email': email,
+        if (slug case final value?) 'slug': value,
+        if (type case final value?) 'type': value.toJson(),
+        'uid': uid,
+        'username': username,
+      };
 }
 
 /// Metadata for {@link principalId}.
 class UserEventPrincipalApp implements SdkJsonModel {
   /// The OAuth 2.0 client ID, which may be a CIMD URL.
   final String clientId;
+
   /// The backing Vercel App ID. When absent, defaults to `clientId`.
   final String? id;
   final String name;
   final UserEventPrincipalAppType type;
 
-  const UserEventPrincipalApp({required this.clientId, this.id, required this.name, required this.type});
+  const UserEventPrincipalApp(
+      {required this.clientId,
+      this.id,
+      required this.name,
+      required this.type});
 
   UserEventPrincipalApp Function({
     String clientId,
@@ -89,30 +106,41 @@ class UserEventPrincipalApp implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPrincipalApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPrincipalAppType,
-  );
+  }) =>
+      UserEventPrincipalApp(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPrincipalAppType,
+      );
 
-  factory UserEventPrincipalApp.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPrincipalApp(
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    id: json['id'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<UserEventPrincipalAppType>(
-      json['type'] != null ? UserEventPrincipalAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPrincipalApp.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPrincipalApp(
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            id: json['id'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<UserEventPrincipalAppType>(
+              json['type'] != null
+                  ? UserEventPrincipalAppType.fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'clientId': clientId,
-    if (id case final value?) 'id': value,
-    'name': name,
-    'type': type.toJson(),
-  };
+        'clientId': clientId,
+        if (id case final value?) 'id': value,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
 /// Metadata for {@link principalId}.
@@ -122,7 +150,8 @@ class UserEventPrincipalExternal implements SdkJsonModel {
   final String name;
   final UserEventPrincipalExternalType type;
 
-  const UserEventPrincipalExternal({this.email, required this.id, required this.name, required this.type});
+  const UserEventPrincipalExternal(
+      {this.email, required this.id, required this.name, required this.type});
 
   UserEventPrincipalExternal Function({
     String? email,
@@ -136,30 +165,40 @@ class UserEventPrincipalExternal implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPrincipalExternal(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPrincipalExternalType,
-  );
+  }) =>
+      UserEventPrincipalExternal(
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPrincipalExternalType,
+      );
 
-  factory UserEventPrincipalExternal.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPrincipalExternal(
-    email: json['email'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<UserEventPrincipalExternalType>(
-      json['type'] != null ? UserEventPrincipalExternalType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPrincipalExternal.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPrincipalExternal(
+            email: json['email'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<UserEventPrincipalExternalType>(
+              json['type'] != null
+                  ? UserEventPrincipalExternalType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (email case final value?) 'email': value,
-    'id': id,
-    'name': name,
-    'type': type.toJson(),
-  };
+        if (email case final value?) 'email': value,
+        'id': id,
+        'name': name,
+        'type': type.toJson(),
+      };
 }
 
 /// Metadata for {@link principalId}.
@@ -168,23 +207,33 @@ class UserEventPrincipalSystem implements SdkJsonModel {
 
   const UserEventPrincipalSystem({required this.type});
 
-  UserEventPrincipalSystem Function({UserEventPrincipalSystemType type}) get copyWith => _copyWith;
+  UserEventPrincipalSystem Function({UserEventPrincipalSystemType type})
+      get copyWith => _copyWith;
 
-  UserEventPrincipalSystem _copyWith({Object? type = sdkOmittedValue}) => UserEventPrincipalSystem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as UserEventPrincipalSystemType,
-  );
+  UserEventPrincipalSystem _copyWith({Object? type = sdkOmittedValue}) =>
+      UserEventPrincipalSystem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UserEventPrincipalSystemType,
+      );
 
-  factory UserEventPrincipalSystem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPrincipalSystem(
-    type: sdkRequired<UserEventPrincipalSystemType>(
-      json['type'] != null ? UserEventPrincipalSystemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UserEventPrincipalSystem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPrincipalSystem(
+            type: sdkRequired<UserEventPrincipalSystemType>(
+              json['type'] != null
+                  ? UserEventPrincipalSystemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 sealed class UserEventPrincipal extends SdkUnion {
@@ -192,37 +241,47 @@ sealed class UserEventPrincipal extends SdkUnion {
   factory UserEventPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UserEventPrincipal>(json, [
-        () => UserEventPrincipalUserEventPrincipalUser(UserEventPrincipalUser.fromJson(json)),
+        () => UserEventPrincipalUserEventPrincipalUser(
+            UserEventPrincipalUser.fromJson(json)),
         () => UserEventPrincipalAppModel(UserEventPrincipalApp.fromJson(json)),
-        () => UserEventPrincipalExternalModel(UserEventPrincipalExternal.fromJson(json)),
-        () => UserEventPrincipalSystemModel(UserEventPrincipalSystem.fromJson(json)),
+        () => UserEventPrincipalExternalModel(
+            UserEventPrincipalExternal.fromJson(json)),
+        () => UserEventPrincipalSystemModel(
+            UserEventPrincipalSystem.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for UserEventPrincipal");
   }
 }
 
-final class UserEventPrincipalUserEventPrincipalUser extends UserEventPrincipal {
+final class UserEventPrincipalUserEventPrincipalUser
+    extends UserEventPrincipal {
   final UserEventPrincipalUser value;
   const UserEventPrincipalUserEventPrincipalUser(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPrincipalAppModel extends UserEventPrincipal {
   final UserEventPrincipalApp value;
   const UserEventPrincipalAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPrincipalExternalModel extends UserEventPrincipal {
   final UserEventPrincipalExternal value;
   const UserEventPrincipalExternalModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UserEventPrincipalSystemModel extends UserEventPrincipal {
   final UserEventPrincipalSystem value;
   const UserEventPrincipalSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

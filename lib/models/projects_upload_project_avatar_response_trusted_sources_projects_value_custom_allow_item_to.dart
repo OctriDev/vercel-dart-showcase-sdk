@@ -4,8 +4,11 @@
 part of 'projects_upload.dart';
 
 /// The target envs on the current project that may be accessed.
-class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs implements SdkJsonModel {
-  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset? preset;
+class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
@@ -15,40 +18,58 @@ class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWit
     required this.slugs,
   });
 
-  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs Function({
-    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset? preset,
+  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+      Function({
+    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs _copyWith({
+  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
-    preset: json['preset'] != null
-      ? UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs(
+            preset: json['preset'] != null
+                ? UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The target envs on the current project that may be accessed.
-class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset implements SdkJsonModel {
-  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset preset;
+class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
@@ -58,70 +79,95 @@ class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWit
     this.slugs,
   });
 
-  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset Function({
-    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset preset,
+  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+      Function({
+    UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset _copyWith({
+  UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
-    preset: sdkRequired<UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset>(
-      json['preset'] != null
-        ? UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset(
+            preset: sdkRequired<
+                UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset>(
+              json['preset'] != null
+                  ? UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo extends SdkUnion {
+sealed class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo
+    extends SdkUnion {
   const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo();
-  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(Object? json) {
+  factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo>(json, [
+      final closest = sdkClosestMember<
+              UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo>(
+          json, [
         () => UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel(
-          UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json)
-        ),
+            UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+                .fromJson(json)),
         () => UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel(
-          UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json)
-        ),
+            UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo"
-    );
+        "No variant matched for UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo");
   }
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel
-  extends UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo {
-  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs value;
-  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo {
+  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
+      value;
+  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel
-  extends UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo {
-  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset value;
-  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemTo {
+  final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPreset
+      value;
+  const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

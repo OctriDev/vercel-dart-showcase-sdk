@@ -5,227 +5,272 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom {
-
   final String value;
 
-  const GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._(this.value);
+  const GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._(
+      this.value);
 
-  factory GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom.fromJson(String value) =>
-    GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._(value);
+  factory GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom.fromJson(
+          String value) =>
+      GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._(value);
 
-  static const all = GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._('all');
+  static const all =
+      GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._('all');
   static const allExceptCustomDomains =
-    GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._('all_except_custom_domains');
-  static const preview = GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._('preview');
+      GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._(
+          'all_except_custom_domains');
+  static const preview =
+      GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._('prod_deployment_urls_and_all_previews');
+      GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom && other.value == value;
+      other is GetProjectsResponseSsoProtectionCve55182MigrationAppliedFrom &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseSsoProtectionDeploymentType {
-
   final String value;
 
   const GetProjectsResponseSsoProtectionDeploymentType._(this.value);
 
-  factory GetProjectsResponseSsoProtectionDeploymentType.fromJson(String value) =>
-    GetProjectsResponseSsoProtectionDeploymentType._(value);
+  factory GetProjectsResponseSsoProtectionDeploymentType.fromJson(
+          String value) =>
+      GetProjectsResponseSsoProtectionDeploymentType._(value);
 
   static const all = GetProjectsResponseSsoProtectionDeploymentType._('all');
-  static const allExceptCustomDomains = GetProjectsResponseSsoProtectionDeploymentType._('all_except_custom_domains');
-  static const preview = GetProjectsResponseSsoProtectionDeploymentType._('preview');
+  static const allExceptCustomDomains =
+      GetProjectsResponseSsoProtectionDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      GetProjectsResponseSsoProtectionDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    GetProjectsResponseSsoProtectionDeploymentType._('prod_deployment_urls_and_all_previews');
+      GetProjectsResponseSsoProtectionDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseSsoProtectionDeploymentType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseSsoProtectionDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseStaticIpsBuilds {
-
   final bool value;
 
   const GetProjectsResponseStaticIpsBuilds._(this.value);
 
-  factory GetProjectsResponseStaticIpsBuilds.fromJson(bool value) => GetProjectsResponseStaticIpsBuilds._(value);
+  factory GetProjectsResponseStaticIpsBuilds.fromJson(bool value) =>
+      GetProjectsResponseStaticIpsBuilds._(value);
 
   static const false_ = GetProjectsResponseStaticIpsBuilds._(false);
   static const true_ = GetProjectsResponseStaticIpsBuilds._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseStaticIpsBuilds && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseStaticIpsBuilds && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseStaticIpsEnabled {
-
   final bool value;
 
   const GetProjectsResponseStaticIpsEnabled._(this.value);
 
-  factory GetProjectsResponseStaticIpsEnabled.fromJson(bool value) => GetProjectsResponseStaticIpsEnabled._(value);
+  factory GetProjectsResponseStaticIpsEnabled.fromJson(bool value) =>
+      GetProjectsResponseStaticIpsEnabled._(value);
 
   static const false_ = GetProjectsResponseStaticIpsEnabled._(false);
   static const true_ = GetProjectsResponseStaticIpsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseStaticIpsEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseStaticIpsEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class GetProjectsResponseTargetsValueBranchMatcherType {
-
   final String value;
 
   const GetProjectsResponseTargetsValueBranchMatcherType._(this.value);
 
-  factory GetProjectsResponseTargetsValueBranchMatcherType.fromJson(String value) =>
-    GetProjectsResponseTargetsValueBranchMatcherType._(value);
+  factory GetProjectsResponseTargetsValueBranchMatcherType.fromJson(
+          String value) =>
+      GetProjectsResponseTargetsValueBranchMatcherType._(value);
 
-  static const endswith = GetProjectsResponseTargetsValueBranchMatcherType._('endsWith');
-  static const equals = GetProjectsResponseTargetsValueBranchMatcherType._('equals');
-  static const startswith = GetProjectsResponseTargetsValueBranchMatcherType._('startsWith');
+  static const endswith =
+      GetProjectsResponseTargetsValueBranchMatcherType._('endsWith');
+  static const equals =
+      GetProjectsResponseTargetsValueBranchMatcherType._('equals');
+  static const startswith =
+      GetProjectsResponseTargetsValueBranchMatcherType._('startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTargetsValueBranchMatcherType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueChecksConclusion {
-
   final String value;
 
   const GetProjectsResponseTargetsValueChecksConclusion._(this.value);
 
-  factory GetProjectsResponseTargetsValueChecksConclusion.fromJson(String value) =>
-    GetProjectsResponseTargetsValueChecksConclusion._(value);
+  factory GetProjectsResponseTargetsValueChecksConclusion.fromJson(
+          String value) =>
+      GetProjectsResponseTargetsValueChecksConclusion._(value);
 
-  static const canceled = GetProjectsResponseTargetsValueChecksConclusion._('canceled');
-  static const failed = GetProjectsResponseTargetsValueChecksConclusion._('failed');
-  static const skipped = GetProjectsResponseTargetsValueChecksConclusion._('skipped');
-  static const succeeded = GetProjectsResponseTargetsValueChecksConclusion._('succeeded');
+  static const canceled =
+      GetProjectsResponseTargetsValueChecksConclusion._('canceled');
+  static const failed =
+      GetProjectsResponseTargetsValueChecksConclusion._('failed');
+  static const skipped =
+      GetProjectsResponseTargetsValueChecksConclusion._('skipped');
+  static const succeeded =
+      GetProjectsResponseTargetsValueChecksConclusion._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTargetsValueChecksConclusion && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueChecksConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueChecksState {
-
   final String value;
 
   const GetProjectsResponseTargetsValueChecksState._(this.value);
 
   factory GetProjectsResponseTargetsValueChecksState.fromJson(String value) =>
-    GetProjectsResponseTargetsValueChecksState._(value);
+      GetProjectsResponseTargetsValueChecksState._(value);
 
-  static const completed = GetProjectsResponseTargetsValueChecksState._('completed');
-  static const registered = GetProjectsResponseTargetsValueChecksState._('registered');
-  static const running = GetProjectsResponseTargetsValueChecksState._('running');
+  static const completed =
+      GetProjectsResponseTargetsValueChecksState._('completed');
+  static const registered =
+      GetProjectsResponseTargetsValueChecksState._('registered');
+  static const running =
+      GetProjectsResponseTargetsValueChecksState._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTargetsValueChecksState && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueChecksState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueConnectBuildsEnabled {
-
   final bool value;
 
   const GetProjectsResponseTargetsValueConnectBuildsEnabled._(this.value);
 
-  factory GetProjectsResponseTargetsValueConnectBuildsEnabled.fromJson(bool value) =>
-    GetProjectsResponseTargetsValueConnectBuildsEnabled._(value);
+  factory GetProjectsResponseTargetsValueConnectBuildsEnabled.fromJson(
+          bool value) =>
+      GetProjectsResponseTargetsValueConnectBuildsEnabled._(value);
 
-  static const false_ = GetProjectsResponseTargetsValueConnectBuildsEnabled._(false);
-  static const true_ = GetProjectsResponseTargetsValueConnectBuildsEnabled._(true);
+  static const false_ =
+      GetProjectsResponseTargetsValueConnectBuildsEnabled._(false);
+  static const true_ =
+      GetProjectsResponseTargetsValueConnectBuildsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTargetsValueConnectBuildsEnabled && other.value == value;
+      other is GetProjectsResponseTargetsValueConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueForced {
-
   final bool value;
 
   const GetProjectsResponseTargetsValueForced._(this.value);
 
-  factory GetProjectsResponseTargetsValueForced.fromJson(bool value) => GetProjectsResponseTargetsValueForced._(value);
+  factory GetProjectsResponseTargetsValueForced.fromJson(bool value) =>
+      GetProjectsResponseTargetsValueForced._(value);
 
   static const false_ = GetProjectsResponseTargetsValueForced._(false);
   static const true_ = GetProjectsResponseTargetsValueForced._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseTargetsValueForced && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueForced && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValuePlan {
-
   final String value;
 
   const GetProjectsResponseTargetsValuePlan._(this.value);
 
-  factory GetProjectsResponseTargetsValuePlan.fromJson(String value) => GetProjectsResponseTargetsValuePlan._(value);
+  factory GetProjectsResponseTargetsValuePlan.fromJson(String value) =>
+      GetProjectsResponseTargetsValuePlan._(value);
 
   static const enterprise = GetProjectsResponseTargetsValuePlan._('enterprise');
   static const hobby = GetProjectsResponseTargetsValuePlan._('hobby');
@@ -233,85 +278,99 @@ final class GetProjectsResponseTargetsValuePlan {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseTargetsValuePlan && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValuePlan && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not preview comments are enabled for the deployment
 final class GetProjectsResponseTargetsValuePreviewCommentsEnabled {
-
   final bool value;
 
   const GetProjectsResponseTargetsValuePreviewCommentsEnabled._(this.value);
 
-  factory GetProjectsResponseTargetsValuePreviewCommentsEnabled.fromJson(bool value) =>
-    GetProjectsResponseTargetsValuePreviewCommentsEnabled._(value);
+  factory GetProjectsResponseTargetsValuePreviewCommentsEnabled.fromJson(
+          bool value) =>
+      GetProjectsResponseTargetsValuePreviewCommentsEnabled._(value);
 
-  static const false_ = GetProjectsResponseTargetsValuePreviewCommentsEnabled._(false);
-  static const true_ = GetProjectsResponseTargetsValuePreviewCommentsEnabled._(true);
+  static const false_ =
+      GetProjectsResponseTargetsValuePreviewCommentsEnabled._(false);
+  static const true_ =
+      GetProjectsResponseTargetsValuePreviewCommentsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTargetsValuePreviewCommentsEnabled && other.value == value;
+      other is GetProjectsResponseTargetsValuePreviewCommentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValuePrivate {
-
   final bool value;
 
   const GetProjectsResponseTargetsValuePrivate._(this.value);
 
   factory GetProjectsResponseTargetsValuePrivate.fromJson(bool value) =>
-    GetProjectsResponseTargetsValuePrivate._(value);
+      GetProjectsResponseTargetsValuePrivate._(value);
 
   static const false_ = GetProjectsResponseTargetsValuePrivate._(false);
   static const true_ = GetProjectsResponseTargetsValuePrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectsResponseTargetsValuePrivate && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValuePrivate && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTargetsValueReadyState {
-
   final String value;
 
   const GetProjectsResponseTargetsValueReadyState._(this.value);
 
   factory GetProjectsResponseTargetsValueReadyState.fromJson(String value) =>
-    GetProjectsResponseTargetsValueReadyState._(value);
+      GetProjectsResponseTargetsValueReadyState._(value);
 
   static const blocked = GetProjectsResponseTargetsValueReadyState._('BLOCKED');
-  static const building = GetProjectsResponseTargetsValueReadyState._('BUILDING');
-  static const canceled = GetProjectsResponseTargetsValueReadyState._('CANCELED');
+  static const building =
+      GetProjectsResponseTargetsValueReadyState._('BUILDING');
+  static const canceled =
+      GetProjectsResponseTargetsValueReadyState._('CANCELED');
   static const error = GetProjectsResponseTargetsValueReadyState._('ERROR');
-  static const initializing = GetProjectsResponseTargetsValueReadyState._('INITIALIZING');
+  static const initializing =
+      GetProjectsResponseTargetsValueReadyState._('INITIALIZING');
   static const queued = GetProjectsResponseTargetsValueReadyState._('QUEUED');
   static const ready = GetProjectsResponseTargetsValueReadyState._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseTargetsValueReadyState && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseTargetsValueReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

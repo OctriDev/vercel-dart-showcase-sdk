@@ -3,17 +3,23 @@
 
 part of 'projects_list_projects_response.dart';
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy? configuredBy;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy?
+      configuredBy;
   final double? configuredChangedAt;
   final double? createdAt;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment? deployment;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment?
+      deployment;
   final String domain;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment environment;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment
+      environment;
   final String? gitBranch;
   final String? redirect;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode? redirectStatusCode;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget target;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode?
+      redirectStatusCode;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget
+      target;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem({
     this.configuredBy,
@@ -28,20 +34,27 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAlias
     required this.target,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy? configuredBy,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy?
+        configuredBy,
     double? configuredChangedAt,
     double? createdAt,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment? deployment,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment?
+        deployment,
     String domain,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment environment,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment
+        environment,
     String? gitBranch,
     String? redirect,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode? redirectStatusCode,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget target,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode?
+        redirectStatusCode,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget
+        target,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem
+      _copyWith({
     Object? configuredBy = sdkOmittedValue,
     Object? configuredChangedAt = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
@@ -52,94 +65,122 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAlias
     Object? redirect = sdkOmittedValue,
     Object? redirectStatusCode = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem(
-    configuredBy: identical(
-      configuredBy,
-      sdkOmittedValue,
-    )
-      ? this.configuredBy
-      : configuredBy as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy?,
-    configuredChangedAt: identical(
-      configuredChangedAt,
-      sdkOmittedValue,
-    ) ? this.configuredChangedAt : configuredChangedAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    )
-      ? this.deployment
-      : deployment as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    environment: identical(
-      environment,
-      sdkOmittedValue,
-    )
-      ? this.environment
-      : environment as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode?,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem(
+            configuredBy: identical(
+              configuredBy,
+              sdkOmittedValue,
+            )
+                ? this.configuredBy
+                : configuredBy
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy?,
+            configuredChangedAt: identical(
+              configuredChangedAt,
+              sdkOmittedValue,
+            )
+                ? this.configuredChangedAt
+                : configuredChangedAt as double?,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            deployment: identical(
+              deployment,
+              sdkOmittedValue,
+            )
+                ? this.deployment
+                : deployment
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment?,
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            environment: identical(
+              environment,
+              sdkOmittedValue,
+            )
+                ? this.environment
+                : environment
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment,
+            gitBranch: identical(gitBranch, sdkOmittedValue)
+                ? this.gitBranch
+                : gitBranch as String?,
+            redirect: identical(redirect, sdkOmittedValue)
+                ? this.redirect
+                : redirect as String?,
+            redirectStatusCode: identical(
+              redirectStatusCode,
+              sdkOmittedValue,
+            )
+                ? this.redirectStatusCode
+                : redirectStatusCode
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode?,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem(
-    configuredBy: json['configuredBy'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy.fromJson(json['configuredBy'] as String)
-      : null,
-    configuredChangedAt: (json['configuredChangedAt'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployment: json['deployment'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    environment: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment>(
-      json['environment'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment.fromJson(json['environment'] as String)
-        : null,
-      'environment',
-    ),
-    gitBranch: json['gitBranch'] as String?,
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    target: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget>(
-      json['target'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItem(
+            configuredBy: json['configuredBy'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemConfiguredBy
+                    .fromJson(json['configuredBy'] as String)
+                : null,
+            configuredChangedAt:
+                (json['configuredChangedAt'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployment: json['deployment'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemDeployment
+                    .fromJson(json['deployment'] as Map<String, dynamic>)
+                : null,
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            environment: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment>(
+              json['environment'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemEnvironment
+                      .fromJson(json['environment'] as String)
+                  : null,
+              'environment',
+            ),
+            gitBranch: json['gitBranch'] as String?,
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            target: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget>(
+              json['target'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemAliasItemTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuredBy case final value?) 'configuredBy': value.toJson(),
-    if (configuredChangedAt case final value?) 'configuredChangedAt': value,
-    if (createdAt case final value?) 'createdAt': value,
-    'deployment': deployment?.toJson(),
-    'domain': domain,
-    'environment': environment.toJson(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    'target': target.toJson(),
-  };
+        if (configuredBy case final value?) 'configuredBy': value.toJson(),
+        if (configuredChangedAt case final value?) 'configuredChangedAt': value,
+        if (createdAt case final value?) 'createdAt': value,
+        'deployment': deployment?.toJson(),
+        'domain': domain,
+        'environment': environment.toJson(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        'target': target.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? securityGroupId;
   final List<String> subnetIds;
 
@@ -148,41 +189,57 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConne
     required this.subnetIds,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws
+      Function({
     String? securityGroupId,
     List<String> subnetIds,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws
+      _copyWith({
     Object? securityGroupId = sdkOmittedValue,
     Object? subnetIds = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws(
-    securityGroupId: identical(securityGroupId, sdkOmittedValue) ? this.securityGroupId : securityGroupId as String?,
-    subnetIds: identical(subnetIds, sdkOmittedValue) ? this.subnetIds : subnetIds as List<String>,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws(
+            securityGroupId: identical(securityGroupId, sdkOmittedValue)
+                ? this.securityGroupId
+                : securityGroupId as String?,
+            subnetIds: identical(subnetIds, sdkOmittedValue)
+                ? this.subnetIds
+                : subnetIds as List<String>,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws(
-    securityGroupId: json['securityGroupId'] as String?,
-    subnetIds: sdkRequired<List<String>>((json['subnetIds'] as List?)?.map((e) => e as String).toList(), 'subnetIds'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws(
+            securityGroupId: json['securityGroupId'] as String?,
+            subnetIds: sdkRequired<List<String>>(
+                (json['subnetIds'] as List?)?.map((e) => e as String).toList(),
+                'subnetIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (securityGroupId case final value?) 'securityGroupId': value,
-    'subnetIds': subnetIds,
-  };
+        if (securityGroupId case final value?) 'securityGroupId': value,
+        'subnetIds': subnetIds,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws? aws;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled buildsEnabled;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws?
+      aws;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
+      buildsEnabled;
   final String connectConfigurationId;
   final double createdAt;
   final String? dc;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId envId;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive passive;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
+      envId;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
+      passive;
   final double updatedAt;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem({
@@ -196,18 +253,24 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConne
     required this.updatedAt,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws? aws,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled buildsEnabled,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws?
+        aws,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
+        buildsEnabled,
     String connectConfigurationId,
     double createdAt,
     String? dc,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId envId,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive passive,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
+        envId,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
+        passive,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem
+      _copyWith({
     Object? aws = sdkOmittedValue,
     Object? buildsEnabled = sdkOmittedValue,
     Object? connectConfigurationId = sdkOmittedValue,
@@ -216,129 +279,168 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConne
     Object? envId = sdkOmittedValue,
     Object? passive = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem(
-    aws: identical(
-      aws,
-      sdkOmittedValue,
-    )
-      ? this.aws
-      : aws as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws?,
-    buildsEnabled: identical(
-      buildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.buildsEnabled
-      : buildsEnabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
-    envId: identical(
-      envId,
-      sdkOmittedValue,
-    )
-      ? this.envId
-      : envId as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId,
-    passive: identical(
-      passive,
-      sdkOmittedValue,
-    )
-      ? this.passive
-      : passive as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem(
+            aws: identical(
+              aws,
+              sdkOmittedValue,
+            )
+                ? this.aws
+                : aws
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws?,
+            buildsEnabled: identical(
+              buildsEnabled,
+              sdkOmittedValue,
+            )
+                ? this.buildsEnabled
+                : buildsEnabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled,
+            connectConfigurationId: identical(
+              connectConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.connectConfigurationId
+                : connectConfigurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
+            envId: identical(
+              envId,
+              sdkOmittedValue,
+            )
+                ? this.envId
+                : envId
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId,
+            passive: identical(
+              passive,
+              sdkOmittedValue,
+            )
+                ? this.passive
+                : passive
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem(
-    aws: json['aws'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws.fromJson(json['aws'] as Map<String, dynamic>)
-      : null,
-    buildsEnabled: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled>(
-      json['buildsEnabled'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled.fromJson(json['buildsEnabled'] as bool)
-        : null,
-      'buildsEnabled',
-    ),
-    connectConfigurationId: sdkRequired<String>(json['connectConfigurationId'] as String?, 'connectConfigurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dc: json['dc'] as String?,
-    envId: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId>(
-      json['envId'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId.fromJson(json['envId'] as String)
-        : null,
-      'envId',
-    ),
-    passive: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive>(
-      json['passive'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive.fromJson(json['passive'] as bool)
-        : null,
-      'passive',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItem(
+            aws: json['aws'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemAws
+                    .fromJson(json['aws'] as Map<String, dynamic>)
+                : null,
+            buildsEnabled: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled>(
+              json['buildsEnabled'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemBuildsEnabled
+                      .fromJson(json['buildsEnabled'] as bool)
+                  : null,
+              'buildsEnabled',
+            ),
+            connectConfigurationId: sdkRequired<String>(
+                json['connectConfigurationId'] as String?,
+                'connectConfigurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            dc: json['dc'] as String?,
+            envId: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId>(
+              json['envId'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemEnvId
+                      .fromJson(json['envId'] as String)
+                  : null,
+              'envId',
+            ),
+            passive: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive>(
+              json['passive'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemConnectConfigurationsItemPassive
+                      .fromJson(json['passive'] as bool)
+                  : null,
+              'passive',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aws case final value?) 'aws': value.toJson(),
-    'buildsEnabled': buildsEnabled.toJson(),
-    'connectConfigurationId': connectConfigurationId,
-    'createdAt': createdAt,
-    if (dc case final value?) 'dc': value,
-    'envId': envId.toJson(),
-    'passive': passive.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (aws case final value?) 'aws': value.toJson(),
+        'buildsEnabled': buildsEnabled.toJson(),
+        'connectConfigurationId': connectConfigurationId,
+        'createdAt': createdAt,
+        if (dc case final value?) 'dc': value,
+        'envId': envId.toJson(),
+        'passive': passive.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 /// Configuration for matching git branches to this environment
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType type;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+      type;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher({
     required this.pattern,
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher
+      Function({
     String pattern,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType type,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher
+      _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher(
+            pattern: identical(pattern, sdkOmittedValue)
+                ? this.pattern
+                : pattern as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
@@ -346,7 +448,7 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCusto
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -359,45 +461,57 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCusto
     required this.value,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 /// List of domains associated with this environment
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -405,16 +519,22 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCusto
   final String name;
   final String projectId;
   final String? redirect;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem>? verification;
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified verified;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
+      verified;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem({
     required this.apexName,
@@ -430,7 +550,8 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCusto
     required this.verified,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem
+      Function({
     String apexName,
     double? createdAt,
     String? customEnvironmentId,
@@ -438,13 +559,17 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCusto
     String name,
     String projectId,
     String? redirect,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem>? verification,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified verified,
+    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem>?
+        verification,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
+        verified,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem
+      _copyWith({
     Object? apexName = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? customEnvironmentId = sdkOmittedValue,
@@ -456,75 +581,104 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCusto
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    )
-      ? this.verified
-      : verified as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem(
+            apexName: identical(apexName, sdkOmittedValue)
+                ? this.apexName
+                : apexName as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double?,
+            customEnvironmentId: identical(
+              customEnvironmentId,
+              sdkOmittedValue,
+            )
+                ? this.customEnvironmentId
+                : customEnvironmentId as String?,
+            gitBranch: identical(gitBranch, sdkOmittedValue)
+                ? this.gitBranch
+                : gitBranch as String?,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            redirect: identical(redirect, sdkOmittedValue)
+                ? this.redirect
+                : redirect as String?,
+            redirectStatusCode: identical(
+              redirectStatusCode,
+              sdkOmittedValue,
+            )
+                ? this.redirectStatusCode
+                : redirectStatusCode
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double?,
+            verification: identical(
+              verification,
+              sdkOmittedValue,
+            )
+                ? this.verification
+                : verification as List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem>?,
+            verified: identical(
+              verified,
+              sdkOmittedValue,
+            )
+                ? this.verified
+                : verified
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified>(
-      json['verified'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified>(
+              json['verified'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItemDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }

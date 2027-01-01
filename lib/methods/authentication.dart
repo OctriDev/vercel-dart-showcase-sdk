@@ -71,7 +71,8 @@ Future<CreateAuthTokenResponse> createAuthToken(ClientConfig config,
             'projectId': SdkUtils.optional(projectId)
           },
           operationId: 'createAuthToken',
-          fromJsonRaw: (value) => CreateAuthTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateAuthTokenResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -90,7 +91,8 @@ Future<GetAuthTokenResponse> getAuthToken(ClientConfig config,
           'GET', '/v5/user/tokens/${SdkUtils.pathSegment('tokenId', tokenId)}',
           config: config,
           operationId: 'getAuthToken',
-          fromJsonRaw: (value) => GetAuthTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetAuthTokenResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -117,7 +119,8 @@ Future<DeleteAuthTokenResponse> deleteAuthToken(ClientConfig config,
           config: config,
           query: {'reason': reason, 'logoutSource': logoutSource},
           operationId: 'deleteAuthToken',
-          fromJsonRaw: (value) => DeleteAuthTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteAuthTokenResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

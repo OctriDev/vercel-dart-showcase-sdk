@@ -5,56 +5,60 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateDomainsResponseWithOnlyMovedMoved {
-
   final bool value;
 
   const UpdateDomainsResponseWithOnlyMovedMoved._(this.value);
 
   factory UpdateDomainsResponseWithOnlyMovedMoved.fromJson(bool value) =>
-    UpdateDomainsResponseWithOnlyMovedMoved._(value);
+      UpdateDomainsResponseWithOnlyMovedMoved._(value);
 
   static const false_ = UpdateDomainsResponseWithOnlyMovedMoved._(false);
   static const true_ = UpdateDomainsResponseWithOnlyMovedMoved._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDomainsResponseWithOnlyMovedMoved && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDomainsResponseWithOnlyMovedMoved && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDomainsResponseWithTokenMoved {
-
   final bool value;
 
   const UpdateDomainsResponseWithTokenMoved._(this.value);
 
-  factory UpdateDomainsResponseWithTokenMoved.fromJson(bool value) => UpdateDomainsResponseWithTokenMoved._(value);
+  factory UpdateDomainsResponseWithTokenMoved.fromJson(bool value) =>
+      UpdateDomainsResponseWithTokenMoved._(value);
 
   static const false_ = UpdateDomainsResponseWithTokenMoved._(false);
   static const true_ = UpdateDomainsResponseWithTokenMoved._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDomainsResponseWithTokenMoved && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDomainsResponseWithTokenMoved && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDomainsResponseWithEchModeEchMode {
-
   final String value;
 
   const UpdateDomainsResponseWithEchModeEchMode._(this.value);
 
   factory UpdateDomainsResponseWithEchModeEchMode.fromJson(String value) =>
-    UpdateDomainsResponseWithEchModeEchMode._(value);
+      UpdateDomainsResponseWithEchModeEchMode._(value);
 
   static const auto = UpdateDomainsResponseWithEchModeEchMode._('auto');
   static const disabled = UpdateDomainsResponseWithEchModeEchMode._('disabled');
@@ -62,237 +66,274 @@ final class UpdateDomainsResponseWithEchModeEchMode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDomainsResponseWithEchModeEchMode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDomainsResponseWithEchModeEchMode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDomainsResponseWithEchModeRenew {
-
   final bool value;
 
   const UpdateDomainsResponseWithEchModeRenew._(this.value);
 
-  factory UpdateDomainsResponseWithEchModeRenew.fromJson(bool value) => UpdateDomainsResponseWithEchModeRenew._(value);
+  factory UpdateDomainsResponseWithEchModeRenew.fromJson(bool value) =>
+      UpdateDomainsResponseWithEchModeRenew._(value);
 
   static const false_ = UpdateDomainsResponseWithEchModeRenew._(false);
   static const true_ = UpdateDomainsResponseWithEchModeRenew._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDomainsResponseWithEchModeRenew && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDomainsResponseWithEchModeRenew && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDomainsResponseWithEchModeZone {
-
   final bool value;
 
   const UpdateDomainsResponseWithEchModeZone._(this.value);
 
-  factory UpdateDomainsResponseWithEchModeZone.fromJson(bool value) => UpdateDomainsResponseWithEchModeZone._(value);
+  factory UpdateDomainsResponseWithEchModeZone.fromJson(bool value) =>
+      UpdateDomainsResponseWithEchModeZone._(value);
 
   static const false_ = UpdateDomainsResponseWithEchModeZone._(false);
   static const true_ = UpdateDomainsResponseWithEchModeZone._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDomainsResponseWithEchModeZone && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDomainsResponseWithEchModeZone && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryWithCompressionGzipCompression {
-
   final String value;
 
   const UpdateDrainRequestDeliveryWithCompressionGzipCompression._(this.value);
 
-  factory UpdateDrainRequestDeliveryWithCompressionGzipCompression.fromJson(String value) =>
-    UpdateDrainRequestDeliveryWithCompressionGzipCompression._(value);
+  factory UpdateDrainRequestDeliveryWithCompressionGzipCompression.fromJson(
+          String value) =>
+      UpdateDrainRequestDeliveryWithCompressionGzipCompression._(value);
 
-  static const gzip = UpdateDrainRequestDeliveryWithCompressionGzipCompression._('gzip');
-  static const none = UpdateDrainRequestDeliveryWithCompressionGzipCompression._('none');
+  static const gzip =
+      UpdateDrainRequestDeliveryWithCompressionGzipCompression._('gzip');
+  static const none =
+      UpdateDrainRequestDeliveryWithCompressionGzipCompression._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainRequestDeliveryWithCompressionGzipCompression && other.value == value;
+      other is UpdateDrainRequestDeliveryWithCompressionGzipCompression &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryWithCompressionGzipEncoding {
-
   final String value;
 
   const UpdateDrainRequestDeliveryWithCompressionGzipEncoding._(this.value);
 
-  factory UpdateDrainRequestDeliveryWithCompressionGzipEncoding.fromJson(String value) =>
-    UpdateDrainRequestDeliveryWithCompressionGzipEncoding._(value);
+  factory UpdateDrainRequestDeliveryWithCompressionGzipEncoding.fromJson(
+          String value) =>
+      UpdateDrainRequestDeliveryWithCompressionGzipEncoding._(value);
 
-  static const json = UpdateDrainRequestDeliveryWithCompressionGzipEncoding._('json');
-  static const ndjson = UpdateDrainRequestDeliveryWithCompressionGzipEncoding._('ndjson');
+  static const json =
+      UpdateDrainRequestDeliveryWithCompressionGzipEncoding._('json');
+  static const ndjson =
+      UpdateDrainRequestDeliveryWithCompressionGzipEncoding._('ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainRequestDeliveryWithCompressionGzipEncoding && other.value == value;
+      other is UpdateDrainRequestDeliveryWithCompressionGzipEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryWithEncodingProtoEncoding {
-
   final String value;
 
   const UpdateDrainRequestDeliveryWithEncodingProtoEncoding._(this.value);
 
-  factory UpdateDrainRequestDeliveryWithEncodingProtoEncoding.fromJson(String value) =>
-    UpdateDrainRequestDeliveryWithEncodingProtoEncoding._(value);
+  factory UpdateDrainRequestDeliveryWithEncodingProtoEncoding.fromJson(
+          String value) =>
+      UpdateDrainRequestDeliveryWithEncodingProtoEncoding._(value);
 
-  static const proto = UpdateDrainRequestDeliveryWithEncodingProtoEncoding._('proto');
-  static const json = UpdateDrainRequestDeliveryWithEncodingProtoEncoding._('json');
+  static const proto =
+      UpdateDrainRequestDeliveryWithEncodingProtoEncoding._('proto');
+  static const json =
+      UpdateDrainRequestDeliveryWithEncodingProtoEncoding._('json');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateDrainRequestDeliveryWithEncodingProtoEncoding && other.value == value;
+      other is UpdateDrainRequestDeliveryWithEncodingProtoEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryNoneCompression {
-
   final String value;
 
   const UpdateDrainRequestDeliveryNoneCompression._(this.value);
 
   factory UpdateDrainRequestDeliveryNoneCompression.fromJson(String value) =>
-    UpdateDrainRequestDeliveryNoneCompression._(value);
+      UpdateDrainRequestDeliveryNoneCompression._(value);
 
   static const none = UpdateDrainRequestDeliveryNoneCompression._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateDrainRequestDeliveryNoneCompression && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateDrainRequestDeliveryNoneCompression &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryNoneEncoding {
-
   final String value;
 
   const UpdateDrainRequestDeliveryNoneEncoding._(this.value);
 
   factory UpdateDrainRequestDeliveryNoneEncoding.fromJson(String value) =>
-    UpdateDrainRequestDeliveryNoneEncoding._(value);
+      UpdateDrainRequestDeliveryNoneEncoding._(value);
 
   static const json = UpdateDrainRequestDeliveryNoneEncoding._('json');
   static const ndjson = UpdateDrainRequestDeliveryNoneEncoding._('ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDrainRequestDeliveryNoneEncoding && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDrainRequestDeliveryNoneEncoding && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryNoneFileStructure {
-
   final String value;
 
   const UpdateDrainRequestDeliveryNoneFileStructure._(this.value);
 
   factory UpdateDrainRequestDeliveryNoneFileStructure.fromJson(String value) =>
-    UpdateDrainRequestDeliveryNoneFileStructure._(value);
+      UpdateDrainRequestDeliveryNoneFileStructure._(value);
 
   static const hive = UpdateDrainRequestDeliveryNoneFileStructure._('hive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateDrainRequestDeliveryNoneFileStructure && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateDrainRequestDeliveryNoneFileStructure &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryNoneObjectAcl {
-
   final String value;
 
   const UpdateDrainRequestDeliveryNoneObjectAcl._(this.value);
 
   factory UpdateDrainRequestDeliveryNoneObjectAcl.fromJson(String value) =>
-    UpdateDrainRequestDeliveryNoneObjectAcl._(value);
+      UpdateDrainRequestDeliveryNoneObjectAcl._(value);
 
   static const private = UpdateDrainRequestDeliveryNoneObjectAcl._('private');
-  static const bucketOwnerRead = UpdateDrainRequestDeliveryNoneObjectAcl._('bucket-owner-read');
-  static const bucketOwnerFullControl = UpdateDrainRequestDeliveryNoneObjectAcl._('bucket-owner-full-control');
+  static const bucketOwnerRead =
+      UpdateDrainRequestDeliveryNoneObjectAcl._('bucket-owner-read');
+  static const bucketOwnerFullControl =
+      UpdateDrainRequestDeliveryNoneObjectAcl._('bucket-owner-full-control');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateDrainRequestDeliveryNoneObjectAcl && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateDrainRequestDeliveryNoneObjectAcl && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateDrainRequestDeliveryNoneServerSideEncryption {
-
   final String value;
 
   const UpdateDrainRequestDeliveryNoneServerSideEncryption._(this.value);
 
-  factory UpdateDrainRequestDeliveryNoneServerSideEncryption.fromJson(String value) =>
-    UpdateDrainRequestDeliveryNoneServerSideEncryption._(value);
+  factory UpdateDrainRequestDeliveryNoneServerSideEncryption.fromJson(
+          String value) =>
+      UpdateDrainRequestDeliveryNoneServerSideEncryption._(value);
 
-  static const aes256 = UpdateDrainRequestDeliveryNoneServerSideEncryption._('AES256');
-  static const awsKms = UpdateDrainRequestDeliveryNoneServerSideEncryption._('aws:kms');
-  static const awsKmsDsse = UpdateDrainRequestDeliveryNoneServerSideEncryption._('aws:kms:dsse');
+  static const aes256 =
+      UpdateDrainRequestDeliveryNoneServerSideEncryption._('AES256');
+  static const awsKms =
+      UpdateDrainRequestDeliveryNoneServerSideEncryption._('aws:kms');
+  static const awsKmsDsse =
+      UpdateDrainRequestDeliveryNoneServerSideEncryption._('aws:kms:dsse');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateDrainRequestDeliveryNoneServerSideEncryption && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateDrainRequestDeliveryNoneServerSideEncryption &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -7,7 +7,8 @@ class RunSessionCommandResponseWithObjectDataData implements SdkJsonModel {
   final RunSessionCommandResponseWithObjectDataDataCode code;
   final RunSessionCommandResponseWithObjectDataDataMessage message;
 
-  const RunSessionCommandResponseWithObjectDataData({required this.code, required this.message});
+  const RunSessionCommandResponseWithObjectDataData(
+      {required this.code, required this.message});
 
   RunSessionCommandResponseWithObjectDataData Function({
     RunSessionCommandResponseWithObjectDataDataCode code,
@@ -17,40 +18,54 @@ class RunSessionCommandResponseWithObjectDataData implements SdkJsonModel {
   RunSessionCommandResponseWithObjectDataData _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => RunSessionCommandResponseWithObjectDataData(
-    code: identical(code, sdkOmittedValue) ? this.code : code as RunSessionCommandResponseWithObjectDataDataCode,
-    message: identical(
-      message,
-      sdkOmittedValue,
-    ) ? this.message : message as RunSessionCommandResponseWithObjectDataDataMessage,
-  );
+  }) =>
+      RunSessionCommandResponseWithObjectDataData(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as RunSessionCommandResponseWithObjectDataDataCode,
+        message: identical(
+          message,
+          sdkOmittedValue,
+        )
+            ? this.message
+            : message as RunSessionCommandResponseWithObjectDataDataMessage,
+      );
 
-  factory RunSessionCommandResponseWithObjectDataData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RunSessionCommandResponseWithObjectDataData(
-    code: sdkRequired<RunSessionCommandResponseWithObjectDataDataCode>(
-      json['code'] != null ? RunSessionCommandResponseWithObjectDataDataCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<RunSessionCommandResponseWithObjectDataDataMessage>(
-      json['message'] != null
-        ? RunSessionCommandResponseWithObjectDataDataMessage.fromJson(json['message'] as String)
-        : null,
-      'message',
-    ),
-  ), json);
+  factory RunSessionCommandResponseWithObjectDataData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RunSessionCommandResponseWithObjectDataData(
+            code: sdkRequired<RunSessionCommandResponseWithObjectDataDataCode>(
+              json['code'] != null
+                  ? RunSessionCommandResponseWithObjectDataDataCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message:
+                sdkRequired<RunSessionCommandResponseWithObjectDataDataMessage>(
+              json['message'] != null
+                  ? RunSessionCommandResponseWithObjectDataDataMessage.fromJson(
+                      json['message'] as String)
+                  : null,
+              'message',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'message': message.toJson(),
-  };
+        'code': code.toJson(),
+        'message': message.toJson(),
+      };
 }
 
 class RunSessionCommandResponseWithObjectData implements SdkJsonModel {
   final RunSessionCommandResponseWithObjectDataData data;
   final String stream;
 
-  const RunSessionCommandResponseWithObjectData({required this.data, required this.stream});
+  const RunSessionCommandResponseWithObjectData(
+      {required this.data, required this.stream});
 
   RunSessionCommandResponseWithObjectData Function({
     RunSessionCommandResponseWithObjectDataData data,
@@ -60,27 +75,35 @@ class RunSessionCommandResponseWithObjectData implements SdkJsonModel {
   RunSessionCommandResponseWithObjectData _copyWith({
     Object? data = sdkOmittedValue,
     Object? stream = sdkOmittedValue,
-  }) => RunSessionCommandResponseWithObjectData(
-    data: identical(data, sdkOmittedValue) ? this.data : data as RunSessionCommandResponseWithObjectDataData,
-    stream: identical(stream, sdkOmittedValue) ? this.stream : stream as String,
-  );
+  }) =>
+      RunSessionCommandResponseWithObjectData(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as RunSessionCommandResponseWithObjectDataData,
+        stream:
+            identical(stream, sdkOmittedValue) ? this.stream : stream as String,
+      );
 
-  factory RunSessionCommandResponseWithObjectData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RunSessionCommandResponseWithObjectData(
-    data: sdkRequired<RunSessionCommandResponseWithObjectDataData>(
-      json['data'] != null
-        ? RunSessionCommandResponseWithObjectDataData.fromJson(json['data'] as Map<String, dynamic>)
-        : null,
-      'data',
-    ),
-    stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
-  ), json);
+  factory RunSessionCommandResponseWithObjectData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RunSessionCommandResponseWithObjectData(
+            data: sdkRequired<RunSessionCommandResponseWithObjectDataData>(
+              json['data'] != null
+                  ? RunSessionCommandResponseWithObjectDataData.fromJson(
+                      json['data'] as Map<String, dynamic>)
+                  : null,
+              'data',
+            ),
+            stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    'stream': stream,
-  };
+        'data': data.toJson(),
+        'stream': stream,
+      };
 }
 
 class RunSessionCommandResponseWithCommand implements SdkJsonModel {
@@ -89,7 +112,8 @@ class RunSessionCommandResponseWithCommand implements SdkJsonModel {
   final String data;
   final String stream;
 
-  const RunSessionCommandResponseWithCommand({required this.command, required this.data, required this.stream});
+  const RunSessionCommandResponseWithCommand(
+      {required this.command, required this.data, required this.stream});
 
   RunSessionCommandResponseWithCommand Function({
     SessionCommand command,
@@ -101,35 +125,47 @@ class RunSessionCommandResponseWithCommand implements SdkJsonModel {
     Object? command = sdkOmittedValue,
     Object? data = sdkOmittedValue,
     Object? stream = sdkOmittedValue,
-  }) => RunSessionCommandResponseWithCommand(
-    command: identical(command, sdkOmittedValue) ? this.command : command as SessionCommand,
-    data: identical(data, sdkOmittedValue) ? this.data : data as String,
-    stream: identical(stream, sdkOmittedValue) ? this.stream : stream as String,
-  );
+  }) =>
+      RunSessionCommandResponseWithCommand(
+        command: identical(command, sdkOmittedValue)
+            ? this.command
+            : command as SessionCommand,
+        data: identical(data, sdkOmittedValue) ? this.data : data as String,
+        stream:
+            identical(stream, sdkOmittedValue) ? this.stream : stream as String,
+      );
 
-  factory RunSessionCommandResponseWithCommand.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RunSessionCommandResponseWithCommand(
-    command: sdkRequired<SessionCommand>(
-      json['command'] != null ? SessionCommand.fromJson(json['command'] as Map<String, dynamic>) : null,
-      'command',
-    ),
-    data: sdkRequired<String>(json['data'] as String?, 'data'),
-    stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
-  ), json);
+  factory RunSessionCommandResponseWithCommand.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RunSessionCommandResponseWithCommand(
+            command: sdkRequired<SessionCommand>(
+              json['command'] != null
+                  ? SessionCommand.fromJson(
+                      json['command'] as Map<String, dynamic>)
+                  : null,
+              'command',
+            ),
+            data: sdkRequired<String>(json['data'] as String?, 'data'),
+            stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'command': command.toJson(),
-    'data': data,
-    'stream': stream,
-  };
+        'command': command.toJson(),
+        'data': data,
+        'stream': stream,
+      };
 }
 
-class RunSessionCommandResponseWithStringDataAndOnlyDataAndStream implements SdkJsonModel {
+class RunSessionCommandResponseWithStringDataAndOnlyDataAndStream
+    implements SdkJsonModel {
   final String data;
   final String stream;
 
-  const RunSessionCommandResponseWithStringDataAndOnlyDataAndStream({required this.data, required this.stream});
+  const RunSessionCommandResponseWithStringDataAndOnlyDataAndStream(
+      {required this.data, required this.stream});
 
   RunSessionCommandResponseWithStringDataAndOnlyDataAndStream Function({
     String data,
@@ -139,22 +175,27 @@ class RunSessionCommandResponseWithStringDataAndOnlyDataAndStream implements Sdk
   RunSessionCommandResponseWithStringDataAndOnlyDataAndStream _copyWith({
     Object? data = sdkOmittedValue,
     Object? stream = sdkOmittedValue,
-  }) => RunSessionCommandResponseWithStringDataAndOnlyDataAndStream(
-    data: identical(data, sdkOmittedValue) ? this.data : data as String,
-    stream: identical(stream, sdkOmittedValue) ? this.stream : stream as String,
-  );
+  }) =>
+      RunSessionCommandResponseWithStringDataAndOnlyDataAndStream(
+        data: identical(data, sdkOmittedValue) ? this.data : data as String,
+        stream:
+            identical(stream, sdkOmittedValue) ? this.stream : stream as String,
+      );
 
-  factory RunSessionCommandResponseWithStringDataAndOnlyDataAndStream.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RunSessionCommandResponseWithStringDataAndOnlyDataAndStream(
-    data: sdkRequired<String>(json['data'] as String?, 'data'),
-    stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
-  ), json);
+  factory RunSessionCommandResponseWithStringDataAndOnlyDataAndStream.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RunSessionCommandResponseWithStringDataAndOnlyDataAndStream(
+            data: sdkRequired<String>(json['data'] as String?, 'data'),
+            stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data,
-    'stream': stream,
-  };
+        'data': data,
+        'stream': stream,
+      };
 }
 
 sealed class RunSessionCommandResponse extends SdkUnion {
@@ -162,32 +203,42 @@ sealed class RunSessionCommandResponse extends SdkUnion {
   factory RunSessionCommandResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<RunSessionCommandResponse>(json, [
-        () => RunSessionCommandResponseWithObjectDataModel(RunSessionCommandResponseWithObjectData.fromJson(json)),
-        () => RunSessionCommandResponseWith(RunSessionCommandResponseWithCommand.fromJson(json)),
+        () => RunSessionCommandResponseWithObjectDataModel(
+            RunSessionCommandResponseWithObjectData.fromJson(json)),
+        () => RunSessionCommandResponseWith(
+            RunSessionCommandResponseWithCommand.fromJson(json)),
         () => RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel(
-          RunSessionCommandResponseWithStringDataAndOnlyDataAndStream.fromJson(json)
-        ),
+            RunSessionCommandResponseWithStringDataAndOnlyDataAndStream
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for RunSessionCommandResponse");
   }
 }
 
-final class RunSessionCommandResponseWithObjectDataModel extends RunSessionCommandResponse {
+final class RunSessionCommandResponseWithObjectDataModel
+    extends RunSessionCommandResponse {
   final RunSessionCommandResponseWithObjectData value;
   const RunSessionCommandResponseWithObjectDataModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RunSessionCommandResponseWith extends RunSessionCommandResponse {
   final RunSessionCommandResponseWithCommand value;
   const RunSessionCommandResponseWith(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel extends RunSessionCommandResponse {
+final class RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel
+    extends RunSessionCommandResponse {
   final RunSessionCommandResponseWithStringDataAndOnlyDataAndStream value;
-  const RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

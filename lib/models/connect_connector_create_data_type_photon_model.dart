@@ -3,14 +3,17 @@
 
 part of 'connect.dart';
 
-final class ConnectConnectorCreateDataTypePhotonModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypePhotonModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypePhoton value;
   const ConnectConnectorCreateDataTypePhotonModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ConnectConnectorCreateDataMap extends ConnectConnectorCreateData {
   final Map<String, Object?> value;
   const ConnectConnectorCreateDataMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

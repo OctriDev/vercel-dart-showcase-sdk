@@ -9,7 +9,8 @@ class UserEventPayloadWithCns implements SdkJsonModel {
   final UserEventPayloadWithCnsCustom custom;
   final String id;
 
-  const UserEventPayloadWithCns({required this.cns, required this.custom, required this.id});
+  const UserEventPayloadWithCns(
+      {required this.cns, required this.custom, required this.id});
 
   UserEventPayloadWithCns Function({
     List<String> cns,
@@ -21,27 +22,38 @@ class UserEventPayloadWithCns implements SdkJsonModel {
     Object? cns = sdkOmittedValue,
     Object? custom = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UserEventPayloadWithCns(
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
-    custom: identical(custom, sdkOmittedValue) ? this.custom : custom as UserEventPayloadWithCnsCustom,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UserEventPayloadWithCns(
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>,
+        custom: identical(custom, sdkOmittedValue)
+            ? this.custom
+            : custom as UserEventPayloadWithCnsCustom,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UserEventPayloadWithCns.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithCns(
-    cns: sdkRequired<List<String>>((json['cns'] as List?)?.map((e) => e as String).toList(), 'cns'),
-    custom: sdkRequired<UserEventPayloadWithCnsCustom>(
-      json['custom'] != null ? UserEventPayloadWithCnsCustom.fromJson(json['custom'] as bool) : null,
-      'custom',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UserEventPayloadWithCns.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCns(
+            cns: sdkRequired<List<String>>(
+                (json['cns'] as List?)?.map((e) => e as String).toList(),
+                'cns'),
+            custom: sdkRequired<UserEventPayloadWithCnsCustom>(
+              json['custom'] != null
+                  ? UserEventPayloadWithCnsCustom.fromJson(
+                      json['custom'] as bool)
+                  : null,
+              'custom',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cns': cns,
-    'custom': custom.toJson(),
-    'id': id,
-  };
+        'cns': cns,
+        'custom': custom.toJson(),
+        'id': id,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -50,7 +62,8 @@ class UserEventPayloadWithCnAndOptionalIdWithoutCustom implements SdkJsonModel {
   final List<String>? cns;
   final String? id;
 
-  const UserEventPayloadWithCnAndOptionalIdWithoutCustom({this.cn, this.cns, this.id});
+  const UserEventPayloadWithCnAndOptionalIdWithoutCustom(
+      {this.cn, this.cns, this.id});
 
   UserEventPayloadWithCnAndOptionalIdWithoutCustom Function({
     String? cn,
@@ -62,25 +75,29 @@ class UserEventPayloadWithCnAndOptionalIdWithoutCustom implements SdkJsonModel {
     Object? cn = sdkOmittedValue,
     Object? cns = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UserEventPayloadWithCnAndOptionalIdWithoutCustom(
-    cn: identical(cn, sdkOmittedValue) ? this.cn : cn as String?,
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-  );
+  }) =>
+      UserEventPayloadWithCnAndOptionalIdWithoutCustom(
+        cn: identical(cn, sdkOmittedValue) ? this.cn : cn as String?,
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+      );
 
-  factory UserEventPayloadWithCnAndOptionalIdWithoutCustom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCnAndOptionalIdWithoutCustom(
-    cn: json['cn'] as String?,
-    cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
-    id: json['id'] as String?,
-  ), json);
+  factory UserEventPayloadWithCnAndOptionalIdWithoutCustom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCnAndOptionalIdWithoutCustom(
+            cn: json['cn'] as String?,
+            cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
+            id: json['id'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cn case final value?) 'cn': value,
-    if (cns case final value?) 'cns': value,
-    if (id case final value?) 'id': value,
-  };
+        if (cn case final value?) 'cn': value,
+        if (cns case final value?) 'cns': value,
+        if (id case final value?) 'id': value,
+      };
 }
 
 class UserEventPayloadWithNewTeamAndIdNewTeam implements SdkJsonModel {
@@ -88,23 +105,27 @@ class UserEventPayloadWithNewTeamAndIdNewTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNewTeamAndIdNewTeam({required this.name});
 
-  UserEventPayloadWithNewTeamAndIdNewTeam Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNewTeamAndIdNewTeam Function({String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNewTeamAndIdNewTeam _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithNewTeamAndIdNewTeam(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithNewTeamAndIdNewTeam(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndIdNewTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndIdNewTeam(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndIdNewTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndIdNewTeam(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 class UserEventPayloadWithNewTeamAndIdOldTeam implements SdkJsonModel {
@@ -112,23 +133,27 @@ class UserEventPayloadWithNewTeamAndIdOldTeam implements SdkJsonModel {
 
   const UserEventPayloadWithNewTeamAndIdOldTeam({required this.name});
 
-  UserEventPayloadWithNewTeamAndIdOldTeam Function({String name}) get copyWith => _copyWith;
+  UserEventPayloadWithNewTeamAndIdOldTeam Function({String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithNewTeamAndIdOldTeam _copyWith(
-    {Object? name = sdkOmittedValue}
-  ) => UserEventPayloadWithNewTeamAndIdOldTeam(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+          {Object? name = sdkOmittedValue}) =>
+      UserEventPayloadWithNewTeamAndIdOldTeam(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNewTeamAndIdOldTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndIdOldTeam(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNewTeamAndIdOldTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndIdOldTeam(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-  };
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -137,7 +162,8 @@ class UserEventPayloadWithNewTeamAndId implements SdkJsonModel {
   final UserEventPayloadWithNewTeamAndIdNewTeam? newTeam;
   final UserEventPayloadWithNewTeamAndIdOldTeam? oldTeam;
 
-  const UserEventPayloadWithNewTeamAndId({required this.id, this.newTeam, this.oldTeam});
+  const UserEventPayloadWithNewTeamAndId(
+      {required this.id, this.newTeam, this.oldTeam});
 
   UserEventPayloadWithNewTeamAndId Function({
     String id,
@@ -149,29 +175,39 @@ class UserEventPayloadWithNewTeamAndId implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? newTeam = sdkOmittedValue,
     Object? oldTeam = sdkOmittedValue,
-  }) => UserEventPayloadWithNewTeamAndId(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    newTeam: identical(newTeam, sdkOmittedValue) ? this.newTeam : newTeam as UserEventPayloadWithNewTeamAndIdNewTeam?,
-    oldTeam: identical(oldTeam, sdkOmittedValue) ? this.oldTeam : oldTeam as UserEventPayloadWithNewTeamAndIdOldTeam?,
-  );
+  }) =>
+      UserEventPayloadWithNewTeamAndId(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        newTeam: identical(newTeam, sdkOmittedValue)
+            ? this.newTeam
+            : newTeam as UserEventPayloadWithNewTeamAndIdNewTeam?,
+        oldTeam: identical(oldTeam, sdkOmittedValue)
+            ? this.oldTeam
+            : oldTeam as UserEventPayloadWithNewTeamAndIdOldTeam?,
+      );
 
-  factory UserEventPayloadWithNewTeamAndId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNewTeamAndId(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    newTeam: json['newTeam'] != null
-      ? UserEventPayloadWithNewTeamAndIdNewTeam.fromJson(json['newTeam'] as Map<String, dynamic>)
-      : null,
-    oldTeam: json['oldTeam'] != null
-      ? UserEventPayloadWithNewTeamAndIdOldTeam.fromJson(json['oldTeam'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory UserEventPayloadWithNewTeamAndId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNewTeamAndId(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            newTeam: json['newTeam'] != null
+                ? UserEventPayloadWithNewTeamAndIdNewTeam.fromJson(
+                    json['newTeam'] as Map<String, dynamic>)
+                : null,
+            oldTeam: json['oldTeam'] != null
+                ? UserEventPayloadWithNewTeamAndIdOldTeam.fromJson(
+                    json['oldTeam'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (newTeam case final value?) 'newTeam': value.toJson(),
-    if (oldTeam case final value?) 'oldTeam': value.toJson(),
-  };
+        'id': id,
+        if (newTeam case final value?) 'newTeam': value.toJson(),
+        if (oldTeam case final value?) 'oldTeam': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -181,26 +217,31 @@ class UserEventPayloadWithDst implements SdkJsonModel {
 
   const UserEventPayloadWithDst({required this.dst, required this.src});
 
-  UserEventPayloadWithDst Function({String dst, String src}) get copyWith => _copyWith;
+  UserEventPayloadWithDst Function({String dst, String src}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadWithDst _copyWith({
     Object? dst = sdkOmittedValue,
     Object? src = sdkOmittedValue,
-  }) => UserEventPayloadWithDst(
-    dst: identical(dst, sdkOmittedValue) ? this.dst : dst as String,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-  );
+  }) =>
+      UserEventPayloadWithDst(
+        dst: identical(dst, sdkOmittedValue) ? this.dst : dst as String,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String,
+      );
 
-  factory UserEventPayloadWithDst.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithDst(
-    dst: sdkRequired<String>(json['dst'] as String?, 'dst'),
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-  ), json);
+  factory UserEventPayloadWithDst.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithDst(
+            dst: sdkRequired<String>(json['dst'] as String?, 'dst'),
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'dst': dst,
-    'src': src,
-  };
+        'dst': dst,
+        'src': src,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -211,30 +252,35 @@ class UserEventPayloadWithCnAndId implements SdkJsonModel {
 
   const UserEventPayloadWithCnAndId({this.cn, this.cns, required this.id});
 
-  UserEventPayloadWithCnAndId Function({String? cn, List<String>? cns, String id}) get copyWith => _copyWith;
+  UserEventPayloadWithCnAndId Function(
+      {String? cn, List<String>? cns, String id}) get copyWith => _copyWith;
 
   UserEventPayloadWithCnAndId _copyWith({
     Object? cn = sdkOmittedValue,
     Object? cns = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UserEventPayloadWithCnAndId(
-    cn: identical(cn, sdkOmittedValue) ? this.cn : cn as String?,
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UserEventPayloadWithCnAndId(
+        cn: identical(cn, sdkOmittedValue) ? this.cn : cn as String?,
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UserEventPayloadWithCnAndId.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithCnAndId(
-    cn: json['cn'] as String?,
-    cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UserEventPayloadWithCnAndId.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCnAndId(
+            cn: json['cn'] as String?,
+            cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cn case final value?) 'cn': value,
-    if (cns case final value?) 'cns': value,
-    'id': id,
-  };
+        if (cn case final value?) 'cn': value,
+        if (cns case final value?) 'cns': value,
+        'id': id,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -244,34 +290,40 @@ class UserEventPayloadWithOnlyCnAndCns implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyCnAndCns({this.cn, this.cns});
 
-  UserEventPayloadWithOnlyCnAndCns Function({String? cn, List<String>? cns}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyCnAndCns Function({String? cn, List<String>? cns})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyCnAndCns _copyWith({
     Object? cn = sdkOmittedValue,
     Object? cns = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyCnAndCns(
-    cn: identical(cn, sdkOmittedValue) ? this.cn : cn as String?,
-    cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyCnAndCns(
+        cn: identical(cn, sdkOmittedValue) ? this.cn : cn as String?,
+        cns: identical(cns, sdkOmittedValue) ? this.cns : cns as List<String>?,
+      );
 
-  factory UserEventPayloadWithOnlyCnAndCns.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyCnAndCns(
-    cn: json['cn'] as String?,
-    cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithOnlyCnAndCns.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyCnAndCns(
+            cn: json['cn'] as String?,
+            cns: (json['cns'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cn case final value?) 'cn': value,
-    if (cns case final value?) 'cns': value,
-  };
+        if (cn case final value?) 'cn': value,
+        if (cns case final value?) 'cns': value,
+      };
 }
 
 class UserEventPayloadWithGitOwnerNameNext implements SdkJsonModel {
   final UserEventPayloadWithGitOwnerNameNextAutoAddReviewers autoAddReviewers;
   final UserEventPayloadWithGitOwnerNameNextEnabled enabled;
 
-  const UserEventPayloadWithGitOwnerNameNext({required this.autoAddReviewers, required this.enabled});
+  const UserEventPayloadWithGitOwnerNameNext(
+      {required this.autoAddReviewers, required this.enabled});
 
   UserEventPayloadWithGitOwnerNameNext Function({
     UserEventPayloadWithGitOwnerNameNextAutoAddReviewers autoAddReviewers,
@@ -281,43 +333,59 @@ class UserEventPayloadWithGitOwnerNameNext implements SdkJsonModel {
   UserEventPayloadWithGitOwnerNameNext _copyWith({
     Object? autoAddReviewers = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
-  }) => UserEventPayloadWithGitOwnerNameNext(
-    autoAddReviewers: identical(
-      autoAddReviewers,
-      sdkOmittedValue,
-    ) ? this.autoAddReviewers : autoAddReviewers as UserEventPayloadWithGitOwnerNameNextAutoAddReviewers,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithGitOwnerNameNextEnabled,
-  );
+  }) =>
+      UserEventPayloadWithGitOwnerNameNext(
+        autoAddReviewers: identical(
+          autoAddReviewers,
+          sdkOmittedValue,
+        )
+            ? this.autoAddReviewers
+            : autoAddReviewers
+                as UserEventPayloadWithGitOwnerNameNextAutoAddReviewers,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithGitOwnerNameNextEnabled,
+      );
 
-  factory UserEventPayloadWithGitOwnerNameNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGitOwnerNameNext(
-    autoAddReviewers: sdkRequired<UserEventPayloadWithGitOwnerNameNextAutoAddReviewers>(
-      json['autoAddReviewers'] != null
-        ? UserEventPayloadWithGitOwnerNameNextAutoAddReviewers.fromJson(json['autoAddReviewers'] as bool)
-        : null,
-      'autoAddReviewers',
-    ),
-    enabled: sdkRequired<UserEventPayloadWithGitOwnerNameNextEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithGitOwnerNameNextEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-  ), json);
+  factory UserEventPayloadWithGitOwnerNameNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithGitOwnerNameNext(
+            autoAddReviewers: sdkRequired<
+                UserEventPayloadWithGitOwnerNameNextAutoAddReviewers>(
+              json['autoAddReviewers'] != null
+                  ? UserEventPayloadWithGitOwnerNameNextAutoAddReviewers
+                      .fromJson(json['autoAddReviewers'] as bool)
+                  : null,
+              'autoAddReviewers',
+            ),
+            enabled: sdkRequired<UserEventPayloadWithGitOwnerNameNextEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithGitOwnerNameNextEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoAddReviewers': autoAddReviewers.toJson(),
-    'enabled': enabled.toJson(),
-  };
+        'autoAddReviewers': autoAddReviewers.toJson(),
+        'enabled': enabled.toJson(),
+      };
 }
 
 class UserEventPayloadWithGitOwnerNamePrevious implements SdkJsonModel {
-  final UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers autoAddReviewers;
+  final UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers
+      autoAddReviewers;
   final UserEventPayloadWithGitOwnerNamePreviousEnabled enabled;
 
-  const UserEventPayloadWithGitOwnerNamePrevious({required this.autoAddReviewers, required this.enabled});
+  const UserEventPayloadWithGitOwnerNamePrevious(
+      {required this.autoAddReviewers, required this.enabled});
 
   UserEventPayloadWithGitOwnerNamePrevious Function({
     UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers autoAddReviewers,
@@ -327,36 +395,49 @@ class UserEventPayloadWithGitOwnerNamePrevious implements SdkJsonModel {
   UserEventPayloadWithGitOwnerNamePrevious _copyWith({
     Object? autoAddReviewers = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
-  }) => UserEventPayloadWithGitOwnerNamePrevious(
-    autoAddReviewers: identical(
-      autoAddReviewers,
-      sdkOmittedValue,
-    ) ? this.autoAddReviewers : autoAddReviewers as UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithGitOwnerNamePreviousEnabled,
-  );
+  }) =>
+      UserEventPayloadWithGitOwnerNamePrevious(
+        autoAddReviewers: identical(
+          autoAddReviewers,
+          sdkOmittedValue,
+        )
+            ? this.autoAddReviewers
+            : autoAddReviewers
+                as UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithGitOwnerNamePreviousEnabled,
+      );
 
-  factory UserEventPayloadWithGitOwnerNamePrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithGitOwnerNamePrevious(
-    autoAddReviewers: sdkRequired<UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers>(
-      json['autoAddReviewers'] != null
-        ? UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers.fromJson(json['autoAddReviewers'] as bool)
-        : null,
-      'autoAddReviewers',
-    ),
-    enabled: sdkRequired<UserEventPayloadWithGitOwnerNamePreviousEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithGitOwnerNamePreviousEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-  ), json);
+  factory UserEventPayloadWithGitOwnerNamePrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithGitOwnerNamePrevious(
+            autoAddReviewers: sdkRequired<
+                UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers>(
+              json['autoAddReviewers'] != null
+                  ? UserEventPayloadWithGitOwnerNamePreviousAutoAddReviewers
+                      .fromJson(json['autoAddReviewers'] as bool)
+                  : null,
+              'autoAddReviewers',
+            ),
+            enabled:
+                sdkRequired<UserEventPayloadWithGitOwnerNamePreviousEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithGitOwnerNamePreviousEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoAddReviewers': autoAddReviewers.toJson(),
-    'enabled': enabled.toJson(),
-  };
+        'autoAddReviewers': autoAddReviewers.toJson(),
+        'enabled': enabled.toJson(),
+      };
 }

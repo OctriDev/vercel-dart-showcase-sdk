@@ -6,12 +6,12 @@ part of 'inline.dart';
 // Inline operation models
 /// environments this env variable targets
 final class GetSharedEnvVarResponseTargetItem {
-
   final String value;
 
   const GetSharedEnvVarResponseTargetItem._(this.value);
 
-  factory GetSharedEnvVarResponseTargetItem.fromJson(String value) => GetSharedEnvVarResponseTargetItem._(value);
+  factory GetSharedEnvVarResponseTargetItem.fromJson(String value) =>
+      GetSharedEnvVarResponseTargetItem._(value);
 
   static const development = GetSharedEnvVarResponseTargetItem._('development');
   static const preview = GetSharedEnvVarResponseTargetItem._('preview');
@@ -19,22 +19,25 @@ final class GetSharedEnvVarResponseTargetItem {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSharedEnvVarResponseTargetItem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSharedEnvVarResponseTargetItem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of this cosmos doc instance, if blank, assume secret.
 final class GetSharedEnvVarResponseType {
-
   final String value;
 
   const GetSharedEnvVarResponseType._(this.value);
 
-  factory GetSharedEnvVarResponseType.fromJson(String value) => GetSharedEnvVarResponseType._(value);
+  factory GetSharedEnvVarResponseType.fromJson(String value) =>
+      GetSharedEnvVarResponseType._(value);
 
   static const encrypted = GetSharedEnvVarResponseType._('encrypted');
   static const plain = GetSharedEnvVarResponseType._('plain');
@@ -43,105 +46,120 @@ final class GetSharedEnvVarResponseType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSharedEnvVarResponseType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSharedEnvVarResponseType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetEdgeConfigBackupsResponsePaginationHasNext {
-
   final bool value;
 
   const GetEdgeConfigBackupsResponsePaginationHasNext._(this.value);
 
   factory GetEdgeConfigBackupsResponsePaginationHasNext.fromJson(bool value) =>
-    GetEdgeConfigBackupsResponsePaginationHasNext._(value);
+      GetEdgeConfigBackupsResponsePaginationHasNext._(value);
 
   static const false_ = GetEdgeConfigBackupsResponsePaginationHasNext._(false);
   static const true_ = GetEdgeConfigBackupsResponsePaginationHasNext._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetEdgeConfigBackupsResponsePaginationHasNext && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetEdgeConfigBackupsResponsePaginationHasNext &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class RestoreEdgeConfigBackupResponseStatus {
-
   final String value;
 
   const RestoreEdgeConfigBackupResponseStatus._(this.value);
 
   factory RestoreEdgeConfigBackupResponseStatus.fromJson(String value) =>
-    RestoreEdgeConfigBackupResponseStatus._(value);
+      RestoreEdgeConfigBackupResponseStatus._(value);
 
   static const ok = RestoreEdgeConfigBackupResponseStatus._('ok');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is RestoreEdgeConfigBackupResponseStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is RestoreEdgeConfigBackupResponseStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateInstallationRequestBodyBillingPlanType {
-
   final String value;
 
   const UpdateInstallationRequestBodyBillingPlanType._(this.value);
 
   factory UpdateInstallationRequestBodyBillingPlanType.fromJson(String value) =>
-    UpdateInstallationRequestBodyBillingPlanType._(value);
+      UpdateInstallationRequestBodyBillingPlanType._(value);
 
-  static const prepayment = UpdateInstallationRequestBodyBillingPlanType._('prepayment');
-  static const subscription = UpdateInstallationRequestBodyBillingPlanType._('subscription');
+  static const prepayment =
+      UpdateInstallationRequestBodyBillingPlanType._('prepayment');
+  static const subscription =
+      UpdateInstallationRequestBodyBillingPlanType._('subscription');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateInstallationRequestBodyBillingPlanType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateInstallationRequestBodyBillingPlanType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateInstallationRequestBodyStatus {
-
   final String value;
 
   const UpdateInstallationRequestBodyStatus._(this.value);
 
-  factory UpdateInstallationRequestBodyStatus.fromJson(String value) => UpdateInstallationRequestBodyStatus._(value);
+  factory UpdateInstallationRequestBodyStatus.fromJson(String value) =>
+      UpdateInstallationRequestBodyStatus._(value);
 
   static const ready = UpdateInstallationRequestBodyStatus._('ready');
   static const pending = UpdateInstallationRequestBodyStatus._('pending');
   static const onboarding = UpdateInstallationRequestBodyStatus._('onboarding');
   static const suspended = UpdateInstallationRequestBodyStatus._('suspended');
   static const resumed = UpdateInstallationRequestBodyStatus._('resumed');
-  static const uninstalled = UpdateInstallationRequestBodyStatus._('uninstalled');
+  static const uninstalled =
+      UpdateInstallationRequestBodyStatus._('uninstalled');
   static const error = UpdateInstallationRequestBodyStatus._('error');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateInstallationRequestBodyStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateInstallationRequestBodyStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 ///               Type of the metric.
@@ -149,36 +167,39 @@ final class UpdateInstallationRequestBodyStatus {
 ///               - interval: usage during the period, such as i/o or number of queries.
 ///               - rate: rate of usage, such as queries per second.
 final class SubmitBillingDataRequestBodyUsageItemType {
-
   final String value;
 
   const SubmitBillingDataRequestBodyUsageItemType._(this.value);
 
   factory SubmitBillingDataRequestBodyUsageItemType.fromJson(String value) =>
-    SubmitBillingDataRequestBodyUsageItemType._(value);
+      SubmitBillingDataRequestBodyUsageItemType._(value);
 
   static const total = SubmitBillingDataRequestBodyUsageItemType._('total');
-  static const interval = SubmitBillingDataRequestBodyUsageItemType._('interval');
+  static const interval =
+      SubmitBillingDataRequestBodyUsageItemType._('interval');
   static const rate = SubmitBillingDataRequestBodyUsageItemType._('rate');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is SubmitBillingDataRequestBodyUsageItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is SubmitBillingDataRequestBodyUsageItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class SubmitInvoiceRequestBodyTestResult {
-
   final String value;
 
   const SubmitInvoiceRequestBodyTestResult._(this.value);
 
-  factory SubmitInvoiceRequestBodyTestResult.fromJson(String value) => SubmitInvoiceRequestBodyTestResult._(value);
+  factory SubmitInvoiceRequestBodyTestResult.fromJson(String value) =>
+      SubmitInvoiceRequestBodyTestResult._(value);
 
   static const paid = SubmitInvoiceRequestBodyTestResult._('paid');
   static const notpaid = SubmitInvoiceRequestBodyTestResult._('notpaid');
@@ -186,43 +207,49 @@ final class SubmitInvoiceRequestBodyTestResult {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SubmitInvoiceRequestBodyTestResult && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SubmitInvoiceRequestBodyTestResult && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class SubmitInvoiceResponseTest {
-
   final bool value;
 
   const SubmitInvoiceResponseTest._(this.value);
 
-  factory SubmitInvoiceResponseTest.fromJson(bool value) => SubmitInvoiceResponseTest._(value);
+  factory SubmitInvoiceResponseTest.fromJson(bool value) =>
+      SubmitInvoiceResponseTest._(value);
 
   static const false_ = SubmitInvoiceResponseTest._(false);
   static const true_ = SubmitInvoiceResponseTest._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SubmitInvoiceResponseTest && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SubmitInvoiceResponseTest && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Invoice state.
 final class GetInvoiceResponseState {
-
   final String value;
 
   const GetInvoiceResponseState._(this.value);
 
-  factory GetInvoiceResponseState.fromJson(String value) => GetInvoiceResponseState._(value);
+  factory GetInvoiceResponseState.fromJson(String value) =>
+      GetInvoiceResponseState._(value);
 
   static const draft = GetInvoiceResponseState._('draft');
   static const invoiced = GetInvoiceResponseState._('invoiced');
@@ -236,52 +263,61 @@ final class GetInvoiceResponseState {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetInvoiceResponseState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetInvoiceResponseState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the invoice is in the testmode (no real transaction created).
 final class GetInvoiceResponseTest {
-
   final bool value;
 
   const GetInvoiceResponseTest._(this.value);
 
-  factory GetInvoiceResponseTest.fromJson(bool value) => GetInvoiceResponseTest._(value);
+  factory GetInvoiceResponseTest.fromJson(bool value) =>
+      GetInvoiceResponseTest._(value);
 
   static const false_ = GetInvoiceResponseTest._(false);
   static const true_ = GetInvoiceResponseTest._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetInvoiceResponseTest && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetInvoiceResponseTest && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateInvoiceRequestBodyAction {
-
   final String value;
 
   const UpdateInvoiceRequestBodyAction._(this.value);
 
-  factory UpdateInvoiceRequestBodyAction.fromJson(String value) => UpdateInvoiceRequestBodyAction._(value);
+  factory UpdateInvoiceRequestBodyAction.fromJson(String value) =>
+      UpdateInvoiceRequestBodyAction._(value);
 
   static const refund = UpdateInvoiceRequestBodyAction._('refund');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateInvoiceRequestBodyAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateInvoiceRequestBodyAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,22 +4,28 @@
 part of 'projects_remove.dart';
 
 final class RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintPostgresUrlNoSsl value;
-  const RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintIntegrationStoreSecret value;
-  const RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel
-  extends RemoveProjectEnvResponseItemContentHint {
+    extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintFlagsConnectionString value;
-  const RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,6 +7,7 @@ part of 'connect.dart';
 class ConnectServiceSync implements SdkJsonModel {
   /// Provider synchronization errors. Present when serviceSync.status is required.
   final List<ConnectServiceSyncError>? errors;
+
   /// done means the external service was updated. required means the Vercel update was saved, but provider-side
   /// configuration still needs attention.
   final ConnectServiceSyncStatus status;
@@ -21,22 +22,36 @@ class ConnectServiceSync implements SdkJsonModel {
   ConnectServiceSync _copyWith({
     Object? errors = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => ConnectServiceSync(
-    errors: identical(errors, sdkOmittedValue) ? this.errors : errors as List<ConnectServiceSyncError>?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as ConnectServiceSyncStatus,
-  );
+  }) =>
+      ConnectServiceSync(
+        errors: identical(errors, sdkOmittedValue)
+            ? this.errors
+            : errors as List<ConnectServiceSyncError>?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as ConnectServiceSyncStatus,
+      );
 
-  factory ConnectServiceSync.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectServiceSync(
-    errors: (json['errors'] as List?)?.map((e) => ConnectServiceSyncError.fromJson(e as Map<String, dynamic>)).toList(),
-    status: sdkRequired<ConnectServiceSyncStatus>(
-      json['status'] != null ? ConnectServiceSyncStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-  ), json);
+  factory ConnectServiceSync.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectServiceSync(
+            errors: (json['errors'] as List?)
+                ?.map((e) =>
+                    ConnectServiceSyncError.fromJson(e as Map<String, dynamic>))
+                .toList(),
+            status: sdkRequired<ConnectServiceSyncStatus>(
+              json['status'] != null
+                  ? ConnectServiceSyncStatus.fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (errors case final value?) 'errors': value.map((item) => item.toJson()).toList(),
-    'status': status.toJson(),
-  };
+        if (errors case final value?)
+          'errors': value.map((item) => item.toJson()).toList(),
+        'status': status.toJson(),
+      };
 }

@@ -7,18 +7,25 @@ part of 'user.dart';
 class AuthUserResourceConfigSecurity implements SdkJsonModel {
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? customRules;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? ipBlocks;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? ipBypass;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? rateLimit;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? securityLists;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? teamLevelConditions;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? teamLevelRules;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? teamLevelRulesets;
 
@@ -53,102 +60,150 @@ class AuthUserResourceConfigSecurity implements SdkJsonModel {
     Object? teamLevelConditions = sdkOmittedValue,
     Object? teamLevelRules = sdkOmittedValue,
     Object? teamLevelRulesets = sdkOmittedValue,
-  }) => AuthUserResourceConfigSecurity(
-    customRules: identical(customRules, sdkOmittedValue) ? this.customRules : customRules as double?,
-    ipBlocks: identical(ipBlocks, sdkOmittedValue) ? this.ipBlocks : ipBlocks as double?,
-    ipBypass: identical(ipBypass, sdkOmittedValue) ? this.ipBypass : ipBypass as double?,
-    rateLimit: identical(rateLimit, sdkOmittedValue) ? this.rateLimit : rateLimit as double?,
-    securityLists: identical(securityLists, sdkOmittedValue) ? this.securityLists : securityLists as double?,
-    teamLevelConditions: identical(
-      teamLevelConditions,
-      sdkOmittedValue,
-    ) ? this.teamLevelConditions : teamLevelConditions as double?,
-    teamLevelRules: identical(teamLevelRules, sdkOmittedValue) ? this.teamLevelRules : teamLevelRules as double?,
-    teamLevelRulesets: identical(
-      teamLevelRulesets,
-      sdkOmittedValue,
-    ) ? this.teamLevelRulesets : teamLevelRulesets as double?,
-  );
+  }) =>
+      AuthUserResourceConfigSecurity(
+        customRules: identical(customRules, sdkOmittedValue)
+            ? this.customRules
+            : customRules as double?,
+        ipBlocks: identical(ipBlocks, sdkOmittedValue)
+            ? this.ipBlocks
+            : ipBlocks as double?,
+        ipBypass: identical(ipBypass, sdkOmittedValue)
+            ? this.ipBypass
+            : ipBypass as double?,
+        rateLimit: identical(rateLimit, sdkOmittedValue)
+            ? this.rateLimit
+            : rateLimit as double?,
+        securityLists: identical(securityLists, sdkOmittedValue)
+            ? this.securityLists
+            : securityLists as double?,
+        teamLevelConditions: identical(
+          teamLevelConditions,
+          sdkOmittedValue,
+        )
+            ? this.teamLevelConditions
+            : teamLevelConditions as double?,
+        teamLevelRules: identical(teamLevelRules, sdkOmittedValue)
+            ? this.teamLevelRules
+            : teamLevelRules as double?,
+        teamLevelRulesets: identical(
+          teamLevelRulesets,
+          sdkOmittedValue,
+        )
+            ? this.teamLevelRulesets
+            : teamLevelRulesets as double?,
+      );
 
   factory AuthUserResourceConfigSecurity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserResourceConfigSecurity(
-    customRules: (json['customRules'] as num?)?.toDouble(),
-    ipBlocks: (json['ipBlocks'] as num?)?.toDouble(),
-    ipBypass: (json['ipBypass'] as num?)?.toDouble(),
-    rateLimit: (json['rateLimit'] as num?)?.toDouble(),
-    securityLists: (json['securityLists'] as num?)?.toDouble(),
-    teamLevelConditions: (json['teamLevelConditions'] as num?)?.toDouble(),
-    teamLevelRules: (json['teamLevelRules'] as num?)?.toDouble(),
-    teamLevelRulesets: (json['teamLevelRulesets'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          AuthUserResourceConfigSecurity(
+            customRules: (json['customRules'] as num?)?.toDouble(),
+            ipBlocks: (json['ipBlocks'] as num?)?.toDouble(),
+            ipBypass: (json['ipBypass'] as num?)?.toDouble(),
+            rateLimit: (json['rateLimit'] as num?)?.toDouble(),
+            securityLists: (json['securityLists'] as num?)?.toDouble(),
+            teamLevelConditions:
+                (json['teamLevelConditions'] as num?)?.toDouble(),
+            teamLevelRules: (json['teamLevelRules'] as num?)?.toDouble(),
+            teamLevelRulesets: (json['teamLevelRulesets'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customRules case final value?) 'customRules': value,
-    if (ipBlocks case final value?) 'ipBlocks': value,
-    if (ipBypass case final value?) 'ipBypass': value,
-    if (rateLimit case final value?) 'rateLimit': value,
-    if (securityLists case final value?) 'securityLists': value,
-    if (teamLevelConditions case final value?) 'teamLevelConditions': value,
-    if (teamLevelRules case final value?) 'teamLevelRules': value,
-    if (teamLevelRulesets case final value?) 'teamLevelRulesets': value,
-  };
+        if (customRules case final value?) 'customRules': value,
+        if (ipBlocks case final value?) 'ipBlocks': value,
+        if (ipBypass case final value?) 'ipBypass': value,
+        if (rateLimit case final value?) 'rateLimit': value,
+        if (securityLists case final value?) 'securityLists': value,
+        if (teamLevelConditions case final value?) 'teamLevelConditions': value,
+        if (teamLevelRules case final value?) 'teamLevelRules': value,
+        if (teamLevelRulesets case final value?) 'teamLevelRulesets': value,
+      };
 }
 
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
 class AuthUserResourceConfig implements SdkJsonModel {
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final List<String>? awsAccountIds;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final String? awsAccountType;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? blobStores;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final AuthUserResourceConfigBuildEntitlements? buildEntitlements;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final AuthUserResourceConfigBuildQueue? buildQueue;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? bulkRedirectsFreeLimitOverride;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final String? cfZoneName;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? concurrentBuilds;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? cronJobsPerProject;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? customEnvironmentsPerProject;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? edgeConfigs;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? edgeConfigSize;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? edgeFunctionExecutionTimeoutMs;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? edgeFunctionMaxSizeBytes;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
-  final AuthUserResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled;
+  final AuthUserResourceConfigElasticConcurrencyEnabled?
+      elasticConcurrencyEnabled;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? flagsExplorerOverridesThreshold;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
-  final AuthUserResourceConfigFlagsExplorerUnlimitedOverrides? flagsExplorerUnlimitedOverrides;
+  final AuthUserResourceConfigFlagsExplorerUnlimitedOverrides?
+      flagsExplorerUnlimitedOverrides;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final String? imageOptimizationType;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? integrationStores;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? kvDatabases;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? microfrontendGroupsPerTeam;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? microfrontendProjectsPerGroup;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final String? nodeType;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? postgresDatabases;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final AuthUserResourceConfigSecurity? security;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? serverlessFunctionMaxDuration;
+
   /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
   final double? serverlessFunctionMaxMemorySize;
 
@@ -199,7 +254,8 @@ class AuthUserResourceConfig implements SdkJsonModel {
     double? edgeFunctionMaxSizeBytes,
     AuthUserResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled,
     double? flagsExplorerOverridesThreshold,
-    AuthUserResourceConfigFlagsExplorerUnlimitedOverrides? flagsExplorerUnlimitedOverrides,
+    AuthUserResourceConfigFlagsExplorerUnlimitedOverrides?
+        flagsExplorerUnlimitedOverrides,
     String? imageOptimizationType,
     double? integrationStores,
     double? kvDatabases,
@@ -240,164 +296,252 @@ class AuthUserResourceConfig implements SdkJsonModel {
     Object? security = sdkOmittedValue,
     Object? serverlessFunctionMaxDuration = sdkOmittedValue,
     Object? serverlessFunctionMaxMemorySize = sdkOmittedValue,
-  }) => AuthUserResourceConfig(
-    awsAccountIds: identical(awsAccountIds, sdkOmittedValue) ? this.awsAccountIds : awsAccountIds as List<String>?,
-    awsAccountType: identical(awsAccountType, sdkOmittedValue) ? this.awsAccountType : awsAccountType as String?,
-    blobStores: identical(blobStores, sdkOmittedValue) ? this.blobStores : blobStores as double?,
-    buildEntitlements: identical(
-      buildEntitlements,
-      sdkOmittedValue,
-    ) ? this.buildEntitlements : buildEntitlements as AuthUserResourceConfigBuildEntitlements?,
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as AuthUserResourceConfigBuildQueue?,
-    bulkRedirectsFreeLimitOverride: identical(
-      bulkRedirectsFreeLimitOverride,
-      sdkOmittedValue,
-    ) ? this.bulkRedirectsFreeLimitOverride : bulkRedirectsFreeLimitOverride as double?,
-    cfZoneName: identical(cfZoneName, sdkOmittedValue) ? this.cfZoneName : cfZoneName as String?,
-    concurrentBuilds: identical(
-      concurrentBuilds,
-      sdkOmittedValue,
-    ) ? this.concurrentBuilds : concurrentBuilds as double?,
-    cronJobsPerProject: identical(
-      cronJobsPerProject,
-      sdkOmittedValue,
-    ) ? this.cronJobsPerProject : cronJobsPerProject as double?,
-    customEnvironmentsPerProject: identical(
-      customEnvironmentsPerProject,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentsPerProject : customEnvironmentsPerProject as double?,
-    edgeConfigs: identical(edgeConfigs, sdkOmittedValue) ? this.edgeConfigs : edgeConfigs as double?,
-    edgeConfigSize: identical(edgeConfigSize, sdkOmittedValue) ? this.edgeConfigSize : edgeConfigSize as double?,
-    edgeFunctionExecutionTimeoutMs: identical(
-      edgeFunctionExecutionTimeoutMs,
-      sdkOmittedValue,
-    ) ? this.edgeFunctionExecutionTimeoutMs : edgeFunctionExecutionTimeoutMs as double?,
-    edgeFunctionMaxSizeBytes: identical(
-      edgeFunctionMaxSizeBytes,
-      sdkOmittedValue,
-    ) ? this.edgeFunctionMaxSizeBytes : edgeFunctionMaxSizeBytes as double?,
-    elasticConcurrencyEnabled: identical(
-      elasticConcurrencyEnabled,
-      sdkOmittedValue,
-    ) ? this.elasticConcurrencyEnabled : elasticConcurrencyEnabled as AuthUserResourceConfigElasticConcurrencyEnabled?,
-    flagsExplorerOverridesThreshold: identical(
-      flagsExplorerOverridesThreshold,
-      sdkOmittedValue,
-    ) ? this.flagsExplorerOverridesThreshold : flagsExplorerOverridesThreshold as double?,
-    flagsExplorerUnlimitedOverrides: identical(
-      flagsExplorerUnlimitedOverrides,
-      sdkOmittedValue,
-    )
-      ? this.flagsExplorerUnlimitedOverrides
-      : flagsExplorerUnlimitedOverrides as AuthUserResourceConfigFlagsExplorerUnlimitedOverrides?,
-    imageOptimizationType: identical(
-      imageOptimizationType,
-      sdkOmittedValue,
-    ) ? this.imageOptimizationType : imageOptimizationType as String?,
-    integrationStores: identical(
-      integrationStores,
-      sdkOmittedValue,
-    ) ? this.integrationStores : integrationStores as double?,
-    kvDatabases: identical(kvDatabases, sdkOmittedValue) ? this.kvDatabases : kvDatabases as double?,
-    microfrontendGroupsPerTeam: identical(
-      microfrontendGroupsPerTeam,
-      sdkOmittedValue,
-    ) ? this.microfrontendGroupsPerTeam : microfrontendGroupsPerTeam as double?,
-    microfrontendProjectsPerGroup: identical(
-      microfrontendProjectsPerGroup,
-      sdkOmittedValue,
-    ) ? this.microfrontendProjectsPerGroup : microfrontendProjectsPerGroup as double?,
-    nodeType: identical(nodeType, sdkOmittedValue) ? this.nodeType : nodeType as String?,
-    postgresDatabases: identical(
-      postgresDatabases,
-      sdkOmittedValue,
-    ) ? this.postgresDatabases : postgresDatabases as double?,
-    security: identical(security, sdkOmittedValue) ? this.security : security as AuthUserResourceConfigSecurity?,
-    serverlessFunctionMaxDuration: identical(
-      serverlessFunctionMaxDuration,
-      sdkOmittedValue,
-    ) ? this.serverlessFunctionMaxDuration : serverlessFunctionMaxDuration as double?,
-    serverlessFunctionMaxMemorySize: identical(
-      serverlessFunctionMaxMemorySize,
-      sdkOmittedValue,
-    ) ? this.serverlessFunctionMaxMemorySize : serverlessFunctionMaxMemorySize as double?,
-  );
+  }) =>
+      AuthUserResourceConfig(
+        awsAccountIds: identical(awsAccountIds, sdkOmittedValue)
+            ? this.awsAccountIds
+            : awsAccountIds as List<String>?,
+        awsAccountType: identical(awsAccountType, sdkOmittedValue)
+            ? this.awsAccountType
+            : awsAccountType as String?,
+        blobStores: identical(blobStores, sdkOmittedValue)
+            ? this.blobStores
+            : blobStores as double?,
+        buildEntitlements: identical(
+          buildEntitlements,
+          sdkOmittedValue,
+        )
+            ? this.buildEntitlements
+            : buildEntitlements as AuthUserResourceConfigBuildEntitlements?,
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue as AuthUserResourceConfigBuildQueue?,
+        bulkRedirectsFreeLimitOverride: identical(
+          bulkRedirectsFreeLimitOverride,
+          sdkOmittedValue,
+        )
+            ? this.bulkRedirectsFreeLimitOverride
+            : bulkRedirectsFreeLimitOverride as double?,
+        cfZoneName: identical(cfZoneName, sdkOmittedValue)
+            ? this.cfZoneName
+            : cfZoneName as String?,
+        concurrentBuilds: identical(
+          concurrentBuilds,
+          sdkOmittedValue,
+        )
+            ? this.concurrentBuilds
+            : concurrentBuilds as double?,
+        cronJobsPerProject: identical(
+          cronJobsPerProject,
+          sdkOmittedValue,
+        )
+            ? this.cronJobsPerProject
+            : cronJobsPerProject as double?,
+        customEnvironmentsPerProject: identical(
+          customEnvironmentsPerProject,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentsPerProject
+            : customEnvironmentsPerProject as double?,
+        edgeConfigs: identical(edgeConfigs, sdkOmittedValue)
+            ? this.edgeConfigs
+            : edgeConfigs as double?,
+        edgeConfigSize: identical(edgeConfigSize, sdkOmittedValue)
+            ? this.edgeConfigSize
+            : edgeConfigSize as double?,
+        edgeFunctionExecutionTimeoutMs: identical(
+          edgeFunctionExecutionTimeoutMs,
+          sdkOmittedValue,
+        )
+            ? this.edgeFunctionExecutionTimeoutMs
+            : edgeFunctionExecutionTimeoutMs as double?,
+        edgeFunctionMaxSizeBytes: identical(
+          edgeFunctionMaxSizeBytes,
+          sdkOmittedValue,
+        )
+            ? this.edgeFunctionMaxSizeBytes
+            : edgeFunctionMaxSizeBytes as double?,
+        elasticConcurrencyEnabled: identical(
+          elasticConcurrencyEnabled,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrencyEnabled
+            : elasticConcurrencyEnabled
+                as AuthUserResourceConfigElasticConcurrencyEnabled?,
+        flagsExplorerOverridesThreshold: identical(
+          flagsExplorerOverridesThreshold,
+          sdkOmittedValue,
+        )
+            ? this.flagsExplorerOverridesThreshold
+            : flagsExplorerOverridesThreshold as double?,
+        flagsExplorerUnlimitedOverrides: identical(
+          flagsExplorerUnlimitedOverrides,
+          sdkOmittedValue,
+        )
+            ? this.flagsExplorerUnlimitedOverrides
+            : flagsExplorerUnlimitedOverrides
+                as AuthUserResourceConfigFlagsExplorerUnlimitedOverrides?,
+        imageOptimizationType: identical(
+          imageOptimizationType,
+          sdkOmittedValue,
+        )
+            ? this.imageOptimizationType
+            : imageOptimizationType as String?,
+        integrationStores: identical(
+          integrationStores,
+          sdkOmittedValue,
+        )
+            ? this.integrationStores
+            : integrationStores as double?,
+        kvDatabases: identical(kvDatabases, sdkOmittedValue)
+            ? this.kvDatabases
+            : kvDatabases as double?,
+        microfrontendGroupsPerTeam: identical(
+          microfrontendGroupsPerTeam,
+          sdkOmittedValue,
+        )
+            ? this.microfrontendGroupsPerTeam
+            : microfrontendGroupsPerTeam as double?,
+        microfrontendProjectsPerGroup: identical(
+          microfrontendProjectsPerGroup,
+          sdkOmittedValue,
+        )
+            ? this.microfrontendProjectsPerGroup
+            : microfrontendProjectsPerGroup as double?,
+        nodeType: identical(nodeType, sdkOmittedValue)
+            ? this.nodeType
+            : nodeType as String?,
+        postgresDatabases: identical(
+          postgresDatabases,
+          sdkOmittedValue,
+        )
+            ? this.postgresDatabases
+            : postgresDatabases as double?,
+        security: identical(security, sdkOmittedValue)
+            ? this.security
+            : security as AuthUserResourceConfigSecurity?,
+        serverlessFunctionMaxDuration: identical(
+          serverlessFunctionMaxDuration,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionMaxDuration
+            : serverlessFunctionMaxDuration as double?,
+        serverlessFunctionMaxMemorySize: identical(
+          serverlessFunctionMaxMemorySize,
+          sdkOmittedValue,
+        )
+            ? this.serverlessFunctionMaxMemorySize
+            : serverlessFunctionMaxMemorySize as double?,
+      );
 
-  factory AuthUserResourceConfig.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserResourceConfig(
-    awsAccountIds: (json['awsAccountIds'] as List?)?.map((e) => e as String).toList(),
-    awsAccountType: json['awsAccountType'] as String?,
-    blobStores: (json['blobStores'] as num?)?.toDouble(),
-    buildEntitlements: json['buildEntitlements'] != null ? AuthUserResourceConfigBuildEntitlements.fromJson(
-      json['buildEntitlements'] as Map<String, dynamic>
-    ) : null,
-    buildQueue: json['buildQueue'] != null ? AuthUserResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    bulkRedirectsFreeLimitOverride: (json['bulkRedirectsFreeLimitOverride'] as num?)?.toDouble(),
-    cfZoneName: json['cfZoneName'] as String?,
-    concurrentBuilds: (json['concurrentBuilds'] as num?)?.toDouble(),
-    cronJobsPerProject: (json['cronJobsPerProject'] as num?)?.toDouble(),
-    customEnvironmentsPerProject: (json['customEnvironmentsPerProject'] as num?)?.toDouble(),
-    edgeConfigs: (json['edgeConfigs'] as num?)?.toDouble(),
-    edgeConfigSize: (json['edgeConfigSize'] as num?)?.toDouble(),
-    edgeFunctionExecutionTimeoutMs: (json['edgeFunctionExecutionTimeoutMs'] as num?)?.toDouble(),
-    edgeFunctionMaxSizeBytes: (json['edgeFunctionMaxSizeBytes'] as num?)?.toDouble(),
-    elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
-      ? AuthUserResourceConfigElasticConcurrencyEnabled.fromJson(
-      json['elasticConcurrencyEnabled'] as bool
-    ) : null,
-    flagsExplorerOverridesThreshold: (json['flagsExplorerOverridesThreshold'] as num?)?.toDouble(),
-    flagsExplorerUnlimitedOverrides: json['flagsExplorerUnlimitedOverrides'] != null
-      ? AuthUserResourceConfigFlagsExplorerUnlimitedOverrides.fromJson(
-      json['flagsExplorerUnlimitedOverrides'] as bool
-    ) : null,
-    imageOptimizationType: json['imageOptimizationType'] as String?,
-    integrationStores: (json['integrationStores'] as num?)?.toDouble(),
-    kvDatabases: (json['kvDatabases'] as num?)?.toDouble(),
-    microfrontendGroupsPerTeam: (json['microfrontendGroupsPerTeam'] as num?)?.toDouble(),
-    microfrontendProjectsPerGroup: (json['microfrontendProjectsPerGroup'] as num?)?.toDouble(),
-    nodeType: json['nodeType'] as String?,
-    postgresDatabases: (json['postgresDatabases'] as num?)?.toDouble(),
-    security: json['security'] != null ? AuthUserResourceConfigSecurity.fromJson(
-      json['security'] as Map<String, dynamic>
-    ) : null,
-    serverlessFunctionMaxDuration: (json['serverlessFunctionMaxDuration'] as num?)?.toDouble(),
-    serverlessFunctionMaxMemorySize: (json['serverlessFunctionMaxMemorySize'] as num?)?.toDouble(),
-  ), json);
+  factory AuthUserResourceConfig.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserResourceConfig(
+            awsAccountIds: (json['awsAccountIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            awsAccountType: json['awsAccountType'] as String?,
+            blobStores: (json['blobStores'] as num?)?.toDouble(),
+            buildEntitlements: json['buildEntitlements'] != null
+                ? AuthUserResourceConfigBuildEntitlements.fromJson(
+                    json['buildEntitlements'] as Map<String, dynamic>)
+                : null,
+            buildQueue: json['buildQueue'] != null
+                ? AuthUserResourceConfigBuildQueue.fromJson(
+                    json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            bulkRedirectsFreeLimitOverride:
+                (json['bulkRedirectsFreeLimitOverride'] as num?)?.toDouble(),
+            cfZoneName: json['cfZoneName'] as String?,
+            concurrentBuilds: (json['concurrentBuilds'] as num?)?.toDouble(),
+            cronJobsPerProject:
+                (json['cronJobsPerProject'] as num?)?.toDouble(),
+            customEnvironmentsPerProject:
+                (json['customEnvironmentsPerProject'] as num?)?.toDouble(),
+            edgeConfigs: (json['edgeConfigs'] as num?)?.toDouble(),
+            edgeConfigSize: (json['edgeConfigSize'] as num?)?.toDouble(),
+            edgeFunctionExecutionTimeoutMs:
+                (json['edgeFunctionExecutionTimeoutMs'] as num?)?.toDouble(),
+            edgeFunctionMaxSizeBytes:
+                (json['edgeFunctionMaxSizeBytes'] as num?)?.toDouble(),
+            elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
+                ? AuthUserResourceConfigElasticConcurrencyEnabled.fromJson(
+                    json['elasticConcurrencyEnabled'] as bool)
+                : null,
+            flagsExplorerOverridesThreshold:
+                (json['flagsExplorerOverridesThreshold'] as num?)?.toDouble(),
+            flagsExplorerUnlimitedOverrides:
+                json['flagsExplorerUnlimitedOverrides'] != null
+                    ? AuthUserResourceConfigFlagsExplorerUnlimitedOverrides
+                        .fromJson(
+                            json['flagsExplorerUnlimitedOverrides'] as bool)
+                    : null,
+            imageOptimizationType: json['imageOptimizationType'] as String?,
+            integrationStores: (json['integrationStores'] as num?)?.toDouble(),
+            kvDatabases: (json['kvDatabases'] as num?)?.toDouble(),
+            microfrontendGroupsPerTeam:
+                (json['microfrontendGroupsPerTeam'] as num?)?.toDouble(),
+            microfrontendProjectsPerGroup:
+                (json['microfrontendProjectsPerGroup'] as num?)?.toDouble(),
+            nodeType: json['nodeType'] as String?,
+            postgresDatabases: (json['postgresDatabases'] as num?)?.toDouble(),
+            security: json['security'] != null
+                ? AuthUserResourceConfigSecurity.fromJson(
+                    json['security'] as Map<String, dynamic>)
+                : null,
+            serverlessFunctionMaxDuration:
+                (json['serverlessFunctionMaxDuration'] as num?)?.toDouble(),
+            serverlessFunctionMaxMemorySize:
+                (json['serverlessFunctionMaxMemorySize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (awsAccountIds case final value?) 'awsAccountIds': value,
-    if (awsAccountType case final value?) 'awsAccountType': value,
-    if (blobStores case final value?) 'blobStores': value,
-    if (buildEntitlements case final value?) 'buildEntitlements': value.toJson(),
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (bulkRedirectsFreeLimitOverride case final value?) 'bulkRedirectsFreeLimitOverride': value,
-    if (cfZoneName case final value?) 'cfZoneName': value,
-    if (concurrentBuilds case final value?) 'concurrentBuilds': value,
-    if (cronJobsPerProject case final value?) 'cronJobsPerProject': value,
-    if (customEnvironmentsPerProject case final value?) 'customEnvironmentsPerProject': value,
-    if (edgeConfigs case final value?) 'edgeConfigs': value,
-    if (edgeConfigSize case final value?) 'edgeConfigSize': value,
-    if (edgeFunctionExecutionTimeoutMs case final value?) 'edgeFunctionExecutionTimeoutMs': value,
-    if (edgeFunctionMaxSizeBytes case final value?) 'edgeFunctionMaxSizeBytes': value,
-    if (elasticConcurrencyEnabled case final value?) 'elasticConcurrencyEnabled': value.toJson(),
-    if (flagsExplorerOverridesThreshold case final value?) 'flagsExplorerOverridesThreshold': value,
-    if (flagsExplorerUnlimitedOverrides case final value?) 'flagsExplorerUnlimitedOverrides': value.toJson(),
-    if (imageOptimizationType case final value?) 'imageOptimizationType': value,
-    if (integrationStores case final value?) 'integrationStores': value,
-    if (kvDatabases case final value?) 'kvDatabases': value,
-    if (microfrontendGroupsPerTeam case final value?) 'microfrontendGroupsPerTeam': value,
-    if (microfrontendProjectsPerGroup case final value?) 'microfrontendProjectsPerGroup': value,
-    if (nodeType case final value?) 'nodeType': value,
-    if (postgresDatabases case final value?) 'postgresDatabases': value,
-    if (security case final value?) 'security': value.toJson(),
-    if (serverlessFunctionMaxDuration case final value?) 'serverlessFunctionMaxDuration': value,
-    if (serverlessFunctionMaxMemorySize case final value?) 'serverlessFunctionMaxMemorySize': value,
-  };
+        if (awsAccountIds case final value?) 'awsAccountIds': value,
+        if (awsAccountType case final value?) 'awsAccountType': value,
+        if (blobStores case final value?) 'blobStores': value,
+        if (buildEntitlements case final value?)
+          'buildEntitlements': value.toJson(),
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (bulkRedirectsFreeLimitOverride case final value?)
+          'bulkRedirectsFreeLimitOverride': value,
+        if (cfZoneName case final value?) 'cfZoneName': value,
+        if (concurrentBuilds case final value?) 'concurrentBuilds': value,
+        if (cronJobsPerProject case final value?) 'cronJobsPerProject': value,
+        if (customEnvironmentsPerProject case final value?)
+          'customEnvironmentsPerProject': value,
+        if (edgeConfigs case final value?) 'edgeConfigs': value,
+        if (edgeConfigSize case final value?) 'edgeConfigSize': value,
+        if (edgeFunctionExecutionTimeoutMs case final value?)
+          'edgeFunctionExecutionTimeoutMs': value,
+        if (edgeFunctionMaxSizeBytes case final value?)
+          'edgeFunctionMaxSizeBytes': value,
+        if (elasticConcurrencyEnabled case final value?)
+          'elasticConcurrencyEnabled': value.toJson(),
+        if (flagsExplorerOverridesThreshold case final value?)
+          'flagsExplorerOverridesThreshold': value,
+        if (flagsExplorerUnlimitedOverrides case final value?)
+          'flagsExplorerUnlimitedOverrides': value.toJson(),
+        if (imageOptimizationType case final value?)
+          'imageOptimizationType': value,
+        if (integrationStores case final value?) 'integrationStores': value,
+        if (kvDatabases case final value?) 'kvDatabases': value,
+        if (microfrontendGroupsPerTeam case final value?)
+          'microfrontendGroupsPerTeam': value,
+        if (microfrontendProjectsPerGroup case final value?)
+          'microfrontendProjectsPerGroup': value,
+        if (nodeType case final value?) 'nodeType': value,
+        if (postgresDatabases case final value?) 'postgresDatabases': value,
+        if (security case final value?) 'security': value.toJson(),
+        if (serverlessFunctionMaxDuration case final value?)
+          'serverlessFunctionMaxDuration': value,
+        if (serverlessFunctionMaxMemorySize case final value?)
+          'serverlessFunctionMaxMemorySize': value,
+      };
 }
 
 /// When the User account has been "soft blocked", this property will contain the date when the restriction was enacted,
@@ -406,6 +550,7 @@ class AuthUserSoftBlock implements SdkJsonModel {
   final double blockedAt;
   final AuthUserSoftBlockBlockedDueToOverageType? blockedDueToOverageType;
   final AuthUserSoftBlockReason reason;
+
   /// Since September 2026. Set only by `billing-usage-alerts` for usage plans with a `blockDurationMs`; its presence
   /// marks a pause that expires on its own.
   final double? unpauseAt;
@@ -429,42 +574,61 @@ class AuthUserSoftBlock implements SdkJsonModel {
     Object? blockedDueToOverageType = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? unpauseAt = sdkOmittedValue,
-  }) => AuthUserSoftBlock(
-    blockedAt: identical(blockedAt, sdkOmittedValue) ? this.blockedAt : blockedAt as double,
-    blockedDueToOverageType: identical(
-      blockedDueToOverageType,
-      sdkOmittedValue,
-    ) ? this.blockedDueToOverageType : blockedDueToOverageType as AuthUserSoftBlockBlockedDueToOverageType?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as AuthUserSoftBlockReason,
-    unpauseAt: identical(unpauseAt, sdkOmittedValue) ? this.unpauseAt : unpauseAt as double?,
-  );
+  }) =>
+      AuthUserSoftBlock(
+        blockedAt: identical(blockedAt, sdkOmittedValue)
+            ? this.blockedAt
+            : blockedAt as double,
+        blockedDueToOverageType: identical(
+          blockedDueToOverageType,
+          sdkOmittedValue,
+        )
+            ? this.blockedDueToOverageType
+            : blockedDueToOverageType
+                as AuthUserSoftBlockBlockedDueToOverageType?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as AuthUserSoftBlockReason,
+        unpauseAt: identical(unpauseAt, sdkOmittedValue)
+            ? this.unpauseAt
+            : unpauseAt as double?,
+      );
 
-  factory AuthUserSoftBlock.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserSoftBlock(
-    blockedAt: sdkRequired<double>((json['blockedAt'] as num?)?.toDouble(), 'blockedAt'),
-    blockedDueToOverageType: json['blockedDueToOverageType'] != null
-      ? AuthUserSoftBlockBlockedDueToOverageType.fromJson(
-      json['blockedDueToOverageType'] as String
-    ) : null,
-    reason: sdkRequired<AuthUserSoftBlockReason>(
-      json['reason'] != null ? AuthUserSoftBlockReason.fromJson(json['reason'] as String) : null,
-      'reason',
-    ),
-    unpauseAt: (json['unpauseAt'] as num?)?.toDouble(),
-  ), json);
+  factory AuthUserSoftBlock.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserSoftBlock(
+            blockedAt: sdkRequired<double>(
+                (json['blockedAt'] as num?)?.toDouble(), 'blockedAt'),
+            blockedDueToOverageType: json['blockedDueToOverageType'] != null
+                ? AuthUserSoftBlockBlockedDueToOverageType.fromJson(
+                    json['blockedDueToOverageType'] as String)
+                : null,
+            reason: sdkRequired<AuthUserSoftBlockReason>(
+              json['reason'] != null
+                  ? AuthUserSoftBlockReason.fromJson(json['reason'] as String)
+                  : null,
+              'reason',
+            ),
+            unpauseAt: (json['unpauseAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'blockedAt': blockedAt,
-    if (blockedDueToOverageType case final value?) 'blockedDueToOverageType': value.toJson(),
-    'reason': reason.toJson(),
-    if (unpauseAt case final value?) 'unpauseAt': value,
-  };
+        'blockedAt': blockedAt,
+        if (blockedDueToOverageType case final value?)
+          'blockedDueToOverageType': value.toJson(),
+        'reason': reason.toJson(),
+        if (unpauseAt case final value?) 'unpauseAt': value,
+      };
 }
 
 /// set of dashboard view preferences (cards or list) per scopeId
 class AuthUserActiveDashboardViewsItem implements SdkJsonModel {
-  final AuthUserActiveDashboardViewsItemFavoritesViewPreference? favoritesViewPreference;
-  final AuthUserActiveDashboardViewsItemRecentsViewPreference? recentsViewPreference;
+  final AuthUserActiveDashboardViewsItemFavoritesViewPreference?
+      favoritesViewPreference;
+  final AuthUserActiveDashboardViewsItemRecentsViewPreference?
+      recentsViewPreference;
   final String scopeId;
   final AuthUserActiveDashboardViewsItemViewPreference? viewPreference;
 
@@ -476,8 +640,10 @@ class AuthUserActiveDashboardViewsItem implements SdkJsonModel {
   });
 
   AuthUserActiveDashboardViewsItem Function({
-    AuthUserActiveDashboardViewsItemFavoritesViewPreference? favoritesViewPreference,
-    AuthUserActiveDashboardViewsItemRecentsViewPreference? recentsViewPreference,
+    AuthUserActiveDashboardViewsItemFavoritesViewPreference?
+        favoritesViewPreference,
+    AuthUserActiveDashboardViewsItemRecentsViewPreference?
+        recentsViewPreference,
     String scopeId,
     AuthUserActiveDashboardViewsItemViewPreference? viewPreference,
   }) get copyWith => _copyWith;
@@ -487,44 +653,60 @@ class AuthUserActiveDashboardViewsItem implements SdkJsonModel {
     Object? recentsViewPreference = sdkOmittedValue,
     Object? scopeId = sdkOmittedValue,
     Object? viewPreference = sdkOmittedValue,
-  }) => AuthUserActiveDashboardViewsItem(
-    favoritesViewPreference: identical(
-      favoritesViewPreference,
-      sdkOmittedValue,
-    )
-      ? this.favoritesViewPreference
-      : favoritesViewPreference as AuthUserActiveDashboardViewsItemFavoritesViewPreference?,
-    recentsViewPreference: identical(
-      recentsViewPreference,
-      sdkOmittedValue,
-    ) ? this.recentsViewPreference : recentsViewPreference as AuthUserActiveDashboardViewsItemRecentsViewPreference?,
-    scopeId: identical(scopeId, sdkOmittedValue) ? this.scopeId : scopeId as String,
-    viewPreference: identical(
-      viewPreference,
-      sdkOmittedValue,
-    ) ? this.viewPreference : viewPreference as AuthUserActiveDashboardViewsItemViewPreference?,
-  );
+  }) =>
+      AuthUserActiveDashboardViewsItem(
+        favoritesViewPreference: identical(
+          favoritesViewPreference,
+          sdkOmittedValue,
+        )
+            ? this.favoritesViewPreference
+            : favoritesViewPreference
+                as AuthUserActiveDashboardViewsItemFavoritesViewPreference?,
+        recentsViewPreference: identical(
+          recentsViewPreference,
+          sdkOmittedValue,
+        )
+            ? this.recentsViewPreference
+            : recentsViewPreference
+                as AuthUserActiveDashboardViewsItemRecentsViewPreference?,
+        scopeId: identical(scopeId, sdkOmittedValue)
+            ? this.scopeId
+            : scopeId as String,
+        viewPreference: identical(
+          viewPreference,
+          sdkOmittedValue,
+        )
+            ? this.viewPreference
+            : viewPreference as AuthUserActiveDashboardViewsItemViewPreference?,
+      );
 
-  factory AuthUserActiveDashboardViewsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserActiveDashboardViewsItem(
-    favoritesViewPreference: json['favoritesViewPreference'] != null
-      ? AuthUserActiveDashboardViewsItemFavoritesViewPreference.fromJson(
-      json['favoritesViewPreference'] as String
-    ) : null,
-    recentsViewPreference: json['recentsViewPreference'] != null
-      ? AuthUserActiveDashboardViewsItemRecentsViewPreference.fromJson(json['recentsViewPreference'] as String)
-      : null,
-    scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
-    viewPreference: json['viewPreference'] != null
-      ? AuthUserActiveDashboardViewsItemViewPreference.fromJson(json['viewPreference'] as String)
-      : null,
-  ), json);
+  factory AuthUserActiveDashboardViewsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserActiveDashboardViewsItem(
+            favoritesViewPreference: json['favoritesViewPreference'] != null
+                ? AuthUserActiveDashboardViewsItemFavoritesViewPreference
+                    .fromJson(json['favoritesViewPreference'] as String)
+                : null,
+            recentsViewPreference: json['recentsViewPreference'] != null
+                ? AuthUserActiveDashboardViewsItemRecentsViewPreference
+                    .fromJson(json['recentsViewPreference'] as String)
+                : null,
+            scopeId: sdkRequired<String>(json['scopeId'] as String?, 'scopeId'),
+            viewPreference: json['viewPreference'] != null
+                ? AuthUserActiveDashboardViewsItemViewPreference.fromJson(
+                    json['viewPreference'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (favoritesViewPreference case final value?) 'favoritesViewPreference': value.toJson(),
-    if (recentsViewPreference case final value?) 'recentsViewPreference': value.toJson(),
-    'scopeId': scopeId,
-    if (viewPreference case final value?) 'viewPreference': value.toJson(),
-  };
+        if (favoritesViewPreference case final value?)
+          'favoritesViewPreference': value.toJson(),
+        if (recentsViewPreference case final value?)
+          'recentsViewPreference': value.toJson(),
+        'scopeId': scopeId,
+        if (viewPreference case final value?) 'viewPreference': value.toJson(),
+      };
 }

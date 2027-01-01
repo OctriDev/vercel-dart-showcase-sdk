@@ -5,315 +5,373 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetSecurityFirewallConfigResponseVersionsItemCrsRceActive {
-
   final bool value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsRceActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsRceActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsRceActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsRceActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsRceActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction {
-
   final String value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._(value);
 
-  static const deny = GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._('log');
+  static const deny =
+      GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsRfiAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive {
-
   final bool value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsRfiActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsSdAction {
-
   final String value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsSdAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsSdAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._(value);
 
-  static const deny = GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._('log');
+  static const deny =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSdAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsSdAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsSdAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsSdActive {
-
   final bool value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsSdActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsSdActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSdActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsSdActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsSdActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsSfAction {
-
   final String value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsSfAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsSfAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._(value);
 
-  static const deny = GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._('log');
+  static const deny =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSfAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsSfAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsSfAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsSfActive {
-
   final bool value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsSfActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsSfActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSfActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsSfActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsSfActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._(this.value);
+  const GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._(value);
 
-  static const deny = GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._('log');
+  static const deny =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsSqliAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(this.value);
+  const GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsSqliActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsXssAction {
-
   final String value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsXssAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsXssAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._(value);
 
-  static const deny = GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._('log');
+  static const deny =
+      GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseVersionsItemCrsXssAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsXssAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsXssAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemCrsXssActive {
-
   final bool value;
 
   const GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemCrsXssActive.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemCrsXssActive.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemCrsXssActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemCrsXssActive && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemCrsXssActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled {
-
   final bool value;
 
-  const GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(this.value);
+  const GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled.fromJson(bool value) =>
-    GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled.fromJson(
+          bool value) =>
+      GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(value);
 
-  static const false_ = GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(false);
-  static const true_ = GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(true);
+  static const false_ =
+      GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(false);
+  static const true_ =
+      GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemFirewallEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetSecurityFirewallConfigResponseVersionsItemIpsItemAction {
-
   final String value;
 
-  const GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._(this.value);
+  const GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._(
+      this.value);
 
-  factory GetSecurityFirewallConfigResponseVersionsItemIpsItemAction.fromJson(String value) =>
-    GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._(value);
+  factory GetSecurityFirewallConfigResponseVersionsItemIpsItemAction.fromJson(
+          String value) =>
+      GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._(value);
 
-  static const bypass = GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('bypass');
-  static const challenge = GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('challenge');
-  static const deny = GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('deny');
-  static const log = GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('log');
+  static const bypass =
+      GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('bypass');
+  static const challenge =
+      GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('challenge');
+  static const deny =
+      GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('deny');
+  static const log =
+      GetSecurityFirewallConfigResponseVersionsItemIpsItemAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetSecurityFirewallConfigResponseVersionsItemIpsItemAction && other.value == value;
+      other is GetSecurityFirewallConfigResponseVersionsItemIpsItemAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

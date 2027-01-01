@@ -7,6 +7,7 @@ part of 'connect.dart';
 class ConnectCreateConnectorRequestRequest implements SdkJsonModel {
   /// Provider configuration for the selected connector type or connection method.
   final ConnectConnectorCreateDataRequest data;
+
   /// SHA-1 digest of a PNG or JPEG icon that is at least 640 by 640 pixels. This field does not accept a URL or image
   /// bytes.
   /// First compute the digest and upload the raw image with [POST
@@ -39,50 +40,67 @@ class ConnectCreateConnectorRequestRequest implements SdkJsonModel {
   /// });
   /// ```
   final String? icon;
+
   /// Branding background color (6-digit hex, for example
   final String? backgroundColor;
+
   /// Branding accent color (6-digit hex, for example
   final String? accentColor;
+
   /// Connector implementation type for full configuration. Known types: api-key, discord, github, linear, linq,
   /// microsoft-entra, oauth, photon, salesforce, sendblue, slack, snowflake, snowflake-wif. Optional when service and
   /// connectionMethod select the type.
   final String? type;
+
   /// Service slug or URL for which the connector is used. Required when connectionMethod is set. Service alone does not
   /// enable preset configuration.
   final String? service;
+
   /// Connection method slug of the service. Use it with service to select preset configuration.
   final String? connectionMethod;
+
   /// Values for the selected connection method's template fields. Requires connectionMethod.
   final Map<String, String>? params;
+
   /// Which of the service's targets this connector is for. Requires \"connectionMethod\" and must be one that method
   /// serves. Optional.
   final String? target;
+
   /// Optional team-scoped unique identifier for the connector. If omitted or empty, Connect generates a value.
   final String? uid;
+
   /// Connector name. The value is trimmed and cannot contain control characters. If omitted or empty, the project name
   /// is used. A name or projectId is required. API key connectors require name.
   final String? name;
+
   /// Project to connect during creation. If environments is omitted, the connection uses development, preview, and
   /// production.
   final String? projectId;
+
   /// Environments for the project connection. Requires projectId. Use one or more built-in environment names or stable
   /// custom environment IDs that belong to the project. Duplicate values are accepted and removed.
   final List<String>? environments;
+
   /// Whether the triggers are enabled for this connector.
   final bool? triggers;
+
   /// Trigger driver type. Resolved automatically from the known service connection method when not provided. Only set
   /// when using the newly decoupled triggers resolution flow.
   final String? triggerType;
+
   /// Plaintext verification inputs, validated by the trigger driver and encrypted into stored triggerData. An empty
   /// object makes no changes.
   final Map<String, Object?>? triggerVerificationInput;
+
   /// Additional registration inputs, validated by the trigger driver. Requires triggers: true. Shared verification
   /// credentials are read from triggerData.
   final Map<String, Object?>? triggerRegistrationInput;
+
   /// Initial trigger destination. Requires triggers to be enabled and a projectId here or at the top level. Connector
   /// responses expose the resulting set as triggerDestinations. Replace the complete set with PATCH
   /// /v1/connect/connectors/{connector}/trigger-destinations.
   final ConnectCreateConnectorRequestTriggerDestination? triggerDestination;
+
   /// Default trigger events for this connector.
   final List<String>? events;
 
@@ -150,94 +168,142 @@ class ConnectCreateConnectorRequestRequest implements SdkJsonModel {
     Object? triggerRegistrationInput = sdkOmittedValue,
     Object? triggerDestination = sdkOmittedValue,
     Object? events = sdkOmittedValue,
-  }) => ConnectCreateConnectorRequestRequest(
-    data: identical(data, sdkOmittedValue) ? this.data : data as ConnectConnectorCreateDataRequest,
-    icon: identical(icon, sdkOmittedValue) ? this.icon : icon as String?,
-    backgroundColor: identical(backgroundColor, sdkOmittedValue) ? this.backgroundColor : backgroundColor as String?,
-    accentColor: identical(accentColor, sdkOmittedValue) ? this.accentColor : accentColor as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String?,
-    service: identical(service, sdkOmittedValue) ? this.service : service as String?,
-    connectionMethod: identical(
-      connectionMethod,
-      sdkOmittedValue,
-    ) ? this.connectionMethod : connectionMethod as String?,
-    params: identical(params, sdkOmittedValue) ? this.params : params as Map<String, String>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>?,
-    triggers: identical(triggers, sdkOmittedValue) ? this.triggers : triggers as bool?,
-    triggerType: identical(triggerType, sdkOmittedValue) ? this.triggerType : triggerType as String?,
-    triggerVerificationInput: identical(
-      triggerVerificationInput,
-      sdkOmittedValue,
-    ) ? this.triggerVerificationInput : triggerVerificationInput as Map<String, Object?>?,
-    triggerRegistrationInput: identical(
-      triggerRegistrationInput,
-      sdkOmittedValue,
-    ) ? this.triggerRegistrationInput : triggerRegistrationInput as Map<String, Object?>?,
-    triggerDestination: identical(
-      triggerDestination,
-      sdkOmittedValue,
-    ) ? this.triggerDestination : triggerDestination as ConnectCreateConnectorRequestTriggerDestination?,
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<String>?,
-  );
+  }) =>
+      ConnectCreateConnectorRequestRequest(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as ConnectConnectorCreateDataRequest,
+        icon: identical(icon, sdkOmittedValue) ? this.icon : icon as String?,
+        backgroundColor: identical(backgroundColor, sdkOmittedValue)
+            ? this.backgroundColor
+            : backgroundColor as String?,
+        accentColor: identical(accentColor, sdkOmittedValue)
+            ? this.accentColor
+            : accentColor as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String?,
+        service: identical(service, sdkOmittedValue)
+            ? this.service
+            : service as String?,
+        connectionMethod: identical(
+          connectionMethod,
+          sdkOmittedValue,
+        )
+            ? this.connectionMethod
+            : connectionMethod as String?,
+        params: identical(params, sdkOmittedValue)
+            ? this.params
+            : params as Map<String, String>?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>?,
+        triggers: identical(triggers, sdkOmittedValue)
+            ? this.triggers
+            : triggers as bool?,
+        triggerType: identical(triggerType, sdkOmittedValue)
+            ? this.triggerType
+            : triggerType as String?,
+        triggerVerificationInput: identical(
+          triggerVerificationInput,
+          sdkOmittedValue,
+        )
+            ? this.triggerVerificationInput
+            : triggerVerificationInput as Map<String, Object?>?,
+        triggerRegistrationInput: identical(
+          triggerRegistrationInput,
+          sdkOmittedValue,
+        )
+            ? this.triggerRegistrationInput
+            : triggerRegistrationInput as Map<String, Object?>?,
+        triggerDestination: identical(
+          triggerDestination,
+          sdkOmittedValue,
+        )
+            ? this.triggerDestination
+            : triggerDestination
+                as ConnectCreateConnectorRequestTriggerDestination?,
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<String>?,
+      );
 
-  factory ConnectCreateConnectorRequestRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectCreateConnectorRequestRequest(
-    data: sdkRequired<ConnectConnectorCreateDataRequest>(
-      json['data'] != null ? ConnectConnectorCreateDataRequest.fromJson(json['data']) : null,
-      'data',
-    ),
-    icon: json['icon'] as String?,
-    backgroundColor: json['backgroundColor'] as String?,
-    accentColor: json['accentColor'] as String?,
-    type: json['type'] as String?,
-    service: json['service'] as String?,
-    connectionMethod: json['connectionMethod'] as String?,
-    params: json['params'] == null ? null : Map<String, dynamic>.from(json['params'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    target: json['target'] as String?,
-    uid: json['uid'] as String?,
-    name: json['name'] as String?,
-    projectId: json['projectId'] as String?,
-    environments: (json['environments'] as List?)?.map((e) => e as String).toList(),
-    triggers: json['triggers'] as bool?,
-    triggerType: json['triggerType'] as String?,
-    triggerVerificationInput: json['triggerVerificationInput'] == null
-      ? null
-      : Map<String, dynamic>.from(json['triggerVerificationInput'] as Map).map((key, value) => MapEntry(key, value)),
-    triggerRegistrationInput: json['triggerRegistrationInput'] == null
-      ? null
-      : Map<String, dynamic>.from(json['triggerRegistrationInput'] as Map).map((key, value) => MapEntry(key, value)),
-    triggerDestination: json['triggerDestination'] != null
-      ? ConnectCreateConnectorRequestTriggerDestination.fromJson(json['triggerDestination'])
-      : null,
-    events: (json['events'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ConnectCreateConnectorRequestRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectCreateConnectorRequestRequest(
+            data: sdkRequired<ConnectConnectorCreateDataRequest>(
+              json['data'] != null
+                  ? ConnectConnectorCreateDataRequest.fromJson(json['data'])
+                  : null,
+              'data',
+            ),
+            icon: json['icon'] as String?,
+            backgroundColor: json['backgroundColor'] as String?,
+            accentColor: json['accentColor'] as String?,
+            type: json['type'] as String?,
+            service: json['service'] as String?,
+            connectionMethod: json['connectionMethod'] as String?,
+            params: json['params'] == null
+                ? null
+                : Map<String, dynamic>.from(json['params'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            target: json['target'] as String?,
+            uid: json['uid'] as String?,
+            name: json['name'] as String?,
+            projectId: json['projectId'] as String?,
+            environments: (json['environments'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            triggers: json['triggers'] as bool?,
+            triggerType: json['triggerType'] as String?,
+            triggerVerificationInput: json['triggerVerificationInput'] == null
+                ? null
+                : Map<String, dynamic>.from(
+                        json['triggerVerificationInput'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            triggerRegistrationInput: json['triggerRegistrationInput'] == null
+                ? null
+                : Map<String, dynamic>.from(
+                        json['triggerRegistrationInput'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            triggerDestination: json['triggerDestination'] != null
+                ? ConnectCreateConnectorRequestTriggerDestination.fromJson(
+                    json['triggerDestination'])
+                : null,
+            events: (json['events'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    if (icon case final value?) 'icon': value,
-    if (backgroundColor case final value?) 'backgroundColor': value,
-    if (accentColor case final value?) 'accentColor': value,
-    if (type case final value?) 'type': value,
-    if (service case final value?) 'service': value,
-    if (connectionMethod case final value?) 'connectionMethod': value,
-    if (params case final value?) 'params': value,
-    if (target case final value?) 'target': value,
-    if (uid case final value?) 'uid': value,
-    if (name case final value?) 'name': value,
-    if (projectId case final value?) 'projectId': value,
-    if (environments case final value?) 'environments': value,
-    if (triggers case final value?) 'triggers': value,
-    if (triggerType case final value?) 'triggerType': value,
-    if (triggerVerificationInput case final value?) 'triggerVerificationInput': value,
-    if (triggerRegistrationInput case final value?) 'triggerRegistrationInput': value,
-    if (triggerDestination case final value?) 'triggerDestination': value.toJson(),
-    if (events case final value?) 'events': value,
-  };
+        'data': data.toJson(),
+        if (icon case final value?) 'icon': value,
+        if (backgroundColor case final value?) 'backgroundColor': value,
+        if (accentColor case final value?) 'accentColor': value,
+        if (type case final value?) 'type': value,
+        if (service case final value?) 'service': value,
+        if (connectionMethod case final value?) 'connectionMethod': value,
+        if (params case final value?) 'params': value,
+        if (target case final value?) 'target': value,
+        if (uid case final value?) 'uid': value,
+        if (name case final value?) 'name': value,
+        if (projectId case final value?) 'projectId': value,
+        if (environments case final value?) 'environments': value,
+        if (triggers case final value?) 'triggers': value,
+        if (triggerType case final value?) 'triggerType': value,
+        if (triggerVerificationInput case final value?)
+          'triggerVerificationInput': value,
+        if (triggerRegistrationInput case final value?)
+          'triggerRegistrationInput': value,
+        if (triggerDestination case final value?)
+          'triggerDestination': value.toJson(),
+        if (events case final value?) 'events': value,
+      };
 }

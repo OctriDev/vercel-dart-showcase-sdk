@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class AuthenticationNamespace {
   final ClientConfig _config;
   AuthenticationNamespace(ClientConfig config) : _config = config;
+
   /// Exchanges an integration authorization code or refresh token for an OIDC token response. Use the
   /// authorization-code flow after receiving a `code`, or the refresh flow with a `refresh_token`; each flow requires
   /// its corresponding `grant_type` and client credentials. Do not persist the returned `id_token`, because it expires.
@@ -21,7 +22,8 @@ class AuthenticationNamespace {
   Future<ExchangeSsoTokenResponse> exchangeSsoToken(
       {required ExchangeSsoTokenBody body,
       RequestOptions? requestOptions}) async {
-    return authentication_methods.exchangeSsoToken(_config, body: body, requestOptions: requestOptions);
+    return authentication_methods.exchangeSsoToken(_config,
+        body: body, requestOptions: requestOptions);
   }
 
   /// Lists authentication tokens for the authenticated user. The response includes token records and pagination
@@ -30,7 +32,8 @@ class AuthenticationNamespace {
   /// Retrieve a list of the current User's authentication tokens.
   Future<ListAuthTokensResponse> listAuthTokens(
       {RequestOptions? requestOptions}) async {
-    return authentication_methods.listAuthTokens(_config, requestOptions: requestOptions);
+    return authentication_methods.listAuthTokens(_config,
+        requestOptions: requestOptions);
   }
 
   /// Creates an authentication token for the authenticated user, optionally scoped to a team or project and with an
@@ -63,7 +66,8 @@ class AuthenticationNamespace {
   /// Retrieve metadata about an authentication token belonging to the currently authenticated User.
   Future<GetAuthTokenResponse> getAuthToken(
       {required String tokenId, RequestOptions? requestOptions}) async {
-    return authentication_methods.getAuthToken(_config, tokenId: tokenId, requestOptions: requestOptions);
+    return authentication_methods.getAuthToken(_config,
+        tokenId: tokenId, requestOptions: requestOptions);
   }
 
   /// Deletes an authentication token, invalidating it for future HTTP requests. Pass `current` as `tokenId` to
@@ -83,5 +87,4 @@ class AuthenticationNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType {
   creditTopup;
 
-  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType fromJson(String value) {
+  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType
+      fromJson(String value) {
     switch (value) {
-      case 'credit_topup': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType.creditTopup;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType: $value'
-      );
+      case 'credit_topup':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType
+            .creditTopup;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType.creditTopup: return 'credit_topup';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupType
+            .creditTopup:
+        return 'credit_topup';
     }
   }
 
@@ -27,46 +32,61 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupT
 }
 
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType {
-
   final String value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType.fromJson(String value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType.fromJson(
+          String value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType
+          ._(value);
 
-  static const purchase = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType._('purchase');
-  static const renewal = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType._('renewal');
-  static const transfer = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType._('transfer');
+  static const purchase =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType
+          ._('purchase');
+  static const renewal =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType
+          ._('renewal');
+  static const transfer =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType
+          ._('transfer');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameOptionsItemsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType {
   domainName;
 
-  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType fromJson(String value) {
+  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType
+      fromJson(String value) {
     switch (value) {
-      case 'domain_name': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType.domainName;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType: $value'
-      );
+      case 'domain_name':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType
+            .domainName;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType.domainName: return 'domain_name';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameType
+            .domainName:
+        return 'domain_name';
     }
   }
 
@@ -76,45 +96,58 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameTy
 
 /// Whether or not to reset the billing cycle
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate {
-
   final bool value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate.fromJson(bool value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate.fromJson(
+          bool value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate
+          ._(value);
 
-  static const false_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate._(false);
-  static const true_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate._(true);
+  static const false_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate
+          ._(false);
+  static const true_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsAlignBillingWithPlanChangeDate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType {
   orbPlanChange;
 
-  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType fromJson(String value) {
+  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType
+      fromJson(String value) {
     switch (value) {
-      case 'orb_plan_change': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType.orbPlanChange;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType: $value'
-      );
+      case 'orb_plan_change':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType
+            .orbPlanChange;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType.orbPlanChange: return 'orb_plan_change';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeType
+            .orbPlanChange:
+        return 'orb_plan_change';
     }
   }
 
@@ -124,45 +157,58 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChang
 
 /// Whether to allow invoice credit or void
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid {
-
   final bool value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid.fromJson(bool value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid.fromJson(
+          bool value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid
+          ._(value);
 
-  static const false_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid._(false);
-  static const true_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid._(true);
+  static const false_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid
+          ._(false);
+  static const true_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptionsAllowInvoiceCreditOrVoid &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType {
   orbPriceInterval;
 
-  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType fromJson(String value) {
+  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType
+      fromJson(String value) {
     switch (value) {
-      case 'orb_price_interval': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType.orbPriceInterval;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType: $value'
-      );
+      case 'orb_price_interval':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType
+            .orbPriceInterval;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType.orbPriceInterval: return 'orb_price_interval';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalType
+            .orbPriceInterval:
+        return 'orb_price_interval';
     }
   }
 
@@ -172,45 +218,58 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceInte
 
 /// Whether to align the subscription start date with the billing subscription start date
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate {
-
   final bool value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate.fromJson(bool value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate.fromJson(
+          bool value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate
+          ._(value);
 
-  static const false_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate._(false);
-  static const true_ = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate._(true);
+  static const false_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate
+          ._(false);
+  static const true_ =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAlignBillingWithSubscriptionStartDate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType {
   orbSubscription;
 
-  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType fromJson(String value) {
+  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType
+      fromJson(String value) {
     switch (value) {
-      case 'orb_subscription': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType.orbSubscription;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType: $value'
-      );
+      case 'orb_subscription':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType
+            .orbSubscription;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType.orbSubscription: return 'orb_subscription';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionType
+            .orbSubscription:
+        return 'orb_subscription';
     }
   }
 
@@ -222,18 +281,22 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscript
   orbSubscriptionIntent;
 
   static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'orb_subscription_intent': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType.orbSubscriptionIntent;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType: $value'
-      );
+      case 'orb_subscription_intent':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType
+            .orbSubscriptionIntent;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType.orbSubscriptionIntent: return 'orb_subscription_intent';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentType
+            .orbSubscriptionIntent:
+        return 'orb_subscription_intent';
     }
   }
 
@@ -244,18 +307,23 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscript
 enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType {
   subscription;
 
-  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType fromJson(String value) {
+  static BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType
+      fromJson(String value) {
     switch (value) {
-      case 'subscription': return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType.subscription;
-      default: throw ArgumentError(
-        'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType: $value'
-      );
+      case 'subscription':
+        return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType
+            .subscription;
+      default:
+        throw ArgumentError(
+            'Unknown BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType.subscription: return 'subscription';
+      case BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionType
+            .subscription:
+        return 'subscription';
     }
   }
 
@@ -264,50 +332,59 @@ enum BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscription
 }
 
 final class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset {
-
   final String value;
 
-  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset._(this.value);
+  const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset._(
+      this.value);
 
-  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset.fromJson(String value) =>
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset._(value);
+  factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset.fromJson(
+          String value) =>
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset
+          ._(value);
 
   static const endOfSubscriptionTerm =
-    BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset._('end_of_subscription_term');
-  static const immediate = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset._('immediate');
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset
+          ._('end_of_subscription_term');
+  static const immediate =
+      BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset
+          ._('immediate');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset
-      && other.value == value;
+      other
+          is BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CancelDeploymentResponseAliasAssignedAtPreset {
-
   final bool value;
 
   const CancelDeploymentResponseAliasAssignedAtPreset._(this.value);
 
   factory CancelDeploymentResponseAliasAssignedAtPreset.fromJson(bool value) =>
-    CancelDeploymentResponseAliasAssignedAtPreset._(value);
+      CancelDeploymentResponseAliasAssignedAtPreset._(value);
 
   static const false_ = CancelDeploymentResponseAliasAssignedAtPreset._(false);
   static const true_ = CancelDeploymentResponseAliasAssignedAtPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CancelDeploymentResponseAliasAssignedAtPreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is CancelDeploymentResponseAliasAssignedAtPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

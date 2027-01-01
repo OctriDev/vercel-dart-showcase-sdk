@@ -3,31 +3,39 @@
 
 part of 'security_get_firewall.dart';
 
-sealed class GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders extends SdkUnion {
+sealed class GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders
+    extends SdkUnion {
   const GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders();
-  factory GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders.fromJson(Object? json) {
+  factory GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersList(json.map((item) => item as String).toList());
+      return GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPresetModel(
-        GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset.fromJson(json as String)
-      );
+          GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders");
+    throw FormatException(
+        "No variant matched for GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders");
   }
 }
 
 final class GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersList
-  extends GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders {
+    extends GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders {
   final List<String> value;
-  const GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPresetModel
-  extends GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders {
+    extends GetFirewallConfigResponseRulesetsObjectMapValueLogHeaders {
   final GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset value;
-  const GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

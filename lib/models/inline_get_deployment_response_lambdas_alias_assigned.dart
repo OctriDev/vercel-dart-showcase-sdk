@@ -6,318 +6,386 @@ part of 'inline.dart';
 // Inline operation models
 /// A boolean that will be true when the aliases from the alias property were assigned successfully
 final class GetDeploymentResponseLambdasAliasAssigned {
-
   final bool value;
 
   const GetDeploymentResponseLambdasAliasAssigned._(this.value);
 
   factory GetDeploymentResponseLambdasAliasAssigned.fromJson(bool value) =>
-    GetDeploymentResponseLambdasAliasAssigned._(value);
+      GetDeploymentResponseLambdasAliasAssigned._(value);
 
   static const false_ = GetDeploymentResponseLambdasAliasAssigned._(false);
   static const true_ = GetDeploymentResponseLambdasAliasAssigned._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasAliasAssigned && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasAliasAssigned &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasAlwaysRefuseToBuild {
-
   final bool value;
 
   const GetDeploymentResponseLambdasAlwaysRefuseToBuild._(this.value);
 
-  factory GetDeploymentResponseLambdasAlwaysRefuseToBuild.fromJson(bool value) =>
-    GetDeploymentResponseLambdasAlwaysRefuseToBuild._(value);
+  factory GetDeploymentResponseLambdasAlwaysRefuseToBuild.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasAlwaysRefuseToBuild._(value);
 
-  static const false_ = GetDeploymentResponseLambdasAlwaysRefuseToBuild._(false);
+  static const false_ =
+      GetDeploymentResponseLambdasAlwaysRefuseToBuild._(false);
   static const true_ = GetDeploymentResponseLambdasAlwaysRefuseToBuild._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasAlwaysRefuseToBuild && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasAlwaysRefuseToBuild &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the commit was signed/verified (GitHub only, others return undefined)
 final class GetDeploymentResponseLambdasAttributionCommitMetaIsVerified {
-
   final bool value;
 
-  const GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(this.value);
+  const GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasAttributionCommitMetaIsVerified.fromJson(bool value) =>
-    GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(value);
+  factory GetDeploymentResponseLambdasAttributionCommitMetaIsVerified.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(value);
 
-  static const false_ = GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(false);
-  static const true_ = GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasAttributionCommitMetaIsVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasAttributionCommitMetaIsVerified && other.value == value;
+      other is GetDeploymentResponseLambdasAttributionCommitMetaIsVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// applies to custom domains only, defaults to `true`
 final class GetDeploymentResponseLambdasAutoAssignCustomDomains {
-
   final bool value;
 
   const GetDeploymentResponseLambdasAutoAssignCustomDomains._(this.value);
 
-  factory GetDeploymentResponseLambdasAutoAssignCustomDomains.fromJson(bool value) =>
-    GetDeploymentResponseLambdasAutoAssignCustomDomains._(value);
+  factory GetDeploymentResponseLambdasAutoAssignCustomDomains.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasAutoAssignCustomDomains._(value);
 
-  static const false_ = GetDeploymentResponseLambdasAutoAssignCustomDomains._(false);
-  static const true_ = GetDeploymentResponseLambdasAutoAssignCustomDomains._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasAutoAssignCustomDomains._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasAutoAssignCustomDomains._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasAutoAssignCustomDomains && other.value == value;
+      other is GetDeploymentResponseLambdasAutoAssignCustomDomains &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasBuildSkipped {
-
   final bool value;
 
   const GetDeploymentResponseLambdasBuildSkipped._(this.value);
 
   factory GetDeploymentResponseLambdasBuildSkipped.fromJson(bool value) =>
-    GetDeploymentResponseLambdasBuildSkipped._(value);
+      GetDeploymentResponseLambdasBuildSkipped._(value);
 
   static const false_ = GetDeploymentResponseLambdasBuildSkipped._(false);
   static const true_ = GetDeploymentResponseLambdasBuildSkipped._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentResponseLambdasBuildSkipped && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasBuildSkipped && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasChecksDeploymentAliasState {
-
   final String value;
 
   const GetDeploymentResponseLambdasChecksDeploymentAliasState._(this.value);
 
-  factory GetDeploymentResponseLambdasChecksDeploymentAliasState.fromJson(String value) =>
-    GetDeploymentResponseLambdasChecksDeploymentAliasState._(value);
+  factory GetDeploymentResponseLambdasChecksDeploymentAliasState.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasChecksDeploymentAliasState._(value);
 
-  static const failed = GetDeploymentResponseLambdasChecksDeploymentAliasState._('failed');
-  static const pending = GetDeploymentResponseLambdasChecksDeploymentAliasState._('pending');
-  static const succeeded = GetDeploymentResponseLambdasChecksDeploymentAliasState._('succeeded');
+  static const failed =
+      GetDeploymentResponseLambdasChecksDeploymentAliasState._('failed');
+  static const pending =
+      GetDeploymentResponseLambdasChecksDeploymentAliasState._('pending');
+  static const succeeded =
+      GetDeploymentResponseLambdasChecksDeploymentAliasState._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasChecksDeploymentAliasState && other.value == value;
+      other is GetDeploymentResponseLambdasChecksDeploymentAliasState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasChecksConclusion {
-
   final String value;
 
   const GetDeploymentResponseLambdasChecksConclusion._(this.value);
 
   factory GetDeploymentResponseLambdasChecksConclusion.fromJson(String value) =>
-    GetDeploymentResponseLambdasChecksConclusion._(value);
+      GetDeploymentResponseLambdasChecksConclusion._(value);
 
-  static const canceled = GetDeploymentResponseLambdasChecksConclusion._('canceled');
-  static const failed = GetDeploymentResponseLambdasChecksConclusion._('failed');
-  static const skipped = GetDeploymentResponseLambdasChecksConclusion._('skipped');
-  static const succeeded = GetDeploymentResponseLambdasChecksConclusion._('succeeded');
+  static const canceled =
+      GetDeploymentResponseLambdasChecksConclusion._('canceled');
+  static const failed =
+      GetDeploymentResponseLambdasChecksConclusion._('failed');
+  static const skipped =
+      GetDeploymentResponseLambdasChecksConclusion._('skipped');
+  static const succeeded =
+      GetDeploymentResponseLambdasChecksConclusion._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasChecksConclusion && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasChecksConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasChecksState {
-
   final String value;
 
   const GetDeploymentResponseLambdasChecksState._(this.value);
 
   factory GetDeploymentResponseLambdasChecksState.fromJson(String value) =>
-    GetDeploymentResponseLambdasChecksState._(value);
+      GetDeploymentResponseLambdasChecksState._(value);
 
-  static const completed = GetDeploymentResponseLambdasChecksState._('completed');
-  static const registered = GetDeploymentResponseLambdasChecksState._('registered');
+  static const completed =
+      GetDeploymentResponseLambdasChecksState._('completed');
+  static const registered =
+      GetDeploymentResponseLambdasChecksState._('registered');
   static const running = GetDeploymentResponseLambdasChecksState._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentResponseLambdasChecksState && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasChecksState && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasConfigFunctionMemoryType {
-
   final String value;
 
   const GetDeploymentResponseLambdasConfigFunctionMemoryType._(this.value);
 
-  factory GetDeploymentResponseLambdasConfigFunctionMemoryType.fromJson(String value) =>
-    GetDeploymentResponseLambdasConfigFunctionMemoryType._(value);
+  factory GetDeploymentResponseLambdasConfigFunctionMemoryType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasConfigFunctionMemoryType._(value);
 
-  static const performance = GetDeploymentResponseLambdasConfigFunctionMemoryType._('performance');
-  static const performanceXl = GetDeploymentResponseLambdasConfigFunctionMemoryType._('performance_xl');
-  static const standard = GetDeploymentResponseLambdasConfigFunctionMemoryType._('standard');
-  static const standardLegacy = GetDeploymentResponseLambdasConfigFunctionMemoryType._('standard_legacy');
+  static const performance =
+      GetDeploymentResponseLambdasConfigFunctionMemoryType._('performance');
+  static const performanceXl =
+      GetDeploymentResponseLambdasConfigFunctionMemoryType._('performance_xl');
+  static const standard =
+      GetDeploymentResponseLambdasConfigFunctionMemoryType._('standard');
+  static const standardLegacy =
+      GetDeploymentResponseLambdasConfigFunctionMemoryType._('standard_legacy');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasConfigFunctionMemoryType && other.value == value;
+      other is GetDeploymentResponseLambdasConfigFunctionMemoryType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasConfigFunctionType {
-
   final String value;
 
   const GetDeploymentResponseLambdasConfigFunctionType._(this.value);
 
-  factory GetDeploymentResponseLambdasConfigFunctionType.fromJson(String value) =>
-    GetDeploymentResponseLambdasConfigFunctionType._(value);
+  factory GetDeploymentResponseLambdasConfigFunctionType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasConfigFunctionType._(value);
 
-  static const fluid = GetDeploymentResponseLambdasConfigFunctionType._('fluid');
-  static const standard = GetDeploymentResponseLambdasConfigFunctionType._('standard');
+  static const fluid =
+      GetDeploymentResponseLambdasConfigFunctionType._('fluid');
+  static const standard =
+      GetDeploymentResponseLambdasConfigFunctionType._('standard');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasConfigFunctionType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasConfigFunctionType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentResponseLambdasConfigIsUsingActiveCPU {
-
   final bool value;
 
   const GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(this.value);
 
-  factory GetDeploymentResponseLambdasConfigIsUsingActiveCPU.fromJson(bool value) =>
-    GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(value);
+  factory GetDeploymentResponseLambdasConfigIsUsingActiveCPU.fromJson(
+          bool value) =>
+      GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(value);
 
-  static const false_ = GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(false);
-  static const true_ = GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(true);
+  static const false_ =
+      GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(false);
+  static const true_ =
+      GetDeploymentResponseLambdasConfigIsUsingActiveCPU._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentResponseLambdasConfigIsUsingActiveCPU && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentResponseLambdasConfigIsUsingActiveCPU &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Machine type that was used for the build.
 final class GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType {
-
   final String value;
 
-  const GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._(this.value);
+  const GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType.fromJson(String value) =>
-    GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._(value);
+  factory GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType
+          ._(value);
 
-  static const basic = GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._('basic');
-  static const enhanced = GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._('enhanced');
-  static const standard = GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._('standard');
-  static const turbo = GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType._('turbo');
+  static const basic =
+      GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType
+          ._('basic');
+  static const enhanced =
+      GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType
+          ._('enhanced');
+  static const standard =
+      GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType
+          ._('standard');
+  static const turbo =
+      GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType
+          ._('turbo');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType && other.value == value;
+      other
+          is GetDeploymentResponseLambdasConfigResourceConfigBuildMachinePurchaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Build resource configuration snapshot for this deployment.
 final class GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration {
-
   final String value;
 
-  const GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._(this.value);
+  const GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._(
+      this.value);
 
-  factory GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration.fromJson(String value) =>
-    GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._(value);
+  factory GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration.fromJson(
+          String value) =>
+      GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._(
+          value);
 
   static const skipNamespaceQueue =
-    GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+      GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._(
+          'SKIP_NAMESPACE_QUEUE');
   static const waitForNamespaceQueue =
-    GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+      GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration._(
+          'WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration && other.value == value;
+      other
+          is GetDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

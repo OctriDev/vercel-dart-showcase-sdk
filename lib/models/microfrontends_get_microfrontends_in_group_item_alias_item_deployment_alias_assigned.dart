@@ -3,33 +3,40 @@
 
 part of 'microfrontends.dart';
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned();
-  factory GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned.fromJson(
+      Object? json) {
     if (json is num) {
-      return GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedDouble(json.toDouble());
+      return GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedDouble(
+          json.toDouble());
     }
     try {
       return GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPresetModel(
-        GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset.fromJson(json as bool)
-      );
+          GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned"
-    );
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedDouble
-  extends GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned {
+    extends GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned {
   final double value;
-  const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPresetModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned {
-  final GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset value;
-  const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssigned {
+  final GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPreset
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemAliasItemDeploymentAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

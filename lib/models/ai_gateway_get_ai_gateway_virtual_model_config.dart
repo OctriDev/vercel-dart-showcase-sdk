@@ -7,27 +7,35 @@ sealed class GetAiGatewayVirtualModelConfigResponse extends SdkUnion {
   const GetAiGatewayVirtualModelConfigResponse();
   factory GetAiGatewayVirtualModelConfigResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetAiGatewayVirtualModelConfigResponse>(json, [
+      final closest =
+          sdkClosestMember<GetAiGatewayVirtualModelConfigResponse>(json, [
         () => GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
-          AiGatewayVirtualModelConfig.fromJson(json)
-        ),
-        () => GetAiGatewayVirtualModelConfigResponseList(AiGatewayVirtualModelConfigList.fromJson(json)),
+            AiGatewayVirtualModelConfig.fromJson(json)),
+        () => GetAiGatewayVirtualModelConfigResponseList(
+            AiGatewayVirtualModelConfigList.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetAiGatewayVirtualModelConfigResponse");
+    throw FormatException(
+        "No variant matched for GetAiGatewayVirtualModelConfigResponse");
   }
 }
 
 final class GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig
-  extends GetAiGatewayVirtualModelConfigResponse {
+    extends GetAiGatewayVirtualModelConfigResponse {
   final AiGatewayVirtualModelConfig value;
-  const GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetAiGatewayVirtualModelConfigResponseList extends GetAiGatewayVirtualModelConfigResponse {
+final class GetAiGatewayVirtualModelConfigResponseList
+    extends GetAiGatewayVirtualModelConfigResponse {
   final AiGatewayVirtualModelConfigList value;
   const GetAiGatewayVirtualModelConfigResponseList(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -11,7 +11,8 @@ class OrderTooExpensive implements SdkJsonModel {
   final OrderTooExpensiveCode code;
   final String message;
 
-  const OrderTooExpensive({required this.status, required this.code, required this.message});
+  const OrderTooExpensive(
+      {required this.status, required this.code, required this.message});
 
   OrderTooExpensive Function({
     OrderTooExpensiveStatus status,
@@ -23,28 +24,43 @@ class OrderTooExpensive implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => OrderTooExpensive(
-    status: identical(status, sdkOmittedValue) ? this.status : status as OrderTooExpensiveStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as OrderTooExpensiveCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      OrderTooExpensive(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as OrderTooExpensiveStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as OrderTooExpensiveCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory OrderTooExpensive.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(OrderTooExpensive(
-    status: sdkRequired<OrderTooExpensiveStatus>(
-      json['status'] != null ? OrderTooExpensiveStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<OrderTooExpensiveCode>(
-      json['code'] != null ? OrderTooExpensiveCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory OrderTooExpensive.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          OrderTooExpensive(
+            status: sdkRequired<OrderTooExpensiveStatus>(
+              json['status'] != null
+                  ? OrderTooExpensiveStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<OrderTooExpensiveCode>(
+              json['code'] != null
+                  ? OrderTooExpensiveCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

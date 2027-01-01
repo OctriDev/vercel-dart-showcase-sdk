@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class CertsNamespace {
   final ClientConfig _config;
   CertsNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves a certificate by its identifier. Use `teamId` or `slug` to specify the team context for the request. The
   /// response includes the certificate's common names, renewal setting, and creation and expiration timestamps.
   ///
@@ -15,7 +16,8 @@ class CertsNamespace {
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return certs_methods.getCertById(_config, id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return certs_methods.getCertById(_config,
+        id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Deletes a certificate identified by its certificate ID. Use `teamId` or `slug` to scope the request to a team. The
@@ -27,7 +29,8 @@ class CertsNamespace {
       String? teamId,
       String? slug,
       RequestOptions? requestOptions}) async {
-    return certs_methods.removeCert(_config, id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return certs_methods.removeCert(_config,
+        id: id, teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Lists certificates available to the authenticated user or team. Use `teamId` or `slug` to scope the request to a
@@ -36,7 +39,8 @@ class CertsNamespace {
   /// Get certs
   Future<GetCertsResponse> get(
       {String? teamId, String? slug, RequestOptions? requestOptions}) async {
-    return certs_methods.getCerts(_config, teamId: teamId, slug: slug, requestOptions: requestOptions);
+    return certs_methods.getCerts(_config,
+        teamId: teamId, slug: slug, requestOptions: requestOptions);
   }
 
   /// Issues a new certificate for the common names you provide. Supply `cns` to specify the common names for which the
@@ -49,7 +53,8 @@ class CertsNamespace {
       String? slug,
       List<String>? cns,
       RequestOptions? requestOptions}) async {
-    return certs_methods.issueCert(_config, teamId: teamId, slug: slug, cns: cns, requestOptions: requestOptions);
+    return certs_methods.issueCert(_config,
+        teamId: teamId, slug: slug, cns: cns, requestOptions: requestOptions);
   }
 
   /// Uploads a certificate using its certificate authority, key, and certificate data. Provide `ca`, `key`, and `cert`
@@ -76,5 +81,4 @@ class CertsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

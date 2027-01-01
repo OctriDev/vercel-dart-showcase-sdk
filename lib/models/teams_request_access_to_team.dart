@@ -6,43 +6,61 @@ part of 'teams.dart';
 sealed class RequestAccessToTeamBodyJoinedFromGitUserId extends SdkUnion {
   const RequestAccessToTeamBodyJoinedFromGitUserId();
   factory RequestAccessToTeamBodyJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return RequestAccessToTeamBodyJoinedFromGitUserIdString(json); }
-    if (json is num) { return RequestAccessToTeamBodyJoinedFromGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for RequestAccessToTeamBodyJoinedFromGitUserId");
+    if (json is String) {
+      return RequestAccessToTeamBodyJoinedFromGitUserIdString(json);
+    }
+    if (json is num) {
+      return RequestAccessToTeamBodyJoinedFromGitUserIdDouble(json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for RequestAccessToTeamBodyJoinedFromGitUserId");
   }
 }
 
-final class RequestAccessToTeamBodyJoinedFromGitUserIdString extends RequestAccessToTeamBodyJoinedFromGitUserId {
+final class RequestAccessToTeamBodyJoinedFromGitUserIdString
+    extends RequestAccessToTeamBodyJoinedFromGitUserId {
   final String value;
   const RequestAccessToTeamBodyJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class RequestAccessToTeamBodyJoinedFromGitUserIdDouble extends RequestAccessToTeamBodyJoinedFromGitUserId {
+final class RequestAccessToTeamBodyJoinedFromGitUserIdDouble
+    extends RequestAccessToTeamBodyJoinedFromGitUserId {
   final double value;
   const RequestAccessToTeamBodyJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 sealed class RequestAccessToTeamResponseJoinedFromGitUserId extends SdkUnion {
   const RequestAccessToTeamResponseJoinedFromGitUserId();
-  factory RequestAccessToTeamResponseJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return RequestAccessToTeamResponseJoinedFromGitUserIdString(json); }
-    if (json is num) { return RequestAccessToTeamResponseJoinedFromGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for RequestAccessToTeamResponseJoinedFromGitUserId");
+  factory RequestAccessToTeamResponseJoinedFromGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return RequestAccessToTeamResponseJoinedFromGitUserIdString(json);
+    }
+    if (json is num) {
+      return RequestAccessToTeamResponseJoinedFromGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for RequestAccessToTeamResponseJoinedFromGitUserId");
   }
 }
 
 final class RequestAccessToTeamResponseJoinedFromGitUserIdString
-  extends RequestAccessToTeamResponseJoinedFromGitUserId {
+    extends RequestAccessToTeamResponseJoinedFromGitUserId {
   final String value;
   const RequestAccessToTeamResponseJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class RequestAccessToTeamResponseJoinedFromGitUserIdDouble
-  extends RequestAccessToTeamResponseJoinedFromGitUserId {
+    extends RequestAccessToTeamResponseJoinedFromGitUserId {
   final double value;
   const RequestAccessToTeamResponseJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

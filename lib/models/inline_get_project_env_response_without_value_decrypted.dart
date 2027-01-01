@@ -5,36 +5,37 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetProjectEnvResponseWithoutValueDecrypted {
-
   final bool value;
 
   const GetProjectEnvResponseWithoutValueDecrypted._(this.value);
 
   factory GetProjectEnvResponseWithoutValueDecrypted.fromJson(bool value) =>
-    GetProjectEnvResponseWithoutValueDecrypted._(value);
+      GetProjectEnvResponseWithoutValueDecrypted._(value);
 
   static const false_ = GetProjectEnvResponseWithoutValueDecrypted._(false);
   static const true_ = GetProjectEnvResponseWithoutValueDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectEnvResponseWithoutValueDecrypted && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectEnvResponseWithoutValueDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectEnvResponseWithoutValueType {
-
   final String value;
 
   const GetProjectEnvResponseWithoutValueType._(this.value);
 
   factory GetProjectEnvResponseWithoutValueType.fromJson(String value) =>
-    GetProjectEnvResponseWithoutValueType._(value);
+      GetProjectEnvResponseWithoutValueType._(value);
 
   static const encrypted = GetProjectEnvResponseWithoutValueType._('encrypted');
   static const plain = GetProjectEnvResponseWithoutValueType._('plain');
@@ -44,229 +45,278 @@ final class GetProjectEnvResponseWithoutValueType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetProjectEnvResponseWithoutValueType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetProjectEnvResponseWithoutValueType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class GetProjectEnvResponseWithoutValueVisibility {
-
   final String value;
 
   const GetProjectEnvResponseWithoutValueVisibility._(this.value);
 
   factory GetProjectEnvResponseWithoutValueVisibility.fromJson(String value) =>
-    GetProjectEnvResponseWithoutValueVisibility._(value);
+      GetProjectEnvResponseWithoutValueVisibility._(value);
 
   static const config = GetProjectEnvResponseWithoutValueVisibility._('config');
   static const secret = GetProjectEnvResponseWithoutValueVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectEnvResponseWithoutValueVisibility && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectEnvResponseWithoutValueVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedDecrypted {
-
   final bool value;
 
   const GetProjectEnvResponseWithValueAndDecryptedDecrypted._(this.value);
 
-  factory GetProjectEnvResponseWithValueAndDecryptedDecrypted.fromJson(bool value) =>
-    GetProjectEnvResponseWithValueAndDecryptedDecrypted._(value);
+  factory GetProjectEnvResponseWithValueAndDecryptedDecrypted.fromJson(
+          bool value) =>
+      GetProjectEnvResponseWithValueAndDecryptedDecrypted._(value);
 
-  static const false_ = GetProjectEnvResponseWithValueAndDecryptedDecrypted._(false);
-  static const true_ = GetProjectEnvResponseWithValueAndDecryptedDecrypted._(true);
+  static const false_ =
+      GetProjectEnvResponseWithValueAndDecryptedDecrypted._(false);
+  static const true_ =
+      GetProjectEnvResponseWithValueAndDecryptedDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectEnvResponseWithValueAndDecryptedDecrypted && other.value == value;
+      other is GetProjectEnvResponseWithValueAndDecryptedDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedType {
-
   final String value;
 
   const GetProjectEnvResponseWithValueAndDecryptedType._(this.value);
 
-  factory GetProjectEnvResponseWithValueAndDecryptedType.fromJson(String value) =>
-    GetProjectEnvResponseWithValueAndDecryptedType._(value);
+  factory GetProjectEnvResponseWithValueAndDecryptedType.fromJson(
+          String value) =>
+      GetProjectEnvResponseWithValueAndDecryptedType._(value);
 
-  static const encrypted = GetProjectEnvResponseWithValueAndDecryptedType._('encrypted');
-  static const plain = GetProjectEnvResponseWithValueAndDecryptedType._('plain');
-  static const secret = GetProjectEnvResponseWithValueAndDecryptedType._('secret');
-  static const sensitive = GetProjectEnvResponseWithValueAndDecryptedType._('sensitive');
-  static const system = GetProjectEnvResponseWithValueAndDecryptedType._('system');
+  static const encrypted =
+      GetProjectEnvResponseWithValueAndDecryptedType._('encrypted');
+  static const plain =
+      GetProjectEnvResponseWithValueAndDecryptedType._('plain');
+  static const secret =
+      GetProjectEnvResponseWithValueAndDecryptedType._('secret');
+  static const sensitive =
+      GetProjectEnvResponseWithValueAndDecryptedType._('sensitive');
+  static const system =
+      GetProjectEnvResponseWithValueAndDecryptedType._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectEnvResponseWithValueAndDecryptedType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectEnvResponseWithValueAndDecryptedType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class GetProjectEnvResponseWithValueAndDecryptedVisibility {
-
   final String value;
 
   const GetProjectEnvResponseWithValueAndDecryptedVisibility._(this.value);
 
-  factory GetProjectEnvResponseWithValueAndDecryptedVisibility.fromJson(String value) =>
-    GetProjectEnvResponseWithValueAndDecryptedVisibility._(value);
+  factory GetProjectEnvResponseWithValueAndDecryptedVisibility.fromJson(
+          String value) =>
+      GetProjectEnvResponseWithValueAndDecryptedVisibility._(value);
 
-  static const config = GetProjectEnvResponseWithValueAndDecryptedVisibility._('config');
-  static const secret = GetProjectEnvResponseWithValueAndDecryptedVisibility._('secret');
+  static const config =
+      GetProjectEnvResponseWithValueAndDecryptedVisibility._('config');
+  static const secret =
+      GetProjectEnvResponseWithValueAndDecryptedVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectEnvResponseWithValueAndDecryptedVisibility && other.value == value;
+      other is GetProjectEnvResponseWithValueAndDecryptedVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectEnvResponseWithInternalContentHintDecrypted {
-
   final bool value;
 
   const GetProjectEnvResponseWithInternalContentHintDecrypted._(this.value);
 
-  factory GetProjectEnvResponseWithInternalContentHintDecrypted.fromJson(bool value) =>
-    GetProjectEnvResponseWithInternalContentHintDecrypted._(value);
+  factory GetProjectEnvResponseWithInternalContentHintDecrypted.fromJson(
+          bool value) =>
+      GetProjectEnvResponseWithInternalContentHintDecrypted._(value);
 
-  static const false_ = GetProjectEnvResponseWithInternalContentHintDecrypted._(false);
-  static const true_ = GetProjectEnvResponseWithInternalContentHintDecrypted._(true);
+  static const false_ =
+      GetProjectEnvResponseWithInternalContentHintDecrypted._(false);
+  static const true_ =
+      GetProjectEnvResponseWithInternalContentHintDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectEnvResponseWithInternalContentHintDecrypted && other.value == value;
+      other is GetProjectEnvResponseWithInternalContentHintDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectEnvResponseWithInternalContentHintInternalContentHintType {
-
   final String value;
 
-  const GetProjectEnvResponseWithInternalContentHintInternalContentHintType._(this.value);
+  const GetProjectEnvResponseWithInternalContentHintInternalContentHintType._(
+      this.value);
 
-  factory GetProjectEnvResponseWithInternalContentHintInternalContentHintType.fromJson(String value) =>
-    GetProjectEnvResponseWithInternalContentHintInternalContentHintType._(value);
+  factory GetProjectEnvResponseWithInternalContentHintInternalContentHintType.fromJson(
+          String value) =>
+      GetProjectEnvResponseWithInternalContentHintInternalContentHintType._(
+          value);
 
-  static const flagsSecret = GetProjectEnvResponseWithInternalContentHintInternalContentHintType._('flags-secret');
+  static const flagsSecret =
+      GetProjectEnvResponseWithInternalContentHintInternalContentHintType._(
+          'flags-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectEnvResponseWithInternalContentHintInternalContentHintType && other.value == value;
+      other
+          is GetProjectEnvResponseWithInternalContentHintInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectEnvResponseWithInternalContentHintType {
-
   final String value;
 
   const GetProjectEnvResponseWithInternalContentHintType._(this.value);
 
-  factory GetProjectEnvResponseWithInternalContentHintType.fromJson(String value) =>
-    GetProjectEnvResponseWithInternalContentHintType._(value);
+  factory GetProjectEnvResponseWithInternalContentHintType.fromJson(
+          String value) =>
+      GetProjectEnvResponseWithInternalContentHintType._(value);
 
-  static const encrypted = GetProjectEnvResponseWithInternalContentHintType._('encrypted');
-  static const plain = GetProjectEnvResponseWithInternalContentHintType._('plain');
-  static const secret = GetProjectEnvResponseWithInternalContentHintType._('secret');
-  static const sensitive = GetProjectEnvResponseWithInternalContentHintType._('sensitive');
-  static const system = GetProjectEnvResponseWithInternalContentHintType._('system');
+  static const encrypted =
+      GetProjectEnvResponseWithInternalContentHintType._('encrypted');
+  static const plain =
+      GetProjectEnvResponseWithInternalContentHintType._('plain');
+  static const secret =
+      GetProjectEnvResponseWithInternalContentHintType._('secret');
+  static const sensitive =
+      GetProjectEnvResponseWithInternalContentHintType._('sensitive');
+  static const system =
+      GetProjectEnvResponseWithInternalContentHintType._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectEnvResponseWithInternalContentHintType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectEnvResponseWithInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class GetProjectEnvResponseWithInternalContentHintVisibility {
-
   final String value;
 
   const GetProjectEnvResponseWithInternalContentHintVisibility._(this.value);
 
-  factory GetProjectEnvResponseWithInternalContentHintVisibility.fromJson(String value) =>
-    GetProjectEnvResponseWithInternalContentHintVisibility._(value);
+  factory GetProjectEnvResponseWithInternalContentHintVisibility.fromJson(
+          String value) =>
+      GetProjectEnvResponseWithInternalContentHintVisibility._(value);
 
-  static const config = GetProjectEnvResponseWithInternalContentHintVisibility._('config');
-  static const secret = GetProjectEnvResponseWithInternalContentHintVisibility._('secret');
+  static const config =
+      GetProjectEnvResponseWithInternalContentHintVisibility._('config');
+  static const secret =
+      GetProjectEnvResponseWithInternalContentHintVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectEnvResponseWithInternalContentHintVisibility && other.value == value;
+      other is GetProjectEnvResponseWithInternalContentHintVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType {
   redisUrl;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-url': return GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType: $value'
-      );
+      case 'redis-url':
+        return GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType
+            .redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -277,18 +327,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType {
 enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType: $value'
-      );
+      case 'redis-rest-api-url':
+        return GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -299,18 +354,23 @@ enum GetProjectEnvResponseWithInternalContentHintContentHintRedisRestApiUrlType 
 enum GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType {
   postgresUser;
 
-  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType fromJson(String value) {
+  static GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-user': return GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError(
-        'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType: $value'
-      );
+      case 'postgres-user':
+        return GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case GetProjectEnvResponseWithInternalContentHintContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 

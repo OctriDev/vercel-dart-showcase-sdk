@@ -59,7 +59,8 @@ Future<ListUserEventsResponse> listUserEvents(ClientConfig config,
             'slug': slug
           },
           operationId: 'listUserEvents',
-          fromJsonRaw: (value) => ListUserEventsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListUserEventsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -78,7 +79,8 @@ Future<ListEventTypesResponse> listEventTypes(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listEventTypes',
-          fromJsonRaw: (value) => ListEventTypesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListEventTypesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -92,7 +94,8 @@ Future<GetAuthUserResponse> getAuthUser(ClientConfig config,
   return (await sdkRequest<GetAuthUserResponse>('GET', '/v2/user',
           config: config,
           operationId: 'getAuthUser',
-          fromJsonRaw: (value) => GetAuthUserResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetAuthUserResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -113,7 +116,8 @@ Future<RequestDeleteResponse> requestDelete(ClientConfig config,
           config: config,
           body: {'reasons': SdkUtils.optional(reasons)},
           operationId: 'requestDelete',
-          fromJsonRaw: (value) => RequestDeleteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              RequestDeleteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

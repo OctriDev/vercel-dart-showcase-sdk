@@ -5,233 +5,283 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UploadProjectAvatarResponseLatestDeploymentsItemForced {
-
   final bool value;
 
   const UploadProjectAvatarResponseLatestDeploymentsItemForced._(this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemForced.fromJson(bool value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemForced._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemForced.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemForced._(value);
 
-  static const false_ = UploadProjectAvatarResponseLatestDeploymentsItemForced._(false);
-  static const true_ = UploadProjectAvatarResponseLatestDeploymentsItemForced._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemForced._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemForced._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemForced && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemForced &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemPlan {
-
   final String value;
 
   const UploadProjectAvatarResponseLatestDeploymentsItemPlan._(this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemPlan.fromJson(String value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemPlan._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemPlan.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemPlan._(value);
 
-  static const enterprise = UploadProjectAvatarResponseLatestDeploymentsItemPlan._('enterprise');
-  static const hobby = UploadProjectAvatarResponseLatestDeploymentsItemPlan._('hobby');
-  static const pro = UploadProjectAvatarResponseLatestDeploymentsItemPlan._('pro');
+  static const enterprise =
+      UploadProjectAvatarResponseLatestDeploymentsItemPlan._('enterprise');
+  static const hobby =
+      UploadProjectAvatarResponseLatestDeploymentsItemPlan._('hobby');
+  static const pro =
+      UploadProjectAvatarResponseLatestDeploymentsItemPlan._('pro');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemPlan && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemPlan &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not preview comments are enabled for the deployment
 final class UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled {
-
   final bool value;
 
-  const UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(this.value);
+  const UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(
+      this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(
+          value);
 
-  static const false_ = UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(
+          false);
+  static const true_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled && other.value == value;
+      other
+          is UploadProjectAvatarResponseLatestDeploymentsItemPreviewCommentsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemPrivate {
-
   final bool value;
 
   const UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemPrivate.fromJson(bool value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemPrivate.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(value);
 
-  static const false_ = UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(false);
-  static const true_ = UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemPrivate._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemPrivate && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemPrivate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemReadyState {
-
   final String value;
 
-  const UploadProjectAvatarResponseLatestDeploymentsItemReadyState._(this.value);
+  const UploadProjectAvatarResponseLatestDeploymentsItemReadyState._(
+      this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemReadyState.fromJson(String value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemReadyState._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemReadyState.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._(value);
 
-  static const blocked = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('BLOCKED');
-  static const building = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('BUILDING');
-  static const canceled = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('CANCELED');
-  static const error = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('ERROR');
-  static const initializing = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('INITIALIZING');
-  static const queued = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('QUEUED');
-  static const ready = UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('READY');
+  static const blocked =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('BLOCKED');
+  static const building =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('BUILDING');
+  static const canceled =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('CANCELED');
+  static const error =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('ERROR');
+  static const initializing =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._(
+          'INITIALIZING');
+  static const queued =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('QUEUED');
+  static const ready =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadyState._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemReadyState && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate {
-
   final String value;
 
-  const UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._(this.value);
+  const UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._(
+      this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate.fromJson(String value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._(value);
 
-  static const promoted = UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._('PROMOTED');
-  static const rolling = UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._('ROLLING');
-  static const staged = UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._('STAGED');
+  static const promoted =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._(
+          'PROMOTED');
+  static const rolling =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._(
+          'ROLLING');
+  static const staged =
+      UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate._('STAGED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemReadySubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemType {
-
   final String value;
 
   const UploadProjectAvatarResponseLatestDeploymentsItemType._(this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemType.fromJson(String value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemType._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemType.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemType._(value);
 
-  static const lambdas = UploadProjectAvatarResponseLatestDeploymentsItemType._('LAMBDAS');
+  static const lambdas =
+      UploadProjectAvatarResponseLatestDeploymentsItemType._('LAMBDAS');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemType && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLatestDeploymentsItemWithCache {
-
   final bool value;
 
   const UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(this.value);
 
-  factory UploadProjectAvatarResponseLatestDeploymentsItemWithCache.fromJson(bool value) =>
-    UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(value);
+  factory UploadProjectAvatarResponseLatestDeploymentsItemWithCache.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(value);
 
-  static const false_ = UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(false);
-  static const true_ = UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(true);
+  static const false_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(false);
+  static const true_ =
+      UploadProjectAvatarResponseLatestDeploymentsItemWithCache._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseLatestDeploymentsItemWithCache && other.value == value;
+      other is UploadProjectAvatarResponseLatestDeploymentsItemWithCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseLive {
-
   final bool value;
 
   const UploadProjectAvatarResponseLive._(this.value);
 
-  factory UploadProjectAvatarResponseLive.fromJson(bool value) => UploadProjectAvatarResponseLive._(value);
+  factory UploadProjectAvatarResponseLive.fromJson(bool value) =>
+      UploadProjectAvatarResponseLive._(value);
 
   static const false_ = UploadProjectAvatarResponseLive._(false);
   static const true_ = UploadProjectAvatarResponseLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UploadProjectAvatarResponseLive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseLive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseNodeVersion {
-
   final String value;
 
   const UploadProjectAvatarResponseNodeVersion._(this.value);
 
   factory UploadProjectAvatarResponseNodeVersion.fromJson(String value) =>
-    UploadProjectAvatarResponseNodeVersion._(value);
+      UploadProjectAvatarResponseNodeVersion._(value);
 
   static const v10X = UploadProjectAvatarResponseNodeVersion._('10.x');
   static const v12X = UploadProjectAvatarResponseNodeVersion._('12.x');
@@ -246,59 +296,71 @@ final class UploadProjectAvatarResponseNodeVersion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UploadProjectAvatarResponseNodeVersion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseNodeVersion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not to generate OpenID Connect JSON Web Tokens.
 final class UploadProjectAvatarResponseOidcTokenConfigEnabled {
-
   final bool value;
 
   const UploadProjectAvatarResponseOidcTokenConfigEnabled._(this.value);
 
-  factory UploadProjectAvatarResponseOidcTokenConfigEnabled.fromJson(bool value) =>
-    UploadProjectAvatarResponseOidcTokenConfigEnabled._(value);
+  factory UploadProjectAvatarResponseOidcTokenConfigEnabled.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseOidcTokenConfigEnabled._(value);
 
-  static const false_ = UploadProjectAvatarResponseOidcTokenConfigEnabled._(false);
-  static const true_ = UploadProjectAvatarResponseOidcTokenConfigEnabled._(true);
+  static const false_ =
+      UploadProjectAvatarResponseOidcTokenConfigEnabled._(false);
+  static const true_ =
+      UploadProjectAvatarResponseOidcTokenConfigEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UploadProjectAvatarResponseOidcTokenConfigEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UploadProjectAvatarResponseOidcTokenConfigEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
 final class UploadProjectAvatarResponseOidcTokenConfigIssuerMode {
-
   final String value;
 
   const UploadProjectAvatarResponseOidcTokenConfigIssuerMode._(this.value);
 
-  factory UploadProjectAvatarResponseOidcTokenConfigIssuerMode.fromJson(String value) =>
-    UploadProjectAvatarResponseOidcTokenConfigIssuerMode._(value);
+  factory UploadProjectAvatarResponseOidcTokenConfigIssuerMode.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseOidcTokenConfigIssuerMode._(value);
 
-  static const global = UploadProjectAvatarResponseOidcTokenConfigIssuerMode._('global');
-  static const team = UploadProjectAvatarResponseOidcTokenConfigIssuerMode._('team');
+  static const global =
+      UploadProjectAvatarResponseOidcTokenConfigIssuerMode._('global');
+  static const team =
+      UploadProjectAvatarResponseOidcTokenConfigIssuerMode._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseOidcTokenConfigIssuerMode && other.value == value;
+      other is UploadProjectAvatarResponseOidcTokenConfigIssuerMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

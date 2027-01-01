@@ -5,44 +5,56 @@ part of 'inline.dart';
 
 // Inline operation models
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions
-  implements SdkJsonModel {
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase? ignoreCase;
+    implements SdkJsonModel {
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase?
+      ignoreCase;
 
-  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions({this.ignoreCase});
+  const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions(
+      {this.ignoreCase});
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions Function({
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase? ignoreCase
-  }) get copyWith => _copyWith;
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions Function(
+      {ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase?
+          ignoreCase}) get copyWith => _copyWith;
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions _copyWith(
-    {Object? ignoreCase = sdkOmittedValue}
-  ) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions(
-    ignoreCase: identical(
-      ignoreCase,
-      sdkOmittedValue,
-    )
-      ? this.ignoreCase
-      : ignoreCase as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase?,
-  );
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions
+      _copyWith({Object? ignoreCase = sdkOmittedValue}) =>
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions(
+            ignoreCase: identical(
+              ignoreCase,
+              sdkOmittedValue,
+            )
+                ? this.ignoreCase
+                : ignoreCase
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase?,
+          );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions(
-    ignoreCase: json['ignoreCase'] != null
-      ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(json['ignoreCase'] as bool)
-      : null,
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions(
+            ignoreCase: json['ignoreCase'] != null
+                ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptionsIgnoreCase
+                    .fromJson(json['ignoreCase'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ignoreCase case final value?) 'ignoreCase': value.toJson(),
-  };
+        if (ignoreCase case final value?) 'ignoreCase': value.toJson(),
+      };
 }
 
-class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem implements SdkJsonModel {
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp cmp;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions? cmpOptions;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs lhs;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs? rhs;
+class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem
+    implements SdkJsonModel {
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+      cmp;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions?
+      cmpOptions;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs
+      lhs;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs?
+      rhs;
 
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem({
     required this.cmp,
@@ -51,75 +63,104 @@ class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditio
     this.rhs,
   });
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem Function({
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp cmp,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions? cmpOptions,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs lhs,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs? rhs,
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem
+      Function({
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+        cmp,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions?
+        cmpOptions,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs
+        lhs,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs?
+        rhs,
   }) get copyWith => _copyWith;
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem _copyWith({
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem
+      _copyWith({
     Object? cmp = sdkOmittedValue,
     Object? cmpOptions = sdkOmittedValue,
     Object? lhs = sdkOmittedValue,
     Object? rhs = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem(
-    cmp: identical(
-      cmp,
-      sdkOmittedValue,
-    ) ? this.cmp : cmp as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp,
-    cmpOptions: identical(
-      cmpOptions,
-      sdkOmittedValue,
-    )
-      ? this.cmpOptions
-      : cmpOptions as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions?,
-    lhs: identical(
-      lhs,
-      sdkOmittedValue,
-    ) ? this.lhs : lhs as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs,
-    rhs: identical(
-      rhs,
-      sdkOmittedValue,
-    ) ? this.rhs : rhs as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs?,
-  );
+  }) =>
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem(
+            cmp: identical(
+              cmp,
+              sdkOmittedValue,
+            )
+                ? this.cmp
+                : cmp
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp,
+            cmpOptions: identical(
+              cmpOptions,
+              sdkOmittedValue,
+            )
+                ? this.cmpOptions
+                : cmpOptions
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions?,
+            lhs: identical(
+              lhs,
+              sdkOmittedValue,
+            )
+                ? this.lhs
+                : lhs
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs,
+            rhs: identical(
+              rhs,
+              sdkOmittedValue,
+            )
+                ? this.rhs
+                : rhs
+                    as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs?,
+          );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem(
-    cmp: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp>(
-      json['cmp'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp.fromJson(json['cmp'] as String)
-        : null,
-      'cmp',
-    ),
-    cmpOptions: json['cmpOptions'] != null
-      ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions.fromJson(
-      json['cmpOptions'] as Map<String, dynamic>
-    ) : null,
-    lhs: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs>(
-      json['lhs'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs.fromJson(json['lhs'])
-        : null,
-      'lhs',
-    ),
-    rhs: json['rhs'] != null
-      ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs.fromJson(json['rhs'])
-      : null,
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem(
+            cmp: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp>(
+              json['cmp'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmp
+                      .fromJson(json['cmp'] as String)
+                  : null,
+              'cmp',
+            ),
+            cmpOptions: json['cmpOptions'] != null
+                ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemCmpOptions
+                    .fromJson(json['cmpOptions'] as Map<String, dynamic>)
+                : null,
+            lhs: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs>(
+              json['lhs'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemLhs
+                      .fromJson(json['lhs'])
+                  : null,
+              'lhs',
+            ),
+            rhs: json['rhs'] != null
+                ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs
+                    .fromJson(json['rhs'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cmp': cmp.toJson(),
-    if (cmpOptions case final value?) 'cmpOptions': value.toJson(),
-    'lhs': lhs.toJson(),
-    if (rhs case final value?) 'rhs': value.toJson(),
-  };
+        'cmp': cmp.toJson(),
+        if (cmpOptions case final value?) 'cmpOptions': value.toJson(),
+        'lhs': lhs.toJson(),
+        if (rhs case final value?) 'rhs': value.toJson(),
+      };
 }
 
-class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem implements SdkJsonModel {
-  final List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem> conditions;
+class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem
+    implements SdkJsonModel {
+  final List<
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem>
+      conditions;
   final String id;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome outcome;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome
+      outcome;
 
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem({
     required this.conditions,
@@ -128,55 +169,72 @@ class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem impleme
   });
 
   ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem Function({
-    List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem> conditions,
+    List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem>
+        conditions,
     String id,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome outcome,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome
+        outcome,
   }) get copyWith => _copyWith;
 
   ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem _copyWith({
     Object? conditions = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? outcome = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    )
-      ? this.conditions
-      : conditions as List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem>,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    outcome: identical(
-      outcome,
-      sdkOmittedValue,
-    ) ? this.outcome : outcome as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome,
-  );
+  }) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem(
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem>,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        outcome: identical(
+          outcome,
+          sdkOmittedValue,
+        )
+            ? this.outcome
+            : outcome
+                as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome,
+      );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem(
-    conditions: sdkRequired<List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    outcome: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome>(
-      json['outcome'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome.fromJson(json['outcome'])
-        : null,
-      'outcome',
-    ),
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem(
+            conditions: sdkRequired<
+                List<
+                    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            outcome: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome>(
+              json['outcome'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome
+                      .fromJson(json['outcome'])
+                  : null,
+              'outcome',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-    'id': id,
-    'outcome': outcome.toJson(),
-  };
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+        'id': id,
+        'outcome': outcome.toJson(),
+      };
 }
 
-class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem implements SdkJsonModel {
+class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
@@ -185,40 +243,61 @@ class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValue
     required this.value,
   });
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem Function({
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem
+      Function({
     String? note,
     String value,
   }) get copyWith => _copyWith;
 
-  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem _copyWith({
+  ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem
+      _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem(
+            note:
+                identical(note, sdkOmittedValue) ? this.note : note as String?,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-class ListFlagVersionsResponseVersionsItemDataEnvironmentsValue implements SdkJsonModel {
+class ListFlagVersionsResponseVersionsItemDataEnvironmentsValue
+    implements SdkJsonModel {
   final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive active;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough fallthrough;
-  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome pausedOutcome;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough
+      fallthrough;
+  final ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome
+      pausedOutcome;
   final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuse? reuse;
   final double? revision;
-  final List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem> rules;
-  final Map<String, Map<String, Map<String, List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem>>>>? targets;
+  final List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem>
+      rules;
+  final Map<
+          String,
+          Map<
+              String,
+              Map<
+                  String,
+                  List<
+                      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem>>>>?
+      targets;
 
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValue({
     required this.active,
@@ -232,12 +311,23 @@ class ListFlagVersionsResponseVersionsItemDataEnvironmentsValue implements SdkJs
 
   ListFlagVersionsResponseVersionsItemDataEnvironmentsValue Function({
     ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive active,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough fallthrough,
-    ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome pausedOutcome,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough
+        fallthrough,
+    ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome
+        pausedOutcome,
     ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuse? reuse,
     double? revision,
-    List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem> rules,
-    Map<String, Map<String, Map<String, List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem>>>>? targets,
+    List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem>
+        rules,
+    Map<
+            String,
+            Map<
+                String,
+                Map<
+                    String,
+                    List<
+                        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem>>>>?
+        targets,
   }) get copyWith => _copyWith;
 
   ListFlagVersionsResponseVersionsItemDataEnvironmentsValue _copyWith({
@@ -248,109 +338,149 @@ class ListFlagVersionsResponseVersionsItemDataEnvironmentsValue implements SdkJs
     Object? revision = sdkOmittedValue,
     Object? rules = sdkOmittedValue,
     Object? targets = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValue(
-    active: identical(
-      active,
-      sdkOmittedValue,
-    ) ? this.active : active as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive,
-    fallthrough: identical(
-      fallthrough,
-      sdkOmittedValue,
-    ) ? this.fallthrough : fallthrough as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough,
-    pausedOutcome: identical(
-      pausedOutcome,
-      sdkOmittedValue,
-    ) ? this.pausedOutcome : pausedOutcome as ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome,
-    reuse: identical(
-      reuse,
-      sdkOmittedValue,
-    ) ? this.reuse : reuse as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuse?,
-    revision: identical(revision, sdkOmittedValue) ? this.revision : revision as double?,
-    rules: identical(
-      rules,
-      sdkOmittedValue,
-    ) ? this.rules : rules as List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem>,
-    targets: identical(
-      targets,
-      sdkOmittedValue,
-    )
-      ? this.targets
-      : targets as Map<String, Map<String, Map<String, List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem>>>>?,
-  );
+  }) =>
+      ListFlagVersionsResponseVersionsItemDataEnvironmentsValue(
+        active: identical(
+          active,
+          sdkOmittedValue,
+        )
+            ? this.active
+            : active
+                as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive,
+        fallthrough: identical(
+          fallthrough,
+          sdkOmittedValue,
+        )
+            ? this.fallthrough
+            : fallthrough
+                as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough,
+        pausedOutcome: identical(
+          pausedOutcome,
+          sdkOmittedValue,
+        )
+            ? this.pausedOutcome
+            : pausedOutcome
+                as ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome,
+        reuse: identical(
+          reuse,
+          sdkOmittedValue,
+        )
+            ? this.reuse
+            : reuse
+                as ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuse?,
+        revision: identical(revision, sdkOmittedValue)
+            ? this.revision
+            : revision as double?,
+        rules: identical(
+          rules,
+          sdkOmittedValue,
+        )
+            ? this.rules
+            : rules as List<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem>,
+        targets: identical(
+          targets,
+          sdkOmittedValue,
+        )
+            ? this.targets
+            : targets as Map<
+                String,
+                Map<
+                    String,
+                    Map<
+                        String,
+                        List<
+                            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem>>>>?,
+      );
 
-  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataEnvironmentsValue(
-    active: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive>(
-      json['active'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-    fallthrough: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough>(
-      json['fallthrough'] != null
-        ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough.fromJson(json['fallthrough'])
-        : null,
-      'fallthrough',
-    ),
-    pausedOutcome: sdkRequired<ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome>(
-      json['pausedOutcome'] != null ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome.fromJson(
-        json['pausedOutcome'] as Map<String, dynamic>
-      ) : null,
-      'pausedOutcome',
-    ),
-    reuse: json['reuse'] != null
-      ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuse.fromJson(json['reuse'] as Map<String, dynamic>)
-      : null,
-    revision: (json['revision'] as num?)?.toDouble(),
-    rules: sdkRequired<List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem>>(
-      (json['rules'] as List?)?.map(
-        (e) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'rules',
-    ),
-    targets: json['targets'] == null ? null : Map<String, dynamic>.from(json['targets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        Map<String, dynamic>.from(value as Map).map(
-          (key, value) => MapEntry(
-            key,
-            Map<String, dynamic>.from(value as Map).map(
-              (key, value) => MapEntry(
-                key,
-                (value as List).map(
-                  (item) => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem.fromJson(item as Map<String, dynamic>)
-                ).toList(),
-              )
+  factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValue(
+            active: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive>(
+              json['active'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
             ),
-          )
-        ),
-      )
-    ),
-  ), json);
+            fallthrough: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough>(
+              json['fallthrough'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough
+                      .fromJson(json['fallthrough'])
+                  : null,
+              'fallthrough',
+            ),
+            pausedOutcome: sdkRequired<
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome>(
+              json['pausedOutcome'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValuePausedOutcome
+                      .fromJson(json['pausedOutcome'] as Map<String, dynamic>)
+                  : null,
+              'pausedOutcome',
+            ),
+            reuse: json['reuse'] != null
+                ? ListFlagVersionsResponseVersionsItemDataEnvironmentsValueReuse
+                    .fromJson(json['reuse'] as Map<String, dynamic>)
+                : null,
+            revision: (json['revision'] as num?)?.toDouble(),
+            rules: sdkRequired<
+                List<
+                    ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem>>(
+              (json['rules'] as List?)
+                  ?.map((e) =>
+                      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'rules',
+            ),
+            targets: json['targets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['targets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          Map<String, dynamic>.from(value as Map)
+                              .map((key, value) => MapEntry(
+                                    key,
+                                    Map<String, dynamic>.from(value as Map)
+                                        .map((key, value) => MapEntry(
+                                              key,
+                                              (value as List)
+                                                  .map((item) =>
+                                                      ListFlagVersionsResponseVersionsItemDataEnvironmentsValueTargetsValueValueValueItem
+                                                          .fromJson(item as Map<
+                                                              String, dynamic>))
+                                                  .toList(),
+                                            )),
+                                  )),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'active': active.toJson(),
-    'fallthrough': fallthrough.toJson(),
-    'pausedOutcome': pausedOutcome.toJson(),
-    if (reuse case final value?) 'reuse': value.toJson(),
-    if (revision case final value?) 'revision': value,
-    'rules': rules.map((item) => item.toJson()).toList(),
-    if (targets case final value?) 'targets': value.map(
-      (key, value) => MapEntry(
-        key,
-        value.map(
-          (key, value) => MapEntry(
-            key,
-            value.map((key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())),
-          )
-        ),
-      )
-    ),
-  };
+        'active': active.toJson(),
+        'fallthrough': fallthrough.toJson(),
+        'pausedOutcome': pausedOutcome.toJson(),
+        if (reuse case final value?) 'reuse': value.toJson(),
+        if (revision case final value?) 'revision': value,
+        'rules': rules.map((item) => item.toJson()).toList(),
+        if (targets case final value?)
+          'targets': value.map((key, value) => MapEntry(
+                key,
+                value.map((key, value) => MapEntry(
+                      key,
+                      value.map((key, value) => MapEntry(
+                          key, value.map((item) => item.toJson()).toList())),
+                    )),
+              )),
+      };
 }
 
-class ListFlagVersionsResponseVersionsItemDataVariantsItem implements SdkJsonModel {
+class ListFlagVersionsResponseVersionsItemDataVariantsItem
+    implements SdkJsonModel {
   final String? description;
   final String id;
   final String? label;
@@ -375,38 +505,50 @@ class ListFlagVersionsResponseVersionsItemDataVariantsItem implements SdkJsonMod
     Object? id = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemDataVariantsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as ListFlagVersionsResponseVersionsItemDataVariantsItemValue?,
-  );
+  }) =>
+      ListFlagVersionsResponseVersionsItemDataVariantsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        value: identical(
+          value,
+          sdkOmittedValue,
+        )
+            ? this.value
+            : value
+                as ListFlagVersionsResponseVersionsItemDataVariantsItemValue?,
+      );
 
-  factory ListFlagVersionsResponseVersionsItemDataVariantsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemDataVariantsItem(
-    description: json['description'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    label: json['label'] as String?,
-    value: json['value'] != null
-      ? ListFlagVersionsResponseVersionsItemDataVariantsItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemDataVariantsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemDataVariantsItem(
+            description: json['description'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            label: json['label'] as String?,
+            value: json['value'] != null
+                ? ListFlagVersionsResponseVersionsItemDataVariantsItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'id': id,
-    if (label case final value?) 'label': value,
-    'value': value?.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        'id': id,
+        if (label case final value?) 'label': value,
+        'value': value?.toJson(),
+      };
 }
 
 class ListFlagVersionsResponseVersionsItemData implements SdkJsonModel {
   final String? description;
-  final Map<String, ListFlagVersionsResponseVersionsItemDataEnvironmentsValue> environments;
+  final Map<String, ListFlagVersionsResponseVersionsItemDataEnvironmentsValue>
+      environments;
   final List<String>? maintainerIds;
   final ListFlagVersionsResponseVersionsItemDataPermanent? permanent;
   final double seed;
@@ -427,7 +569,8 @@ class ListFlagVersionsResponseVersionsItemData implements SdkJsonModel {
 
   ListFlagVersionsResponseVersionsItemData Function({
     String? description,
-    Map<String, ListFlagVersionsResponseVersionsItemDataEnvironmentsValue> environments,
+    Map<String, ListFlagVersionsResponseVersionsItemDataEnvironmentsValue>
+        environments,
     List<String>? maintainerIds,
     ListFlagVersionsResponseVersionsItemDataPermanent? permanent,
     double seed,
@@ -445,96 +588,138 @@ class ListFlagVersionsResponseVersionsItemData implements SdkJsonModel {
     Object? state = sdkOmittedValue,
     Object? tags = sdkOmittedValue,
     Object? variants = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemData(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as Map<String, ListFlagVersionsResponseVersionsItemDataEnvironmentsValue>,
-    maintainerIds: identical(maintainerIds, sdkOmittedValue) ? this.maintainerIds : maintainerIds as List<String>?,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    ) ? this.permanent : permanent as ListFlagVersionsResponseVersionsItemDataPermanent?,
-    seed: identical(seed, sdkOmittedValue) ? this.seed : seed as double,
-    state: identical(state, sdkOmittedValue) ? this.state : state as ListFlagVersionsResponseVersionsItemDataState,
-    tags: identical(tags, sdkOmittedValue) ? this.tags : tags as List<String>?,
-    variants: identical(
-      variants,
-      sdkOmittedValue,
-    ) ? this.variants : variants as List<ListFlagVersionsResponseVersionsItemDataVariantsItem>,
-  );
-
-  factory ListFlagVersionsResponseVersionsItemData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemData(
-    description: json['description'] as String?,
-    environments: sdkRequired<Map<String, ListFlagVersionsResponseVersionsItemDataEnvironmentsValue>>(
-      json['environments'] == null ? null : Map<String, dynamic>.from(json['environments'] as Map).map(
-        (key, value) => MapEntry(
-          key,
-          ListFlagVersionsResponseVersionsItemDataEnvironmentsValue.fromJson(value as Map<String, dynamic>),
+  }) =>
+      ListFlagVersionsResponseVersionsItemData(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
         )
-      ),
-      'environments',
-    ),
-    maintainerIds: (json['maintainerIds'] as List?)?.map((e) => e as String).toList(),
-    permanent: json['permanent'] != null
-      ? ListFlagVersionsResponseVersionsItemDataPermanent.fromJson(json['permanent'] as bool)
-      : null,
-    seed: sdkRequired<double>((json['seed'] as num?)?.toDouble(), 'seed'),
-    state: sdkRequired<ListFlagVersionsResponseVersionsItemDataState>(
-      json['state'] != null ? ListFlagVersionsResponseVersionsItemDataState.fromJson(json['state'] as String) : null,
-      'state',
-    ),
-    tags: (json['tags'] as List?)?.map((e) => e as String).toList(),
-    variants: sdkRequired<List<ListFlagVersionsResponseVersionsItemDataVariantsItem>>(
-      (json['variants'] as List?)?.map(
-        (e) => ListFlagVersionsResponseVersionsItemDataVariantsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'variants',
-    ),
-  ), json);
+            ? this.environments
+            : environments as Map<String,
+                ListFlagVersionsResponseVersionsItemDataEnvironmentsValue>,
+        maintainerIds: identical(maintainerIds, sdkOmittedValue)
+            ? this.maintainerIds
+            : maintainerIds as List<String>?,
+        permanent: identical(
+          permanent,
+          sdkOmittedValue,
+        )
+            ? this.permanent
+            : permanent as ListFlagVersionsResponseVersionsItemDataPermanent?,
+        seed: identical(seed, sdkOmittedValue) ? this.seed : seed as double,
+        state: identical(state, sdkOmittedValue)
+            ? this.state
+            : state as ListFlagVersionsResponseVersionsItemDataState,
+        tags: identical(tags, sdkOmittedValue)
+            ? this.tags
+            : tags as List<String>?,
+        variants: identical(
+          variants,
+          sdkOmittedValue,
+        )
+            ? this.variants
+            : variants
+                as List<ListFlagVersionsResponseVersionsItemDataVariantsItem>,
+      );
+
+  factory ListFlagVersionsResponseVersionsItemData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemData(
+            description: json['description'] as String?,
+            environments: sdkRequired<
+                Map<String,
+                    ListFlagVersionsResponseVersionsItemDataEnvironmentsValue>>(
+              json['environments'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['environments'] as Map)
+                      .map((key, value) => MapEntry(
+                            key,
+                            ListFlagVersionsResponseVersionsItemDataEnvironmentsValue
+                                .fromJson(value as Map<String, dynamic>),
+                          )),
+              'environments',
+            ),
+            maintainerIds: (json['maintainerIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            permanent: json['permanent'] != null
+                ? ListFlagVersionsResponseVersionsItemDataPermanent.fromJson(
+                    json['permanent'] as bool)
+                : null,
+            seed:
+                sdkRequired<double>((json['seed'] as num?)?.toDouble(), 'seed'),
+            state: sdkRequired<ListFlagVersionsResponseVersionsItemDataState>(
+              json['state'] != null
+                  ? ListFlagVersionsResponseVersionsItemDataState.fromJson(
+                      json['state'] as String)
+                  : null,
+              'state',
+            ),
+            tags: (json['tags'] as List?)?.map((e) => e as String).toList(),
+            variants: sdkRequired<
+                List<ListFlagVersionsResponseVersionsItemDataVariantsItem>>(
+              (json['variants'] as List?)
+                  ?.map((e) =>
+                      ListFlagVersionsResponseVersionsItemDataVariantsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'variants',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'environments': environments.map((key, value) => MapEntry(key, value.toJson())),
-    if (maintainerIds case final value?) 'maintainerIds': value,
-    if (permanent case final value?) 'permanent': value.toJson(),
-    'seed': seed,
-    'state': state.toJson(),
-    if (tags case final value?) 'tags': value,
-    'variants': variants.map((item) => item.toJson()).toList(),
-  };
+        if (description case final value?) 'description': value,
+        'environments':
+            environments.map((key, value) => MapEntry(key, value.toJson())),
+        if (maintainerIds case final value?) 'maintainerIds': value,
+        if (permanent case final value?) 'permanent': value.toJson(),
+        'seed': seed,
+        'state': state.toJson(),
+        if (tags case final value?) 'tags': value,
+        'variants': variants.map((item) => item.toJson()).toList(),
+      };
 }
 
-class ListFlagVersionsResponseVersionsItemMetadataCreator implements SdkJsonModel {
+class ListFlagVersionsResponseVersionsItemMetadataCreator
+    implements SdkJsonModel {
   final String id;
   final String name;
 
-  const ListFlagVersionsResponseVersionsItemMetadataCreator({required this.id, required this.name});
+  const ListFlagVersionsResponseVersionsItemMetadataCreator(
+      {required this.id, required this.name});
 
-  ListFlagVersionsResponseVersionsItemMetadataCreator Function({String id, String name}) get copyWith => _copyWith;
+  ListFlagVersionsResponseVersionsItemMetadataCreator Function(
+      {String id, String name}) get copyWith => _copyWith;
 
   ListFlagVersionsResponseVersionsItemMetadataCreator _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ListFlagVersionsResponseVersionsItemMetadataCreator(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      ListFlagVersionsResponseVersionsItemMetadataCreator(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory ListFlagVersionsResponseVersionsItemMetadataCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemMetadataCreator(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemMetadataCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemMetadataCreator(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 class ListFlagVersionsResponseVersionsItemMetadata implements SdkJsonModel {
@@ -542,28 +727,34 @@ class ListFlagVersionsResponseVersionsItemMetadata implements SdkJsonModel {
 
   const ListFlagVersionsResponseVersionsItemMetadata({this.creator});
 
-  ListFlagVersionsResponseVersionsItemMetadata Function({
-    ListFlagVersionsResponseVersionsItemMetadataCreator? creator
-  }) get copyWith => _copyWith;
+  ListFlagVersionsResponseVersionsItemMetadata Function(
+          {ListFlagVersionsResponseVersionsItemMetadataCreator? creator})
+      get copyWith => _copyWith;
 
   ListFlagVersionsResponseVersionsItemMetadata _copyWith(
-    {Object? creator = sdkOmittedValue}
-  ) => ListFlagVersionsResponseVersionsItemMetadata(
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as ListFlagVersionsResponseVersionsItemMetadataCreator?,
-  );
+          {Object? creator = sdkOmittedValue}) =>
+      ListFlagVersionsResponseVersionsItemMetadata(
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as ListFlagVersionsResponseVersionsItemMetadataCreator?,
+      );
 
-  factory ListFlagVersionsResponseVersionsItemMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListFlagVersionsResponseVersionsItemMetadata(
-    creator: json['creator'] != null
-      ? ListFlagVersionsResponseVersionsItemMetadataCreator.fromJson(json['creator'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory ListFlagVersionsResponseVersionsItemMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListFlagVersionsResponseVersionsItemMetadata(
+            creator: json['creator'] != null
+                ? ListFlagVersionsResponseVersionsItemMetadataCreator.fromJson(
+                    json['creator'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (creator case final value?) 'creator': value.toJson(),
-  };
+        if (creator case final value?) 'creator': value.toJson(),
+      };
 }

@@ -3,8 +3,10 @@
 
 part of 'kms.dart';
 
-class ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant implements SdkJsonModel {
+class ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant
+    implements SdkJsonModel {
   final String createdAt;
+
   /// Environments whose OIDC tokens this grant authorizes. Each entry is either a system environment slug
   /// (`production`, `preview`, `development`) or a custom environment ID (prefixed `env_`). Custom environments are
   /// matched against the token's `custom_environment_id` claim (the stable ID); system environments against its
@@ -44,53 +46,78 @@ class ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant implements SdkJs
     Object? teamId = sdkOmittedValue,
     Object? tokenClaims = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantKind,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    tokenClaims: identical(tokenClaims, sdkOmittedValue) ? this.tokenClaims : tokenClaims as Map<String, Object?>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantKind,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        tokenClaims: identical(tokenClaims, sdkOmittedValue)
+            ? this.tokenClaims
+            : tokenClaims as Map<String, Object?>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant(
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    kind: sdkRequired<ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantKind>(
-      json['kind'] != null
-        ? ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    tokenClaims: json['tokenClaims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['tokenClaims'] as Map).map((key, value) => MapEntry(key, value)),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant(
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            kind: sdkRequired<
+                ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantKind>(
+              json['kind'] != null
+                  ? ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            tokenClaims: json['tokenClaims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['tokenClaims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'environments': environments,
-    'kind': kind.toJson(),
-    'projectId': projectId,
-    'teamId': teamId,
-    if (tokenClaims case final value?) 'tokenClaims': value,
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        'environments': environments,
+        'kind': kind.toJson(),
+        'projectId': projectId,
+        'teamId': teamId,
+        if (tokenClaims case final value?) 'tokenClaims': value,
+        'updatedAt': updatedAt,
+      };
 }
 
-class ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant implements SdkJsonModel {
+class ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant
+    implements SdkJsonModel {
   final String clientId;
   final String createdAt;
   final ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind kind;
@@ -119,71 +146,101 @@ class ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant implements SdkJso
     Object? kind = sdkOmittedValue,
     Object? tokenClaims = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind,
-    tokenClaims: identical(tokenClaims, sdkOmittedValue) ? this.tokenClaims : tokenClaims as Map<String, Object?>?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind,
+        tokenClaims: identical(tokenClaims, sdkOmittedValue)
+            ? this.tokenClaims
+            : tokenClaims as Map<String, Object?>?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant(
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    kind: sdkRequired<ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind>(
-      json['kind'] != null
-        ? ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    tokenClaims: json['tokenClaims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['tokenClaims'] as Map).map((key, value) => MapEntry(key, value)),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant(
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            kind: sdkRequired<
+                ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind>(
+              json['kind'] != null
+                  ? ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            tokenClaims: json['tokenClaims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['tokenClaims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'clientId': clientId,
-    'createdAt': createdAt,
-    'kind': kind.toJson(),
-    if (tokenClaims case final value?) 'tokenClaims': value,
-    'updatedAt': updatedAt,
-  };
+        'clientId': clientId,
+        'createdAt': createdAt,
+        'kind': kind.toJson(),
+        if (tokenClaims case final value?) 'tokenClaims': value,
+        'updatedAt': updatedAt,
+      };
 }
 
 sealed class ListKmsIssuersResponseIssuersItemPoliciesItem extends SdkUnion {
   const ListKmsIssuersResponseIssuersItemPoliciesItem();
   factory ListKmsIssuersResponseIssuersItemPoliciesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListKmsIssuersResponseIssuersItemPoliciesItem>(json, [
+      final closest =
+          sdkClosestMember<ListKmsIssuersResponseIssuersItemPoliciesItem>(
+              json, [
         () => ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel(
-          ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(json)
-        ),
+            ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(
+                json)),
         () => ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel(
-          ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(json)
-        ),
+            ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListKmsIssuersResponseIssuersItemPoliciesItem");
+    throw FormatException(
+        "No variant matched for ListKmsIssuersResponseIssuersItemPoliciesItem");
   }
 }
 
 final class ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel
-  extends ListKmsIssuersResponseIssuersItemPoliciesItem {
+    extends ListKmsIssuersResponseIssuersItemPoliciesItem {
   final ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant value;
-  const ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel
-  extends ListKmsIssuersResponseIssuersItemPoliciesItem {
+    extends ListKmsIssuersResponseIssuersItemPoliciesItem {
   final ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant value;
-  const ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

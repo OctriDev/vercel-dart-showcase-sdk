@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/storage.dart' as storage_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -23,7 +24,8 @@ void main() {
 
     test('deleteStorageStoresBlobById', () async {
       final example = MethodExample('deleteStorageStoresBlobById');
-      final actual = await storage_methods.deleteStorageStoresBlobById(config, id: 'id-1');
+      final actual =
+          await storage_methods.deleteStorageStoresBlobById(config, id: 'id-1');
       example.expectAnswer(actual);
     });
 

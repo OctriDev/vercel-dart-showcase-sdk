@@ -6,26 +6,30 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether microfrontends are enabled for this project.
 final class UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
+  factory UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
 
-  static const true_ = UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled && other.value == value;
+      other is UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
@@ -33,100 +37,129 @@ final class UpdateProjectResponseMicrofrontendsWithIsDefaultAppEnabled {
 /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
 /// charged for and we do not call any billing APIs for this project.
 final class UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(value);
+  factory UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(false);
-  static const true_ = UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(value);
+  factory UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(value);
 
-  static const true_ = UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(true);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithIsDefaultAppIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to add microfrontends routing to aliases. This means domains in this project will route as a microfrontend.
 final class UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(value);
+  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(false);
-  static const true_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(true);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(false);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
-      && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether microfrontends are enabled for this project.
 final class UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(value);
+  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+          ._(value);
 
-  static const true_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(true);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
@@ -134,142 +167,182 @@ final class UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsR
 /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
 /// charged for and we do not call any billing APIs for this project.
 final class UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(value);
+  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(false);
-  static const true_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(value);
+  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+          ._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(false);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+          ._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
-      && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether observability data should be routed to this microfrontend project or a root project.
 final class UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(value);
+  factory UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(false);
-  static const true_ = UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject._(true);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(false);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject
-      && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled._(value);
+  factory UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled._(false);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled && other.value == value;
+      other is UpdateProjectResponseMicrofrontendsWithEnabledFalseEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(this.value);
+  const UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(bool value) =>
-    UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(value);
+  factory UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(false);
-  static const true_ = UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits && other.value == value;
+      other
+          is UpdateProjectResponseMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope {
   integrationAutomationBypass;
 
-  static UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope fromJson(String value) {
+  static UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope
+      fromJson(String value) {
     switch (value) {
-      case 'integration-automation-bypass': return UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass;
-      default: throw ArgumentError(
-        'Unknown UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope: $value'
-      );
+      case 'integration-automation-bypass':
+        return UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope.integrationAutomationBypass: return 'integration-automation-bypass';
+      case UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope
+            .integrationAutomationBypass:
+        return 'integration-automation-bypass';
     }
   }
 
@@ -282,42 +355,58 @@ enum UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypassScope 
 /// field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one must be the
 /// env var.
 final class UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar {
-
   final bool value;
 
-  const UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(this.value);
+  const UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+      this.value);
 
-  factory UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(bool value) =>
-    UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(value);
+  factory UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(
+          bool value) =>
+      UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+          value);
 
-  static const false_ = UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(false);
-  static const true_ = UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(true);
+  static const false_ =
+      UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+          false);
+  static const true_ =
+      UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar && other.value == value;
+      other
+          is UpdateProjectResponseProtectionBypassValueAutomationBypassIsEnvVar &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectResponseProtectionBypassValueAutomationBypassScope {
   automationBypass;
 
-  static UpdateProjectResponseProtectionBypassValueAutomationBypassScope fromJson(String value) {
+  static UpdateProjectResponseProtectionBypassValueAutomationBypassScope
+      fromJson(String value) {
     switch (value) {
-      case 'automation-bypass': return UpdateProjectResponseProtectionBypassValueAutomationBypassScope.automationBypass;
-      default: throw ArgumentError('Unknown UpdateProjectResponseProtectionBypassValueAutomationBypassScope: $value');
+      case 'automation-bypass':
+        return UpdateProjectResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectResponseProtectionBypassValueAutomationBypassScope: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectResponseProtectionBypassValueAutomationBypassScope.automationBypass: return 'automation-bypass';
+      case UpdateProjectResponseProtectionBypassValueAutomationBypassScope
+            .automationBypass:
+        return 'automation-bypass';
     }
   }
 

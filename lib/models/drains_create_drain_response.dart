@@ -3,7 +3,8 @@
 
 part of 'drains_create.dart';
 
-class CreateDrainResponseWithoutIntegrationConfigurationUriSchemas implements SdkJsonModel {
+class CreateDrainResponseWithoutIntegrationConfigurationUriSchemas
+    implements SdkJsonModel {
   final Map<String, dynamic>? aiGateway;
   final Map<String, dynamic>? analytics;
   final Map<String, dynamic>? auditLog;
@@ -40,95 +41,149 @@ class CreateDrainResponseWithoutIntegrationConfigurationUriSchemas implements Sd
     Object? log = sdkOmittedValue,
     Object? speedInsights = sdkOmittedValue,
     Object? trace = sdkOmittedValue,
-  }) => CreateDrainResponseWithoutIntegrationConfigurationUriSchemas(
-    aiGateway: identical(aiGateway, sdkOmittedValue) ? this.aiGateway : aiGateway as Map<String, dynamic>?,
-    analytics: identical(analytics, sdkOmittedValue) ? this.analytics : analytics as Map<String, dynamic>?,
-    auditLog: identical(auditLog, sdkOmittedValue) ? this.auditLog : auditLog as Map<String, dynamic>?,
-    connect: identical(connect, sdkOmittedValue) ? this.connect : connect as Map<String, dynamic>?,
-    log: identical(log, sdkOmittedValue) ? this.log : log as Map<String, dynamic>?,
-    speedInsights: identical(
-      speedInsights,
-      sdkOmittedValue,
-    ) ? this.speedInsights : speedInsights as Map<String, dynamic>?,
-    trace: identical(trace, sdkOmittedValue) ? this.trace : trace as Map<String, dynamic>?,
-  );
+  }) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriSchemas(
+        aiGateway: identical(aiGateway, sdkOmittedValue)
+            ? this.aiGateway
+            : aiGateway as Map<String, dynamic>?,
+        analytics: identical(analytics, sdkOmittedValue)
+            ? this.analytics
+            : analytics as Map<String, dynamic>?,
+        auditLog: identical(auditLog, sdkOmittedValue)
+            ? this.auditLog
+            : auditLog as Map<String, dynamic>?,
+        connect: identical(connect, sdkOmittedValue)
+            ? this.connect
+            : connect as Map<String, dynamic>?,
+        log: identical(log, sdkOmittedValue)
+            ? this.log
+            : log as Map<String, dynamic>?,
+        speedInsights: identical(
+          speedInsights,
+          sdkOmittedValue,
+        )
+            ? this.speedInsights
+            : speedInsights as Map<String, dynamic>?,
+        trace: identical(trace, sdkOmittedValue)
+            ? this.trace
+            : trace as Map<String, dynamic>?,
+      );
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriSchemas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithoutIntegrationConfigurationUriSchemas(
-    aiGateway: json['ai_gateway'] == null ? null : json['ai_gateway'] as Map<String, dynamic>,
-    analytics: json['analytics'] == null ? null : json['analytics'] as Map<String, dynamic>,
-    auditLog: json['audit_log'] == null ? null : json['audit_log'] as Map<String, dynamic>,
-    connect: json['connect'] == null ? null : json['connect'] as Map<String, dynamic>,
-    log: json['log'] == null ? null : json['log'] as Map<String, dynamic>,
-    speedInsights: json['speed_insights'] == null ? null : json['speed_insights'] as Map<String, dynamic>,
-    trace: json['trace'] == null ? null : json['trace'] as Map<String, dynamic>,
-  ), json);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriSchemas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithoutIntegrationConfigurationUriSchemas(
+            aiGateway: json['ai_gateway'] == null
+                ? null
+                : json['ai_gateway'] as Map<String, dynamic>,
+            analytics: json['analytics'] == null
+                ? null
+                : json['analytics'] as Map<String, dynamic>,
+            auditLog: json['audit_log'] == null
+                ? null
+                : json['audit_log'] as Map<String, dynamic>,
+            connect: json['connect'] == null
+                ? null
+                : json['connect'] as Map<String, dynamic>,
+            log: json['log'] == null
+                ? null
+                : json['log'] as Map<String, dynamic>,
+            speedInsights: json['speed_insights'] == null
+                ? null
+                : json['speed_insights'] as Map<String, dynamic>,
+            trace: json['trace'] == null
+                ? null
+                : json['trace'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aiGateway case final value?) 'ai_gateway': value,
-    if (analytics case final value?) 'analytics': value,
-    if (auditLog case final value?) 'audit_log': value,
-    if (connect case final value?) 'connect': value,
-    if (log case final value?) 'log': value,
-    if (speedInsights case final value?) 'speed_insights': value,
-    if (trace case final value?) 'trace': value,
-  };
+        if (aiGateway case final value?) 'ai_gateway': value,
+        if (analytics case final value?) 'analytics': value,
+        if (auditLog case final value?) 'audit_log': value,
+        if (connect case final value?) 'connect': value,
+        if (log case final value?) 'log': value,
+        if (speedInsights case final value?) 'speed_insights': value,
+        if (trace case final value?) 'trace': value,
+      };
 }
 
-class CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2 implements SdkJsonModel {
-  final CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter filter;
-  final CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version version;
+class CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2
+    implements SdkJsonModel {
+  final CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter
+      filter;
+  final CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version
+      version;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2({required this.filter, required this.version});
+  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2(
+      {required this.filter, required this.version});
 
   CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2 Function({
     CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter filter,
-    CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version version,
+    CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version
+        version,
   }) get copyWith => _copyWith;
 
   CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2 _copyWith({
     Object? filter = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2(
-    filter: identical(
-      filter,
-      sdkOmittedValue,
-    ) ? this.filter : filter as CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version,
-  );
+  }) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2(
+        filter: identical(
+          filter,
+          sdkOmittedValue,
+        )
+            ? this.filter
+            : filter
+                as CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version
+                as CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version,
+      );
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2(
-    filter: sdkRequired<CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter>(
-      json['filter'] != null
-        ? CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter.fromJson(json['filter'])
-        : null,
-      'filter',
-    ),
-    version: sdkRequired<CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version>(
-      json['version'] != null
-        ? CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version.fromJson(json['version'] as String)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2(
+            filter: sdkRequired<
+                CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter>(
+              json['filter'] != null
+                  ? CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter
+                      .fromJson(json['filter'])
+                  : null,
+              'filter',
+            ),
+            version: sdkRequired<
+                CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version>(
+              json['version'] != null
+                  ? CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version
+                      .fromJson(json['version'] as String)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'filter': filter.toJson(),
-    'version': version.toJson(),
-  };
+        'filter': filter.toJson(),
+        'version': version.toJson(),
+      };
 }
 
-class CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem implements SdkJsonModel {
-  final CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv? env;
+class CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem
+    implements SdkJsonModel {
+  final CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv?
+      env;
   final double rate;
   final String? requestPath;
-  final CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType type;
+  final CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType
+      type;
 
   const CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem({
     this.env,
@@ -149,55 +204,74 @@ class CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem implemen
     Object? rate = sdkOmittedValue,
     Object? requestPath = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem(
-    env: identical(
-      env,
-      sdkOmittedValue,
-    ) ? this.env : env as CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv?,
-    rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType,
-  );
+  }) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem(
+        env: identical(
+          env,
+          sdkOmittedValue,
+        )
+            ? this.env
+            : env
+                as CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv?,
+        rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType,
+      );
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem(
-    env: json['env'] != null
-      ? CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv.fromJson(json['env'] as String)
-      : null,
-    rate: sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
-    requestPath: json['requestPath'] as String?,
-    type: sdkRequired<CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType>(
-      json['type'] != null
-        ? CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem(
+            env: json['env'] != null
+                ? CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv
+                    .fromJson(json['env'] as String)
+                : null,
+            rate:
+                sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
+            requestPath: json['requestPath'] as String?,
+            type: sdkRequired<
+                CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType>(
+              json['type'] != null
+                  ? CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (env case final value?) 'env': value.toJson(),
-    'rate': rate,
-    if (requestPath case final value?) 'requestPath': value,
-    'type': type.toJson(),
-  };
+        if (env case final value?) 'env': value.toJson(),
+        'rate': rate,
+        if (requestPath case final value?) 'requestPath': value,
+        'type': type.toJson(),
+      };
 }
 
-class CreateDrainResponseWithoutIntegrationConfigurationUri implements SdkJsonModel {
+class CreateDrainResponseWithoutIntegrationConfigurationUri
+    implements SdkJsonModel {
   final double createdAt;
   final CreateDrainResponseWithoutIntegrationConfigurationUriDelivery delivery;
   final double? disabledAt;
   final String? disabledBy;
-  final CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason? disabledReason;
+  final CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason?
+      disabledReason;
   final double? firstErrorTimestamp;
   final String id;
   final String name;
   final String ownerId;
   final List<String>? projectIds;
-  final List<CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem>? sampling;
+  final List<CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem>?
+      sampling;
   final CreateDrainResponseWithoutIntegrationConfigurationUriSchemas schemas;
   final CreateDrainResponseWithoutIntegrationConfigurationUriSource source;
   final CreateDrainResponseWithoutIntegrationConfigurationUriStatus? status;
@@ -230,13 +304,15 @@ class CreateDrainResponseWithoutIntegrationConfigurationUri implements SdkJsonMo
     CreateDrainResponseWithoutIntegrationConfigurationUriDelivery delivery,
     double? disabledAt,
     String? disabledBy,
-    CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason? disabledReason,
+    CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason?
+        disabledReason,
     double? firstErrorTimestamp,
     String id,
     String name,
     String ownerId,
     List<String>? projectIds,
-    List<CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem>? sampling,
+    List<CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem>?
+        sampling,
     CreateDrainResponseWithoutIntegrationConfigurationUriSchemas schemas,
     CreateDrainResponseWithoutIntegrationConfigurationUriSource source,
     CreateDrainResponseWithoutIntegrationConfigurationUriStatus? status,
@@ -263,117 +339,175 @@ class CreateDrainResponseWithoutIntegrationConfigurationUri implements SdkJsonMo
     Object? teamId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? filterV2 = sdkOmittedValue,
-  }) => CreateDrainResponseWithoutIntegrationConfigurationUri(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    delivery: identical(
-      delivery,
-      sdkOmittedValue,
-    ) ? this.delivery : delivery as CreateDrainResponseWithoutIntegrationConfigurationUriDelivery,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    disabledBy: identical(disabledBy, sdkOmittedValue) ? this.disabledBy : disabledBy as String?,
-    disabledReason: identical(
-      disabledReason,
-      sdkOmittedValue,
-    ) ? this.disabledReason : disabledReason as CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason?,
-    firstErrorTimestamp: identical(
-      firstErrorTimestamp,
-      sdkOmittedValue,
-    ) ? this.firstErrorTimestamp : firstErrorTimestamp as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectIds: identical(projectIds, sdkOmittedValue) ? this.projectIds : projectIds as List<String>?,
-    sampling: identical(
-      sampling,
-      sdkOmittedValue,
-    ) ? this.sampling : sampling as List<CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem>?,
-    schemas: identical(
-      schemas,
-      sdkOmittedValue,
-    ) ? this.schemas : schemas as CreateDrainResponseWithoutIntegrationConfigurationUriSchemas,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as CreateDrainResponseWithoutIntegrationConfigurationUriSource,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as CreateDrainResponseWithoutIntegrationConfigurationUriStatus?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    filterV2: identical(
-      filterV2,
-      sdkOmittedValue,
-    ) ? this.filterV2 : filterV2 as CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2?,
-  );
+  }) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUri(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        delivery: identical(
+          delivery,
+          sdkOmittedValue,
+        )
+            ? this.delivery
+            : delivery
+                as CreateDrainResponseWithoutIntegrationConfigurationUriDelivery,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        disabledBy: identical(disabledBy, sdkOmittedValue)
+            ? this.disabledBy
+            : disabledBy as String?,
+        disabledReason: identical(
+          disabledReason,
+          sdkOmittedValue,
+        )
+            ? this.disabledReason
+            : disabledReason
+                as CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason?,
+        firstErrorTimestamp: identical(
+          firstErrorTimestamp,
+          sdkOmittedValue,
+        )
+            ? this.firstErrorTimestamp
+            : firstErrorTimestamp as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectIds: identical(projectIds, sdkOmittedValue)
+            ? this.projectIds
+            : projectIds as List<String>?,
+        sampling: identical(
+          sampling,
+          sdkOmittedValue,
+        )
+            ? this.sampling
+            : sampling as List<
+                CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem>?,
+        schemas: identical(
+          schemas,
+          sdkOmittedValue,
+        )
+            ? this.schemas
+            : schemas
+                as CreateDrainResponseWithoutIntegrationConfigurationUriSchemas,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source
+                as CreateDrainResponseWithoutIntegrationConfigurationUriSource,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as CreateDrainResponseWithoutIntegrationConfigurationUriStatus?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        filterV2: identical(
+          filterV2,
+          sdkOmittedValue,
+        )
+            ? this.filterV2
+            : filterV2
+                as CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2?,
+      );
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUri.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithoutIntegrationConfigurationUri(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    delivery: sdkRequired<CreateDrainResponseWithoutIntegrationConfigurationUriDelivery>(
-      json['delivery'] != null
-        ? CreateDrainResponseWithoutIntegrationConfigurationUriDelivery.fromJson(json['delivery'])
-        : null,
-      'delivery',
-    ),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    disabledBy: json['disabledBy'] as String?,
-    disabledReason: json['disabledReason'] != null
-      ? CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason.fromJson(json['disabledReason'] as String)
-      : null,
-    firstErrorTimestamp: (json['firstErrorTimestamp'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectIds: (json['projectIds'] as List?)?.map((e) => e as String).toList(),
-    sampling: (json['sampling'] as List?)?.map(
-      (e) => CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    schemas: sdkRequired<CreateDrainResponseWithoutIntegrationConfigurationUriSchemas>(
-      json['schemas'] != null
-        ? CreateDrainResponseWithoutIntegrationConfigurationUriSchemas.fromJson(json['schemas'] as Map<String, dynamic>)
-        : null,
-      'schemas',
-    ),
-    source: sdkRequired<CreateDrainResponseWithoutIntegrationConfigurationUriSource>(
-      json['source'] != null
-        ? CreateDrainResponseWithoutIntegrationConfigurationUriSource.fromJson(json['source'])
-        : null,
-      'source',
-    ),
-    status: json['status'] != null
-      ? CreateDrainResponseWithoutIntegrationConfigurationUriStatus.fromJson(json['status'] as String)
-      : null,
-    teamId: json['teamId'] as String?,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    filterV2: json['filterV2'] != null ? CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2.fromJson(
-      json['filterV2'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUri.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithoutIntegrationConfigurationUri(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            delivery: sdkRequired<
+                CreateDrainResponseWithoutIntegrationConfigurationUriDelivery>(
+              json['delivery'] != null
+                  ? CreateDrainResponseWithoutIntegrationConfigurationUriDelivery
+                      .fromJson(json['delivery'])
+                  : null,
+              'delivery',
+            ),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            disabledBy: json['disabledBy'] as String?,
+            disabledReason: json['disabledReason'] != null
+                ? CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason
+                    .fromJson(json['disabledReason'] as String)
+                : null,
+            firstErrorTimestamp:
+                (json['firstErrorTimestamp'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectIds:
+                (json['projectIds'] as List?)?.map((e) => e as String).toList(),
+            sampling: (json['sampling'] as List?)
+                ?.map((e) =>
+                    CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            schemas: sdkRequired<
+                CreateDrainResponseWithoutIntegrationConfigurationUriSchemas>(
+              json['schemas'] != null
+                  ? CreateDrainResponseWithoutIntegrationConfigurationUriSchemas
+                      .fromJson(json['schemas'] as Map<String, dynamic>)
+                  : null,
+              'schemas',
+            ),
+            source: sdkRequired<
+                CreateDrainResponseWithoutIntegrationConfigurationUriSource>(
+              json['source'] != null
+                  ? CreateDrainResponseWithoutIntegrationConfigurationUriSource
+                      .fromJson(json['source'])
+                  : null,
+              'source',
+            ),
+            status: json['status'] != null
+                ? CreateDrainResponseWithoutIntegrationConfigurationUriStatus
+                    .fromJson(json['status'] as String)
+                : null,
+            teamId: json['teamId'] as String?,
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            filterV2: json['filterV2'] != null
+                ? CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2
+                    .fromJson(json['filterV2'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'delivery': delivery.toJson(),
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (disabledBy case final value?) 'disabledBy': value,
-    if (disabledReason case final value?) 'disabledReason': value.toJson(),
-    if (firstErrorTimestamp case final value?) 'firstErrorTimestamp': value,
-    'id': id,
-    'name': name,
-    'ownerId': ownerId,
-    if (projectIds case final value?) 'projectIds': value,
-    if (sampling case final value?) 'sampling': value.map((item) => item.toJson()).toList(),
-    'schemas': schemas.toJson(),
-    'source': source.toJson(),
-    if (status case final value?) 'status': value.toJson(),
-    if (teamId case final value?) 'teamId': value,
-    'updatedAt': updatedAt,
-    if (filterV2 case final value?) 'filterV2': value.toJson(),
-  };
+        'createdAt': createdAt,
+        'delivery': delivery.toJson(),
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (disabledBy case final value?) 'disabledBy': value,
+        if (disabledReason case final value?) 'disabledReason': value.toJson(),
+        if (firstErrorTimestamp case final value?) 'firstErrorTimestamp': value,
+        'id': id,
+        'name': name,
+        'ownerId': ownerId,
+        if (projectIds case final value?) 'projectIds': value,
+        if (sampling case final value?)
+          'sampling': value.map((item) => item.toJson()).toList(),
+        'schemas': schemas.toJson(),
+        'source': source.toJson(),
+        if (status case final value?) 'status': value.toJson(),
+        if (teamId case final value?) 'teamId': value,
+        'updatedAt': updatedAt,
+        if (filterV2 case final value?) 'filterV2': value.toJson(),
+      };
 }
 
-class CreateDrainResponseWithIntegrationConfigurationUriSchemas implements SdkJsonModel {
+class CreateDrainResponseWithIntegrationConfigurationUriSchemas
+    implements SdkJsonModel {
   final Map<String, dynamic>? aiGateway;
   final Map<String, dynamic>? analytics;
   final Map<String, dynamic>? auditLog;
@@ -410,47 +544,82 @@ class CreateDrainResponseWithIntegrationConfigurationUriSchemas implements SdkJs
     Object? log = sdkOmittedValue,
     Object? speedInsights = sdkOmittedValue,
     Object? trace = sdkOmittedValue,
-  }) => CreateDrainResponseWithIntegrationConfigurationUriSchemas(
-    aiGateway: identical(aiGateway, sdkOmittedValue) ? this.aiGateway : aiGateway as Map<String, dynamic>?,
-    analytics: identical(analytics, sdkOmittedValue) ? this.analytics : analytics as Map<String, dynamic>?,
-    auditLog: identical(auditLog, sdkOmittedValue) ? this.auditLog : auditLog as Map<String, dynamic>?,
-    connect: identical(connect, sdkOmittedValue) ? this.connect : connect as Map<String, dynamic>?,
-    log: identical(log, sdkOmittedValue) ? this.log : log as Map<String, dynamic>?,
-    speedInsights: identical(
-      speedInsights,
-      sdkOmittedValue,
-    ) ? this.speedInsights : speedInsights as Map<String, dynamic>?,
-    trace: identical(trace, sdkOmittedValue) ? this.trace : trace as Map<String, dynamic>?,
-  );
+  }) =>
+      CreateDrainResponseWithIntegrationConfigurationUriSchemas(
+        aiGateway: identical(aiGateway, sdkOmittedValue)
+            ? this.aiGateway
+            : aiGateway as Map<String, dynamic>?,
+        analytics: identical(analytics, sdkOmittedValue)
+            ? this.analytics
+            : analytics as Map<String, dynamic>?,
+        auditLog: identical(auditLog, sdkOmittedValue)
+            ? this.auditLog
+            : auditLog as Map<String, dynamic>?,
+        connect: identical(connect, sdkOmittedValue)
+            ? this.connect
+            : connect as Map<String, dynamic>?,
+        log: identical(log, sdkOmittedValue)
+            ? this.log
+            : log as Map<String, dynamic>?,
+        speedInsights: identical(
+          speedInsights,
+          sdkOmittedValue,
+        )
+            ? this.speedInsights
+            : speedInsights as Map<String, dynamic>?,
+        trace: identical(trace, sdkOmittedValue)
+            ? this.trace
+            : trace as Map<String, dynamic>?,
+      );
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriSchemas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithIntegrationConfigurationUriSchemas(
-    aiGateway: json['ai_gateway'] == null ? null : json['ai_gateway'] as Map<String, dynamic>,
-    analytics: json['analytics'] == null ? null : json['analytics'] as Map<String, dynamic>,
-    auditLog: json['audit_log'] == null ? null : json['audit_log'] as Map<String, dynamic>,
-    connect: json['connect'] == null ? null : json['connect'] as Map<String, dynamic>,
-    log: json['log'] == null ? null : json['log'] as Map<String, dynamic>,
-    speedInsights: json['speed_insights'] == null ? null : json['speed_insights'] as Map<String, dynamic>,
-    trace: json['trace'] == null ? null : json['trace'] as Map<String, dynamic>,
-  ), json);
+  factory CreateDrainResponseWithIntegrationConfigurationUriSchemas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithIntegrationConfigurationUriSchemas(
+            aiGateway: json['ai_gateway'] == null
+                ? null
+                : json['ai_gateway'] as Map<String, dynamic>,
+            analytics: json['analytics'] == null
+                ? null
+                : json['analytics'] as Map<String, dynamic>,
+            auditLog: json['audit_log'] == null
+                ? null
+                : json['audit_log'] as Map<String, dynamic>,
+            connect: json['connect'] == null
+                ? null
+                : json['connect'] as Map<String, dynamic>,
+            log: json['log'] == null
+                ? null
+                : json['log'] as Map<String, dynamic>,
+            speedInsights: json['speed_insights'] == null
+                ? null
+                : json['speed_insights'] as Map<String, dynamic>,
+            trace: json['trace'] == null
+                ? null
+                : json['trace'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aiGateway case final value?) 'ai_gateway': value,
-    if (analytics case final value?) 'analytics': value,
-    if (auditLog case final value?) 'audit_log': value,
-    if (connect case final value?) 'connect': value,
-    if (log case final value?) 'log': value,
-    if (speedInsights case final value?) 'speed_insights': value,
-    if (trace case final value?) 'trace': value,
-  };
+        if (aiGateway case final value?) 'ai_gateway': value,
+        if (analytics case final value?) 'analytics': value,
+        if (auditLog case final value?) 'audit_log': value,
+        if (connect case final value?) 'connect': value,
+        if (log case final value?) 'log': value,
+        if (speedInsights case final value?) 'speed_insights': value,
+        if (trace case final value?) 'trace': value,
+      };
 }
 
-class CreateDrainResponseWithIntegrationConfigurationUriFilterV2 implements SdkJsonModel {
+class CreateDrainResponseWithIntegrationConfigurationUriFilterV2
+    implements SdkJsonModel {
   final CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter filter;
-  final CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version version;
+  final CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version
+      version;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriFilterV2({required this.filter, required this.version});
+  const CreateDrainResponseWithIntegrationConfigurationUriFilterV2(
+      {required this.filter, required this.version});
 
   CreateDrainResponseWithIntegrationConfigurationUriFilterV2 Function({
     CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter filter,
@@ -460,41 +629,56 @@ class CreateDrainResponseWithIntegrationConfigurationUriFilterV2 implements SdkJ
   CreateDrainResponseWithIntegrationConfigurationUriFilterV2 _copyWith({
     Object? filter = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => CreateDrainResponseWithIntegrationConfigurationUriFilterV2(
-    filter: identical(
-      filter,
-      sdkOmittedValue,
-    ) ? this.filter : filter as CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version,
-  );
+  }) =>
+      CreateDrainResponseWithIntegrationConfigurationUriFilterV2(
+        filter: identical(
+          filter,
+          sdkOmittedValue,
+        )
+            ? this.filter
+            : filter
+                as CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version
+                as CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version,
+      );
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriFilterV2.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithIntegrationConfigurationUriFilterV2(
-    filter: sdkRequired<CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter>(
-      json['filter'] != null
-        ? CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter.fromJson(json['filter'])
-        : null,
-      'filter',
-    ),
-    version: sdkRequired<CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version>(
-      json['version'] != null
-        ? CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version.fromJson(json['version'] as String)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory CreateDrainResponseWithIntegrationConfigurationUriFilterV2.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithIntegrationConfigurationUriFilterV2(
+            filter: sdkRequired<
+                CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter>(
+              json['filter'] != null
+                  ? CreateDrainResponseWithIntegrationConfigurationUriFilterV2Filter
+                      .fromJson(json['filter'])
+                  : null,
+              'filter',
+            ),
+            version: sdkRequired<
+                CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version>(
+              json['version'] != null
+                  ? CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version
+                      .fromJson(json['version'] as String)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'filter': filter.toJson(),
-    'version': version.toJson(),
-  };
+        'filter': filter.toJson(),
+        'version': version.toJson(),
+      };
 }
 
-class CreateDrainResponseWithIntegrationConfigurationUriSamplingItem implements SdkJsonModel {
+class CreateDrainResponseWithIntegrationConfigurationUriSamplingItem
+    implements SdkJsonModel {
   final CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv? env;
   final double rate;
   final String? requestPath;
@@ -519,39 +703,55 @@ class CreateDrainResponseWithIntegrationConfigurationUriSamplingItem implements 
     Object? rate = sdkOmittedValue,
     Object? requestPath = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateDrainResponseWithIntegrationConfigurationUriSamplingItem(
-    env: identical(
-      env,
-      sdkOmittedValue,
-    ) ? this.env : env as CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv?,
-    rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
-    requestPath: identical(requestPath, sdkOmittedValue) ? this.requestPath : requestPath as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType,
-  );
+  }) =>
+      CreateDrainResponseWithIntegrationConfigurationUriSamplingItem(
+        env: identical(
+          env,
+          sdkOmittedValue,
+        )
+            ? this.env
+            : env
+                as CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv?,
+        rate: identical(rate, sdkOmittedValue) ? this.rate : rate as double,
+        requestPath: identical(requestPath, sdkOmittedValue)
+            ? this.requestPath
+            : requestPath as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType,
+      );
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriSamplingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateDrainResponseWithIntegrationConfigurationUriSamplingItem(
-    env: json['env'] != null
-      ? CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv.fromJson(json['env'] as String)
-      : null,
-    rate: sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
-    requestPath: json['requestPath'] as String?,
-    type: sdkRequired<CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType>(
-      json['type'] != null
-        ? CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateDrainResponseWithIntegrationConfigurationUriSamplingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateDrainResponseWithIntegrationConfigurationUriSamplingItem(
+            env: json['env'] != null
+                ? CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv
+                    .fromJson(json['env'] as String)
+                : null,
+            rate:
+                sdkRequired<double>((json['rate'] as num?)?.toDouble(), 'rate'),
+            requestPath: json['requestPath'] as String?,
+            type: sdkRequired<
+                CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType>(
+              json['type'] != null
+                  ? CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (env case final value?) 'env': value.toJson(),
-    'rate': rate,
-    if (requestPath case final value?) 'requestPath': value,
-    'type': type.toJson(),
-  };
+        if (env case final value?) 'env': value.toJson(),
+        'rate': rate,
+        if (requestPath case final value?) 'requestPath': value,
+        'type': type.toJson(),
+      };
 }

@@ -7,19 +7,25 @@ part of 'inline.dart';
 class SubmitBillingDataRequestBodyUsageItem implements SdkJsonModel {
   /// Partner's resource ID.
   final String? resourceId;
+
   /// Metric name.
   final String name;
+
   ///               Type of the metric.
   ///               - total: measured total value, such as Database size
   ///               - interval: usage during the period, such as i/o or number of queries.
   ///               - rate: rate of usage, such as queries per second.
   final SubmitBillingDataRequestBodyUsageItemType type;
+
   /// Metric units. Example: "GB"
   final String units;
+
   /// Metric value for the day. Could be a final or an interim value for the day.
   final double dayValue;
+
   /// Metric value for the billing period. Could be a final or an interim value for the period.
   final double periodValue;
+
   /// The limit value of the metric for a billing period, if a limit is defined by the plan.
   final double? planValue;
 
@@ -51,53 +57,75 @@ class SubmitBillingDataRequestBodyUsageItem implements SdkJsonModel {
     Object? dayValue = sdkOmittedValue,
     Object? periodValue = sdkOmittedValue,
     Object? planValue = sdkOmittedValue,
-  }) => SubmitBillingDataRequestBodyUsageItem(
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as SubmitBillingDataRequestBodyUsageItemType,
-    units: identical(units, sdkOmittedValue) ? this.units : units as String,
-    dayValue: identical(dayValue, sdkOmittedValue) ? this.dayValue : dayValue as double,
-    periodValue: identical(periodValue, sdkOmittedValue) ? this.periodValue : periodValue as double,
-    planValue: identical(planValue, sdkOmittedValue) ? this.planValue : planValue as double?,
-  );
+  }) =>
+      SubmitBillingDataRequestBodyUsageItem(
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SubmitBillingDataRequestBodyUsageItemType,
+        units: identical(units, sdkOmittedValue) ? this.units : units as String,
+        dayValue: identical(dayValue, sdkOmittedValue)
+            ? this.dayValue
+            : dayValue as double,
+        periodValue: identical(periodValue, sdkOmittedValue)
+            ? this.periodValue
+            : periodValue as double,
+        planValue: identical(planValue, sdkOmittedValue)
+            ? this.planValue
+            : planValue as double?,
+      );
 
-  factory SubmitBillingDataRequestBodyUsageItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitBillingDataRequestBodyUsageItem(
-    resourceId: json['resourceId'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<SubmitBillingDataRequestBodyUsageItemType>(
-      json['type'] != null ? SubmitBillingDataRequestBodyUsageItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    units: sdkRequired<String>(json['units'] as String?, 'units'),
-    dayValue: sdkRequired<double>((json['dayValue'] as num?)?.toDouble(), 'dayValue'),
-    periodValue: sdkRequired<double>((json['periodValue'] as num?)?.toDouble(), 'periodValue'),
-    planValue: (json['planValue'] as num?)?.toDouble(),
-  ), json);
+  factory SubmitBillingDataRequestBodyUsageItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SubmitBillingDataRequestBodyUsageItem(
+            resourceId: json['resourceId'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            type: sdkRequired<SubmitBillingDataRequestBodyUsageItemType>(
+              json['type'] != null
+                  ? SubmitBillingDataRequestBodyUsageItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            units: sdkRequired<String>(json['units'] as String?, 'units'),
+            dayValue: sdkRequired<double>(
+                (json['dayValue'] as num?)?.toDouble(), 'dayValue'),
+            periodValue: sdkRequired<double>(
+                (json['periodValue'] as num?)?.toDouble(), 'periodValue'),
+            planValue: (json['planValue'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (resourceId case final value?) 'resourceId': value,
-    'name': name,
-    'type': type.toJson(),
-    'units': units,
-    'dayValue': dayValue,
-    'periodValue': periodValue,
-    if (planValue case final value?) 'planValue': value,
-  };
+        if (resourceId case final value?) 'resourceId': value,
+        'name': name,
+        'type': type.toJson(),
+        'units': units,
+        'dayValue': dayValue,
+        'periodValue': periodValue,
+        if (planValue case final value?) 'planValue': value,
+      };
 }
 
 class SubmitBillingDataRequestBody implements SdkJsonModel {
   /// Server time of your integration, used to determine the most recent data for race conditions & updates. Only the
   /// latest usage data for a given day, week, and month will be kept.
   final String timestamp;
+
   /// End of Day, the UTC datetime for when the end of the billing/usage day is in UTC time. This tells us which day the
   /// usage data is for, and also allows for your "end of day" to be different from UTC 00:00:00. eod must be within the
   /// period dates, and cannot be older than 24h earlier from our server's current time.
   final String eod;
+
   /// Period for the billing cycle. The period end date cannot be older than 24 hours earlier than our current server's
   /// time.
   final SubmitBillingDataRequestBodyPeriod period;
+
   /// Billing data (interim invoicing data).
   final SubmitBillingDataBodyBilling billing;
   final List<SubmitBillingDataRequestBodyUsageItem> usage;
@@ -124,44 +152,60 @@ class SubmitBillingDataRequestBody implements SdkJsonModel {
     Object? period = sdkOmittedValue,
     Object? billing = sdkOmittedValue,
     Object? usage = sdkOmittedValue,
-  }) => SubmitBillingDataRequestBody(
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as String,
-    eod: identical(eod, sdkOmittedValue) ? this.eod : eod as String,
-    period: identical(period, sdkOmittedValue) ? this.period : period as SubmitBillingDataRequestBodyPeriod,
-    billing: identical(billing, sdkOmittedValue) ? this.billing : billing as SubmitBillingDataBodyBilling,
-    usage: identical(usage, sdkOmittedValue) ? this.usage : usage as List<SubmitBillingDataRequestBodyUsageItem>,
-  );
+  }) =>
+      SubmitBillingDataRequestBody(
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as String,
+        eod: identical(eod, sdkOmittedValue) ? this.eod : eod as String,
+        period: identical(period, sdkOmittedValue)
+            ? this.period
+            : period as SubmitBillingDataRequestBodyPeriod,
+        billing: identical(billing, sdkOmittedValue)
+            ? this.billing
+            : billing as SubmitBillingDataBodyBilling,
+        usage: identical(usage, sdkOmittedValue)
+            ? this.usage
+            : usage as List<SubmitBillingDataRequestBodyUsageItem>,
+      );
 
   factory SubmitBillingDataRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitBillingDataRequestBody(
-    timestamp: sdkRequired<String>(json['timestamp'] as String?, 'timestamp'),
-    eod: sdkRequired<String>(json['eod'] as String?, 'eod'),
-    period: sdkRequired<SubmitBillingDataRequestBodyPeriod>(
-      json['period'] != null
-        ? SubmitBillingDataRequestBodyPeriod.fromJson(json['period'] as Map<String, dynamic>)
-        : null,
-      'period',
-    ),
-    billing: sdkRequired<SubmitBillingDataBodyBilling>(
-      json['billing'] != null ? SubmitBillingDataBodyBilling.fromJson(json['billing']) : null,
-      'billing',
-    ),
-    usage: sdkRequired<List<SubmitBillingDataRequestBodyUsageItem>>(
-      (json['usage'] as List?)?.map(
-        (e) => SubmitBillingDataRequestBodyUsageItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'usage',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          SubmitBillingDataRequestBody(
+            timestamp:
+                sdkRequired<String>(json['timestamp'] as String?, 'timestamp'),
+            eod: sdkRequired<String>(json['eod'] as String?, 'eod'),
+            period: sdkRequired<SubmitBillingDataRequestBodyPeriod>(
+              json['period'] != null
+                  ? SubmitBillingDataRequestBodyPeriod.fromJson(
+                      json['period'] as Map<String, dynamic>)
+                  : null,
+              'period',
+            ),
+            billing: sdkRequired<SubmitBillingDataBodyBilling>(
+              json['billing'] != null
+                  ? SubmitBillingDataBodyBilling.fromJson(json['billing'])
+                  : null,
+              'billing',
+            ),
+            usage: sdkRequired<List<SubmitBillingDataRequestBodyUsageItem>>(
+              (json['usage'] as List?)
+                  ?.map((e) => SubmitBillingDataRequestBodyUsageItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'usage',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'timestamp': timestamp,
-    'eod': eod,
-    'period': period.toJson(),
-    'billing': billing.toJson(),
-    'usage': usage.map((item) => item.toJson()).toList(),
-  };
+        'timestamp': timestamp,
+        'eod': eod,
+        'period': period.toJson(),
+        'billing': billing.toJson(),
+        'usage': usage.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Subscription period for this billing cycle.
@@ -169,46 +213,56 @@ class SubmitInvoiceRequestBodyPeriod implements SdkJsonModel {
   final String start;
   final String end;
 
-  const SubmitInvoiceRequestBodyPeriod({required this.start, required this.end});
+  const SubmitInvoiceRequestBodyPeriod(
+      {required this.start, required this.end});
 
-  SubmitInvoiceRequestBodyPeriod Function({String start, String end}) get copyWith => _copyWith;
+  SubmitInvoiceRequestBodyPeriod Function({String start, String end})
+      get copyWith => _copyWith;
 
   SubmitInvoiceRequestBodyPeriod _copyWith({
     Object? start = sdkOmittedValue,
     Object? end = sdkOmittedValue,
-  }) => SubmitInvoiceRequestBodyPeriod(
-    start: identical(start, sdkOmittedValue) ? this.start : start as String,
-    end: identical(end, sdkOmittedValue) ? this.end : end as String,
-  );
+  }) =>
+      SubmitInvoiceRequestBodyPeriod(
+        start: identical(start, sdkOmittedValue) ? this.start : start as String,
+        end: identical(end, sdkOmittedValue) ? this.end : end as String,
+      );
 
   factory SubmitInvoiceRequestBodyPeriod.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitInvoiceRequestBodyPeriod(
-    start: sdkRequired<String>(json['start'] as String?, 'start'),
-    end: sdkRequired<String>(json['end'] as String?, 'end'),
-  ), json);
+      sdkKeepRawJson(
+          SubmitInvoiceRequestBodyPeriod(
+            start: sdkRequired<String>(json['start'] as String?, 'start'),
+            end: sdkRequired<String>(json['end'] as String?, 'end'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'start': start,
-    'end': end,
-  };
+        'start': start,
+        'end': end,
+      };
 }
 
 class SubmitInvoiceRequestBodyItemsItem implements SdkJsonModel {
   /// Partner's resource ID.
   final String? resourceId;
+
   /// Partner's billing plan ID.
   final String billingPlanId;
+
   /// Start and end are only needed if different from the period's start/end.
   final String? start;
+
   /// Start and end are only needed if different from the period's start/end.
   final String? end;
   final String name;
   final String? details;
+
   /// Currency amount as a decimal string.
   final String price;
   final double quantity;
   final String units;
+
   /// Currency amount as a decimal string.
   final String total;
 
@@ -249,59 +303,78 @@ class SubmitInvoiceRequestBodyItemsItem implements SdkJsonModel {
     Object? quantity = sdkOmittedValue,
     Object? units = sdkOmittedValue,
     Object? total = sdkOmittedValue,
-  }) => SubmitInvoiceRequestBodyItemsItem(
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String,
-    start: identical(start, sdkOmittedValue) ? this.start : start as String?,
-    end: identical(end, sdkOmittedValue) ? this.end : end as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as String?,
-    price: identical(price, sdkOmittedValue) ? this.price : price as String,
-    quantity: identical(quantity, sdkOmittedValue) ? this.quantity : quantity as double,
-    units: identical(units, sdkOmittedValue) ? this.units : units as String,
-    total: identical(total, sdkOmittedValue) ? this.total : total as String,
-  );
+  }) =>
+      SubmitInvoiceRequestBodyItemsItem(
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String,
+        start:
+            identical(start, sdkOmittedValue) ? this.start : start as String?,
+        end: identical(end, sdkOmittedValue) ? this.end : end as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as String?,
+        price: identical(price, sdkOmittedValue) ? this.price : price as String,
+        quantity: identical(quantity, sdkOmittedValue)
+            ? this.quantity
+            : quantity as double,
+        units: identical(units, sdkOmittedValue) ? this.units : units as String,
+        total: identical(total, sdkOmittedValue) ? this.total : total as String,
+      );
 
-  factory SubmitInvoiceRequestBodyItemsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitInvoiceRequestBodyItemsItem(
-    resourceId: json['resourceId'] as String?,
-    billingPlanId: sdkRequired<String>(json['billingPlanId'] as String?, 'billingPlanId'),
-    start: json['start'] as String?,
-    end: json['end'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    details: json['details'] as String?,
-    price: sdkRequired<String>(json['price'] as String?, 'price'),
-    quantity: sdkRequired<double>((json['quantity'] as num?)?.toDouble(), 'quantity'),
-    units: sdkRequired<String>(json['units'] as String?, 'units'),
-    total: sdkRequired<String>(json['total'] as String?, 'total'),
-  ), json);
+  factory SubmitInvoiceRequestBodyItemsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SubmitInvoiceRequestBodyItemsItem(
+            resourceId: json['resourceId'] as String?,
+            billingPlanId: sdkRequired<String>(
+                json['billingPlanId'] as String?, 'billingPlanId'),
+            start: json['start'] as String?,
+            end: json['end'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            details: json['details'] as String?,
+            price: sdkRequired<String>(json['price'] as String?, 'price'),
+            quantity: sdkRequired<double>(
+                (json['quantity'] as num?)?.toDouble(), 'quantity'),
+            units: sdkRequired<String>(json['units'] as String?, 'units'),
+            total: sdkRequired<String>(json['total'] as String?, 'total'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (resourceId case final value?) 'resourceId': value,
-    'billingPlanId': billingPlanId,
-    if (start case final value?) 'start': value,
-    if (end case final value?) 'end': value,
-    'name': name,
-    if (details case final value?) 'details': value,
-    'price': price,
-    'quantity': quantity,
-    'units': units,
-    'total': total,
-  };
+        if (resourceId case final value?) 'resourceId': value,
+        'billingPlanId': billingPlanId,
+        if (start case final value?) 'start': value,
+        if (end case final value?) 'end': value,
+        'name': name,
+        if (details case final value?) 'details': value,
+        'price': price,
+        'quantity': quantity,
+        'units': units,
+        'total': total,
+      };
 }
 
 class SubmitInvoiceRequestBodyDiscountsItem implements SdkJsonModel {
   /// Partner's resource ID.
   final String? resourceId;
+
   /// Partner's billing plan ID.
   final String billingPlanId;
+
   /// Start and end are only needed if different from the period's start/end.
   final String? start;
+
   /// Start and end are only needed if different from the period's start/end.
   final String? end;
   final String name;
   final String? details;
+
   /// Currency amount as a decimal string.
   final String amount;
 
@@ -333,37 +406,50 @@ class SubmitInvoiceRequestBodyDiscountsItem implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? details = sdkOmittedValue,
     Object? amount = sdkOmittedValue,
-  }) => SubmitInvoiceRequestBodyDiscountsItem(
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-    billingPlanId: identical(billingPlanId, sdkOmittedValue) ? this.billingPlanId : billingPlanId as String,
-    start: identical(start, sdkOmittedValue) ? this.start : start as String?,
-    end: identical(end, sdkOmittedValue) ? this.end : end as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    details: identical(details, sdkOmittedValue) ? this.details : details as String?,
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as String,
-  );
+  }) =>
+      SubmitInvoiceRequestBodyDiscountsItem(
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+        billingPlanId: identical(billingPlanId, sdkOmittedValue)
+            ? this.billingPlanId
+            : billingPlanId as String,
+        start:
+            identical(start, sdkOmittedValue) ? this.start : start as String?,
+        end: identical(end, sdkOmittedValue) ? this.end : end as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        details: identical(details, sdkOmittedValue)
+            ? this.details
+            : details as String?,
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as String,
+      );
 
-  factory SubmitInvoiceRequestBodyDiscountsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitInvoiceRequestBodyDiscountsItem(
-    resourceId: json['resourceId'] as String?,
-    billingPlanId: sdkRequired<String>(json['billingPlanId'] as String?, 'billingPlanId'),
-    start: json['start'] as String?,
-    end: json['end'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    details: json['details'] as String?,
-    amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
-  ), json);
+  factory SubmitInvoiceRequestBodyDiscountsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SubmitInvoiceRequestBodyDiscountsItem(
+            resourceId: json['resourceId'] as String?,
+            billingPlanId: sdkRequired<String>(
+                json['billingPlanId'] as String?, 'billingPlanId'),
+            start: json['start'] as String?,
+            end: json['end'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            details: json['details'] as String?,
+            amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (resourceId case final value?) 'resourceId': value,
-    'billingPlanId': billingPlanId,
-    if (start case final value?) 'start': value,
-    if (end case final value?) 'end': value,
-    'name': name,
-    if (details case final value?) 'details': value,
-    'amount': amount,
-  };
+        if (resourceId case final value?) 'resourceId': value,
+        'billingPlanId': billingPlanId,
+        if (start case final value?) 'start': value,
+        if (end case final value?) 'end': value,
+        'name': name,
+        if (details case final value?) 'details': value,
+        'amount': amount,
+      };
 }
 
 /// Test mode
@@ -381,20 +467,30 @@ class SubmitInvoiceRequestBodyTest implements SdkJsonModel {
   SubmitInvoiceRequestBodyTest _copyWith({
     Object? validate = sdkOmittedValue,
     Object? result = sdkOmittedValue,
-  }) => SubmitInvoiceRequestBodyTest(
-    validate: identical(validate, sdkOmittedValue) ? this.validate : validate as bool?,
-    result: identical(result, sdkOmittedValue) ? this.result : result as SubmitInvoiceRequestBodyTestResult?,
-  );
+  }) =>
+      SubmitInvoiceRequestBodyTest(
+        validate: identical(validate, sdkOmittedValue)
+            ? this.validate
+            : validate as bool?,
+        result: identical(result, sdkOmittedValue)
+            ? this.result
+            : result as SubmitInvoiceRequestBodyTestResult?,
+      );
 
   factory SubmitInvoiceRequestBodyTest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SubmitInvoiceRequestBodyTest(
-    validate: json['validate'] as bool?,
-    result: json['result'] != null ? SubmitInvoiceRequestBodyTestResult.fromJson(json['result'] as String) : null,
-  ), json);
+      sdkKeepRawJson(
+          SubmitInvoiceRequestBodyTest(
+            validate: json['validate'] as bool?,
+            result: json['result'] != null
+                ? SubmitInvoiceRequestBodyTestResult.fromJson(
+                    json['result'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (validate case final value?) 'validate': value,
-    if (result case final value?) 'result': value.toJson(),
-  };
+        if (validate case final value?) 'validate': value,
+        if (result case final value?) 'result': value.toJson(),
+      };
 }

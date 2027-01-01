@@ -7,10 +7,12 @@ part of 'connect.dart';
 class ConnectConnectorList implements SdkJsonModel {
   /// Connectors in this page.
   final List<ConnectConnector> connectors;
+
   /// Cursor for the next page.
   final ConnectPagination pagination;
 
-  const ConnectConnectorList({required this.connectors, required this.pagination});
+  const ConnectConnectorList(
+      {required this.connectors, required this.pagination});
 
   ConnectConnectorList Function({
     List<ConnectConnector> connectors,
@@ -20,37 +22,51 @@ class ConnectConnectorList implements SdkJsonModel {
   ConnectConnectorList _copyWith({
     Object? connectors = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ConnectConnectorList(
-    connectors: identical(connectors, sdkOmittedValue) ? this.connectors : connectors as List<ConnectConnector>,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as ConnectPagination,
-  );
+  }) =>
+      ConnectConnectorList(
+        connectors: identical(connectors, sdkOmittedValue)
+            ? this.connectors
+            : connectors as List<ConnectConnector>,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as ConnectPagination,
+      );
 
-  factory ConnectConnectorList.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectConnectorList(
-    connectors: sdkRequired<List<ConnectConnector>>(
-      (json['connectors'] as List?)?.map((e) => ConnectConnector.fromJson(e as Map<String, dynamic>)).toList(),
-      'connectors',
-    ),
-    pagination: sdkRequired<ConnectPagination>(
-      json['pagination'] != null ? ConnectPagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ConnectConnectorList.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorList(
+            connectors: sdkRequired<List<ConnectConnector>>(
+              (json['connectors'] as List?)
+                  ?.map((e) =>
+                      ConnectConnector.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'connectors',
+            ),
+            pagination: sdkRequired<ConnectPagination>(
+              json['pagination'] != null
+                  ? ConnectPagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectors': connectors.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'connectors': connectors.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 /// Sort by name in ascending order, or by creation or update time in descending order.
 final class ListConnectorsSort {
-
   final String value;
 
   const ListConnectorsSort._(this.value);
 
-  factory ListConnectorsSort.fromJson(String value) => ListConnectorsSort._(value);
+  factory ListConnectorsSort.fromJson(String value) =>
+      ListConnectorsSort._(value);
 
   static const name2 = ListConnectorsSort._('name');
   static const createdat = ListConnectorsSort._('createdAt');
@@ -58,10 +74,13 @@ final class ListConnectorsSort {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListConnectorsSort && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListConnectorsSort && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

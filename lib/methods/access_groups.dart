@@ -24,7 +24,8 @@ Future<ReadAccessGroupResponse> readAccessGroup(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'readAccessGroup',
-          fromJsonRaw: (value) => ReadAccessGroupResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ReadAccessGroupResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -64,7 +65,8 @@ Future<UpdateAccessGroupResponse> updateAccessGroup(ClientConfig config,
             'membersToRemove': SdkUtils.optional(membersToRemove)
           },
           operationId: 'updateAccessGroup',
-          fromJsonRaw: (value) => UpdateAccessGroupResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateAccessGroupResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -102,20 +104,21 @@ Future<void> deleteAccessGroup(ClientConfig config,
 /// [search] Search project members by their name, username, and email.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListAccessGroupMembersResponse>
-    listAccessGroupMembers(ClientConfig config,
-        {required String idOrName,
-        int? limit,
-        String? next,
-        String? search,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ListAccessGroupMembersResponse> listAccessGroupMembers(
+    ClientConfig config,
+    {required String idOrName,
+    int? limit,
+    String? next,
+    String? search,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ListAccessGroupMembersResponse>('GET',
+  return (await sdkRequest<ListAccessGroupMembersResponse>(
+          'GET',
           '/v1/access-groups/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/members',
           config: config,
@@ -127,7 +130,8 @@ Future<ListAccessGroupMembersResponse>
             'slug': slug
           },
           operationId: 'listAccessGroupMembers',
-          fromJsonRaw: (value) => ListAccessGroupMembersResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListAccessGroupMembersResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -212,7 +216,8 @@ Future<CreateAccessGroupResponse> createAccessGroup(ClientConfig config,
             'membersToAdd': SdkUtils.optional(membersToAdd)
           },
           operationId: 'createAccessGroup',
-          fromJsonRaw: (value) => CreateAccessGroupResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateAccessGroupResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -227,25 +232,27 @@ Future<CreateAccessGroupResponse> createAccessGroup(ClientConfig config,
 /// [next] Continuation cursor to retrieve the next page of results.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ListAccessGroupProjectsResponse>
-    listAccessGroupProjects(ClientConfig config,
-        {required String idOrName,
-        int? limit,
-        String? next,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<ListAccessGroupProjectsResponse> listAccessGroupProjects(
+    ClientConfig config,
+    {required String idOrName,
+    int? limit,
+    String? next,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   if (limit != null) {
     validateRange('limit', limit, min: 1, max: 100);
   }
 
-  return (await sdkRequest<ListAccessGroupProjectsResponse>('GET',
+  return (await sdkRequest<ListAccessGroupProjectsResponse>(
+          'GET',
           '/v1/access-groups/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/projects',
           config: config,
           query: {'limit': limit, 'next': next, 'teamId': teamId, 'slug': slug},
           operationId: 'listAccessGroupProjects',
-          fromJsonRaw: (value) => ListAccessGroupProjectsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ListAccessGroupProjectsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -259,17 +266,18 @@ Future<ListAccessGroupProjectsResponse>
 /// [role] The project role that will be added to this Access Group.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<CreateAccessGroupProjectResponse>
-    createAccessGroupProject(ClientConfig config,
-        {required String accessGroupIdOrName,
-        required String projectId,
-        required CreateAccessGroupProjectRequestBodyRole role,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<CreateAccessGroupProjectResponse> createAccessGroupProject(
+    ClientConfig config,
+    {required String accessGroupIdOrName,
+    required String projectId,
+    required CreateAccessGroupProjectRequestBodyRole role,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   validateLength('projectId', projectId, max: 256);
 
-  return (await sdkRequest<CreateAccessGroupProjectResponse>('POST',
+  return (await sdkRequest<CreateAccessGroupProjectResponse>(
+          'POST',
           '/v1/access-groups'
               '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
               '/projects',
@@ -277,7 +285,8 @@ Future<CreateAccessGroupProjectResponse>
           query: {'teamId': teamId, 'slug': slug},
           body: {'projectId': projectId, 'role': role},
           operationId: 'createAccessGroupProject',
-          fromJsonRaw: (value) => CreateAccessGroupProjectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateAccessGroupProjectResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -289,21 +298,23 @@ Future<CreateAccessGroupProjectResponse>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<ReadAccessGroupProjectResponse>
-    readAccessGroupProject(ClientConfig config,
-        {required String accessGroupIdOrName,
-        required String projectId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<ReadAccessGroupProjectResponse>('GET',
+Future<ReadAccessGroupProjectResponse> readAccessGroupProject(
+    ClientConfig config,
+    {required String accessGroupIdOrName,
+    required String projectId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<ReadAccessGroupProjectResponse>(
+          'GET',
           '/v1/access-groups'
               '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
               '/projects/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'readAccessGroupProject',
-          fromJsonRaw: (value) => ReadAccessGroupProjectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ReadAccessGroupProjectResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -316,15 +327,16 @@ Future<ReadAccessGroupProjectResponse>
 /// [role] The project role that will be added to this Access Group.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<UpdateAccessGroupProjectResponse>
-    updateAccessGroupProject(ClientConfig config,
-        {required String accessGroupIdOrName,
-        required String projectId,
-        required UpdateAccessGroupProjectRequestBodyRole role,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateAccessGroupProjectResponse>('PATCH',
+Future<UpdateAccessGroupProjectResponse> updateAccessGroupProject(
+    ClientConfig config,
+    {required String accessGroupIdOrName,
+    required String projectId,
+    required UpdateAccessGroupProjectRequestBodyRole role,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<UpdateAccessGroupProjectResponse>(
+          'PATCH',
           '/v1/access-groups'
               '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
               '/projects/${SdkUtils.pathSegment('projectId', projectId)}',
@@ -332,7 +344,8 @@ Future<UpdateAccessGroupProjectResponse>
           query: {'teamId': teamId, 'slug': slug},
           body: {'role': role},
           operationId: 'updateAccessGroupProject',
-          fromJsonRaw: (value) => UpdateAccessGroupProjectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateAccessGroupProjectResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -350,7 +363,8 @@ Future<void> deleteAccessGroupProject(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/access-groups'
               '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
               '/projects/${SdkUtils.pathSegment('projectId', projectId)}',

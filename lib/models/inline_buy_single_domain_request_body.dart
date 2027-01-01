@@ -10,13 +10,16 @@ class BuySingleDomainRequestBody implements SdkJsonModel {
   /// domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/update-auto-renew-for-a-domain)
   /// endpoint.
   final bool autoRenew;
+
   /// The number of years to purchase the domain for.
   final double years;
   final double expectedPrice;
+
   /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact
   /// info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema)
   /// endpoint to retrieve the required fields.
   final BuySingleDomainRequestBodyContactInformation contactInformation;
+
   /// The language code for the domain. For punycode domains, this must be provided. The list of supported language
   /// codes for a TLD can be retrieved from the [Get
   /// TLD](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-tld) endpoint.
@@ -44,45 +47,64 @@ class BuySingleDomainRequestBody implements SdkJsonModel {
     Object? expectedPrice = sdkOmittedValue,
     Object? contactInformation = sdkOmittedValue,
     Object? languageCode = sdkOmittedValue,
-  }) => BuySingleDomainRequestBody(
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as bool,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    expectedPrice: identical(expectedPrice, sdkOmittedValue) ? this.expectedPrice : expectedPrice as double,
-    contactInformation: identical(
-      contactInformation,
-      sdkOmittedValue,
-    ) ? this.contactInformation : contactInformation as BuySingleDomainRequestBodyContactInformation,
-    languageCode: identical(languageCode, sdkOmittedValue) ? this.languageCode : languageCode as String?,
-  );
+  }) =>
+      BuySingleDomainRequestBody(
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as bool,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        expectedPrice: identical(expectedPrice, sdkOmittedValue)
+            ? this.expectedPrice
+            : expectedPrice as double,
+        contactInformation: identical(
+          contactInformation,
+          sdkOmittedValue,
+        )
+            ? this.contactInformation
+            : contactInformation
+                as BuySingleDomainRequestBodyContactInformation,
+        languageCode: identical(languageCode, sdkOmittedValue)
+            ? this.languageCode
+            : languageCode as String?,
+      );
 
-  factory BuySingleDomainRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BuySingleDomainRequestBody(
-    autoRenew: sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    expectedPrice: sdkRequired<double>((json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
-    contactInformation: sdkRequired<BuySingleDomainRequestBodyContactInformation>(
-      json['contactInformation'] != null ? BuySingleDomainRequestBodyContactInformation.fromJson(
-        json['contactInformation'] as Map<String, dynamic>
-      ) : null,
-      'contactInformation',
-    ),
-    languageCode: json['languageCode'] as String?,
-  ), json);
+  factory BuySingleDomainRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuySingleDomainRequestBody(
+            autoRenew:
+                sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            expectedPrice: sdkRequired<double>(
+                (json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
+            contactInformation:
+                sdkRequired<BuySingleDomainRequestBodyContactInformation>(
+              json['contactInformation'] != null
+                  ? BuySingleDomainRequestBodyContactInformation.fromJson(
+                      json['contactInformation'] as Map<String, dynamic>)
+                  : null,
+              'contactInformation',
+            ),
+            languageCode: json['languageCode'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'autoRenew': autoRenew,
-    'years': years,
-    'expectedPrice': expectedPrice,
-    'contactInformation': contactInformation.toJson(),
-    if (languageCode case final value?) 'languageCode': value,
-  };
+        'autoRenew': autoRenew,
+        'years': years,
+        'expectedPrice': expectedPrice,
+        'contactInformation': contactInformation.toJson(),
+        if (languageCode case final value?) 'languageCode': value,
+      };
 }
 
 class BuySingleDomainResponseLinksValue implements SdkJsonModel {
   final String href;
   final BuySingleDomainResponseLinksValueMethod method;
 
-  const BuySingleDomainResponseLinksValue({required this.href, required this.method});
+  const BuySingleDomainResponseLinksValue(
+      {required this.href, required this.method});
 
   BuySingleDomainResponseLinksValue Function({
     String href,
@@ -92,25 +114,34 @@ class BuySingleDomainResponseLinksValue implements SdkJsonModel {
   BuySingleDomainResponseLinksValue _copyWith({
     Object? href = sdkOmittedValue,
     Object? method = sdkOmittedValue,
-  }) => BuySingleDomainResponseLinksValue(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String,
-    method: identical(method, sdkOmittedValue) ? this.method : method as BuySingleDomainResponseLinksValueMethod,
-  );
+  }) =>
+      BuySingleDomainResponseLinksValue(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String,
+        method: identical(method, sdkOmittedValue)
+            ? this.method
+            : method as BuySingleDomainResponseLinksValueMethod,
+      );
 
-  factory BuySingleDomainResponseLinksValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuySingleDomainResponseLinksValue(
-    href: sdkRequired<String>(json['href'] as String?, 'href'),
-    method: sdkRequired<BuySingleDomainResponseLinksValueMethod>(
-      json['method'] != null ? BuySingleDomainResponseLinksValueMethod.fromJson(json['method'] as String) : null,
-      'method',
-    ),
-  ), json);
+  factory BuySingleDomainResponseLinksValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuySingleDomainResponseLinksValue(
+            href: sdkRequired<String>(json['href'] as String?, 'href'),
+            method: sdkRequired<BuySingleDomainResponseLinksValueMethod>(
+              json['method'] != null
+                  ? BuySingleDomainResponseLinksValueMethod.fromJson(
+                      json['method'] as String)
+                  : null,
+              'method',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'href': href,
-    'method': method.toJson(),
-  };
+        'href': href,
+        'method': method.toJson(),
+      };
 }
 
 class BuySingleDomainResponse implements SdkJsonModel {
@@ -128,39 +159,54 @@ class BuySingleDomainResponse implements SdkJsonModel {
   BuySingleDomainResponse _copyWith({
     Object? orderId = sdkOmittedValue,
     Object? links = sdkOmittedValue,
-  }) => BuySingleDomainResponse(
-    orderId: identical(orderId, sdkOmittedValue) ? this.orderId : orderId as String,
-    links: identical(links, sdkOmittedValue) ? this.links : links as Map<String, BuySingleDomainResponseLinksValue>,
-  );
+  }) =>
+      BuySingleDomainResponse(
+        orderId: identical(orderId, sdkOmittedValue)
+            ? this.orderId
+            : orderId as String,
+        links: identical(links, sdkOmittedValue)
+            ? this.links
+            : links as Map<String, BuySingleDomainResponseLinksValue>,
+      );
 
-  factory BuySingleDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BuySingleDomainResponse(
-    orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
-    links: sdkRequired<Map<String, BuySingleDomainResponseLinksValue>>(
-      json['_links'] == null ? null : Map<String, dynamic>.from(json['_links'] as Map).map(
-        (key, value) => MapEntry(key, BuySingleDomainResponseLinksValue.fromJson(value as Map<String, dynamic>))
-      ),
-      '_links',
-    ),
-  ), json);
+  factory BuySingleDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuySingleDomainResponse(
+            orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
+            links: sdkRequired<Map<String, BuySingleDomainResponseLinksValue>>(
+              json['_links'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['_links'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          BuySingleDomainResponseLinksValue.fromJson(
+                              value as Map<String, dynamic>))),
+              '_links',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'orderId': orderId,
-    '_links': links.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'orderId': orderId,
+        '_links': links.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class BuyDomainsRequestBodyDomainsItem implements SdkJsonModel {
   /// A valid domain name
   final String domainName;
+
   /// Whether the domain should be auto-renewed before it expires. This can be configured later through the Vercel
   /// Dashboard or the [Update auto-renew for a
   /// domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/update-auto-renew-for-a-domain)
   /// endpoint.
   final bool autoRenew;
+
   /// The number of years to purchase the domain for.
   final double years;
   final double expectedPrice;
+
   /// The language code for the domain. For punycode domains, this must be provided. The list of supported language
   /// codes for a TLD can be retrieved from the [Get
   /// TLD](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-tld) endpoint.
@@ -188,31 +234,47 @@ class BuyDomainsRequestBodyDomainsItem implements SdkJsonModel {
     Object? years = sdkOmittedValue,
     Object? expectedPrice = sdkOmittedValue,
     Object? languageCode = sdkOmittedValue,
-  }) => BuyDomainsRequestBodyDomainsItem(
-    domainName: identical(domainName, sdkOmittedValue) ? this.domainName : domainName as String,
-    autoRenew: identical(autoRenew, sdkOmittedValue) ? this.autoRenew : autoRenew as bool,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    expectedPrice: identical(expectedPrice, sdkOmittedValue) ? this.expectedPrice : expectedPrice as double,
-    languageCode: identical(languageCode, sdkOmittedValue) ? this.languageCode : languageCode as String?,
-  );
+  }) =>
+      BuyDomainsRequestBodyDomainsItem(
+        domainName: identical(domainName, sdkOmittedValue)
+            ? this.domainName
+            : domainName as String,
+        autoRenew: identical(autoRenew, sdkOmittedValue)
+            ? this.autoRenew
+            : autoRenew as bool,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        expectedPrice: identical(expectedPrice, sdkOmittedValue)
+            ? this.expectedPrice
+            : expectedPrice as double,
+        languageCode: identical(languageCode, sdkOmittedValue)
+            ? this.languageCode
+            : languageCode as String?,
+      );
 
-  factory BuyDomainsRequestBodyDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyDomainsRequestBodyDomainsItem(
-    domainName: sdkRequired<String>(json['domainName'] as String?, 'domainName'),
-    autoRenew: sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    expectedPrice: sdkRequired<double>((json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
-    languageCode: json['languageCode'] as String?,
-  ), json);
+  factory BuyDomainsRequestBodyDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyDomainsRequestBodyDomainsItem(
+            domainName: sdkRequired<String>(
+                json['domainName'] as String?, 'domainName'),
+            autoRenew:
+                sdkRequired<bool>(json['autoRenew'] as bool?, 'autoRenew'),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            expectedPrice: sdkRequired<double>(
+                (json['expectedPrice'] as num?)?.toDouble(), 'expectedPrice'),
+            languageCode: json['languageCode'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domainName': domainName,
-    'autoRenew': autoRenew,
-    'years': years,
-    'expectedPrice': expectedPrice,
-    if (languageCode case final value?) 'languageCode': value,
-  };
+        'domainName': domainName,
+        'autoRenew': autoRenew,
+        'years': years,
+        'expectedPrice': expectedPrice,
+        if (languageCode case final value?) 'languageCode': value,
+      };
 }
 
 /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact info
@@ -221,26 +283,37 @@ class BuyDomainsRequestBodyDomainsItem implements SdkJsonModel {
 class BuyDomainsRequestBodyContactInformation implements SdkJsonModel {
   /// a non empty string
   final String firstName;
+
   /// a non empty string
   final String lastName;
+
   /// A valid RFC 5322 email address
   final String email;
+
   /// A valid E.164 phone number
   final String phone;
+
   /// a non empty string
   final String address1;
+
   /// a non empty string
   final String? address2;
+
   /// a non empty string
   final String city;
+
   /// a non empty string
   final String state;
+
   /// a non empty string
   final String zip;
+
   /// A valid ISO 3166-1 alpha-2 country code
   final String country;
+
   /// a non empty string
   final String? companyName;
+
   /// A valid E.164 phone number
   final String? fax;
   final Map<String, dynamic>? additional;
@@ -291,65 +364,90 @@ class BuyDomainsRequestBodyContactInformation implements SdkJsonModel {
     Object? companyName = sdkOmittedValue,
     Object? fax = sdkOmittedValue,
     Object? additional = sdkOmittedValue,
-  }) => BuyDomainsRequestBodyContactInformation(
-    firstName: identical(firstName, sdkOmittedValue) ? this.firstName : firstName as String,
-    lastName: identical(lastName, sdkOmittedValue) ? this.lastName : lastName as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
-    address1: identical(address1, sdkOmittedValue) ? this.address1 : address1 as String,
-    address2: identical(address2, sdkOmittedValue) ? this.address2 : address2 as String?,
-    city: identical(city, sdkOmittedValue) ? this.city : city as String,
-    state: identical(state, sdkOmittedValue) ? this.state : state as String,
-    zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
-    country: identical(country, sdkOmittedValue) ? this.country : country as String,
-    companyName: identical(companyName, sdkOmittedValue) ? this.companyName : companyName as String?,
-    fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
-    additional: identical(additional, sdkOmittedValue) ? this.additional : additional as Map<String, dynamic>?,
-  );
+  }) =>
+      BuyDomainsRequestBodyContactInformation(
+        firstName: identical(firstName, sdkOmittedValue)
+            ? this.firstName
+            : firstName as String,
+        lastName: identical(lastName, sdkOmittedValue)
+            ? this.lastName
+            : lastName as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        phone: identical(phone, sdkOmittedValue) ? this.phone : phone as String,
+        address1: identical(address1, sdkOmittedValue)
+            ? this.address1
+            : address1 as String,
+        address2: identical(address2, sdkOmittedValue)
+            ? this.address2
+            : address2 as String?,
+        city: identical(city, sdkOmittedValue) ? this.city : city as String,
+        state: identical(state, sdkOmittedValue) ? this.state : state as String,
+        zip: identical(zip, sdkOmittedValue) ? this.zip : zip as String,
+        country: identical(country, sdkOmittedValue)
+            ? this.country
+            : country as String,
+        companyName: identical(companyName, sdkOmittedValue)
+            ? this.companyName
+            : companyName as String?,
+        fax: identical(fax, sdkOmittedValue) ? this.fax : fax as String?,
+        additional: identical(additional, sdkOmittedValue)
+            ? this.additional
+            : additional as Map<String, dynamic>?,
+      );
 
-  factory BuyDomainsRequestBodyContactInformation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyDomainsRequestBodyContactInformation(
-    firstName: sdkRequired<String>(json['firstName'] as String?, 'firstName'),
-    lastName: sdkRequired<String>(json['lastName'] as String?, 'lastName'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
-    address1: sdkRequired<String>(json['address1'] as String?, 'address1'),
-    address2: json['address2'] as String?,
-    city: sdkRequired<String>(json['city'] as String?, 'city'),
-    state: sdkRequired<String>(json['state'] as String?, 'state'),
-    zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
-    country: sdkRequired<String>(json['country'] as String?, 'country'),
-    companyName: json['companyName'] as String?,
-    fax: json['fax'] as String?,
-    additional: json['additional'] == null ? null : json['additional'] as Map<String, dynamic>,
-  ), json);
+  factory BuyDomainsRequestBodyContactInformation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyDomainsRequestBodyContactInformation(
+            firstName:
+                sdkRequired<String>(json['firstName'] as String?, 'firstName'),
+            lastName:
+                sdkRequired<String>(json['lastName'] as String?, 'lastName'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            phone: sdkRequired<String>(json['phone'] as String?, 'phone'),
+            address1:
+                sdkRequired<String>(json['address1'] as String?, 'address1'),
+            address2: json['address2'] as String?,
+            city: sdkRequired<String>(json['city'] as String?, 'city'),
+            state: sdkRequired<String>(json['state'] as String?, 'state'),
+            zip: sdkRequired<String>(json['zip'] as String?, 'zip'),
+            country: sdkRequired<String>(json['country'] as String?, 'country'),
+            companyName: json['companyName'] as String?,
+            fax: json['fax'] as String?,
+            additional: json['additional'] == null
+                ? null
+                : json['additional'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'firstName': firstName,
-    'lastName': lastName,
-    'email': email,
-    'phone': phone,
-    'address1': address1,
-    if (address2 case final value?) 'address2': value,
-    'city': city,
-    'state': state,
-    'zip': zip,
-    'country': country,
-    if (companyName case final value?) 'companyName': value,
-    if (fax case final value?) 'fax': value,
-    if (additional case final value?) 'additional': value,
-  };
+        'firstName': firstName,
+        'lastName': lastName,
+        'email': email,
+        'phone': phone,
+        'address1': address1,
+        if (address2 case final value?) 'address2': value,
+        'city': city,
+        'state': state,
+        'zip': zip,
+        'country': country,
+        if (companyName case final value?) 'companyName': value,
+        if (fax case final value?) 'fax': value,
+        if (additional case final value?) 'additional': value,
+      };
 }
 
 class BuyDomainsRequestBody implements SdkJsonModel {
   final List<BuyDomainsRequestBodyDomainsItem> domains;
+
   /// The contact information for the domain. Some TLDs require additional contact information. Use the [Get contact
   /// info schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema)
   /// endpoint to retrieve the required fields.
   final BuyDomainsRequestBodyContactInformation contactInformation;
 
-  const BuyDomainsRequestBody({required this.domains, required this.contactInformation});
+  const BuyDomainsRequestBody(
+      {required this.domains, required this.contactInformation});
 
   BuyDomainsRequestBody Function({
     List<BuyDomainsRequestBodyDomainsItem> domains,
@@ -359,41 +457,53 @@ class BuyDomainsRequestBody implements SdkJsonModel {
   BuyDomainsRequestBody _copyWith({
     Object? domains = sdkOmittedValue,
     Object? contactInformation = sdkOmittedValue,
-  }) => BuyDomainsRequestBody(
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as List<BuyDomainsRequestBodyDomainsItem>,
-    contactInformation: identical(
-      contactInformation,
-      sdkOmittedValue,
-    ) ? this.contactInformation : contactInformation as BuyDomainsRequestBodyContactInformation,
-  );
+  }) =>
+      BuyDomainsRequestBody(
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as List<BuyDomainsRequestBodyDomainsItem>,
+        contactInformation: identical(
+          contactInformation,
+          sdkOmittedValue,
+        )
+            ? this.contactInformation
+            : contactInformation as BuyDomainsRequestBodyContactInformation,
+      );
 
-  factory BuyDomainsRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BuyDomainsRequestBody(
-    domains: sdkRequired<List<BuyDomainsRequestBodyDomainsItem>>(
-      (json['domains'] as List?)?.map(
-        (e) => BuyDomainsRequestBodyDomainsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'domains',
-    ),
-    contactInformation: sdkRequired<BuyDomainsRequestBodyContactInformation>(
-      json['contactInformation'] != null ? BuyDomainsRequestBodyContactInformation.fromJson(
-        json['contactInformation'] as Map<String, dynamic>
-      ) : null,
-      'contactInformation',
-    ),
-  ), json);
+  factory BuyDomainsRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyDomainsRequestBody(
+            domains: sdkRequired<List<BuyDomainsRequestBodyDomainsItem>>(
+              (json['domains'] as List?)
+                  ?.map((e) => BuyDomainsRequestBodyDomainsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'domains',
+            ),
+            contactInformation:
+                sdkRequired<BuyDomainsRequestBodyContactInformation>(
+              json['contactInformation'] != null
+                  ? BuyDomainsRequestBodyContactInformation.fromJson(
+                      json['contactInformation'] as Map<String, dynamic>)
+                  : null,
+              'contactInformation',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domains': domains.map((item) => item.toJson()).toList(),
-    'contactInformation': contactInformation.toJson(),
-  };
+        'domains': domains.map((item) => item.toJson()).toList(),
+        'contactInformation': contactInformation.toJson(),
+      };
 }
 
 class BuyDomainsResponseLinksValue implements SdkJsonModel {
   final String href;
   final BuyDomainsResponseLinksValueMethod method;
 
-  const BuyDomainsResponseLinksValue({required this.href, required this.method});
+  const BuyDomainsResponseLinksValue(
+      {required this.href, required this.method});
 
   BuyDomainsResponseLinksValue Function({
     String href,
@@ -403,25 +513,33 @@ class BuyDomainsResponseLinksValue implements SdkJsonModel {
   BuyDomainsResponseLinksValue _copyWith({
     Object? href = sdkOmittedValue,
     Object? method = sdkOmittedValue,
-  }) => BuyDomainsResponseLinksValue(
-    href: identical(href, sdkOmittedValue) ? this.href : href as String,
-    method: identical(method, sdkOmittedValue) ? this.method : method as BuyDomainsResponseLinksValueMethod,
-  );
+  }) =>
+      BuyDomainsResponseLinksValue(
+        href: identical(href, sdkOmittedValue) ? this.href : href as String,
+        method: identical(method, sdkOmittedValue)
+            ? this.method
+            : method as BuyDomainsResponseLinksValueMethod,
+      );
 
   factory BuyDomainsResponseLinksValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(BuyDomainsResponseLinksValue(
-    href: sdkRequired<String>(json['href'] as String?, 'href'),
-    method: sdkRequired<BuyDomainsResponseLinksValueMethod>(
-      json['method'] != null ? BuyDomainsResponseLinksValueMethod.fromJson(json['method'] as String) : null,
-      'method',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          BuyDomainsResponseLinksValue(
+            href: sdkRequired<String>(json['href'] as String?, 'href'),
+            method: sdkRequired<BuyDomainsResponseLinksValueMethod>(
+              json['method'] != null
+                  ? BuyDomainsResponseLinksValueMethod.fromJson(
+                      json['method'] as String)
+                  : null,
+              'method',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'href': href,
-    'method': method.toJson(),
-  };
+        'href': href,
+        'method': method.toJson(),
+      };
 }
 
 class BuyDomainsResponse implements SdkJsonModel {
@@ -439,24 +557,36 @@ class BuyDomainsResponse implements SdkJsonModel {
   BuyDomainsResponse _copyWith({
     Object? orderId = sdkOmittedValue,
     Object? links = sdkOmittedValue,
-  }) => BuyDomainsResponse(
-    orderId: identical(orderId, sdkOmittedValue) ? this.orderId : orderId as String,
-    links: identical(links, sdkOmittedValue) ? this.links : links as Map<String, BuyDomainsResponseLinksValue>,
-  );
+  }) =>
+      BuyDomainsResponse(
+        orderId: identical(orderId, sdkOmittedValue)
+            ? this.orderId
+            : orderId as String,
+        links: identical(links, sdkOmittedValue)
+            ? this.links
+            : links as Map<String, BuyDomainsResponseLinksValue>,
+      );
 
-  factory BuyDomainsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(BuyDomainsResponse(
-    orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
-    links: sdkRequired<Map<String, BuyDomainsResponseLinksValue>>(
-      json['_links'] == null ? null : Map<String, dynamic>.from(json['_links'] as Map).map(
-        (key, value) => MapEntry(key, BuyDomainsResponseLinksValue.fromJson(value as Map<String, dynamic>))
-      ),
-      '_links',
-    ),
-  ), json);
+  factory BuyDomainsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          BuyDomainsResponse(
+            orderId: sdkRequired<String>(json['orderId'] as String?, 'orderId'),
+            links: sdkRequired<Map<String, BuyDomainsResponseLinksValue>>(
+              json['_links'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['_links'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          BuyDomainsResponseLinksValue.fromJson(
+                              value as Map<String, dynamic>))),
+              '_links',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'orderId': orderId,
-    '_links': links.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        'orderId': orderId,
+        '_links': links.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }

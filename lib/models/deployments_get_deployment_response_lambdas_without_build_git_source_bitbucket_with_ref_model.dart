@@ -4,22 +4,29 @@
 part of 'deployments_get_deployment_response.dart';
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucketWithRefModel
-  extends GetDeploymentResponseLambdasWithoutBuildGitSource {
+    extends GetDeploymentResponseLambdasWithoutBuildGitSource {
   final GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucketWithRef value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucketWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucketWithRefModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceVercelWithOrgModel
-  extends GetDeploymentResponseLambdasWithoutBuildGitSource {
+    extends GetDeploymentResponseLambdasWithoutBuildGitSource {
   final GetDeploymentResponseLambdasWithoutBuildGitSourceVercelWithOrg value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceVercelWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceVercelWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOriginWithOwnerModel
-  extends GetDeploymentResponseLambdasWithoutBuildGitSource {
-  final GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOriginWithOwner value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOriginWithOwnerModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDeploymentResponseLambdasWithoutBuildGitSource {
+  final GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOriginWithOwner
+      value;
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceCursorOriginWithOwnerModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

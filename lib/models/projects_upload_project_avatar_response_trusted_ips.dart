@@ -3,11 +3,13 @@
 
 part of 'projects_upload.dart';
 
-class UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
+class UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
-  const UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem({this.note, required this.value});
+  const UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
+      {this.note, required this.value});
 
   UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem Function({
     String? note,
@@ -17,28 +19,36 @@ class UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem implements
   UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-class UploadProjectAvatarResponseTrustedIpsWithAddresses implements SdkJsonModel {
-  final List<UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem> addresses;
-  final UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType deploymentType;
-  final UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode protectionMode;
+class UploadProjectAvatarResponseTrustedIpsWithAddresses
+    implements SdkJsonModel {
+  final List<UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>
+      addresses;
+  final UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType
+      deploymentType;
+  final UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode
+      protectionMode;
 
   const UploadProjectAvatarResponseTrustedIpsWithAddresses({
     required this.addresses,
@@ -47,123 +57,163 @@ class UploadProjectAvatarResponseTrustedIpsWithAddresses implements SdkJsonModel
   });
 
   UploadProjectAvatarResponseTrustedIpsWithAddresses Function({
-    List<UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem> addresses,
-    UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType deploymentType,
-    UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode protectionMode,
+    List<UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>
+        addresses,
+    UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType
+        deploymentType,
+    UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode
+        protectionMode,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseTrustedIpsWithAddresses _copyWith({
     Object? addresses = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
     Object? protectionMode = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseTrustedIpsWithAddresses(
-    addresses: identical(
-      addresses,
-      sdkOmittedValue,
-    ) ? this.addresses : addresses as List<UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType,
-    protectionMode: identical(
-      protectionMode,
-      sdkOmittedValue,
-    ) ? this.protectionMode : protectionMode as UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode,
-  );
+  }) =>
+      UploadProjectAvatarResponseTrustedIpsWithAddresses(
+        addresses: identical(
+          addresses,
+          sdkOmittedValue,
+        )
+            ? this.addresses
+            : addresses as List<
+                UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType,
+        protectionMode: identical(
+          protectionMode,
+          sdkOmittedValue,
+        )
+            ? this.protectionMode
+            : protectionMode
+                as UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode,
+      );
 
-  factory UploadProjectAvatarResponseTrustedIpsWithAddresses.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedIpsWithAddresses(
-    addresses: sdkRequired<List<UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>>(
-      (json['addresses'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'addresses',
-    ),
-    deploymentType: sdkRequired<UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType>(
-      json['deploymentType'] != null
-        ? UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-    protectionMode: sdkRequired<UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode>(
-      json['protectionMode'] != null
-        ? UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode.fromJson(json['protectionMode'] as String)
-        : null,
-      'protectionMode',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedIpsWithAddresses.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedIpsWithAddresses(
+            addresses: sdkRequired<
+                List<
+                    UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>>(
+              (json['addresses'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseTrustedIpsWithAddressesAddressesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'addresses',
+            ),
+            deploymentType: sdkRequired<
+                UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType>(
+              json['deploymentType'] != null
+                  ? UploadProjectAvatarResponseTrustedIpsWithAddressesDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+            protectionMode: sdkRequired<
+                UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode>(
+              json['protectionMode'] != null
+                  ? UploadProjectAvatarResponseTrustedIpsWithAddressesProtectionMode
+                      .fromJson(json['protectionMode'] as String)
+                  : null,
+              'protectionMode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'addresses': addresses.map((item) => item.toJson()).toList(),
-    'deploymentType': deploymentType.toJson(),
-    'protectionMode': protectionMode.toJson(),
-  };
+        'addresses': addresses.map((item) => item.toJson()).toList(),
+        'deploymentType': deploymentType.toJson(),
+        'protectionMode': protectionMode.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType implements SdkJsonModel {
-  final UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType;
+class UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+      deploymentType;
 
-  const UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType({required this.deploymentType});
+  const UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
+      {required this.deploymentType});
 
-  UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType Function({
-    UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType Function(
+      {UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
-  );
+  UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
+      );
 
-  factory UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: sdkRequired<UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
-      json['deploymentType'] != null
-        ? UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
+            deploymentType: sdkRequired<
+                UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
+              json['deploymentType'] != null
+                  ? UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 sealed class UploadProjectAvatarResponseTrustedIps extends SdkUnion {
   const UploadProjectAvatarResponseTrustedIps();
   factory UploadProjectAvatarResponseTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseTrustedIps>(json, [
+      final closest =
+          sdkClosestMember<UploadProjectAvatarResponseTrustedIps>(json, [
         () => UploadProjectAvatarResponseTrustedIpsWithAddressesModel(
-          UploadProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json)
-        ),
+            UploadProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json)),
         () => UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(
-          UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(json)
-        ),
+            UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UploadProjectAvatarResponseTrustedIps");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseTrustedIps");
   }
 }
 
-final class UploadProjectAvatarResponseTrustedIpsWithAddressesModel extends UploadProjectAvatarResponseTrustedIps {
+final class UploadProjectAvatarResponseTrustedIpsWithAddressesModel
+    extends UploadProjectAvatarResponseTrustedIps {
   final UploadProjectAvatarResponseTrustedIpsWithAddresses value;
   const UploadProjectAvatarResponseTrustedIpsWithAddressesModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel
-  extends UploadProjectAvatarResponseTrustedIps {
+    extends UploadProjectAvatarResponseTrustedIps {
   final UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentType value;
-  const UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

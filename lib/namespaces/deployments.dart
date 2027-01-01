@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class DeploymentsNamespace {
   final ClientConfig _config;
   DeploymentsNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves build logs and events for a deployment, either as JSON or as a live stream. Use `idOrUrl` to identify
   /// the deployment and `name` to select a build; use `since`, `until`, and `statusCode` to filter events. Set `follow`
   /// to `1` to receive live events as they happen.
@@ -108,7 +109,8 @@ class DeploymentsNamespace {
   Future<CreateDeploymentResponse> create(
       {required String name,
       CreateDeploymentForceNew? forceNew,
-      CreateDeploymentSkipAutoDetectionConfirmation? skipAutoDetectionConfirmation,
+      CreateDeploymentSkipAutoDetectionConfirmation?
+          skipAutoDetectionConfirmation,
       String? teamId,
       String? slug,
       CreateDeploymentRequestBodyBuildMachine? buildMachine,
@@ -306,5 +308,4 @@ class DeploymentsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

@@ -7,26 +7,37 @@ part of 'sandboxes.dart';
 class Drive implements SdkJsonModel {
   /// The time when the drive was created, in milliseconds since the epoch.
   final double createdAt;
+
   /// Current sandbox name the drive is attached to, if any.
   final String? currentSandboxName;
+
   /// Current session ID the drive is attached to, if any.
   final String? currentSessionId;
+
   /// The unique drive ID.
   final String id;
+
   /// The maximum drive size in bytes.
   final double maxSizeBytes;
+
   /// The unique drive name within the project.
   final String name;
+
   /// The ID of the source drive when this drive is a fork.
   final String? parentDriveId;
+
   /// The project that owns the drive.
   final String projectId;
+
   /// The region where the drive is stored.
   final String region;
+
   /// The ID of the original drive at the root of this fork.
   final String? rootDriveId;
+
   /// The last time the drive was updated, in milliseconds since the epoch.
   final double updatedAt;
+
   /// Whether this drive is managed by v0 on the customer's behalf.
   final DriveV0? v0;
 
@@ -73,55 +84,79 @@ class Drive implements SdkJsonModel {
     Object? rootDriveId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? v0 = sdkOmittedValue,
-  }) => Drive(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    currentSandboxName: identical(
-      currentSandboxName,
-      sdkOmittedValue,
-    ) ? this.currentSandboxName : currentSandboxName as String?,
-    currentSessionId: identical(
-      currentSessionId,
-      sdkOmittedValue,
-    ) ? this.currentSessionId : currentSessionId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    maxSizeBytes: identical(maxSizeBytes, sdkOmittedValue) ? this.maxSizeBytes : maxSizeBytes as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    parentDriveId: identical(parentDriveId, sdkOmittedValue) ? this.parentDriveId : parentDriveId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String,
-    rootDriveId: identical(rootDriveId, sdkOmittedValue) ? this.rootDriveId : rootDriveId as String?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as DriveV0?,
-  );
+  }) =>
+      Drive(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        currentSandboxName: identical(
+          currentSandboxName,
+          sdkOmittedValue,
+        )
+            ? this.currentSandboxName
+            : currentSandboxName as String?,
+        currentSessionId: identical(
+          currentSessionId,
+          sdkOmittedValue,
+        )
+            ? this.currentSessionId
+            : currentSessionId as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        maxSizeBytes: identical(maxSizeBytes, sdkOmittedValue)
+            ? this.maxSizeBytes
+            : maxSizeBytes as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        parentDriveId: identical(parentDriveId, sdkOmittedValue)
+            ? this.parentDriveId
+            : parentDriveId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        region:
+            identical(region, sdkOmittedValue) ? this.region : region as String,
+        rootDriveId: identical(rootDriveId, sdkOmittedValue)
+            ? this.rootDriveId
+            : rootDriveId as String?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        v0: identical(v0, sdkOmittedValue) ? this.v0 : v0 as DriveV0?,
+      );
 
-  factory Drive.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Drive(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    currentSandboxName: json['currentSandboxName'] as String?,
-    currentSessionId: json['currentSessionId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    maxSizeBytes: sdkRequired<double>((json['maxSizeBytes'] as num?)?.toDouble(), 'maxSizeBytes'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    parentDriveId: json['parentDriveId'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    region: sdkRequired<String>(json['region'] as String?, 'region'),
-    rootDriveId: json['rootDriveId'] as String?,
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    v0: json['v0'] != null ? DriveV0.fromJson(json['v0'] as bool) : null,
-  ), json);
+  factory Drive.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Drive(
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        currentSandboxName: json['currentSandboxName'] as String?,
+        currentSessionId: json['currentSessionId'] as String?,
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        maxSizeBytes: sdkRequired<double>(
+            (json['maxSizeBytes'] as num?)?.toDouble(), 'maxSizeBytes'),
+        name: sdkRequired<String>(json['name'] as String?, 'name'),
+        parentDriveId: json['parentDriveId'] as String?,
+        projectId:
+            sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+        region: sdkRequired<String>(json['region'] as String?, 'region'),
+        rootDriveId: json['rootDriveId'] as String?,
+        updatedAt: sdkRequired<double>(
+            (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+        v0: json['v0'] != null ? DriveV0.fromJson(json['v0'] as bool) : null,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (currentSandboxName case final value?) 'currentSandboxName': value,
-    if (currentSessionId case final value?) 'currentSessionId': value,
-    'id': id,
-    'maxSizeBytes': maxSizeBytes,
-    'name': name,
-    if (parentDriveId case final value?) 'parentDriveId': value,
-    'projectId': projectId,
-    'region': region,
-    if (rootDriveId case final value?) 'rootDriveId': value,
-    'updatedAt': updatedAt,
-    if (v0 case final value?) 'v0': value.toJson(),
-  };
+        'createdAt': createdAt,
+        if (currentSandboxName case final value?) 'currentSandboxName': value,
+        if (currentSessionId case final value?) 'currentSessionId': value,
+        'id': id,
+        'maxSizeBytes': maxSizeBytes,
+        'name': name,
+        if (parentDriveId case final value?) 'parentDriveId': value,
+        'projectId': projectId,
+        'region': region,
+        if (rootDriveId case final value?) 'rootDriveId': value,
+        'updatedAt': updatedAt,
+        if (v0 case final value?) 'v0': value.toJson(),
+      };
 }

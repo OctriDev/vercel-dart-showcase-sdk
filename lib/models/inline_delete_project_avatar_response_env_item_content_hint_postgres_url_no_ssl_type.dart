@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType: $value');
+      case 'postgres-url-no-ssl':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -27,18 +34,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType {
 enum DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -49,18 +61,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType {
 enum DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -71,18 +88,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType {
 enum DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -93,18 +115,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType {
 enum DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -115,18 +142,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType 
 enum DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -137,16 +169,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType {
 enum DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-store-id': return DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType: $value');
+      case 'blob-store-id':
+        return DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -157,18 +196,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintBlobStoreIdType {
 enum DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 
@@ -179,16 +223,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url': return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType: $value');
+      case 'postgres-url':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -199,18 +250,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType {
   postgresUrlNonPooling;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType: $value'
-      );
+      case 'postgres-url-non-pooling':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 
@@ -221,18 +277,23 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingType {
 enum DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType fromJson(String value) {
+  static DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-prisma-url': return DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError(
-        'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType: $value'
-      );
+      case 'postgres-prisma-url':
+        return DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -241,72 +302,90 @@ enum DeleteProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlType {
 }
 
 final class DeleteProjectAvatarResponseEnvItemTargetItem {
-
   final String value;
 
   const DeleteProjectAvatarResponseEnvItemTargetItem._(this.value);
 
   factory DeleteProjectAvatarResponseEnvItemTargetItem.fromJson(String value) =>
-    DeleteProjectAvatarResponseEnvItemTargetItem._(value);
+      DeleteProjectAvatarResponseEnvItemTargetItem._(value);
 
-  static const development = DeleteProjectAvatarResponseEnvItemTargetItem._('development');
-  static const preview = DeleteProjectAvatarResponseEnvItemTargetItem._('preview');
-  static const production = DeleteProjectAvatarResponseEnvItemTargetItem._('production');
+  static const development =
+      DeleteProjectAvatarResponseEnvItemTargetItem._('development');
+  static const preview =
+      DeleteProjectAvatarResponseEnvItemTargetItem._('preview');
+  static const production =
+      DeleteProjectAvatarResponseEnvItemTargetItem._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseEnvItemTargetItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseEnvItemTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseEnvItemTargetPreset {
-
   final String value;
 
   const DeleteProjectAvatarResponseEnvItemTargetPreset._(this.value);
 
-  factory DeleteProjectAvatarResponseEnvItemTargetPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseEnvItemTargetPreset._(value);
+  factory DeleteProjectAvatarResponseEnvItemTargetPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseEnvItemTargetPreset._(value);
 
-  static const development = DeleteProjectAvatarResponseEnvItemTargetPreset._('development');
-  static const preview = DeleteProjectAvatarResponseEnvItemTargetPreset._('preview');
-  static const production = DeleteProjectAvatarResponseEnvItemTargetPreset._('production');
+  static const development =
+      DeleteProjectAvatarResponseEnvItemTargetPreset._('development');
+  static const preview =
+      DeleteProjectAvatarResponseEnvItemTargetPreset._('preview');
+  static const production =
+      DeleteProjectAvatarResponseEnvItemTargetPreset._('production');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseEnvItemTargetPreset && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction {
-
-  final String value;
-
-  const DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction._(this.value);
-
-  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction.fromJson(String value) =>
-    DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction._(value);
-
-  static const blockLegalCwc = DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction._('block_legal_cwc');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction && other.value == value;
+      other is DeleteProjectAvatarResponseEnvItemTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction {
+  final String value;
+
+  const DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction._(
+      this.value);
+
+  factory DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction._(
+          value);
+
+  static const blockLegalCwc =
+      DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction._(
+          'block_legal_cwc');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is DeleteProjectAvatarResponseInternalRoutesItemWithHasMitigateAction &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }

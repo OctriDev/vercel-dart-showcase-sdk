@@ -9,7 +9,8 @@ class UserEventPayloadWithOptionalEmailAndUsername implements SdkJsonModel {
   final String? email;
   final String? username;
 
-  const UserEventPayloadWithOptionalEmailAndUsername({this.alias, this.email, this.username});
+  const UserEventPayloadWithOptionalEmailAndUsername(
+      {this.alias, this.email, this.username});
 
   UserEventPayloadWithOptionalEmailAndUsername Function({
     String? alias,
@@ -21,25 +22,33 @@ class UserEventPayloadWithOptionalEmailAndUsername implements SdkJsonModel {
     Object? alias = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalEmailAndUsername(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalEmailAndUsername(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithOptionalEmailAndUsername.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalEmailAndUsername(
-    alias: json['alias'] as String?,
-    email: json['email'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalEmailAndUsername.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalEmailAndUsername(
+            alias: json['alias'] as String?,
+            email: json['email'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (email case final value?) 'email': value,
-    if (username case final value?) 'username': value,
-  };
+        if (alias case final value?) 'alias': value,
+        if (email case final value?) 'email': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -48,21 +57,26 @@ class UserEventPayloadWithOnlyAlias implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyAlias({this.alias});
 
-  UserEventPayloadWithOnlyAlias Function({String? alias}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyAlias Function({String? alias}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithOnlyAlias _copyWith({Object? alias = sdkOmittedValue}) => UserEventPayloadWithOnlyAlias(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-  );
+  UserEventPayloadWithOnlyAlias _copyWith({Object? alias = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyAlias(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+      );
 
   factory UserEventPayloadWithOnlyAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAlias(
-    alias: json['alias'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAlias(
+            alias: json['alias'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-  };
+        if (alias case final value?) 'alias': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -72,27 +86,34 @@ class UserEventPayloadWithOnlyAliasAndEmail implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyAliasAndEmail({this.alias, this.email});
 
-  UserEventPayloadWithOnlyAliasAndEmail Function({String? alias, String? email}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyAliasAndEmail Function({String? alias, String? email})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyAliasAndEmail _copyWith({
     Object? alias = sdkOmittedValue,
     Object? email = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyAliasAndEmail(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyAliasAndEmail(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+      );
 
-  factory UserEventPayloadWithOnlyAliasAndEmail.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAliasAndEmail(
-    alias: json['alias'] as String?,
-    email: json['email'] as String?,
-  ), json);
+  factory UserEventPayloadWithOnlyAliasAndEmail.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAliasAndEmail(
+            alias: json['alias'] as String?,
+            email: json['email'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (email case final value?) 'email': value,
-  };
+        if (alias case final value?) 'alias': value,
+        if (email case final value?) 'email': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -102,7 +123,8 @@ class UserEventPayloadWithOptionalAliasIdAndProjectId implements SdkJsonModel {
   final String? projectId;
   final String? projectName;
 
-  const UserEventPayloadWithOptionalAliasIdAndProjectId({this.alias, this.aliasId, this.projectId, this.projectName});
+  const UserEventPayloadWithOptionalAliasIdAndProjectId(
+      {this.alias, this.aliasId, this.projectId, this.projectName});
 
   UserEventPayloadWithOptionalAliasIdAndProjectId Function({
     String? alias,
@@ -116,28 +138,39 @@ class UserEventPayloadWithOptionalAliasIdAndProjectId implements SdkJsonModel {
     Object? aliasId = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalAliasIdAndProjectId(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    aliasId: identical(aliasId, sdkOmittedValue) ? this.aliasId : aliasId as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalAliasIdAndProjectId(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        aliasId: identical(aliasId, sdkOmittedValue)
+            ? this.aliasId
+            : aliasId as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+      );
 
-  factory UserEventPayloadWithOptionalAliasIdAndProjectId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalAliasIdAndProjectId(
-    alias: json['alias'] as String?,
-    aliasId: json['aliasId'] as String?,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalAliasIdAndProjectId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalAliasIdAndProjectId(
+            alias: json['alias'] as String?,
+            aliasId: json['aliasId'] as String?,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasId case final value?) 'aliasId': value,
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasId case final value?) 'aliasId': value,
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -166,31 +199,45 @@ class UserEventPayloadWithActionRemoved implements SdkJsonModel {
     Object? alias = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithActionRemoved(
-    action: identical(action, sdkOmittedValue) ? this.action : action as UserEventPayloadWithActionRemovedAction,
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithActionRemoved(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UserEventPayloadWithActionRemovedAction,
+        alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithActionRemoved.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActionRemoved(
-    action: sdkRequired<UserEventPayloadWithActionRemovedAction>(
-      json['action'] != null ? UserEventPayloadWithActionRemovedAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
-    projectId: json['projectId'] as String?,
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithActionRemoved.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActionRemoved(
+            action: sdkRequired<UserEventPayloadWithActionRemovedAction>(
+              json['action'] != null
+                  ? UserEventPayloadWithActionRemovedAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
+            projectId: json['projectId'] as String?,
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'alias': alias,
-    if (projectId case final value?) 'projectId': value,
-    'projectName': projectName,
-  };
+        'action': action.toJson(),
+        'alias': alias,
+        if (projectId case final value?) 'projectId': value,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -198,7 +245,8 @@ class UserEventPayloadWithOnlyAliasAndDeploymentUrl implements SdkJsonModel {
   final String alias;
   final String deploymentUrl;
 
-  const UserEventPayloadWithOnlyAliasAndDeploymentUrl({required this.alias, required this.deploymentUrl});
+  const UserEventPayloadWithOnlyAliasAndDeploymentUrl(
+      {required this.alias, required this.deploymentUrl});
 
   UserEventPayloadWithOnlyAliasAndDeploymentUrl Function({
     String alias,
@@ -208,31 +256,40 @@ class UserEventPayloadWithOnlyAliasAndDeploymentUrl implements SdkJsonModel {
   UserEventPayloadWithOnlyAliasAndDeploymentUrl _copyWith({
     Object? alias = sdkOmittedValue,
     Object? deploymentUrl = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyAliasAndDeploymentUrl(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
-    deploymentUrl: identical(deploymentUrl, sdkOmittedValue) ? this.deploymentUrl : deploymentUrl as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyAliasAndDeploymentUrl(
+        alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
+        deploymentUrl: identical(deploymentUrl, sdkOmittedValue)
+            ? this.deploymentUrl
+            : deploymentUrl as String,
+      );
 
-  factory UserEventPayloadWithOnlyAliasAndDeploymentUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyAliasAndDeploymentUrl(
-    alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
-    deploymentUrl: sdkRequired<String>(json['deploymentUrl'] as String?, 'deploymentUrl'),
-  ), json);
+  factory UserEventPayloadWithOnlyAliasAndDeploymentUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyAliasAndDeploymentUrl(
+            alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
+            deploymentUrl: sdkRequired<String>(
+                json['deploymentUrl'] as String?, 'deploymentUrl'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'deploymentUrl': deploymentUrl,
-  };
+        'alias': alias,
+        'deploymentUrl': deploymentUrl,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId implements SdkJsonModel {
+class UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId
+    implements SdkJsonModel {
   final String? alias;
   final String? userId;
   final String? username;
 
-  const UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId({this.alias, this.userId, this.username});
+  const UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId(
+      {this.alias, this.userId, this.username});
 
   UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId Function({
     String? alias,
@@ -244,25 +301,34 @@ class UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId implements SdkJso
     Object? alias = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId(
-    alias: json['alias'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId(
+            alias: json['alias'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (alias case final value?) 'alias': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -272,7 +338,8 @@ class UserEventPayloadWithOptionalAliasIdAndUserId implements SdkJsonModel {
   final String? userId;
   final String? username;
 
-  const UserEventPayloadWithOptionalAliasIdAndUserId({this.alias, this.aliasId, this.userId, this.username});
+  const UserEventPayloadWithOptionalAliasIdAndUserId(
+      {this.alias, this.aliasId, this.userId, this.username});
 
   UserEventPayloadWithOptionalAliasIdAndUserId Function({
     String? alias,
@@ -286,28 +353,39 @@ class UserEventPayloadWithOptionalAliasIdAndUserId implements SdkJsonModel {
     Object? aliasId = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalAliasIdAndUserId(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    aliasId: identical(aliasId, sdkOmittedValue) ? this.aliasId : aliasId as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalAliasIdAndUserId(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        aliasId: identical(aliasId, sdkOmittedValue)
+            ? this.aliasId
+            : aliasId as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory UserEventPayloadWithOptionalAliasIdAndUserId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalAliasIdAndUserId(
-    alias: json['alias'] as String?,
-    aliasId: json['aliasId'] as String?,
-    userId: json['userId'] as String?,
-    username: json['username'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalAliasIdAndUserId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalAliasIdAndUserId(
+            alias: json['alias'] as String?,
+            aliasId: json['aliasId'] as String?,
+            userId: json['userId'] as String?,
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasId case final value?) 'aliasId': value,
-    if (userId case final value?) 'userId': value,
-    if (username case final value?) 'username': value,
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasId case final value?) 'aliasId': value,
+        if (userId case final value?) 'userId': value,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -317,7 +395,11 @@ class UserEventPayloadWithScopes implements SdkJsonModel {
   final List<UserEventPayloadWithScopesPermissionsItem>? permissions;
   final List<UserEventPayloadWithScopesScopesItem> scopes;
 
-  const UserEventPayloadWithScopes({this.appId, required this.appName, this.permissions, required this.scopes});
+  const UserEventPayloadWithScopes(
+      {this.appId,
+      required this.appName,
+      this.permissions,
+      required this.scopes});
 
   UserEventPayloadWithScopes Function({
     String? appId,
@@ -331,33 +413,49 @@ class UserEventPayloadWithScopes implements SdkJsonModel {
     Object? appName = sdkOmittedValue,
     Object? permissions = sdkOmittedValue,
     Object? scopes = sdkOmittedValue,
-  }) => UserEventPayloadWithScopes(
-    appId: identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
-    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String,
-    permissions: identical(
-      permissions,
-      sdkOmittedValue,
-    ) ? this.permissions : permissions as List<UserEventPayloadWithScopesPermissionsItem>?,
-    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<UserEventPayloadWithScopesScopesItem>,
-  );
+  }) =>
+      UserEventPayloadWithScopes(
+        appId:
+            identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
+        appName: identical(appName, sdkOmittedValue)
+            ? this.appName
+            : appName as String,
+        permissions: identical(
+          permissions,
+          sdkOmittedValue,
+        )
+            ? this.permissions
+            : permissions as List<UserEventPayloadWithScopesPermissionsItem>?,
+        scopes: identical(scopes, sdkOmittedValue)
+            ? this.scopes
+            : scopes as List<UserEventPayloadWithScopesScopesItem>,
+      );
 
-  factory UserEventPayloadWithScopes.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithScopes(
-    appId: json['appId'] as String?,
-    appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
-    permissions: (json['permissions'] as List?)?.map(
-      (e) => UserEventPayloadWithScopesPermissionsItem.fromJson(e as String)
-    ).toList(),
-    scopes: sdkRequired<List<UserEventPayloadWithScopesScopesItem>>(
-      (json['scopes'] as List?)?.map((e) => UserEventPayloadWithScopesScopesItem.fromJson(e as String)).toList(),
-      'scopes',
-    ),
-  ), json);
+  factory UserEventPayloadWithScopes.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithScopes(
+            appId: json['appId'] as String?,
+            appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
+            permissions: (json['permissions'] as List?)
+                ?.map((e) => UserEventPayloadWithScopesPermissionsItem.fromJson(
+                    e as String))
+                .toList(),
+            scopes: sdkRequired<List<UserEventPayloadWithScopesScopesItem>>(
+              (json['scopes'] as List?)
+                  ?.map((e) => UserEventPayloadWithScopesScopesItem.fromJson(
+                      e as String))
+                  .toList(),
+              'scopes',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (appId case final value?) 'appId': value,
-    'appName': appName,
-    if (permissions case final value?) 'permissions': value.map((item) => item.toJson()).toList(),
-    'scopes': scopes.map((item) => item.toJson()).toList(),
-  };
+        if (appId case final value?) 'appId': value,
+        'appName': appName,
+        if (permissions case final value?)
+          'permissions': value.map((item) => item.toJson()).toList(),
+        'scopes': scopes.map((item) => item.toJson()).toList(),
+      };
 }

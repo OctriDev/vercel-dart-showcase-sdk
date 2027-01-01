@@ -8,29 +8,37 @@ class UserEventPayloadWithDomainId implements SdkJsonModel {
   final String domainId;
   final String name;
 
-  const UserEventPayloadWithDomainId({required this.domainId, required this.name});
+  const UserEventPayloadWithDomainId(
+      {required this.domainId, required this.name});
 
-  UserEventPayloadWithDomainId Function({String domainId, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithDomainId Function({String domainId, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithDomainId _copyWith({
     Object? domainId = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithDomainId(
-    domainId: identical(domainId, sdkOmittedValue) ? this.domainId : domainId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithDomainId(
+        domainId: identical(domainId, sdkOmittedValue)
+            ? this.domainId
+            : domainId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
   factory UserEventPayloadWithDomainId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithDomainId(
-    domainId: sdkRequired<String>(json['domainId'] as String?, 'domainId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithDomainId(
+            domainId:
+                sdkRequired<String>(json['domainId'] as String?, 'domainId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domainId': domainId,
-    'name': name,
-  };
+        'domainId': domainId,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -63,37 +71,48 @@ class UserEventPayloadWithNameservers implements SdkJsonModel {
     Object? nameservers = sdkOmittedValue,
     Object? previousServiceType = sdkOmittedValue,
     Object? serviceType = sdkOmittedValue,
-  }) => UserEventPayloadWithNameservers(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nameservers: identical(nameservers, sdkOmittedValue) ? this.nameservers : nameservers as List<String>,
-    previousServiceType: identical(
-      previousServiceType,
-      sdkOmittedValue,
-    ) ? this.previousServiceType : previousServiceType as String,
-    serviceType: identical(serviceType, sdkOmittedValue) ? this.serviceType : serviceType as String,
-  );
+  }) =>
+      UserEventPayloadWithNameservers(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nameservers: identical(nameservers, sdkOmittedValue)
+            ? this.nameservers
+            : nameservers as List<String>,
+        previousServiceType: identical(
+          previousServiceType,
+          sdkOmittedValue,
+        )
+            ? this.previousServiceType
+            : previousServiceType as String,
+        serviceType: identical(serviceType, sdkOmittedValue)
+            ? this.serviceType
+            : serviceType as String,
+      );
 
   factory UserEventPayloadWithNameservers.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNameservers(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nameservers: sdkRequired<List<String>>(
-      (json['nameservers'] as List?)?.map((e) => e as String).toList(),
-      'nameservers',
-    ),
-    previousServiceType: sdkRequired<String>(json['previousServiceType'] as String?, 'previousServiceType'),
-    serviceType: sdkRequired<String>(json['serviceType'] as String?, 'serviceType'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithNameservers(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nameservers: sdkRequired<List<String>>(
+              (json['nameservers'] as List?)?.map((e) => e as String).toList(),
+              'nameservers',
+            ),
+            previousServiceType: sdkRequired<String>(
+                json['previousServiceType'] as String?, 'previousServiceType'),
+            serviceType: sdkRequired<String>(
+                json['serviceType'] as String?, 'serviceType'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-    'nameservers': nameservers,
-    'previousServiceType': previousServiceType,
-    'serviceType': serviceType,
-  };
+        'id': id,
+        'name': name,
+        'nameservers': nameservers,
+        'previousServiceType': previousServiceType,
+        'serviceType': serviceType,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -118,31 +137,44 @@ class UserEventPayloadWithCustomNameservers implements SdkJsonModel {
     Object? customNameservers = sdkOmittedValue,
     Object? domain = sdkOmittedValue,
     Object? prevCustomNameservers = sdkOmittedValue,
-  }) => UserEventPayloadWithCustomNameservers(
-    customNameservers: identical(
-      customNameservers,
-      sdkOmittedValue,
-    ) ? this.customNameservers : customNameservers as List<String>?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    prevCustomNameservers: identical(
-      prevCustomNameservers,
-      sdkOmittedValue,
-    ) ? this.prevCustomNameservers : prevCustomNameservers as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithCustomNameservers(
+        customNameservers: identical(
+          customNameservers,
+          sdkOmittedValue,
+        )
+            ? this.customNameservers
+            : customNameservers as List<String>?,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        prevCustomNameservers: identical(
+          prevCustomNameservers,
+          sdkOmittedValue,
+        )
+            ? this.prevCustomNameservers
+            : prevCustomNameservers as List<String>?,
+      );
 
-  factory UserEventPayloadWithCustomNameservers.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCustomNameservers(
-    customNameservers: (json['customNameservers'] as List?)?.map((e) => e as String).toList(),
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    prevCustomNameservers: (json['prevCustomNameservers'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithCustomNameservers.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCustomNameservers(
+            customNameservers: (json['customNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            prevCustomNameservers: (json['prevCustomNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'customNameservers': customNameservers,
-    'domain': domain,
-    'prevCustomNameservers': prevCustomNameservers,
-  };
+        'customNameservers': customNameservers,
+        'domain': domain,
+        'prevCustomNameservers': prevCustomNameservers,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -151,21 +183,27 @@ class UserEventPayloadWithOnlyDomain implements SdkJsonModel {
 
   const UserEventPayloadWithOnlyDomain({required this.domain});
 
-  UserEventPayloadWithOnlyDomain Function({String domain}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyDomain Function({String domain}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithOnlyDomain _copyWith({Object? domain = sdkOmittedValue}) => UserEventPayloadWithOnlyDomain(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-  );
+  UserEventPayloadWithOnlyDomain _copyWith(
+          {Object? domain = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyDomain(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+      );
 
   factory UserEventPayloadWithOnlyDomain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyDomain(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyDomain(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-  };
+        'domain': domain,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -174,7 +212,10 @@ class UserEventPayloadWithEchMode implements SdkJsonModel {
   final UserEventPayloadWithEchModeEchMode echMode;
   final UserEventPayloadWithEchModePreviousEchMode previousEchMode;
 
-  const UserEventPayloadWithEchMode({required this.domain, required this.echMode, required this.previousEchMode});
+  const UserEventPayloadWithEchMode(
+      {required this.domain,
+      required this.echMode,
+      required this.previousEchMode});
 
   UserEventPayloadWithEchMode Function({
     String domain,
@@ -186,35 +227,49 @@ class UserEventPayloadWithEchMode implements SdkJsonModel {
     Object? domain = sdkOmittedValue,
     Object? echMode = sdkOmittedValue,
     Object? previousEchMode = sdkOmittedValue,
-  }) => UserEventPayloadWithEchMode(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    echMode: identical(echMode, sdkOmittedValue) ? this.echMode : echMode as UserEventPayloadWithEchModeEchMode,
-    previousEchMode: identical(
-      previousEchMode,
-      sdkOmittedValue,
-    ) ? this.previousEchMode : previousEchMode as UserEventPayloadWithEchModePreviousEchMode,
-  );
+  }) =>
+      UserEventPayloadWithEchMode(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        echMode: identical(echMode, sdkOmittedValue)
+            ? this.echMode
+            : echMode as UserEventPayloadWithEchModeEchMode,
+        previousEchMode: identical(
+          previousEchMode,
+          sdkOmittedValue,
+        )
+            ? this.previousEchMode
+            : previousEchMode as UserEventPayloadWithEchModePreviousEchMode,
+      );
 
-  factory UserEventPayloadWithEchMode.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithEchMode(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    echMode: sdkRequired<UserEventPayloadWithEchModeEchMode>(
-      json['echMode'] != null ? UserEventPayloadWithEchModeEchMode.fromJson(json['echMode'] as String) : null,
-      'echMode',
-    ),
-    previousEchMode: sdkRequired<UserEventPayloadWithEchModePreviousEchMode>(
-      json['previousEchMode'] != null
-        ? UserEventPayloadWithEchModePreviousEchMode.fromJson(json['previousEchMode'] as String)
-        : null,
-      'previousEchMode',
-    ),
-  ), json);
+  factory UserEventPayloadWithEchMode.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEchMode(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            echMode: sdkRequired<UserEventPayloadWithEchModeEchMode>(
+              json['echMode'] != null
+                  ? UserEventPayloadWithEchModeEchMode.fromJson(
+                      json['echMode'] as String)
+                  : null,
+              'echMode',
+            ),
+            previousEchMode:
+                sdkRequired<UserEventPayloadWithEchModePreviousEchMode>(
+              json['previousEchMode'] != null
+                  ? UserEventPayloadWithEchModePreviousEchMode.fromJson(
+                      json['previousEchMode'] as String)
+                  : null,
+              'previousEchMode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'echMode': echMode.toJson(),
-    'previousEchMode': previousEchMode.toJson(),
-  };
+        'domain': domain,
+        'echMode': echMode.toJson(),
+        'previousEchMode': previousEchMode.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -222,7 +277,8 @@ class UserEventPayloadWithOnlyDomainAndZone implements SdkJsonModel {
   final String domain;
   final UserEventPayloadWithOnlyDomainAndZoneZone zone;
 
-  const UserEventPayloadWithOnlyDomainAndZone({required this.domain, required this.zone});
+  const UserEventPayloadWithOnlyDomainAndZone(
+      {required this.domain, required this.zone});
 
   UserEventPayloadWithOnlyDomainAndZone Function({
     String domain,
@@ -232,25 +288,35 @@ class UserEventPayloadWithOnlyDomainAndZone implements SdkJsonModel {
   UserEventPayloadWithOnlyDomainAndZone _copyWith({
     Object? domain = sdkOmittedValue,
     Object? zone = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyDomainAndZone(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    zone: identical(zone, sdkOmittedValue) ? this.zone : zone as UserEventPayloadWithOnlyDomainAndZoneZone,
-  );
+  }) =>
+      UserEventPayloadWithOnlyDomainAndZone(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        zone: identical(zone, sdkOmittedValue)
+            ? this.zone
+            : zone as UserEventPayloadWithOnlyDomainAndZoneZone,
+      );
 
-  factory UserEventPayloadWithOnlyDomainAndZone.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyDomainAndZone(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    zone: sdkRequired<UserEventPayloadWithOnlyDomainAndZoneZone>(
-      json['zone'] != null ? UserEventPayloadWithOnlyDomainAndZoneZone.fromJson(json['zone'] as bool) : null,
-      'zone',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyDomainAndZone.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyDomainAndZone(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            zone: sdkRequired<UserEventPayloadWithOnlyDomainAndZoneZone>(
+              json['zone'] != null
+                  ? UserEventPayloadWithOnlyDomainAndZoneZone.fromJson(
+                      json['zone'] as bool)
+                  : null,
+              'zone',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'zone': zone.toJson(),
-  };
+        'domain': domain,
+        'zone': zone.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -283,47 +349,65 @@ class UserEventPayloadWithPreviousZone implements SdkJsonModel {
     Object? previousZone = sdkOmittedValue,
     Object? source = sdkOmittedValue,
     Object? zone = sdkOmittedValue,
-  }) => UserEventPayloadWithPreviousZone(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    initiator: identical(
-      initiator,
-      sdkOmittedValue,
-    ) ? this.initiator : initiator as UserEventPayloadWithPreviousZoneInitiator,
-    previousZone: identical(
-      previousZone,
-      sdkOmittedValue,
-    ) ? this.previousZone : previousZone as UserEventPayloadWithPreviousZonePreviousZone?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String?,
-    zone: identical(zone, sdkOmittedValue) ? this.zone : zone as UserEventPayloadWithPreviousZoneZone,
-  );
+  }) =>
+      UserEventPayloadWithPreviousZone(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        initiator: identical(
+          initiator,
+          sdkOmittedValue,
+        )
+            ? this.initiator
+            : initiator as UserEventPayloadWithPreviousZoneInitiator,
+        previousZone: identical(
+          previousZone,
+          sdkOmittedValue,
+        )
+            ? this.previousZone
+            : previousZone as UserEventPayloadWithPreviousZonePreviousZone?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as String?,
+        zone: identical(zone, sdkOmittedValue)
+            ? this.zone
+            : zone as UserEventPayloadWithPreviousZoneZone,
+      );
 
-  factory UserEventPayloadWithPreviousZone.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPreviousZone(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    initiator: sdkRequired<UserEventPayloadWithPreviousZoneInitiator>(
-      json['initiator'] != null
-        ? UserEventPayloadWithPreviousZoneInitiator.fromJson(json['initiator'] as String)
-        : null,
-      'initiator',
-    ),
-    previousZone: json['previousZone'] != null
-      ? UserEventPayloadWithPreviousZonePreviousZone.fromJson(json['previousZone'] as bool)
-      : null,
-    source: json['source'] as String?,
-    zone: sdkRequired<UserEventPayloadWithPreviousZoneZone>(
-      json['zone'] != null ? UserEventPayloadWithPreviousZoneZone.fromJson(json['zone'] as bool) : null,
-      'zone',
-    ),
-  ), json);
+  factory UserEventPayloadWithPreviousZone.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPreviousZone(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            initiator: sdkRequired<UserEventPayloadWithPreviousZoneInitiator>(
+              json['initiator'] != null
+                  ? UserEventPayloadWithPreviousZoneInitiator.fromJson(
+                      json['initiator'] as String)
+                  : null,
+              'initiator',
+            ),
+            previousZone: json['previousZone'] != null
+                ? UserEventPayloadWithPreviousZonePreviousZone.fromJson(
+                    json['previousZone'] as bool)
+                : null,
+            source: json['source'] as String?,
+            zone: sdkRequired<UserEventPayloadWithPreviousZoneZone>(
+              json['zone'] != null
+                  ? UserEventPayloadWithPreviousZoneZone.fromJson(
+                      json['zone'] as bool)
+                  : null,
+              'zone',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'initiator': initiator.toJson(),
-    if (previousZone case final value?) 'previousZone': value.toJson(),
-    if (source case final value?) 'source': value,
-    'zone': zone.toJson(),
-  };
+        'domain': domain,
+        'initiator': initiator.toJson(),
+        if (previousZone case final value?) 'previousZone': value.toJson(),
+        if (source case final value?) 'source': value,
+        'zone': zone.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -332,32 +416,44 @@ class UserEventPayloadWithFromId implements SdkJsonModel {
   final String? fromName;
   final String name;
 
-  const UserEventPayloadWithFromId({required this.fromId, required this.fromName, required this.name});
+  const UserEventPayloadWithFromId(
+      {required this.fromId, required this.fromName, required this.name});
 
-  UserEventPayloadWithFromId Function({String? fromId, String? fromName, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithFromId Function(
+      {String? fromId,
+      String? fromName,
+      String name}) get copyWith => _copyWith;
 
   UserEventPayloadWithFromId _copyWith({
     Object? fromId = sdkOmittedValue,
     Object? fromName = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithFromId(
-    fromId: identical(fromId, sdkOmittedValue) ? this.fromId : fromId as String?,
-    fromName: identical(fromName, sdkOmittedValue) ? this.fromName : fromName as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithFromId(
+        fromId: identical(fromId, sdkOmittedValue)
+            ? this.fromId
+            : fromId as String?,
+        fromName: identical(fromName, sdkOmittedValue)
+            ? this.fromName
+            : fromName as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithFromId.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithFromId(
-    fromId: json['fromId'] as String?,
-    fromName: json['fromName'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithFromId.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithFromId(
+            fromId: json['fromId'] as String?,
+            fromName: json['fromName'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'fromId': fromId,
-    'fromName': fromName,
-    'name': name,
-  };
+        'fromId': fromId,
+        'fromName': fromName,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -382,23 +478,31 @@ class UserEventPayloadWithNullableDestinationId implements SdkJsonModel {
     Object? destinationId = sdkOmittedValue,
     Object? destinationName = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithNullableDestinationId(
-    destinationId: identical(destinationId, sdkOmittedValue) ? this.destinationId : destinationId as String?,
-    destinationName: identical(destinationName, sdkOmittedValue) ? this.destinationName : destinationName as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithNullableDestinationId(
+        destinationId: identical(destinationId, sdkOmittedValue)
+            ? this.destinationId
+            : destinationId as String?,
+        destinationName: identical(destinationName, sdkOmittedValue)
+            ? this.destinationName
+            : destinationName as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithNullableDestinationId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNullableDestinationId(
-    destinationId: json['destinationId'] as String?,
-    destinationName: json['destinationName'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithNullableDestinationId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNullableDestinationId(
+            destinationId: json['destinationId'] as String?,
+            destinationName: json['destinationName'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'destinationId': destinationId,
-    'destinationName': destinationName,
-    'name': name,
-  };
+        'destinationId': destinationId,
+        'destinationName': destinationName,
+        'name': name,
+      };
 }

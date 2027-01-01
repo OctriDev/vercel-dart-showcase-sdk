@@ -5,302 +5,426 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType
+          ._(value);
 
-  static const performance = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._('performance');
-  static const performanceXl = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._('performance_xl');
-  static const standard = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._('standard');
-  static const standardLegacy = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType._('standard_legacy');
+  static const performance =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType
+          ._('performance');
+  static const performanceXl =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType
+          ._('performance_xl');
+  static const standard =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType
+          ._('standard');
+  static const standardLegacy =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType
+          ._('standard_legacy');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionDefaultMemoryType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigFunctionZeroConfigFailover &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemResourceConfigIsNSNBDisabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults to
 /// `false` when omitted.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// What to do when the gate trips: pause the rollout, or roll it back.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
+          ._(value);
 
-  static const pause = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction._('pause');
-  static const rollback = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction._('rollback');
+  static const pause =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
+          ._('pause');
+  static const rollback =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
+          ._('rollback');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The metric this check evaluates.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType
+          ._(value);
 
-  static const errorRate5xx = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType._('error-rate-5xx');
+  static const errorRate5xx =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType
+          ._('error-rate-5xx');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// When true, a tripped gate is only reported — {@link action} is not taken.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether automated gating is enabled for this project's rollouts.
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to linearly shift traffic over the duration of this stage
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage requires manual approval to proceed
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._(this.value);
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._(value);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._(value);
 
-  static const arn1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('arn1');
-  static const bom1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('bom1');
-  static const cdg1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('cdg1');
-  static const cle1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('cle1');
-  static const cpt1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('cpt1');
-  static const dub1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('dub1');
-  static const fra1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('fra1');
-  static const gru1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('gru1');
-  static const hkg1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('hkg1');
-  static const hnd1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('hnd1');
-  static const iad1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('iad1');
-  static const icn1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('icn1');
-  static const kix1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('kix1');
-  static const lhr1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('lhr1');
-  static const pdx1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('pdx1');
-  static const sfo1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('sfo1');
-  static const sin1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('sin1');
-  static const syd1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('syd1');
-  static const yul1 = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem._('yul1');
+  static const arn1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('arn1');
+  static const bom1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('bom1');
+  static const cdg1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('cdg1');
+  static const cle1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('cle1');
+  static const cpt1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('cpt1');
+  static const dub1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('dub1');
+  static const fra1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('fra1');
+  static const gru1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('gru1');
+  static const hkg1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('hkg1');
+  static const hnd1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('hnd1');
+  static const iad1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('iad1');
+  static const icn1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('icn1');
+  static const kix1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('kix1');
+  static const lhr1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('lhr1');
+  static const pdx1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('pdx1');
+  static const sfo1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('sfo1');
+  static const sin1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('sin1');
+  static const syd1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('syd1');
+  static const yul1 =
+      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+          ._('yul1');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

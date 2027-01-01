@@ -8,7 +8,8 @@ class ListPromoteAliasesResponseObjectAliasesItem implements SdkJsonModel {
   final String id;
   final String status;
 
-  const ListPromoteAliasesResponseObjectAliasesItem({required this.alias, required this.id, required this.status});
+  const ListPromoteAliasesResponseObjectAliasesItem(
+      {required this.alias, required this.id, required this.status});
 
   ListPromoteAliasesResponseObjectAliasesItem Function({
     String alias,
@@ -20,34 +21,41 @@ class ListPromoteAliasesResponseObjectAliasesItem implements SdkJsonModel {
     Object? alias = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => ListPromoteAliasesResponseObjectAliasesItem(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-  );
+  }) =>
+      ListPromoteAliasesResponseObjectAliasesItem(
+        alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+      );
 
-  factory ListPromoteAliasesResponseObjectAliasesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListPromoteAliasesResponseObjectAliasesItem(
-    alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-  ), json);
+  factory ListPromoteAliasesResponseObjectAliasesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListPromoteAliasesResponseObjectAliasesItem(
+            alias: sdkRequired<String>(json['alias'] as String?, 'alias'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'id': id,
-    'status': status,
-  };
+        'alias': alias,
+        'id': id,
+        'status': status,
+      };
 }
 
 class ListPromoteAliasesResponseObject implements SdkJsonModel {
   final List<ListPromoteAliasesResponseObjectAliasesItem> aliases;
+
   /// This object contains information related to the pagination of the current request, including the necessary
   /// parameters to get the next or previous page of data.
   final Pagination pagination;
 
-  const ListPromoteAliasesResponseObject({required this.aliases, required this.pagination});
+  const ListPromoteAliasesResponseObject(
+      {required this.aliases, required this.pagination});
 
   ListPromoteAliasesResponseObject Function({
     List<ListPromoteAliasesResponseObjectAliasesItem> aliases,
@@ -57,33 +65,47 @@ class ListPromoteAliasesResponseObject implements SdkJsonModel {
   ListPromoteAliasesResponseObject _copyWith({
     Object? aliases = sdkOmittedValue,
     Object? pagination = sdkOmittedValue,
-  }) => ListPromoteAliasesResponseObject(
-    aliases: identical(
-      aliases,
-      sdkOmittedValue,
-    ) ? this.aliases : aliases as List<ListPromoteAliasesResponseObjectAliasesItem>,
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as Pagination,
-  );
+  }) =>
+      ListPromoteAliasesResponseObject(
+        aliases: identical(
+          aliases,
+          sdkOmittedValue,
+        )
+            ? this.aliases
+            : aliases as List<ListPromoteAliasesResponseObjectAliasesItem>,
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as Pagination,
+      );
 
-  factory ListPromoteAliasesResponseObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListPromoteAliasesResponseObject(
-    aliases: sdkRequired<List<ListPromoteAliasesResponseObjectAliasesItem>>(
-      (json['aliases'] as List?)?.map(
-        (e) => ListPromoteAliasesResponseObjectAliasesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'aliases',
-    ),
-    pagination: sdkRequired<Pagination>(
-      json['pagination'] != null ? Pagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-  ), json);
+  factory ListPromoteAliasesResponseObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListPromoteAliasesResponseObject(
+            aliases:
+                sdkRequired<List<ListPromoteAliasesResponseObjectAliasesItem>>(
+              (json['aliases'] as List?)
+                  ?.map((e) =>
+                      ListPromoteAliasesResponseObjectAliasesItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'aliases',
+            ),
+            pagination: sdkRequired<Pagination>(
+              json['pagination'] != null
+                  ? Pagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aliases': aliases.map((item) => item.toJson()).toList(),
-    'pagination': pagination.toJson(),
-  };
+        'aliases': aliases.map((item) => item.toJson()).toList(),
+        'pagination': pagination.toJson(),
+      };
 }
 
 sealed class ListPromoteAliasesResponse extends SdkUnion {
@@ -92,14 +114,18 @@ sealed class ListPromoteAliasesResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ListPromoteAliasesResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListPromoteAliasesResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ListPromoteAliasesResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return ListPromoteAliasesResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return ListPromoteAliasesResponseMap(Map<String, Object?>.from(json));
+    }
     try {
       return ListPromoteAliasesResponseObjectModel(
-        ListPromoteAliasesResponseObject.fromJson(json as Map<String, dynamic>)
-      );
+          ListPromoteAliasesResponseObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for ListPromoteAliasesResponse");
   }
@@ -108,11 +134,14 @@ sealed class ListPromoteAliasesResponse extends SdkUnion {
 final class ListPromoteAliasesResponseMap extends ListPromoteAliasesResponse {
   final Map<String, Object?> value;
   const ListPromoteAliasesResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class ListPromoteAliasesResponseObjectModel extends ListPromoteAliasesResponse {
+final class ListPromoteAliasesResponseObjectModel
+    extends ListPromoteAliasesResponse {
   final ListPromoteAliasesResponseObject value;
   const ListPromoteAliasesResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

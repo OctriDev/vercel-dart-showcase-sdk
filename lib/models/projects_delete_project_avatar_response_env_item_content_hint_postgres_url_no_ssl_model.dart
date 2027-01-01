@@ -4,22 +4,30 @@
 part of 'projects_delete.dart';
 
 final class DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
   final DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl value;
-  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
-  final DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret value;
-  const DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
+  final DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret
+      value;
+  const DeleteProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel
-  extends DeleteProjectAvatarResponseEnvItemContentHint {
-  final DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString value;
-  const DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseEnvItemContentHint {
+  final DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionString
+      value;
+  const DeleteProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

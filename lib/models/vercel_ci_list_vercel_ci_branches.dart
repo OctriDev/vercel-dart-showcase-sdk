@@ -7,29 +7,37 @@ class ListVercelCiBranchesInternalServerErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiBranchesInternalServerErrorError({required this.code, required this.message});
+  const ListVercelCiBranchesInternalServerErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiBranchesInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiBranchesInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiBranchesInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiBranchesInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiBranchesInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiBranchesInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiBranchesInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiBranchesInternalServerError implements SdkJsonModel {
@@ -37,59 +45,73 @@ class ListVercelCiBranchesInternalServerError implements SdkJsonModel {
 
   const ListVercelCiBranchesInternalServerError({required this.error});
 
-  ListVercelCiBranchesInternalServerError Function({
-    ListVercelCiBranchesInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiBranchesInternalServerError Function(
+          {ListVercelCiBranchesInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiBranchesInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiBranchesInternalServerError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiBranchesInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiBranchesInternalServerError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiBranchesInternalServerErrorError,
+      );
 
-  factory ListVercelCiBranchesInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesInternalServerError(
-    error: sdkRequired<ListVercelCiBranchesInternalServerErrorError>(
-      json['error'] != null
-        ? ListVercelCiBranchesInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiBranchesInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesInternalServerError(
+            error: sdkRequired<ListVercelCiBranchesInternalServerErrorError>(
+              json['error'] != null
+                  ? ListVercelCiBranchesInternalServerErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class ListVercelCiBranchesPermissionDeniedErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiBranchesPermissionDeniedErrorError({required this.code, required this.message});
+  const ListVercelCiBranchesPermissionDeniedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiBranchesPermissionDeniedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiBranchesPermissionDeniedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiBranchesPermissionDeniedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiBranchesPermissionDeniedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiBranchesPermissionDeniedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiBranchesPermissionDeniedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesPermissionDeniedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiBranchesPermissionDeniedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesPermissionDeniedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiBranchesPermissionDeniedError implements SdkJsonModel {
@@ -97,30 +119,36 @@ class ListVercelCiBranchesPermissionDeniedError implements SdkJsonModel {
 
   const ListVercelCiBranchesPermissionDeniedError({required this.error});
 
-  ListVercelCiBranchesPermissionDeniedError Function({
-    ListVercelCiBranchesPermissionDeniedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiBranchesPermissionDeniedError Function(
+          {ListVercelCiBranchesPermissionDeniedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiBranchesPermissionDeniedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiBranchesPermissionDeniedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiBranchesPermissionDeniedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiBranchesPermissionDeniedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiBranchesPermissionDeniedErrorError,
+      );
 
-  factory ListVercelCiBranchesPermissionDeniedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesPermissionDeniedError(
-    error: sdkRequired<ListVercelCiBranchesPermissionDeniedErrorError>(
-      json['error'] != null
-        ? ListVercelCiBranchesPermissionDeniedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiBranchesPermissionDeniedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesPermissionDeniedError(
+            error: sdkRequired<ListVercelCiBranchesPermissionDeniedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiBranchesPermissionDeniedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class ListVercelCiBranchesRateLimitErrorError implements SdkJsonModel {
@@ -148,28 +176,35 @@ class ListVercelCiBranchesRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => ListVercelCiBranchesRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      ListVercelCiBranchesRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory ListVercelCiBranchesRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory ListVercelCiBranchesRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 class ListVercelCiBranchesRateLimitError implements SdkJsonModel {
@@ -177,57 +212,73 @@ class ListVercelCiBranchesRateLimitError implements SdkJsonModel {
 
   const ListVercelCiBranchesRateLimitError({required this.error});
 
-  ListVercelCiBranchesRateLimitError Function({
-    ListVercelCiBranchesRateLimitErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiBranchesRateLimitError Function(
+          {ListVercelCiBranchesRateLimitErrorError error})
+      get copyWith => _copyWith;
 
-  ListVercelCiBranchesRateLimitError _copyWith({Object? error = sdkOmittedValue}) => ListVercelCiBranchesRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiBranchesRateLimitErrorError,
-  );
+  ListVercelCiBranchesRateLimitError _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiBranchesRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiBranchesRateLimitErrorError,
+      );
 
-  factory ListVercelCiBranchesRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesRateLimitError(
-    error: sdkRequired<ListVercelCiBranchesRateLimitErrorError>(
-      json['error'] != null
-        ? ListVercelCiBranchesRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiBranchesRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesRateLimitError(
+            error: sdkRequired<ListVercelCiBranchesRateLimitErrorError>(
+              json['error'] != null
+                  ? ListVercelCiBranchesRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class ListVercelCiBranchesUnauthorizedErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiBranchesUnauthorizedErrorError({required this.code, required this.message});
+  const ListVercelCiBranchesUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiBranchesUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiBranchesUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiBranchesUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiBranchesUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiBranchesUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiBranchesUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiBranchesUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiBranchesUnauthorizedError implements SdkJsonModel {
@@ -235,28 +286,34 @@ class ListVercelCiBranchesUnauthorizedError implements SdkJsonModel {
 
   const ListVercelCiBranchesUnauthorizedError({required this.error});
 
-  ListVercelCiBranchesUnauthorizedError Function({
-    ListVercelCiBranchesUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiBranchesUnauthorizedError Function(
+          {ListVercelCiBranchesUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiBranchesUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiBranchesUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiBranchesUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiBranchesUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiBranchesUnauthorizedErrorError,
+      );
 
-  factory ListVercelCiBranchesUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiBranchesUnauthorizedError(
-    error: sdkRequired<ListVercelCiBranchesUnauthorizedErrorError>(
-      json['error'] != null
-        ? ListVercelCiBranchesUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiBranchesUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiBranchesUnauthorizedError(
+            error: sdkRequired<ListVercelCiBranchesUnauthorizedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiBranchesUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

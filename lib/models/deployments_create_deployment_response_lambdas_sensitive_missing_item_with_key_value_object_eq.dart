@@ -4,31 +4,37 @@
 part of 'deployments_create_deployment_response.dart';
 
 sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq
-  extends SdkUnion {
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq();
-  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq.fromJson(Object? json) {
+  factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqString(json);
+      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqDouble(json.toDouble());
+      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq"
-    );
+        "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq");
   }
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqString
-  extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq {
+    extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq {
   final String value;
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqDouble
-  extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq {
+    extends CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEq {
   final double value;
-  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

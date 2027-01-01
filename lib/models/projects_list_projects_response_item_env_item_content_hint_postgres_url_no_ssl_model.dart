@@ -4,22 +4,28 @@
 part of 'projects_list_projects_response.dart';
 
 final class ListProjectsResponseItemEnvItemContentHintPostgresUrlNoSslModel
-  extends ListProjectsResponseItemEnvItemContentHint {
+    extends ListProjectsResponseItemEnvItemContentHint {
   final ListProjectsResponseItemEnvItemContentHintPostgresUrlNoSsl value;
-  const ListProjectsResponseItemEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseItemEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseItemEnvItemContentHintIntegrationStoreSecretModel
-  extends ListProjectsResponseItemEnvItemContentHint {
+    extends ListProjectsResponseItemEnvItemContentHint {
   final ListProjectsResponseItemEnvItemContentHintIntegrationStoreSecret value;
-  const ListProjectsResponseItemEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseItemEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseItemEnvItemContentHintFlagsConnectionStringModel
-  extends ListProjectsResponseItemEnvItemContentHint {
+    extends ListProjectsResponseItemEnvItemContentHint {
   final ListProjectsResponseItemEnvItemContentHintFlagsConnectionString value;
-  const ListProjectsResponseItemEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListProjectsResponseItemEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

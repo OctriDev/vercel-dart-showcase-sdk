@@ -29,28 +29,37 @@ class UserEventPayloadWithNullableReason implements SdkJsonModel {
     Object? ownerId = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UserEventPayloadWithNullableReason(
-    cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-  );
+  }) =>
+      UserEventPayloadWithNullableReason(
+        cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+        source:
+            identical(source, sdkOmittedValue) ? this.source : source as String,
+      );
 
-  factory UserEventPayloadWithNullableReason.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNullableReason(
-    cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    reason: json['reason'] as String?,
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-  ), json);
+  factory UserEventPayloadWithNullableReason.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNullableReason(
+            cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            reason: json['reason'] as String?,
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cause': cause,
-    'ownerId': ownerId,
-    if (reason case final value?) 'reason': value,
-    'source': source,
-  };
+        'cause': cause,
+        'ownerId': ownerId,
+        if (reason case final value?) 'reason': value,
+        'source': source,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -79,32 +88,42 @@ class UserEventPayloadWithBlockReasonWithoutSiftRoute implements SdkJsonModel {
     Object? cause = sdkOmittedValue,
     Object? ownerId = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UserEventPayloadWithBlockReasonWithoutSiftRoute(
-    blockReason: identical(blockReason, sdkOmittedValue) ? this.blockReason : blockReason as String?,
-    cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-  );
+  }) =>
+      UserEventPayloadWithBlockReasonWithoutSiftRoute(
+        blockReason: identical(blockReason, sdkOmittedValue)
+            ? this.blockReason
+            : blockReason as String?,
+        cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        source:
+            identical(source, sdkOmittedValue) ? this.source : source as String,
+      );
 
-  factory UserEventPayloadWithBlockReasonWithoutSiftRoute.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithBlockReasonWithoutSiftRoute(
-    blockReason: json['blockReason'] as String?,
-    cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-  ), json);
+  factory UserEventPayloadWithBlockReasonWithoutSiftRoute.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithBlockReasonWithoutSiftRoute(
+            blockReason: json['blockReason'] as String?,
+            cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blockReason case final value?) 'blockReason': value,
-    'cause': cause,
-    'ownerId': ownerId,
-    'source': source,
-  };
+        if (blockReason case final value?) 'blockReason': value,
+        'cause': cause,
+        'ownerId': ownerId,
+        'source': source,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithCauseWithoutBlockReasonWithoutReason implements SdkJsonModel {
+class UserEventPayloadWithCauseWithoutBlockReasonWithoutReason
+    implements SdkJsonModel {
   final String cause;
   final String ownerId;
   final String source;
@@ -125,40 +144,53 @@ class UserEventPayloadWithCauseWithoutBlockReasonWithoutReason implements SdkJso
     Object? cause = sdkOmittedValue,
     Object? ownerId = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UserEventPayloadWithCauseWithoutBlockReasonWithoutReason(
-    cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    source: identical(source, sdkOmittedValue) ? this.source : source as String,
-  );
+  }) =>
+      UserEventPayloadWithCauseWithoutBlockReasonWithoutReason(
+        cause: identical(cause, sdkOmittedValue) ? this.cause : cause as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        source:
+            identical(source, sdkOmittedValue) ? this.source : source as String,
+      );
 
-  factory UserEventPayloadWithCauseWithoutBlockReasonWithoutReason.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCauseWithoutBlockReasonWithoutReason(
-    cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    source: sdkRequired<String>(json['source'] as String?, 'source'),
-  ), json);
+  factory UserEventPayloadWithCauseWithoutBlockReasonWithoutReason.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCauseWithoutBlockReasonWithoutReason(
+            cause: sdkRequired<String>(json['cause'] as String?, 'cause'),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            source: sdkRequired<String>(json['source'] as String?, 'source'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cause': cause,
-    'ownerId': ownerId,
-    'source': source,
-  };
+        'cause': cause,
+        'ownerId': ownerId,
+        'source': source,
+      };
 }
 
-class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext implements SdkJsonModel {
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords allowUnsafeScriptSrcKeywords;
+class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext
+    implements SdkJsonModel {
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
+      allowUnsafeScriptSrcKeywords;
   final String? computedConnectSrc;
   final String? computedConnectSrcPreview;
   final String? computedScriptSrc;
   final String? computedScriptSrcPreview;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled? connectSrcNotificationsEnabled;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled?
+      connectSrcNotificationsEnabled;
   final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled enabled;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope? enforcementScope;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope?
+      enforcementScope;
   final double enforcePercentage;
   final String mode;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy newResourceBlockingPolicy;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce? omitScriptNonce;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
+      newResourceBlockingPolicy;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce?
+      omitScriptNonce;
 
   const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext({
     required this.allowUnsafeScriptSrcKeywords,
@@ -176,18 +208,23 @@ class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext implements SdkJso
   });
 
   UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext Function({
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords allowUnsafeScriptSrcKeywords,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
+        allowUnsafeScriptSrcKeywords,
     String? computedConnectSrc,
     String? computedConnectSrcPreview,
     String? computedScriptSrc,
     String? computedScriptSrcPreview,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled? connectSrcNotificationsEnabled,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled?
+        connectSrcNotificationsEnabled,
     UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled enabled,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope? enforcementScope,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope?
+        enforcementScope,
     double enforcePercentage,
     String mode,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy newResourceBlockingPolicy,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce? omitScriptNonce,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
+        newResourceBlockingPolicy,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce?
+        omitScriptNonce,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext _copyWith({
@@ -203,134 +240,180 @@ class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext implements SdkJso
     Object? mode = sdkOmittedValue,
     Object? newResourceBlockingPolicy = sdkOmittedValue,
     Object? omitScriptNonce = sdkOmittedValue,
-  }) => UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext(
-    allowUnsafeScriptSrcKeywords: identical(
-      allowUnsafeScriptSrcKeywords,
-      sdkOmittedValue,
-    )
-      ? this.allowUnsafeScriptSrcKeywords
-      : allowUnsafeScriptSrcKeywords as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords,
-    computedConnectSrc: identical(
-      computedConnectSrc,
-      sdkOmittedValue,
-    ) ? this.computedConnectSrc : computedConnectSrc as String?,
-    computedConnectSrcPreview: identical(
-      computedConnectSrcPreview,
-      sdkOmittedValue,
-    ) ? this.computedConnectSrcPreview : computedConnectSrcPreview as String?,
-    computedScriptSrc: identical(
-      computedScriptSrc,
-      sdkOmittedValue,
-    ) ? this.computedScriptSrc : computedScriptSrc as String?,
-    computedScriptSrcPreview: identical(
-      computedScriptSrcPreview,
-      sdkOmittedValue,
-    ) ? this.computedScriptSrcPreview : computedScriptSrcPreview as String?,
-    connectSrcNotificationsEnabled: identical(
-      connectSrcNotificationsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectSrcNotificationsEnabled
-      : connectSrcNotificationsEnabled as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled,
-    enforcementScope: identical(
-      enforcementScope,
-      sdkOmittedValue,
-    )
-      ? this.enforcementScope
-      : enforcementScope as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope?,
-    enforcePercentage: identical(
-      enforcePercentage,
-      sdkOmittedValue,
-    ) ? this.enforcePercentage : enforcePercentage as double,
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as String,
-    newResourceBlockingPolicy: identical(
-      newResourceBlockingPolicy,
-      sdkOmittedValue,
-    )
-      ? this.newResourceBlockingPolicy
-      : newResourceBlockingPolicy as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy,
-    omitScriptNonce: identical(
-      omitScriptNonce,
-      sdkOmittedValue,
-    )
-      ? this.omitScriptNonce
-      : omitScriptNonce as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce?,
-  );
+  }) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext(
+        allowUnsafeScriptSrcKeywords: identical(
+          allowUnsafeScriptSrcKeywords,
+          sdkOmittedValue,
+        )
+            ? this.allowUnsafeScriptSrcKeywords
+            : allowUnsafeScriptSrcKeywords
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords,
+        computedConnectSrc: identical(
+          computedConnectSrc,
+          sdkOmittedValue,
+        )
+            ? this.computedConnectSrc
+            : computedConnectSrc as String?,
+        computedConnectSrcPreview: identical(
+          computedConnectSrcPreview,
+          sdkOmittedValue,
+        )
+            ? this.computedConnectSrcPreview
+            : computedConnectSrcPreview as String?,
+        computedScriptSrc: identical(
+          computedScriptSrc,
+          sdkOmittedValue,
+        )
+            ? this.computedScriptSrc
+            : computedScriptSrc as String?,
+        computedScriptSrcPreview: identical(
+          computedScriptSrcPreview,
+          sdkOmittedValue,
+        )
+            ? this.computedScriptSrcPreview
+            : computedScriptSrcPreview as String?,
+        connectSrcNotificationsEnabled: identical(
+          connectSrcNotificationsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectSrcNotificationsEnabled
+            : connectSrcNotificationsEnabled
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled,
+        enforcementScope: identical(
+          enforcementScope,
+          sdkOmittedValue,
+        )
+            ? this.enforcementScope
+            : enforcementScope
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope?,
+        enforcePercentage: identical(
+          enforcePercentage,
+          sdkOmittedValue,
+        )
+            ? this.enforcePercentage
+            : enforcePercentage as double,
+        mode: identical(mode, sdkOmittedValue) ? this.mode : mode as String,
+        newResourceBlockingPolicy: identical(
+          newResourceBlockingPolicy,
+          sdkOmittedValue,
+        )
+            ? this.newResourceBlockingPolicy
+            : newResourceBlockingPolicy
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy,
+        omitScriptNonce: identical(
+          omitScriptNonce,
+          sdkOmittedValue,
+        )
+            ? this.omitScriptNonce
+            : omitScriptNonce
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce?,
+      );
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext(
-    allowUnsafeScriptSrcKeywords: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords>(
-      json['allowUnsafeScriptSrcKeywords'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords.fromJson(
-        json['allowUnsafeScriptSrcKeywords'] as bool
-      ) : null,
-      'allowUnsafeScriptSrcKeywords',
-    ),
-    computedConnectSrc: json['computedConnectSrc'] as String?,
-    computedConnectSrcPreview: json['computedConnectSrcPreview'] as String?,
-    computedScriptSrc: json['computedScriptSrc'] as String?,
-    computedScriptSrcPreview: json['computedScriptSrcPreview'] as String?,
-    connectSrcNotificationsEnabled: json['connectSrcNotificationsEnabled'] != null
-      ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled.fromJson(
-      json['connectSrcNotificationsEnabled'] as bool
-    ) : null,
-    enabled: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    enforcementScope: json['enforcementScope'] != null
-      ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope.fromJson(json['enforcementScope'] as String)
-      : null,
-    enforcePercentage: sdkRequired<double>((json['enforcePercentage'] as num?)?.toDouble(), 'enforcePercentage'),
-    mode: sdkRequired<String>(json['mode'] as String?, 'mode'),
-    newResourceBlockingPolicy: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy>(
-      json['newResourceBlockingPolicy'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy.fromJson(
-        json['newResourceBlockingPolicy'] as String
-      ) : null,
-      'newResourceBlockingPolicy',
-    ),
-    omitScriptNonce: json['omitScriptNonce'] != null
-      ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce.fromJson(json['omitScriptNonce'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext(
+            allowUnsafeScriptSrcKeywords: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords>(
+              json['allowUnsafeScriptSrcKeywords'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextAllowUnsafeScriptSrcKeywords
+                      .fromJson(json['allowUnsafeScriptSrcKeywords'] as bool)
+                  : null,
+              'allowUnsafeScriptSrcKeywords',
+            ),
+            computedConnectSrc: json['computedConnectSrc'] as String?,
+            computedConnectSrcPreview:
+                json['computedConnectSrcPreview'] as String?,
+            computedScriptSrc: json['computedScriptSrc'] as String?,
+            computedScriptSrcPreview:
+                json['computedScriptSrcPreview'] as String?,
+            connectSrcNotificationsEnabled: json[
+                        'connectSrcNotificationsEnabled'] !=
+                    null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextConnectSrcNotificationsEnabled
+                    .fromJson(json['connectSrcNotificationsEnabled'] as bool)
+                : null,
+            enabled: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            enforcementScope: json['enforcementScope'] != null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope
+                    .fromJson(json['enforcementScope'] as String)
+                : null,
+            enforcePercentage: sdkRequired<double>(
+                (json['enforcePercentage'] as num?)?.toDouble(),
+                'enforcePercentage'),
+            mode: sdkRequired<String>(json['mode'] as String?, 'mode'),
+            newResourceBlockingPolicy: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy>(
+              json['newResourceBlockingPolicy'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
+                      .fromJson(json['newResourceBlockingPolicy'] as String)
+                  : null,
+              'newResourceBlockingPolicy',
+            ),
+            omitScriptNonce: json['omitScriptNonce'] != null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextOmitScriptNonce
+                    .fromJson(json['omitScriptNonce'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'allowUnsafeScriptSrcKeywords': allowUnsafeScriptSrcKeywords.toJson(),
-    if (computedConnectSrc case final value?) 'computedConnectSrc': value,
-    if (computedConnectSrcPreview case final value?) 'computedConnectSrcPreview': value,
-    if (computedScriptSrc case final value?) 'computedScriptSrc': value,
-    if (computedScriptSrcPreview case final value?) 'computedScriptSrcPreview': value,
-    if (connectSrcNotificationsEnabled case final value?) 'connectSrcNotificationsEnabled': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (enforcementScope case final value?) 'enforcementScope': value.toJson(),
-    'enforcePercentage': enforcePercentage,
-    'mode': mode,
-    'newResourceBlockingPolicy': newResourceBlockingPolicy.toJson(),
-    if (omitScriptNonce case final value?) 'omitScriptNonce': value.toJson(),
-  };
+        'allowUnsafeScriptSrcKeywords': allowUnsafeScriptSrcKeywords.toJson(),
+        if (computedConnectSrc case final value?) 'computedConnectSrc': value,
+        if (computedConnectSrcPreview case final value?)
+          'computedConnectSrcPreview': value,
+        if (computedScriptSrc case final value?) 'computedScriptSrc': value,
+        if (computedScriptSrcPreview case final value?)
+          'computedScriptSrcPreview': value,
+        if (connectSrcNotificationsEnabled case final value?)
+          'connectSrcNotificationsEnabled': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (enforcementScope case final value?)
+          'enforcementScope': value.toJson(),
+        'enforcePercentage': enforcePercentage,
+        'mode': mode,
+        'newResourceBlockingPolicy': newResourceBlockingPolicy.toJson(),
+        if (omitScriptNonce case final value?)
+          'omitScriptNonce': value.toJson(),
+      };
 }
 
-class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious implements SdkJsonModel {
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords allowUnsafeScriptSrcKeywords;
+class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious
+    implements SdkJsonModel {
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
+      allowUnsafeScriptSrcKeywords;
   final String? computedConnectSrc;
   final String? computedConnectSrcPreview;
   final String? computedScriptSrc;
   final String? computedScriptSrcPreview;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled? connectSrcNotificationsEnabled;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled enabled;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope? enforcementScope;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled?
+      connectSrcNotificationsEnabled;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled
+      enabled;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope?
+      enforcementScope;
   final double enforcePercentage;
   final String mode;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy newResourceBlockingPolicy;
-  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce? omitScriptNonce;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
+      newResourceBlockingPolicy;
+  final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce?
+      omitScriptNonce;
 
   const UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious({
     required this.allowUnsafeScriptSrcKeywords,
@@ -348,18 +431,23 @@ class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious implements Sd
   });
 
   UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious Function({
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords allowUnsafeScriptSrcKeywords,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
+        allowUnsafeScriptSrcKeywords,
     String? computedConnectSrc,
     String? computedConnectSrcPreview,
     String? computedScriptSrc,
     String? computedScriptSrcPreview,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled? connectSrcNotificationsEnabled,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled?
+        connectSrcNotificationsEnabled,
     UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled enabled,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope? enforcementScope,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope?
+        enforcementScope,
     double enforcePercentage,
     String mode,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy newResourceBlockingPolicy,
-    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce? omitScriptNonce,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
+        newResourceBlockingPolicy,
+    UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce?
+        omitScriptNonce,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious _copyWith({
@@ -375,123 +463,163 @@ class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious implements Sd
     Object? mode = sdkOmittedValue,
     Object? newResourceBlockingPolicy = sdkOmittedValue,
     Object? omitScriptNonce = sdkOmittedValue,
-  }) => UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious(
-    allowUnsafeScriptSrcKeywords: identical(
-      allowUnsafeScriptSrcKeywords,
-      sdkOmittedValue,
-    )
-      ? this.allowUnsafeScriptSrcKeywords
-      : allowUnsafeScriptSrcKeywords as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords,
-    computedConnectSrc: identical(
-      computedConnectSrc,
-      sdkOmittedValue,
-    ) ? this.computedConnectSrc : computedConnectSrc as String?,
-    computedConnectSrcPreview: identical(
-      computedConnectSrcPreview,
-      sdkOmittedValue,
-    ) ? this.computedConnectSrcPreview : computedConnectSrcPreview as String?,
-    computedScriptSrc: identical(
-      computedScriptSrc,
-      sdkOmittedValue,
-    ) ? this.computedScriptSrc : computedScriptSrc as String?,
-    computedScriptSrcPreview: identical(
-      computedScriptSrcPreview,
-      sdkOmittedValue,
-    ) ? this.computedScriptSrcPreview : computedScriptSrcPreview as String?,
-    connectSrcNotificationsEnabled: identical(
-      connectSrcNotificationsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectSrcNotificationsEnabled
-      : connectSrcNotificationsEnabled as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled,
-    enforcementScope: identical(
-      enforcementScope,
-      sdkOmittedValue,
-    )
-      ? this.enforcementScope
-      : enforcementScope as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope?,
-    enforcePercentage: identical(
-      enforcePercentage,
-      sdkOmittedValue,
-    ) ? this.enforcePercentage : enforcePercentage as double,
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as String,
-    newResourceBlockingPolicy: identical(
-      newResourceBlockingPolicy,
-      sdkOmittedValue,
-    )
-      ? this.newResourceBlockingPolicy
-      : newResourceBlockingPolicy as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy,
-    omitScriptNonce: identical(
-      omitScriptNonce,
-      sdkOmittedValue,
-    )
-      ? this.omitScriptNonce
-      : omitScriptNonce as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce?,
-  );
+  }) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious(
+        allowUnsafeScriptSrcKeywords: identical(
+          allowUnsafeScriptSrcKeywords,
+          sdkOmittedValue,
+        )
+            ? this.allowUnsafeScriptSrcKeywords
+            : allowUnsafeScriptSrcKeywords
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords,
+        computedConnectSrc: identical(
+          computedConnectSrc,
+          sdkOmittedValue,
+        )
+            ? this.computedConnectSrc
+            : computedConnectSrc as String?,
+        computedConnectSrcPreview: identical(
+          computedConnectSrcPreview,
+          sdkOmittedValue,
+        )
+            ? this.computedConnectSrcPreview
+            : computedConnectSrcPreview as String?,
+        computedScriptSrc: identical(
+          computedScriptSrc,
+          sdkOmittedValue,
+        )
+            ? this.computedScriptSrc
+            : computedScriptSrc as String?,
+        computedScriptSrcPreview: identical(
+          computedScriptSrcPreview,
+          sdkOmittedValue,
+        )
+            ? this.computedScriptSrcPreview
+            : computedScriptSrcPreview as String?,
+        connectSrcNotificationsEnabled: identical(
+          connectSrcNotificationsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectSrcNotificationsEnabled
+            : connectSrcNotificationsEnabled
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled,
+        enforcementScope: identical(
+          enforcementScope,
+          sdkOmittedValue,
+        )
+            ? this.enforcementScope
+            : enforcementScope
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope?,
+        enforcePercentage: identical(
+          enforcePercentage,
+          sdkOmittedValue,
+        )
+            ? this.enforcePercentage
+            : enforcePercentage as double,
+        mode: identical(mode, sdkOmittedValue) ? this.mode : mode as String,
+        newResourceBlockingPolicy: identical(
+          newResourceBlockingPolicy,
+          sdkOmittedValue,
+        )
+            ? this.newResourceBlockingPolicy
+            : newResourceBlockingPolicy
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy,
+        omitScriptNonce: identical(
+          omitScriptNonce,
+          sdkOmittedValue,
+        )
+            ? this.omitScriptNonce
+            : omitScriptNonce
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce?,
+      );
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious(
-    allowUnsafeScriptSrcKeywords: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords>(
-      json['allowUnsafeScriptSrcKeywords'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords.fromJson(
-        json['allowUnsafeScriptSrcKeywords'] as bool
-      ) : null,
-      'allowUnsafeScriptSrcKeywords',
-    ),
-    computedConnectSrc: json['computedConnectSrc'] as String?,
-    computedConnectSrcPreview: json['computedConnectSrcPreview'] as String?,
-    computedScriptSrc: json['computedScriptSrc'] as String?,
-    computedScriptSrcPreview: json['computedScriptSrcPreview'] as String?,
-    connectSrcNotificationsEnabled: json['connectSrcNotificationsEnabled'] != null
-      ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled.fromJson(
-      json['connectSrcNotificationsEnabled'] as bool
-    ) : null,
-    enabled: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    enforcementScope: json['enforcementScope'] != null
-      ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope.fromJson(json['enforcementScope'] as String)
-      : null,
-    enforcePercentage: sdkRequired<double>((json['enforcePercentage'] as num?)?.toDouble(), 'enforcePercentage'),
-    mode: sdkRequired<String>(json['mode'] as String?, 'mode'),
-    newResourceBlockingPolicy: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy>(
-      json['newResourceBlockingPolicy'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy.fromJson(
-        json['newResourceBlockingPolicy'] as String
-      ) : null,
-      'newResourceBlockingPolicy',
-    ),
-    omitScriptNonce: json['omitScriptNonce'] != null
-      ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce.fromJson(json['omitScriptNonce'] as bool)
-      : null,
-  ), json);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious(
+            allowUnsafeScriptSrcKeywords: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords>(
+              json['allowUnsafeScriptSrcKeywords'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousAllowUnsafeScriptSrcKeywords
+                      .fromJson(json['allowUnsafeScriptSrcKeywords'] as bool)
+                  : null,
+              'allowUnsafeScriptSrcKeywords',
+            ),
+            computedConnectSrc: json['computedConnectSrc'] as String?,
+            computedConnectSrcPreview:
+                json['computedConnectSrcPreview'] as String?,
+            computedScriptSrc: json['computedScriptSrc'] as String?,
+            computedScriptSrcPreview:
+                json['computedScriptSrcPreview'] as String?,
+            connectSrcNotificationsEnabled: json[
+                        'connectSrcNotificationsEnabled'] !=
+                    null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousConnectSrcNotificationsEnabled
+                    .fromJson(json['connectSrcNotificationsEnabled'] as bool)
+                : null,
+            enabled: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            enforcementScope: json['enforcementScope'] != null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope
+                    .fromJson(json['enforcementScope'] as String)
+                : null,
+            enforcePercentage: sdkRequired<double>(
+                (json['enforcePercentage'] as num?)?.toDouble(),
+                'enforcePercentage'),
+            mode: sdkRequired<String>(json['mode'] as String?, 'mode'),
+            newResourceBlockingPolicy: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy>(
+              json['newResourceBlockingPolicy'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
+                      .fromJson(json['newResourceBlockingPolicy'] as String)
+                  : null,
+              'newResourceBlockingPolicy',
+            ),
+            omitScriptNonce: json['omitScriptNonce'] != null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousOmitScriptNonce
+                    .fromJson(json['omitScriptNonce'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'allowUnsafeScriptSrcKeywords': allowUnsafeScriptSrcKeywords.toJson(),
-    if (computedConnectSrc case final value?) 'computedConnectSrc': value,
-    if (computedConnectSrcPreview case final value?) 'computedConnectSrcPreview': value,
-    if (computedScriptSrc case final value?) 'computedScriptSrc': value,
-    if (computedScriptSrcPreview case final value?) 'computedScriptSrcPreview': value,
-    if (connectSrcNotificationsEnabled case final value?) 'connectSrcNotificationsEnabled': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (enforcementScope case final value?) 'enforcementScope': value.toJson(),
-    'enforcePercentage': enforcePercentage,
-    'mode': mode,
-    'newResourceBlockingPolicy': newResourceBlockingPolicy.toJson(),
-    if (omitScriptNonce case final value?) 'omitScriptNonce': value.toJson(),
-  };
+        'allowUnsafeScriptSrcKeywords': allowUnsafeScriptSrcKeywords.toJson(),
+        if (computedConnectSrc case final value?) 'computedConnectSrc': value,
+        if (computedConnectSrcPreview case final value?)
+          'computedConnectSrcPreview': value,
+        if (computedScriptSrc case final value?) 'computedScriptSrc': value,
+        if (computedScriptSrcPreview case final value?)
+          'computedScriptSrcPreview': value,
+        if (connectSrcNotificationsEnabled case final value?)
+          'connectSrcNotificationsEnabled': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (enforcementScope case final value?)
+          'enforcementScope': value.toJson(),
+        'enforcePercentage': enforcePercentage,
+        'mode': mode,
+        'newResourceBlockingPolicy': newResourceBlockingPolicy.toJson(),
+        if (omitScriptNonce case final value?)
+          'omitScriptNonce': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords implements SdkJsonModel {
+class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords
+    implements SdkJsonModel {
   final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext next;
   final UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious? previous;
   final String projectId;
@@ -512,42 +640,58 @@ class UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords implements SdkJsonMod
     Object? next = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords(
-    next: identical(
-      next,
-      sdkOmittedValue,
-    ) ? this.next : next as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords(
+        next: identical(
+          next,
+          sdkOmittedValue,
+        )
+            ? this.next
+            : next as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords(
-    next: sdkRequired<UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: json['previous'] != null ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious.fromJson(
-      json['previous'] as Map<String, dynamic>
-    ) : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextAllowUnsafeScriptSrcKeywords(
+            next: sdkRequired<
+                UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNext
+                      .fromJson(json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: json['previous'] != null
+                ? UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPrevious
+                    .fromJson(json['previous'] as Map<String, dynamic>)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous?.toJson(),
-    'projectId': projectId,
-  };
+        'next': next.toJson(),
+        'previous': previous?.toJson(),
+        'projectId': projectId,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification implements SdkJsonModel {
+class UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification
+    implements SdkJsonModel {
   final String headerName;
   final String justification;
   final String previousStatus;
@@ -560,38 +704,56 @@ class UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification impl
     required this.projectId,
   });
 
-  UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification Function({
+  UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification
+      Function({
     String headerName,
     String justification,
     String previousStatus,
     String projectId,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification _copyWith({
+  UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification
+      _copyWith({
     Object? headerName = sdkOmittedValue,
     Object? justification = sdkOmittedValue,
     Object? previousStatus = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification(
-    headerName: identical(headerName, sdkOmittedValue) ? this.headerName : headerName as String,
-    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String,
-    previousStatus: identical(previousStatus, sdkOmittedValue) ? this.previousStatus : previousStatus as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+          UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification(
+            headerName: identical(headerName, sdkOmittedValue)
+                ? this.headerName
+                : headerName as String,
+            justification: identical(justification, sdkOmittedValue)
+                ? this.justification
+                : justification as String,
+            previousStatus: identical(previousStatus, sdkOmittedValue)
+                ? this.previousStatus
+                : previousStatus as String,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+          );
 
-  factory UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification(
-    headerName: sdkRequired<String>(json['headerName'] as String?, 'headerName'),
-    justification: sdkRequired<String>(json['justification'] as String?, 'justification'),
-    previousStatus: sdkRequired<String>(json['previousStatus'] as String?, 'previousStatus'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithHeaderNameAndJustificationAndNonNullJustification(
+            headerName: sdkRequired<String>(
+                json['headerName'] as String?, 'headerName'),
+            justification: sdkRequired<String>(
+                json['justification'] as String?, 'justification'),
+            previousStatus: sdkRequired<String>(
+                json['previousStatus'] as String?, 'previousStatus'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'headerName': headerName,
-    'justification': justification,
-    'previousStatus': previousStatus,
-    'projectId': projectId,
-  };
+        'headerName': headerName,
+        'justification': justification,
+        'previousStatus': previousStatus,
+        'projectId': projectId,
+      };
 }

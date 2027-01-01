@@ -7,29 +7,37 @@ class ListVercelCiTaskRunsUnauthorizedErrorError implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListVercelCiTaskRunsUnauthorizedErrorError({required this.code, required this.message});
+  const ListVercelCiTaskRunsUnauthorizedErrorError(
+      {required this.code, required this.message});
 
-  ListVercelCiTaskRunsUnauthorizedErrorError Function({String code, String message}) get copyWith => _copyWith;
+  ListVercelCiTaskRunsUnauthorizedErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   ListVercelCiTaskRunsUnauthorizedErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListVercelCiTaskRunsUnauthorizedErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListVercelCiTaskRunsUnauthorizedErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListVercelCiTaskRunsUnauthorizedErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskRunsUnauthorizedErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListVercelCiTaskRunsUnauthorizedErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskRunsUnauthorizedErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class ListVercelCiTaskRunsUnauthorizedError implements SdkJsonModel {
@@ -37,28 +45,34 @@ class ListVercelCiTaskRunsUnauthorizedError implements SdkJsonModel {
 
   const ListVercelCiTaskRunsUnauthorizedError({required this.error});
 
-  ListVercelCiTaskRunsUnauthorizedError Function({
-    ListVercelCiTaskRunsUnauthorizedErrorError error
-  }) get copyWith => _copyWith;
+  ListVercelCiTaskRunsUnauthorizedError Function(
+          {ListVercelCiTaskRunsUnauthorizedErrorError error})
+      get copyWith => _copyWith;
 
   ListVercelCiTaskRunsUnauthorizedError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ListVercelCiTaskRunsUnauthorizedError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ListVercelCiTaskRunsUnauthorizedErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ListVercelCiTaskRunsUnauthorizedError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ListVercelCiTaskRunsUnauthorizedErrorError,
+      );
 
-  factory ListVercelCiTaskRunsUnauthorizedError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListVercelCiTaskRunsUnauthorizedError(
-    error: sdkRequired<ListVercelCiTaskRunsUnauthorizedErrorError>(
-      json['error'] != null
-        ? ListVercelCiTaskRunsUnauthorizedErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ListVercelCiTaskRunsUnauthorizedError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListVercelCiTaskRunsUnauthorizedError(
+            error: sdkRequired<ListVercelCiTaskRunsUnauthorizedErrorError>(
+              json['error'] != null
+                  ? ListVercelCiTaskRunsUnauthorizedErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

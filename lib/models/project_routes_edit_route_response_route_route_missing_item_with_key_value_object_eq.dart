@@ -3,25 +3,38 @@
 
 part of 'project_routes_edit.dart';
 
-sealed class EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq extends SdkUnion {
+sealed class EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq
+    extends SdkUnion {
   const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq();
-  factory EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqString(json); }
-    if (json is num) { return EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqDouble(json.toDouble()); }
-    throw FormatException("No variant matched for EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq");
+  factory EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqString(
+          json);
+    }
+    if (json is num) {
+      return EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq");
   }
 }
 
 final class EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqString
-  extends EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq {
+    extends EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq {
   final String value;
-  const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqDouble
-  extends EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq {
+    extends EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEq {
   final double value;
-  const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const EditRouteResponseRouteRouteMissingItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

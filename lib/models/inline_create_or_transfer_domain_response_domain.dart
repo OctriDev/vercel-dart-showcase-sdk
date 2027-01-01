@@ -7,37 +7,51 @@ part of 'inline.dart';
 class CreateOrTransferDomainResponseDomain implements SdkJsonModel {
   /// If it was purchased through Vercel, the timestamp in milliseconds when it was purchased.
   final double? boughtAt;
+
   /// Timestamp in milliseconds when the domain was created in the registry.
   final double createdAt;
+
   /// An object containing information of the domain creator, including the user's id, username, and email.
   final CreateOrTransferDomainResponseDomainCreator creator;
+
   /// A list of custom nameservers for the domain to point to. Only applies to domains purchased with Vercel.
   final List<String>? customNameservers;
+
   /// Whether the domain is enrolled in Encrypted Client Hello. `auto` leaves the decision to Vercel, `enabled` always
   /// enrolls, and `disabled` never enrolls and opts out of automatic enrollment.
   final CreateOrTransferDomainResponseDomainEchMode echMode;
+
   /// Timestamp in milliseconds at which the domain is set to expire. null if not bought with Vercel.
   final double? expiresAt;
+
   /// The unique identifier of the domain.
   final String id;
+
   /// A list of the intended nameservers for the domain to point to Vercel DNS.
   final List<String> intendedNameservers;
+
   /// The domain name.
   final String name;
+
   /// A list of the current nameservers of the domain.
   final List<String> nameservers;
+
   /// Indicates whether the domain is set to automatically renew.
   final CreateOrTransferDomainResponseDomainRenew? renew;
+
   /// The type of service the domain is handled by. `external` if the DNS is externally handled, `zeit.world` if handled
   /// with Vercel, or `na` if the service is not available.
   final CreateOrTransferDomainResponseDomainServiceType serviceType;
   final String? teamId;
+
   /// Timestamp in milliseconds at which the domain was successfully transferred into Vercel. `null` if the transfer is
   /// still processing or was never transferred in.
   final double? transferredAt;
+
   /// If transferred into Vercel, timestamp in milliseconds when the domain transfer was initiated.
   final double? transferStartedAt;
   final String userId;
+
   /// If the domain has the ownership verified.
   final CreateOrTransferDomainResponseDomainVerified verified;
 
@@ -99,110 +113,160 @@ class CreateOrTransferDomainResponseDomain implements SdkJsonModel {
     Object? transferStartedAt = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => CreateOrTransferDomainResponseDomain(
-    boughtAt: identical(boughtAt, sdkOmittedValue) ? this.boughtAt : boughtAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as CreateOrTransferDomainResponseDomainCreator,
-    customNameservers: identical(
-      customNameservers,
-      sdkOmittedValue,
-    ) ? this.customNameservers : customNameservers as List<String>?,
-    echMode: identical(
-      echMode,
-      sdkOmittedValue,
-    ) ? this.echMode : echMode as CreateOrTransferDomainResponseDomainEchMode,
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    intendedNameservers: identical(
-      intendedNameservers,
-      sdkOmittedValue,
-    ) ? this.intendedNameservers : intendedNameservers as List<String>,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nameservers: identical(nameservers, sdkOmittedValue) ? this.nameservers : nameservers as List<String>,
-    renew: identical(renew, sdkOmittedValue) ? this.renew : renew as CreateOrTransferDomainResponseDomainRenew?,
-    serviceType: identical(
-      serviceType,
-      sdkOmittedValue,
-    ) ? this.serviceType : serviceType as CreateOrTransferDomainResponseDomainServiceType,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    transferredAt: identical(transferredAt, sdkOmittedValue) ? this.transferredAt : transferredAt as double?,
-    transferStartedAt: identical(
-      transferStartedAt,
-      sdkOmittedValue,
-    ) ? this.transferStartedAt : transferStartedAt as double?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as CreateOrTransferDomainResponseDomainVerified,
-  );
+  }) =>
+      CreateOrTransferDomainResponseDomain(
+        boughtAt: identical(boughtAt, sdkOmittedValue)
+            ? this.boughtAt
+            : boughtAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator as CreateOrTransferDomainResponseDomainCreator,
+        customNameservers: identical(
+          customNameservers,
+          sdkOmittedValue,
+        )
+            ? this.customNameservers
+            : customNameservers as List<String>?,
+        echMode: identical(
+          echMode,
+          sdkOmittedValue,
+        )
+            ? this.echMode
+            : echMode as CreateOrTransferDomainResponseDomainEchMode,
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        intendedNameservers: identical(
+          intendedNameservers,
+          sdkOmittedValue,
+        )
+            ? this.intendedNameservers
+            : intendedNameservers as List<String>,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nameservers: identical(nameservers, sdkOmittedValue)
+            ? this.nameservers
+            : nameservers as List<String>,
+        renew: identical(renew, sdkOmittedValue)
+            ? this.renew
+            : renew as CreateOrTransferDomainResponseDomainRenew?,
+        serviceType: identical(
+          serviceType,
+          sdkOmittedValue,
+        )
+            ? this.serviceType
+            : serviceType as CreateOrTransferDomainResponseDomainServiceType,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        transferredAt: identical(transferredAt, sdkOmittedValue)
+            ? this.transferredAt
+            : transferredAt as double?,
+        transferStartedAt: identical(
+          transferStartedAt,
+          sdkOmittedValue,
+        )
+            ? this.transferStartedAt
+            : transferStartedAt as double?,
+        userId:
+            identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified as CreateOrTransferDomainResponseDomainVerified,
+      );
 
-  factory CreateOrTransferDomainResponseDomain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateOrTransferDomainResponseDomain(
-    boughtAt: (json['boughtAt'] as num?)?.toDouble(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    creator: sdkRequired<CreateOrTransferDomainResponseDomainCreator>(
-      json['creator'] != null
-        ? CreateOrTransferDomainResponseDomainCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    customNameservers: (json['customNameservers'] as List?)?.map((e) => e as String).toList(),
-    echMode: sdkRequired<CreateOrTransferDomainResponseDomainEchMode>(
-      json['echMode'] != null ? CreateOrTransferDomainResponseDomainEchMode.fromJson(json['echMode'] as String) : null,
-      'echMode',
-    ),
-    expiresAt: (json['expiresAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    intendedNameservers: sdkRequired<List<String>>(
-      (json['intendedNameservers'] as List?)?.map((e) => e as String).toList(),
-      'intendedNameservers',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nameservers: sdkRequired<List<String>>(
-      (json['nameservers'] as List?)?.map((e) => e as String).toList(),
-      'nameservers',
-    ),
-    renew: json['renew'] != null ? CreateOrTransferDomainResponseDomainRenew.fromJson(json['renew'] as bool) : null,
-    serviceType: sdkRequired<CreateOrTransferDomainResponseDomainServiceType>(
-      json['serviceType'] != null
-        ? CreateOrTransferDomainResponseDomainServiceType.fromJson(json['serviceType'] as String)
-        : null,
-      'serviceType',
-    ),
-    teamId: json['teamId'] as String?,
-    transferredAt: (json['transferredAt'] as num?)?.toDouble(),
-    transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
-    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
-    verified: sdkRequired<CreateOrTransferDomainResponseDomainVerified>(
-      json['verified'] != null ? CreateOrTransferDomainResponseDomainVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory CreateOrTransferDomainResponseDomain.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateOrTransferDomainResponseDomain(
+            boughtAt: (json['boughtAt'] as num?)?.toDouble(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            creator: sdkRequired<CreateOrTransferDomainResponseDomainCreator>(
+              json['creator'] != null
+                  ? CreateOrTransferDomainResponseDomainCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            customNameservers: (json['customNameservers'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            echMode: sdkRequired<CreateOrTransferDomainResponseDomainEchMode>(
+              json['echMode'] != null
+                  ? CreateOrTransferDomainResponseDomainEchMode.fromJson(
+                      json['echMode'] as String)
+                  : null,
+              'echMode',
+            ),
+            expiresAt: (json['expiresAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            intendedNameservers: sdkRequired<List<String>>(
+              (json['intendedNameservers'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'intendedNameservers',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nameservers: sdkRequired<List<String>>(
+              (json['nameservers'] as List?)?.map((e) => e as String).toList(),
+              'nameservers',
+            ),
+            renew: json['renew'] != null
+                ? CreateOrTransferDomainResponseDomainRenew.fromJson(
+                    json['renew'] as bool)
+                : null,
+            serviceType:
+                sdkRequired<CreateOrTransferDomainResponseDomainServiceType>(
+              json['serviceType'] != null
+                  ? CreateOrTransferDomainResponseDomainServiceType.fromJson(
+                      json['serviceType'] as String)
+                  : null,
+              'serviceType',
+            ),
+            teamId: json['teamId'] as String?,
+            transferredAt: (json['transferredAt'] as num?)?.toDouble(),
+            transferStartedAt: (json['transferStartedAt'] as num?)?.toDouble(),
+            userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+            verified: sdkRequired<CreateOrTransferDomainResponseDomainVerified>(
+              json['verified'] != null
+                  ? CreateOrTransferDomainResponseDomainVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'boughtAt': boughtAt,
-    'createdAt': createdAt,
-    'creator': creator.toJson(),
-    if (customNameservers case final value?) 'customNameservers': value,
-    'echMode': echMode.toJson(),
-    'expiresAt': expiresAt,
-    'id': id,
-    'intendedNameservers': intendedNameservers,
-    'name': name,
-    'nameservers': nameservers,
-    if (renew case final value?) 'renew': value.toJson(),
-    'serviceType': serviceType.toJson(),
-    'teamId': teamId,
-    if (transferredAt case final value?) 'transferredAt': value,
-    if (transferStartedAt case final value?) 'transferStartedAt': value,
-    'userId': userId,
-    'verified': verified.toJson(),
-  };
+        'boughtAt': boughtAt,
+        'createdAt': createdAt,
+        'creator': creator.toJson(),
+        if (customNameservers case final value?) 'customNameservers': value,
+        'echMode': echMode.toJson(),
+        'expiresAt': expiresAt,
+        'id': id,
+        'intendedNameservers': intendedNameservers,
+        'name': name,
+        'nameservers': nameservers,
+        if (renew case final value?) 'renew': value.toJson(),
+        'serviceType': serviceType.toJson(),
+        'teamId': teamId,
+        if (transferredAt case final value?) 'transferredAt': value,
+        if (transferStartedAt case final value?) 'transferStartedAt': value,
+        'userId': userId,
+        'verified': verified.toJson(),
+      };
 }
 
 class CreateOrTransferDomainResponse implements SdkJsonModel {
@@ -210,26 +274,34 @@ class CreateOrTransferDomainResponse implements SdkJsonModel {
 
   const CreateOrTransferDomainResponse({required this.domain});
 
-  CreateOrTransferDomainResponse Function({CreateOrTransferDomainResponseDomain domain}) get copyWith => _copyWith;
+  CreateOrTransferDomainResponse Function(
+      {CreateOrTransferDomainResponseDomain domain}) get copyWith => _copyWith;
 
-  CreateOrTransferDomainResponse _copyWith({Object? domain = sdkOmittedValue}) => CreateOrTransferDomainResponse(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as CreateOrTransferDomainResponseDomain,
-  );
+  CreateOrTransferDomainResponse _copyWith(
+          {Object? domain = sdkOmittedValue}) =>
+      CreateOrTransferDomainResponse(
+        domain: identical(domain, sdkOmittedValue)
+            ? this.domain
+            : domain as CreateOrTransferDomainResponseDomain,
+      );
 
   factory CreateOrTransferDomainResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateOrTransferDomainResponse(
-    domain: sdkRequired<CreateOrTransferDomainResponseDomain>(
-      json['domain'] != null
-        ? CreateOrTransferDomainResponseDomain.fromJson(json['domain'] as Map<String, dynamic>)
-        : null,
-      'domain',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateOrTransferDomainResponse(
+            domain: sdkRequired<CreateOrTransferDomainResponseDomain>(
+              json['domain'] != null
+                  ? CreateOrTransferDomainResponseDomain.fromJson(
+                      json['domain'] as Map<String, dynamic>)
+                  : null,
+              'domain',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain.toJson(),
-  };
+        'domain': domain.toJson(),
+      };
 }
 
 class DeleteDomainResponse implements SdkJsonModel {
@@ -239,18 +311,22 @@ class DeleteDomainResponse implements SdkJsonModel {
 
   DeleteDomainResponse Function({String uid}) get copyWith => _copyWith;
 
-  DeleteDomainResponse _copyWith({Object? uid = sdkOmittedValue}) => DeleteDomainResponse(
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-  );
+  DeleteDomainResponse _copyWith({Object? uid = sdkOmittedValue}) =>
+      DeleteDomainResponse(
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+      );
 
-  factory DeleteDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteDomainResponse(
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-  ), json);
+  factory DeleteDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteDomainResponse(
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'uid': uid,
-  };
+        'uid': uid,
+      };
 }
 
 class SearchDomainsRequestBody implements SdkJsonModel {
@@ -259,20 +335,29 @@ class SearchDomainsRequestBody implements SdkJsonModel {
 
   const SearchDomainsRequestBody({required this.domains});
 
-  SearchDomainsRequestBody Function({List<String> domains}) get copyWith => _copyWith;
+  SearchDomainsRequestBody Function({List<String> domains}) get copyWith =>
+      _copyWith;
 
-  SearchDomainsRequestBody _copyWith({Object? domains = sdkOmittedValue}) => SearchDomainsRequestBody(
-    domains: identical(domains, sdkOmittedValue) ? this.domains : domains as List<String>,
-  );
+  SearchDomainsRequestBody _copyWith({Object? domains = sdkOmittedValue}) =>
+      SearchDomainsRequestBody(
+        domains: identical(domains, sdkOmittedValue)
+            ? this.domains
+            : domains as List<String>,
+      );
 
-  factory SearchDomainsRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SearchDomainsRequestBody(
-    domains: sdkRequired<List<String>>((json['domains'] as List?)?.map((e) => e as String).toList(), 'domains'),
-  ), json);
+  factory SearchDomainsRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchDomainsRequestBody(
+            domains: sdkRequired<List<String>>(
+                (json['domains'] as List?)?.map((e) => e as String).toList(),
+                'domains'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domains': domains,
-  };
+        'domains': domains,
+      };
 }
 
 class SearchDomainsResponse implements SdkJsonModel {
@@ -280,23 +365,33 @@ class SearchDomainsResponse implements SdkJsonModel {
 
   const SearchDomainsResponse({required this.results});
 
-  SearchDomainsResponse Function({List<SearchDomainsResponseResultsItem> results}) get copyWith => _copyWith;
+  SearchDomainsResponse Function(
+          {List<SearchDomainsResponseResultsItem> results})
+      get copyWith => _copyWith;
 
-  SearchDomainsResponse _copyWith({Object? results = sdkOmittedValue}) => SearchDomainsResponse(
-    results: identical(results, sdkOmittedValue) ? this.results : results as List<SearchDomainsResponseResultsItem>,
-  );
+  SearchDomainsResponse _copyWith({Object? results = sdkOmittedValue}) =>
+      SearchDomainsResponse(
+        results: identical(results, sdkOmittedValue)
+            ? this.results
+            : results as List<SearchDomainsResponseResultsItem>,
+      );
 
-  factory SearchDomainsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SearchDomainsResponse(
-    results: sdkRequired<List<SearchDomainsResponseResultsItem>>(
-      (json['results'] as List?)?.map((e) => SearchDomainsResponseResultsItem.fromJson(e)).toList(),
-      'results',
-    ),
-  ), json);
+  factory SearchDomainsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchDomainsResponse(
+            results: sdkRequired<List<SearchDomainsResponseResultsItem>>(
+              (json['results'] as List?)
+                  ?.map((e) => SearchDomainsResponseResultsItem.fromJson(e))
+                  .toList(),
+              'results',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'results': results.map((item) => item.toJson()).toList(),
-  };
+        'results': results.map((item) => item.toJson()).toList(),
+      };
 }
 
 class GetTldResponse implements SdkJsonModel {
@@ -306,30 +401,36 @@ class GetTldResponse implements SdkJsonModel {
 
   const GetTldResponse({required this.supportedLanguageCodes});
 
-  GetTldResponse Function({Map<String, String> supportedLanguageCodes}) get copyWith => _copyWith;
+  GetTldResponse Function({Map<String, String> supportedLanguageCodes})
+      get copyWith => _copyWith;
 
-  GetTldResponse _copyWith({Object? supportedLanguageCodes = sdkOmittedValue}) => GetTldResponse(
-    supportedLanguageCodes: identical(
-      supportedLanguageCodes,
-      sdkOmittedValue,
-    ) ? this.supportedLanguageCodes : supportedLanguageCodes as Map<String, String>,
-  );
+  GetTldResponse _copyWith(
+          {Object? supportedLanguageCodes = sdkOmittedValue}) =>
+      GetTldResponse(
+        supportedLanguageCodes: identical(
+          supportedLanguageCodes,
+          sdkOmittedValue,
+        )
+            ? this.supportedLanguageCodes
+            : supportedLanguageCodes as Map<String, String>,
+      );
 
-  factory GetTldResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetTldResponse(
-    supportedLanguageCodes: sdkRequired<Map<String, String>>(
-      json['supportedLanguageCodes'] == null
-        ? null
-        : Map<String, dynamic>.from(json['supportedLanguageCodes'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
+  factory GetTldResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      GetTldResponse(
+        supportedLanguageCodes: sdkRequired<Map<String, String>>(
+          json['supportedLanguageCodes'] == null
+              ? null
+              : Map<String, dynamic>.from(json['supportedLanguageCodes'] as Map)
+                  .map((key, value) => MapEntry(key, value as String)),
+          'supportedLanguageCodes',
+        ),
       ),
-      'supportedLanguageCodes',
-    ),
-  ), json);
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'supportedLanguageCodes': supportedLanguageCodes,
-  };
+        'supportedLanguageCodes': supportedLanguageCodes,
+      };
 }
 
 class GetTldPriceResponse implements SdkJsonModel {
@@ -358,45 +459,65 @@ class GetTldPriceResponse implements SdkJsonModel {
     Object? purchasePrice = sdkOmittedValue,
     Object? renewalPrice = sdkOmittedValue,
     Object? transferPrice = sdkOmittedValue,
-  }) => GetTldPriceResponse(
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    purchasePrice: identical(
-      purchasePrice,
-      sdkOmittedValue,
-    ) ? this.purchasePrice : purchasePrice as GetTldPriceResponsePurchasePrice,
-    renewalPrice: identical(
-      renewalPrice,
-      sdkOmittedValue,
-    ) ? this.renewalPrice : renewalPrice as GetTldPriceResponseRenewalPrice,
-    transferPrice: identical(
-      transferPrice,
-      sdkOmittedValue,
-    ) ? this.transferPrice : transferPrice as GetTldPriceResponseTransferPrice,
-  );
+  }) =>
+      GetTldPriceResponse(
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        purchasePrice: identical(
+          purchasePrice,
+          sdkOmittedValue,
+        )
+            ? this.purchasePrice
+            : purchasePrice as GetTldPriceResponsePurchasePrice,
+        renewalPrice: identical(
+          renewalPrice,
+          sdkOmittedValue,
+        )
+            ? this.renewalPrice
+            : renewalPrice as GetTldPriceResponseRenewalPrice,
+        transferPrice: identical(
+          transferPrice,
+          sdkOmittedValue,
+        )
+            ? this.transferPrice
+            : transferPrice as GetTldPriceResponseTransferPrice,
+      );
 
-  factory GetTldPriceResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetTldPriceResponse(
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    purchasePrice: sdkRequired<GetTldPriceResponsePurchasePrice>(
-      json['purchasePrice'] != null ? GetTldPriceResponsePurchasePrice.fromJson(json['purchasePrice']) : null,
-      'purchasePrice',
-    ),
-    renewalPrice: sdkRequired<GetTldPriceResponseRenewalPrice>(
-      json['renewalPrice'] != null ? GetTldPriceResponseRenewalPrice.fromJson(json['renewalPrice']) : null,
-      'renewalPrice',
-    ),
-    transferPrice: sdkRequired<GetTldPriceResponseTransferPrice>(
-      json['transferPrice'] != null ? GetTldPriceResponseTransferPrice.fromJson(json['transferPrice']) : null,
-      'transferPrice',
-    ),
-  ), json);
+  factory GetTldPriceResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetTldPriceResponse(
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            purchasePrice: sdkRequired<GetTldPriceResponsePurchasePrice>(
+              json['purchasePrice'] != null
+                  ? GetTldPriceResponsePurchasePrice.fromJson(
+                      json['purchasePrice'])
+                  : null,
+              'purchasePrice',
+            ),
+            renewalPrice: sdkRequired<GetTldPriceResponseRenewalPrice>(
+              json['renewalPrice'] != null
+                  ? GetTldPriceResponseRenewalPrice.fromJson(
+                      json['renewalPrice'])
+                  : null,
+              'renewalPrice',
+            ),
+            transferPrice: sdkRequired<GetTldPriceResponseTransferPrice>(
+              json['transferPrice'] != null
+                  ? GetTldPriceResponseTransferPrice.fromJson(
+                      json['transferPrice'])
+                  : null,
+              'transferPrice',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'years': years,
-    'purchasePrice': purchasePrice.toJson(),
-    'renewalPrice': renewalPrice.toJson(),
-    'transferPrice': transferPrice.toJson(),
-  };
+        'years': years,
+        'purchasePrice': purchasePrice.toJson(),
+        'renewalPrice': renewalPrice.toJson(),
+        'transferPrice': transferPrice.toJson(),
+      };
 }
 
 class GetDomainAvailabilityResponse implements SdkJsonModel {
@@ -404,19 +525,27 @@ class GetDomainAvailabilityResponse implements SdkJsonModel {
 
   const GetDomainAvailabilityResponse({required this.available});
 
-  GetDomainAvailabilityResponse Function({bool available}) get copyWith => _copyWith;
+  GetDomainAvailabilityResponse Function({bool available}) get copyWith =>
+      _copyWith;
 
-  GetDomainAvailabilityResponse _copyWith({Object? available = sdkOmittedValue}) => GetDomainAvailabilityResponse(
-    available: identical(available, sdkOmittedValue) ? this.available : available as bool,
-  );
+  GetDomainAvailabilityResponse _copyWith(
+          {Object? available = sdkOmittedValue}) =>
+      GetDomainAvailabilityResponse(
+        available: identical(available, sdkOmittedValue)
+            ? this.available
+            : available as bool,
+      );
 
   factory GetDomainAvailabilityResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDomainAvailabilityResponse(
-    available: sdkRequired<bool>(json['available'] as bool?, 'available'),
-  ), json);
+      sdkKeepRawJson(
+          GetDomainAvailabilityResponse(
+            available:
+                sdkRequired<bool>(json['available'] as bool?, 'available'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'available': available,
-  };
+        'available': available,
+      };
 }

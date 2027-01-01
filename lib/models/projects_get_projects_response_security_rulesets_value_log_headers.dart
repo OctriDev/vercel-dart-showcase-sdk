@@ -3,31 +3,38 @@
 
 part of 'projects_get.dart';
 
-sealed class GetProjectsResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
+sealed class GetProjectsResponseSecurityRulesetsValueLogHeaders
+    extends SdkUnion {
   const GetProjectsResponseSecurityRulesetsValueLogHeaders();
-  factory GetProjectsResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {
+  factory GetProjectsResponseSecurityRulesetsValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetProjectsResponseSecurityRulesetsValueLogHeadersList(json.map((item) => item as String).toList());
+      return GetProjectsResponseSecurityRulesetsValueLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return GetProjectsResponseSecurityRulesetsValueLogHeadersPresetModel(
-        GetProjectsResponseSecurityRulesetsValueLogHeadersPreset.fromJson(json as String)
-      );
+          GetProjectsResponseSecurityRulesetsValueLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectsResponseSecurityRulesetsValueLogHeaders");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseSecurityRulesetsValueLogHeaders");
   }
 }
 
 final class GetProjectsResponseSecurityRulesetsValueLogHeadersList
-  extends GetProjectsResponseSecurityRulesetsValueLogHeaders {
+    extends GetProjectsResponseSecurityRulesetsValueLogHeaders {
   final List<String> value;
   const GetProjectsResponseSecurityRulesetsValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetProjectsResponseSecurityRulesetsValueLogHeadersPresetModel
-  extends GetProjectsResponseSecurityRulesetsValueLogHeaders {
+    extends GetProjectsResponseSecurityRulesetsValueLogHeaders {
   final GetProjectsResponseSecurityRulesetsValueLogHeadersPreset value;
-  const GetProjectsResponseSecurityRulesetsValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectsResponseSecurityRulesetsValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

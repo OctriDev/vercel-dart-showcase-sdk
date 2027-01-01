@@ -7,24 +7,34 @@ sealed class GetContactInfoSchemaBadRequestError extends SdkUnion {
   const GetContactInfoSchemaBadRequestError();
   factory GetContactInfoSchemaBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetContactInfoSchemaBadRequestError>(json, [
-        () => GetContactInfoSchemaBadRequestErrorBadRequest(BadRequest.fromJson(json)),
-        () => GetContactInfoSchemaBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      final closest =
+          sdkClosestMember<GetContactInfoSchemaBadRequestError>(json, [
+        () => GetContactInfoSchemaBadRequestErrorBadRequest(
+            BadRequest.fromJson(json)),
+        () => GetContactInfoSchemaBadRequestErrorHttpApiDecode(
+            HttpApiDecodeError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetContactInfoSchemaBadRequestError");
+    throw FormatException(
+        "No variant matched for GetContactInfoSchemaBadRequestError");
   }
 }
 
-final class GetContactInfoSchemaBadRequestErrorBadRequest extends GetContactInfoSchemaBadRequestError {
+final class GetContactInfoSchemaBadRequestErrorBadRequest
+    extends GetContactInfoSchemaBadRequestError {
   final BadRequest value;
   const GetContactInfoSchemaBadRequestErrorBadRequest(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetContactInfoSchemaBadRequestErrorHttpApiDecode extends GetContactInfoSchemaBadRequestError {
+final class GetContactInfoSchemaBadRequestErrorHttpApiDecode
+    extends GetContactInfoSchemaBadRequestError {
   final HttpApiDecodeError value;
   const GetContactInfoSchemaBadRequestErrorHttpApiDecode(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

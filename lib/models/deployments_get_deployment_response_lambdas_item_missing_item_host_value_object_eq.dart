@@ -4,31 +4,37 @@
 part of 'deployments_get_deployment_response.dart';
 
 sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq
-  extends SdkUnion {
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqString(json);
+      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqDouble(json.toDouble());
+      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqString
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq {
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq {
   final String value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqDouble
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq {
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEq {
   final double value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

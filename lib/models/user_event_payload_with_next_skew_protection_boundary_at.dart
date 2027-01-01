@@ -29,100 +29,134 @@ class UserEventPayloadWithNextSkewProtectionBoundaryAt implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextSkewProtectionBoundaryAt(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextSkewProtectionBoundaryAtNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextSkewProtectionBoundaryAtPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextSkewProtectionBoundaryAt(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextSkewProtectionBoundaryAtNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextSkewProtectionBoundaryAtPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionBoundaryAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionBoundaryAt(
-    next: sdkRequired<UserEventPayloadWithNextSkewProtectionBoundaryAtNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextSkewProtectionBoundaryAtNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextSkewProtectionBoundaryAtPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextSkewProtectionBoundaryAtPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionBoundaryAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionBoundaryAt(
+            next: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionBoundaryAtNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextSkewProtectionBoundaryAtNext
+                      .fromJson(json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionBoundaryAtPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextSkewProtectionBoundaryAtPrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 class UserEventPayloadWithNextSkewProtectionMaxAgeNext implements SdkJsonModel {
   final double skewProtectionMaxAge;
 
-  const UserEventPayloadWithNextSkewProtectionMaxAgeNext({required this.skewProtectionMaxAge});
+  const UserEventPayloadWithNextSkewProtectionMaxAgeNext(
+      {required this.skewProtectionMaxAge});
 
-  UserEventPayloadWithNextSkewProtectionMaxAgeNext Function({double skewProtectionMaxAge}) get copyWith => _copyWith;
+  UserEventPayloadWithNextSkewProtectionMaxAgeNext Function(
+      {double skewProtectionMaxAge}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextSkewProtectionMaxAgeNext _copyWith({
-    Object? skewProtectionMaxAge = sdkOmittedValue
-  }) => UserEventPayloadWithNextSkewProtectionMaxAgeNext(
-    skewProtectionMaxAge: identical(
-      skewProtectionMaxAge,
-      sdkOmittedValue,
-    ) ? this.skewProtectionMaxAge : skewProtectionMaxAge as double,
-  );
+  UserEventPayloadWithNextSkewProtectionMaxAgeNext _copyWith(
+          {Object? skewProtectionMaxAge = sdkOmittedValue}) =>
+      UserEventPayloadWithNextSkewProtectionMaxAgeNext(
+        skewProtectionMaxAge: identical(
+          skewProtectionMaxAge,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionMaxAge
+            : skewProtectionMaxAge as double,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionMaxAgeNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionMaxAgeNext(
-    skewProtectionMaxAge: sdkRequired<double>(
-      (json['skewProtectionMaxAge'] as num?)?.toDouble(),
-      'skewProtectionMaxAge',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionMaxAgeNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionMaxAgeNext(
+            skewProtectionMaxAge: sdkRequired<double>(
+              (json['skewProtectionMaxAge'] as num?)?.toDouble(),
+              'skewProtectionMaxAge',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'skewProtectionMaxAge': skewProtectionMaxAge,
-  };
+        'skewProtectionMaxAge': skewProtectionMaxAge,
+      };
 }
 
-class UserEventPayloadWithNextSkewProtectionMaxAgePrevious implements SdkJsonModel {
+class UserEventPayloadWithNextSkewProtectionMaxAgePrevious
+    implements SdkJsonModel {
   final double? skewProtectionMaxAge;
 
-  const UserEventPayloadWithNextSkewProtectionMaxAgePrevious({this.skewProtectionMaxAge});
+  const UserEventPayloadWithNextSkewProtectionMaxAgePrevious(
+      {this.skewProtectionMaxAge});
 
   UserEventPayloadWithNextSkewProtectionMaxAgePrevious Function(
-    {double? skewProtectionMaxAge}
-  ) get copyWith => _copyWith;
+      {double? skewProtectionMaxAge}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextSkewProtectionMaxAgePrevious _copyWith({
-    Object? skewProtectionMaxAge = sdkOmittedValue
-  }) => UserEventPayloadWithNextSkewProtectionMaxAgePrevious(
-    skewProtectionMaxAge: identical(
-      skewProtectionMaxAge,
-      sdkOmittedValue,
-    ) ? this.skewProtectionMaxAge : skewProtectionMaxAge as double?,
-  );
+  UserEventPayloadWithNextSkewProtectionMaxAgePrevious _copyWith(
+          {Object? skewProtectionMaxAge = sdkOmittedValue}) =>
+      UserEventPayloadWithNextSkewProtectionMaxAgePrevious(
+        skewProtectionMaxAge: identical(
+          skewProtectionMaxAge,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionMaxAge
+            : skewProtectionMaxAge as double?,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionMaxAgePrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionMaxAgePrevious(
-    skewProtectionMaxAge: (json['skewProtectionMaxAge'] as num?)?.toDouble(),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionMaxAgePrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionMaxAgePrevious(
+            skewProtectionMaxAge:
+                (json['skewProtectionMaxAge'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (skewProtectionMaxAge case final value?) 'skewProtectionMaxAge': value,
-  };
+        if (skewProtectionMaxAge case final value?)
+          'skewProtectionMaxAge': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -151,106 +185,142 @@ class UserEventPayloadWithNextSkewProtectionMaxAge implements SdkJsonModel {
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextSkewProtectionMaxAge(
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithNextSkewProtectionMaxAgeNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextSkewProtectionMaxAgePrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextSkewProtectionMaxAge(
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithNextSkewProtectionMaxAgeNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithNextSkewProtectionMaxAgePrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionMaxAge.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionMaxAge(
-    next: sdkRequired<UserEventPayloadWithNextSkewProtectionMaxAgeNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextSkewProtectionMaxAgeNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextSkewProtectionMaxAgePrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextSkewProtectionMaxAgePrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionMaxAge.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionMaxAge(
+            next: sdkRequired<UserEventPayloadWithNextSkewProtectionMaxAgeNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextSkewProtectionMaxAgeNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionMaxAgePrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextSkewProtectionMaxAgePrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
-class UserEventPayloadWithNextSkewProtectionAllowedDomainsNext implements SdkJsonModel {
+class UserEventPayloadWithNextSkewProtectionAllowedDomainsNext
+    implements SdkJsonModel {
   final List<String> skewProtectionAllowedDomains;
 
-  const UserEventPayloadWithNextSkewProtectionAllowedDomainsNext({required this.skewProtectionAllowedDomains});
+  const UserEventPayloadWithNextSkewProtectionAllowedDomainsNext(
+      {required this.skewProtectionAllowedDomains});
 
-  UserEventPayloadWithNextSkewProtectionAllowedDomainsNext Function({
-    List<String> skewProtectionAllowedDomains
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextSkewProtectionAllowedDomainsNext Function(
+      {List<String> skewProtectionAllowedDomains}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextSkewProtectionAllowedDomainsNext _copyWith({
-    Object? skewProtectionAllowedDomains = sdkOmittedValue
-  }) => UserEventPayloadWithNextSkewProtectionAllowedDomainsNext(
-    skewProtectionAllowedDomains: identical(
-      skewProtectionAllowedDomains,
-      sdkOmittedValue,
-    ) ? this.skewProtectionAllowedDomains : skewProtectionAllowedDomains as List<String>,
-  );
+  UserEventPayloadWithNextSkewProtectionAllowedDomainsNext _copyWith(
+          {Object? skewProtectionAllowedDomains = sdkOmittedValue}) =>
+      UserEventPayloadWithNextSkewProtectionAllowedDomainsNext(
+        skewProtectionAllowedDomains: identical(
+          skewProtectionAllowedDomains,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionAllowedDomains
+            : skewProtectionAllowedDomains as List<String>,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionAllowedDomainsNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionAllowedDomainsNext(
-    skewProtectionAllowedDomains: sdkRequired<List<String>>(
-      (json['skewProtectionAllowedDomains'] as List?)?.map((e) => e as String).toList(),
-      'skewProtectionAllowedDomains',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionAllowedDomainsNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionAllowedDomainsNext(
+            skewProtectionAllowedDomains: sdkRequired<List<String>>(
+              (json['skewProtectionAllowedDomains'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'skewProtectionAllowedDomains',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'skewProtectionAllowedDomains': skewProtectionAllowedDomains,
-  };
+        'skewProtectionAllowedDomains': skewProtectionAllowedDomains,
+      };
 }
 
-class UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious implements SdkJsonModel {
+class UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious
+    implements SdkJsonModel {
   final List<String>? skewProtectionAllowedDomains;
 
-  const UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious({this.skewProtectionAllowedDomains});
+  const UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious(
+      {this.skewProtectionAllowedDomains});
 
-  UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious Function({
-    List<String>? skewProtectionAllowedDomains
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious Function(
+      {List<String>? skewProtectionAllowedDomains}) get copyWith => _copyWith;
 
-  UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious _copyWith({
-    Object? skewProtectionAllowedDomains = sdkOmittedValue
-  }) => UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious(
-    skewProtectionAllowedDomains: identical(
-      skewProtectionAllowedDomains,
-      sdkOmittedValue,
-    ) ? this.skewProtectionAllowedDomains : skewProtectionAllowedDomains as List<String>?,
-  );
+  UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious _copyWith(
+          {Object? skewProtectionAllowedDomains = sdkOmittedValue}) =>
+      UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious(
+        skewProtectionAllowedDomains: identical(
+          skewProtectionAllowedDomains,
+          sdkOmittedValue,
+        )
+            ? this.skewProtectionAllowedDomains
+            : skewProtectionAllowedDomains as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious(
-    skewProtectionAllowedDomains: (json['skewProtectionAllowedDomains'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious(
+            skewProtectionAllowedDomains:
+                (json['skewProtectionAllowedDomains'] as List?)
+                    ?.map((e) => e as String)
+                    .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (skewProtectionAllowedDomains case final value?) 'skewProtectionAllowedDomains': value,
-  };
+        if (skewProtectionAllowedDomains case final value?)
+          'skewProtectionAllowedDomains': value,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithNextSkewProtectionAllowedDomains implements SdkJsonModel {
+class UserEventPayloadWithNextSkewProtectionAllowedDomains
+    implements SdkJsonModel {
   final UserEventPayloadWithNextSkewProtectionAllowedDomainsNext next;
   final UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious previous;
   final String projectId;
@@ -275,49 +345,69 @@ class UserEventPayloadWithNextSkewProtectionAllowedDomains implements SdkJsonMod
     Object? previous = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithNextSkewProtectionAllowedDomains(
-    next: identical(
-      next,
-      sdkOmittedValue,
-    ) ? this.next : next as UserEventPayloadWithNextSkewProtectionAllowedDomainsNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String,
-  );
+  }) =>
+      UserEventPayloadWithNextSkewProtectionAllowedDomains(
+        next: identical(
+          next,
+          sdkOmittedValue,
+        )
+            ? this.next
+            : next as UserEventPayloadWithNextSkewProtectionAllowedDomainsNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous
+                as UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String,
+      );
 
-  factory UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextSkewProtectionAllowedDomains(
-    next: sdkRequired<UserEventPayloadWithNextSkewProtectionAllowedDomainsNext>(
-      json['next'] != null
-        ? UserEventPayloadWithNextSkewProtectionAllowedDomainsNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious>(
-      json['previous'] != null ? UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: sdkRequired<String>(json['projectName'] as String?, 'projectName'),
-  ), json);
+  factory UserEventPayloadWithNextSkewProtectionAllowedDomains.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextSkewProtectionAllowedDomains(
+            next: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionAllowedDomainsNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithNextSkewProtectionAllowedDomainsNext
+                      .fromJson(json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<
+                UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithNextSkewProtectionAllowedDomainsPrevious
+                      .fromJson(json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: sdkRequired<String>(
+                json['projectName'] as String?, 'projectName'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-    'projectId': projectId,
-    'projectName': projectName,
-  };
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+        'projectId': projectId,
+        'projectName': projectName,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithChoiceOldSsoProtection implements SdkJsonModel {
-  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection? oldSsoProtection;
+  final UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?
+      oldSsoProtection;
   final String? projectId;
   final String? projectName;
   final UserEventPayloadWithChoiceOldSsoProtectionSsoProtection? ssoProtection;
@@ -330,7 +420,8 @@ class UserEventPayloadWithChoiceOldSsoProtection implements SdkJsonModel {
   });
 
   UserEventPayloadWithChoiceOldSsoProtection Function({
-    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection? oldSsoProtection,
+    UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?
+        oldSsoProtection,
     String? projectId,
     String? projectName,
     UserEventPayloadWithChoiceOldSsoProtectionSsoProtection? ssoProtection,
@@ -341,41 +432,58 @@ class UserEventPayloadWithChoiceOldSsoProtection implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? ssoProtection = sdkOmittedValue,
-  }) => UserEventPayloadWithChoiceOldSsoProtection(
-    oldSsoProtection: identical(
-      oldSsoProtection,
-      sdkOmittedValue,
-    ) ? this.oldSsoProtection : oldSsoProtection as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as UserEventPayloadWithChoiceOldSsoProtectionSsoProtection?,
-  );
+  }) =>
+      UserEventPayloadWithChoiceOldSsoProtection(
+        oldSsoProtection: identical(
+          oldSsoProtection,
+          sdkOmittedValue,
+        )
+            ? this.oldSsoProtection
+            : oldSsoProtection
+                as UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection
+                as UserEventPayloadWithChoiceOldSsoProtectionSsoProtection?,
+      );
 
-  factory UserEventPayloadWithChoiceOldSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithChoiceOldSsoProtection(
-    oldSsoProtection: json['oldSsoProtection'] != null
-      ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection.fromJson(json['oldSsoProtection'])
-      : null,
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    ssoProtection: json['ssoProtection'] != null
-      ? UserEventPayloadWithChoiceOldSsoProtectionSsoProtection.fromJson(json['ssoProtection'])
-      : null,
-  ), json);
+  factory UserEventPayloadWithChoiceOldSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithChoiceOldSsoProtection(
+            oldSsoProtection: json['oldSsoProtection'] != null
+                ? UserEventPayloadWithChoiceOldSsoProtectionOldSsoProtection
+                    .fromJson(json['oldSsoProtection'])
+                : null,
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            ssoProtection: json['ssoProtection'] != null
+                ? UserEventPayloadWithChoiceOldSsoProtectionSsoProtection
+                    .fromJson(json['ssoProtection'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'oldSsoProtection': oldSsoProtection?.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    'ssoProtection': ssoProtection?.toJson(),
-  };
+        'oldSsoProtection': oldSsoProtection?.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        'ssoProtection': ssoProtection?.toJson(),
+      };
 }
 
-class UserEventPayloadWithNextProjectNextProjectStaticIps implements SdkJsonModel {
+class UserEventPayloadWithNextProjectNextProjectStaticIps
+    implements SdkJsonModel {
   final String? buildRegion;
   final UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds? builds;
   final UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled enabled;
@@ -400,48 +508,67 @@ class UserEventPayloadWithNextProjectNextProjectStaticIps implements SdkJsonMode
     Object? builds = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
     Object? regions = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectNextProjectStaticIps(
-    buildRegion: identical(buildRegion, sdkOmittedValue) ? this.buildRegion : buildRegion as String?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectNextProjectStaticIps(
+        buildRegion: identical(buildRegion, sdkOmittedValue)
+            ? this.buildRegion
+            : buildRegion as String?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds
+                as UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>?,
+      );
 
-  factory UserEventPayloadWithNextProjectNextProjectStaticIps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectNextProjectStaticIps(
-    buildRegion: json['buildRegion'] as String?,
-    builds: json['builds'] != null
-      ? UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds.fromJson(json['builds'] as bool)
-      : null,
-    enabled: sdkRequired<UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    regions: (json['regions'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithNextProjectNextProjectStaticIps.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectNextProjectStaticIps(
+            buildRegion: json['buildRegion'] as String?,
+            builds: json['builds'] != null
+                ? UserEventPayloadWithNextProjectNextProjectStaticIpsBuilds
+                    .fromJson(json['builds'] as bool)
+                : null,
+            enabled: sdkRequired<
+                UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithNextProjectNextProjectStaticIpsEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            regions:
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildRegion case final value?) 'buildRegion': value,
-    if (builds case final value?) 'builds': value.toJson(),
-    'enabled': enabled.toJson(),
-    if (regions case final value?) 'regions': value,
-  };
+        if (buildRegion case final value?) 'buildRegion': value,
+        if (builds case final value?) 'builds': value.toJson(),
+        'enabled': enabled.toJson(),
+        if (regions case final value?) 'regions': value,
+      };
 }
 
 class UserEventPayloadWithNextProjectNextProject implements SdkJsonModel {
   final String? id;
   final UserEventPayloadWithNextProjectNextProjectStaticIps staticIps;
 
-  const UserEventPayloadWithNextProjectNextProject({this.id, required this.staticIps});
+  const UserEventPayloadWithNextProjectNextProject(
+      {this.id, required this.staticIps});
 
   UserEventPayloadWithNextProjectNextProject Function({
     String? id,
@@ -451,28 +578,36 @@ class UserEventPayloadWithNextProjectNextProject implements SdkJsonModel {
   UserEventPayloadWithNextProjectNextProject _copyWith({
     Object? id = sdkOmittedValue,
     Object? staticIps = sdkOmittedValue,
-  }) => UserEventPayloadWithNextProjectNextProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    staticIps: identical(
-      staticIps,
-      sdkOmittedValue,
-    ) ? this.staticIps : staticIps as UserEventPayloadWithNextProjectNextProjectStaticIps,
-  );
+  }) =>
+      UserEventPayloadWithNextProjectNextProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        staticIps: identical(
+          staticIps,
+          sdkOmittedValue,
+        )
+            ? this.staticIps
+            : staticIps as UserEventPayloadWithNextProjectNextProjectStaticIps,
+      );
 
-  factory UserEventPayloadWithNextProjectNextProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNextProjectNextProject(
-    id: json['id'] as String?,
-    staticIps: sdkRequired<UserEventPayloadWithNextProjectNextProjectStaticIps>(
-      json['staticIps'] != null ? UserEventPayloadWithNextProjectNextProjectStaticIps.fromJson(
-        json['staticIps'] as Map<String, dynamic>
-      ) : null,
-      'staticIps',
-    ),
-  ), json);
+  factory UserEventPayloadWithNextProjectNextProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNextProjectNextProject(
+            id: json['id'] as String?,
+            staticIps: sdkRequired<
+                UserEventPayloadWithNextProjectNextProjectStaticIps>(
+              json['staticIps'] != null
+                  ? UserEventPayloadWithNextProjectNextProjectStaticIps
+                      .fromJson(json['staticIps'] as Map<String, dynamic>)
+                  : null,
+              'staticIps',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (id case final value?) 'id': value,
-    'staticIps': staticIps.toJson(),
-  };
+        if (id case final value?) 'id': value,
+        'staticIps': staticIps.toJson(),
+      };
 }

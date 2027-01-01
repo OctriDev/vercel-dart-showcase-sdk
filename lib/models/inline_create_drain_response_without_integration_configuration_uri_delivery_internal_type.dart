@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType {
   internal;
 
-  static CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType fromJson(String value) {
+  static CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType
+      fromJson(String value) {
     switch (value) {
-      case 'internal': return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType.internal;
-      default: throw ArgumentError(
-        'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType: $value'
-      );
+      case 'internal':
+        return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType
+            .internal;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType.internal: return 'internal';
+      case CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType
+            .internal:
+        return 'internal';
     }
   }
 
@@ -27,150 +32,199 @@ enum CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType {
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind
+          ._(value);
 
   static const integrationSecret =
-    CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind._('INTEGRATION_SECRET');
+      CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind
+          ._('INTEGRATION_SECRET');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind
-      && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind
+          ._(value);
 
   static const integrationSecret =
-    CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind._('INTEGRATION_SECRET');
+      CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind
+          ._('INTEGRATION_SECRET');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind
-      && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecretIntegrationSecretKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
+          ._(value);
 
-  static const preview = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem._('preview');
-  static const production = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem._('production');
+  static const preview =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
+          ._('preview');
+  static const production =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
-      && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs {
-
   final bool value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs.fromJson(bool value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs.fromJson(
+          bool value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+          ._(value);
 
-  static const false_ = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(false);
-  static const true_ = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs._(true);
+  static const false_ =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+          ._(false);
+  static const true_ =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
-      && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._(value);
 
-  static const build = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('build');
-  static const edge = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('edge');
-  static const external_ = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('external');
-  static const firewall = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('firewall');
-  static const lambda = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('lambda');
-  static const redirect = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('redirect');
-  static const static_ = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem._('static');
+  static const build =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('build');
+  static const edge =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('edge');
+  static const external_ =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('external');
+  static const firewall =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('firewall');
+  static const lambda =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('lambda');
+  static const redirect =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('redirect');
+  static const static_ =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+          ._('static');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
-      && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType {
   basic;
 
-  static CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType fromJson(String value) {
+  static CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType
+      fromJson(String value) {
     switch (value) {
-      case 'basic': return CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType.basic;
-      default: throw ArgumentError(
-        'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType: $value'
-      );
+      case 'basic':
+        return CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType
+            .basic;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType.basic: return 'basic';
+      case CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicType
+            .basic:
+        return 'basic';
     }
   }
 
@@ -181,18 +235,23 @@ enum CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicTyp
 enum CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType {
   odata;
 
-  static CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType fromJson(String value) {
+  static CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType
+      fromJson(String value) {
     switch (value) {
-      case 'odata': return CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType.odata;
-      default: throw ArgumentError(
-        'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType: $value'
-      );
+      case 'odata':
+        return CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType
+            .odata;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType.odata: return 'odata';
+      case CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataType
+            .odata:
+        return 'odata';
     }
   }
 
@@ -202,43 +261,55 @@ enum CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataTyp
 
 /// Informational marker for a system-owned default drain.
 final class CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor
+          ._(value);
 
-  static const eveTracing = CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor._('eve-tracing');
+  static const eveTracing =
+      CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor
+          ._('eve-tracing');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind {
   selfServed;
 
-  static CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind fromJson(String value) {
+  static CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind
+      fromJson(String value) {
     switch (value) {
-      case 'self-served': return CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind.selfServed;
-      default: throw ArgumentError(
-        'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind: $value'
-      );
+      case 'self-served':
+        return CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind
+            .selfServed;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind.selfServed: return 'self-served';
+      case CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind
+            .selfServed:
+        return 'self-served';
     }
   }
 
@@ -249,18 +320,23 @@ enum CreateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind {
 enum CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind {
   integration;
 
-  static CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind fromJson(String value) {
+  static CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind
+      fromJson(String value) {
     switch (value) {
-      case 'integration': return CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind.integration;
-      default: throw ArgumentError(
-        'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind: $value'
-      );
+      case 'integration':
+        return CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind.integration: return 'integration';
+      case CreateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind
+            .integration:
+        return 'integration';
     }
   }
 
@@ -273,14 +349,19 @@ enum CreateEventRequestEventInstallationUpdatedType {
 
   static CreateEventRequestEventInstallationUpdatedType fromJson(String value) {
     switch (value) {
-      case 'installation.updated': return CreateEventRequestEventInstallationUpdatedType.installationUpdated;
-      default: throw ArgumentError('Unknown CreateEventRequestEventInstallationUpdatedType: $value');
+      case 'installation.updated':
+        return CreateEventRequestEventInstallationUpdatedType
+            .installationUpdated;
+      default:
+        throw ArgumentError(
+            'Unknown CreateEventRequestEventInstallationUpdatedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateEventRequestEventInstallationUpdatedType.installationUpdated: return 'installation.updated';
+      case CreateEventRequestEventInstallationUpdatedType.installationUpdated:
+        return 'installation.updated';
     }
   }
 
@@ -293,14 +374,18 @@ enum CreateEventRequestEventResourceUpdatedType {
 
   static CreateEventRequestEventResourceUpdatedType fromJson(String value) {
     switch (value) {
-      case 'resource.updated': return CreateEventRequestEventResourceUpdatedType.resourceUpdated;
-      default: throw ArgumentError('Unknown CreateEventRequestEventResourceUpdatedType: $value');
+      case 'resource.updated':
+        return CreateEventRequestEventResourceUpdatedType.resourceUpdated;
+      default:
+        throw ArgumentError(
+            'Unknown CreateEventRequestEventResourceUpdatedType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateEventRequestEventResourceUpdatedType.resourceUpdated: return 'resource.updated';
+      case CreateEventRequestEventResourceUpdatedType.resourceUpdated:
+        return 'resource.updated';
     }
   }
 

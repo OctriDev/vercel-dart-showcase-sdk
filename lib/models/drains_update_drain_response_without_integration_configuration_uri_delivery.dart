@@ -3,13 +3,18 @@
 
 part of 'drains_update.dart';
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp implements SdkJsonModel {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression? compression;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding encoding;
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp
+    implements SdkJsonModel {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression?
+      compression;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
+      encoding;
   final String endpoint;
   final Map<String, String> headers;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret? secret;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType type;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret?
+      secret;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType
+      type;
 
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp({
     this.compression,
@@ -21,11 +26,14 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp implemen
   });
 
   UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp Function({
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression? compression,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding encoding,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression?
+        compression,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
+        encoding,
     String endpoint,
     Map<String, String> headers,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret? secret,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret?
+        secret,
     UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType type,
   }) get copyWith => _copyWith;
 
@@ -36,99 +44,138 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp implemen
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp(
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    ) ? this.compression : compression as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression?,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(
-      secret,
-      sdkOmittedValue,
-    ) ? this.secret : secret as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType,
-  );
+  }) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp(
+        compression: identical(
+          compression,
+          sdkOmittedValue,
+        )
+            ? this.compression
+            : compression
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression?,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>,
+        secret: identical(
+          secret,
+          sdkOmittedValue,
+        )
+            ? this.secret
+            : secret
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType,
+      );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp(
-    compression: json['compression'] != null
-      ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression.fromJson(json['compression'] as String)
-      : null,
-    encoding: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding>(
-      json['encoding'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] != null
-      ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret.fromJson(json['secret'])
-      : null,
-    type: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType>(
-      json['type'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp(
+            compression: json['compression'] != null
+                ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression
+                    .fromJson(json['compression'] as String)
+                : null,
+            encoding: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding>(
+              json['encoding'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] != null
+                ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecret
+                    .fromJson(json['secret'])
+                : null,
+            type: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType>(
+              json['type'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (compression case final value?) 'compression': value.toJson(),
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint,
-    'headers': headers,
-    if (secret case final value?) 'secret': value.toJson(),
-    'type': type.toJson(),
-  };
+        if (compression case final value?) 'compression': value.toJson(),
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint,
+        'headers': headers,
+        if (secret case final value?) 'secret': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint implements SdkJsonModel {
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint
+    implements SdkJsonModel {
   final String traces;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint({required this.traces});
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint(
+      {required this.traces});
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint Function(
-    {String traces}
-  ) get copyWith => _copyWith;
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint
+      Function({String traces}) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint _copyWith(
-    {Object? traces = sdkOmittedValue}
-  ) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint(
-    traces: identical(traces, sdkOmittedValue) ? this.traces : traces as String,
-  );
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint
+      _copyWith({Object? traces = sdkOmittedValue}) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint(
+            traces: identical(traces, sdkOmittedValue)
+                ? this.traces
+                : traces as String,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint(
-    traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint(
+            traces: sdkRequired<String>(json['traces'] as String?, 'traces'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'traces': traces,
-  };
+        'traces': traces,
+      };
 }
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp implements SdkJsonModel {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding encoding;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint endpoint;
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp
+    implements SdkJsonModel {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
+      encoding;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint
+      endpoint;
   final Map<String, String> headers;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret? secret;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType type;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret?
+      secret;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType
+      type;
 
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp({
     required this.encoding,
@@ -138,85 +185,119 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp impl
     required this.type,
   });
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp Function({
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding encoding,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint endpoint,
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp
+      Function({
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
+        encoding,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint
+        endpoint,
     Map<String, String> headers,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret? secret,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType type,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret?
+        secret,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp _copyWith({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp
+      _copyWith({
     Object? encoding = sdkOmittedValue,
     Object? endpoint = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? secret = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp(
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding,
-    endpoint: identical(
-      endpoint,
-      sdkOmittedValue,
-    ) ? this.endpoint : endpoint as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>,
-    secret: identical(
-      secret,
-      sdkOmittedValue,
-    ) ? this.secret : secret as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType,
-  );
+  }) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp(
+            encoding: identical(
+              encoding,
+              sdkOmittedValue,
+            )
+                ? this.encoding
+                : encoding
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding,
+            endpoint: identical(
+              endpoint,
+              sdkOmittedValue,
+            )
+                ? this.endpoint
+                : endpoint
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint,
+            headers: identical(headers, sdkOmittedValue)
+                ? this.headers
+                : headers as Map<String, String>,
+            secret: identical(
+              secret,
+              sdkOmittedValue,
+            )
+                ? this.secret
+                : secret
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp(
-    encoding: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding>(
-      json['encoding'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint>(
-      json['endpoint'] != null ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint.fromJson(
-        json['endpoint'] as Map<String, dynamic>
-      ) : null,
-      'endpoint',
-    ),
-    headers: sdkRequired<Map<String, String>>(
-      json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'headers',
-    ),
-    secret: json['secret'] != null
-      ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret.fromJson(json['secret'])
-      : null,
-    type: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType>(
-      json['type'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp(
+            encoding: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding>(
+              json['encoding'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint>(
+              json['endpoint'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEndpoint
+                      .fromJson(json['endpoint'] as Map<String, dynamic>)
+                  : null,
+              'endpoint',
+            ),
+            headers: sdkRequired<Map<String, String>>(
+              json['headers'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['headers'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'headers',
+            ),
+            secret: json['secret'] != null
+                ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpSecret
+                    .fromJson(json['secret'])
+                : null,
+            type: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType>(
+              json['type'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint.toJson(),
-    'headers': headers,
-    if (secret case final value?) 'secret': value.toJson(),
-    'type': type.toJson(),
-  };
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint.toJson(),
+        'headers': headers,
+        if (secret case final value?) 'secret': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse implements SdkJsonModel {
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse
+    implements SdkJsonModel {
   final String endpoint;
   final String table;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType type;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
+      type;
 
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse({
     required this.endpoint,
@@ -224,55 +305,79 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse im
     required this.type,
   });
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse Function({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse
+      Function({
     String endpoint,
     String table,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType type,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse _copyWith({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse
+      _copyWith({
     Object? endpoint = sdkOmittedValue,
     Object? table = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse(
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    table: identical(table, sdkOmittedValue) ? this.table : table as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType,
-  );
+  }) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse(
+            endpoint: identical(endpoint, sdkOmittedValue)
+                ? this.endpoint
+                : endpoint as String,
+            table: identical(table, sdkOmittedValue)
+                ? this.table
+                : table as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse(
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    table: sdkRequired<String>(json['table'] as String?, 'table'),
-    type: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType>(
-      json['type'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse(
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            table: sdkRequired<String>(json['table'] as String?, 'table'),
+            type: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType>(
+              json['type'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'endpoint': endpoint,
-    'table': table,
-    'type': type.toJson(),
-  };
+        'endpoint': endpoint,
+        'table': table,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3 implements SdkJsonModel {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression compression;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding encoding;
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3
+    implements SdkJsonModel {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression
+      compression;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding
+      encoding;
   final String endpoint;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure fileStructure;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl? objectAcl;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure
+      fileStructure;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl?
+      objectAcl;
   final String region;
   final String roleArn;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption? serverSideEncryption;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type type;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption?
+      serverSideEncryption;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type
+      type;
 
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3({
     required this.compression,
@@ -287,14 +392,19 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3 implements
   });
 
   UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3 Function({
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression compression,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding encoding,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression
+        compression,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding
+        encoding,
     String endpoint,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure fileStructure,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl? objectAcl,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure
+        fileStructure,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl?
+        objectAcl,
     String region,
     String roleArn,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption? serverSideEncryption,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption?
+        serverSideEncryption,
     UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type type,
   }) get copyWith => _copyWith;
 
@@ -308,200 +418,277 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3 implements
     Object? roleArn = sdkOmittedValue,
     Object? serverSideEncryption = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3(
-    compression: identical(
-      compression,
-      sdkOmittedValue,
-    ) ? this.compression : compression as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression,
-    encoding: identical(
-      encoding,
-      sdkOmittedValue,
-    ) ? this.encoding : encoding as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    fileStructure: identical(
-      fileStructure,
-      sdkOmittedValue,
-    )
-      ? this.fileStructure
-      : fileStructure as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure,
-    objectAcl: identical(
-      objectAcl,
-      sdkOmittedValue,
-    ) ? this.objectAcl : objectAcl as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl?,
-    region: identical(region, sdkOmittedValue) ? this.region : region as String,
-    roleArn: identical(roleArn, sdkOmittedValue) ? this.roleArn : roleArn as String,
-    serverSideEncryption: identical(
-      serverSideEncryption,
-      sdkOmittedValue,
-    )
-      ? this.serverSideEncryption
-      : serverSideEncryption as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type,
-  );
+  }) =>
+      UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3(
+        compression: identical(
+          compression,
+          sdkOmittedValue,
+        )
+            ? this.compression
+            : compression
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression,
+        encoding: identical(
+          encoding,
+          sdkOmittedValue,
+        )
+            ? this.encoding
+            : encoding
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        fileStructure: identical(
+          fileStructure,
+          sdkOmittedValue,
+        )
+            ? this.fileStructure
+            : fileStructure
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure,
+        objectAcl: identical(
+          objectAcl,
+          sdkOmittedValue,
+        )
+            ? this.objectAcl
+            : objectAcl
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl?,
+        region:
+            identical(region, sdkOmittedValue) ? this.region : region as String,
+        roleArn: identical(roleArn, sdkOmittedValue)
+            ? this.roleArn
+            : roleArn as String,
+        serverSideEncryption: identical(
+          serverSideEncryption,
+          sdkOmittedValue,
+        )
+            ? this.serverSideEncryption
+            : serverSideEncryption
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type,
+      );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3(
-    compression: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression>(
-      json['compression'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression.fromJson(json['compression'] as String)
-        : null,
-      'compression',
-    ),
-    encoding: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding>(
-      json['encoding'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding.fromJson(json['encoding'] as String)
-        : null,
-      'encoding',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    fileStructure: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure>(
-      json['fileStructure'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure.fromJson(json['fileStructure'] as String)
-        : null,
-      'fileStructure',
-    ),
-    objectAcl: json['objectAcl'] != null
-      ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl.fromJson(json['objectAcl'] as String)
-      : null,
-    region: sdkRequired<String>(json['region'] as String?, 'region'),
-    roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
-    serverSideEncryption: json['serverSideEncryption'] != null
-      ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption.fromJson(json['serverSideEncryption'] as String)
-      : null,
-    type: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type>(
-      json['type'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3(
+            compression: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression>(
+              json['compression'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Compression
+                      .fromJson(json['compression'] as String)
+                  : null,
+              'compression',
+            ),
+            encoding: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding>(
+              json['encoding'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding
+                      .fromJson(json['encoding'] as String)
+                  : null,
+              'encoding',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            fileStructure: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure>(
+              json['fileStructure'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3FileStructure
+                      .fromJson(json['fileStructure'] as String)
+                  : null,
+              'fileStructure',
+            ),
+            objectAcl: json['objectAcl'] != null
+                ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ObjectAcl
+                    .fromJson(json['objectAcl'] as String)
+                : null,
+            region: sdkRequired<String>(json['region'] as String?, 'region'),
+            roleArn: sdkRequired<String>(json['roleArn'] as String?, 'roleArn'),
+            serverSideEncryption: json['serverSideEncryption'] != null
+                ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3ServerSideEncryption
+                    .fromJson(json['serverSideEncryption'] as String)
+                : null,
+            type: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type>(
+              json['type'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Type
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'compression': compression.toJson(),
-    'encoding': encoding.toJson(),
-    'endpoint': endpoint,
-    'fileStructure': fileStructure.toJson(),
-    if (objectAcl case final value?) 'objectAcl': value.toJson(),
-    'region': region,
-    'roleArn': roleArn,
-    if (serverSideEncryption case final value?) 'serverSideEncryption': value.toJson(),
-    'type': type.toJson(),
-  };
+        'compression': compression.toJson(),
+        'encoding': encoding.toJson(),
+        'endpoint': endpoint,
+        'fileStructure': fileStructure.toJson(),
+        if (objectAcl case final value?) 'objectAcl': value.toJson(),
+        'region': region,
+        'roleArn': roleArn,
+        if (serverSideEncryption case final value?)
+          'serverSideEncryption': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal implements SdkJsonModel {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget target;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType type;
+class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal
+    implements SdkJsonModel {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget
+      target;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType
+      type;
 
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal({
     required this.target,
     required this.type,
   });
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal Function({
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget target,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType type,
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal
+      Function({
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget
+        target,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType
+        type,
   }) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal _copyWith({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal
+      _copyWith({
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal(
-    target: identical(
-      target,
-      sdkOmittedValue,
-    ) ? this.target : target as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType,
-  );
+  }) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal(
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal(
-    target: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget>(
-      json['target'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget.fromJson(json['target'] as String)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType>(
-      json['type'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal(
+            target: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget>(
+              json['target'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalTarget
+                      .fromJson(json['target'] as String)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType>(
+              json['type'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery extends SdkUnion {
+sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery
+    extends SdkUnion {
   const UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery();
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery.fromJson(Object? json) {
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery>(json, [
-        () => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp.fromJson(json)
-        ),
+      final closest = sdkClosestMember<
+          UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery>(json, [
+        () =>
+            UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp
+                    .fromJson(json)),
         () => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp.fromJson(json)
-        ),
+            UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp
+                .fromJson(json)),
         () => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse.fromJson(json)
-        ),
-        () => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3.fromJson(json)
-        ),
+            UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse
+                .fromJson(json)),
+        () =>
+            UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(
+                UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3
+                    .fromJson(json)),
         () => UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal.fromJson(json)
-        ),
+            UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery");
+    throw FormatException(
+        "No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery");
   }
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
   final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp
+      value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse
+      value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
   final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3 value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriDelivery {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal
+      value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

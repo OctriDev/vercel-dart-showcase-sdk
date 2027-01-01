@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class AccessGroupsNamespace {
   final ClientConfig _config;
   AccessGroupsNamespace(ClientConfig config) : _config = config;
+
   /// Retrieves an access group by its ID or name. Use `idOrName` to identify the group and `teamId` or `slug` to select
   /// the team for the request.
   ///
@@ -247,5 +248,4 @@ class AccessGroupsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

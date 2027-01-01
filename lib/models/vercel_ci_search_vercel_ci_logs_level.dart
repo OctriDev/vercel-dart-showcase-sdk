@@ -4,12 +4,12 @@
 part of 'vercel_ci_search.dart';
 
 final class SearchVercelCiLogsLevel {
-
   final String value;
 
   const SearchVercelCiLogsLevel._(this.value);
 
-  factory SearchVercelCiLogsLevel.fromJson(String value) => SearchVercelCiLogsLevel._(value);
+  factory SearchVercelCiLogsLevel.fromJson(String value) =>
+      SearchVercelCiLogsLevel._(value);
 
   static const trace = SearchVercelCiLogsLevel._('trace');
   static const debug = SearchVercelCiLogsLevel._('debug');
@@ -22,10 +22,13 @@ final class SearchVercelCiLogsLevel {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is SearchVercelCiLogsLevel && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is SearchVercelCiLogsLevel && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

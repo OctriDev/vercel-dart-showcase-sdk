@@ -3,29 +3,38 @@
 
 part of 'projects_create.dart';
 
-sealed class CreateProjectResponseAliasItemDeploymentAliasAssigned extends SdkUnion {
+sealed class CreateProjectResponseAliasItemDeploymentAliasAssigned
+    extends SdkUnion {
   const CreateProjectResponseAliasItemDeploymentAliasAssigned();
-  factory CreateProjectResponseAliasItemDeploymentAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return CreateProjectResponseAliasItemDeploymentAliasAssignedDouble(json.toDouble()); }
+  factory CreateProjectResponseAliasItemDeploymentAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return CreateProjectResponseAliasItemDeploymentAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return CreateProjectResponseAliasItemDeploymentAliasAssignedPresetModel(
-        CreateProjectResponseAliasItemDeploymentAliasAssignedPreset.fromJson(json as bool)
-      );
+          CreateProjectResponseAliasItemDeploymentAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateProjectResponseAliasItemDeploymentAliasAssigned");
+    throw FormatException(
+        "No variant matched for CreateProjectResponseAliasItemDeploymentAliasAssigned");
   }
 }
 
 final class CreateProjectResponseAliasItemDeploymentAliasAssignedDouble
-  extends CreateProjectResponseAliasItemDeploymentAliasAssigned {
+    extends CreateProjectResponseAliasItemDeploymentAliasAssigned {
   final double value;
   const CreateProjectResponseAliasItemDeploymentAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateProjectResponseAliasItemDeploymentAliasAssignedPresetModel
-  extends CreateProjectResponseAliasItemDeploymentAliasAssigned {
+    extends CreateProjectResponseAliasItemDeploymentAliasAssigned {
   final CreateProjectResponseAliasItemDeploymentAliasAssignedPreset value;
-  const CreateProjectResponseAliasItemDeploymentAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CreateProjectResponseAliasItemDeploymentAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,26 +5,30 @@ part of 'inline.dart';
 
 // Inline operation models
 final class DeleteProjectAvatarResponseLinkVercelSourceless {
-
   final bool value;
 
   const DeleteProjectAvatarResponseLinkVercelSourceless._(this.value);
 
-  factory DeleteProjectAvatarResponseLinkVercelSourceless.fromJson(bool value) =>
-    DeleteProjectAvatarResponseLinkVercelSourceless._(value);
+  factory DeleteProjectAvatarResponseLinkVercelSourceless.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseLinkVercelSourceless._(value);
 
-  static const false_ = DeleteProjectAvatarResponseLinkVercelSourceless._(false);
+  static const false_ =
+      DeleteProjectAvatarResponseLinkVercelSourceless._(false);
   static const true_ = DeleteProjectAvatarResponseLinkVercelSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseLinkVercelSourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseLinkVercelSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseLinkVercelType {
@@ -32,14 +36,18 @@ enum DeleteProjectAvatarResponseLinkVercelType {
 
   static DeleteProjectAvatarResponseLinkVercelType fromJson(String value) {
     switch (value) {
-      case 'vercel': return DeleteProjectAvatarResponseLinkVercelType.vercel;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseLinkVercelType: $value');
+      case 'vercel':
+        return DeleteProjectAvatarResponseLinkVercelType.vercel;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseLinkVercelType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseLinkVercelType.vercel: return 'vercel';
+      case DeleteProjectAvatarResponseLinkVercelType.vercel:
+        return 'vercel';
     }
   }
 
@@ -48,26 +56,28 @@ enum DeleteProjectAvatarResponseLinkVercelType {
 }
 
 final class DeleteProjectAvatarResponseLinkV0Sourceless {
-
   final bool value;
 
   const DeleteProjectAvatarResponseLinkV0Sourceless._(this.value);
 
   factory DeleteProjectAvatarResponseLinkV0Sourceless.fromJson(bool value) =>
-    DeleteProjectAvatarResponseLinkV0Sourceless._(value);
+      DeleteProjectAvatarResponseLinkV0Sourceless._(value);
 
   static const false_ = DeleteProjectAvatarResponseLinkV0Sourceless._(false);
   static const true_ = DeleteProjectAvatarResponseLinkV0Sourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseLinkV0Sourceless && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseLinkV0Sourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseLinkV0Type {
@@ -75,14 +85,18 @@ enum DeleteProjectAvatarResponseLinkV0Type {
 
   static DeleteProjectAvatarResponseLinkV0Type fromJson(String value) {
     switch (value) {
-      case 'v0': return DeleteProjectAvatarResponseLinkV0Type.v0;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseLinkV0Type: $value');
+      case 'v0':
+        return DeleteProjectAvatarResponseLinkV0Type.v0;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseLinkV0Type: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseLinkV0Type.v0: return 'v0';
+      case DeleteProjectAvatarResponseLinkV0Type.v0:
+        return 'v0';
     }
   }
 
@@ -91,42 +105,51 @@ enum DeleteProjectAvatarResponseLinkV0Type {
 }
 
 final class DeleteProjectAvatarResponseLinkCursorOriginSourceless {
-
   final bool value;
 
   const DeleteProjectAvatarResponseLinkCursorOriginSourceless._(this.value);
 
-  factory DeleteProjectAvatarResponseLinkCursorOriginSourceless.fromJson(bool value) =>
-    DeleteProjectAvatarResponseLinkCursorOriginSourceless._(value);
+  factory DeleteProjectAvatarResponseLinkCursorOriginSourceless.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseLinkCursorOriginSourceless._(value);
 
-  static const false_ = DeleteProjectAvatarResponseLinkCursorOriginSourceless._(false);
-  static const true_ = DeleteProjectAvatarResponseLinkCursorOriginSourceless._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseLinkCursorOriginSourceless._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseLinkCursorOriginSourceless._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseLinkCursorOriginSourceless && other.value == value;
+      other is DeleteProjectAvatarResponseLinkCursorOriginSourceless &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum DeleteProjectAvatarResponseLinkCursorOriginType {
   cursorOrigin;
 
-  static DeleteProjectAvatarResponseLinkCursorOriginType fromJson(String value) {
+  static DeleteProjectAvatarResponseLinkCursorOriginType fromJson(
+      String value) {
     switch (value) {
-      case 'cursor-origin': return DeleteProjectAvatarResponseLinkCursorOriginType.cursorOrigin;
-      default: throw ArgumentError('Unknown DeleteProjectAvatarResponseLinkCursorOriginType: $value');
+      case 'cursor-origin':
+        return DeleteProjectAvatarResponseLinkCursorOriginType.cursorOrigin;
+      default:
+        throw ArgumentError(
+            'Unknown DeleteProjectAvatarResponseLinkCursorOriginType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case DeleteProjectAvatarResponseLinkCursorOriginType.cursorOrigin: return 'cursor-origin';
+      case DeleteProjectAvatarResponseLinkCursorOriginType.cursorOrigin:
+        return 'cursor-origin';
     }
   }
 
@@ -136,26 +159,31 @@ enum DeleteProjectAvatarResponseLinkCursorOriginType {
 
 /// Whether microfrontends are enabled for this project.
 final class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled._(value);
 
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
@@ -163,102 +191,131 @@ final class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppEnabled {
 /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
 /// charged for and we do not call any billing APIs for this project.
 final class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(false);
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(
+          value);
 
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(true);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to add microfrontends routing to aliases. This means domains in this project will route as a microfrontend.
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(false);
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingDoNotRouteWithMicrofrontendsRouting &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether microfrontends are enabled for this project.
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+          ._(value);
 
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled._(true);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the project was part of the legacy limits for hobby and pro-trial before billing was added. This field is
@@ -266,50 +323,64 @@ final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofron
 /// subscription to 2 projects and set this field for the 3rd project. When this field is set, the project is not
 /// charged for and we do not call any billing APIs for this project.
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(false);
-  static const true_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingFreeProjectForLegacyLimits &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(this.value);
+  const DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(bool value) =>
-    DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(value);
+  factory DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp._(false);
+  static const false_ =
+      DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
+          ._(false);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,116 +4,166 @@
 part of 'projects_list_projects_response.dart';
 
 /// The target envs on the current project that may be accessed.
-class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
-  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
+class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+    implements SdkJsonModel {
+  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String> slugs;
 
-  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs({this.preset, required this.slugs});
+  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
+      {this.preset, required this.slugs});
 
-  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs Function({
-    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset,
+  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+      Function({
+    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?
+        preset,
     List<String> slugs,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs _copyWith({
+  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>,
-  );
+  }) =>
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset?,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>,
+          );
 
-  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
-    preset: json['preset'] != null
-      ? ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(json['preset'] as String)
-      : null,
-    slugs: sdkRequired<List<String>>((json['slugs'] as List?)?.map((e) => e as String).toList(), 'slugs'),
-  ), json);
+  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs(
+            preset: json['preset'] != null
+                ? ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+            slugs: sdkRequired<List<String>>(
+                (json['slugs'] as List?)?.map((e) => e as String).toList(),
+                'slugs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (preset case final value?) 'preset': value.toJson(),
-    'slugs': slugs,
-  };
+        if (preset case final value?) 'preset': value.toJson(),
+        'slugs': slugs,
+      };
 }
 
 /// The target envs on the current project that may be accessed.
-class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset implements SdkJsonModel {
-  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset;
+class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset
+    implements SdkJsonModel {
+  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+      preset;
+
   /// System environment slugs (`production`, `preview`) and/or custom environment slugs defined on the referenced
   /// project.
   final List<String>? slugs;
 
-  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset({required this.preset, this.slugs});
+  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset(
+      {required this.preset, this.slugs});
 
-  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset Function({
-    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset preset,
+  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset
+      Function({
+    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+        preset,
     List<String>? slugs,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset _copyWith({
+  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset
+      _copyWith({
     Object? preset = sdkOmittedValue,
     Object? slugs = sdkOmittedValue,
-  }) => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-  );
+  }) =>
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset,
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+          );
 
-  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset(
-    preset: sdkRequired<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
-      json['preset'] != null
-        ? ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(json['preset'] as String)
-        : null,
-      'preset',
-    ),
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset(
+            preset: sdkRequired<
+                ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset>(
+              json['preset'] != null
+                  ? ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+                      .fromJson(json['preset'] as String)
+                  : null,
+              'preset',
+            ),
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'preset': preset.toJson(),
-    if (slugs case final value?) 'slugs': value,
-  };
+        'preset': preset.toJson(),
+        if (slugs case final value?) 'slugs': value,
+      };
 }
 
-sealed class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo extends SdkUnion {
+sealed class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo
+    extends SdkUnion {
   const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo();
-  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
+  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo>(json, [
+      final closest = sdkClosestMember<
+              ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo>(
+          json, [
         () => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
-        ),
+            ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+                .fromJson(json)),
         () => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
-        ),
+            ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo");
   }
 }
 
 final class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel
-  extends ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo {
-  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs value;
-  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo {
+  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs
+      value;
+  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel
-  extends ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo {
-  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset value;
-  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo {
+  final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset
+      value;
+  const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

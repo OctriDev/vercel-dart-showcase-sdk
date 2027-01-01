@@ -3,33 +3,38 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs extends SdkUnion {
+sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs
+    extends SdkUnion {
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs();
-  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs.fromJson(Object? json) {
+  factory CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(json);
+      return CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(
+          json);
     }
     if (json is List) {
       return CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs"
-    );
+        "No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs");
   }
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString
-  extends CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
+    extends CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
   final String value;
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList
-  extends CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
+    extends CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
   final List<String> value;
-  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

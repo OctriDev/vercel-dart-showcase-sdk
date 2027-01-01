@@ -5,242 +5,320 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(this.value);
+  const UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(value);
+  factory UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+          value);
 
-  static const all = UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._('all');
+  static const all =
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+          'all');
   static const allExceptCustomDomains =
-    UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._('all_except_custom_domains');
-  static const preview = UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._('preview');
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+          'preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._('production');
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+  static const production =
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedIpsWithAddressesDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._(this.value);
+  const UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._(value);
+  factory UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._(
+          value);
 
-  static const additional = UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._('additional');
-  static const exclusive = UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._('exclusive');
+  static const additional =
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._(
+          'additional');
+  static const exclusive =
+      UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode._(
+          'exclusive');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedIpsWithAddressesProtectionMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(this.value);
+  const UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._(value);
+  factory UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._(value);
 
-  static const all = UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all');
+  static const all =
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('all');
   static const allExceptCustomDomains =
-    UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('all_except_custom_domains');
-  static const preview = UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('preview');
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('all_except_custom_domains');
+  static const preview =
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('prod_deployment_urls_and_all_previews');
-  static const production = UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType._('production');
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('prod_deployment_urls_and_all_previews');
+  static const production =
+      UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(this.value);
+  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._(value);
+  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
-      && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateProjectCheckResponseSourceIntegrationKind {
   integration;
 
-  static UpdateProjectCheckResponseSourceIntegrationKind fromJson(String value) {
+  static UpdateProjectCheckResponseSourceIntegrationKind fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return UpdateProjectCheckResponseSourceIntegrationKind.integration;
-      default: throw ArgumentError('Unknown UpdateProjectCheckResponseSourceIntegrationKind: $value');
+      case 'integration':
+        return UpdateProjectCheckResponseSourceIntegrationKind.integration;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectCheckResponseSourceIntegrationKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectCheckResponseSourceIntegrationKind.integration: return 'integration';
+      case UpdateProjectCheckResponseSourceIntegrationKind.integration:
+        return 'integration';
     }
   }
 
@@ -253,14 +331,18 @@ enum UpdateProjectCheckResponseSourceWebhookKind {
 
   static UpdateProjectCheckResponseSourceWebhookKind fromJson(String value) {
     switch (value) {
-      case 'webhook': return UpdateProjectCheckResponseSourceWebhookKind.webhook;
-      default: throw ArgumentError('Unknown UpdateProjectCheckResponseSourceWebhookKind: $value');
+      case 'webhook':
+        return UpdateProjectCheckResponseSourceWebhookKind.webhook;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectCheckResponseSourceWebhookKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectCheckResponseSourceWebhookKind.webhook: return 'webhook';
+      case UpdateProjectCheckResponseSourceWebhookKind.webhook:
+        return 'webhook';
     }
   }
 
@@ -271,16 +353,21 @@ enum UpdateProjectCheckResponseSourceWebhookKind {
 enum UpdateProjectCheckResponseSourceGitProviderKind {
   gitProvider;
 
-  static UpdateProjectCheckResponseSourceGitProviderKind fromJson(String value) {
+  static UpdateProjectCheckResponseSourceGitProviderKind fromJson(
+      String value) {
     switch (value) {
-      case 'git-provider': return UpdateProjectCheckResponseSourceGitProviderKind.gitProvider;
-      default: throw ArgumentError('Unknown UpdateProjectCheckResponseSourceGitProviderKind: $value');
+      case 'git-provider':
+        return UpdateProjectCheckResponseSourceGitProviderKind.gitProvider;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateProjectCheckResponseSourceGitProviderKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateProjectCheckResponseSourceGitProviderKind.gitProvider: return 'git-provider';
+      case UpdateProjectCheckResponseSourceGitProviderKind.gitProvider:
+        return 'git-provider';
     }
   }
 
@@ -289,26 +376,31 @@ enum UpdateProjectCheckResponseSourceGitProviderKind {
 }
 
 final class UpdateProjectCheckResponseSourceGitProviderProvider {
-
   final String value;
 
   const UpdateProjectCheckResponseSourceGitProviderProvider._(this.value);
 
-  factory UpdateProjectCheckResponseSourceGitProviderProvider.fromJson(String value) =>
-    UpdateProjectCheckResponseSourceGitProviderProvider._(value);
+  factory UpdateProjectCheckResponseSourceGitProviderProvider.fromJson(
+          String value) =>
+      UpdateProjectCheckResponseSourceGitProviderProvider._(value);
 
-  static const bitbucket = UpdateProjectCheckResponseSourceGitProviderProvider._('bitbucket');
-  static const github = UpdateProjectCheckResponseSourceGitProviderProvider._('github');
-  static const gitlab = UpdateProjectCheckResponseSourceGitProviderProvider._('gitlab');
+  static const bitbucket =
+      UpdateProjectCheckResponseSourceGitProviderProvider._('bitbucket');
+  static const github =
+      UpdateProjectCheckResponseSourceGitProviderProvider._('github');
+  static const gitlab =
+      UpdateProjectCheckResponseSourceGitProviderProvider._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateProjectCheckResponseSourceGitProviderProvider && other.value == value;
+      other is UpdateProjectCheckResponseSourceGitProviderProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

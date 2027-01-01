@@ -36,40 +36,56 @@ class GetDeploymentResponseLambdasGitSourceBitbucket implements SdkJsonModel {
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? workspaceUuid = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceBitbucket(
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitSourceBitbucketType,
-    workspaceUuid: identical(workspaceUuid, sdkOmittedValue) ? this.workspaceUuid : workspaceUuid as String?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceBitbucket(
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitSourceBitbucketType,
+        workspaceUuid: identical(workspaceUuid, sdkOmittedValue)
+            ? this.workspaceUuid
+            : workspaceUuid as String?,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceBitbucket.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceBitbucket(
-    prId: (json['prId'] as num?)?.toDouble(),
-    ref: json['ref'] as String?,
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<GetDeploymentResponseLambdasGitSourceBitbucketType>(
-      json['type'] != null ? GetDeploymentResponseLambdasGitSourceBitbucketType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    workspaceUuid: json['workspaceUuid'] as String?,
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceBitbucket.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceBitbucket(
+            prId: (json['prId'] as num?)?.toDouble(),
+            ref: json['ref'] as String?,
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            sha: json['sha'] as String?,
+            type:
+                sdkRequired<GetDeploymentResponseLambdasGitSourceBitbucketType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitSourceBitbucketType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            workspaceUuid: json['workspaceUuid'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (prId case final value?) 'prId': value,
-    if (ref case final value?) 'ref': value,
-    'repoUuid': repoUuid,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-    if (workspaceUuid case final value?) 'workspaceUuid': value,
-  };
+        if (prId case final value?) 'prId': value,
+        if (ref case final value?) 'ref': value,
+        'repoUuid': repoUuid,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+        if (workspaceUuid case final value?) 'workspaceUuid': value,
+      };
 }
 
-class GetDeploymentResponseLambdasGitSourceBitbucketWithOwner implements SdkJsonModel {
+class GetDeploymentResponseLambdasGitSourceBitbucketWithOwner
+    implements SdkJsonModel {
   final String owner;
   final double? prId;
   final String? ref;
@@ -102,45 +118,55 @@ class GetDeploymentResponseLambdasGitSourceBitbucketWithOwner implements SdkJson
     Object? sha = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceBitbucketWithOwner(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerType,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceBitbucketWithOwner(
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerType,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceBitbucketWithOwner(
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    prId: (json['prId'] as num?)?.toDouble(),
-    ref: json['ref'] as String?,
-    sha: json['sha'] as String?,
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceBitbucketWithOwner(
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            prId: (json['prId'] as num?)?.toDouble(),
+            ref: json['ref'] as String?,
+            sha: json['sha'] as String?,
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'owner': owner,
-    if (prId case final value?) 'prId': value,
-    if (ref case final value?) 'ref': value,
-    if (sha case final value?) 'sha': value,
-    'slug': slug,
-    'type': type.toJson(),
-  };
+        'owner': owner,
+        if (prId case final value?) 'prId': value,
+        if (ref case final value?) 'ref': value,
+        if (sha case final value?) 'sha': value,
+        'slug': slug,
+        'type': type.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor implements SdkJsonModel {
+class GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor
+    implements SdkJsonModel {
   final String date;
   final String email;
   final String name;
@@ -161,28 +187,33 @@ class GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor implements
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor(
+        date: identical(date, sdkOmittedValue) ? this.date : date as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }
 
-class GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter implements SdkJsonModel {
+class GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter
+    implements SdkJsonModel {
   final String date;
   final String email;
   final String name;
@@ -203,30 +234,36 @@ class GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter impleme
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter(
+        date: identical(date, sdkOmittedValue) ? this.date : date as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }
 
-class GetDeploymentResponseLambdasGitSourceVercelCommitMetadata implements SdkJsonModel {
+class GetDeploymentResponseLambdasGitSourceVercelCommitMetadata
+    implements SdkJsonModel {
   final GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor author;
-  final GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter committer;
+  final GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter
+      committer;
   final String message;
 
   const GetDeploymentResponseLambdasGitSourceVercelCommitMetadata({
@@ -237,7 +274,8 @@ class GetDeploymentResponseLambdasGitSourceVercelCommitMetadata implements SdkJs
 
   GetDeploymentResponseLambdasGitSourceVercelCommitMetadata Function({
     GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor author,
-    GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter committer,
+    GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter
+        committer,
     String message,
   }) get copyWith => _copyWith;
 
@@ -245,45 +283,62 @@ class GetDeploymentResponseLambdasGitSourceVercelCommitMetadata implements SdkJs
     Object? author = sdkOmittedValue,
     Object? committer = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceVercelCommitMetadata(
-    author: identical(
-      author,
-      sdkOmittedValue,
-    ) ? this.author : author as GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor,
-    committer: identical(
-      committer,
-      sdkOmittedValue,
-    ) ? this.committer : committer as GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceVercelCommitMetadata(
+        author: identical(
+          author,
+          sdkOmittedValue,
+        )
+            ? this.author
+            : author
+                as GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor,
+        committer: identical(
+          committer,
+          sdkOmittedValue,
+        )
+            ? this.committer
+            : committer
+                as GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceVercelCommitMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceVercelCommitMetadata(
-    author: sdkRequired<GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor>(
-      json['author'] != null
-        ? GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor.fromJson(json['author'] as Map<String, dynamic>)
-        : null,
-      'author',
-    ),
-    committer: sdkRequired<GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter>(
-      json['committer'] != null ? GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter.fromJson(
-        json['committer'] as Map<String, dynamic>
-      ) : null,
-      'committer',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceVercelCommitMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceVercelCommitMetadata(
+            author: sdkRequired<
+                GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor>(
+              json['author'] != null
+                  ? GetDeploymentResponseLambdasGitSourceVercelCommitMetadataAuthor
+                      .fromJson(json['author'] as Map<String, dynamic>)
+                  : null,
+              'author',
+            ),
+            committer: sdkRequired<
+                GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter>(
+              json['committer'] != null
+                  ? GetDeploymentResponseLambdasGitSourceVercelCommitMetadataCommitter
+                      .fromJson(json['committer'] as Map<String, dynamic>)
+                  : null,
+              'committer',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'author': author.toJson(),
-    'committer': committer.toJson(),
-    'message': message,
-  };
+        'author': author.toJson(),
+        'committer': committer.toJson(),
+        'message': message,
+      };
 }
 
 class GetDeploymentResponseLambdasGitSourceVercel implements SdkJsonModel {
-  final GetDeploymentResponseLambdasGitSourceVercelCommitMetadata? commitMetadata;
+  final GetDeploymentResponseLambdasGitSourceVercelCommitMetadata?
+      commitMetadata;
   final String? org;
   final double? prId;
   final String? ref;
@@ -327,59 +382,77 @@ class GetDeploymentResponseLambdasGitSourceVercel implements SdkJsonModel {
     Object? repoPushedAt = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceVercel(
-    commitMetadata: identical(
-      commitMetadata,
-      sdkOmittedValue,
-    ) ? this.commitMetadata : commitMetadata as GetDeploymentResponseLambdasGitSourceVercelCommitMetadata?,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String?,
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    repoPushedAt: identical(repoPushedAt, sdkOmittedValue) ? this.repoPushedAt : repoPushedAt as double?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitSourceVercelType,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceVercel(
+        commitMetadata: identical(
+          commitMetadata,
+          sdkOmittedValue,
+        )
+            ? this.commitMetadata
+            : commitMetadata
+                as GetDeploymentResponseLambdasGitSourceVercelCommitMetadata?,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String?,
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        repoPushedAt: identical(repoPushedAt, sdkOmittedValue)
+            ? this.repoPushedAt
+            : repoPushedAt as double?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitSourceVercelType,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceVercel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceVercel(
-    commitMetadata: json['commitMetadata'] != null ? GetDeploymentResponseLambdasGitSourceVercelCommitMetadata.fromJson(
-      json['commitMetadata'] as Map<String, dynamic>
-    ) : null,
-    org: json['org'] as String?,
-    prId: (json['prId'] as num?)?.toDouble(),
-    ref: json['ref'] as String?,
-    repo: json['repo'] as String?,
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<GetDeploymentResponseLambdasGitSourceVercelType>(
-      json['type'] != null ? GetDeploymentResponseLambdasGitSourceVercelType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceVercel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceVercel(
+            commitMetadata: json['commitMetadata'] != null
+                ? GetDeploymentResponseLambdasGitSourceVercelCommitMetadata
+                    .fromJson(json['commitMetadata'] as Map<String, dynamic>)
+                : null,
+            org: json['org'] as String?,
+            prId: (json['prId'] as num?)?.toDouble(),
+            ref: json['ref'] as String?,
+            repo: json['repo'] as String?,
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<GetDeploymentResponseLambdasGitSourceVercelType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitSourceVercelType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
-    if (org case final value?) 'org': value,
-    if (prId case final value?) 'prId': value,
-    if (ref case final value?) 'ref': value,
-    if (repo case final value?) 'repo': value,
-    'repoId': repoId,
-    if (repoPushedAt case final value?) 'repoPushedAt': value,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
+        if (org case final value?) 'org': value,
+        if (prId case final value?) 'prId': value,
+        if (ref case final value?) 'ref': value,
+        if (repo case final value?) 'repo': value,
+        'repoId': repoId,
+        if (repoPushedAt case final value?) 'repoPushedAt': value,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasGitSourceCursorOrigin implements SdkJsonModel {
+class GetDeploymentResponseLambdasGitSourceCursorOrigin
+    implements SdkJsonModel {
   /// Owner (namespace) slug.
   final String? owner;
   final double? prId;
   final String? ref;
   final String? repo;
+
   /// Origin repository id.
   final String repoId;
   final String? sha;
@@ -413,40 +486,50 @@ class GetDeploymentResponseLambdasGitSourceCursorOrigin implements SdkJsonModel 
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasGitSourceCursorOrigin(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String?,
-    prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasGitSourceCursorOriginType,
-  );
+  }) =>
+      GetDeploymentResponseLambdasGitSourceCursorOrigin(
+        owner:
+            identical(owner, sdkOmittedValue) ? this.owner : owner as String?,
+        prId: identical(prId, sdkOmittedValue) ? this.prId : prId as double?,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String?,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String?,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasGitSourceCursorOriginType,
+      );
 
-  factory GetDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasGitSourceCursorOrigin(
-    owner: json['owner'] as String?,
-    prId: (json['prId'] as num?)?.toDouble(),
-    ref: json['ref'] as String?,
-    repo: json['repo'] as String?,
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    sha: json['sha'] as String?,
-    type: sdkRequired<GetDeploymentResponseLambdasGitSourceCursorOriginType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasGitSourceCursorOriginType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasGitSourceCursorOrigin(
+            owner: json['owner'] as String?,
+            prId: (json['prId'] as num?)?.toDouble(),
+            ref: json['ref'] as String?,
+            repo: json['repo'] as String?,
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            sha: json['sha'] as String?,
+            type: sdkRequired<
+                GetDeploymentResponseLambdasGitSourceCursorOriginType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasGitSourceCursorOriginType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (owner case final value?) 'owner': value,
-    if (prId case final value?) 'prId': value,
-    if (ref case final value?) 'ref': value,
-    if (repo case final value?) 'repo': value,
-    'repoId': repoId,
-    if (sha case final value?) 'sha': value,
-    'type': type.toJson(),
-  };
+        if (owner case final value?) 'owner': value,
+        if (prId case final value?) 'prId': value,
+        if (ref case final value?) 'ref': value,
+        if (repo case final value?) 'repo': value,
+        'repoId': repoId,
+        if (sha case final value?) 'sha': value,
+        'type': type.toJson(),
+      };
 }

@@ -3,45 +3,58 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-class GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded implements SdkJsonModel {
-  final GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult result;
+class GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded
+    implements SdkJsonModel {
+  final GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult
+      result;
 
-  const GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded({required this.result});
+  const GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded(
+      {required this.result});
 
-  GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded Function({
-    GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult result
-  }) get copyWith => _copyWith;
+  GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded Function(
+      {GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult
+          result}) get copyWith => _copyWith;
 
   GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded _copyWith(
-    {Object? result = sdkOmittedValue}
-  ) => GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult,
-  );
+          {Object? result = sdkOmittedValue}) =>
+      GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult,
+      );
 
-  factory GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded(
-    result: sdkRequired<GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult>(
-      json['result'] != null
-        ? GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-  ), json);
+  factory GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded(
+            result: sdkRequired<
+                GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult>(
+              json['result'] != null
+                  ? GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-  };
+        'result': result.toJson(),
+      };
 }
 
-class GetVercelCiJobRunResponseJobRunCompletedConclusionFailed implements SdkJsonModel {
+class GetVercelCiJobRunResponseJobRunCompletedConclusionFailed
+    implements SdkJsonModel {
   final GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult result;
   final String reason;
 
-  const GetVercelCiJobRunResponseJobRunCompletedConclusionFailed({required this.result, required this.reason});
+  const GetVercelCiJobRunResponseJobRunCompletedConclusionFailed(
+      {required this.result, required this.reason});
 
   GetVercelCiJobRunResponseJobRunCompletedConclusionFailed Function({
     GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult result,
@@ -51,37 +64,49 @@ class GetVercelCiJobRunResponseJobRunCompletedConclusionFailed implements SdkJso
   GetVercelCiJobRunResponseJobRunCompletedConclusionFailed _copyWith({
     Object? result = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => GetVercelCiJobRunResponseJobRunCompletedConclusionFailed(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      GetVercelCiJobRunResponseJobRunCompletedConclusionFailed(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
-  factory GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunResponseJobRunCompletedConclusionFailed(
-    result: sdkRequired<GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult>(
-      json['result'] != null
-        ? GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+  factory GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunResponseJobRunCompletedConclusionFailed(
+            result: sdkRequired<
+                GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult>(
+              json['result'] != null
+                  ? GetVercelCiJobRunResponseJobRunCompletedConclusionFailedResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-    'reason': reason,
-  };
+        'result': result.toJson(),
+        'reason': reason,
+      };
 }
 
-class GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped implements SdkJsonModel {
+class GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped
+    implements SdkJsonModel {
   final GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult result;
   final String reason;
 
-  const GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped({required this.result, required this.reason});
+  const GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped(
+      {required this.result, required this.reason});
 
   GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped Function({
     GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult result,
@@ -91,70 +116,93 @@ class GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped implements SdkJs
   GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped _copyWith({
     Object? result = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped(
-    result: identical(
-      result,
-      sdkOmittedValue,
-    ) ? this.result : result as GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped(
+        result: identical(
+          result,
+          sdkOmittedValue,
+        )
+            ? this.result
+            : result
+                as GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
-  factory GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped(
-    result: sdkRequired<GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult>(
-      json['result'] != null
-        ? GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult.fromJson(json['result'] as String)
-        : null,
-      'result',
-    ),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+  factory GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped(
+            result: sdkRequired<
+                GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult>(
+              json['result'] != null
+                  ? GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedResult
+                      .fromJson(json['result'] as String)
+                  : null,
+              'result',
+            ),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-    'reason': reason,
-  };
+        'result': result.toJson(),
+        'reason': reason,
+      };
 }
 
-sealed class GetVercelCiJobRunResponseJobRunCompletedConclusion extends SdkUnion {
+sealed class GetVercelCiJobRunResponseJobRunCompletedConclusion
+    extends SdkUnion {
   const GetVercelCiJobRunResponseJobRunCompletedConclusion();
-  factory GetVercelCiJobRunResponseJobRunCompletedConclusion.fromJson(Object? json) {
+  factory GetVercelCiJobRunResponseJobRunCompletedConclusion.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetVercelCiJobRunResponseJobRunCompletedConclusion>(json, [
+      final closest =
+          sdkClosestMember<GetVercelCiJobRunResponseJobRunCompletedConclusion>(
+              json, [
         () => GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel(
-          GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded.fromJson(json)
-        ),
+            GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded
+                .fromJson(json)),
         () => GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel(
-          GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(json)
-        ),
+            GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(
+                json)),
         () => GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel(
-          GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(json)
-        ),
+            GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetVercelCiJobRunResponseJobRunCompletedConclusion");
+    throw FormatException(
+        "No variant matched for GetVercelCiJobRunResponseJobRunCompletedConclusion");
   }
 }
 
 final class GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel
-  extends GetVercelCiJobRunResponseJobRunCompletedConclusion {
+    extends GetVercelCiJobRunResponseJobRunCompletedConclusion {
   final GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded value;
-  const GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel
-  extends GetVercelCiJobRunResponseJobRunCompletedConclusion {
+    extends GetVercelCiJobRunResponseJobRunCompletedConclusion {
   final GetVercelCiJobRunResponseJobRunCompletedConclusionFailed value;
-  const GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel
-  extends GetVercelCiJobRunResponseJobRunCompletedConclusion {
+    extends GetVercelCiJobRunResponseJobRunCompletedConclusion {
   final GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped value;
-  const GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

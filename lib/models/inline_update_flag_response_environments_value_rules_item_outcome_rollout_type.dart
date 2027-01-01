@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType {
   rollout;
 
-  static UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType fromJson(String value) {
+  static UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+      fromJson(String value) {
     switch (value) {
-      case 'rollout': return UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType.rollout;
-      default: throw ArgumentError('Unknown UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType: $value');
+      case 'rollout':
+        return UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+            .rollout;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType.rollout: return 'rollout';
+      case UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+            .rollout:
+        return 'rollout';
     }
   }
 
@@ -27,16 +34,23 @@ enum UpdateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType {
 enum UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType {
   experiment;
 
-  static UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType fromJson(String value) {
+  static UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+      fromJson(String value) {
     switch (value) {
-      case 'experiment': return UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType.experiment;
-      default: throw ArgumentError('Unknown UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType: $value');
+      case 'experiment':
+        return UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+            .experiment;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType.experiment: return 'experiment';
+      case UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+            .experiment:
+        return 'experiment';
     }
   }
 
@@ -45,159 +59,238 @@ enum UpdateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType {
 }
 
 final class UpdateFlagResponseVariantsItemValuePreset {
-
   final bool value;
 
   const UpdateFlagResponseVariantsItemValuePreset._(this.value);
 
   factory UpdateFlagResponseVariantsItemValuePreset.fromJson(bool value) =>
-    UpdateFlagResponseVariantsItemValuePreset._(value);
+      UpdateFlagResponseVariantsItemValuePreset._(value);
 
   static const false_ = UpdateFlagResponseVariantsItemValuePreset._(false);
   static const true_ = UpdateFlagResponseVariantsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateFlagResponseVariantsItemValuePreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateFlagResponseVariantsItemValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType {
-
   final String value;
 
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(this.value);
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+      this.value);
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType.fromJson(String value) =>
-    UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(value);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType.fromJson(
+          String value) =>
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+          value);
 
-  static const listInline = UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._('list/inline');
-  static const list = UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._('list');
+  static const listInline =
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+          'list/inline');
+  static const list =
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+          'list');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType && other.value == value;
+      other
+          is UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp {
-
   final String value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp.fromJson(String value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp.fromJson(
+          String value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          value);
 
-  static const contains = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!contains');
-  static const endswith = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!endsWith');
-  static const eq = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!eq');
-  static const ex = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!ex');
-  static const oneof = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!oneOf');
-  static const regex = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!regex');
-  static const startswith = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('!startsWith');
-  static const after = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('after');
-  static const before = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('before');
-  static const contains2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('contains');
-  static const containsallof = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('containsAllOf');
-  static const containsanyof = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('containsAnyOf');
-  static const containsnoneof = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('containsNoneOf');
-  static const endswith2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('endsWith');
-  static const eq2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('eq');
-  static const ex2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('ex');
-  static const gt = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('gt');
-  static const gte = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('gte');
-  static const lt = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('lt');
-  static const lte = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('lte');
-  static const oneof2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('oneOf');
-  static const regex2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('regex');
-  static const startswith2 = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._('startsWith');
+  static const contains =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!contains');
+  static const endswith =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!endsWith');
+  static const eq =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!eq');
+  static const ex =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!ex');
+  static const oneof =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!oneOf');
+  static const regex =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!regex');
+  static const startswith =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          '!startsWith');
+  static const after =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'after');
+  static const before =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'before');
+  static const contains2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'contains');
+  static const containsallof =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'containsAllOf');
+  static const containsanyof =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'containsAnyOf');
+  static const containsnoneof =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'containsNoneOf');
+  static const endswith2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'endsWith');
+  static const eq2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'eq');
+  static const ex2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'ex');
+  static const gt =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'gt');
+  static const gte =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'gte');
+  static const lt =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'lt');
+  static const lte =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'lte');
+  static const oneof2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'oneOf');
+  static const regex2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'regex');
+  static const startswith2 =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase {
-
   final bool value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(bool value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(
+          bool value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(value);
 
-  static const false_ = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase._(false);
-  static const true_ = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase._(true);
+  static const false_ =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(false);
+  static const true_ =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase
-      && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemCmpOptionsIgnoreCase &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataTypeName {
-
   final String value;
 
   const UpdateFlagSegmentResponseWithoutMetadataTypeName._(this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataTypeName.fromJson(String value) =>
-    UpdateFlagSegmentResponseWithoutMetadataTypeName._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataTypeName.fromJson(
+          String value) =>
+      UpdateFlagSegmentResponseWithoutMetadataTypeName._(value);
 
-  static const segment = UpdateFlagSegmentResponseWithoutMetadataTypeName._('segment');
+  static const segment =
+      UpdateFlagSegmentResponseWithoutMetadataTypeName._('segment');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateFlagSegmentResponseWithoutMetadataTypeName && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateFlagSegmentResponseWithoutMetadataTypeName &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType {
   segment;
 
-  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType fromJson(String value) {
+  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType
+      fromJson(String value) {
     switch (value) {
-      case 'segment': return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType.segment;
-      default: throw ArgumentError(
-        'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType: $value'
-      );
+      case 'segment':
+        return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType
+            .segment;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType.segment: return 'segment';
+      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType
+            .segment:
+        return 'segment';
     }
   }
 
@@ -208,18 +301,23 @@ enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegme
 enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType {
   entity;
 
-  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType fromJson(String value) {
+  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType
+      fromJson(String value) {
     switch (value) {
-      case 'entity': return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType.entity;
-      default: throw ArgumentError(
-        'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType: $value'
-      );
+      case 'entity':
+        return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType
+            .entity;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType.entity: return 'entity';
+      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityType
+            .entity:
+        return 'entity';
     }
   }
 
@@ -228,92 +326,121 @@ enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntit
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType {
-
   final String value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType.fromJson(String value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType.fromJson(
+          String value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType
+          ._(value);
 
-  static const list = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType._('list');
-  static const listInline = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType._('list/inline');
+  static const list =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType
+          ._('list');
+  static const listInline =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType
+          ._('list/inline');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType
-      && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsWithItemsType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType {
-
   final String value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType.fromJson(String value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType.fromJson(
+          String value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType
+          ._(value);
 
-  static const regex = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType._('regex');
+  static const regex =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType
+          ._('regex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsRegexType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset {
-
   final bool value;
 
-  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(this.value);
+  const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(
+      this.value);
 
-  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset.fromJson(bool value) =>
-    UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(value);
+  factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset.fromJson(
+          bool value) =>
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset
+          ._(value);
 
-  static const false_ = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(false);
-  static const true_ = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset._(true);
+  static const false_ =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset
+          ._(false);
+  static const true_ =
+      UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset && other.value == value;
+      other
+          is UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemRhsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType {
   all;
 
-  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType fromJson(String value) {
+  static UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+      fromJson(String value) {
     switch (value) {
-      case 'all': return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType.all;
-      default: throw ArgumentError(
-        'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType: $value'
-      );
+      case 'all':
+        return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+            .all;
+      default:
+        throw ArgumentError(
+            'Unknown UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType.all: return 'all';
+      case UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType
+            .all:
+        return 'all';
     }
   }
 

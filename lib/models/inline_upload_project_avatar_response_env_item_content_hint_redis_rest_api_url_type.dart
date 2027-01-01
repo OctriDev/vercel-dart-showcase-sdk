@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-url': return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType: $value');
+      case 'redis-rest-api-url':
+        return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -27,16 +34,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlType {
 enum UploadProjectAvatarResponseEnvItemContentHintPostgresUserType {
   postgresUser;
 
-  static UploadProjectAvatarResponseEnvItemContentHintPostgresUserType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintPostgresUserType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-user': return UploadProjectAvatarResponseEnvItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return UploadProjectAvatarResponseEnvItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case UploadProjectAvatarResponseEnvItemContentHintPostgresUserType
+            .postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -47,16 +61,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintPostgresUserType {
 enum UploadProjectAvatarResponseEnvItemContentHintPostgresHostType {
   postgresHost;
 
-  static UploadProjectAvatarResponseEnvItemContentHintPostgresHostType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintPostgresHostType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-host': return UploadProjectAvatarResponseEnvItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return UploadProjectAvatarResponseEnvItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case UploadProjectAvatarResponseEnvItemContentHintPostgresHostType
+            .postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -67,16 +88,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintPostgresHostType {
 enum UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType {
   postgresPassword;
 
-  static UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-password': return UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType: $value');
+      case 'postgres-password':
+        return UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -87,16 +115,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordType {
 enum UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-database': return UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType: $value');
+      case 'postgres-database':
+        return UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -107,16 +142,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseType {
 enum UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType: $value');
+      case 'postgres-url-no-ssl':
+        return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 
@@ -127,18 +169,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslType {
 enum UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType {
   integrationStoreSecret;
 
-  static UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+      fromJson(String value) {
     switch (value) {
-      case 'integration-store-secret': return UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType: $value'
-      );
+      case 'integration-store-secret':
+        return UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType.integrationStoreSecret: return 'integration-store-secret';
+      case UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType
+            .integrationStoreSecret:
+        return 'integration-store-secret';
     }
   }
 
@@ -149,18 +196,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretType {
 enum UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType {
   flagsConnectionString;
 
-  static UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -171,18 +223,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringType {
 enum UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -193,18 +250,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenType {
 enum UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType {
   redisRestApiReadOnlyToken;
 
-  static UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -215,18 +277,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenType 
 enum UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -237,16 +304,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenType {
 enum UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType fromJson(
+      String value) {
     switch (value) {
-      case 'blob-store-id': return UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType: $value');
+      case 'blob-store-id':
+        return UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -257,18 +331,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdType {
 enum UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 
@@ -279,16 +358,23 @@ enum UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyType {
 enum UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url': return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType: $value');
+      case 'postgres-url':
+        return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case UploadProjectAvatarResponseEnvItemContentHintPostgresUrlType
+            .postgresUrl:
+        return 'postgres-url';
     }
   }
 

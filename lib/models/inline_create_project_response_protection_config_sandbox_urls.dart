@@ -5,37 +5,45 @@ part of 'inline.dart';
 
 // Inline operation models
 class CreateProjectResponseProtectionConfigSandboxUrls implements SdkJsonModel {
-  final CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection? inheritDeploymentProtection;
+  final CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?
+      inheritDeploymentProtection;
 
-  const CreateProjectResponseProtectionConfigSandboxUrls({this.inheritDeploymentProtection});
+  const CreateProjectResponseProtectionConfigSandboxUrls(
+      {this.inheritDeploymentProtection});
 
-  CreateProjectResponseProtectionConfigSandboxUrls Function({
-    CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection? inheritDeploymentProtection
-  }) get copyWith => _copyWith;
+  CreateProjectResponseProtectionConfigSandboxUrls Function(
+      {CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?
+          inheritDeploymentProtection}) get copyWith => _copyWith;
 
-  CreateProjectResponseProtectionConfigSandboxUrls _copyWith({
-    Object? inheritDeploymentProtection = sdkOmittedValue
-  }) => CreateProjectResponseProtectionConfigSandboxUrls(
-    inheritDeploymentProtection: identical(
-      inheritDeploymentProtection,
-      sdkOmittedValue,
-    )
-      ? this.inheritDeploymentProtection
-      : inheritDeploymentProtection as CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?,
-  );
+  CreateProjectResponseProtectionConfigSandboxUrls _copyWith(
+          {Object? inheritDeploymentProtection = sdkOmittedValue}) =>
+      CreateProjectResponseProtectionConfigSandboxUrls(
+        inheritDeploymentProtection: identical(
+          inheritDeploymentProtection,
+          sdkOmittedValue,
+        )
+            ? this.inheritDeploymentProtection
+            : inheritDeploymentProtection
+                as CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection?,
+      );
 
-  factory CreateProjectResponseProtectionConfigSandboxUrls.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseProtectionConfigSandboxUrls(
-    inheritDeploymentProtection: json['inheritDeploymentProtection'] != null
-      ? CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection.fromJson(
-      json['inheritDeploymentProtection'] as bool
-    ) : null,
-  ), json);
+  factory CreateProjectResponseProtectionConfigSandboxUrls.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseProtectionConfigSandboxUrls(
+            inheritDeploymentProtection: json['inheritDeploymentProtection'] !=
+                    null
+                ? CreateProjectResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+                    .fromJson(json['inheritDeploymentProtection'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (inheritDeploymentProtection case final value?) 'inheritDeploymentProtection': value.toJson(),
-  };
+        if (inheritDeploymentProtection case final value?)
+          'inheritDeploymentProtection': value.toJson(),
+      };
 }
 
 class CreateProjectResponseProtectionConfig implements SdkJsonModel {
@@ -43,36 +51,44 @@ class CreateProjectResponseProtectionConfig implements SdkJsonModel {
 
   const CreateProjectResponseProtectionConfig({this.sandboxUrls});
 
-  CreateProjectResponseProtectionConfig Function({
-    CreateProjectResponseProtectionConfigSandboxUrls? sandboxUrls
-  }) get copyWith => _copyWith;
+  CreateProjectResponseProtectionConfig Function(
+          {CreateProjectResponseProtectionConfigSandboxUrls? sandboxUrls})
+      get copyWith => _copyWith;
 
   CreateProjectResponseProtectionConfig _copyWith(
-    {Object? sandboxUrls = sdkOmittedValue}
-  ) => CreateProjectResponseProtectionConfig(
-    sandboxUrls: identical(
-      sandboxUrls,
-      sdkOmittedValue,
-    ) ? this.sandboxUrls : sandboxUrls as CreateProjectResponseProtectionConfigSandboxUrls?,
-  );
+          {Object? sandboxUrls = sdkOmittedValue}) =>
+      CreateProjectResponseProtectionConfig(
+        sandboxUrls: identical(
+          sandboxUrls,
+          sdkOmittedValue,
+        )
+            ? this.sandboxUrls
+            : sandboxUrls as CreateProjectResponseProtectionConfigSandboxUrls?,
+      );
 
-  factory CreateProjectResponseProtectionConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseProtectionConfig(
-    sandboxUrls: json['sandboxUrls'] != null ? CreateProjectResponseProtectionConfigSandboxUrls.fromJson(
-      json['sandboxUrls'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateProjectResponseProtectionConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseProtectionConfig(
+            sandboxUrls: json['sandboxUrls'] != null
+                ? CreateProjectResponseProtectionConfigSandboxUrls.fromJson(
+                    json['sandboxUrls'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (sandboxUrls case final value?) 'sandboxUrls': value.toJson(),
-  };
+        if (sandboxUrls case final value?) 'sandboxUrls': value.toJson(),
+      };
 }
 
-class CreateProjectResponseResourceConfigBuildMachineElasticTransition implements SdkJsonModel {
+class CreateProjectResponseResourceConfigBuildMachineElasticTransition
+    implements SdkJsonModel {
   final String algorithmVersion;
   final double at;
-  final CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection direction;
+  final CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection
+      direction;
 
   const CreateProjectResponseResourceConfigBuildMachineElasticTransition({
     required this.algorithmVersion,
@@ -83,77 +99,100 @@ class CreateProjectResponseResourceConfigBuildMachineElasticTransition implement
   CreateProjectResponseResourceConfigBuildMachineElasticTransition Function({
     String algorithmVersion,
     double at,
-    CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection direction,
+    CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection
+        direction,
   }) get copyWith => _copyWith;
 
   CreateProjectResponseResourceConfigBuildMachineElasticTransition _copyWith({
     Object? algorithmVersion = sdkOmittedValue,
     Object? at = sdkOmittedValue,
     Object? direction = sdkOmittedValue,
-  }) => CreateProjectResponseResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: identical(algorithmVersion, sdkOmittedValue) ? this.algorithmVersion : algorithmVersion as String,
-    at: identical(at, sdkOmittedValue) ? this.at : at as double,
-    direction: identical(
-      direction,
-      sdkOmittedValue,
-    ) ? this.direction : direction as CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection,
-  );
+  }) =>
+      CreateProjectResponseResourceConfigBuildMachineElasticTransition(
+        algorithmVersion: identical(algorithmVersion, sdkOmittedValue)
+            ? this.algorithmVersion
+            : algorithmVersion as String,
+        at: identical(at, sdkOmittedValue) ? this.at : at as double,
+        direction: identical(
+          direction,
+          sdkOmittedValue,
+        )
+            ? this.direction
+            : direction
+                as CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection,
+      );
 
-  factory CreateProjectResponseResourceConfigBuildMachineElasticTransition.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseResourceConfigBuildMachineElasticTransition(
-    algorithmVersion: sdkRequired<String>(json['algorithmVersion'] as String?, 'algorithmVersion'),
-    at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
-    direction: sdkRequired<CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection>(
-      json['direction'] != null
-        ? CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection.fromJson(json['direction'] as String)
-        : null,
-      'direction',
-    ),
-  ), json);
+  factory CreateProjectResponseResourceConfigBuildMachineElasticTransition.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseResourceConfigBuildMachineElasticTransition(
+            algorithmVersion: sdkRequired<String>(
+                json['algorithmVersion'] as String?, 'algorithmVersion'),
+            at: sdkRequired<double>((json['at'] as num?)?.toDouble(), 'at'),
+            direction: sdkRequired<
+                CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection>(
+              json['direction'] != null
+                  ? CreateProjectResponseResourceConfigBuildMachineElasticTransitionDirection
+                      .fromJson(json['direction'] as String)
+                  : null,
+              'direction',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithmVersion': algorithmVersion,
-    'at': at,
-    'direction': direction.toJson(),
-  };
+        'algorithmVersion': algorithmVersion,
+        'at': at,
+        'direction': direction.toJson(),
+      };
 }
 
 class CreateProjectResponseResourceConfigBuildQueue implements SdkJsonModel {
-  final CreateProjectResponseResourceConfigBuildQueueConfiguration? configuration;
+  final CreateProjectResponseResourceConfigBuildQueueConfiguration?
+      configuration;
 
   const CreateProjectResponseResourceConfigBuildQueue({this.configuration});
 
-  CreateProjectResponseResourceConfigBuildQueue Function({
-    CreateProjectResponseResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  CreateProjectResponseResourceConfigBuildQueue Function(
+      {CreateProjectResponseResourceConfigBuildQueueConfiguration?
+          configuration}) get copyWith => _copyWith;
 
   CreateProjectResponseResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => CreateProjectResponseResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as CreateProjectResponseResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      CreateProjectResponseResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration
+                as CreateProjectResponseResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory CreateProjectResponseResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? CreateProjectResponseResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory CreateProjectResponseResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? CreateProjectResponseResourceConfigBuildQueueConfiguration
+                    .fromJson(json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }
 
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
-class CreateProjectResponseResourceConfigElasticBuildMachine implements SdkJsonModel {
+class CreateProjectResponseResourceConfigElasticBuildMachine
+    implements SdkJsonModel {
   final double cores;
+
   /// Machine types an elastic decision can effectively apply or persist. The algorithm may consider Basic, but Basic is
   /// normalized to standard before an elastic decision becomes effective.
   final CreateProjectResponseResourceConfigElasticBuildMachineLabel label;
@@ -175,53 +214,74 @@ class CreateProjectResponseResourceConfigElasticBuildMachine implements SdkJsonM
     Object? cores = sdkOmittedValue,
     Object? label = sdkOmittedValue,
     Object? memory = sdkOmittedValue,
-  }) => CreateProjectResponseResourceConfigElasticBuildMachine(
-    cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
-    label: identical(
-      label,
-      sdkOmittedValue,
-    ) ? this.label : label as CreateProjectResponseResourceConfigElasticBuildMachineLabel,
-    memory: identical(memory, sdkOmittedValue) ? this.memory : memory as double,
-  );
+  }) =>
+      CreateProjectResponseResourceConfigElasticBuildMachine(
+        cores: identical(cores, sdkOmittedValue) ? this.cores : cores as double,
+        label: identical(
+          label,
+          sdkOmittedValue,
+        )
+            ? this.label
+            : label
+                as CreateProjectResponseResourceConfigElasticBuildMachineLabel,
+        memory:
+            identical(memory, sdkOmittedValue) ? this.memory : memory as double,
+      );
 
-  factory CreateProjectResponseResourceConfigElasticBuildMachine.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseResourceConfigElasticBuildMachine(
-    cores: sdkRequired<double>((json['cores'] as num?)?.toDouble(), 'cores'),
-    label: sdkRequired<CreateProjectResponseResourceConfigElasticBuildMachineLabel>(
-      json['label'] != null
-        ? CreateProjectResponseResourceConfigElasticBuildMachineLabel.fromJson(json['label'] as String)
-        : null,
-      'label',
-    ),
-    memory: sdkRequired<double>((json['memory'] as num?)?.toDouble(), 'memory'),
-  ), json);
+  factory CreateProjectResponseResourceConfigElasticBuildMachine.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseResourceConfigElasticBuildMachine(
+            cores: sdkRequired<double>(
+                (json['cores'] as num?)?.toDouble(), 'cores'),
+            label: sdkRequired<
+                CreateProjectResponseResourceConfigElasticBuildMachineLabel>(
+              json['label'] != null
+                  ? CreateProjectResponseResourceConfigElasticBuildMachineLabel
+                      .fromJson(json['label'] as String)
+                  : null,
+              'label',
+            ),
+            memory: sdkRequired<double>(
+                (json['memory'] as num?)?.toDouble(), 'memory'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cores': cores,
-    'label': label.toJson(),
-    'memory': memory,
-  };
+        'cores': cores,
+        'label': label.toJson(),
+        'memory': memory,
+      };
 }
 
 class CreateProjectResponseResourceConfig implements SdkJsonModel {
   final double? buildMachineElasticLastUpdated;
-  final CreateProjectResponseResourceConfigBuildMachineElasticReason? buildMachineElasticReason;
-  final CreateProjectResponseResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition;
-  final CreateProjectResponseResourceConfigBuildMachineSelection? buildMachineSelection;
+  final CreateProjectResponseResourceConfigBuildMachineElasticReason?
+      buildMachineElasticReason;
+  final CreateProjectResponseResourceConfigBuildMachineElasticTransition?
+      buildMachineElasticTransition;
+  final CreateProjectResponseResourceConfigBuildMachineSelection?
+      buildMachineSelection;
   final CreateProjectResponseResourceConfigBuildMachineType? buildMachineType;
   final CreateProjectResponseResourceConfigBuildQueue? buildQueue;
-  final CreateProjectResponseResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled;
-  final CreateProjectResponseResourceConfigEnableFunctionsBeta? enableFunctionsBeta;
+  final CreateProjectResponseResourceConfigElasticConcurrencyEnabled?
+      elasticConcurrencyEnabled;
+  final CreateProjectResponseResourceConfigEnableFunctionsBeta?
+      enableFunctionsBeta;
   final CreateProjectResponseResourceConfigFluid? fluid;
-  final CreateProjectResponseResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType;
+  final CreateProjectResponseResourceConfigFunctionDefaultMemoryType?
+      functionDefaultMemoryType;
   final List<String> functionDefaultRegions;
   final double? functionDefaultTimeout;
-  final CreateProjectResponseResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover;
+  final CreateProjectResponseResourceConfigFunctionZeroConfigFailover?
+      functionZeroConfigFailover;
   final CreateProjectResponseResourceConfigIsNSNBDisabled? isNsnbDisabled;
+
   /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
   /// measured in MiB.
-  final CreateProjectResponseResourceConfigElasticBuildMachine? elasticBuildMachine;
+  final CreateProjectResponseResourceConfigElasticBuildMachine?
+      elasticBuildMachine;
 
   const CreateProjectResponseResourceConfig({
     this.buildMachineElasticLastUpdated,
@@ -243,18 +303,24 @@ class CreateProjectResponseResourceConfig implements SdkJsonModel {
 
   CreateProjectResponseResourceConfig Function({
     double? buildMachineElasticLastUpdated,
-    CreateProjectResponseResourceConfigBuildMachineElasticReason? buildMachineElasticReason,
-    CreateProjectResponseResourceConfigBuildMachineElasticTransition? buildMachineElasticTransition,
-    CreateProjectResponseResourceConfigBuildMachineSelection? buildMachineSelection,
+    CreateProjectResponseResourceConfigBuildMachineElasticReason?
+        buildMachineElasticReason,
+    CreateProjectResponseResourceConfigBuildMachineElasticTransition?
+        buildMachineElasticTransition,
+    CreateProjectResponseResourceConfigBuildMachineSelection?
+        buildMachineSelection,
     CreateProjectResponseResourceConfigBuildMachineType? buildMachineType,
     CreateProjectResponseResourceConfigBuildQueue? buildQueue,
-    CreateProjectResponseResourceConfigElasticConcurrencyEnabled? elasticConcurrencyEnabled,
+    CreateProjectResponseResourceConfigElasticConcurrencyEnabled?
+        elasticConcurrencyEnabled,
     CreateProjectResponseResourceConfigEnableFunctionsBeta? enableFunctionsBeta,
     CreateProjectResponseResourceConfigFluid? fluid,
-    CreateProjectResponseResourceConfigFunctionDefaultMemoryType? functionDefaultMemoryType,
+    CreateProjectResponseResourceConfigFunctionDefaultMemoryType?
+        functionDefaultMemoryType,
     List<String> functionDefaultRegions,
     double? functionDefaultTimeout,
-    CreateProjectResponseResourceConfigFunctionZeroConfigFailover? functionZeroConfigFailover,
+    CreateProjectResponseResourceConfigFunctionZeroConfigFailover?
+        functionZeroConfigFailover,
     CreateProjectResponseResourceConfigIsNSNBDisabled? isNsnbDisabled,
     CreateProjectResponseResourceConfigElasticBuildMachine? elasticBuildMachine,
   }) get copyWith => _copyWith;
@@ -275,144 +341,206 @@ class CreateProjectResponseResourceConfig implements SdkJsonModel {
     Object? functionZeroConfigFailover = sdkOmittedValue,
     Object? isNsnbDisabled = sdkOmittedValue,
     Object? elasticBuildMachine = sdkOmittedValue,
-  }) => CreateProjectResponseResourceConfig(
-    buildMachineElasticLastUpdated: identical(
-      buildMachineElasticLastUpdated,
-      sdkOmittedValue,
-    ) ? this.buildMachineElasticLastUpdated : buildMachineElasticLastUpdated as double?,
-    buildMachineElasticReason: identical(
-      buildMachineElasticReason,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticReason
-      : buildMachineElasticReason as CreateProjectResponseResourceConfigBuildMachineElasticReason?,
-    buildMachineElasticTransition: identical(
-      buildMachineElasticTransition,
-      sdkOmittedValue,
-    )
-      ? this.buildMachineElasticTransition
-      : buildMachineElasticTransition as CreateProjectResponseResourceConfigBuildMachineElasticTransition?,
-    buildMachineSelection: identical(
-      buildMachineSelection,
-      sdkOmittedValue,
-    ) ? this.buildMachineSelection : buildMachineSelection as CreateProjectResponseResourceConfigBuildMachineSelection?,
-    buildMachineType: identical(
-      buildMachineType,
-      sdkOmittedValue,
-    ) ? this.buildMachineType : buildMachineType as CreateProjectResponseResourceConfigBuildMachineType?,
-    buildQueue: identical(
-      buildQueue,
-      sdkOmittedValue,
-    ) ? this.buildQueue : buildQueue as CreateProjectResponseResourceConfigBuildQueue?,
-    elasticConcurrencyEnabled: identical(
-      elasticConcurrencyEnabled,
-      sdkOmittedValue,
-    )
-      ? this.elasticConcurrencyEnabled
-      : elasticConcurrencyEnabled as CreateProjectResponseResourceConfigElasticConcurrencyEnabled?,
-    enableFunctionsBeta: identical(
-      enableFunctionsBeta,
-      sdkOmittedValue,
-    ) ? this.enableFunctionsBeta : enableFunctionsBeta as CreateProjectResponseResourceConfigEnableFunctionsBeta?,
-    fluid: identical(fluid, sdkOmittedValue) ? this.fluid : fluid as CreateProjectResponseResourceConfigFluid?,
-    functionDefaultMemoryType: identical(
-      functionDefaultMemoryType,
-      sdkOmittedValue,
-    )
-      ? this.functionDefaultMemoryType
-      : functionDefaultMemoryType as CreateProjectResponseResourceConfigFunctionDefaultMemoryType?,
-    functionDefaultRegions: identical(
-      functionDefaultRegions,
-      sdkOmittedValue,
-    ) ? this.functionDefaultRegions : functionDefaultRegions as List<String>,
-    functionDefaultTimeout: identical(
-      functionDefaultTimeout,
-      sdkOmittedValue,
-    ) ? this.functionDefaultTimeout : functionDefaultTimeout as double?,
-    functionZeroConfigFailover: identical(
-      functionZeroConfigFailover,
-      sdkOmittedValue,
-    )
-      ? this.functionZeroConfigFailover
-      : functionZeroConfigFailover as CreateProjectResponseResourceConfigFunctionZeroConfigFailover?,
-    isNsnbDisabled: identical(
-      isNsnbDisabled,
-      sdkOmittedValue,
-    ) ? this.isNsnbDisabled : isNsnbDisabled as CreateProjectResponseResourceConfigIsNSNBDisabled?,
-    elasticBuildMachine: identical(
-      elasticBuildMachine,
-      sdkOmittedValue,
-    ) ? this.elasticBuildMachine : elasticBuildMachine as CreateProjectResponseResourceConfigElasticBuildMachine?,
-  );
+  }) =>
+      CreateProjectResponseResourceConfig(
+        buildMachineElasticLastUpdated: identical(
+          buildMachineElasticLastUpdated,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticLastUpdated
+            : buildMachineElasticLastUpdated as double?,
+        buildMachineElasticReason: identical(
+          buildMachineElasticReason,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticReason
+            : buildMachineElasticReason
+                as CreateProjectResponseResourceConfigBuildMachineElasticReason?,
+        buildMachineElasticTransition: identical(
+          buildMachineElasticTransition,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineElasticTransition
+            : buildMachineElasticTransition
+                as CreateProjectResponseResourceConfigBuildMachineElasticTransition?,
+        buildMachineSelection: identical(
+          buildMachineSelection,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineSelection
+            : buildMachineSelection
+                as CreateProjectResponseResourceConfigBuildMachineSelection?,
+        buildMachineType: identical(
+          buildMachineType,
+          sdkOmittedValue,
+        )
+            ? this.buildMachineType
+            : buildMachineType
+                as CreateProjectResponseResourceConfigBuildMachineType?,
+        buildQueue: identical(
+          buildQueue,
+          sdkOmittedValue,
+        )
+            ? this.buildQueue
+            : buildQueue as CreateProjectResponseResourceConfigBuildQueue?,
+        elasticConcurrencyEnabled: identical(
+          elasticConcurrencyEnabled,
+          sdkOmittedValue,
+        )
+            ? this.elasticConcurrencyEnabled
+            : elasticConcurrencyEnabled
+                as CreateProjectResponseResourceConfigElasticConcurrencyEnabled?,
+        enableFunctionsBeta: identical(
+          enableFunctionsBeta,
+          sdkOmittedValue,
+        )
+            ? this.enableFunctionsBeta
+            : enableFunctionsBeta
+                as CreateProjectResponseResourceConfigEnableFunctionsBeta?,
+        fluid: identical(fluid, sdkOmittedValue)
+            ? this.fluid
+            : fluid as CreateProjectResponseResourceConfigFluid?,
+        functionDefaultMemoryType: identical(
+          functionDefaultMemoryType,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultMemoryType
+            : functionDefaultMemoryType
+                as CreateProjectResponseResourceConfigFunctionDefaultMemoryType?,
+        functionDefaultRegions: identical(
+          functionDefaultRegions,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultRegions
+            : functionDefaultRegions as List<String>,
+        functionDefaultTimeout: identical(
+          functionDefaultTimeout,
+          sdkOmittedValue,
+        )
+            ? this.functionDefaultTimeout
+            : functionDefaultTimeout as double?,
+        functionZeroConfigFailover: identical(
+          functionZeroConfigFailover,
+          sdkOmittedValue,
+        )
+            ? this.functionZeroConfigFailover
+            : functionZeroConfigFailover
+                as CreateProjectResponseResourceConfigFunctionZeroConfigFailover?,
+        isNsnbDisabled: identical(
+          isNsnbDisabled,
+          sdkOmittedValue,
+        )
+            ? this.isNsnbDisabled
+            : isNsnbDisabled
+                as CreateProjectResponseResourceConfigIsNSNBDisabled?,
+        elasticBuildMachine: identical(
+          elasticBuildMachine,
+          sdkOmittedValue,
+        )
+            ? this.elasticBuildMachine
+            : elasticBuildMachine
+                as CreateProjectResponseResourceConfigElasticBuildMachine?,
+      );
 
-  factory CreateProjectResponseResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseResourceConfig(
-    buildMachineElasticLastUpdated: (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
-    buildMachineElasticReason: json['buildMachineElasticReason'] != null
-      ? CreateProjectResponseResourceConfigBuildMachineElasticReason.fromJson(
-      json['buildMachineElasticReason'] as String
-    ) : null,
-    buildMachineElasticTransition: json['buildMachineElasticTransition'] != null
-      ? CreateProjectResponseResourceConfigBuildMachineElasticTransition.fromJson(
-      json['buildMachineElasticTransition'] as Map<String, dynamic>
-    ) : null,
-    buildMachineSelection: json['buildMachineSelection'] != null
-      ? CreateProjectResponseResourceConfigBuildMachineSelection.fromJson(json['buildMachineSelection'] as String)
-      : null,
-    buildMachineType: json['buildMachineType'] != null
-      ? CreateProjectResponseResourceConfigBuildMachineType.fromJson(json['buildMachineType'] as String)
-      : null,
-    buildQueue: json['buildQueue'] != null ? CreateProjectResponseResourceConfigBuildQueue.fromJson(
-      json['buildQueue'] as Map<String, dynamic>
-    ) : null,
-    elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
-      ? CreateProjectResponseResourceConfigElasticConcurrencyEnabled.fromJson(
-      json['elasticConcurrencyEnabled'] as bool
-    ) : null,
-    enableFunctionsBeta: json['enableFunctionsBeta'] != null
-      ? CreateProjectResponseResourceConfigEnableFunctionsBeta.fromJson(json['enableFunctionsBeta'] as bool)
-      : null,
-    fluid: json['fluid'] != null ? CreateProjectResponseResourceConfigFluid.fromJson(json['fluid'] as bool) : null,
-    functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
-      ? CreateProjectResponseResourceConfigFunctionDefaultMemoryType.fromJson(
-      json['functionDefaultMemoryType'] as String
-    ) : null,
-    functionDefaultRegions: sdkRequired<List<String>>(
-      (json['functionDefaultRegions'] as List?)?.map((e) => e as String).toList(),
-      'functionDefaultRegions',
-    ),
-    functionDefaultTimeout: (json['functionDefaultTimeout'] as num?)?.toDouble(),
-    functionZeroConfigFailover: json['functionZeroConfigFailover'] != null
-      ? CreateProjectResponseResourceConfigFunctionZeroConfigFailover.fromJson(
-      json['functionZeroConfigFailover'] as bool
-    ) : null,
-    isNsnbDisabled: json['isNSNBDisabled'] != null
-      ? CreateProjectResponseResourceConfigIsNSNBDisabled.fromJson(json['isNSNBDisabled'] as bool)
-      : null,
-    elasticBuildMachine: json['elasticBuildMachine'] != null
-      ? CreateProjectResponseResourceConfigElasticBuildMachine.fromJson(
-      json['elasticBuildMachine'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory CreateProjectResponseResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseResourceConfig(
+            buildMachineElasticLastUpdated:
+                (json['buildMachineElasticLastUpdated'] as num?)?.toDouble(),
+            buildMachineElasticReason: json['buildMachineElasticReason'] != null
+                ? CreateProjectResponseResourceConfigBuildMachineElasticReason
+                    .fromJson(json['buildMachineElasticReason'] as String)
+                : null,
+            buildMachineElasticTransition: json[
+                        'buildMachineElasticTransition'] !=
+                    null
+                ? CreateProjectResponseResourceConfigBuildMachineElasticTransition
+                    .fromJson(json['buildMachineElasticTransition']
+                        as Map<String, dynamic>)
+                : null,
+            buildMachineSelection: json['buildMachineSelection'] != null
+                ? CreateProjectResponseResourceConfigBuildMachineSelection
+                    .fromJson(json['buildMachineSelection'] as String)
+                : null,
+            buildMachineType: json['buildMachineType'] != null
+                ? CreateProjectResponseResourceConfigBuildMachineType.fromJson(
+                    json['buildMachineType'] as String)
+                : null,
+            buildQueue: json['buildQueue'] != null
+                ? CreateProjectResponseResourceConfigBuildQueue.fromJson(
+                    json['buildQueue'] as Map<String, dynamic>)
+                : null,
+            elasticConcurrencyEnabled: json['elasticConcurrencyEnabled'] != null
+                ? CreateProjectResponseResourceConfigElasticConcurrencyEnabled
+                    .fromJson(json['elasticConcurrencyEnabled'] as bool)
+                : null,
+            enableFunctionsBeta: json['enableFunctionsBeta'] != null
+                ? CreateProjectResponseResourceConfigEnableFunctionsBeta
+                    .fromJson(json['enableFunctionsBeta'] as bool)
+                : null,
+            fluid: json['fluid'] != null
+                ? CreateProjectResponseResourceConfigFluid.fromJson(
+                    json['fluid'] as bool)
+                : null,
+            functionDefaultMemoryType: json['functionDefaultMemoryType'] != null
+                ? CreateProjectResponseResourceConfigFunctionDefaultMemoryType
+                    .fromJson(json['functionDefaultMemoryType'] as String)
+                : null,
+            functionDefaultRegions: sdkRequired<List<String>>(
+              (json['functionDefaultRegions'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'functionDefaultRegions',
+            ),
+            functionDefaultTimeout:
+                (json['functionDefaultTimeout'] as num?)?.toDouble(),
+            functionZeroConfigFailover: json['functionZeroConfigFailover'] !=
+                    null
+                ? CreateProjectResponseResourceConfigFunctionZeroConfigFailover
+                    .fromJson(json['functionZeroConfigFailover'] as bool)
+                : null,
+            isNsnbDisabled: json['isNSNBDisabled'] != null
+                ? CreateProjectResponseResourceConfigIsNSNBDisabled.fromJson(
+                    json['isNSNBDisabled'] as bool)
+                : null,
+            elasticBuildMachine: json['elasticBuildMachine'] != null
+                ? CreateProjectResponseResourceConfigElasticBuildMachine
+                    .fromJson(
+                        json['elasticBuildMachine'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildMachineElasticLastUpdated case final value?) 'buildMachineElasticLastUpdated': value,
-    if (buildMachineElasticReason case final value?) 'buildMachineElasticReason': value.toJson(),
-    if (buildMachineElasticTransition case final value?) 'buildMachineElasticTransition': value.toJson(),
-    if (buildMachineSelection case final value?) 'buildMachineSelection': value.toJson(),
-    if (buildMachineType case final value?) 'buildMachineType': value.toJson(),
-    if (buildQueue case final value?) 'buildQueue': value.toJson(),
-    if (elasticConcurrencyEnabled case final value?) 'elasticConcurrencyEnabled': value.toJson(),
-    if (enableFunctionsBeta case final value?) 'enableFunctionsBeta': value.toJson(),
-    if (fluid case final value?) 'fluid': value.toJson(),
-    if (functionDefaultMemoryType case final value?) 'functionDefaultMemoryType': value.toJson(),
-    'functionDefaultRegions': functionDefaultRegions,
-    if (functionDefaultTimeout case final value?) 'functionDefaultTimeout': value,
-    if (functionZeroConfigFailover case final value?) 'functionZeroConfigFailover': value.toJson(),
-    if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
-    if (elasticBuildMachine case final value?) 'elasticBuildMachine': value.toJson(),
-  };
+        if (buildMachineElasticLastUpdated case final value?)
+          'buildMachineElasticLastUpdated': value,
+        if (buildMachineElasticReason case final value?)
+          'buildMachineElasticReason': value.toJson(),
+        if (buildMachineElasticTransition case final value?)
+          'buildMachineElasticTransition': value.toJson(),
+        if (buildMachineSelection case final value?)
+          'buildMachineSelection': value.toJson(),
+        if (buildMachineType case final value?)
+          'buildMachineType': value.toJson(),
+        if (buildQueue case final value?) 'buildQueue': value.toJson(),
+        if (elasticConcurrencyEnabled case final value?)
+          'elasticConcurrencyEnabled': value.toJson(),
+        if (enableFunctionsBeta case final value?)
+          'enableFunctionsBeta': value.toJson(),
+        if (fluid case final value?) 'fluid': value.toJson(),
+        if (functionDefaultMemoryType case final value?)
+          'functionDefaultMemoryType': value.toJson(),
+        'functionDefaultRegions': functionDefaultRegions,
+        if (functionDefaultTimeout case final value?)
+          'functionDefaultTimeout': value,
+        if (functionZeroConfigFailover case final value?)
+          'functionZeroConfigFailover': value.toJson(),
+        if (isNsnbDisabled case final value?) 'isNSNBDisabled': value.toJson(),
+        if (elasticBuildMachine case final value?)
+          'elasticBuildMachine': value.toJson(),
+      };
 }
 
 /// Description of why a project was rolled back, and by whom. Note that lastAliasRequest contains the from/to details
@@ -420,10 +548,13 @@ class CreateProjectResponseResourceConfig implements SdkJsonModel {
 class CreateProjectResponseRollbackDescription implements SdkJsonModel {
   /// Timestamp of when the rollback was requested.
   final double createdAt;
+
   /// User-supplied explanation of why they rolled back the project. Limited to 250 characters.
   final String description;
+
   /// The user who rolled back the project.
   final String userId;
+
   /// The username of the user who rolled back the project.
   final String username;
 
@@ -446,45 +577,64 @@ class CreateProjectResponseRollbackDescription implements SdkJsonModel {
     Object? description = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => CreateProjectResponseRollbackDescription(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      CreateProjectResponseRollbackDescription(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        userId:
+            identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory CreateProjectResponseRollbackDescription.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseRollbackDescription(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory CreateProjectResponseRollbackDescription.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseRollbackDescription(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'description': description,
-    'userId': userId,
-    'username': username,
-  };
+        'createdAt': createdAt,
+        'description': description,
+        'userId': userId,
+        'username': username,
+      };
 }
 
 /// The checks to evaluate. An empty array means nothing is evaluated.
-class CreateProjectResponseRollingReleaseGateChecksItem implements SdkJsonModel {
+class CreateProjectResponseRollingReleaseGateChecksItem
+    implements SdkJsonModel {
   /// Request paths to ignore entirely — dropped from both the numerator (errors) and the denominator (total requests).
   /// Matched exactly against the request path with any query string removed; no prefix or glob matching. Defaults to
   /// `[]` when omitted.
   final List<String>? excludePaths;
+
   /// Response status codes to ignore entirely — dropped from both the numerator (errors) and the denominator (total
   /// requests). Defaults to `[]` when omitted.
   final List<double>? excludeStatusCodes;
+
   /// Seconds of ingest lag to allow for: the query's upper bound is `now() - this value`, so the check never reads a
   /// window that is still filling. Defaults to `30` when omitted.
   final double? ingestWatermarkSeconds;
+
   /// A run fails only when the canary's error rate is higher and its one-sided Fisher p-value is below this
   /// significance level. Defaults to `0.05`; lower values require stronger evidence.
   final double? significanceLevel;
+
   /// The metric this check evaluates.
   final CreateProjectResponseRollingReleaseGateChecksItemType type;
 
@@ -510,43 +660,65 @@ class CreateProjectResponseRollingReleaseGateChecksItem implements SdkJsonModel 
     Object? ingestWatermarkSeconds = sdkOmittedValue,
     Object? significanceLevel = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateProjectResponseRollingReleaseGateChecksItem(
-    excludePaths: identical(excludePaths, sdkOmittedValue) ? this.excludePaths : excludePaths as List<String>?,
-    excludeStatusCodes: identical(
-      excludeStatusCodes,
-      sdkOmittedValue,
-    ) ? this.excludeStatusCodes : excludeStatusCodes as List<double>?,
-    ingestWatermarkSeconds: identical(
-      ingestWatermarkSeconds,
-      sdkOmittedValue,
-    ) ? this.ingestWatermarkSeconds : ingestWatermarkSeconds as double?,
-    significanceLevel: identical(
-      significanceLevel,
-      sdkOmittedValue,
-    ) ? this.significanceLevel : significanceLevel as double?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateProjectResponseRollingReleaseGateChecksItemType,
-  );
+  }) =>
+      CreateProjectResponseRollingReleaseGateChecksItem(
+        excludePaths: identical(excludePaths, sdkOmittedValue)
+            ? this.excludePaths
+            : excludePaths as List<String>?,
+        excludeStatusCodes: identical(
+          excludeStatusCodes,
+          sdkOmittedValue,
+        )
+            ? this.excludeStatusCodes
+            : excludeStatusCodes as List<double>?,
+        ingestWatermarkSeconds: identical(
+          ingestWatermarkSeconds,
+          sdkOmittedValue,
+        )
+            ? this.ingestWatermarkSeconds
+            : ingestWatermarkSeconds as double?,
+        significanceLevel: identical(
+          significanceLevel,
+          sdkOmittedValue,
+        )
+            ? this.significanceLevel
+            : significanceLevel as double?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateProjectResponseRollingReleaseGateChecksItemType,
+      );
 
-  factory CreateProjectResponseRollingReleaseGateChecksItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectResponseRollingReleaseGateChecksItem(
-    excludePaths: (json['excludePaths'] as List?)?.map((e) => e as String).toList(),
-    excludeStatusCodes: (json['excludeStatusCodes'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    ingestWatermarkSeconds: (json['ingestWatermarkSeconds'] as num?)?.toDouble(),
-    significanceLevel: (json['significanceLevel'] as num?)?.toDouble(),
-    type: sdkRequired<CreateProjectResponseRollingReleaseGateChecksItemType>(
-      json['type'] != null
-        ? CreateProjectResponseRollingReleaseGateChecksItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateProjectResponseRollingReleaseGateChecksItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectResponseRollingReleaseGateChecksItem(
+            excludePaths: (json['excludePaths'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            excludeStatusCodes: (json['excludeStatusCodes'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            ingestWatermarkSeconds:
+                (json['ingestWatermarkSeconds'] as num?)?.toDouble(),
+            significanceLevel: (json['significanceLevel'] as num?)?.toDouble(),
+            type: sdkRequired<
+                CreateProjectResponseRollingReleaseGateChecksItemType>(
+              json['type'] != null
+                  ? CreateProjectResponseRollingReleaseGateChecksItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (excludePaths case final value?) 'excludePaths': value,
-    if (excludeStatusCodes case final value?) 'excludeStatusCodes': value,
-    if (ingestWatermarkSeconds case final value?) 'ingestWatermarkSeconds': value,
-    if (significanceLevel case final value?) 'significanceLevel': value,
-    'type': type.toJson(),
-  };
+        if (excludePaths case final value?) 'excludePaths': value,
+        if (excludeStatusCodes case final value?) 'excludeStatusCodes': value,
+        if (ingestWatermarkSeconds case final value?)
+          'ingestWatermarkSeconds': value,
+        if (significanceLevel case final value?) 'significanceLevel': value,
+        'type': type.toJson(),
+      };
 }

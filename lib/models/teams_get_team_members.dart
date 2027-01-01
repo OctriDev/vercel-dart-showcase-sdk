@@ -3,37 +3,47 @@
 
 part of 'teams.dart';
 
-sealed class GetTeamMembersResponseMembersItemJoinedFromGitUserId extends SdkUnion {
+sealed class GetTeamMembersResponseMembersItemJoinedFromGitUserId
+    extends SdkUnion {
   const GetTeamMembersResponseMembersItemJoinedFromGitUserId();
-  factory GetTeamMembersResponseMembersItemJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return GetTeamMembersResponseMembersItemJoinedFromGitUserIdString(json); }
-    if (json is num) { return GetTeamMembersResponseMembersItemJoinedFromGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetTeamMembersResponseMembersItemJoinedFromGitUserId");
+  factory GetTeamMembersResponseMembersItemJoinedFromGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetTeamMembersResponseMembersItemJoinedFromGitUserIdString(json);
+    }
+    if (json is num) {
+      return GetTeamMembersResponseMembersItemJoinedFromGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetTeamMembersResponseMembersItemJoinedFromGitUserId");
   }
 }
 
 final class GetTeamMembersResponseMembersItemJoinedFromGitUserIdString
-  extends GetTeamMembersResponseMembersItemJoinedFromGitUserId {
+    extends GetTeamMembersResponseMembersItemJoinedFromGitUserId {
   final String value;
   const GetTeamMembersResponseMembersItemJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetTeamMembersResponseMembersItemJoinedFromGitUserIdDouble
-  extends GetTeamMembersResponseMembersItemJoinedFromGitUserId {
+    extends GetTeamMembersResponseMembersItemJoinedFromGitUserId {
   final double value;
   const GetTeamMembersResponseMembersItemJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 /// Only return members with the specified team role.
 final class GetTeamMembersRole {
-
   final String value;
 
   const GetTeamMembersRole._(this.value);
 
-  factory GetTeamMembersRole.fromJson(String value) => GetTeamMembersRole._(value);
+  factory GetTeamMembersRole.fromJson(String value) =>
+      GetTeamMembersRole._(value);
 
   static const owner = GetTeamMembersRole._('OWNER');
   static const member = GetTeamMembersRole._('MEMBER');
@@ -46,10 +56,13 @@ final class GetTeamMembersRole {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetTeamMembersRole && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetTeamMembersRole && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

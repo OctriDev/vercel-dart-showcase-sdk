@@ -11,7 +11,12 @@ class RemoveBypassIpRequestBody implements SdkJsonModel {
   final bool? allSources;
   final String? note;
 
-  const RemoveBypassIpRequestBody({this.domain, this.projectScope, this.sourceIp, this.allSources, this.note});
+  const RemoveBypassIpRequestBody(
+      {this.domain,
+      this.projectScope,
+      this.sourceIp,
+      this.allSources,
+      this.note});
 
   RemoveBypassIpRequestBody Function({
     String? domain,
@@ -27,30 +32,42 @@ class RemoveBypassIpRequestBody implements SdkJsonModel {
     Object? sourceIp = sdkOmittedValue,
     Object? allSources = sdkOmittedValue,
     Object? note = sdkOmittedValue,
-  }) => RemoveBypassIpRequestBody(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String?,
-    projectScope: identical(projectScope, sdkOmittedValue) ? this.projectScope : projectScope as bool?,
-    sourceIp: identical(sourceIp, sdkOmittedValue) ? this.sourceIp : sourceIp as String?,
-    allSources: identical(allSources, sdkOmittedValue) ? this.allSources : allSources as bool?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-  );
+  }) =>
+      RemoveBypassIpRequestBody(
+        domain: identical(domain, sdkOmittedValue)
+            ? this.domain
+            : domain as String?,
+        projectScope: identical(projectScope, sdkOmittedValue)
+            ? this.projectScope
+            : projectScope as bool?,
+        sourceIp: identical(sourceIp, sdkOmittedValue)
+            ? this.sourceIp
+            : sourceIp as String?,
+        allSources: identical(allSources, sdkOmittedValue)
+            ? this.allSources
+            : allSources as bool?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+      );
 
-  factory RemoveBypassIpRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RemoveBypassIpRequestBody(
-    domain: json['domain'] as String?,
-    projectScope: json['projectScope'] as bool?,
-    sourceIp: json['sourceIp'] as String?,
-    allSources: json['allSources'] as bool?,
-    note: json['note'] as String?,
-  ), json);
+  factory RemoveBypassIpRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RemoveBypassIpRequestBody(
+            domain: json['domain'] as String?,
+            projectScope: json['projectScope'] as bool?,
+            sourceIp: json['sourceIp'] as String?,
+            allSources: json['allSources'] as bool?,
+            note: json['note'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (domain case final value?) 'domain': value,
-    if (projectScope case final value?) 'projectScope': value,
-    if (sourceIp case final value?) 'sourceIp': value,
-    if (allSources case final value?) 'allSources': value,
-    if (note case final value?) 'note': value,
-  };
+        if (domain case final value?) 'domain': value,
+        if (projectScope case final value?) 'projectScope': value,
+        if (sourceIp case final value?) 'sourceIp': value,
+        if (allSources case final value?) 'allSources': value,
+        if (note case final value?) 'note': value,
+      };
 }
 
 class RemoveBypassIpResponse implements SdkJsonModel {
@@ -58,65 +75,89 @@ class RemoveBypassIpResponse implements SdkJsonModel {
 
   const RemoveBypassIpResponse({required this.ok});
 
-  RemoveBypassIpResponse Function({RemoveBypassIpResponseOk ok}) get copyWith => _copyWith;
+  RemoveBypassIpResponse Function({RemoveBypassIpResponseOk ok}) get copyWith =>
+      _copyWith;
 
-  RemoveBypassIpResponse _copyWith({Object? ok = sdkOmittedValue}) => RemoveBypassIpResponse(
-    ok: identical(ok, sdkOmittedValue) ? this.ok : ok as RemoveBypassIpResponseOk,
-  );
+  RemoveBypassIpResponse _copyWith({Object? ok = sdkOmittedValue}) =>
+      RemoveBypassIpResponse(
+        ok: identical(ok, sdkOmittedValue)
+            ? this.ok
+            : ok as RemoveBypassIpResponseOk,
+      );
 
-  factory RemoveBypassIpResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(RemoveBypassIpResponse(
-    ok: sdkRequired<RemoveBypassIpResponseOk>(
-      json['ok'] != null ? RemoveBypassIpResponseOk.fromJson(json['ok'] as bool) : null,
-      'ok',
-    ),
-  ), json);
+  factory RemoveBypassIpResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RemoveBypassIpResponse(
+            ok: sdkRequired<RemoveBypassIpResponseOk>(
+              json['ok'] != null
+                  ? RemoveBypassIpResponseOk.fromJson(json['ok'] as bool)
+                  : null,
+              'ok',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ok': ok.toJson(),
-  };
+        'ok': ok.toJson(),
+      };
 }
 
-class CreateConditionalBypassRequestBodyConditionGroupItem implements SdkJsonModel {
-  final List<CreateConditionalBypassRequestConditionGroupItemConditionsItem> conditions;
+class CreateConditionalBypassRequestBodyConditionGroupItem
+    implements SdkJsonModel {
+  final List<CreateConditionalBypassRequestConditionGroupItemConditionsItem>
+      conditions;
 
-  const CreateConditionalBypassRequestBodyConditionGroupItem({required this.conditions});
+  const CreateConditionalBypassRequestBodyConditionGroupItem(
+      {required this.conditions});
 
-  CreateConditionalBypassRequestBodyConditionGroupItem Function({
-    List<CreateConditionalBypassRequestConditionGroupItemConditionsItem> conditions
-  }) get copyWith => _copyWith;
+  CreateConditionalBypassRequestBodyConditionGroupItem Function(
+      {List<CreateConditionalBypassRequestConditionGroupItemConditionsItem>
+          conditions}) get copyWith => _copyWith;
 
   CreateConditionalBypassRequestBodyConditionGroupItem _copyWith(
-    {Object? conditions = sdkOmittedValue}
-  ) => CreateConditionalBypassRequestBodyConditionGroupItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    ) ? this.conditions : conditions as List<CreateConditionalBypassRequestConditionGroupItemConditionsItem>,
-  );
+          {Object? conditions = sdkOmittedValue}) =>
+      CreateConditionalBypassRequestBodyConditionGroupItem(
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<
+                CreateConditionalBypassRequestConditionGroupItemConditionsItem>,
+      );
 
-  factory CreateConditionalBypassRequestBodyConditionGroupItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassRequestBodyConditionGroupItem(
-    conditions: sdkRequired<List<CreateConditionalBypassRequestConditionGroupItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => CreateConditionalBypassRequestConditionGroupItemConditionsItem.fromJson(e)
-      ).toList(),
-      'conditions',
-    ),
-  ), json);
+  factory CreateConditionalBypassRequestBodyConditionGroupItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassRequestBodyConditionGroupItem(
+            conditions: sdkRequired<
+                List<
+                    CreateConditionalBypassRequestConditionGroupItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      CreateConditionalBypassRequestConditionGroupItemConditionsItem
+                          .fromJson(e))
+                  .toList(),
+              'conditions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-  };
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateConditionalBypassRequestBody implements SdkJsonModel {
   final String domain;
-  final List<CreateConditionalBypassRequestBodyConditionGroupItem> conditionGroup;
+  final List<CreateConditionalBypassRequestBodyConditionGroupItem>
+      conditionGroup;
   final String? note;
 
-  const CreateConditionalBypassRequestBody({required this.domain, required this.conditionGroup, this.note});
+  const CreateConditionalBypassRequestBody(
+      {required this.domain, required this.conditionGroup, this.note});
 
   CreateConditionalBypassRequestBody Function({
     String domain,
@@ -128,41 +169,57 @@ class CreateConditionalBypassRequestBody implements SdkJsonModel {
     Object? domain = sdkOmittedValue,
     Object? conditionGroup = sdkOmittedValue,
     Object? note = sdkOmittedValue,
-  }) => CreateConditionalBypassRequestBody(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    conditionGroup: identical(
-      conditionGroup,
-      sdkOmittedValue,
-    ) ? this.conditionGroup : conditionGroup as List<CreateConditionalBypassRequestBodyConditionGroupItem>,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-  );
+  }) =>
+      CreateConditionalBypassRequestBody(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        conditionGroup: identical(
+          conditionGroup,
+          sdkOmittedValue,
+        )
+            ? this.conditionGroup
+            : conditionGroup
+                as List<CreateConditionalBypassRequestBodyConditionGroupItem>,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+      );
 
-  factory CreateConditionalBypassRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassRequestBody(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    conditionGroup: sdkRequired<List<CreateConditionalBypassRequestBodyConditionGroupItem>>(
-      (json['conditionGroup'] as List?)?.map(
-        (e) => CreateConditionalBypassRequestBodyConditionGroupItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditionGroup',
-    ),
-    note: json['note'] as String?,
-  ), json);
+  factory CreateConditionalBypassRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassRequestBody(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            conditionGroup: sdkRequired<
+                List<CreateConditionalBypassRequestBodyConditionGroupItem>>(
+              (json['conditionGroup'] as List?)
+                  ?.map((e) =>
+                      CreateConditionalBypassRequestBodyConditionGroupItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditionGroup',
+            ),
+            note: json['note'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
-    if (note case final value?) 'note': value,
-  };
+        'domain': domain,
+        'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
+        if (note case final value?) 'note': value,
+      };
 }
 
-class CreateConditionalBypassResponseResultConditionGroupItemConditionsItem implements SdkJsonModel {
+class CreateConditionalBypassResponseResultConditionGroupItemConditionsItem
+    implements SdkJsonModel {
   final String? key;
-  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg? neg;
-  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp op;
-  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType type;
-  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue? value;
+  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg?
+      neg;
+  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp
+      op;
+  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType
+      type;
+  final CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue?
+      value;
 
   const CreateConditionalBypassResponseResultConditionGroupItemConditionsItem({
     this.key,
@@ -172,110 +229,152 @@ class CreateConditionalBypassResponseResultConditionGroupItemConditionsItem impl
     this.value,
   });
 
-  CreateConditionalBypassResponseResultConditionGroupItemConditionsItem Function({
+  CreateConditionalBypassResponseResultConditionGroupItemConditionsItem
+      Function({
     String? key,
-    CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg? neg,
+    CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg?
+        neg,
     CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp op,
-    CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType type,
-    CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue? value,
+    CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType
+        type,
+    CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  CreateConditionalBypassResponseResultConditionGroupItemConditionsItem _copyWith({
+  CreateConditionalBypassResponseResultConditionGroupItemConditionsItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? neg = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateConditionalBypassResponseResultConditionGroupItemConditionsItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    neg: identical(
-      neg,
-      sdkOmittedValue,
-    ) ? this.neg : neg as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg?,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    ) ? this.op : op as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue?,
-  );
+  }) =>
+          CreateConditionalBypassResponseResultConditionGroupItemConditionsItem(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            neg: identical(
+              neg,
+              sdkOmittedValue,
+            )
+                ? this.neg
+                : neg
+                    as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg?,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue?,
+          );
 
-  factory CreateConditionalBypassResponseResultConditionGroupItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassResponseResultConditionGroupItemConditionsItem(
-    key: json['key'] as String?,
-    neg: json['neg'] != null
-      ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg.fromJson(json['neg'] as bool)
-      : null,
-    op: sdkRequired<CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp>(
-      json['op'] != null
-        ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    type: sdkRequired<CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType>(
-      json['type'] != null
-        ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory CreateConditionalBypassResponseResultConditionGroupItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassResponseResultConditionGroupItemConditionsItem(
+            key: json['key'] as String?,
+            neg: json['neg'] != null
+                ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemNeg
+                    .fromJson(json['neg'] as bool)
+                : null,
+            op: sdkRequired<
+                CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp>(
+              json['op'] != null
+                  ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            type: sdkRequired<
+                CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType>(
+              json['type'] != null
+                  ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? CreateConditionalBypassResponseResultConditionGroupItemConditionsItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value,
-    if (neg case final value?) 'neg': value.toJson(),
-    'op': op.toJson(),
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (key case final value?) 'key': value,
+        if (neg case final value?) 'neg': value.toJson(),
+        'op': op.toJson(),
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
-class CreateConditionalBypassResponseResultConditionGroupItem implements SdkJsonModel {
-  final List<CreateConditionalBypassResponseResultConditionGroupItemConditionsItem> conditions;
+class CreateConditionalBypassResponseResultConditionGroupItem
+    implements SdkJsonModel {
+  final List<
+          CreateConditionalBypassResponseResultConditionGroupItemConditionsItem>
+      conditions;
 
-  const CreateConditionalBypassResponseResultConditionGroupItem({required this.conditions});
+  const CreateConditionalBypassResponseResultConditionGroupItem(
+      {required this.conditions});
 
-  CreateConditionalBypassResponseResultConditionGroupItem Function({
-    List<CreateConditionalBypassResponseResultConditionGroupItemConditionsItem> conditions
-  }) get copyWith => _copyWith;
+  CreateConditionalBypassResponseResultConditionGroupItem Function(
+      {List<CreateConditionalBypassResponseResultConditionGroupItemConditionsItem>
+          conditions}) get copyWith => _copyWith;
 
   CreateConditionalBypassResponseResultConditionGroupItem _copyWith(
-    {Object? conditions = sdkOmittedValue}
-  ) => CreateConditionalBypassResponseResultConditionGroupItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    ) ? this.conditions : conditions as List<CreateConditionalBypassResponseResultConditionGroupItemConditionsItem>,
-  );
+          {Object? conditions = sdkOmittedValue}) =>
+      CreateConditionalBypassResponseResultConditionGroupItem(
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<
+                CreateConditionalBypassResponseResultConditionGroupItemConditionsItem>,
+      );
 
-  factory CreateConditionalBypassResponseResultConditionGroupItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassResponseResultConditionGroupItem(
-    conditions: sdkRequired<List<CreateConditionalBypassResponseResultConditionGroupItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => CreateConditionalBypassResponseResultConditionGroupItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-  ), json);
+  factory CreateConditionalBypassResponseResultConditionGroupItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassResponseResultConditionGroupItem(
+            conditions: sdkRequired<
+                List<
+                    CreateConditionalBypassResponseResultConditionGroupItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) =>
+                      CreateConditionalBypassResponseResultConditionGroupItemConditionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-  };
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateConditionalBypassResponseResult implements SdkJsonModel {
   final String condition;
-  final List<CreateConditionalBypassResponseResultConditionGroupItem> conditionGroup;
+  final List<CreateConditionalBypassResponseResultConditionGroupItem>
+      conditionGroup;
   final String createdAt;
   final String domain;
   final String id;
@@ -296,7 +395,8 @@ class CreateConditionalBypassResponseResult implements SdkJsonModel {
 
   CreateConditionalBypassResponseResult Function({
     String condition,
-    List<CreateConditionalBypassResponseResultConditionGroupItem> conditionGroup,
+    List<CreateConditionalBypassResponseResultConditionGroupItem>
+        conditionGroup,
     String createdAt,
     String domain,
     String id,
@@ -314,48 +414,71 @@ class CreateConditionalBypassResponseResult implements SdkJsonModel {
     Object? note = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateConditionalBypassResponseResult(
-    condition: identical(condition, sdkOmittedValue) ? this.condition : condition as String,
-    conditionGroup: identical(
-      conditionGroup,
-      sdkOmittedValue,
-    ) ? this.conditionGroup : conditionGroup as List<CreateConditionalBypassResponseResultConditionGroupItem>,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as String,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as String,
-  );
+  }) =>
+      CreateConditionalBypassResponseResult(
+        condition: identical(condition, sdkOmittedValue)
+            ? this.condition
+            : condition as String,
+        conditionGroup: identical(
+          conditionGroup,
+          sdkOmittedValue,
+        )
+            ? this.conditionGroup
+            : conditionGroup as List<
+                CreateConditionalBypassResponseResultConditionGroupItem>,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as String,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as String,
+      );
 
-  factory CreateConditionalBypassResponseResult.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassResponseResult(
-    condition: sdkRequired<String>(json['condition'] as String?, 'condition'),
-    conditionGroup: sdkRequired<List<CreateConditionalBypassResponseResultConditionGroupItem>>(
-      (json['conditionGroup'] as List?)?.map(
-        (e) => CreateConditionalBypassResponseResultConditionGroupItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditionGroup',
-    ),
-    createdAt: sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    note: json['note'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    updatedAt: sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
-  ), json);
+  factory CreateConditionalBypassResponseResult.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateConditionalBypassResponseResult(
+            condition:
+                sdkRequired<String>(json['condition'] as String?, 'condition'),
+            conditionGroup: sdkRequired<
+                List<CreateConditionalBypassResponseResultConditionGroupItem>>(
+              (json['conditionGroup'] as List?)
+                  ?.map((e) =>
+                      CreateConditionalBypassResponseResultConditionGroupItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'conditionGroup',
+            ),
+            createdAt:
+                sdkRequired<String>(json['createdAt'] as String?, 'createdAt'),
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            note: json['note'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            updatedAt:
+                sdkRequired<String>(json['updatedAt'] as String?, 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'condition': condition,
-    'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
-    'createdAt': createdAt,
-    'domain': domain,
-    'id': id,
-    if (note case final value?) 'note': value,
-    'projectId': projectId,
-    'updatedAt': updatedAt,
-  };
+        'condition': condition,
+        'conditionGroup': conditionGroup.map((item) => item.toJson()).toList(),
+        'createdAt': createdAt,
+        'domain': domain,
+        'id': id,
+        if (note case final value?) 'note': value,
+        'projectId': projectId,
+        'updatedAt': updatedAt,
+      };
 }
 
 class CreateConditionalBypassResponse implements SdkJsonModel {
@@ -363,26 +486,34 @@ class CreateConditionalBypassResponse implements SdkJsonModel {
 
   const CreateConditionalBypassResponse({required this.result});
 
-  CreateConditionalBypassResponse Function({CreateConditionalBypassResponseResult result}) get copyWith => _copyWith;
+  CreateConditionalBypassResponse Function(
+      {CreateConditionalBypassResponseResult result}) get copyWith => _copyWith;
 
-  CreateConditionalBypassResponse _copyWith({Object? result = sdkOmittedValue}) => CreateConditionalBypassResponse(
-    result: identical(result, sdkOmittedValue) ? this.result : result as CreateConditionalBypassResponseResult,
-  );
+  CreateConditionalBypassResponse _copyWith(
+          {Object? result = sdkOmittedValue}) =>
+      CreateConditionalBypassResponse(
+        result: identical(result, sdkOmittedValue)
+            ? this.result
+            : result as CreateConditionalBypassResponseResult,
+      );
 
   factory CreateConditionalBypassResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateConditionalBypassResponse(
-    result: sdkRequired<CreateConditionalBypassResponseResult>(
-      json['result'] != null
-        ? CreateConditionalBypassResponseResult.fromJson(json['result'] as Map<String, dynamic>)
-        : null,
-      'result',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateConditionalBypassResponse(
+            result: sdkRequired<CreateConditionalBypassResponseResult>(
+              json['result'] != null
+                  ? CreateConditionalBypassResponseResult.fromJson(
+                      json['result'] as Map<String, dynamic>)
+                  : null,
+              'result',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'result': result.toJson(),
-  };
+        'result': result.toJson(),
+      };
 }
 
 class DeleteConditionalBypassResponse implements SdkJsonModel {
@@ -390,22 +521,31 @@ class DeleteConditionalBypassResponse implements SdkJsonModel {
 
   const DeleteConditionalBypassResponse({required this.ok});
 
-  DeleteConditionalBypassResponse Function({DeleteConditionalBypassResponseOk ok}) get copyWith => _copyWith;
+  DeleteConditionalBypassResponse Function(
+      {DeleteConditionalBypassResponseOk ok}) get copyWith => _copyWith;
 
-  DeleteConditionalBypassResponse _copyWith({Object? ok = sdkOmittedValue}) => DeleteConditionalBypassResponse(
-    ok: identical(ok, sdkOmittedValue) ? this.ok : ok as DeleteConditionalBypassResponseOk,
-  );
+  DeleteConditionalBypassResponse _copyWith({Object? ok = sdkOmittedValue}) =>
+      DeleteConditionalBypassResponse(
+        ok: identical(ok, sdkOmittedValue)
+            ? this.ok
+            : ok as DeleteConditionalBypassResponseOk,
+      );
 
   factory DeleteConditionalBypassResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteConditionalBypassResponse(
-    ok: sdkRequired<DeleteConditionalBypassResponseOk>(
-      json['ok'] != null ? DeleteConditionalBypassResponseOk.fromJson(json['ok'] as bool) : null,
-      'ok',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          DeleteConditionalBypassResponse(
+            ok: sdkRequired<DeleteConditionalBypassResponseOk>(
+              json['ok'] != null
+                  ? DeleteConditionalBypassResponseOk.fromJson(
+                      json['ok'] as bool)
+                  : null,
+              'ok',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ok': ok.toJson(),
-  };
+        'ok': ok.toJson(),
+      };
 }

@@ -7,28 +7,34 @@ sealed class CreateProjectEnvResponseFailedItemErrorTarget extends SdkUnion {
   const CreateProjectEnvResponseFailedItemErrorTarget();
   factory CreateProjectEnvResponseFailedItemErrorTarget.fromJson(Object? json) {
     if (json is List) {
-      return CreateProjectEnvResponseFailedItemErrorTargetList(
-        json.map((item) => CreateProjectEnvResponseFailedItemErrorTargetItem.fromJson(item as String)).toList()
-      );
+      return CreateProjectEnvResponseFailedItemErrorTargetList(json
+          .map((item) =>
+              CreateProjectEnvResponseFailedItemErrorTargetItem.fromJson(
+                  item as String))
+          .toList());
     }
     try {
       return CreateProjectEnvResponseFailedItemErrorTargetPresetModel(
-        CreateProjectEnvResponseFailedItemErrorTargetPreset.fromJson(json as String)
-      );
+          CreateProjectEnvResponseFailedItemErrorTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateProjectEnvResponseFailedItemErrorTarget");
+    throw FormatException(
+        "No variant matched for CreateProjectEnvResponseFailedItemErrorTarget");
   }
 }
 
-final class CreateProjectEnvResponseFailedItemErrorTargetList extends CreateProjectEnvResponseFailedItemErrorTarget {
+final class CreateProjectEnvResponseFailedItemErrorTargetList
+    extends CreateProjectEnvResponseFailedItemErrorTarget {
   final List<CreateProjectEnvResponseFailedItemErrorTargetItem> value;
   const CreateProjectEnvResponseFailedItemErrorTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class CreateProjectEnvResponseFailedItemErrorTargetPresetModel
-  extends CreateProjectEnvResponseFailedItemErrorTarget {
+    extends CreateProjectEnvResponseFailedItemErrorTarget {
   final CreateProjectEnvResponseFailedItemErrorTargetPreset value;
   const CreateProjectEnvResponseFailedItemErrorTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

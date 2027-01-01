@@ -5,315 +5,423 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesLinking &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesMcpReadonly &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable
+          ._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable
+          ._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesTransferable &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0 {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0 && other.value == value;
+      other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0 &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductCapabilitiesV0Flavors &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming {
-
   final bool value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming.fromJson(bool value) =>
-    CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming.fromJson(
+          bool value) =>
+      CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(
+          value);
 
-  static const false_ = CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(false);
-  static const true_ = CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(true);
+  static const false_ =
+      CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(
+          false);
+  static const true_ =
+      CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductDisableResourceRenaming &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType {
-
   final String value;
 
-  const CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType._(this.value);
+  const CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType._(
+      this.value);
 
-  factory CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType.fromJson(String value) =>
-    CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType._(value);
+  factory CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType.fromJson(
+          String value) =>
+      CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+          ._(value);
 
-  static const addDrain = CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType._('add_drain');
+  static const addDrain =
+      CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+          ._('add_drain');
   static const configureProjectConnections =
-    CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType._('configure_project_connections');
-  static const connectToProject = CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType._('connect_to_project');
+      CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+          ._('configure_project_connections');
+  static const connectToProject =
+      CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType
+          ._('connect_to_project');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType && other.value == value;
+      other
+          is CreateIntegrationStoreDirectResponseStoreProductGuidesItemStepsItemActionsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

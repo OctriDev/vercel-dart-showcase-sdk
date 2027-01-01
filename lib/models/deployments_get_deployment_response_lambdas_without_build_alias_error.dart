@@ -4,36 +4,46 @@
 part of 'deployments_get_deployment_response.dart';
 
 /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
-class GetDeploymentResponseLambdasWithoutBuildAliasError implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildAliasError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetDeploymentResponseLambdasWithoutBuildAliasError({required this.code, required this.message});
+  const GetDeploymentResponseLambdasWithoutBuildAliasError(
+      {required this.code, required this.message});
 
-  GetDeploymentResponseLambdasWithoutBuildAliasError Function({String code, String message}) get copyWith => _copyWith;
+  GetDeploymentResponseLambdasWithoutBuildAliasError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetDeploymentResponseLambdasWithoutBuildAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class GetDeploymentResponseLambdasWithoutBuildAliasWarning implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildAliasWarning
+    implements SdkJsonModel {
   final String? action;
   final String code;
   final String? link;
@@ -58,42 +68,54 @@ class GetDeploymentResponseLambdasWithoutBuildAliasWarning implements SdkJsonMod
     Object? code = sdkOmittedValue,
     Object? link = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildAliasWarning(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    link: identical(link, sdkOmittedValue) ? this.link : link as String?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildAliasWarning(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        link: identical(link, sdkOmittedValue) ? this.link : link as String?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildAliasWarning.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildAliasWarning(
-    action: json['action'] as String?,
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    link: json['link'] as String?,
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildAliasWarning.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildAliasWarning(
+            action: json['action'] as String?,
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            link: json['link'] as String?,
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'code': code,
-    if (link case final value?) 'link': value,
-    'message': message,
-  };
+        if (action case final value?) 'action': value,
+        'code': code,
+        if (link case final value?) 'link': value,
+        'message': message,
+      };
 }
 
 /// Information about the deployment creator
 class GetDeploymentResponseLambdasWithoutBuildCreator implements SdkJsonModel {
   /// The avatar of the user that created the deployment
   final String? avatar;
+
   /// Principal type of the deployment creator.
   final GetDeploymentResponseLambdasWithoutBuildCreatorType? type;
+
   /// Stable creator id across principal types (user id, app id, integration configuration id, or `system`).
   final String uid;
+
   /// The username of the user that created the deployment
   final String? username;
 
-  const GetDeploymentResponseLambdasWithoutBuildCreator({this.avatar, this.type, required this.uid, this.username});
+  const GetDeploymentResponseLambdasWithoutBuildCreator(
+      {this.avatar, this.type, required this.uid, this.username});
 
   GetDeploymentResponseLambdasWithoutBuildCreator Function({
     String? avatar,
@@ -107,30 +129,41 @@ class GetDeploymentResponseLambdasWithoutBuildCreator implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildCreator(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetDeploymentResponseLambdasWithoutBuildCreatorType?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildCreator(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetDeploymentResponseLambdasWithoutBuildCreatorType?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String?,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildCreator(
-    avatar: json['avatar'] as String?,
-    type: json['type'] != null
-      ? GetDeploymentResponseLambdasWithoutBuildCreatorType.fromJson(json['type'] as String)
-      : null,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: json['username'] as String?,
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildCreator(
+            avatar: json['avatar'] as String?,
+            type: json['type'] != null
+                ? GetDeploymentResponseLambdasWithoutBuildCreatorType.fromJson(
+                    json['type'] as String)
+                : null,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username: json['username'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (avatar case final value?) 'avatar': value,
-    if (type case final value?) 'type': value.toJson(),
-    'uid': uid,
-    if (username case final value?) 'username': value,
-  };
+        if (avatar case final value?) 'avatar': value,
+        if (type case final value?) 'type': value.toJson(),
+        'uid': uid,
+        if (username case final value?) 'username': value,
+      };
 }
 
 /// Build timestamps, elapsed durations, and billing measurements. The object is always present, but fields are omitted
@@ -138,17 +171,23 @@ class GetDeploymentResponseLambdasWithoutBuildCreator implements SdkJsonModel {
 class GetDeploymentResponseLambdasWithoutBuildDuration implements SdkJsonModel {
   /// Unix timestamp in milliseconds when the build container exited.
   final double? endTime;
+
   /// Build-container exit Unix timestamp in milliseconds, capped at 45 minutes after `startTime`.
   final double? endTimeCapped;
+
   /// Unix timestamp in milliseconds when the deployment entered BUILDING.
   final double? startTime;
+
   /// Billable build-container duration in milliseconds, capped at 45 minutes, rounded up to a whole minute, with a
   /// one-minute minimum.
   final double? timeForBilling;
+
   /// Milliseconds from entering BUILDING until the build container exited, without the billing cap.
   final double? timeToContainerExit;
+
   /// Build-container duration in milliseconds, capped at 45 minutes and without billing rounding.
   final double? timeToContainerExitCapped;
+
   /// Milliseconds from entering BUILDING until the deployment reached its current ready state.
   final double? timeToReady;
 
@@ -180,54 +219,78 @@ class GetDeploymentResponseLambdasWithoutBuildDuration implements SdkJsonModel {
     Object? timeToContainerExit = sdkOmittedValue,
     Object? timeToContainerExitCapped = sdkOmittedValue,
     Object? timeToReady = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildDuration(
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as double?,
-    endTimeCapped: identical(endTimeCapped, sdkOmittedValue) ? this.endTimeCapped : endTimeCapped as double?,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as double?,
-    timeForBilling: identical(timeForBilling, sdkOmittedValue) ? this.timeForBilling : timeForBilling as double?,
-    timeToContainerExit: identical(
-      timeToContainerExit,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExit : timeToContainerExit as double?,
-    timeToContainerExitCapped: identical(
-      timeToContainerExitCapped,
-      sdkOmittedValue,
-    ) ? this.timeToContainerExitCapped : timeToContainerExitCapped as double?,
-    timeToReady: identical(timeToReady, sdkOmittedValue) ? this.timeToReady : timeToReady as double?,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildDuration(
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as double?,
+        endTimeCapped: identical(endTimeCapped, sdkOmittedValue)
+            ? this.endTimeCapped
+            : endTimeCapped as double?,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as double?,
+        timeForBilling: identical(timeForBilling, sdkOmittedValue)
+            ? this.timeForBilling
+            : timeForBilling as double?,
+        timeToContainerExit: identical(
+          timeToContainerExit,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExit
+            : timeToContainerExit as double?,
+        timeToContainerExitCapped: identical(
+          timeToContainerExitCapped,
+          sdkOmittedValue,
+        )
+            ? this.timeToContainerExitCapped
+            : timeToContainerExitCapped as double?,
+        timeToReady: identical(timeToReady, sdkOmittedValue)
+            ? this.timeToReady
+            : timeToReady as double?,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildDuration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildDuration(
-    endTime: (json['endTime'] as num?)?.toDouble(),
-    endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
-    startTime: (json['startTime'] as num?)?.toDouble(),
-    timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
-    timeToContainerExit: (json['timeToContainerExit'] as num?)?.toDouble(),
-    timeToContainerExitCapped: (json['timeToContainerExitCapped'] as num?)?.toDouble(),
-    timeToReady: (json['timeToReady'] as num?)?.toDouble(),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildDuration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildDuration(
+            endTime: (json['endTime'] as num?)?.toDouble(),
+            endTimeCapped: (json['endTimeCapped'] as num?)?.toDouble(),
+            startTime: (json['startTime'] as num?)?.toDouble(),
+            timeForBilling: (json['timeForBilling'] as num?)?.toDouble(),
+            timeToContainerExit:
+                (json['timeToContainerExit'] as num?)?.toDouble(),
+            timeToContainerExitCapped:
+                (json['timeToContainerExitCapped'] as num?)?.toDouble(),
+            timeToReady: (json['timeToReady'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (endTime case final value?) 'endTime': value,
-    if (endTimeCapped case final value?) 'endTimeCapped': value,
-    if (startTime case final value?) 'startTime': value,
-    if (timeForBilling case final value?) 'timeForBilling': value,
-    if (timeToContainerExit case final value?) 'timeToContainerExit': value,
-    if (timeToContainerExitCapped case final value?) 'timeToContainerExitCapped': value,
-    if (timeToReady case final value?) 'timeToReady': value,
-  };
+        if (endTime case final value?) 'endTime': value,
+        if (endTimeCapped case final value?) 'endTimeCapped': value,
+        if (startTime case final value?) 'startTime': value,
+        if (timeForBilling case final value?) 'timeForBilling': value,
+        if (timeToContainerExit case final value?) 'timeToContainerExit': value,
+        if (timeToContainerExitCapped case final value?)
+          'timeToContainerExitCapped': value,
+        if (timeToReady case final value?) 'timeToReady': value,
+      };
 }
 
 /// Present when deployment was created with manual provisioning enabled, either explicitly or via the experimental BYOC
 /// git flow. The deployment stays in INITIALIZING until /continue is called.
-class GetDeploymentResponseLambdasWithoutBuildManualProvisioning implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildManualProvisioning
+    implements SdkJsonModel {
   /// Timestamp when manual provisioning completed
   final double? completedAt;
+
   /// Current provisioning state
   final GetDeploymentResponseLambdasWithoutBuildManualProvisioningState state;
 
-  const GetDeploymentResponseLambdasWithoutBuildManualProvisioning({this.completedAt, required this.state});
+  const GetDeploymentResponseLambdasWithoutBuildManualProvisioning(
+      {this.completedAt, required this.state});
 
   GetDeploymentResponseLambdasWithoutBuildManualProvisioning Function({
     double? completedAt,
@@ -237,33 +300,45 @@ class GetDeploymentResponseLambdasWithoutBuildManualProvisioning implements SdkJ
   GetDeploymentResponseLambdasWithoutBuildManualProvisioning _copyWith({
     Object? completedAt = sdkOmittedValue,
     Object? state = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildManualProvisioning(
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    state: identical(
-      state,
-      sdkOmittedValue,
-    ) ? this.state : state as GetDeploymentResponseLambdasWithoutBuildManualProvisioningState,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildManualProvisioning(
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        state: identical(
+          state,
+          sdkOmittedValue,
+        )
+            ? this.state
+            : state
+                as GetDeploymentResponseLambdasWithoutBuildManualProvisioningState,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildManualProvisioning.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildManualProvisioning(
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    state: sdkRequired<GetDeploymentResponseLambdasWithoutBuildManualProvisioningState>(
-      json['state'] != null
-        ? GetDeploymentResponseLambdasWithoutBuildManualProvisioningState.fromJson(json['state'] as String)
-        : null,
-      'state',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildManualProvisioning.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildManualProvisioning(
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            state: sdkRequired<
+                GetDeploymentResponseLambdasWithoutBuildManualProvisioningState>(
+              json['state'] != null
+                  ? GetDeploymentResponseLambdasWithoutBuildManualProvisioningState
+                      .fromJson(json['state'] as String)
+                  : null,
+              'state',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (completedAt case final value?) 'completedAt': value,
-    'state': state.toJson(),
-  };
+        if (completedAt case final value?) 'completedAt': value,
+        'state': state.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims implements SdkJsonModel {
+class GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims
+    implements SdkJsonModel {
   final String aud;
   final String? customEnvironmentId;
   final String? deploymentId;
@@ -324,58 +399,82 @@ class GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims implements SdkJson
     Object? projectId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? sub = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims(
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
-    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims(
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+        mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue)
+            ? this.mfeGroupIds
+            : mfeGroupIds as List<String>?,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims(
-    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
-    customEnvironmentId: json['custom_environment_id'] as String?,
-    deploymentId: json['deployment_id'] as String?,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
-    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
-    plan: json['plan'] as String?,
-    project: sdkRequired<String>(json['project'] as String?, 'project'),
-    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildOidcTokenClaims(
+            aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+            customEnvironmentId: json['custom_environment_id'] as String?,
+            deploymentId: json['deployment_id'] as String?,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+            mfeGroupIds: (json['mfe_group_ids'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId:
+                sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+            plan: json['plan'] as String?,
+            project: sdkRequired<String>(json['project'] as String?, 'project'),
+            projectId: sdkRequired<String>(
+                json['project_id'] as String?, 'project_id'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aud': aud,
-    if (customEnvironmentId case final value?) 'custom_environment_id': value,
-    if (deploymentId case final value?) 'deployment_id': value,
-    'environment': environment,
-    'iss': iss,
-    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
-    'owner': owner,
-    'owner_id': ownerId,
-    if (plan case final value?) 'plan': value,
-    'project': project,
-    'project_id': projectId,
-    'scope': scope,
-    'sub': sub,
-  };
+        'aud': aud,
+        if (customEnvironmentId case final value?)
+          'custom_environment_id': value,
+        if (deploymentId case final value?) 'deployment_id': value,
+        'environment': environment,
+        'iss': iss,
+        if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+        'owner': owner,
+        'owner_id': ownerId,
+        if (plan case final value?) 'plan': value,
+        'project': project,
+        'project_id': projectId,
+        'scope': scope,
+        'sub': sub,
+      };
 }
 
 /// The public project information associated with the deployment.
@@ -384,7 +483,8 @@ class GetDeploymentResponseLambdasWithoutBuildProject implements SdkJsonModel {
   final String id;
   final String name;
 
-  const GetDeploymentResponseLambdasWithoutBuildProject({this.framework, required this.id, required this.name});
+  const GetDeploymentResponseLambdasWithoutBuildProject(
+      {this.framework, required this.id, required this.name});
 
   GetDeploymentResponseLambdasWithoutBuildProject Function({
     String? framework,
@@ -396,23 +496,29 @@ class GetDeploymentResponseLambdasWithoutBuildProject implements SdkJsonModel {
     Object? framework = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasWithoutBuildProject(
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      GetDeploymentResponseLambdasWithoutBuildProject(
+        framework: identical(framework, sdkOmittedValue)
+            ? this.framework
+            : framework as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory GetDeploymentResponseLambdasWithoutBuildProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasWithoutBuildProject(
-    framework: json['framework'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory GetDeploymentResponseLambdasWithoutBuildProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasWithoutBuildProject(
+            framework: json['framework'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (framework case final value?) 'framework': value,
-    'id': id,
-    'name': name,
-  };
+        if (framework case final value?) 'framework': value,
+        'id': id,
+        'name': name,
+      };
 }

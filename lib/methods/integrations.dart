@@ -31,9 +31,10 @@ Future<List<GitNamespacesResponseItem>> gitNamespaces(ClientConfig config,
             'viewerMetadata': viewerMetadata
           },
           operationId: 'gitNamespaces',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => GitNamespacesResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => GitNamespacesResponseItem.fromJson(
+                  item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
@@ -94,7 +95,8 @@ Future<GetBillingPlansResponse> getBillingPlans(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetBillingPlansResponse>('GET',
+  return (await sdkRequest<GetBillingPlansResponse>(
+          'GET',
           '/v1/integrations/integration'
               '/${SdkUtils.pathSegment('integrationIdOrSlug', integrationIdOrSlug)}'
               '/products'
@@ -108,7 +110,8 @@ Future<GetBillingPlansResponse> getBillingPlans(ClientConfig config,
             'slug': slug
           },
           operationId: 'getBillingPlans',
-          fromJsonRaw: (value) => GetBillingPlansResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetBillingPlansResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -132,7 +135,8 @@ Future<void> connectIntegrationResourceToProject(ClientConfig config,
     List<String>? envVarEnvironments,
     bool? makeEnvVarsSensitive,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('POST',
+  return (await sdkRequest<void>(
+          'POST',
           '/v1/integrations/installations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
               '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}'
@@ -241,19 +245,21 @@ Future<void> deleteConfiguration(ClientConfig config,
 /// [id] ID of the integration configuration
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetConfigurationProductsResponse>
-    getConfigurationProducts(ClientConfig config,
-        {required String id,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetConfigurationProductsResponse>('GET',
+Future<GetConfigurationProductsResponse> getConfigurationProducts(
+    ClientConfig config,
+    {required String id,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetConfigurationProductsResponse>(
+          'GET',
           '/v1/integrations/configuration/${SdkUtils.pathSegment('id', id)}'
               '/products',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConfigurationProducts',
-          fromJsonRaw: (value) => GetConfigurationProductsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetConfigurationProductsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -283,23 +289,24 @@ Future<GetConfigurationProductsResponse>
 ///   default payment method if not provided.
 /// [prepaymentAmountCents] Amount in cents for prepayment billing plans.
 ///   Required only for prepayment plans with variable amounts.
-Future<CreateIntegrationStoreDirectResponse>
-    createIntegrationStoreDirect(ClientConfig config,
-        {required String name,
-        required String integrationConfigurationId,
-        required String integrationProductIdOrSlug,
-        String? teamId,
-        String? slug,
-        Map<String, CreateIntegrationStoreDirectBodyMetadataValue>? metadata,
-        String? externalId,
-        Map<String, Object?>? protocolSettings,
-        CreateIntegrationStoreDirectRequestBodySource? source,
-        String? billingPlanId,
-        String? paymentMethodId,
-        double? prepaymentAmountCents,
-        RequestOptions? requestOptions}) async {
+Future<CreateIntegrationStoreDirectResponse> createIntegrationStoreDirect(
+    ClientConfig config,
+    {required String name,
+    required String integrationConfigurationId,
+    required String integrationProductIdOrSlug,
+    String? teamId,
+    String? slug,
+    Map<String, CreateIntegrationStoreDirectBodyMetadataValue>? metadata,
+    String? externalId,
+    Map<String, Object?>? protocolSettings,
+    CreateIntegrationStoreDirectRequestBodySource? source,
+    String? billingPlanId,
+    String? paymentMethodId,
+    double? prepaymentAmountCents,
+    RequestOptions? requestOptions}) async {
   validateLength('name', name, max: 128);
-  sdkValidatePattern('integrationConfigurationId', integrationConfigurationId, '^icfg_[a-zA-Z0-9]+\$');
+  sdkValidatePattern('integrationConfigurationId', integrationConfigurationId,
+      '^icfg_[a-zA-Z0-9]+\$');
   if (prepaymentAmountCents != null) {
     validateRange('prepaymentAmountCents', prepaymentAmountCents, min: 50);
   }
@@ -321,7 +328,8 @@ Future<CreateIntegrationStoreDirectResponse>
             'prepaymentAmountCents': SdkUtils.optional(prepaymentAmountCents)
           },
           operationId: 'createIntegrationStoreDirect',
-          fromJsonRaw: (value) => CreateIntegrationStoreDirectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateIntegrationStoreDirectResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

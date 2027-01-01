@@ -5,319 +5,389 @@ part of 'inline.dart';
 
 // Inline operation models
 final class DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(this.value);
+  const DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._(value);
+  factory DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
-      && other.value == value;
+      other
+          is DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class DeleteRedirectsResponseWithOptionalAliasVersionIsLive {
-
   final bool value;
 
   const DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(this.value);
 
-  factory DeleteRedirectsResponseWithOptionalAliasVersionIsLive.fromJson(bool value) =>
-    DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(value);
+  factory DeleteRedirectsResponseWithOptionalAliasVersionIsLive.fromJson(
+          bool value) =>
+      DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(value);
 
-  static const false_ = DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(false);
-  static const true_ = DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(true);
+  static const false_ =
+      DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(false);
+  static const true_ =
+      DeleteRedirectsResponseWithOptionalAliasVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteRedirectsResponseWithOptionalAliasVersionIsLive && other.value == value;
+      other is DeleteRedirectsResponseWithOptionalAliasVersionIsLive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class DeleteRedirectsResponseWithOptionalAliasVersionIsStaging {
-
   final bool value;
 
   const DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(this.value);
 
-  factory DeleteRedirectsResponseWithOptionalAliasVersionIsStaging.fromJson(bool value) =>
-    DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(value);
+  factory DeleteRedirectsResponseWithOptionalAliasVersionIsStaging.fromJson(
+          bool value) =>
+      DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(value);
 
-  static const false_ = DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(false);
-  static const true_ = DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(true);
+  static const false_ =
+      DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(false);
+  static const true_ =
+      DeleteRedirectsResponseWithOptionalAliasVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteRedirectsResponseWithOptionalAliasVersionIsStaging && other.value == value;
+      other is DeleteRedirectsResponseWithOptionalAliasVersionIsStaging &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class DeleteRedirectsResponseWithAnyAliasVersionIsLive {
-
   final bool value;
 
   const DeleteRedirectsResponseWithAnyAliasVersionIsLive._(this.value);
 
-  factory DeleteRedirectsResponseWithAnyAliasVersionIsLive.fromJson(bool value) =>
-    DeleteRedirectsResponseWithAnyAliasVersionIsLive._(value);
+  factory DeleteRedirectsResponseWithAnyAliasVersionIsLive.fromJson(
+          bool value) =>
+      DeleteRedirectsResponseWithAnyAliasVersionIsLive._(value);
 
-  static const false_ = DeleteRedirectsResponseWithAnyAliasVersionIsLive._(false);
+  static const false_ =
+      DeleteRedirectsResponseWithAnyAliasVersionIsLive._(false);
   static const true_ = DeleteRedirectsResponseWithAnyAliasVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteRedirectsResponseWithAnyAliasVersionIsLive && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteRedirectsResponseWithAnyAliasVersionIsLive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class DeleteRedirectsResponseWithAnyAliasVersionIsStaging {
-
   final bool value;
 
   const DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(this.value);
 
-  factory DeleteRedirectsResponseWithAnyAliasVersionIsStaging.fromJson(bool value) =>
-    DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(value);
+  factory DeleteRedirectsResponseWithAnyAliasVersionIsStaging.fromJson(
+          bool value) =>
+      DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(value);
 
-  static const false_ = DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(false);
-  static const true_ = DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(true);
+  static const false_ =
+      DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(false);
+  static const true_ =
+      DeleteRedirectsResponseWithAnyAliasVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteRedirectsResponseWithAnyAliasVersionIsStaging && other.value == value;
+      other is DeleteRedirectsResponseWithAnyAliasVersionIsStaging &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive {
-
   final bool value;
 
-  const DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(this.value);
+  const DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(
+      this.value);
 
-  factory DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive.fromJson(bool value) =>
-    DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(value);
+  factory DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive.fromJson(
+          bool value) =>
+      DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(value);
 
-  static const false_ = DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(false);
-  static const true_ = DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(true);
+  static const false_ =
+      DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(false);
+  static const true_ =
+      DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive && other.value == value;
+      other is DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging {
-
   final bool value;
 
-  const DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(this.value);
+  const DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(
+      this.value);
 
-  factory DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging.fromJson(bool value) =>
-    DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(value);
+  factory DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging.fromJson(
+          bool value) =>
+      DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(value);
 
-  static const false_ = DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(false);
-  static const true_ = DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(true);
+  static const false_ =
+      DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(false);
+  static const true_ =
+      DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging && other.value == value;
+      other is DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteSharedEnvVariableResponseFailedItemErrorTargetItem {
-
   final String value;
 
   const DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._(this.value);
 
-  factory DeleteSharedEnvVariableResponseFailedItemErrorTargetItem.fromJson(String value) =>
-    DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._(value);
+  factory DeleteSharedEnvVariableResponseFailedItemErrorTargetItem.fromJson(
+          String value) =>
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._(value);
 
-  static const development = DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._('development');
-  static const preview = DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._('preview');
-  static const production = DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._('production');
+  static const development =
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._('development');
+  static const preview =
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._('preview');
+  static const production =
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetItem._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteSharedEnvVariableResponseFailedItemErrorTargetItem && other.value == value;
+      other is DeleteSharedEnvVariableResponseFailedItemErrorTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset {
-
   final String value;
 
-  const DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._(this.value);
+  const DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._(
+      this.value);
 
-  factory DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset.fromJson(String value) =>
-    DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._(value);
+  factory DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset.fromJson(
+          String value) =>
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._(value);
 
-  static const development = DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._('development');
-  static const preview = DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._('preview');
-  static const production = DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._('production');
+  static const development =
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._(
+          'development');
+  static const preview =
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._('preview');
+  static const production =
+      DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset && other.value == value;
+      other is DeleteSharedEnvVariableResponseFailedItemErrorTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

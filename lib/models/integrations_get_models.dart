@@ -4,12 +4,12 @@
 part of 'integrations_get.dart';
 
 final class GetBillingPlansSource {
-
   final String value;
 
   const GetBillingPlansSource._(this.value);
 
-  factory GetBillingPlansSource.fromJson(String value) => GetBillingPlansSource._(value);
+  factory GetBillingPlansSource.fromJson(String value) =>
+      GetBillingPlansSource._(value);
 
   static const marketplace = GetBillingPlansSource._('marketplace');
   static const deployButton = GetBillingPlansSource._('deploy-button');
@@ -19,15 +19,19 @@ final class GetBillingPlansSource {
   static const cli = GetBillingPlansSource._('cli');
   static const oauth = GetBillingPlansSource._('oauth');
   static const backoffice = GetBillingPlansSource._('backoffice');
-  static const importRecommendedIntegrations = GetBillingPlansSource._('import-recommended-integrations');
+  static const importRecommendedIntegrations =
+      GetBillingPlansSource._('import-recommended-integrations');
   static const organization = GetBillingPlansSource._('organization');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetBillingPlansSource && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetBillingPlansSource && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

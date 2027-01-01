@@ -3,33 +3,38 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs extends SdkUnion {
+sealed class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs
+    extends SdkUnion {
   const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs();
-  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(json);
+      return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(
+          json);
     }
     if (json is List) {
       return GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs"
-    );
+        "No variant matched for GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs");
   }
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
   final String value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList
-  extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
+    extends GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs {
   final List<String> value;
-  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgsList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

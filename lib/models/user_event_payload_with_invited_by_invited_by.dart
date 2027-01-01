@@ -8,7 +8,8 @@ class UserEventPayloadWithInvitedByInvitedBy implements SdkJsonModel {
   final String? name;
   final String? userId;
 
-  const UserEventPayloadWithInvitedByInvitedBy({required this.email, this.name, this.userId});
+  const UserEventPayloadWithInvitedByInvitedBy(
+      {required this.email, this.name, this.userId});
 
   UserEventPayloadWithInvitedByInvitedBy Function({
     String email,
@@ -20,54 +21,69 @@ class UserEventPayloadWithInvitedByInvitedBy implements SdkJsonModel {
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
-  }) => UserEventPayloadWithInvitedByInvitedBy(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-  );
+  }) =>
+      UserEventPayloadWithInvitedByInvitedBy(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+      );
 
-  factory UserEventPayloadWithInvitedByInvitedBy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithInvitedByInvitedBy(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: json['name'] as String?,
-    userId: json['userId'] as String?,
-  ), json);
+  factory UserEventPayloadWithInvitedByInvitedBy.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithInvitedByInvitedBy(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: json['name'] as String?,
+            userId: json['userId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (name case final value?) 'name': value,
-    if (userId case final value?) 'userId': value,
-  };
+        'email': email,
+        if (name case final value?) 'name': value,
+        if (userId case final value?) 'userId': value,
+      };
 }
 
 class UserEventPayloadWithInvitedByUpdatedUser implements SdkJsonModel {
   final String email;
   final String username;
 
-  const UserEventPayloadWithInvitedByUpdatedUser({required this.email, required this.username});
+  const UserEventPayloadWithInvitedByUpdatedUser(
+      {required this.email, required this.username});
 
-  UserEventPayloadWithInvitedByUpdatedUser Function({String email, String username}) get copyWith => _copyWith;
+  UserEventPayloadWithInvitedByUpdatedUser Function(
+      {String email, String username}) get copyWith => _copyWith;
 
   UserEventPayloadWithInvitedByUpdatedUser _copyWith({
     Object? email = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithInvitedByUpdatedUser(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UserEventPayloadWithInvitedByUpdatedUser(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPayloadWithInvitedByUpdatedUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithInvitedByUpdatedUser(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithInvitedByUpdatedUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithInvitedByUpdatedUser(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'username': username,
-  };
+        'email': email,
+        'username': username,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -120,59 +136,85 @@ class UserEventPayloadWithInvitedBy implements SdkJsonModel {
     Object? uid = sdkOmittedValue,
     Object? updatedUid = sdkOmittedValue,
     Object? updatedUser = sdkOmittedValue,
-  }) => UserEventPayloadWithInvitedBy(
-    entitlements: identical(entitlements, sdkOmittedValue) ? this.entitlements : entitlements as List<String>?,
-    invitedBy: identical(
-      invitedBy,
-      sdkOmittedValue,
-    ) ? this.invitedBy : invitedBy as UserEventPayloadWithInvitedByInvitedBy?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as String?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<String>?,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-    updatedUid: identical(updatedUid, sdkOmittedValue) ? this.updatedUid : updatedUid as String?,
-    updatedUser: identical(
-      updatedUser,
-      sdkOmittedValue,
-    ) ? this.updatedUser : updatedUser as UserEventPayloadWithInvitedByUpdatedUser?,
-  );
+  }) =>
+      UserEventPayloadWithInvitedBy(
+        entitlements: identical(entitlements, sdkOmittedValue)
+            ? this.entitlements
+            : entitlements as List<String>?,
+        invitedBy: identical(
+          invitedBy,
+          sdkOmittedValue,
+        )
+            ? this.invitedBy
+            : invitedBy as UserEventPayloadWithInvitedByInvitedBy?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as String?,
+        role: identical(role, sdkOmittedValue) ? this.role : role as String?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<String>?,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+        updatedUid: identical(updatedUid, sdkOmittedValue)
+            ? this.updatedUid
+            : updatedUid as String?,
+        updatedUser: identical(
+          updatedUser,
+          sdkOmittedValue,
+        )
+            ? this.updatedUser
+            : updatedUser as UserEventPayloadWithInvitedByUpdatedUser?,
+      );
 
   factory UserEventPayloadWithInvitedBy.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithInvitedBy(
-    entitlements: (json['entitlements'] as List?)?.map((e) => e as String).toList(),
-    invitedBy: json['invitedBy'] != null ? UserEventPayloadWithInvitedByInvitedBy.fromJson(
-      json['invitedBy'] as Map<String, dynamic>
-    ) : null,
-    origin: json['origin'] as String?,
-    role: json['role'] as String?,
-    teamPermissions: (json['teamPermissions'] as List?)?.map((e) => e as String).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-    teamSlug: json['teamSlug'] as String?,
-    uid: json['uid'] as String?,
-    updatedUid: json['updatedUid'] as String?,
-    updatedUser: json['updatedUser'] != null ? UserEventPayloadWithInvitedByUpdatedUser.fromJson(
-      json['updatedUser'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithInvitedBy(
+            entitlements: (json['entitlements'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            invitedBy: json['invitedBy'] != null
+                ? UserEventPayloadWithInvitedByInvitedBy.fromJson(
+                    json['invitedBy'] as Map<String, dynamic>)
+                : null,
+            origin: json['origin'] as String?,
+            role: json['role'] as String?,
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+            teamSlug: json['teamSlug'] as String?,
+            uid: json['uid'] as String?,
+            updatedUid: json['updatedUid'] as String?,
+            updatedUser: json['updatedUser'] != null
+                ? UserEventPayloadWithInvitedByUpdatedUser.fromJson(
+                    json['updatedUser'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (entitlements case final value?) 'entitlements': value,
-    if (invitedBy case final value?) 'invitedBy': value.toJson(),
-    if (origin case final value?) 'origin': value,
-    if (role case final value?) 'role': value,
-    if (teamPermissions case final value?) 'teamPermissions': value,
-    if (teamRoles case final value?) 'teamRoles': value,
-    if (teamSlug case final value?) 'teamSlug': value,
-    if (uid case final value?) 'uid': value,
-    if (updatedUid case final value?) 'updatedUid': value,
-    if (updatedUser case final value?) 'updatedUser': value.toJson(),
-  };
+        if (entitlements case final value?) 'entitlements': value,
+        if (invitedBy case final value?) 'invitedBy': value.toJson(),
+        if (origin case final value?) 'origin': value,
+        if (role case final value?) 'role': value,
+        if (teamPermissions case final value?) 'teamPermissions': value,
+        if (teamRoles case final value?) 'teamRoles': value,
+        if (teamSlug case final value?) 'teamSlug': value,
+        if (uid case final value?) 'uid': value,
+        if (updatedUid case final value?) 'updatedUid': value,
+        if (updatedUser case final value?) 'updatedUser': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -217,83 +259,114 @@ class UserEventPayloadWithRequestedTeamName implements SdkJsonModel {
     Object? requestedTeamSlug = sdkOmittedValue,
     Object? requestedUserName = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UserEventPayloadWithRequestedTeamName(
-    bitbucketUsername: identical(
-      bitbucketUsername,
-      sdkOmittedValue,
-    ) ? this.bitbucketUsername : bitbucketUsername as String?,
-    githubUsername: identical(githubUsername, sdkOmittedValue) ? this.githubUsername : githubUsername as String?,
-    gitlabUsername: identical(gitlabUsername, sdkOmittedValue) ? this.gitlabUsername : gitlabUsername as String?,
-    gitUsername: identical(gitUsername, sdkOmittedValue) ? this.gitUsername : gitUsername as String?,
-    requestedTeamName: identical(
-      requestedTeamName,
-      sdkOmittedValue,
-    ) ? this.requestedTeamName : requestedTeamName as String,
-    requestedTeamSlug: identical(
-      requestedTeamSlug,
-      sdkOmittedValue,
-    ) ? this.requestedTeamSlug : requestedTeamSlug as String?,
-    requestedUserName: identical(
-      requestedUserName,
-      sdkOmittedValue,
-    ) ? this.requestedUserName : requestedUserName as String?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as UserEventPayloadWithRequestedTeamNameSource?,
-  );
+  }) =>
+      UserEventPayloadWithRequestedTeamName(
+        bitbucketUsername: identical(
+          bitbucketUsername,
+          sdkOmittedValue,
+        )
+            ? this.bitbucketUsername
+            : bitbucketUsername as String?,
+        githubUsername: identical(githubUsername, sdkOmittedValue)
+            ? this.githubUsername
+            : githubUsername as String?,
+        gitlabUsername: identical(gitlabUsername, sdkOmittedValue)
+            ? this.gitlabUsername
+            : gitlabUsername as String?,
+        gitUsername: identical(gitUsername, sdkOmittedValue)
+            ? this.gitUsername
+            : gitUsername as String?,
+        requestedTeamName: identical(
+          requestedTeamName,
+          sdkOmittedValue,
+        )
+            ? this.requestedTeamName
+            : requestedTeamName as String,
+        requestedTeamSlug: identical(
+          requestedTeamSlug,
+          sdkOmittedValue,
+        )
+            ? this.requestedTeamSlug
+            : requestedTeamSlug as String?,
+        requestedUserName: identical(
+          requestedUserName,
+          sdkOmittedValue,
+        )
+            ? this.requestedUserName
+            : requestedUserName as String?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as UserEventPayloadWithRequestedTeamNameSource?,
+      );
 
-  factory UserEventPayloadWithRequestedTeamName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRequestedTeamName(
-    bitbucketUsername: json['bitbucketUsername'] as String?,
-    githubUsername: json['githubUsername'] as String?,
-    gitlabUsername: json['gitlabUsername'] as String?,
-    gitUsername: json['gitUsername'] as String?,
-    requestedTeamName: sdkRequired<String>(json['requestedTeamName'] as String?, 'requestedTeamName'),
-    requestedTeamSlug: json['requestedTeamSlug'] as String?,
-    requestedUserName: json['requestedUserName'] as String?,
-    source: json['source'] != null
-      ? UserEventPayloadWithRequestedTeamNameSource.fromJson(json['source'] as String)
-      : null,
-  ), json);
+  factory UserEventPayloadWithRequestedTeamName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRequestedTeamName(
+            bitbucketUsername: json['bitbucketUsername'] as String?,
+            githubUsername: json['githubUsername'] as String?,
+            gitlabUsername: json['gitlabUsername'] as String?,
+            gitUsername: json['gitUsername'] as String?,
+            requestedTeamName: sdkRequired<String>(
+                json['requestedTeamName'] as String?, 'requestedTeamName'),
+            requestedTeamSlug: json['requestedTeamSlug'] as String?,
+            requestedUserName: json['requestedUserName'] as String?,
+            source: json['source'] != null
+                ? UserEventPayloadWithRequestedTeamNameSource.fromJson(
+                    json['source'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (bitbucketUsername case final value?) 'bitbucketUsername': value,
-    if (githubUsername case final value?) 'githubUsername': value,
-    if (gitlabUsername case final value?) 'gitlabUsername': value,
-    if (gitUsername case final value?) 'gitUsername': value,
-    'requestedTeamName': requestedTeamName,
-    if (requestedTeamSlug case final value?) 'requestedTeamSlug': value,
-    if (requestedUserName case final value?) 'requestedUserName': value,
-    if (source case final value?) 'source': value.toJson(),
-  };
+        if (bitbucketUsername case final value?) 'bitbucketUsername': value,
+        if (githubUsername case final value?) 'githubUsername': value,
+        if (gitlabUsername case final value?) 'gitlabUsername': value,
+        if (gitUsername case final value?) 'gitUsername': value,
+        'requestedTeamName': requestedTeamName,
+        if (requestedTeamSlug case final value?) 'requestedTeamSlug': value,
+        if (requestedUserName case final value?) 'requestedUserName': value,
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
 class UserEventPayloadWithPreviousRoleUpdatedUser implements SdkJsonModel {
   final String email;
   final String username;
 
-  const UserEventPayloadWithPreviousRoleUpdatedUser({required this.email, required this.username});
+  const UserEventPayloadWithPreviousRoleUpdatedUser(
+      {required this.email, required this.username});
 
-  UserEventPayloadWithPreviousRoleUpdatedUser Function({String email, String username}) get copyWith => _copyWith;
+  UserEventPayloadWithPreviousRoleUpdatedUser Function(
+      {String email, String username}) get copyWith => _copyWith;
 
   UserEventPayloadWithPreviousRoleUpdatedUser _copyWith({
     Object? email = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UserEventPayloadWithPreviousRoleUpdatedUser(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UserEventPayloadWithPreviousRoleUpdatedUser(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UserEventPayloadWithPreviousRoleUpdatedUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPreviousRoleUpdatedUser(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UserEventPayloadWithPreviousRoleUpdatedUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPreviousRoleUpdatedUser(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    'username': username,
-  };
+        'email': email,
+        'username': username,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -301,11 +374,14 @@ class UserEventPayloadWithPreviousRole implements SdkJsonModel {
   final String? directoryType;
   final String? origin;
   final String previousRole;
-  final List<UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem>? previousTeamPermissions;
-  final List<UserEventPayloadWithPreviousRolePreviousTeamRolesItem>? previousTeamRoles;
+  final List<UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem>?
+      previousTeamPermissions;
+  final List<UserEventPayloadWithPreviousRolePreviousTeamRolesItem>?
+      previousTeamRoles;
   final String? role;
   final String? ssoType;
-  final List<UserEventPayloadWithPreviousRoleTeamPermissionsItem>? teamPermissions;
+  final List<UserEventPayloadWithPreviousRoleTeamPermissionsItem>?
+      teamPermissions;
   final List<UserEventPayloadWithPreviousRoleTeamRolesItem>? teamRoles;
   final String? teamSlug;
   final String? updatedUid;
@@ -330,8 +406,10 @@ class UserEventPayloadWithPreviousRole implements SdkJsonModel {
     String? directoryType,
     String? origin,
     String previousRole,
-    List<UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem>? previousTeamPermissions,
-    List<UserEventPayloadWithPreviousRolePreviousTeamRolesItem>? previousTeamRoles,
+    List<UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem>?
+        previousTeamPermissions,
+    List<UserEventPayloadWithPreviousRolePreviousTeamRolesItem>?
+        previousTeamRoles,
     String? role,
     String? ssoType,
     List<UserEventPayloadWithPreviousRoleTeamPermissionsItem>? teamPermissions,
@@ -354,81 +432,120 @@ class UserEventPayloadWithPreviousRole implements SdkJsonModel {
     Object? teamSlug = sdkOmittedValue,
     Object? updatedUid = sdkOmittedValue,
     Object? updatedUser = sdkOmittedValue,
-  }) => UserEventPayloadWithPreviousRole(
-    directoryType: identical(directoryType, sdkOmittedValue) ? this.directoryType : directoryType as String?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String?,
-    previousRole: identical(previousRole, sdkOmittedValue) ? this.previousRole : previousRole as String,
-    previousTeamPermissions: identical(
-      previousTeamPermissions,
-      sdkOmittedValue,
-    )
-      ? this.previousTeamPermissions
-      : previousTeamPermissions as List<UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem>?,
-    previousTeamRoles: identical(
-      previousTeamRoles,
-      sdkOmittedValue,
-    ) ? this.previousTeamRoles : previousTeamRoles as List<UserEventPayloadWithPreviousRolePreviousTeamRolesItem>?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as String?,
-    ssoType: identical(ssoType, sdkOmittedValue) ? this.ssoType : ssoType as String?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<UserEventPayloadWithPreviousRoleTeamPermissionsItem>?,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<UserEventPayloadWithPreviousRoleTeamRolesItem>?,
-    teamSlug: identical(teamSlug, sdkOmittedValue) ? this.teamSlug : teamSlug as String?,
-    updatedUid: identical(updatedUid, sdkOmittedValue) ? this.updatedUid : updatedUid as String?,
-    updatedUser: identical(
-      updatedUser,
-      sdkOmittedValue,
-    ) ? this.updatedUser : updatedUser as UserEventPayloadWithPreviousRoleUpdatedUser?,
-  );
+  }) =>
+      UserEventPayloadWithPreviousRole(
+        directoryType: identical(directoryType, sdkOmittedValue)
+            ? this.directoryType
+            : directoryType as String?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as String?,
+        previousRole: identical(previousRole, sdkOmittedValue)
+            ? this.previousRole
+            : previousRole as String,
+        previousTeamPermissions: identical(
+          previousTeamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.previousTeamPermissions
+            : previousTeamPermissions as List<
+                UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem>?,
+        previousTeamRoles: identical(
+          previousTeamRoles,
+          sdkOmittedValue,
+        )
+            ? this.previousTeamRoles
+            : previousTeamRoles
+                as List<UserEventPayloadWithPreviousRolePreviousTeamRolesItem>?,
+        role: identical(role, sdkOmittedValue) ? this.role : role as String?,
+        ssoType: identical(ssoType, sdkOmittedValue)
+            ? this.ssoType
+            : ssoType as String?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions
+                as List<UserEventPayloadWithPreviousRoleTeamPermissionsItem>?,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<UserEventPayloadWithPreviousRoleTeamRolesItem>?,
+        teamSlug: identical(teamSlug, sdkOmittedValue)
+            ? this.teamSlug
+            : teamSlug as String?,
+        updatedUid: identical(updatedUid, sdkOmittedValue)
+            ? this.updatedUid
+            : updatedUid as String?,
+        updatedUser: identical(
+          updatedUser,
+          sdkOmittedValue,
+        )
+            ? this.updatedUser
+            : updatedUser as UserEventPayloadWithPreviousRoleUpdatedUser?,
+      );
 
-  factory UserEventPayloadWithPreviousRole.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPreviousRole(
-    directoryType: json['directoryType'] as String?,
-    origin: json['origin'] as String?,
-    previousRole: sdkRequired<String>(json['previousRole'] as String?, 'previousRole'),
-    previousTeamPermissions: (json['previousTeamPermissions'] as List?)?.map(
-      (e) => UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    previousTeamRoles: (json['previousTeamRoles'] as List?)?.map(
-      (e) => UserEventPayloadWithPreviousRolePreviousTeamRolesItem.fromJson(e as String)
-    ).toList(),
-    role: json['role'] as String?,
-    ssoType: json['ssoType'] as String?,
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => UserEventPayloadWithPreviousRoleTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map(
-      (e) => UserEventPayloadWithPreviousRoleTeamRolesItem.fromJson(e as String)
-    ).toList(),
-    teamSlug: json['teamSlug'] as String?,
-    updatedUid: json['updatedUid'] as String?,
-    updatedUser: json['updatedUser'] != null ? UserEventPayloadWithPreviousRoleUpdatedUser.fromJson(
-      json['updatedUser'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UserEventPayloadWithPreviousRole.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPreviousRole(
+            directoryType: json['directoryType'] as String?,
+            origin: json['origin'] as String?,
+            previousRole: sdkRequired<String>(
+                json['previousRole'] as String?, 'previousRole'),
+            previousTeamPermissions: (json['previousTeamPermissions'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithPreviousRolePreviousTeamPermissionsItem
+                        .fromJson(e as String))
+                .toList(),
+            previousTeamRoles: (json['previousTeamRoles'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithPreviousRolePreviousTeamRolesItem
+                        .fromJson(e as String))
+                .toList(),
+            role: json['role'] as String?,
+            ssoType: json['ssoType'] as String?,
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) => UserEventPayloadWithPreviousRoleTeamPermissionsItem
+                    .fromJson(e as String))
+                .toList(),
+            teamRoles: (json['teamRoles'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithPreviousRoleTeamRolesItem.fromJson(
+                        e as String))
+                .toList(),
+            teamSlug: json['teamSlug'] as String?,
+            updatedUid: json['updatedUid'] as String?,
+            updatedUser: json['updatedUser'] != null
+                ? UserEventPayloadWithPreviousRoleUpdatedUser.fromJson(
+                    json['updatedUser'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (directoryType case final value?) 'directoryType': value,
-    if (origin case final value?) 'origin': value,
-    'previousRole': previousRole,
-    if (
-      previousTeamPermissions case final value?
-    ) 'previousTeamPermissions': value.map((item) => item.toJson()).toList(),
-    if (previousTeamRoles case final value?) 'previousTeamRoles': value.map((item) => item.toJson()).toList(),
-    if (role case final value?) 'role': value,
-    if (ssoType case final value?) 'ssoType': value,
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (teamRoles case final value?) 'teamRoles': value.map((item) => item.toJson()).toList(),
-    if (teamSlug case final value?) 'teamSlug': value,
-    if (updatedUid case final value?) 'updatedUid': value,
-    if (updatedUser case final value?) 'updatedUser': value.toJson(),
-  };
+        if (directoryType case final value?) 'directoryType': value,
+        if (origin case final value?) 'origin': value,
+        'previousRole': previousRole,
+        if (previousTeamPermissions case final value?)
+          'previousTeamPermissions':
+              value.map((item) => item.toJson()).toList(),
+        if (previousTeamRoles case final value?)
+          'previousTeamRoles': value.map((item) => item.toJson()).toList(),
+        if (role case final value?) 'role': value,
+        if (ssoType case final value?) 'ssoType': value,
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (teamRoles case final value?)
+          'teamRoles': value.map((item) => item.toJson()).toList(),
+        if (teamSlug case final value?) 'teamSlug': value,
+        if (updatedUid case final value?) 'updatedUid': value,
+        if (updatedUser case final value?) 'updatedUser': value.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -437,7 +554,8 @@ class UserEventPayloadWithAuthorized implements SdkJsonModel {
   final String? email;
   final String? reason;
 
-  const UserEventPayloadWithAuthorized({required this.authorized, this.email, this.reason});
+  const UserEventPayloadWithAuthorized(
+      {required this.authorized, this.email, this.reason});
 
   UserEventPayloadWithAuthorized Function({
     UserEventPayloadWithAuthorizedAuthorized authorized,
@@ -449,29 +567,40 @@ class UserEventPayloadWithAuthorized implements SdkJsonModel {
     Object? authorized = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadWithAuthorized(
-    authorized: identical(
-      authorized,
-      sdkOmittedValue,
-    ) ? this.authorized : authorized as UserEventPayloadWithAuthorizedAuthorized,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
-  );
+  }) =>
+      UserEventPayloadWithAuthorized(
+        authorized: identical(
+          authorized,
+          sdkOmittedValue,
+        )
+            ? this.authorized
+            : authorized as UserEventPayloadWithAuthorizedAuthorized,
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        reason: identical(reason, sdkOmittedValue)
+            ? this.reason
+            : reason as String?,
+      );
 
   factory UserEventPayloadWithAuthorized.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAuthorized(
-    authorized: sdkRequired<UserEventPayloadWithAuthorizedAuthorized>(
-      json['authorized'] != null ? UserEventPayloadWithAuthorizedAuthorized.fromJson(json['authorized'] as bool) : null,
-      'authorized',
-    ),
-    email: json['email'] as String?,
-    reason: json['reason'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithAuthorized(
+            authorized: sdkRequired<UserEventPayloadWithAuthorizedAuthorized>(
+              json['authorized'] != null
+                  ? UserEventPayloadWithAuthorizedAuthorized.fromJson(
+                      json['authorized'] as bool)
+                  : null,
+              'authorized',
+            ),
+            email: json['email'] as String?,
+            reason: json['reason'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'authorized': authorized.toJson(),
-    if (email case final value?) 'email': value,
-    if (reason case final value?) 'reason': value,
-  };
+        'authorized': authorized.toJson(),
+        if (email case final value?) 'email': value,
+        if (reason case final value?) 'reason': value,
+      };
 }

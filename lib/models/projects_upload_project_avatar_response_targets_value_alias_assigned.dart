@@ -3,29 +3,38 @@
 
 part of 'projects_upload.dart';
 
-sealed class UploadProjectAvatarResponseTargetsValueAliasAssigned extends SdkUnion {
+sealed class UploadProjectAvatarResponseTargetsValueAliasAssigned
+    extends SdkUnion {
   const UploadProjectAvatarResponseTargetsValueAliasAssigned();
-  factory UploadProjectAvatarResponseTargetsValueAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return UploadProjectAvatarResponseTargetsValueAliasAssignedDouble(json.toDouble()); }
+  factory UploadProjectAvatarResponseTargetsValueAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return UploadProjectAvatarResponseTargetsValueAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return UploadProjectAvatarResponseTargetsValueAliasAssignedPresetModel(
-        UploadProjectAvatarResponseTargetsValueAliasAssignedPreset.fromJson(json as bool)
-      );
+          UploadProjectAvatarResponseTargetsValueAliasAssignedPreset.fromJson(
+              json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UploadProjectAvatarResponseTargetsValueAliasAssigned");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseTargetsValueAliasAssigned");
   }
 }
 
 final class UploadProjectAvatarResponseTargetsValueAliasAssignedDouble
-  extends UploadProjectAvatarResponseTargetsValueAliasAssigned {
+    extends UploadProjectAvatarResponseTargetsValueAliasAssigned {
   final double value;
   const UploadProjectAvatarResponseTargetsValueAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class UploadProjectAvatarResponseTargetsValueAliasAssignedPresetModel
-  extends UploadProjectAvatarResponseTargetsValueAliasAssigned {
+    extends UploadProjectAvatarResponseTargetsValueAliasAssigned {
   final UploadProjectAvatarResponseTargetsValueAliasAssignedPreset value;
-  const UploadProjectAvatarResponseTargetsValueAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseTargetsValueAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

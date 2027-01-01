@@ -3,8 +3,10 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject implements SdkJsonModel {
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq? eq;
+class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject
+    implements SdkJsonModel {
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq?
+      eq;
   final double? gt;
   final double? gte;
   final List<String>? inc;
@@ -28,8 +30,10 @@ class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarge
     this.suf,
   });
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject Function({
-    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq? eq,
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject
+      Function({
+    GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq?
+        eq,
     double? gt,
     double? gte,
     List<String>? inc,
@@ -41,7 +45,8 @@ class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarge
     String? suf,
   }) get copyWith => _copyWith;
 
-  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject _copyWith({
+  GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject
+      _copyWith({
     Object? eq = sdkOmittedValue,
     Object? gt = sdkOmittedValue,
     Object? gte = sdkOmittedValue,
@@ -52,80 +57,99 @@ class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTarge
     Object? ninc = sdkOmittedValue,
     Object? pre = sdkOmittedValue,
     Object? suf = sdkOmittedValue,
-  }) => GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject(
-    eq: identical(
-      eq,
-      sdkOmittedValue,
-    ) ? this.eq : eq as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq?,
-    gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
-    gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
-    inc: identical(inc, sdkOmittedValue) ? this.inc : inc as List<String>?,
-    lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
-    lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
-    neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
-    ninc: identical(ninc, sdkOmittedValue) ? this.ninc : ninc as List<String>?,
-    pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
-    suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
-  );
+  }) =>
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject(
+            eq: identical(
+              eq,
+              sdkOmittedValue,
+            )
+                ? this.eq
+                : eq
+                    as GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq?,
+            gt: identical(gt, sdkOmittedValue) ? this.gt : gt as double?,
+            gte: identical(gte, sdkOmittedValue) ? this.gte : gte as double?,
+            inc: identical(inc, sdkOmittedValue)
+                ? this.inc
+                : inc as List<String>?,
+            lt: identical(lt, sdkOmittedValue) ? this.lt : lt as double?,
+            lte: identical(lte, sdkOmittedValue) ? this.lte : lte as double?,
+            neq: identical(neq, sdkOmittedValue) ? this.neq : neq as String?,
+            ninc: identical(ninc, sdkOmittedValue)
+                ? this.ninc
+                : ninc as List<String>?,
+            pre: identical(pre, sdkOmittedValue) ? this.pre : pre as String?,
+            suf: identical(suf, sdkOmittedValue) ? this.suf : suf as String?,
+          );
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject(
-    eq: json['eq'] != null
-      ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(json['eq'])
-      : null,
-    gt: (json['gt'] as num?)?.toDouble(),
-    gte: (json['gte'] as num?)?.toDouble(),
-    inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
-    lt: (json['lt'] as num?)?.toDouble(),
-    lte: (json['lte'] as num?)?.toDouble(),
-    neq: json['neq'] as String?,
-    ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
-    pre: json['pre'] as String?,
-    suf: json['suf'] as String?,
-  ), json);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject(
+            eq: json['eq'] != null
+                ? GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq
+                    .fromJson(json['eq'])
+                : null,
+            gt: (json['gt'] as num?)?.toDouble(),
+            gte: (json['gte'] as num?)?.toDouble(),
+            inc: (json['inc'] as List?)?.map((e) => e as String).toList(),
+            lt: (json['lt'] as num?)?.toDouble(),
+            lte: (json['lte'] as num?)?.toDouble(),
+            neq: json['neq'] as String?,
+            ninc: (json['ninc'] as List?)?.map((e) => e as String).toList(),
+            pre: json['pre'] as String?,
+            suf: json['suf'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (eq case final value?) 'eq': value.toJson(),
-    if (gt case final value?) 'gt': value,
-    if (gte case final value?) 'gte': value,
-    if (inc case final value?) 'inc': value,
-    if (lt case final value?) 'lt': value,
-    if (lte case final value?) 'lte': value,
-    if (neq case final value?) 'neq': value,
-    if (ninc case final value?) 'ninc': value,
-    if (pre case final value?) 'pre': value,
-    if (suf case final value?) 'suf': value,
-  };
+        if (eq case final value?) 'eq': value.toJson(),
+        if (gt case final value?) 'gt': value,
+        if (gte case final value?) 'gte': value,
+        if (inc case final value?) 'inc': value,
+        if (lt case final value?) 'lt': value,
+        if (lte case final value?) 'lte': value,
+        if (neq case final value?) 'neq': value,
+        if (ninc case final value?) 'ninc': value,
+        if (pre case final value?) 'pre': value,
+        if (suf case final value?) 'suf': value,
+      };
 }
 
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey.fromJson(Object? json) {
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyString(json);
+      return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyString(
+          json);
     }
     try {
       return GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectModel(
-        GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject.fromJson(json as Map<String, dynamic>)
-      );
+          GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey"
-    );
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyString
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey {
   final String value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectModel
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey {
-  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKey {
+  final GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObject
+      value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetTargetKeyObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

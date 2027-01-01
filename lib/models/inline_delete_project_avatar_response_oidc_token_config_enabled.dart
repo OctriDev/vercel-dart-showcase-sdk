@@ -6,331 +6,420 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether or not to generate OpenID Connect JSON Web Tokens.
 final class DeleteProjectAvatarResponseOidcTokenConfigEnabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseOidcTokenConfigEnabled._(this.value);
 
-  factory DeleteProjectAvatarResponseOidcTokenConfigEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseOidcTokenConfigEnabled._(value);
+  factory DeleteProjectAvatarResponseOidcTokenConfigEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseOidcTokenConfigEnabled._(value);
 
-  static const false_ = DeleteProjectAvatarResponseOidcTokenConfigEnabled._(false);
-  static const true_ = DeleteProjectAvatarResponseOidcTokenConfigEnabled._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseOidcTokenConfigEnabled._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseOidcTokenConfigEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseOidcTokenConfigEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseOidcTokenConfigEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
 final class DeleteProjectAvatarResponseOidcTokenConfigIssuerMode {
-
   final String value;
 
   const DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._(this.value);
 
-  factory DeleteProjectAvatarResponseOidcTokenConfigIssuerMode.fromJson(String value) =>
-    DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._(value);
+  factory DeleteProjectAvatarResponseOidcTokenConfigIssuerMode.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._(value);
 
-  static const global = DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._('global');
-  static const team = DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._('team');
+  static const global =
+      DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._('global');
+  static const team =
+      DeleteProjectAvatarResponseOidcTokenConfigIssuerMode._('team');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseOidcTokenConfigIssuerMode && other.value == value;
+      other is DeleteProjectAvatarResponseOidcTokenConfigIssuerMode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponsePassportDeploymentType {
-
   final String value;
 
   const DeleteProjectAvatarResponsePassportDeploymentType._(this.value);
 
-  factory DeleteProjectAvatarResponsePassportDeploymentType.fromJson(String value) =>
-    DeleteProjectAvatarResponsePassportDeploymentType._(value);
+  factory DeleteProjectAvatarResponsePassportDeploymentType.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponsePassportDeploymentType._(value);
 
   static const all = DeleteProjectAvatarResponsePassportDeploymentType._('all');
   static const allExceptCustomDomains =
-    DeleteProjectAvatarResponsePassportDeploymentType._('all_except_custom_domains');
-  static const preview = DeleteProjectAvatarResponsePassportDeploymentType._('preview');
+      DeleteProjectAvatarResponsePassportDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      DeleteProjectAvatarResponsePassportDeploymentType._('preview');
   static const prodDeploymentUrlsAndAllPreviews =
-    DeleteProjectAvatarResponsePassportDeploymentType._('prod_deployment_urls_and_all_previews');
+      DeleteProjectAvatarResponsePassportDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponsePassportDeploymentType && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class DeleteProjectAvatarResponsePasswordProtectionDeploymentType {
-
-  final String value;
-
-  const DeleteProjectAvatarResponsePasswordProtectionDeploymentType._(this.value);
-
-  factory DeleteProjectAvatarResponsePasswordProtectionDeploymentType.fromJson(String value) =>
-    DeleteProjectAvatarResponsePasswordProtectionDeploymentType._(value);
-
-  static const all = DeleteProjectAvatarResponsePasswordProtectionDeploymentType._('all');
-  static const allExceptCustomDomains =
-    DeleteProjectAvatarResponsePasswordProtectionDeploymentType._('all_except_custom_domains');
-  static const preview = DeleteProjectAvatarResponsePasswordProtectionDeploymentType._('preview');
-  static const prodDeploymentUrlsAndAllPreviews =
-    DeleteProjectAvatarResponsePasswordProtectionDeploymentType._('prod_deployment_urls_and_all_previews');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponsePasswordProtectionDeploymentType && other.value == value;
+      other is DeleteProjectAvatarResponsePassportDeploymentType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class DeleteProjectAvatarResponsePasswordProtectionDeploymentType {
+  final String value;
+
+  const DeleteProjectAvatarResponsePasswordProtectionDeploymentType._(
+      this.value);
+
+  factory DeleteProjectAvatarResponsePasswordProtectionDeploymentType.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponsePasswordProtectionDeploymentType._(value);
+
+  static const all =
+      DeleteProjectAvatarResponsePasswordProtectionDeploymentType._('all');
+  static const allExceptCustomDomains =
+      DeleteProjectAvatarResponsePasswordProtectionDeploymentType._(
+          'all_except_custom_domains');
+  static const preview =
+      DeleteProjectAvatarResponsePasswordProtectionDeploymentType._('preview');
+  static const prodDeploymentUrlsAndAllPreviews =
+      DeleteProjectAvatarResponsePasswordProtectionDeploymentType._(
+          'prod_deployment_urls_and_all_previews');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponsePasswordProtectionDeploymentType &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponsePaused {
-
   final bool value;
 
   const DeleteProjectAvatarResponsePaused._(this.value);
 
-  factory DeleteProjectAvatarResponsePaused.fromJson(bool value) => DeleteProjectAvatarResponsePaused._(value);
+  factory DeleteProjectAvatarResponsePaused.fromJson(bool value) =>
+      DeleteProjectAvatarResponsePaused._(value);
 
   static const false_ = DeleteProjectAvatarResponsePaused._(false);
   static const true_ = DeleteProjectAvatarResponsePaused._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DeleteProjectAvatarResponsePaused && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponsePaused && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseProductionDeploymentsFastLane {
-
   final bool value;
 
   const DeleteProjectAvatarResponseProductionDeploymentsFastLane._(this.value);
 
-  factory DeleteProjectAvatarResponseProductionDeploymentsFastLane.fromJson(bool value) =>
-    DeleteProjectAvatarResponseProductionDeploymentsFastLane._(value);
+  factory DeleteProjectAvatarResponseProductionDeploymentsFastLane.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseProductionDeploymentsFastLane._(value);
 
-  static const false_ = DeleteProjectAvatarResponseProductionDeploymentsFastLane._(false);
-  static const true_ = DeleteProjectAvatarResponseProductionDeploymentsFastLane._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseProductionDeploymentsFastLane._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseProductionDeploymentsFastLane._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseProductionDeploymentsFastLane && other.value == value;
+      other is DeleteProjectAvatarResponseProductionDeploymentsFastLane &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseProtectedSourcemaps {
-
   final bool value;
 
   const DeleteProjectAvatarResponseProtectedSourcemaps._(this.value);
 
   factory DeleteProjectAvatarResponseProtectedSourcemaps.fromJson(bool value) =>
-    DeleteProjectAvatarResponseProtectedSourcemaps._(value);
+      DeleteProjectAvatarResponseProtectedSourcemaps._(value);
 
   static const false_ = DeleteProjectAvatarResponseProtectedSourcemaps._(false);
   static const true_ = DeleteProjectAvatarResponseProtectedSourcemaps._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseProtectedSourcemaps && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseProtectedSourcemaps &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(this.value);
+  const DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection.fromJson(bool value) =>
-    DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(value);
+  factory DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+          ._(value);
 
-  static const false_ = DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(false);
-  static const true_ = DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+          ._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection && other.value == value;
+      other
+          is DeleteProjectAvatarResponseProtectionConfigSandboxUrlsInheritDeploymentProtection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason {
-
   final String value;
 
-  const DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(this.value);
+  const DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason.fromJson(String value) =>
-    DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(value);
+  factory DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          value);
 
-  static const basicFloor = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('basic-floor');
+  static const basicFloor =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'basic-floor');
   static const buildTimeoutFailure =
-    DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('build-timeout-failure');
-  static const enospcFailure = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('enospc-failure');
-  static const enterpriseFloor = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('enterprise-floor');
-  static const highPeakDisk = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('high-peak-disk');
-  static const highPeakMemory = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('high-peak-memory');
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'build-timeout-failure');
+  static const enospcFailure =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'enospc-failure');
+  static const enterpriseFloor =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'enterprise-floor');
+  static const highPeakDisk =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'high-peak-disk');
+  static const highPeakMemory =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'high-peak-memory');
   static const longBuildDuration =
-    DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('long-build-duration');
-  static const oomFailure = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('oom-failure');
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'long-build-duration');
+  static const oomFailure =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'oom-failure');
   static const shortBuildDuration =
-    DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('short-build-duration');
-  static const sustainedHighCpu = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._('sustained-high-cpu');
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'short-build-duration');
+  static const sustainedHighCpu =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason._(
+          'sustained-high-cpu');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason && other.value == value;
+      other
+          is DeleteProjectAvatarResponseResourceConfigBuildMachineElasticReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection {
-
   final String value;
 
-  const DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection._(this.value);
+  const DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection.fromJson(String value) =>
-    DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection._(value);
+  factory DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection
+          ._(value);
 
-  static const downgrade = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection._('downgrade');
-  static const upgrade = DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection._('upgrade');
+  static const downgrade =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection
+          ._('downgrade');
+  static const upgrade =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection
+          ._('upgrade');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection && other.value == value;
+      other
+          is DeleteProjectAvatarResponseResourceConfigBuildMachineElasticTransitionDirection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseResourceConfigBuildMachineSelection {
-
   final String value;
 
-  const DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._(this.value);
+  const DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseResourceConfigBuildMachineSelection.fromJson(String value) =>
-    DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._(value);
+  factory DeleteProjectAvatarResponseResourceConfigBuildMachineSelection.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._(value);
 
-  static const elastic = DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._('elastic');
-  static const fixed = DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._('fixed');
+  static const elastic =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._(
+          'elastic');
+  static const fixed =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineSelection._('fixed');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseResourceConfigBuildMachineSelection && other.value == value;
+      other is DeleteProjectAvatarResponseResourceConfigBuildMachineSelection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseResourceConfigBuildMachineType {
-
   final String value;
 
   const DeleteProjectAvatarResponseResourceConfigBuildMachineType._(this.value);
 
-  factory DeleteProjectAvatarResponseResourceConfigBuildMachineType.fromJson(String value) =>
-    DeleteProjectAvatarResponseResourceConfigBuildMachineType._(value);
+  factory DeleteProjectAvatarResponseResourceConfigBuildMachineType.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseResourceConfigBuildMachineType._(value);
 
-  static const basic = DeleteProjectAvatarResponseResourceConfigBuildMachineType._('basic');
-  static const enhanced = DeleteProjectAvatarResponseResourceConfigBuildMachineType._('enhanced');
-  static const standard = DeleteProjectAvatarResponseResourceConfigBuildMachineType._('standard');
-  static const turbo = DeleteProjectAvatarResponseResourceConfigBuildMachineType._('turbo');
+  static const basic =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineType._('basic');
+  static const enhanced =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineType._('enhanced');
+  static const standard =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineType._('standard');
+  static const turbo =
+      DeleteProjectAvatarResponseResourceConfigBuildMachineType._('turbo');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseResourceConfigBuildMachineType && other.value == value;
+      other is DeleteProjectAvatarResponseResourceConfigBuildMachineType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration {
-
   final String value;
 
-  const DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._(this.value);
+  const DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration.fromJson(String value) =>
-    DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._(value);
+  factory DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._(value);
 
   static const skipNamespaceQueue =
-    DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+      DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._(
+          'SKIP_NAMESPACE_QUEUE');
   static const waitForNamespaceQueue =
-    DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+      DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration._(
+          'WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration && other.value == value;
+      other
+          is DeleteProjectAvatarResponseResourceConfigBuildQueueConfiguration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

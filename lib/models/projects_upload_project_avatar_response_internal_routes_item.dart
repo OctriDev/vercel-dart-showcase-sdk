@@ -3,12 +3,14 @@
 
 part of 'projects_upload.dart';
 
-class UploadProjectAvatarResponseInternalRoutesItemWithStatus implements SdkJsonModel {
+class UploadProjectAvatarResponseInternalRoutesItemWithStatus
+    implements SdkJsonModel {
   final double? expiry;
   final String src;
   final double status;
 
-  const UploadProjectAvatarResponseInternalRoutesItemWithStatus({this.expiry, required this.src, required this.status});
+  const UploadProjectAvatarResponseInternalRoutesItemWithStatus(
+      {this.expiry, required this.src, required this.status});
 
   UploadProjectAvatarResponseInternalRoutesItemWithStatus Function({
     double? expiry,
@@ -20,67 +22,88 @@ class UploadProjectAvatarResponseInternalRoutesItemWithStatus implements SdkJson
     Object? expiry = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseInternalRoutesItemWithStatus(
-    expiry: identical(expiry, sdkOmittedValue) ? this.expiry : expiry as double?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double,
-  );
+  }) =>
+      UploadProjectAvatarResponseInternalRoutesItemWithStatus(
+        expiry: identical(expiry, sdkOmittedValue)
+            ? this.expiry
+            : expiry as double?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String,
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as double,
+      );
 
-  factory UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseInternalRoutesItemWithStatus(
-    expiry: (json['expiry'] as num?)?.toDouble(),
-    src: sdkRequired<String>(json['src'] as String?, 'src'),
-    status: sdkRequired<double>((json['status'] as num?)?.toDouble(), 'status'),
-  ), json);
+  factory UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseInternalRoutesItemWithStatus(
+            expiry: (json['expiry'] as num?)?.toDouble(),
+            src: sdkRequired<String>(json['src'] as String?, 'src'),
+            status: sdkRequired<double>(
+                (json['status'] as num?)?.toDouble(), 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (expiry case final value?) 'expiry': value,
-    'src': src,
-    'status': status,
-  };
+        if (expiry case final value?) 'expiry': value,
+        'src': src,
+        'status': status,
+      };
 }
 
-class UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate implements SdkJsonModel {
-  final UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction action;
+class UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate
+    implements SdkJsonModel {
+  final UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction
+      action;
 
-  const UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate({required this.action});
+  const UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate(
+      {required this.action});
 
-  UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate Function({
-    UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction action
-  }) get copyWith => _copyWith;
+  UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate Function(
+      {UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction
+          action}) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action
+                as UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction,
+      );
 
-  factory UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate(
-    action: sdkRequired<UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction>(
-      json['action'] != null
-        ? UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate(
+            action: sdkRequired<
+                UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction>(
+              json['action'] != null
+                  ? UploadProjectAvatarResponseInternalRoutesItemWithHasMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseInternalRoutesItemWithHas implements SdkJsonModel {
+class UploadProjectAvatarResponseInternalRoutesItemWithHas
+    implements SdkJsonModel {
   final List<UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem> has;
   final UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate mitigate;
   final String? src;
 
-  const UploadProjectAvatarResponseInternalRoutesItemWithHas({required this.has, required this.mitigate, this.src});
+  const UploadProjectAvatarResponseInternalRoutesItemWithHas(
+      {required this.has, required this.mitigate, this.src});
 
   UploadProjectAvatarResponseInternalRoutesItemWithHas Function({
     List<UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem> has,
@@ -92,71 +115,95 @@ class UploadProjectAvatarResponseInternalRoutesItemWithHas implements SdkJsonMod
     Object? has = sdkOmittedValue,
     Object? mitigate = sdkOmittedValue,
     Object? src = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseInternalRoutesItemWithHas(
-    has: identical(
-      has,
-      sdkOmittedValue,
-    ) ? this.has : has as List<UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem>,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    ) ? this.mitigate : mitigate as UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-  );
+  }) =>
+      UploadProjectAvatarResponseInternalRoutesItemWithHas(
+        has: identical(
+          has,
+          sdkOmittedValue,
+        )
+            ? this.has
+            : has as List<
+                UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem>,
+        mitigate: identical(
+          mitigate,
+          sdkOmittedValue,
+        )
+            ? this.mitigate
+            : mitigate
+                as UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+      );
 
-  factory UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseInternalRoutesItemWithHas(
-    has: sdkRequired<List<UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem>>(
-      (json['has'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem.fromJson(e)
-      ).toList(),
-      'has',
-    ),
-    mitigate: sdkRequired<UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate>(
-      json['mitigate'] != null ? UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate.fromJson(
-        json['mitigate'] as Map<String, dynamic>
-      ) : null,
-      'mitigate',
-    ),
-    src: json['src'] as String?,
-  ), json);
+  factory UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseInternalRoutesItemWithHas(
+            has: sdkRequired<
+                List<
+                    UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem>>(
+              (json['has'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem
+                          .fromJson(e))
+                  .toList(),
+              'has',
+            ),
+            mitigate: sdkRequired<
+                UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate>(
+              json['mitigate'] != null
+                  ? UploadProjectAvatarResponseInternalRoutesItemWithHasMitigate
+                      .fromJson(json['mitigate'] as Map<String, dynamic>)
+                  : null,
+              'mitigate',
+            ),
+            src: json['src'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'has': has.map((item) => item.toJson()).toList(),
-    'mitigate': mitigate.toJson(),
-    if (src case final value?) 'src': value,
-  };
+        'has': has.map((item) => item.toJson()).toList(),
+        'mitigate': mitigate.toJson(),
+        if (src case final value?) 'src': value,
+      };
 }
 
 sealed class UploadProjectAvatarResponseInternalRoutesItem extends SdkUnion {
   const UploadProjectAvatarResponseInternalRoutesItem();
   factory UploadProjectAvatarResponseInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseInternalRoutesItem>(json, [
+      final closest =
+          sdkClosestMember<UploadProjectAvatarResponseInternalRoutesItem>(
+              json, [
         () => UploadProjectAvatarResponseInternalRoutesItemWithStatusModel(
-          UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json)
-        ),
+            UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(
+                json)),
         () => UploadProjectAvatarResponseInternalRoutesItemWithHasModel(
-          UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json)
-        ),
+            UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UploadProjectAvatarResponseInternalRoutesItem");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseInternalRoutesItem");
   }
 }
 
 final class UploadProjectAvatarResponseInternalRoutesItemWithStatusModel
-  extends UploadProjectAvatarResponseInternalRoutesItem {
+    extends UploadProjectAvatarResponseInternalRoutesItem {
   final UploadProjectAvatarResponseInternalRoutesItemWithStatus value;
-  const UploadProjectAvatarResponseInternalRoutesItemWithStatusModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UploadProjectAvatarResponseInternalRoutesItemWithStatusModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseInternalRoutesItemWithHasModel
-  extends UploadProjectAvatarResponseInternalRoutesItem {
+    extends UploadProjectAvatarResponseInternalRoutesItem {
   final UploadProjectAvatarResponseInternalRoutesItemWithHas value;
   const UploadProjectAvatarResponseInternalRoutesItemWithHasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

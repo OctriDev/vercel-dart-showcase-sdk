@@ -4,15 +4,19 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetStorageStoresByIdResponseStoreProjectsMetadataItem implements SdkJsonModel {
-  final GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments? deployments;
+class GetStorageStoresByIdResponseStoreProjectsMetadataItem
+    implements SdkJsonModel {
+  final GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments?
+      deployments;
   final List<String> environments;
   final List<String> environmentVariables;
   final String? envVarPrefix;
-  final GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework? framework;
+  final GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework?
+      framework;
   final String id;
   final String? latestDeployment;
-  final GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive? makeEnvVarsSensitive;
+  final GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?
+      makeEnvVarsSensitive;
   final String name;
   final String projectId;
 
@@ -30,14 +34,16 @@ class GetStorageStoresByIdResponseStoreProjectsMetadataItem implements SdkJsonMo
   });
 
   GetStorageStoresByIdResponseStoreProjectsMetadataItem Function({
-    GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments? deployments,
+    GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments?
+        deployments,
     List<String> environments,
     List<String> environmentVariables,
     String? envVarPrefix,
     GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework? framework,
     String id,
     String? latestDeployment,
-    GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive? makeEnvVarsSensitive,
+    GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?
+        makeEnvVarsSensitive,
     String name,
     String projectId,
   }) get copyWith => _copyWith;
@@ -53,81 +59,109 @@ class GetStorageStoresByIdResponseStoreProjectsMetadataItem implements SdkJsonMo
     Object? makeEnvVarsSensitive = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => GetStorageStoresByIdResponseStoreProjectsMetadataItem(
-    deployments: identical(
-      deployments,
-      sdkOmittedValue,
-    ) ? this.deployments : deployments as GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments?,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    environmentVariables: identical(
-      environmentVariables,
-      sdkOmittedValue,
-    ) ? this.environmentVariables : environmentVariables as List<String>,
-    envVarPrefix: identical(envVarPrefix, sdkOmittedValue) ? this.envVarPrefix : envVarPrefix as String?,
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    latestDeployment: identical(
-      latestDeployment,
-      sdkOmittedValue,
-    ) ? this.latestDeployment : latestDeployment as String?,
-    makeEnvVarsSensitive: identical(
-      makeEnvVarsSensitive,
-      sdkOmittedValue,
-    )
-      ? this.makeEnvVarsSensitive
-      : makeEnvVarsSensitive as GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      GetStorageStoresByIdResponseStoreProjectsMetadataItem(
+        deployments: identical(
+          deployments,
+          sdkOmittedValue,
+        )
+            ? this.deployments
+            : deployments
+                as GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments?,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>,
+        environmentVariables: identical(
+          environmentVariables,
+          sdkOmittedValue,
+        )
+            ? this.environmentVariables
+            : environmentVariables as List<String>,
+        envVarPrefix: identical(envVarPrefix, sdkOmittedValue)
+            ? this.envVarPrefix
+            : envVarPrefix as String?,
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        latestDeployment: identical(
+          latestDeployment,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployment
+            : latestDeployment as String?,
+        makeEnvVarsSensitive: identical(
+          makeEnvVarsSensitive,
+          sdkOmittedValue,
+        )
+            ? this.makeEnvVarsSensitive
+            : makeEnvVarsSensitive
+                as GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory GetStorageStoresByIdResponseStoreProjectsMetadataItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetStorageStoresByIdResponseStoreProjectsMetadataItem(
-    deployments: json['deployments'] != null
-      ? GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments.fromJson(
-      json['deployments'] as Map<String, dynamic>
-    ) : null,
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    environmentVariables: sdkRequired<List<String>>(
-      (json['environmentVariables'] as List?)?.map((e) => e as String).toList(),
-      'environmentVariables',
-    ),
-    envVarPrefix: json['envVarPrefix'] as String?,
-    framework: json['framework'] != null
-      ? GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework.fromJson(json['framework'] as String)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    latestDeployment: json['latestDeployment'] as String?,
-    makeEnvVarsSensitive: json['makeEnvVarsSensitive'] != null
-      ? GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive.fromJson(json['makeEnvVarsSensitive'] as bool)
-      : null,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory GetStorageStoresByIdResponseStoreProjectsMetadataItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetStorageStoresByIdResponseStoreProjectsMetadataItem(
+            deployments: json['deployments'] != null
+                ? GetStorageStoresByIdResponseStoreProjectsMetadataItemDeployments
+                    .fromJson(json['deployments'] as Map<String, dynamic>)
+                : null,
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            environmentVariables: sdkRequired<List<String>>(
+              (json['environmentVariables'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'environmentVariables',
+            ),
+            envVarPrefix: json['envVarPrefix'] as String?,
+            framework: json['framework'] != null
+                ? GetStorageStoresByIdResponseStoreProjectsMetadataItemFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            latestDeployment: json['latestDeployment'] as String?,
+            makeEnvVarsSensitive: json['makeEnvVarsSensitive'] != null
+                ? GetStorageStoresByIdResponseStoreProjectsMetadataItemMakeEnvVarsSensitive
+                    .fromJson(json['makeEnvVarsSensitive'] as bool)
+                : null,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deployments case final value?) 'deployments': value.toJson(),
-    'environments': environments,
-    'environmentVariables': environmentVariables,
-    'envVarPrefix': envVarPrefix,
-    if (framework case final value?) 'framework': value.toJson(),
-    'id': id,
-    if (latestDeployment case final value?) 'latestDeployment': value,
-    if (makeEnvVarsSensitive case final value?) 'makeEnvVarsSensitive': value.toJson(),
-    'name': name,
-    'projectId': projectId,
-  };
+        if (deployments case final value?) 'deployments': value.toJson(),
+        'environments': environments,
+        'environmentVariables': environmentVariables,
+        'envVarPrefix': envVarPrefix,
+        if (framework case final value?) 'framework': value.toJson(),
+        'id': id,
+        if (latestDeployment case final value?) 'latestDeployment': value,
+        if (makeEnvVarsSensitive case final value?)
+          'makeEnvVarsSensitive': value.toJson(),
+        'name': name,
+        'projectId': projectId,
+      };
 }
 
 class GetStorageStoresByIdResponseStore implements SdkJsonModel {
   final GetStorageStoresByIdResponseStoreProjectFilter? projectFilter;
-  final List<GetStorageStoresByIdResponseStoreProjectsMetadataItem> projectsMetadata;
+  final List<GetStorageStoresByIdResponseStoreProjectsMetadataItem>
+      projectsMetadata;
   final GetStorageStoresByIdResponseStoreStatus? status;
   final double? totalConnectedProjects;
   final GetStorageStoresByIdResponseStoreUsageQuotaExceeded usageQuotaExceeded;
@@ -142,7 +176,8 @@ class GetStorageStoresByIdResponseStore implements SdkJsonModel {
 
   GetStorageStoresByIdResponseStore Function({
     GetStorageStoresByIdResponseStoreProjectFilter? projectFilter,
-    List<GetStorageStoresByIdResponseStoreProjectsMetadataItem> projectsMetadata,
+    List<GetStorageStoresByIdResponseStoreProjectsMetadataItem>
+        projectsMetadata,
     GetStorageStoresByIdResponseStoreStatus? status,
     double? totalConnectedProjects,
     GetStorageStoresByIdResponseStoreUsageQuotaExceeded usageQuotaExceeded,
@@ -154,55 +189,83 @@ class GetStorageStoresByIdResponseStore implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? totalConnectedProjects = sdkOmittedValue,
     Object? usageQuotaExceeded = sdkOmittedValue,
-  }) => GetStorageStoresByIdResponseStore(
-    projectFilter: identical(
-      projectFilter,
-      sdkOmittedValue,
-    ) ? this.projectFilter : projectFilter as GetStorageStoresByIdResponseStoreProjectFilter?,
-    projectsMetadata: identical(
-      projectsMetadata,
-      sdkOmittedValue,
-    ) ? this.projectsMetadata : projectsMetadata as List<GetStorageStoresByIdResponseStoreProjectsMetadataItem>,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetStorageStoresByIdResponseStoreStatus?,
-    totalConnectedProjects: identical(
-      totalConnectedProjects,
-      sdkOmittedValue,
-    ) ? this.totalConnectedProjects : totalConnectedProjects as double?,
-    usageQuotaExceeded: identical(
-      usageQuotaExceeded,
-      sdkOmittedValue,
-    ) ? this.usageQuotaExceeded : usageQuotaExceeded as GetStorageStoresByIdResponseStoreUsageQuotaExceeded,
-  );
+  }) =>
+      GetStorageStoresByIdResponseStore(
+        projectFilter: identical(
+          projectFilter,
+          sdkOmittedValue,
+        )
+            ? this.projectFilter
+            : projectFilter as GetStorageStoresByIdResponseStoreProjectFilter?,
+        projectsMetadata: identical(
+          projectsMetadata,
+          sdkOmittedValue,
+        )
+            ? this.projectsMetadata
+            : projectsMetadata
+                as List<GetStorageStoresByIdResponseStoreProjectsMetadataItem>,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetStorageStoresByIdResponseStoreStatus?,
+        totalConnectedProjects: identical(
+          totalConnectedProjects,
+          sdkOmittedValue,
+        )
+            ? this.totalConnectedProjects
+            : totalConnectedProjects as double?,
+        usageQuotaExceeded: identical(
+          usageQuotaExceeded,
+          sdkOmittedValue,
+        )
+            ? this.usageQuotaExceeded
+            : usageQuotaExceeded
+                as GetStorageStoresByIdResponseStoreUsageQuotaExceeded,
+      );
 
-  factory GetStorageStoresByIdResponseStore.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetStorageStoresByIdResponseStore(
-    projectFilter: json['projectFilter'] != null ? GetStorageStoresByIdResponseStoreProjectFilter.fromJson(
-      json['projectFilter'] as Map<String, dynamic>
-    ) : null,
-    projectsMetadata: sdkRequired<List<GetStorageStoresByIdResponseStoreProjectsMetadataItem>>(
-      (json['projectsMetadata'] as List?)?.map(
-        (e) => GetStorageStoresByIdResponseStoreProjectsMetadataItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'projectsMetadata',
-    ),
-    status: json['status'] != null ? GetStorageStoresByIdResponseStoreStatus.fromJson(json['status'] as String) : null,
-    totalConnectedProjects: (json['totalConnectedProjects'] as num?)?.toDouble(),
-    usageQuotaExceeded: sdkRequired<GetStorageStoresByIdResponseStoreUsageQuotaExceeded>(
-      json['usageQuotaExceeded'] != null
-        ? GetStorageStoresByIdResponseStoreUsageQuotaExceeded.fromJson(json['usageQuotaExceeded'] as bool)
-        : null,
-      'usageQuotaExceeded',
-    ),
-  ), json);
+  factory GetStorageStoresByIdResponseStore.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetStorageStoresByIdResponseStore(
+            projectFilter: json['projectFilter'] != null
+                ? GetStorageStoresByIdResponseStoreProjectFilter.fromJson(
+                    json['projectFilter'] as Map<String, dynamic>)
+                : null,
+            projectsMetadata: sdkRequired<
+                List<GetStorageStoresByIdResponseStoreProjectsMetadataItem>>(
+              (json['projectsMetadata'] as List?)
+                  ?.map((e) =>
+                      GetStorageStoresByIdResponseStoreProjectsMetadataItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'projectsMetadata',
+            ),
+            status: json['status'] != null
+                ? GetStorageStoresByIdResponseStoreStatus.fromJson(
+                    json['status'] as String)
+                : null,
+            totalConnectedProjects:
+                (json['totalConnectedProjects'] as num?)?.toDouble(),
+            usageQuotaExceeded: sdkRequired<
+                GetStorageStoresByIdResponseStoreUsageQuotaExceeded>(
+              json['usageQuotaExceeded'] != null
+                  ? GetStorageStoresByIdResponseStoreUsageQuotaExceeded
+                      .fromJson(json['usageQuotaExceeded'] as bool)
+                  : null,
+              'usageQuotaExceeded',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (projectFilter case final value?) 'projectFilter': value.toJson(),
-    'projectsMetadata': projectsMetadata.map((item) => item.toJson()).toList(),
-    'status': status?.toJson(),
-    if (totalConnectedProjects case final value?) 'totalConnectedProjects': value,
-    'usageQuotaExceeded': usageQuotaExceeded.toJson(),
-  };
+        if (projectFilter case final value?) 'projectFilter': value.toJson(),
+        'projectsMetadata':
+            projectsMetadata.map((item) => item.toJson()).toList(),
+        'status': status?.toJson(),
+        if (totalConnectedProjects case final value?)
+          'totalConnectedProjects': value,
+        'usageQuotaExceeded': usageQuotaExceeded.toJson(),
+      };
 }
 
 class GetStorageStoresByIdResponse implements SdkJsonModel {
@@ -210,24 +273,33 @@ class GetStorageStoresByIdResponse implements SdkJsonModel {
 
   const GetStorageStoresByIdResponse({required this.store});
 
-  GetStorageStoresByIdResponse Function({GetStorageStoresByIdResponseStore store}) get copyWith => _copyWith;
+  GetStorageStoresByIdResponse Function(
+      {GetStorageStoresByIdResponseStore store}) get copyWith => _copyWith;
 
-  GetStorageStoresByIdResponse _copyWith({Object? store = sdkOmittedValue}) => GetStorageStoresByIdResponse(
-    store: identical(store, sdkOmittedValue) ? this.store : store as GetStorageStoresByIdResponseStore,
-  );
+  GetStorageStoresByIdResponse _copyWith({Object? store = sdkOmittedValue}) =>
+      GetStorageStoresByIdResponse(
+        store: identical(store, sdkOmittedValue)
+            ? this.store
+            : store as GetStorageStoresByIdResponseStore,
+      );
 
   factory GetStorageStoresByIdResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetStorageStoresByIdResponse(
-    store: sdkRequired<GetStorageStoresByIdResponseStore>(
-      json['store'] != null ? GetStorageStoresByIdResponseStore.fromJson(json['store'] as Map<String, dynamic>) : null,
-      'store',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetStorageStoresByIdResponse(
+            store: sdkRequired<GetStorageStoresByIdResponseStore>(
+              json['store'] != null
+                  ? GetStorageStoresByIdResponseStore.fromJson(
+                      json['store'] as Map<String, dynamic>)
+                  : null,
+              'store',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'store': store.toJson(),
-  };
+        'store': store.toJson(),
+      };
 }
 
 class CreateStorageStoresBlobRequestBody implements SdkJsonModel {
@@ -236,7 +308,8 @@ class CreateStorageStoresBlobRequestBody implements SdkJsonModel {
   final CreateStorageStoresBlobRequestBodyAccess? access;
   final String? projectId;
 
-  const CreateStorageStoresBlobRequestBody({required this.name, this.region, this.access, this.projectId});
+  const CreateStorageStoresBlobRequestBody(
+      {required this.name, this.region, this.access, this.projectId});
 
   CreateStorageStoresBlobRequestBody Function({
     String name,
@@ -250,36 +323,54 @@ class CreateStorageStoresBlobRequestBody implements SdkJsonModel {
     Object? region = sdkOmittedValue,
     Object? access = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => CreateStorageStoresBlobRequestBody(
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    region: identical(region, sdkOmittedValue) ? this.region : region as CreateStorageStoresBlobRequestBodyRegion?,
-    access: identical(access, sdkOmittedValue) ? this.access : access as CreateStorageStoresBlobRequestBodyAccess?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-  );
+  }) =>
+      CreateStorageStoresBlobRequestBody(
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as CreateStorageStoresBlobRequestBodyRegion?,
+        access: identical(access, sdkOmittedValue)
+            ? this.access
+            : access as CreateStorageStoresBlobRequestBodyAccess?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+      );
 
-  factory CreateStorageStoresBlobRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateStorageStoresBlobRequestBody(
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    region: json['region'] != null ? CreateStorageStoresBlobRequestBodyRegion.fromJson(json['region'] as String) : null,
-    access: json['access'] != null ? CreateStorageStoresBlobRequestBodyAccess.fromJson(json['access'] as String) : null,
-    projectId: json['projectId'] as String?,
-  ), json);
+  factory CreateStorageStoresBlobRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateStorageStoresBlobRequestBody(
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            region: json['region'] != null
+                ? CreateStorageStoresBlobRequestBodyRegion.fromJson(
+                    json['region'] as String)
+                : null,
+            access: json['access'] != null
+                ? CreateStorageStoresBlobRequestBodyAccess.fromJson(
+                    json['access'] as String)
+                : null,
+            projectId: json['projectId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'name': name,
-    if (region case final value?) 'region': value.toJson(),
-    if (access case final value?) 'access': value.toJson(),
-    if (projectId case final value?) 'projectId': value,
-  };
+        'name': name,
+        if (region case final value?) 'region': value.toJson(),
+        if (access case final value?) 'access': value.toJson(),
+        if (projectId case final value?) 'projectId': value,
+      };
 }
 
-class CreateStorageStoresBlobResponseStoreProjectFilterGit implements SdkJsonModel {
+class CreateStorageStoresBlobResponseStoreProjectFilterGit
+    implements SdkJsonModel {
   final List<String>? owners;
   final CreateStorageStoresBlobResponseStoreProjectFilterGitProviders providers;
   final List<String>? repos;
 
-  const CreateStorageStoresBlobResponseStoreProjectFilterGit({this.owners, required this.providers, this.repos});
+  const CreateStorageStoresBlobResponseStoreProjectFilterGit(
+      {this.owners, required this.providers, this.repos});
 
   CreateStorageStoresBlobResponseStoreProjectFilterGit Function({
     List<String>? owners,
@@ -291,64 +382,85 @@ class CreateStorageStoresBlobResponseStoreProjectFilterGit implements SdkJsonMod
     Object? owners = sdkOmittedValue,
     Object? providers = sdkOmittedValue,
     Object? repos = sdkOmittedValue,
-  }) => CreateStorageStoresBlobResponseStoreProjectFilterGit(
-    owners: identical(owners, sdkOmittedValue) ? this.owners : owners as List<String>?,
-    providers: identical(
-      providers,
-      sdkOmittedValue,
-    ) ? this.providers : providers as CreateStorageStoresBlobResponseStoreProjectFilterGitProviders,
-    repos: identical(repos, sdkOmittedValue) ? this.repos : repos as List<String>?,
-  );
+  }) =>
+      CreateStorageStoresBlobResponseStoreProjectFilterGit(
+        owners: identical(owners, sdkOmittedValue)
+            ? this.owners
+            : owners as List<String>?,
+        providers: identical(
+          providers,
+          sdkOmittedValue,
+        )
+            ? this.providers
+            : providers
+                as CreateStorageStoresBlobResponseStoreProjectFilterGitProviders,
+        repos: identical(repos, sdkOmittedValue)
+            ? this.repos
+            : repos as List<String>?,
+      );
 
-  factory CreateStorageStoresBlobResponseStoreProjectFilterGit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateStorageStoresBlobResponseStoreProjectFilterGit(
-    owners: (json['owners'] as List?)?.map((e) => e as String).toList(),
-    providers: sdkRequired<CreateStorageStoresBlobResponseStoreProjectFilterGitProviders>(
-      json['providers'] != null
-        ? CreateStorageStoresBlobResponseStoreProjectFilterGitProviders.fromJson(json['providers'])
-        : null,
-      'providers',
-    ),
-    repos: (json['repos'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory CreateStorageStoresBlobResponseStoreProjectFilterGit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateStorageStoresBlobResponseStoreProjectFilterGit(
+            owners: (json['owners'] as List?)?.map((e) => e as String).toList(),
+            providers: sdkRequired<
+                CreateStorageStoresBlobResponseStoreProjectFilterGitProviders>(
+              json['providers'] != null
+                  ? CreateStorageStoresBlobResponseStoreProjectFilterGitProviders
+                      .fromJson(json['providers'])
+                  : null,
+              'providers',
+            ),
+            repos: (json['repos'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (owners case final value?) 'owners': value,
-    'providers': providers.toJson(),
-    if (repos case final value?) 'repos': value,
-  };
+        if (owners case final value?) 'owners': value,
+        'providers': providers.toJson(),
+        if (repos case final value?) 'repos': value,
+      };
 }
 
-class CreateStorageStoresBlobResponseStoreProjectFilter implements SdkJsonModel {
+class CreateStorageStoresBlobResponseStoreProjectFilter
+    implements SdkJsonModel {
   final CreateStorageStoresBlobResponseStoreProjectFilterGit? git;
 
   const CreateStorageStoresBlobResponseStoreProjectFilter({this.git});
 
-  CreateStorageStoresBlobResponseStoreProjectFilter Function({
-    CreateStorageStoresBlobResponseStoreProjectFilterGit? git
-  }) get copyWith => _copyWith;
+  CreateStorageStoresBlobResponseStoreProjectFilter Function(
+          {CreateStorageStoresBlobResponseStoreProjectFilterGit? git})
+      get copyWith => _copyWith;
 
   CreateStorageStoresBlobResponseStoreProjectFilter _copyWith(
-    {Object? git = sdkOmittedValue}
-  ) => CreateStorageStoresBlobResponseStoreProjectFilter(
-    git: identical(git, sdkOmittedValue) ? this.git : git as CreateStorageStoresBlobResponseStoreProjectFilterGit?,
-  );
+          {Object? git = sdkOmittedValue}) =>
+      CreateStorageStoresBlobResponseStoreProjectFilter(
+        git: identical(git, sdkOmittedValue)
+            ? this.git
+            : git as CreateStorageStoresBlobResponseStoreProjectFilterGit?,
+      );
 
-  factory CreateStorageStoresBlobResponseStoreProjectFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateStorageStoresBlobResponseStoreProjectFilter(
-    git: json['git'] != null
-      ? CreateStorageStoresBlobResponseStoreProjectFilterGit.fromJson(json['git'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory CreateStorageStoresBlobResponseStoreProjectFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateStorageStoresBlobResponseStoreProjectFilter(
+            git: json['git'] != null
+                ? CreateStorageStoresBlobResponseStoreProjectFilterGit.fromJson(
+                    json['git'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (git case final value?) 'git': value.toJson(),
-  };
+        if (git case final value?) 'git': value.toJson(),
+      };
 }
 
-class CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem implements SdkJsonModel {
+class CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem
+    implements SdkJsonModel {
   final List<String> environments;
   final String slug;
 
@@ -357,38 +469,50 @@ class CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActions
     required this.slug,
   });
 
-  CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem Function({
+  CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem
+      Function({
     List<String> environments,
     String slug,
   }) get copyWith => _copyWith;
 
-  CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem _copyWith({
+  CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem
+      _copyWith({
     Object? environments = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem(
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+          CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem(
+            environments: identical(environments, sdkOmittedValue)
+                ? this.environments
+                : environments as List<String>,
+            slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+          );
 
-  factory CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem(
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem(
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environments': environments,
-    'slug': slug,
-  };
+        'environments': environments,
+        'slug': slug,
+      };
 }
 
-class CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments implements SdkJsonModel {
-  final List<CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem> actions;
-  final CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired required_;
+class CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments
+    implements SdkJsonModel {
+  final List<
+          CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem>
+      actions;
+  final CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired
+      required_;
 
   const CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments({
     required this.actions,
@@ -396,43 +520,62 @@ class CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments implem
   });
 
   CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments Function({
-    List<CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem> actions,
-    CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired required_,
+    List<CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem>
+        actions,
+    CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired
+        required_,
   }) get copyWith => _copyWith;
 
-  CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments _copyWith({
+  CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments
+      _copyWith({
     Object? actions = sdkOmittedValue,
     Object? required_ = sdkOmittedValue,
-  }) => CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments(
-    actions: identical(
-      actions,
-      sdkOmittedValue,
-    ) ? this.actions : actions as List<CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem>,
-    required_: identical(
-      required_,
-      sdkOmittedValue,
-    ) ? this.required_ : required_ as CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired,
-  );
+  }) =>
+          CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments(
+            actions: identical(
+              actions,
+              sdkOmittedValue,
+            )
+                ? this.actions
+                : actions as List<
+                    CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem>,
+            required_: identical(
+              required_,
+              sdkOmittedValue,
+            )
+                ? this.required_
+                : required_
+                    as CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired,
+          );
 
-  factory CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments(
-    actions: sdkRequired<List<CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem>>(
-      (json['actions'] as List?)?.map(
-        (e) => CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'actions',
-    ),
-    required_: sdkRequired<CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired>(
-      json['required'] != null
-        ? CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired.fromJson(json['required'] as bool)
-        : null,
-      'required',
-    ),
-  ), json);
+  factory CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeployments(
+            actions: sdkRequired<
+                List<
+                    CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem>>(
+              (json['actions'] as List?)
+                  ?.map((e) =>
+                      CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsActionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'actions',
+            ),
+            required_: sdkRequired<
+                CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired>(
+              json['required'] != null
+                  ? CreateStorageStoresBlobResponseStoreProjectsMetadataItemDeploymentsRequired
+                      .fromJson(json['required'] as bool)
+                  : null,
+              'required',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actions': actions.map((item) => item.toJson()).toList(),
-    'required': required_.toJson(),
-  };
+        'actions': actions.map((item) => item.toJson()).toList(),
+        'required': required_.toJson(),
+      };
 }

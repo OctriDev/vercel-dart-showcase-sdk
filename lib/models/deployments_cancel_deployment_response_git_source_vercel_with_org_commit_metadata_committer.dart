@@ -3,7 +3,8 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter implements SdkJsonModel {
+class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter
+    implements SdkJsonModel {
   final String date;
   final String email;
   final String name;
@@ -14,40 +15,51 @@ class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter impl
     required this.name,
   });
 
-  CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter Function({
+  CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter
+      Function({
     String date,
     String email,
     String name,
   }) get copyWith => _copyWith;
 
-  CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter _copyWith({
+  CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter
+      _copyWith({
     Object? date = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter(
-    date: identical(date, sdkOmittedValue) ? this.date : date as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+          CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter(
+            date: identical(date, sdkOmittedValue) ? this.date : date as String,
+            email: identical(email, sdkOmittedValue)
+                ? this.email
+                : email as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+          );
 
-  factory CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter(
-    date: sdkRequired<String>(json['date'] as String?, 'date'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter(
+            date: sdkRequired<String>(json['date'] as String?, 'date'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'date': date,
-    'email': email,
-    'name': name,
-  };
+        'date': date,
+        'email': email,
+        'name': name,
+      };
 }
 
-class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata implements SdkJsonModel {
-  final CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor author;
-  final CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter committer;
+class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata
+    implements SdkJsonModel {
+  final CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor
+      author;
+  final CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter
+      committer;
   final String message;
 
   const CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata({
@@ -58,7 +70,8 @@ class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata implements Sd
 
   CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata Function({
     CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor author,
-    CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter committer,
+    CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter
+        committer,
     String message,
   }) get copyWith => _copyWith;
 
@@ -66,45 +79,62 @@ class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata implements Sd
     Object? author = sdkOmittedValue,
     Object? committer = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata(
-    author: identical(
-      author,
-      sdkOmittedValue,
-    ) ? this.author : author as CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor,
-    committer: identical(
-      committer,
-      sdkOmittedValue,
-    ) ? this.committer : committer as CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata(
+        author: identical(
+          author,
+          sdkOmittedValue,
+        )
+            ? this.author
+            : author
+                as CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor,
+        committer: identical(
+          committer,
+          sdkOmittedValue,
+        )
+            ? this.committer
+            : committer
+                as CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata(
-    author: sdkRequired<CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor>(
-      json['author'] != null
-        ? CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor.fromJson(json['author'] as Map<String, dynamic>)
-        : null,
-      'author',
-    ),
-    committer: sdkRequired<CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter>(
-      json['committer'] != null ? CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter.fromJson(
-        json['committer'] as Map<String, dynamic>
-      ) : null,
-      'committer',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata(
+            author: sdkRequired<
+                CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor>(
+              json['author'] != null
+                  ? CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataAuthor
+                      .fromJson(json['author'] as Map<String, dynamic>)
+                  : null,
+              'author',
+            ),
+            committer: sdkRequired<
+                CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter>(
+              json['committer'] != null
+                  ? CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter
+                      .fromJson(json['committer'] as Map<String, dynamic>)
+                  : null,
+              'committer',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'author': author.toJson(),
-    'committer': committer.toJson(),
-    'message': message,
-  };
+        'author': author.toJson(),
+        'committer': committer.toJson(),
+        'message': message,
+      };
 }
 
 class CancelDeploymentResponseGitSourceVercelWithOrg implements SdkJsonModel {
-  final CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata? commitMetadata;
+  final CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata?
+      commitMetadata;
   final String org;
   final String ref;
   final String repo;
@@ -125,7 +155,8 @@ class CancelDeploymentResponseGitSourceVercelWithOrg implements SdkJsonModel {
   });
 
   CancelDeploymentResponseGitSourceVercelWithOrg Function({
-    CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata? commitMetadata,
+    CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata?
+        commitMetadata,
     String org,
     String ref,
     String repo,
@@ -144,52 +175,70 @@ class CancelDeploymentResponseGitSourceVercelWithOrg implements SdkJsonModel {
     Object? repoPushedAt = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceVercelWithOrg(
-    commitMetadata: identical(
-      commitMetadata,
-      sdkOmittedValue,
-    ) ? this.commitMetadata : commitMetadata as CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata?,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPushedAt: identical(repoPushedAt, sdkOmittedValue) ? this.repoPushedAt : repoPushedAt as double?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitSourceVercelWithOrgType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceVercelWithOrg(
+        commitMetadata: identical(
+          commitMetadata,
+          sdkOmittedValue,
+        )
+            ? this.commitMetadata
+            : commitMetadata
+                as CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata?,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPushedAt: identical(repoPushedAt, sdkOmittedValue)
+            ? this.repoPushedAt
+            : repoPushedAt as double?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitSourceVercelWithOrgType,
+      );
 
-  factory CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceVercelWithOrg(
-    commitMetadata: json['commitMetadata'] != null
-      ? CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata.fromJson(
-      json['commitMetadata'] as Map<String, dynamic>
-    ) : null,
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: json['repoId'] as String?,
-    repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceVercelWithOrgType>(
-      json['type'] != null ? CancelDeploymentResponseGitSourceVercelWithOrgType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceVercelWithOrg(
+            commitMetadata: json['commitMetadata'] != null
+                ? CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadata
+                    .fromJson(json['commitMetadata'] as Map<String, dynamic>)
+                : null,
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: json['repoId'] as String?,
+            repoPushedAt: (json['repoPushedAt'] as num?)?.toDouble(),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type:
+                sdkRequired<CancelDeploymentResponseGitSourceVercelWithOrgType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceVercelWithOrgType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
-    'org': org,
-    'ref': ref,
-    'repo': repo,
-    if (repoId case final value?) 'repoId': value,
-    if (repoPushedAt case final value?) 'repoPushedAt': value,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        if (commitMetadata case final value?) 'commitMetadata': value.toJson(),
+        'org': org,
+        'ref': ref,
+        'repo': repo,
+        if (repoId case final value?) 'repoId': value,
+        if (repoPushedAt case final value?) 'repoPushedAt': value,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
-class CancelDeploymentResponseGitSourceCursorOriginWithOwner implements SdkJsonModel {
+class CancelDeploymentResponseGitSourceCursorOriginWithOwner
+    implements SdkJsonModel {
   final String owner;
   final String ref;
   final String repo;
@@ -222,197 +271,239 @@ class CancelDeploymentResponseGitSourceCursorOriginWithOwner implements SdkJsonM
     Object? repoId = sdkOmittedValue,
     Object? sha = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitSourceCursorOriginWithOwner(
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CancelDeploymentResponseGitSourceCursorOriginWithOwnerType,
-  );
+  }) =>
+      CancelDeploymentResponseGitSourceCursorOriginWithOwner(
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ref: identical(ref, sdkOmittedValue) ? this.ref : ref as String,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as CancelDeploymentResponseGitSourceCursorOriginWithOwnerType,
+      );
 
-  factory CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitSourceCursorOriginWithOwner(
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
-    type: sdkRequired<CancelDeploymentResponseGitSourceCursorOriginWithOwnerType>(
-      json['type'] != null
-        ? CancelDeploymentResponseGitSourceCursorOriginWithOwnerType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitSourceCursorOriginWithOwner(
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ref: sdkRequired<String>(json['ref'] as String?, 'ref'),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            sha: sdkRequired<String>(json['sha'] as String?, 'sha'),
+            type: sdkRequired<
+                CancelDeploymentResponseGitSourceCursorOriginWithOwnerType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitSourceCursorOriginWithOwnerType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'owner': owner,
-    'ref': ref,
-    'repo': repo,
-    'repoId': repoId,
-    'sha': sha,
-    'type': type.toJson(),
-  };
+        'owner': owner,
+        'ref': ref,
+        'repo': repo,
+        'repoId': repoId,
+        'sha': sha,
+        'type': type.toJson(),
+      };
 }
 
 sealed class CancelDeploymentResponseGitSource extends SdkUnion {
   const CancelDeploymentResponseGitSource();
   factory CancelDeploymentResponseGitSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CancelDeploymentResponseGitSource>(json, [
-        () => CancelDeploymentResponseGitSourceGithubModel(CancelDeploymentResponseGitSourceGithub.fromJson(json)),
+      final closest =
+          sdkClosestMember<CancelDeploymentResponseGitSource>(json, [
+        () => CancelDeploymentResponseGitSourceGithubModel(
+            CancelDeploymentResponseGitSourceGithub.fromJson(json)),
         () => CancelDeploymentResponseGitSourceGithubWithOrgModel(
-          CancelDeploymentResponseGitSourceGithubWithOrg.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubWithOrg.fromJson(json)),
         () => CancelDeploymentResponseGitSourceGithubCustomHostModel(
-          CancelDeploymentResponseGitSourceGithubCustomHost.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubCustomHost.fromJson(json)),
         () => CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel(
-          CancelDeploymentResponseGitSourceGithubCustomHostWithOrg.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubCustomHostWithOrg.fromJson(
+                json)),
         () => CancelDeploymentResponseGitSourceGithubLimitedModel(
-          CancelDeploymentResponseGitSourceGithubLimited.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubLimited.fromJson(json)),
         () => CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel(
-          CancelDeploymentResponseGitSourceGithubLimitedWithOrg.fromJson(json)
-        ),
-        () => CancelDeploymentResponseGitSourceGitlabModel(CancelDeploymentResponseGitSourceGitlab.fromJson(json)),
+            CancelDeploymentResponseGitSourceGithubLimitedWithOrg.fromJson(
+                json)),
+        () => CancelDeploymentResponseGitSourceGitlabModel(
+            CancelDeploymentResponseGitSourceGitlab.fromJson(json)),
         () => CancelDeploymentResponseGitSourceBitbucketModel(
-          CancelDeploymentResponseGitSourceBitbucket.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceBitbucket.fromJson(json)),
         () => CancelDeploymentResponseGitSourceBitbucketWithOwnerModel(
-          CancelDeploymentResponseGitSourceBitbucketWithOwner.fromJson(json)
-        ),
-        () => CancelDeploymentResponseGitSourceVercelModel(CancelDeploymentResponseGitSourceVercel.fromJson(json)),
+            CancelDeploymentResponseGitSourceBitbucketWithOwner.fromJson(json)),
+        () => CancelDeploymentResponseGitSourceVercelModel(
+            CancelDeploymentResponseGitSourceVercel.fromJson(json)),
         () => CancelDeploymentResponseGitSourceCursorOriginModel(
-          CancelDeploymentResponseGitSourceCursorOrigin.fromJson(json)
-        ),
-        () => CancelDeploymentResponseGitSourceCustomModel(CancelDeploymentResponseGitSourceCustom.fromJson(json)),
+            CancelDeploymentResponseGitSourceCursorOrigin.fromJson(json)),
+        () => CancelDeploymentResponseGitSourceCustomModel(
+            CancelDeploymentResponseGitSourceCustom.fromJson(json)),
         () => CancelDeploymentResponseGitSourceGithubWithRefModel(
-          CancelDeploymentResponseGitSourceGithubWithRef.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubWithRef.fromJson(json)),
         () => CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(
-          CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(
+                json)),
         () => CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(
-          CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(
+                json)),
         () => CancelDeploymentResponseGitSourceGitlabWithRefModel(
-          CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(json)),
         () => CancelDeploymentResponseGitSourceBitbucketWithRefModel(
-          CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(json)),
         () => CancelDeploymentResponseGitSourceVercelWithOrgModel(
-          CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(json)),
         () => CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel(
-          CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(json)
-        ),
+            CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CancelDeploymentResponseGitSource");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseGitSource");
   }
 }
 
-final class CancelDeploymentResponseGitSourceGithubModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithub value;
   const CancelDeploymentResponseGitSourceGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubWithOrgModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubWithOrgModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubWithOrg value;
   const CancelDeploymentResponseGitSourceGithubWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubCustomHostModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubCustomHostModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubCustomHost value;
   const CancelDeploymentResponseGitSourceGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubCustomHostWithOrg value;
-  const CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubLimitedModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubLimitedModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubLimited value;
   const CancelDeploymentResponseGitSourceGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubLimitedWithOrg value;
   const CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGitlabModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGitlabModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGitlab value;
   const CancelDeploymentResponseGitSourceGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceBitbucketModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceBitbucketModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceBitbucket value;
   const CancelDeploymentResponseGitSourceBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceBitbucketWithOwnerModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceBitbucketWithOwnerModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceBitbucketWithOwner value;
   const CancelDeploymentResponseGitSourceBitbucketWithOwnerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceVercelModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceVercelModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceVercel value;
   const CancelDeploymentResponseGitSourceVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceCursorOriginModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceCursorOriginModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceCursorOrigin value;
   const CancelDeploymentResponseGitSourceCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceCustomModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceCustomModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceCustom value;
   const CancelDeploymentResponseGitSourceCustomModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubWithRef value;
   const CancelDeploymentResponseGitSourceGithubWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubCustomHostWithRef value;
-  const CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGithubLimitedWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGithubLimitedWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubLimitedWithRef value;
   const CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CancelDeploymentResponseGitSourceGitlabWithRefModel extends CancelDeploymentResponseGitSource {
+final class CancelDeploymentResponseGitSourceGitlabWithRefModel
+    extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGitlabWithRef value;
   const CancelDeploymentResponseGitSourceGitlabWithRefModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

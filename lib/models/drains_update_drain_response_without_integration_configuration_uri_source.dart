@@ -3,59 +3,80 @@
 
 part of 'drains_update.dart';
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed implements SdkJsonModel {
+class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed
+    implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor? defaultFor;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind kind;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor?
+      defaultFor;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind
+      kind;
 
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed({this.defaultFor, required this.kind});
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed(
+      {this.defaultFor, required this.kind});
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed Function({
-    UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor? defaultFor,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind kind,
+  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed
+      Function({
+    UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor?
+        defaultFor,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind
+        kind,
   }) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed _copyWith({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed
+      _copyWith({
     Object? defaultFor = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed(
-    defaultFor: identical(
-      defaultFor,
-      sdkOmittedValue,
-    )
-      ? this.defaultFor
-      : defaultFor as UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor?,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind,
-  );
+  }) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed(
+            defaultFor: identical(
+              defaultFor,
+              sdkOmittedValue,
+            )
+                ? this.defaultFor
+                : defaultFor
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor?,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed(
-    defaultFor: json['defaultFor'] != null
-      ? UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor.fromJson(json['defaultFor'] as String)
-      : null,
-    kind: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind>(
-      json['kind'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed(
+            defaultFor: json['defaultFor'] != null
+                ? UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedDefaultFor
+                    .fromJson(json['defaultFor'] as String)
+                : null,
+            kind: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind>(
+              json['kind'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (defaultFor case final value?) 'defaultFor': value.toJson(),
-    'kind': kind.toJson(),
-  };
+        if (defaultFor case final value?) 'defaultFor': value.toJson(),
+        'kind': kind.toJson(),
+      };
 }
 
-class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration implements SdkJsonModel {
+class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration
+    implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
   final String integrationId;
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind kind;
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind
+      kind;
   final String? resourceId;
 
   const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration({
@@ -66,92 +87,125 @@ class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration imp
     this.resourceId,
   });
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration Function({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration
+      Function({
     String? externalResourceId,
     String integrationConfigurationId,
     String integrationId,
-    UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind kind,
+    UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind
+        kind,
     String? resourceId,
   }) get copyWith => _copyWith;
 
-  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration _copyWith({
+  UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration
+      _copyWith({
     Object? externalResourceId = sdkOmittedValue,
     Object? integrationConfigurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String?,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-  );
+  }) =>
+          UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(
+            externalResourceId: identical(
+              externalResourceId,
+              sdkOmittedValue,
+            )
+                ? this.externalResourceId
+                : externalResourceId as String?,
+            integrationConfigurationId: identical(
+              integrationConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.integrationConfigurationId
+                : integrationConfigurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            kind: identical(
+              kind,
+              sdkOmittedValue,
+            )
+                ? this.kind
+                : kind
+                    as UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind,
+            resourceId: identical(resourceId, sdkOmittedValue)
+                ? this.resourceId
+                : resourceId as String?,
+          );
 
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(
-    externalResourceId: json['externalResourceId'] as String?,
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    kind: sdkRequired<UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind>(
-      json['kind'] != null
-        ? UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    resourceId: json['resourceId'] as String?,
-  ), json);
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(
+            externalResourceId: json['externalResourceId'] as String?,
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            kind: sdkRequired<
+                UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind>(
+              json['kind'] != null
+                  ? UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegrationKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            resourceId: json['resourceId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalResourceId case final value?) 'externalResourceId': value,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'kind': kind.toJson(),
-    if (resourceId case final value?) 'resourceId': value,
-  };
+        if (externalResourceId case final value?) 'externalResourceId': value,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'kind': kind.toJson(),
+        if (resourceId case final value?) 'resourceId': value,
+      };
 }
 
-sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriSource extends SdkUnion {
+sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriSource
+    extends SdkUnion {
   const UpdateDrainResponseWithoutIntegrationConfigurationUriSource();
-  factory UpdateDrainResponseWithoutIntegrationConfigurationUriSource.fromJson(Object? json) {
+  factory UpdateDrainResponseWithoutIntegrationConfigurationUriSource.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateDrainResponseWithoutIntegrationConfigurationUriSource>(json, [
+      final closest = sdkClosestMember<
+          UpdateDrainResponseWithoutIntegrationConfigurationUriSource>(json, [
         () => UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedModel(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed.fromJson(json)
-        ),
+            UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed
+                .fromJson(json)),
         () => UpdateDrainResponseWithoutIntegrationConfigurationUriSourceUpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(
-          UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration.fromJson(json)
-        ),
+            UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriSource");
+    throw FormatException(
+        "No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriSource");
   }
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedModel
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriSource {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriSource {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServed
+      value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceSelfServedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateDrainResponseWithoutIntegrationConfigurationUriSourceUpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration
-  extends UpdateDrainResponseWithoutIntegrationConfigurationUriSource {
-  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration value;
-  const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceUpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateDrainResponseWithoutIntegrationConfigurationUriSource {
+  final UpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration
+      value;
+  const UpdateDrainResponseWithoutIntegrationConfigurationUriSourceUpdateDrainResponseWithoutIntegrationConfigurationUriSourceIntegration(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

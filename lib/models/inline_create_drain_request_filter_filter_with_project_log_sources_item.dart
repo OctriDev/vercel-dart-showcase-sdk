@@ -5,326 +5,434 @@ part of 'inline.dart';
 
 // Inline operation models
 final class CreateDrainRequestFilterFilterWithProjectLogSourcesItem {
-
   final String value;
 
   const CreateDrainRequestFilterFilterWithProjectLogSourcesItem._(this.value);
 
-  factory CreateDrainRequestFilterFilterWithProjectLogSourcesItem.fromJson(String value) =>
-    CreateDrainRequestFilterFilterWithProjectLogSourcesItem._(value);
+  factory CreateDrainRequestFilterFilterWithProjectLogSourcesItem.fromJson(
+          String value) =>
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._(value);
 
-  static const build = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('build');
-  static const edge = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('edge');
-  static const lambda = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('lambda');
-  static const static_ = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('static');
-  static const external_ = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('external');
-  static const firewall = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('firewall');
-  static const redirect = CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('redirect');
+  static const build =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('build');
+  static const edge =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('edge');
+  static const lambda =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('lambda');
+  static const static_ =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('static');
+  static const external_ =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('external');
+  static const firewall =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('firewall');
+  static const redirect =
+      CreateDrainRequestFilterFilterWithProjectLogSourcesItem._('redirect');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainRequestFilterFilterWithProjectLogSourcesItem && other.value == value;
+      other is CreateDrainRequestFilterFilterWithProjectLogSourcesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+          value);
 
   static const accountPlanDowngrade =
-    CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._('account-plan-downgrade');
-  static const disabledByAdmin = CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._('disabled-by-admin');
-  static const disabledByOwner = CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._('disabled-by-owner');
+      CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+          'account-plan-downgrade');
+  static const disabledByAdmin =
+      CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+          'disabled-by-admin');
+  static const disabledByOwner =
+      CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+          'disabled-by-owner');
   static const featureNotAvailable =
-    CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._('feature-not-available');
-  static const limitsExceeded = CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._('limits-exceeded');
+      CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+          'feature-not-available');
+  static const limitsExceeded =
+      CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason._(
+          'limits-exceeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriDisabledReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version._(
+          value);
 
-  static const v2 = CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version._('v2');
+  static const v2 =
+      CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version._(
+          'v2');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriFilterV2Version &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._(
+          value);
 
-  static const preview = CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._('preview');
-  static const production = CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._('production');
+  static const preview =
+      CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._(
+          'preview');
+  static const production =
+      CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType._(
+          value);
 
-  static const headSampling = CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType._('head_sampling');
+  static const headSampling =
+      CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType._(
+          'head_sampling');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType && other.value == value;
+      other
+          is CreateDrainResponseWithoutIntegrationConfigurationUriSamplingItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithoutIntegrationConfigurationUriStatus {
-
   final String value;
 
-  const CreateDrainResponseWithoutIntegrationConfigurationUriStatus._(this.value);
+  const CreateDrainResponseWithoutIntegrationConfigurationUriStatus._(
+      this.value);
 
-  factory CreateDrainResponseWithoutIntegrationConfigurationUriStatus.fromJson(String value) =>
-    CreateDrainResponseWithoutIntegrationConfigurationUriStatus._(value);
+  factory CreateDrainResponseWithoutIntegrationConfigurationUriStatus.fromJson(
+          String value) =>
+      CreateDrainResponseWithoutIntegrationConfigurationUriStatus._(value);
 
-  static const disabled = CreateDrainResponseWithoutIntegrationConfigurationUriStatus._('disabled');
-  static const enabled = CreateDrainResponseWithoutIntegrationConfigurationUriStatus._('enabled');
-  static const errored = CreateDrainResponseWithoutIntegrationConfigurationUriStatus._('errored');
+  static const disabled =
+      CreateDrainResponseWithoutIntegrationConfigurationUriStatus._('disabled');
+  static const enabled =
+      CreateDrainResponseWithoutIntegrationConfigurationUriStatus._('enabled');
+  static const errored =
+      CreateDrainResponseWithoutIntegrationConfigurationUriStatus._('errored');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithoutIntegrationConfigurationUriStatus && other.value == value;
+      other is CreateDrainResponseWithoutIntegrationConfigurationUriStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriDisabledReason {
-
   final String value;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(this.value);
+  const CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(
+      this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriDisabledReason.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriDisabledReason.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(value);
 
   static const accountPlanDowngrade =
-    CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._('account-plan-downgrade');
-  static const disabledByAdmin = CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._('disabled-by-admin');
-  static const disabledByOwner = CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._('disabled-by-owner');
+      CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(
+          'account-plan-downgrade');
+  static const disabledByAdmin =
+      CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(
+          'disabled-by-admin');
+  static const disabledByOwner =
+      CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(
+          'disabled-by-owner');
   static const featureNotAvailable =
-    CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._('feature-not-available');
-  static const limitsExceeded = CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._('limits-exceeded');
+      CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(
+          'feature-not-available');
+  static const limitsExceeded =
+      CreateDrainResponseWithIntegrationConfigurationUriDisabledReason._(
+          'limits-exceeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriDisabledReason && other.value == value;
+      other
+          is CreateDrainResponseWithIntegrationConfigurationUriDisabledReason &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version {
-
   final String value;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version._(this.value);
+  const CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version._(
+      this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version._(
+          value);
 
-  static const v2 = CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version._('v2');
+  static const v2 =
+      CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version._('v2');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version && other.value == value;
+      other
+          is CreateDrainResponseWithIntegrationConfigurationUriFilterV2Version &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv {
-
   final String value;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._(this.value);
+  const CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._(
+      this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._(
+          value);
 
-  static const preview = CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._('preview');
-  static const production = CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._('production');
+  static const preview =
+      CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._(
+          'preview');
+  static const production =
+      CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv && other.value == value;
+      other
+          is CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType {
-
   final String value;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType._(this.value);
+  const CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType._(
+      this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType._(
+          value);
 
-  static const headSampling = CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType._('head_sampling');
+  static const headSampling =
+      CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType._(
+          'head_sampling');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType && other.value == value;
+      other
+          is CreateDrainResponseWithIntegrationConfigurationUriSamplingItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriStatus {
-
   final String value;
 
   const CreateDrainResponseWithIntegrationConfigurationUriStatus._(this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriStatus.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriStatus._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriStatus.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriStatus._(value);
 
-  static const disabled = CreateDrainResponseWithIntegrationConfigurationUriStatus._('disabled');
-  static const enabled = CreateDrainResponseWithIntegrationConfigurationUriStatus._('enabled');
-  static const errored = CreateDrainResponseWithIntegrationConfigurationUriStatus._('errored');
+  static const disabled =
+      CreateDrainResponseWithIntegrationConfigurationUriStatus._('disabled');
+  static const enabled =
+      CreateDrainResponseWithIntegrationConfigurationUriStatus._('enabled');
+  static const errored =
+      CreateDrainResponseWithIntegrationConfigurationUriStatus._('errored');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriStatus && other.value == value;
+      other is CreateDrainResponseWithIntegrationConfigurationUriStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression {
-
   final String value;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression._(this.value);
+  const CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression._(
+      this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression
+          ._(value);
 
-  static const gzip = CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression._('gzip');
-  static const none = CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression._('none');
+  static const gzip =
+      CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression
+          ._('gzip');
+  static const none =
+      CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression
+          ._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression && other.value == value;
+      other
+          is CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding {
-
   final String value;
 
-  const CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._(this.value);
+  const CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._(
+      this.value);
 
-  factory CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding.fromJson(String value) =>
-    CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._(value);
+  factory CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding.fromJson(
+          String value) =>
+      CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._(
+          value);
 
-  static const json = CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._('json');
-  static const ndjson = CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._('ndjson');
+  static const json =
+      CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._(
+          'json');
+  static const ndjson =
+      CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding._(
+          'ndjson');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding && other.value == value;
+      other
+          is CreateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

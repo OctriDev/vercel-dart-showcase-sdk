@@ -4,11 +4,13 @@
 part of 'ai_gateway.dart';
 
 /// Without a question, checks every Choice and Score question.
-class AiGatewayEvaluationFallbackConditionWithConfidenceBelow implements SdkJsonModel {
+class AiGatewayEvaluationFallbackConditionWithConfidenceBelow
+    implements SdkJsonModel {
   final double confidenceBelow;
   final String? question;
 
-  const AiGatewayEvaluationFallbackConditionWithConfidenceBelow({required this.confidenceBelow, this.question});
+  const AiGatewayEvaluationFallbackConditionWithConfidenceBelow(
+      {required this.confidenceBelow, this.question});
 
   AiGatewayEvaluationFallbackConditionWithConfidenceBelow Function({
     double confidenceBelow,
@@ -18,30 +20,42 @@ class AiGatewayEvaluationFallbackConditionWithConfidenceBelow implements SdkJson
   AiGatewayEvaluationFallbackConditionWithConfidenceBelow _copyWith({
     Object? confidenceBelow = sdkOmittedValue,
     Object? question = sdkOmittedValue,
-  }) => AiGatewayEvaluationFallbackConditionWithConfidenceBelow(
-    confidenceBelow: identical(confidenceBelow, sdkOmittedValue) ? this.confidenceBelow : confidenceBelow as double,
-    question: identical(question, sdkOmittedValue) ? this.question : question as String?,
-  );
+  }) =>
+      AiGatewayEvaluationFallbackConditionWithConfidenceBelow(
+        confidenceBelow: identical(confidenceBelow, sdkOmittedValue)
+            ? this.confidenceBelow
+            : confidenceBelow as double,
+        question: identical(question, sdkOmittedValue)
+            ? this.question
+            : question as String?,
+      );
 
-  factory AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayEvaluationFallbackConditionWithConfidenceBelow(
-    confidenceBelow: sdkRequired<double>((json['confidenceBelow'] as num?)?.toDouble(), 'confidenceBelow'),
-    question: json['question'] as String?,
-  ), json);
+  factory AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayEvaluationFallbackConditionWithConfidenceBelow(
+            confidenceBelow: sdkRequired<double>(
+                (json['confidenceBelow'] as num?)?.toDouble(),
+                'confidenceBelow'),
+            question: json['question'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'confidenceBelow': confidenceBelow,
-    if (question case final value?) 'question': value,
-  };
+        'confidenceBelow': confidenceBelow,
+        if (question case final value?) 'question': value,
+      };
 }
 
 /// Without a question, checks every Boolean question.
-class AiGatewayEvaluationFallbackConditionWithProbabilityBetween implements SdkJsonModel {
+class AiGatewayEvaluationFallbackConditionWithProbabilityBetween
+    implements SdkJsonModel {
   final List<double> probabilityBetween;
   final String? question;
 
-  const AiGatewayEvaluationFallbackConditionWithProbabilityBetween({required this.probabilityBetween, this.question});
+  const AiGatewayEvaluationFallbackConditionWithProbabilityBetween(
+      {required this.probabilityBetween, this.question});
 
   AiGatewayEvaluationFallbackConditionWithProbabilityBetween Function({
     List<double> probabilityBetween,
@@ -51,28 +65,38 @@ class AiGatewayEvaluationFallbackConditionWithProbabilityBetween implements SdkJ
   AiGatewayEvaluationFallbackConditionWithProbabilityBetween _copyWith({
     Object? probabilityBetween = sdkOmittedValue,
     Object? question = sdkOmittedValue,
-  }) => AiGatewayEvaluationFallbackConditionWithProbabilityBetween(
-    probabilityBetween: identical(
-      probabilityBetween,
-      sdkOmittedValue,
-    ) ? this.probabilityBetween : probabilityBetween as List<double>,
-    question: identical(question, sdkOmittedValue) ? this.question : question as String?,
-  );
+  }) =>
+      AiGatewayEvaluationFallbackConditionWithProbabilityBetween(
+        probabilityBetween: identical(
+          probabilityBetween,
+          sdkOmittedValue,
+        )
+            ? this.probabilityBetween
+            : probabilityBetween as List<double>,
+        question: identical(question, sdkOmittedValue)
+            ? this.question
+            : question as String?,
+      );
 
-  factory AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayEvaluationFallbackConditionWithProbabilityBetween(
-    probabilityBetween: sdkRequired<List<double>>(
-      (json['probabilityBetween'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-      'probabilityBetween',
-    ),
-    question: json['question'] as String?,
-  ), json);
+  factory AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayEvaluationFallbackConditionWithProbabilityBetween(
+            probabilityBetween: sdkRequired<List<double>>(
+              (json['probabilityBetween'] as List?)
+                  ?.map((e) => (e as num).toDouble())
+                  .toList(),
+              'probabilityBetween',
+            ),
+            question: json['question'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'probabilityBetween': probabilityBetween,
-    if (question case final value?) 'question': value,
-  };
+        'probabilityBetween': probabilityBetween,
+        if (question case final value?) 'question': value,
+      };
 }
 
 class AiGatewayEvaluationFallbackConditionWithAny implements SdkJsonModel {
@@ -80,28 +104,35 @@ class AiGatewayEvaluationFallbackConditionWithAny implements SdkJsonModel {
 
   const AiGatewayEvaluationFallbackConditionWithAny({required this.any});
 
-  AiGatewayEvaluationFallbackConditionWithAny Function({
-    List<AiGatewayEvaluationFallbackCondition> any
-  }) get copyWith => _copyWith;
+  AiGatewayEvaluationFallbackConditionWithAny Function(
+          {List<AiGatewayEvaluationFallbackCondition> any})
+      get copyWith => _copyWith;
 
   AiGatewayEvaluationFallbackConditionWithAny _copyWith(
-    {Object? any = sdkOmittedValue}
-  ) => AiGatewayEvaluationFallbackConditionWithAny(
-    any: identical(any, sdkOmittedValue) ? this.any : any as List<AiGatewayEvaluationFallbackCondition>,
-  );
+          {Object? any = sdkOmittedValue}) =>
+      AiGatewayEvaluationFallbackConditionWithAny(
+        any: identical(any, sdkOmittedValue)
+            ? this.any
+            : any as List<AiGatewayEvaluationFallbackCondition>,
+      );
 
-  factory AiGatewayEvaluationFallbackConditionWithAny.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayEvaluationFallbackConditionWithAny(
-    any: sdkRequired<List<AiGatewayEvaluationFallbackCondition>>(
-      (json['any'] as List?)?.map((e) => AiGatewayEvaluationFallbackCondition.fromJson(e)).toList(),
-      'any',
-    ),
-  ), json);
+  factory AiGatewayEvaluationFallbackConditionWithAny.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayEvaluationFallbackConditionWithAny(
+            any: sdkRequired<List<AiGatewayEvaluationFallbackCondition>>(
+              (json['any'] as List?)
+                  ?.map((e) => AiGatewayEvaluationFallbackCondition.fromJson(e))
+                  .toList(),
+              'any',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'any': any.map((item) => item.toJson()).toList(),
-  };
+        'any': any.map((item) => item.toJson()).toList(),
+      };
 }
 
 class AiGatewayEvaluationFallbackConditionWithAll implements SdkJsonModel {
@@ -109,35 +140,44 @@ class AiGatewayEvaluationFallbackConditionWithAll implements SdkJsonModel {
 
   const AiGatewayEvaluationFallbackConditionWithAll({required this.all});
 
-  AiGatewayEvaluationFallbackConditionWithAll Function({
-    List<AiGatewayEvaluationFallbackCondition> all
-  }) get copyWith => _copyWith;
+  AiGatewayEvaluationFallbackConditionWithAll Function(
+          {List<AiGatewayEvaluationFallbackCondition> all})
+      get copyWith => _copyWith;
 
   AiGatewayEvaluationFallbackConditionWithAll _copyWith(
-    {Object? all = sdkOmittedValue}
-  ) => AiGatewayEvaluationFallbackConditionWithAll(
-    all: identical(all, sdkOmittedValue) ? this.all : all as List<AiGatewayEvaluationFallbackCondition>,
-  );
+          {Object? all = sdkOmittedValue}) =>
+      AiGatewayEvaluationFallbackConditionWithAll(
+        all: identical(all, sdkOmittedValue)
+            ? this.all
+            : all as List<AiGatewayEvaluationFallbackCondition>,
+      );
 
-  factory AiGatewayEvaluationFallbackConditionWithAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayEvaluationFallbackConditionWithAll(
-    all: sdkRequired<List<AiGatewayEvaluationFallbackCondition>>(
-      (json['all'] as List?)?.map((e) => AiGatewayEvaluationFallbackCondition.fromJson(e)).toList(),
-      'all',
-    ),
-  ), json);
+  factory AiGatewayEvaluationFallbackConditionWithAll.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayEvaluationFallbackConditionWithAll(
+            all: sdkRequired<List<AiGatewayEvaluationFallbackCondition>>(
+              (json['all'] as List?)
+                  ?.map((e) => AiGatewayEvaluationFallbackCondition.fromJson(e))
+                  .toList(),
+              'all',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'all': all.map((item) => item.toJson()).toList(),
-  };
+        'all': all.map((item) => item.toJson()).toList(),
+      };
 }
 
-class AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast implements SdkJsonModel {
+class AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast
+    implements SdkJsonModel {
   final List<AiGatewayEvaluationFallbackCondition> conditions;
   final double count;
 
-  const AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast({required this.conditions, required this.count});
+  const AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast(
+      {required this.conditions, required this.count});
 
   AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast Function({
     List<AiGatewayEvaluationFallbackCondition> conditions,
@@ -147,118 +187,147 @@ class AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast implements SdkJsonM
   AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast _copyWith({
     Object? conditions = sdkOmittedValue,
     Object? count = sdkOmittedValue,
-  }) => AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    ) ? this.conditions : conditions as List<AiGatewayEvaluationFallbackCondition>,
-    count: identical(count, sdkOmittedValue) ? this.count : count as double,
-  );
+  }) =>
+      AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast(
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<AiGatewayEvaluationFallbackCondition>,
+        count: identical(count, sdkOmittedValue) ? this.count : count as double,
+      );
 
-  factory AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast(
-    conditions: sdkRequired<List<AiGatewayEvaluationFallbackCondition>>(
-      (json['conditions'] as List?)?.map((e) => AiGatewayEvaluationFallbackCondition.fromJson(e)).toList(),
-      'conditions',
-    ),
-    count: sdkRequired<double>((json['count'] as num?)?.toDouble(), 'count'),
-  ), json);
+  factory AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast(
+            conditions: sdkRequired<List<AiGatewayEvaluationFallbackCondition>>(
+              (json['conditions'] as List?)
+                  ?.map((e) => AiGatewayEvaluationFallbackCondition.fromJson(e))
+                  .toList(),
+              'conditions',
+            ),
+            count: sdkRequired<double>(
+                (json['count'] as num?)?.toDouble(), 'count'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-    'count': count,
-  };
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+        'count': count,
+      };
 }
 
 class AiGatewayEvaluationFallbackConditionWithAtLeast implements SdkJsonModel {
   final AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast atLeast;
 
-  const AiGatewayEvaluationFallbackConditionWithAtLeast({required this.atLeast});
+  const AiGatewayEvaluationFallbackConditionWithAtLeast(
+      {required this.atLeast});
 
-  AiGatewayEvaluationFallbackConditionWithAtLeast Function({
-    AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast atLeast
-  }) get copyWith => _copyWith;
+  AiGatewayEvaluationFallbackConditionWithAtLeast Function(
+          {AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast atLeast})
+      get copyWith => _copyWith;
 
   AiGatewayEvaluationFallbackConditionWithAtLeast _copyWith(
-    {Object? atLeast = sdkOmittedValue}
-  ) => AiGatewayEvaluationFallbackConditionWithAtLeast(
-    atLeast: identical(
-      atLeast,
-      sdkOmittedValue,
-    ) ? this.atLeast : atLeast as AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast,
-  );
+          {Object? atLeast = sdkOmittedValue}) =>
+      AiGatewayEvaluationFallbackConditionWithAtLeast(
+        atLeast: identical(
+          atLeast,
+          sdkOmittedValue,
+        )
+            ? this.atLeast
+            : atLeast as AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast,
+      );
 
-  factory AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AiGatewayEvaluationFallbackConditionWithAtLeast(
-    atLeast: sdkRequired<AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast>(
-      json['atLeast'] != null
-        ? AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast.fromJson(json['atLeast'] as Map<String, dynamic>)
-        : null,
-      'atLeast',
-    ),
-  ), json);
+  factory AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayEvaluationFallbackConditionWithAtLeast(
+            atLeast: sdkRequired<
+                AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast>(
+              json['atLeast'] != null
+                  ? AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast
+                      .fromJson(json['atLeast'] as Map<String, dynamic>)
+                  : null,
+              'atLeast',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'atLeast': atLeast.toJson(),
-  };
+        'atLeast': atLeast.toJson(),
+      };
 }
 
 sealed class AiGatewayEvaluationFallbackCondition extends SdkUnion {
   const AiGatewayEvaluationFallbackCondition();
   factory AiGatewayEvaluationFallbackCondition.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<AiGatewayEvaluationFallbackCondition>(json, [
+      final closest =
+          sdkClosestMember<AiGatewayEvaluationFallbackCondition>(json, [
         () => AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel(
-          AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(json)
-        ),
+            AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(
+                json)),
         () => AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel(
-          AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(json)
-        ),
+            AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(
+                json)),
         () => AiGatewayEvaluationFallbackConditionWithAnyModel(
-          AiGatewayEvaluationFallbackConditionWithAny.fromJson(json)
-        ),
+            AiGatewayEvaluationFallbackConditionWithAny.fromJson(json)),
         () => AiGatewayEvaluationFallbackConditionWithAllModel(
-          AiGatewayEvaluationFallbackConditionWithAll.fromJson(json)
-        ),
+            AiGatewayEvaluationFallbackConditionWithAll.fromJson(json)),
         () => AiGatewayEvaluationFallbackConditionWithAtLeastModel(
-          AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(json)
-        ),
+            AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for AiGatewayEvaluationFallbackCondition");
+    throw FormatException(
+        "No variant matched for AiGatewayEvaluationFallbackCondition");
   }
 }
 
-final class AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel extends AiGatewayEvaluationFallbackCondition {
+final class AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel
+    extends AiGatewayEvaluationFallbackCondition {
   final AiGatewayEvaluationFallbackConditionWithConfidenceBelow value;
-  const AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel
-  extends AiGatewayEvaluationFallbackCondition {
+    extends AiGatewayEvaluationFallbackCondition {
   final AiGatewayEvaluationFallbackConditionWithProbabilityBetween value;
-  const AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class AiGatewayEvaluationFallbackConditionWithAnyModel extends AiGatewayEvaluationFallbackCondition {
+final class AiGatewayEvaluationFallbackConditionWithAnyModel
+    extends AiGatewayEvaluationFallbackCondition {
   final AiGatewayEvaluationFallbackConditionWithAny value;
   const AiGatewayEvaluationFallbackConditionWithAnyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class AiGatewayEvaluationFallbackConditionWithAllModel extends AiGatewayEvaluationFallbackCondition {
+final class AiGatewayEvaluationFallbackConditionWithAllModel
+    extends AiGatewayEvaluationFallbackCondition {
   final AiGatewayEvaluationFallbackConditionWithAll value;
   const AiGatewayEvaluationFallbackConditionWithAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class AiGatewayEvaluationFallbackConditionWithAtLeastModel extends AiGatewayEvaluationFallbackCondition {
+final class AiGatewayEvaluationFallbackConditionWithAtLeastModel
+    extends AiGatewayEvaluationFallbackCondition {
   final AiGatewayEvaluationFallbackConditionWithAtLeast value;
   const AiGatewayEvaluationFallbackConditionWithAtLeastModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,23 +5,32 @@ part of 'teams.dart';
 
 sealed class GetTeamAccessRequestResponseJoinedFromGitUserId extends SdkUnion {
   const GetTeamAccessRequestResponseJoinedFromGitUserId();
-  factory GetTeamAccessRequestResponseJoinedFromGitUserId.fromJson(Object? json) {
-    if (json is String) { return GetTeamAccessRequestResponseJoinedFromGitUserIdString(json); }
-    if (json is num) { return GetTeamAccessRequestResponseJoinedFromGitUserIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for GetTeamAccessRequestResponseJoinedFromGitUserId");
+  factory GetTeamAccessRequestResponseJoinedFromGitUserId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetTeamAccessRequestResponseJoinedFromGitUserIdString(json);
+    }
+    if (json is num) {
+      return GetTeamAccessRequestResponseJoinedFromGitUserIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for GetTeamAccessRequestResponseJoinedFromGitUserId");
   }
 }
 
 final class GetTeamAccessRequestResponseJoinedFromGitUserIdString
-  extends GetTeamAccessRequestResponseJoinedFromGitUserId {
+    extends GetTeamAccessRequestResponseJoinedFromGitUserId {
   final String value;
   const GetTeamAccessRequestResponseJoinedFromGitUserIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetTeamAccessRequestResponseJoinedFromGitUserIdDouble
-  extends GetTeamAccessRequestResponseJoinedFromGitUserId {
+    extends GetTeamAccessRequestResponseJoinedFromGitUserId {
   final double value;
   const GetTeamAccessRequestResponseJoinedFromGitUserIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

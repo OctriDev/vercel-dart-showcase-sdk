@@ -3,63 +3,83 @@
 
 part of 'drains_get.dart';
 
-class GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret implements SdkJsonModel {
-  final GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind kind;
+class GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret
+    implements SdkJsonModel {
+  final GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind
+      kind;
 
-  const GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret({required this.kind});
+  const GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret(
+      {required this.kind});
 
-  GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret Function({
-    GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind kind
-  }) get copyWith => _copyWith;
+  GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret Function(
+      {GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind
+          kind}) get copyWith => _copyWith;
 
   GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret _copyWith(
-    {Object? kind = sdkOmittedValue}
-  ) => GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind,
-  );
+          {Object? kind = sdkOmittedValue}) =>
+      GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret(
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind,
+      );
 
-  factory GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret(
-    kind: sdkRequired<GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind>(
-      json['kind'] != null
-        ? GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret(
+            kind: sdkRequired<
+                GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind>(
+              json['kind'] != null
+                  ? GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecretKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-  };
+        'kind': kind.toJson(),
+      };
 }
 
-sealed class GetDrainsResponseDrainsItemDeliveryValueHttpSecret extends SdkUnion {
+sealed class GetDrainsResponseDrainsItemDeliveryValueHttpSecret
+    extends SdkUnion {
   const GetDrainsResponseDrainsItemDeliveryValueHttpSecret();
-  factory GetDrainsResponseDrainsItemDeliveryValueHttpSecret.fromJson(Object? json) {
-    if (json is String) { return GetDrainsResponseDrainsItemDeliveryValueHttpSecretString(json); }
+  factory GetDrainsResponseDrainsItemDeliveryValueHttpSecret.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDrainsResponseDrainsItemDeliveryValueHttpSecretString(json);
+    }
     try {
       return GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegration(
-        GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret.fromJson(json as Map<String, dynamic>)
-      );
+          GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for GetDrainsResponseDrainsItemDeliveryValueHttpSecret");
+    throw FormatException(
+        "No variant matched for GetDrainsResponseDrainsItemDeliveryValueHttpSecret");
   }
 }
 
 final class GetDrainsResponseDrainsItemDeliveryValueHttpSecretString
-  extends GetDrainsResponseDrainsItemDeliveryValueHttpSecret {
+    extends GetDrainsResponseDrainsItemDeliveryValueHttpSecret {
   final String value;
   const GetDrainsResponseDrainsItemDeliveryValueHttpSecretString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegration
-  extends GetDrainsResponseDrainsItemDeliveryValueHttpSecret {
-  final GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret value;
-  const GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegration(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDrainsResponseDrainsItemDeliveryValueHttpSecret {
+  final GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegrationSecret
+      value;
+  const GetDrainsResponseDrainsItemDeliveryValueHttpSecretIntegration(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

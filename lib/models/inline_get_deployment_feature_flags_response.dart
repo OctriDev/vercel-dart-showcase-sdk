@@ -8,7 +8,8 @@ class GetDeploymentFeatureFlagsResponse implements SdkJsonModel {
   final List<Map<String, dynamic>> flags;
   final GetDeploymentFeatureFlagsResponseStatus? status;
 
-  const GetDeploymentFeatureFlagsResponse({required this.flags, required this.status});
+  const GetDeploymentFeatureFlagsResponse(
+      {required this.flags, required this.status});
 
   GetDeploymentFeatureFlagsResponse Function({
     List<Map<String, dynamic>> flags,
@@ -18,27 +19,38 @@ class GetDeploymentFeatureFlagsResponse implements SdkJsonModel {
   GetDeploymentFeatureFlagsResponse _copyWith({
     Object? flags = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => GetDeploymentFeatureFlagsResponse(
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as List<Map<String, dynamic>>,
-    status: identical(status, sdkOmittedValue) ? this.status : status as GetDeploymentFeatureFlagsResponseStatus?,
-  );
+  }) =>
+      GetDeploymentFeatureFlagsResponse(
+        flags: identical(flags, sdkOmittedValue)
+            ? this.flags
+            : flags as List<Map<String, dynamic>>,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as GetDeploymentFeatureFlagsResponseStatus?,
+      );
 
-  factory GetDeploymentFeatureFlagsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentFeatureFlagsResponse(
-    flags: sdkRequired<List<Map<String, dynamic>>>(
-      (json['flags'] as List?)?.map((e) => e as Map<String, dynamic>).toList(),
-      'flags',
-    ),
-    status: json['status'] != null
-      ? GetDeploymentFeatureFlagsResponseStatus.fromJson(json['status'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GetDeploymentFeatureFlagsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentFeatureFlagsResponse(
+            flags: sdkRequired<List<Map<String, dynamic>>>(
+              (json['flags'] as List?)
+                  ?.map((e) => e as Map<String, dynamic>)
+                  .toList(),
+              'flags',
+            ),
+            status: json['status'] != null
+                ? GetDeploymentFeatureFlagsResponseStatus.fromJson(
+                    json['status'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'flags': flags,
-    'status': status?.toJson(),
-  };
+        'flags': flags,
+        'status': status?.toJson(),
+      };
 }
 
 /// Shared metadata for a Flags SDK key, safe to return on both LIST and CREATE. Never contains cleartext secrets.
@@ -49,6 +61,7 @@ class GetSdkKeysResponseDataItem implements SdkJsonModel {
   final String environment;
   final String hashKey;
   final String? label;
+
   /// Partially-masked representation of the SDK key value, safe to display in UIs. The value is the `vf_&lt;type&gt;_`
   /// prefix followed by the first 3 characters of the secret portion and a fixed 8-character `*` mask (e.g.
   /// `vf_server_abc********`).
@@ -94,48 +107,80 @@ class GetSdkKeysResponseDataItem implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => GetSdkKeysResponseDataItem(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    hashKey: identical(hashKey, sdkOmittedValue) ? this.hashKey : hashKey as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    partialKeyValue: identical(partialKeyValue, sdkOmittedValue) ? this.partialKeyValue : partialKeyValue as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetSdkKeysResponseDataItemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      GetSdkKeysResponseDataItem(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        hashKey: identical(hashKey, sdkOmittedValue)
+            ? this.hashKey
+            : hashKey as String,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        partialKeyValue: identical(partialKeyValue, sdkOmittedValue)
+            ? this.partialKeyValue
+            : partialKeyValue as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetSdkKeysResponseDataItemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory GetSdkKeysResponseDataItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetSdkKeysResponseDataItem(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    hashKey: sdkRequired<String>(json['hashKey'] as String?, 'hashKey'),
-    label: json['label'] as String?,
-    partialKeyValue: sdkRequired<String>(json['partialKeyValue'] as String?, 'partialKeyValue'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<GetSdkKeysResponseDataItemType>(
-      json['type'] != null ? GetSdkKeysResponseDataItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory GetSdkKeysResponseDataItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSdkKeysResponseDataItem(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            hashKey: sdkRequired<String>(json['hashKey'] as String?, 'hashKey'),
+            label: json['label'] as String?,
+            partialKeyValue: sdkRequired<String>(
+                json['partialKeyValue'] as String?, 'partialKeyValue'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<GetSdkKeysResponseDataItemType>(
+              json['type'] != null
+                  ? GetSdkKeysResponseDataItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (deletedAt case final value?) 'deletedAt': value,
-    'environment': environment,
-    'hashKey': hashKey,
-    if (label case final value?) 'label': value,
-    'partialKeyValue': partialKeyValue,
-    'projectId': projectId,
-    'type': type.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (deletedAt case final value?) 'deletedAt': value,
+        'environment': environment,
+        'hashKey': hashKey,
+        if (label case final value?) 'label': value,
+        'partialKeyValue': partialKeyValue,
+        'projectId': projectId,
+        'type': type.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class GetSdkKeysResponse implements SdkJsonModel {
@@ -143,23 +188,33 @@ class GetSdkKeysResponse implements SdkJsonModel {
 
   const GetSdkKeysResponse({required this.data});
 
-  GetSdkKeysResponse Function({List<GetSdkKeysResponseDataItem> data}) get copyWith => _copyWith;
+  GetSdkKeysResponse Function({List<GetSdkKeysResponseDataItem> data})
+      get copyWith => _copyWith;
 
-  GetSdkKeysResponse _copyWith({Object? data = sdkOmittedValue}) => GetSdkKeysResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as List<GetSdkKeysResponseDataItem>,
-  );
+  GetSdkKeysResponse _copyWith({Object? data = sdkOmittedValue}) =>
+      GetSdkKeysResponse(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as List<GetSdkKeysResponseDataItem>,
+      );
 
-  factory GetSdkKeysResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetSdkKeysResponse(
-    data: sdkRequired<List<GetSdkKeysResponseDataItem>>(
-      (json['data'] as List?)?.map((e) => GetSdkKeysResponseDataItem.fromJson(e as Map<String, dynamic>)).toList(),
-      'data',
-    ),
-  ), json);
+  factory GetSdkKeysResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSdkKeysResponse(
+            data: sdkRequired<List<GetSdkKeysResponseDataItem>>(
+              (json['data'] as List?)
+                  ?.map((e) => GetSdkKeysResponseDataItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'data',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.map((item) => item.toJson()).toList(),
-  };
+        'data': data.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateSdkKeyRequestBody implements SdkJsonModel {
@@ -167,7 +222,8 @@ class CreateSdkKeyRequestBody implements SdkJsonModel {
   final String environment;
   final String? label;
 
-  const CreateSdkKeyRequestBody({required this.sdkKeyType, required this.environment, this.label});
+  const CreateSdkKeyRequestBody(
+      {required this.sdkKeyType, required this.environment, this.label});
 
   CreateSdkKeyRequestBody Function({
     CreateSdkKeyRequestBodySdkKeyType sdkKeyType,
@@ -179,30 +235,43 @@ class CreateSdkKeyRequestBody implements SdkJsonModel {
     Object? sdkKeyType = sdkOmittedValue,
     Object? environment = sdkOmittedValue,
     Object? label = sdkOmittedValue,
-  }) => CreateSdkKeyRequestBody(
-    sdkKeyType: identical(
-      sdkKeyType,
-      sdkOmittedValue,
-    ) ? this.sdkKeyType : sdkKeyType as CreateSdkKeyRequestBodySdkKeyType,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-  );
+  }) =>
+      CreateSdkKeyRequestBody(
+        sdkKeyType: identical(
+          sdkKeyType,
+          sdkOmittedValue,
+        )
+            ? this.sdkKeyType
+            : sdkKeyType as CreateSdkKeyRequestBodySdkKeyType,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+      );
 
-  factory CreateSdkKeyRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateSdkKeyRequestBody(
-    sdkKeyType: sdkRequired<CreateSdkKeyRequestBodySdkKeyType>(
-      json['sdkKeyType'] != null ? CreateSdkKeyRequestBodySdkKeyType.fromJson(json['sdkKeyType'] as String) : null,
-      'sdkKeyType',
-    ),
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    label: json['label'] as String?,
-  ), json);
+  factory CreateSdkKeyRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateSdkKeyRequestBody(
+            sdkKeyType: sdkRequired<CreateSdkKeyRequestBodySdkKeyType>(
+              json['sdkKeyType'] != null
+                  ? CreateSdkKeyRequestBodySdkKeyType.fromJson(
+                      json['sdkKeyType'] as String)
+                  : null,
+              'sdkKeyType',
+            ),
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            label: json['label'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'sdkKeyType': sdkKeyType.toJson(),
-    'environment': environment,
-    if (label case final value?) 'label': value,
-  };
+        'sdkKeyType': sdkKeyType.toJson(),
+        'environment': environment,
+        if (label case final value?) 'label': value,
+      };
 }
 
 class GitNamespacesResponseItemViewer implements SdkJsonModel {
@@ -219,27 +288,37 @@ class GitNamespacesResponseItemViewer implements SdkJsonModel {
   GitNamespacesResponseItemViewer _copyWith({
     Object? canCreateApp = sdkOmittedValue,
     Object? role = sdkOmittedValue,
-  }) => GitNamespacesResponseItemViewer(
-    canCreateApp: identical(
-      canCreateApp,
-      sdkOmittedValue,
-    ) ? this.canCreateApp : canCreateApp as GitNamespacesResponseItemViewerCanCreateApp?,
-    role: identical(role, sdkOmittedValue) ? this.role : role as GitNamespacesResponseItemViewerRole?,
-  );
+  }) =>
+      GitNamespacesResponseItemViewer(
+        canCreateApp: identical(
+          canCreateApp,
+          sdkOmittedValue,
+        )
+            ? this.canCreateApp
+            : canCreateApp as GitNamespacesResponseItemViewerCanCreateApp?,
+        role: identical(role, sdkOmittedValue)
+            ? this.role
+            : role as GitNamespacesResponseItemViewerRole?,
+      );
 
   factory GitNamespacesResponseItemViewer.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GitNamespacesResponseItemViewer(
-    canCreateApp: json['canCreateApp'] != null
-      ? GitNamespacesResponseItemViewerCanCreateApp.fromJson(json['canCreateApp'] as bool)
-      : null,
-    role: json['role'] != null ? GitNamespacesResponseItemViewerRole.fromJson(json['role']) : null,
-  ), json);
+      sdkKeepRawJson(
+          GitNamespacesResponseItemViewer(
+            canCreateApp: json['canCreateApp'] != null
+                ? GitNamespacesResponseItemViewerCanCreateApp.fromJson(
+                    json['canCreateApp'] as bool)
+                : null,
+            role: json['role'] != null
+                ? GitNamespacesResponseItemViewerRole.fromJson(json['role'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canCreateApp case final value?) 'canCreateApp': value.toJson(),
-    if (role case final value?) 'role': value.toJson(),
-  };
+        if (canCreateApp case final value?) 'canCreateApp': value.toJson(),
+        if (role case final value?) 'role': value.toJson(),
+      };
 }
 
 class GitNamespacesResponseItem implements SdkJsonModel {
@@ -287,93 +366,129 @@ class GitNamespacesResponseItem implements SdkJsonModel {
     Object? requireReauth = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? viewer = sdkOmittedValue,
-  }) => GitNamespacesResponseItem(
-    id: identical(id, sdkOmittedValue) ? this.id : id as GitNamespacesResponseItemId,
-    installationId: identical(installationId, sdkOmittedValue) ? this.installationId : installationId as double?,
-    isAccessRestricted: identical(
-      isAccessRestricted,
-      sdkOmittedValue,
-    ) ? this.isAccessRestricted : isAccessRestricted as GitNamespacesResponseItemIsAccessRestricted?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    ownerType: identical(ownerType, sdkOmittedValue) ? this.ownerType : ownerType as String,
-    provider: identical(provider, sdkOmittedValue) ? this.provider : provider as String,
-    requireReauth: identical(
-      requireReauth,
-      sdkOmittedValue,
-    ) ? this.requireReauth : requireReauth as GitNamespacesResponseItemRequireReauth?,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    viewer: identical(viewer, sdkOmittedValue) ? this.viewer : viewer as GitNamespacesResponseItemViewer?,
-  );
+  }) =>
+      GitNamespacesResponseItem(
+        id: identical(id, sdkOmittedValue)
+            ? this.id
+            : id as GitNamespacesResponseItemId,
+        installationId: identical(installationId, sdkOmittedValue)
+            ? this.installationId
+            : installationId as double?,
+        isAccessRestricted: identical(
+          isAccessRestricted,
+          sdkOmittedValue,
+        )
+            ? this.isAccessRestricted
+            : isAccessRestricted
+                as GitNamespacesResponseItemIsAccessRestricted?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        ownerType: identical(ownerType, sdkOmittedValue)
+            ? this.ownerType
+            : ownerType as String,
+        provider: identical(provider, sdkOmittedValue)
+            ? this.provider
+            : provider as String,
+        requireReauth: identical(
+          requireReauth,
+          sdkOmittedValue,
+        )
+            ? this.requireReauth
+            : requireReauth as GitNamespacesResponseItemRequireReauth?,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        viewer: identical(viewer, sdkOmittedValue)
+            ? this.viewer
+            : viewer as GitNamespacesResponseItemViewer?,
+      );
 
-  factory GitNamespacesResponseItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GitNamespacesResponseItem(
-    id: sdkRequired<GitNamespacesResponseItemId>(
-      json['id'] != null ? GitNamespacesResponseItemId.fromJson(json['id']) : null,
-      'id',
-    ),
-    installationId: (json['installationId'] as num?)?.toDouble(),
-    isAccessRestricted: json['isAccessRestricted'] != null
-      ? GitNamespacesResponseItemIsAccessRestricted.fromJson(json['isAccessRestricted'] as bool)
-      : null,
-    name: json['name'] as String?,
-    ownerType: sdkRequired<String>(json['ownerType'] as String?, 'ownerType'),
-    provider: sdkRequired<String>(json['provider'] as String?, 'provider'),
-    requireReauth: json['requireReauth'] != null
-      ? GitNamespacesResponseItemRequireReauth.fromJson(json['requireReauth'] as bool)
-      : null,
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    viewer: json['viewer'] != null
-      ? GitNamespacesResponseItemViewer.fromJson(json['viewer'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GitNamespacesResponseItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GitNamespacesResponseItem(
+            id: sdkRequired<GitNamespacesResponseItemId>(
+              json['id'] != null
+                  ? GitNamespacesResponseItemId.fromJson(json['id'])
+                  : null,
+              'id',
+            ),
+            installationId: (json['installationId'] as num?)?.toDouble(),
+            isAccessRestricted: json['isAccessRestricted'] != null
+                ? GitNamespacesResponseItemIsAccessRestricted.fromJson(
+                    json['isAccessRestricted'] as bool)
+                : null,
+            name: json['name'] as String?,
+            ownerType:
+                sdkRequired<String>(json['ownerType'] as String?, 'ownerType'),
+            provider:
+                sdkRequired<String>(json['provider'] as String?, 'provider'),
+            requireReauth: json['requireReauth'] != null
+                ? GitNamespacesResponseItemRequireReauth.fromJson(
+                    json['requireReauth'] as bool)
+                : null,
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            viewer: json['viewer'] != null
+                ? GitNamespacesResponseItemViewer.fromJson(
+                    json['viewer'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id.toJson(),
-    if (installationId case final value?) 'installationId': value,
-    if (isAccessRestricted case final value?) 'isAccessRestricted': value.toJson(),
-    if (name case final value?) 'name': value,
-    'ownerType': ownerType,
-    'provider': provider,
-    if (requireReauth case final value?) 'requireReauth': value.toJson(),
-    'slug': slug,
-    if (viewer case final value?) 'viewer': value.toJson(),
-  };
+        'id': id.toJson(),
+        if (installationId case final value?) 'installationId': value,
+        if (isAccessRestricted case final value?)
+          'isAccessRestricted': value.toJson(),
+        if (name case final value?) 'name': value,
+        'ownerType': ownerType,
+        'provider': provider,
+        if (requireReauth case final value?) 'requireReauth': value.toJson(),
+        'slug': slug,
+        if (viewer case final value?) 'viewer': value.toJson(),
+      };
 }
 
 class GetBillingPlansResponsePlansItemDetailsItem implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const GetBillingPlansResponsePlansItemDetailsItem({required this.label, this.value});
+  const GetBillingPlansResponsePlansItemDetailsItem(
+      {required this.label, this.value});
 
-  GetBillingPlansResponsePlansItemDetailsItem Function({String label, String? value}) get copyWith => _copyWith;
+  GetBillingPlansResponsePlansItemDetailsItem Function(
+      {String label, String? value}) get copyWith => _copyWith;
 
   GetBillingPlansResponsePlansItemDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetBillingPlansResponsePlansItemDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      GetBillingPlansResponsePlansItemDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory GetBillingPlansResponsePlansItemDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetBillingPlansResponsePlansItemDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory GetBillingPlansResponsePlansItemDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBillingPlansResponsePlansItemDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
-class GetBillingPlansResponsePlansItemHighlightedDetailsItem implements SdkJsonModel {
+class GetBillingPlansResponsePlansItemHighlightedDetailsItem
+    implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const GetBillingPlansResponsePlansItemHighlightedDetailsItem({required this.label, this.value});
+  const GetBillingPlansResponsePlansItemHighlightedDetailsItem(
+      {required this.label, this.value});
 
   GetBillingPlansResponsePlansItemHighlightedDetailsItem Function({
     String label,
@@ -383,49 +498,61 @@ class GetBillingPlansResponsePlansItemHighlightedDetailsItem implements SdkJsonM
   GetBillingPlansResponsePlansItemHighlightedDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetBillingPlansResponsePlansItemHighlightedDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      GetBillingPlansResponsePlansItemHighlightedDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory GetBillingPlansResponsePlansItemHighlightedDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetBillingPlansResponsePlansItemHighlightedDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory GetBillingPlansResponsePlansItemHighlightedDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBillingPlansResponsePlansItemHighlightedDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
 class GetBillingPlansResponsePlansItemQuoteItem implements SdkJsonModel {
   final String amount;
   final String line;
 
-  const GetBillingPlansResponsePlansItemQuoteItem({required this.amount, required this.line});
+  const GetBillingPlansResponsePlansItemQuoteItem(
+      {required this.amount, required this.line});
 
-  GetBillingPlansResponsePlansItemQuoteItem Function({String amount, String line}) get copyWith => _copyWith;
+  GetBillingPlansResponsePlansItemQuoteItem Function(
+      {String amount, String line}) get copyWith => _copyWith;
 
   GetBillingPlansResponsePlansItemQuoteItem _copyWith({
     Object? amount = sdkOmittedValue,
     Object? line = sdkOmittedValue,
-  }) => GetBillingPlansResponsePlansItemQuoteItem(
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as String,
-    line: identical(line, sdkOmittedValue) ? this.line : line as String,
-  );
+  }) =>
+      GetBillingPlansResponsePlansItemQuoteItem(
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as String,
+        line: identical(line, sdkOmittedValue) ? this.line : line as String,
+      );
 
-  factory GetBillingPlansResponsePlansItemQuoteItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetBillingPlansResponsePlansItemQuoteItem(
-    amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
-    line: sdkRequired<String>(json['line'] as String?, 'line'),
-  ), json);
+  factory GetBillingPlansResponsePlansItemQuoteItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetBillingPlansResponsePlansItemQuoteItem(
+            amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
+            line: sdkRequired<String>(json['line'] as String?, 'line'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'amount': amount,
-    'line': line,
-  };
+        'amount': amount,
+        'line': line,
+      };
 }

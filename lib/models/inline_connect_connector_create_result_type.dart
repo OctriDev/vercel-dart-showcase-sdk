@@ -6,12 +6,12 @@ part of 'inline.dart';
 // Inline operation models
 /// Connector implementation type.
 final class ConnectConnectorCreateResultType {
-
   final String value;
 
   const ConnectConnectorCreateResultType._(this.value);
 
-  factory ConnectConnectorCreateResultType.fromJson(String value) => ConnectConnectorCreateResultType._(value);
+  factory ConnectConnectorCreateResultType.fromJson(String value) =>
+      ConnectConnectorCreateResultType._(value);
 
   static const apiKey = ConnectConnectorCreateResultType._('api-key');
   static const awsAlpha = ConnectConnectorCreateResultType._('aws-alpha');
@@ -20,149 +20,177 @@ final class ConnectConnectorCreateResultType {
   static const github = ConnectConnectorCreateResultType._('github');
   static const linear = ConnectConnectorCreateResultType._('linear');
   static const linq = ConnectConnectorCreateResultType._('linq');
-  static const microsoftEntra = ConnectConnectorCreateResultType._('microsoft-entra');
-  static const microsoftTeams = ConnectConnectorCreateResultType._('microsoft-teams');
+  static const microsoftEntra =
+      ConnectConnectorCreateResultType._('microsoft-entra');
+  static const microsoftTeams =
+      ConnectConnectorCreateResultType._('microsoft-teams');
   static const oauth = ConnectConnectorCreateResultType._('oauth');
   static const photon = ConnectConnectorCreateResultType._('photon');
   static const salesforce = ConnectConnectorCreateResultType._('salesforce');
   static const sendblue = ConnectConnectorCreateResultType._('sendblue');
   static const slack = ConnectConnectorCreateResultType._('slack');
   static const snowflake = ConnectConnectorCreateResultType._('snowflake');
-  static const snowflakeWif = ConnectConnectorCreateResultType._('snowflake-wif');
-  static const stripeApiKey = ConnectConnectorCreateResultType._('stripe-api-key');
+  static const snowflakeWif =
+      ConnectConnectorCreateResultType._('snowflake-wif');
+  static const stripeApiKey =
+      ConnectConnectorCreateResultType._('stripe-api-key');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ConnectConnectorCreateResultType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ConnectConnectorCreateResultType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether one user token can be used across installations.
 final class ConnectConnectorCreateResultUserTokensCrossInstallation {
-
   final bool value;
 
   const ConnectConnectorCreateResultUserTokensCrossInstallation._(this.value);
 
-  factory ConnectConnectorCreateResultUserTokensCrossInstallation.fromJson(bool value) =>
-    ConnectConnectorCreateResultUserTokensCrossInstallation._(value);
+  factory ConnectConnectorCreateResultUserTokensCrossInstallation.fromJson(
+          bool value) =>
+      ConnectConnectorCreateResultUserTokensCrossInstallation._(value);
 
-  static const false_ = ConnectConnectorCreateResultUserTokensCrossInstallation._(false);
-  static const true_ = ConnectConnectorCreateResultUserTokensCrossInstallation._(true);
+  static const false_ =
+      ConnectConnectorCreateResultUserTokensCrossInstallation._(false);
+  static const true_ =
+      ConnectConnectorCreateResultUserTokensCrossInstallation._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultUserTokensCrossInstallation && other.value == value;
+      other is ConnectConnectorCreateResultUserTokensCrossInstallation &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ConnectConnectorCreateResultUserTokensIsStaticCredential {
-
   final bool value;
 
   const ConnectConnectorCreateResultUserTokensIsStaticCredential._(this.value);
 
-  factory ConnectConnectorCreateResultUserTokensIsStaticCredential.fromJson(bool value) =>
-    ConnectConnectorCreateResultUserTokensIsStaticCredential._(value);
+  factory ConnectConnectorCreateResultUserTokensIsStaticCredential.fromJson(
+          bool value) =>
+      ConnectConnectorCreateResultUserTokensIsStaticCredential._(value);
 
-  static const false_ = ConnectConnectorCreateResultUserTokensIsStaticCredential._(false);
-  static const true_ = ConnectConnectorCreateResultUserTokensIsStaticCredential._(true);
+  static const false_ =
+      ConnectConnectorCreateResultUserTokensIsStaticCredential._(false);
+  static const true_ =
+      ConnectConnectorCreateResultUserTokensIsStaticCredential._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultUserTokensIsStaticCredential && other.value == value;
+      other is ConnectConnectorCreateResultUserTokensIsStaticCredential &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User authorization is completed by the Connect consent screen submitting a credential instead of an OAuth redirect.
 final class ConnectConnectorCreateResultUserTokensManualCredentialInput {
-
   final bool value;
 
-  const ConnectConnectorCreateResultUserTokensManualCredentialInput._(this.value);
+  const ConnectConnectorCreateResultUserTokensManualCredentialInput._(
+      this.value);
 
-  factory ConnectConnectorCreateResultUserTokensManualCredentialInput.fromJson(bool value) =>
-    ConnectConnectorCreateResultUserTokensManualCredentialInput._(value);
+  factory ConnectConnectorCreateResultUserTokensManualCredentialInput.fromJson(
+          bool value) =>
+      ConnectConnectorCreateResultUserTokensManualCredentialInput._(value);
 
-  static const false_ = ConnectConnectorCreateResultUserTokensManualCredentialInput._(false);
-  static const true_ = ConnectConnectorCreateResultUserTokensManualCredentialInput._(true);
+  static const false_ =
+      ConnectConnectorCreateResultUserTokensManualCredentialInput._(false);
+  static const true_ =
+      ConnectConnectorCreateResultUserTokensManualCredentialInput._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultUserTokensManualCredentialInput && other.value == value;
+      other is ConnectConnectorCreateResultUserTokensManualCredentialInput &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether callers can narrow user-token grants per request.
 final class ConnectConnectorCreateResultUserTokensSupportsRefinement {
-
   final bool value;
 
   const ConnectConnectorCreateResultUserTokensSupportsRefinement._(this.value);
 
-  factory ConnectConnectorCreateResultUserTokensSupportsRefinement.fromJson(bool value) =>
-    ConnectConnectorCreateResultUserTokensSupportsRefinement._(value);
+  factory ConnectConnectorCreateResultUserTokensSupportsRefinement.fromJson(
+          bool value) =>
+      ConnectConnectorCreateResultUserTokensSupportsRefinement._(value);
 
-  static const false_ = ConnectConnectorCreateResultUserTokensSupportsRefinement._(false);
-  static const true_ = ConnectConnectorCreateResultUserTokensSupportsRefinement._(true);
+  static const false_ =
+      ConnectConnectorCreateResultUserTokensSupportsRefinement._(false);
+  static const true_ =
+      ConnectConnectorCreateResultUserTokensSupportsRefinement._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultUserTokensSupportsRefinement && other.value == value;
+      other is ConnectConnectorCreateResultUserTokensSupportsRefinement &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether callers can request resource-specific user tokens.
 final class ConnectConnectorCreateResultUserTokensSupportsResources {
-
   final bool value;
 
   const ConnectConnectorCreateResultUserTokensSupportsResources._(this.value);
 
-  factory ConnectConnectorCreateResultUserTokensSupportsResources.fromJson(bool value) =>
-    ConnectConnectorCreateResultUserTokensSupportsResources._(value);
+  factory ConnectConnectorCreateResultUserTokensSupportsResources.fromJson(
+          bool value) =>
+      ConnectConnectorCreateResultUserTokensSupportsResources._(value);
 
-  static const false_ = ConnectConnectorCreateResultUserTokensSupportsResources._(false);
-  static const true_ = ConnectConnectorCreateResultUserTokensSupportsResources._(true);
+  static const false_ =
+      ConnectConnectorCreateResultUserTokensSupportsResources._(false);
+  static const true_ =
+      ConnectConnectorCreateResultUserTokensSupportsResources._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultUserTokensSupportsResources && other.value == value;
+      other is ConnectConnectorCreateResultUserTokensSupportsResources &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Principal kind.
@@ -171,14 +199,18 @@ enum ConnectConnectorCreateResultCreatedByUserType {
 
   static ConnectConnectorCreateResultCreatedByUserType fromJson(String value) {
     switch (value) {
-      case 'user': return ConnectConnectorCreateResultCreatedByUserType.user;
-      default: throw ArgumentError('Unknown ConnectConnectorCreateResultCreatedByUserType: $value');
+      case 'user':
+        return ConnectConnectorCreateResultCreatedByUserType.user;
+      default:
+        throw ArgumentError(
+            'Unknown ConnectConnectorCreateResultCreatedByUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ConnectConnectorCreateResultCreatedByUserType.user: return 'user';
+      case ConnectConnectorCreateResultCreatedByUserType.user:
+        return 'user';
     }
   }
 
@@ -188,44 +220,54 @@ enum ConnectConnectorCreateResultCreatedByUserType {
 
 /// Deployment environment of the project principal.
 final class ConnectConnectorCreateResultCreatedByProjectEnvironment {
-
   final String value;
 
   const ConnectConnectorCreateResultCreatedByProjectEnvironment._(this.value);
 
-  factory ConnectConnectorCreateResultCreatedByProjectEnvironment.fromJson(String value) =>
-    ConnectConnectorCreateResultCreatedByProjectEnvironment._(value);
+  factory ConnectConnectorCreateResultCreatedByProjectEnvironment.fromJson(
+          String value) =>
+      ConnectConnectorCreateResultCreatedByProjectEnvironment._(value);
 
-  static const development = ConnectConnectorCreateResultCreatedByProjectEnvironment._('development');
-  static const preview = ConnectConnectorCreateResultCreatedByProjectEnvironment._('preview');
-  static const production = ConnectConnectorCreateResultCreatedByProjectEnvironment._('production');
+  static const development =
+      ConnectConnectorCreateResultCreatedByProjectEnvironment._('development');
+  static const preview =
+      ConnectConnectorCreateResultCreatedByProjectEnvironment._('preview');
+  static const production =
+      ConnectConnectorCreateResultCreatedByProjectEnvironment._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultCreatedByProjectEnvironment && other.value == value;
+      other is ConnectConnectorCreateResultCreatedByProjectEnvironment &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Principal kind.
 enum ConnectConnectorCreateResultCreatedByProjectType {
   project;
 
-  static ConnectConnectorCreateResultCreatedByProjectType fromJson(String value) {
+  static ConnectConnectorCreateResultCreatedByProjectType fromJson(
+      String value) {
     switch (value) {
-      case 'project': return ConnectConnectorCreateResultCreatedByProjectType.project;
-      default: throw ArgumentError('Unknown ConnectConnectorCreateResultCreatedByProjectType: $value');
+      case 'project':
+        return ConnectConnectorCreateResultCreatedByProjectType.project;
+      default:
+        throw ArgumentError(
+            'Unknown ConnectConnectorCreateResultCreatedByProjectType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ConnectConnectorCreateResultCreatedByProjectType.project: return 'project';
+      case ConnectConnectorCreateResultCreatedByProjectType.project:
+        return 'project';
     }
   }
 
@@ -234,49 +276,56 @@ enum ConnectConnectorCreateResultCreatedByProjectType {
 }
 
 final class ConnectConnectorCreateResultSupportsIconPresetWithFalse {
-
   final bool value;
 
   const ConnectConnectorCreateResultSupportsIconPresetWithFalse._(this.value);
 
-  factory ConnectConnectorCreateResultSupportsIconPresetWithFalse.fromJson(bool value) =>
-    ConnectConnectorCreateResultSupportsIconPresetWithFalse._(value);
+  factory ConnectConnectorCreateResultSupportsIconPresetWithFalse.fromJson(
+          bool value) =>
+      ConnectConnectorCreateResultSupportsIconPresetWithFalse._(value);
 
-  static const false_ = ConnectConnectorCreateResultSupportsIconPresetWithFalse._(false);
-  static const true_ = ConnectConnectorCreateResultSupportsIconPresetWithFalse._(true);
+  static const false_ =
+      ConnectConnectorCreateResultSupportsIconPresetWithFalse._(false);
+  static const true_ =
+      ConnectConnectorCreateResultSupportsIconPresetWithFalse._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ConnectConnectorCreateResultSupportsIconPresetWithFalse && other.value == value;
+      other is ConnectConnectorCreateResultSupportsIconPresetWithFalse &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ConnectConnectorCreateResultSupportsIconMaybe {
-
   final String value;
 
   const ConnectConnectorCreateResultSupportsIconMaybe._(this.value);
 
-  factory ConnectConnectorCreateResultSupportsIconMaybe.fromJson(String value) =>
-    ConnectConnectorCreateResultSupportsIconMaybe._(value);
+  factory ConnectConnectorCreateResultSupportsIconMaybe.fromJson(
+          String value) =>
+      ConnectConnectorCreateResultSupportsIconMaybe._(value);
 
   static const maybe = ConnectConnectorCreateResultSupportsIconMaybe._('maybe');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ConnectConnectorCreateResultSupportsIconMaybe && other.value == value;
+  bool operator ==(Object other) =>
+      other is ConnectConnectorCreateResultSupportsIconMaybe &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Principal kind.
@@ -285,14 +334,18 @@ enum ConnectConnectorCreateResultUpdatedByUserType {
 
   static ConnectConnectorCreateResultUpdatedByUserType fromJson(String value) {
     switch (value) {
-      case 'user': return ConnectConnectorCreateResultUpdatedByUserType.user;
-      default: throw ArgumentError('Unknown ConnectConnectorCreateResultUpdatedByUserType: $value');
+      case 'user':
+        return ConnectConnectorCreateResultUpdatedByUserType.user;
+      default:
+        throw ArgumentError(
+            'Unknown ConnectConnectorCreateResultUpdatedByUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case ConnectConnectorCreateResultUpdatedByUserType.user: return 'user';
+      case ConnectConnectorCreateResultUpdatedByUserType.user:
+        return 'user';
     }
   }
 

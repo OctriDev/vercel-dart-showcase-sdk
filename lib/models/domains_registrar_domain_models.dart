@@ -9,7 +9,8 @@ class DomainAlreadyOwned implements SdkJsonModel {
   final DomainAlreadyOwnedCode code;
   final String message;
 
-  const DomainAlreadyOwned({required this.status, required this.code, required this.message});
+  const DomainAlreadyOwned(
+      {required this.status, required this.code, required this.message});
 
   DomainAlreadyOwned Function({
     DomainAlreadyOwnedStatus status,
@@ -21,30 +22,45 @@ class DomainAlreadyOwned implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainAlreadyOwned(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainAlreadyOwnedStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainAlreadyOwnedCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainAlreadyOwned(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainAlreadyOwnedStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainAlreadyOwnedCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainAlreadyOwned.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainAlreadyOwned(
-    status: sdkRequired<DomainAlreadyOwnedStatus>(
-      json['status'] != null ? DomainAlreadyOwnedStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainAlreadyOwnedCode>(
-      json['code'] != null ? DomainAlreadyOwnedCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainAlreadyOwned.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DomainAlreadyOwned(
+            status: sdkRequired<DomainAlreadyOwnedStatus>(
+              json['status'] != null
+                  ? DomainAlreadyOwnedStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DomainAlreadyOwnedCode>(
+              json['code'] != null
+                  ? DomainAlreadyOwnedCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// The domain is already renewing.
@@ -53,7 +69,8 @@ class DomainAlreadyRenewing implements SdkJsonModel {
   final DomainAlreadyRenewingCode code;
   final String message;
 
-  const DomainAlreadyRenewing({required this.status, required this.code, required this.message});
+  const DomainAlreadyRenewing(
+      {required this.status, required this.code, required this.message});
 
   DomainAlreadyRenewing Function({
     DomainAlreadyRenewingStatus status,
@@ -65,30 +82,45 @@ class DomainAlreadyRenewing implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainAlreadyRenewing(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainAlreadyRenewingStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainAlreadyRenewingCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainAlreadyRenewing(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainAlreadyRenewingStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainAlreadyRenewingCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainAlreadyRenewing.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainAlreadyRenewing(
-    status: sdkRequired<DomainAlreadyRenewingStatus>(
-      json['status'] != null ? DomainAlreadyRenewingStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainAlreadyRenewingCode>(
-      json['code'] != null ? DomainAlreadyRenewingCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainAlreadyRenewing.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DomainAlreadyRenewing(
+            status: sdkRequired<DomainAlreadyRenewingStatus>(
+              json['status'] != null
+                  ? DomainAlreadyRenewingStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DomainAlreadyRenewingCode>(
+              json['code'] != null
+                  ? DomainAlreadyRenewingCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// The domain cannot be transfered out until the specified date.
@@ -97,7 +129,8 @@ class DomainCannotBeTransferedOutUntil implements SdkJsonModel {
   final DomainCannotBeTransferedOutUntilCode code;
   final String message;
 
-  const DomainCannotBeTransferedOutUntil({required this.status, required this.code, required this.message});
+  const DomainCannotBeTransferedOutUntil(
+      {required this.status, required this.code, required this.message});
 
   DomainCannotBeTransferedOutUntil Function({
     DomainCannotBeTransferedOutUntilStatus status,
@@ -109,31 +142,47 @@ class DomainCannotBeTransferedOutUntil implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainCannotBeTransferedOutUntil(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainCannotBeTransferedOutUntilStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainCannotBeTransferedOutUntilCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainCannotBeTransferedOutUntil(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainCannotBeTransferedOutUntilStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainCannotBeTransferedOutUntilCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainCannotBeTransferedOutUntil.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DomainCannotBeTransferedOutUntil(
-    status: sdkRequired<DomainCannotBeTransferedOutUntilStatus>(
-      json['status'] != null ? DomainCannotBeTransferedOutUntilStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainCannotBeTransferedOutUntilCode>(
-      json['code'] != null ? DomainCannotBeTransferedOutUntilCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainCannotBeTransferedOutUntil.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DomainCannotBeTransferedOutUntil(
+            status: sdkRequired<DomainCannotBeTransferedOutUntilStatus>(
+              json['status'] != null
+                  ? DomainCannotBeTransferedOutUntilStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DomainCannotBeTransferedOutUntilCode>(
+              json['code'] != null
+                  ? DomainCannotBeTransferedOutUntilCode.fromJson(
+                      json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 // DomainName = String
@@ -144,7 +193,8 @@ class DomainNotAvailable implements SdkJsonModel {
   final DomainNotAvailableCode code;
   final String message;
 
-  const DomainNotAvailable({required this.status, required this.code, required this.message});
+  const DomainNotAvailable(
+      {required this.status, required this.code, required this.message});
 
   DomainNotAvailable Function({
     DomainNotAvailableStatus status,
@@ -156,30 +206,45 @@ class DomainNotAvailable implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainNotAvailable(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainNotAvailableStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainNotAvailableCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainNotAvailable(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainNotAvailableStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainNotAvailableCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainNotAvailable.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainNotAvailable(
-    status: sdkRequired<DomainNotAvailableStatus>(
-      json['status'] != null ? DomainNotAvailableStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainNotAvailableCode>(
-      json['code'] != null ? DomainNotAvailableCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainNotAvailable.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DomainNotAvailable(
+            status: sdkRequired<DomainNotAvailableStatus>(
+              json['status'] != null
+                  ? DomainNotAvailableStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DomainNotAvailableCode>(
+              json['code'] != null
+                  ? DomainNotAvailableCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// The domain was not found in our system.
@@ -188,7 +253,8 @@ class DomainNotFound implements SdkJsonModel {
   final DomainNotFoundCode code;
   final String message;
 
-  const DomainNotFound({required this.status, required this.code, required this.message});
+  const DomainNotFound(
+      {required this.status, required this.code, required this.message});
 
   DomainNotFound Function({
     DomainNotFoundStatus status,
@@ -200,30 +266,43 @@ class DomainNotFound implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainNotFound(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainNotFoundStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainNotFoundCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainNotFound(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainNotFoundStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainNotFoundCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainNotFound.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainNotFound(
-    status: sdkRequired<DomainNotFoundStatus>(
-      json['status'] != null ? DomainNotFoundStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainNotFoundCode>(
-      json['code'] != null ? DomainNotFoundCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainNotFound.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      DomainNotFound(
+        status: sdkRequired<DomainNotFoundStatus>(
+          json['status'] != null
+              ? DomainNotFoundStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<DomainNotFoundCode>(
+          json['code'] != null
+              ? DomainNotFoundCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// The domain is not registered with Vercel.
@@ -232,7 +311,8 @@ class DomainNotRegistered implements SdkJsonModel {
   final DomainNotRegisteredCode code;
   final String message;
 
-  const DomainNotRegistered({required this.status, required this.code, required this.message});
+  const DomainNotRegistered(
+      {required this.status, required this.code, required this.message});
 
   DomainNotRegistered Function({
     DomainNotRegisteredStatus status,
@@ -244,30 +324,45 @@ class DomainNotRegistered implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainNotRegistered(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainNotRegisteredStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainNotRegisteredCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainNotRegistered(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainNotRegisteredStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainNotRegisteredCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainNotRegistered.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainNotRegistered(
-    status: sdkRequired<DomainNotRegisteredStatus>(
-      json['status'] != null ? DomainNotRegisteredStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainNotRegisteredCode>(
-      json['code'] != null ? DomainNotRegisteredCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainNotRegistered.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DomainNotRegistered(
+            status: sdkRequired<DomainNotRegisteredStatus>(
+              json['status'] != null
+                  ? DomainNotRegisteredStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DomainNotRegisteredCode>(
+              json['code'] != null
+                  ? DomainNotRegisteredCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// The domain is not renewable.
@@ -276,7 +371,8 @@ class DomainNotRenewable implements SdkJsonModel {
   final DomainNotRenewableCode code;
   final String message;
 
-  const DomainNotRenewable({required this.status, required this.code, required this.message});
+  const DomainNotRenewable(
+      {required this.status, required this.code, required this.message});
 
   DomainNotRenewable Function({
     DomainNotRenewableStatus status,
@@ -288,30 +384,45 @@ class DomainNotRenewable implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainNotRenewable(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainNotRenewableStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainNotRenewableCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainNotRenewable(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainNotRenewableStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainNotRenewableCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainNotRenewable.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainNotRenewable(
-    status: sdkRequired<DomainNotRenewableStatus>(
-      json['status'] != null ? DomainNotRenewableStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainNotRenewableCode>(
-      json['code'] != null ? DomainNotRenewableCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainNotRenewable.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DomainNotRenewable(
+            status: sdkRequired<DomainNotRenewableStatus>(
+              json['status'] != null
+                  ? DomainNotRenewableStatus.fromJson(
+                      (json['status'] as num).toInt())
+                  : null,
+              'status',
+            ),
+            code: sdkRequired<DomainNotRenewableCode>(
+              json['code'] != null
+                  ? DomainNotRenewableCode.fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 /// The domain name (excluding the TLD) is too short.
@@ -320,7 +431,8 @@ class DomainTooShort implements SdkJsonModel {
   final DomainTooShortCode code;
   final String message;
 
-  const DomainTooShort({required this.status, required this.code, required this.message});
+  const DomainTooShort(
+      {required this.status, required this.code, required this.message});
 
   DomainTooShort Function({
     DomainTooShortStatus status,
@@ -332,28 +444,41 @@ class DomainTooShort implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => DomainTooShort(
-    status: identical(status, sdkOmittedValue) ? this.status : status as DomainTooShortStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as DomainTooShortCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      DomainTooShort(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as DomainTooShortStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as DomainTooShortCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory DomainTooShort.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DomainTooShort(
-    status: sdkRequired<DomainTooShortStatus>(
-      json['status'] != null ? DomainTooShortStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<DomainTooShortCode>(
-      json['code'] != null ? DomainTooShortCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory DomainTooShort.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      DomainTooShort(
+        status: sdkRequired<DomainTooShortStatus>(
+          json['status'] != null
+              ? DomainTooShortStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<DomainTooShortCode>(
+          json['code'] != null
+              ? DomainTooShortCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }

@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/connect.dart' as connect_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -13,7 +14,8 @@ void main() {
       final example = MethodExample('createConnector');
       final actual = await connect_methods.createConnector(
         config,
-        data: ConnectConnectorCreateDataRequest.fromJson((example.argument('data') as Map).cast<String, dynamic>()),
+        data: ConnectConnectorCreateDataRequest.fromJson(
+            (example.argument('data') as Map).cast<String, dynamic>()),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         icon: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
@@ -32,7 +34,8 @@ void main() {
         triggerType: 'triggerType',
         triggerVerificationInput: {},
         triggerRegistrationInput: {},
-        triggerDestination: ConnectCreateConnectorRequestTriggerDestination.fromJson({
+        triggerDestination:
+            ConnectCreateConnectorRequestTriggerDestination.fromJson({
           'projectId': 'project-1',
           'path': 'x',
         }),
@@ -47,7 +50,8 @@ void main() {
         400,
         () => connect_methods.createConnector(
           config,
-          data: ConnectConnectorCreateDataRequest.fromJson((example.argument('data') as Map).cast<String, dynamic>()),
+          data: ConnectConnectorCreateDataRequest.fromJson(
+              (example.argument('data') as Map).cast<String, dynamic>()),
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
           slug: 'my-team-url-slug',
           icon: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
@@ -66,7 +70,8 @@ void main() {
           triggerType: 'triggerType',
           triggerVerificationInput: {},
           triggerRegistrationInput: {},
-          triggerDestination: ConnectCreateConnectorRequestTriggerDestination.fromJson({
+          triggerDestination:
+              ConnectCreateConnectorRequestTriggerDestination.fromJson({
             'projectId': 'project-1',
             'path': 'x',
           }),
@@ -80,13 +85,15 @@ void main() {
       final actual = await connect_methods.createConnectorAuthorizationRequest(
         config,
         connector: 'connector',
-        subject: CreateConnectorAuthorizationRequestRequestSubject.fromJson({'type': 'app'}),
+        subject: CreateConnectorAuthorizationRequestRequestSubject.fromJson(
+            {'type': 'app'}),
         installationId: 'installation-1',
         audience: ['audience'],
         scopes: ['scopes'],
         resources: ['resources'],
         authorizationDetails: [
-          CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem.fromJson({'type': 'type'})
+          CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem
+              .fromJson({'type': 'type'})
         ],
         validityBufferMs: 1,
         returnUrl: 'https://example.com',
@@ -131,7 +138,9 @@ void main() {
       );
     });
 
-    test('deleteConnectorProjectConnection answers 400 with its declared error body', () async {
+    test(
+        'deleteConnectorProjectConnection answers 400 with its declared error body',
+        () async {
       final example = MethodExample('deleteConnectorProjectConnection', '400');
       await example.expectError(
         400,
@@ -191,7 +200,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getConnectorProjectConnection answers 400 with its declared error body', () async {
+    test(
+        'getConnectorProjectConnection answers 400 with its declared error body',
+        () async {
       final example = MethodExample('getConnectorProjectConnection', '400');
       await example.expectError(
         400,
@@ -215,7 +226,10 @@ void main() {
         audience: ['audience'],
         scopes: ['scopes'],
         resources: ['resources'],
-        authorizationDetails: [GetConnectorTokenRequestBodyAuthorizationDetailsItem.fromJson({'type': 'type'})],
+        authorizationDetails: [
+          GetConnectorTokenRequestBodyAuthorizationDetailsItem.fromJson(
+              {'type': 'type'})
+        ],
         validityBufferMs: 1,
       );
       example.expectAnswer(actual);
@@ -234,7 +248,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listConnectorProjectConnections answers 400 with its declared error body', () async {
+    test(
+        'listConnectorProjectConnections answers 400 with its declared error body',
+        () async {
       final example = MethodExample('listConnectorProjectConnections', '400');
       await example.expectError(
         400,
@@ -298,7 +314,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('listProjectConnectorConnections answers 400 with its declared error body', () async {
+    test(
+        'listProjectConnectorConnections answers 400 with its declared error body',
+        () async {
       final example = MethodExample('listProjectConnectorConnections', '400');
       await example.expectError(
         400,
@@ -318,21 +336,30 @@ void main() {
       final actual = await connect_methods.replaceConnectorTriggerDestinations(
         config,
         connector: 'connector',
-        destinations: [ConnectTriggerDestinationInput.fromJson({'projectId': 'project-1', 'path': 'x'})],
+        destinations: [
+          ConnectTriggerDestinationInput.fromJson(
+              {'projectId': 'project-1', 'path': 'x'})
+        ],
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
       example.expectAnswer(actual);
     });
 
-    test('replaceConnectorTriggerDestinations answers 400 with its declared error body', () async {
-      final example = MethodExample('replaceConnectorTriggerDestinations', '400');
+    test(
+        'replaceConnectorTriggerDestinations answers 400 with its declared error body',
+        () async {
+      final example =
+          MethodExample('replaceConnectorTriggerDestinations', '400');
       await example.expectError(
         400,
         () => connect_methods.replaceConnectorTriggerDestinations(
           config,
           connector: 'connector',
-          destinations: [ConnectTriggerDestinationInput.fromJson({'projectId': 'project-1', 'path': 'x'})],
+          destinations: [
+            ConnectTriggerDestinationInput.fromJson(
+                {'projectId': 'project-1', 'path': 'x'})
+          ],
           teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
           slug: 'my-team-url-slug',
         ),
@@ -350,7 +377,8 @@ void main() {
         triggerVerificationInput: {},
         triggerRegistrationInput: {},
         events: ['events'],
-        data: ConnectConnectorUpdateDataRequest.fromJson((example.argument('data') as Map).cast<String, dynamic>()),
+        data: ConnectConnectorUpdateDataRequest.fromJson(
+            (example.argument('data') as Map).cast<String, dynamic>()),
         icon: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
         backgroundColor: 'backgroundColor',
         accentColor: 'accentColor',
@@ -373,7 +401,8 @@ void main() {
           triggerVerificationInput: {},
           triggerRegistrationInput: {},
           events: ['events'],
-          data: ConnectConnectorUpdateDataRequest.fromJson((example.argument('data') as Map).cast<String, dynamic>()),
+          data: ConnectConnectorUpdateDataRequest.fromJson(
+              (example.argument('data') as Map).cast<String, dynamic>()),
           icon: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
           backgroundColor: 'backgroundColor',
           accentColor: 'accentColor',
@@ -396,7 +425,9 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('upsertConnectorProjectConnection answers 400 with its declared error body', () async {
+    test(
+        'upsertConnectorProjectConnection answers 400 with its declared error body',
+        () async {
       final example = MethodExample('upsertConnectorProjectConnection', '400');
       await example.expectError(
         400,

@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/kms.dart' as kms_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -31,7 +32,8 @@ void main() {
         slug: 'my-team-url-slug',
         algorithm: CreateKmsIssuerRequestBodyAlgorithm.fromJson('RS512'),
         claimsSchema: {},
-        policy: CreateKmsIssuerRequestPolicy.fromJson((example.argument('policy') as Map).cast<String, dynamic>()),
+        policy: CreateKmsIssuerRequestPolicy.fromJson(
+            (example.argument('policy') as Map).cast<String, dynamic>()),
         importKey: 'importKey',
         importKeyId: 'a',
       );
@@ -60,9 +62,11 @@ void main() {
         issuerId: 'issuer-1',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        activation: CreateKmsSigningKeyRequestBodyActivation.fromJson('automatic'),
+        activation:
+            CreateKmsSigningKeyRequestBodyActivation.fromJson('automatic'),
         revokePreviousAfterHours: 0,
-        revokePreviousAt: CreateKmsSigningKeyBodyRevokePreviousAt.fromJson('2024-01-01T00:00:00Z'),
+        revokePreviousAt: CreateKmsSigningKeyBodyRevokePreviousAt.fromJson(
+            '2024-01-01T00:00:00Z'),
         importKey: 'importKey',
         importKeyId: 'a',
       );
@@ -126,13 +130,15 @@ void main() {
 
     test('signKmsMessage', () async {
       final example = MethodExample('signKmsMessage');
-      final actual = await kms_methods.signKmsMessage(config, issuerId: 'issuer-1', message: 'a');
+      final actual = await kms_methods.signKmsMessage(config,
+          issuerId: 'issuer-1', message: 'a');
       example.expectAnswer(actual);
     });
 
     test('signKmsToken', () async {
       final example = MethodExample('signKmsToken');
-      final actual = await kms_methods.signKmsToken(config, issuerId: 'issuer-1', claims: {}, headers: {}, ttl: 300);
+      final actual = await kms_methods.signKmsToken(config,
+          issuerId: 'issuer-1', claims: {}, headers: {}, ttl: 300);
       example.expectAnswer(actual);
     });
 

@@ -25,21 +25,21 @@ import '../types.dart';
 /// [statusCode] HTTP status code range to filter events by.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<List<GetDeploymentEventsResponseItem?>>
-    getDeploymentEvents(ClientConfig config,
-        {required String idOrUrl,
-        GetDeploymentEventsDirection? direction,
-        GetDeploymentEventsFollow? follow,
-        double? limit,
-        String? name,
-        double? since,
-        double? until,
-        GetDeploymentEventsStatusCode? statusCode,
-        GetDeploymentEventsDelimiter? delimiter,
-        GetDeploymentEventsBuilds? builds,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
+Future<List<GetDeploymentEventsResponseItem?>> getDeploymentEvents(
+    ClientConfig config,
+    {required String idOrUrl,
+    GetDeploymentEventsDirection? direction,
+    GetDeploymentEventsFollow? follow,
+    double? limit,
+    String? name,
+    double? since,
+    double? until,
+    GetDeploymentEventsStatusCode? statusCode,
+    GetDeploymentEventsDelimiter? delimiter,
+    GetDeploymentEventsBuilds? builds,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
   return (await sdkRequest<List<GetDeploymentEventsResponseItem?>>('GET',
           '/v3/deployments/${SdkUtils.pathSegment('idOrUrl', idOrUrl)}/events',
           config: config,
@@ -57,9 +57,11 @@ Future<List<GetDeploymentEventsResponseItem?>>
             'slug': slug
           },
           operationId: 'getDeploymentEvents',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => item == null ? null : GetDeploymentEventsResponseItem.fromJson(item)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => item == null
+                  ? null
+                  : GetDeploymentEventsResponseItem.fromJson(item))
+              .toList(),
           options: requestOptions))
       .data;
 }
@@ -84,7 +86,8 @@ Future<void> updateIntegrationDeploymentAction(ClientConfig config,
     sdkValidateUri('statusUrl', statusUrl);
   }
 
-  return (await sdkRequest<void>('PATCH',
+  return (await sdkRequest<void>(
+          'PATCH',
           '/v1/deployments'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/integrations'
               '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
@@ -202,7 +205,8 @@ Future<GetDeploymentResponse> getDeployment(ClientConfig config,
 Future<CreateDeploymentResponse> createDeployment(ClientConfig config,
     {required String name,
     CreateDeploymentForceNew? forceNew,
-    CreateDeploymentSkipAutoDetectionConfirmation? skipAutoDetectionConfirmation,
+    CreateDeploymentSkipAutoDetectionConfirmation?
+        skipAutoDetectionConfirmation,
     String? teamId,
     String? slug,
     CreateDeploymentRequestBodyBuildMachine? buildMachine,
@@ -234,7 +238,8 @@ Future<CreateDeploymentResponse> createDeployment(ClientConfig config,
           body: {
             'name': name,
             'buildMachine': SdkUtils.optional(buildMachine),
-            'customEnvironmentSlugOrId': SdkUtils.optional(customEnvironmentSlugOrId),
+            'customEnvironmentSlugOrId':
+                SdkUtils.optional(customEnvironmentSlugOrId),
             'deploymentId': SdkUtils.optional(deploymentId),
             'files': SdkUtils.optional(files),
             'gitAccessToken': SdkUtils.optional(gitAccessToken),
@@ -276,7 +281,8 @@ Future<CancelDeploymentResponse> cancelDeployment(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'cancelDeployment',
-          fromJsonRaw: (value) => CancelDeploymentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CancelDeploymentResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -346,9 +352,9 @@ Future<List<FileTree>> listDeploymentFiles(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listDeploymentFiles',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => FileTree.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => FileTree.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
@@ -368,7 +374,8 @@ Future<void> getDeploymentFileContents(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('GET',
+  return (await sdkRequest<void>(
+          'GET',
           '/v8/deployments/${SdkUtils.pathSegment('id', id)}/files'
               '/${SdkUtils.pathSegment('fileId', fileId)}',
           config: config,
@@ -450,7 +457,8 @@ Future<GetDeploymentsResponse> getDeployments(ClientConfig config,
             'slug': slug
           },
           operationId: 'getDeployments',
-          fromJsonRaw: (value) => GetDeploymentsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDeploymentsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -477,7 +485,8 @@ Future<DeleteDeploymentResponse> deleteDeployment(ClientConfig config,
           config: config,
           query: {'url': url, 'teamId': teamId, 'slug': slug},
           operationId: 'deleteDeployment',
-          fromJsonRaw: (value) => DeleteDeploymentResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteDeploymentResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

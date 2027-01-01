@@ -6,8 +6,12 @@ part of 'project_routes_get_routes.dart';
 sealed class GetRoutesDiff extends SdkUnion {
   const GetRoutesDiff();
   factory GetRoutesDiff.fromJson(Object? json) {
-    if (json is bool) { return GetRoutesDiffBool(json); }
-    try { return GetRoutesDiffOnlyModel(GetRoutesDiffOnly.fromJson(json as String)); } catch (_) {}
+    if (json is bool) {
+      return GetRoutesDiffBool(json);
+    }
+    try {
+      return GetRoutesDiffOnlyModel(GetRoutesDiffOnly.fromJson(json as String));
+    } catch (_) {}
     throw FormatException("No variant matched for GetRoutesDiff");
   }
 }
@@ -15,17 +19,18 @@ sealed class GetRoutesDiff extends SdkUnion {
 final class GetRoutesDiffBool extends GetRoutesDiff {
   final bool value;
   const GetRoutesDiffBool(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesDiffOnlyModel extends GetRoutesDiff {
   final GetRoutesDiffOnly value;
   const GetRoutesDiffOnlyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetRoutesFilter {
-
   final String value;
 
   const GetRoutesFilter._(this.value);
@@ -39,10 +44,13 @@ final class GetRoutesFilter {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRoutesFilter && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRoutesFilter && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

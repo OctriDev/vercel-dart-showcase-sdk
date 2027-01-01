@@ -3,13 +3,16 @@
 
 part of 'domains_registrar.dart';
 
-class SearchDomainsResponseResultsItemWithAvailableFalse implements SdkJsonModel {
+class SearchDomainsResponseResultsItemWithAvailableFalse
+    implements SdkJsonModel {
   /// A valid domain name
   final String domain;
+
   /// `false` means the domain is unavailable or its availability could not be confirmed.
   final SearchDomainsResponseResultsItemWithAvailableFalseAvailable available;
 
-  const SearchDomainsResponseResultsItemWithAvailableFalse({required this.domain, required this.available});
+  const SearchDomainsResponseResultsItemWithAvailableFalse(
+      {required this.domain, required this.available});
 
   SearchDomainsResponseResultsItemWithAvailableFalse Function({
     String domain,
@@ -19,30 +22,40 @@ class SearchDomainsResponseResultsItemWithAvailableFalse implements SdkJsonModel
   SearchDomainsResponseResultsItemWithAvailableFalse _copyWith({
     Object? domain = sdkOmittedValue,
     Object? available = sdkOmittedValue,
-  }) => SearchDomainsResponseResultsItemWithAvailableFalse(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    available: identical(
-      available,
-      sdkOmittedValue,
-    ) ? this.available : available as SearchDomainsResponseResultsItemWithAvailableFalseAvailable,
-  );
+  }) =>
+      SearchDomainsResponseResultsItemWithAvailableFalse(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        available: identical(
+          available,
+          sdkOmittedValue,
+        )
+            ? this.available
+            : available
+                as SearchDomainsResponseResultsItemWithAvailableFalseAvailable,
+      );
 
-  factory SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchDomainsResponseResultsItemWithAvailableFalse(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    available: sdkRequired<SearchDomainsResponseResultsItemWithAvailableFalseAvailable>(
-      json['available'] != null
-        ? SearchDomainsResponseResultsItemWithAvailableFalseAvailable.fromJson(json['available'] as bool)
-        : null,
-      'available',
-    ),
-  ), json);
+  factory SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchDomainsResponseResultsItemWithAvailableFalse(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            available: sdkRequired<
+                SearchDomainsResponseResultsItemWithAvailableFalseAvailable>(
+              json['available'] != null
+                  ? SearchDomainsResponseResultsItemWithAvailableFalseAvailable
+                      .fromJson(json['available'] as bool)
+                  : null,
+              'available',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'available': available.toJson(),
-  };
+        'domain': domain,
+        'available': available.toJson(),
+      };
 }
 
 class SearchDomainsResponseResultsItemWithYears implements SdkJsonModel {
@@ -79,42 +92,58 @@ class SearchDomainsResponseResultsItemWithYears implements SdkJsonModel {
     Object? price = sdkOmittedValue,
     Object? renewalPrice = sdkOmittedValue,
     Object? premium = sdkOmittedValue,
-  }) => SearchDomainsResponseResultsItemWithYears(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    available: identical(
-      available,
-      sdkOmittedValue,
-    ) ? this.available : available as SearchDomainsResponseResultsItemWithYearsAvailable,
-    years: identical(years, sdkOmittedValue) ? this.years : years as double,
-    price: identical(price, sdkOmittedValue) ? this.price : price as double,
-    renewalPrice: identical(renewalPrice, sdkOmittedValue) ? this.renewalPrice : renewalPrice as double,
-    premium: identical(premium, sdkOmittedValue) ? this.premium : premium as bool,
-  );
+  }) =>
+      SearchDomainsResponseResultsItemWithYears(
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        available: identical(
+          available,
+          sdkOmittedValue,
+        )
+            ? this.available
+            : available as SearchDomainsResponseResultsItemWithYearsAvailable,
+        years: identical(years, sdkOmittedValue) ? this.years : years as double,
+        price: identical(price, sdkOmittedValue) ? this.price : price as double,
+        renewalPrice: identical(renewalPrice, sdkOmittedValue)
+            ? this.renewalPrice
+            : renewalPrice as double,
+        premium: identical(premium, sdkOmittedValue)
+            ? this.premium
+            : premium as bool,
+      );
 
-  factory SearchDomainsResponseResultsItemWithYears.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchDomainsResponseResultsItemWithYears(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    available: sdkRequired<SearchDomainsResponseResultsItemWithYearsAvailable>(
-      json['available'] != null
-        ? SearchDomainsResponseResultsItemWithYearsAvailable.fromJson(json['available'] as bool)
-        : null,
-      'available',
-    ),
-    years: sdkRequired<double>((json['years'] as num?)?.toDouble(), 'years'),
-    price: sdkRequired<double>((json['price'] as num?)?.toDouble(), 'price'),
-    renewalPrice: sdkRequired<double>((json['renewalPrice'] as num?)?.toDouble(), 'renewalPrice'),
-    premium: sdkRequired<bool>(json['premium'] as bool?, 'premium'),
-  ), json);
+  factory SearchDomainsResponseResultsItemWithYears.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchDomainsResponseResultsItemWithYears(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            available:
+                sdkRequired<SearchDomainsResponseResultsItemWithYearsAvailable>(
+              json['available'] != null
+                  ? SearchDomainsResponseResultsItemWithYearsAvailable.fromJson(
+                      json['available'] as bool)
+                  : null,
+              'available',
+            ),
+            years: sdkRequired<double>(
+                (json['years'] as num?)?.toDouble(), 'years'),
+            price: sdkRequired<double>(
+                (json['price'] as num?)?.toDouble(), 'price'),
+            renewalPrice: sdkRequired<double>(
+                (json['renewalPrice'] as num?)?.toDouble(), 'renewalPrice'),
+            premium: sdkRequired<bool>(json['premium'] as bool?, 'premium'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'available': available.toJson(),
-    'years': years,
-    'price': price,
-    'renewalPrice': renewalPrice,
-    'premium': premium,
-  };
+        'domain': domain,
+        'available': available.toJson(),
+        'years': years,
+        'price': price,
+        'renewalPrice': renewalPrice,
+        'premium': premium,
+      };
 }
 
 sealed class SearchDomainsResponseResultsItem extends SdkUnion {
@@ -123,24 +152,31 @@ sealed class SearchDomainsResponseResultsItem extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<SearchDomainsResponseResultsItem>(json, [
         () => SearchDomainsResponseResultsItemWithAvailableFalseModel(
-          SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(json)
-        ),
-        () => SearchDomainsResponseResultsItemWithYearsModel(SearchDomainsResponseResultsItemWithYears.fromJson(json)),
+            SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(json)),
+        () => SearchDomainsResponseResultsItemWithYearsModel(
+            SearchDomainsResponseResultsItemWithYears.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for SearchDomainsResponseResultsItem");
+    throw FormatException(
+        "No variant matched for SearchDomainsResponseResultsItem");
   }
 }
 
-final class SearchDomainsResponseResultsItemWithAvailableFalseModel extends SearchDomainsResponseResultsItem {
+final class SearchDomainsResponseResultsItemWithAvailableFalseModel
+    extends SearchDomainsResponseResultsItem {
   final SearchDomainsResponseResultsItemWithAvailableFalse value;
   const SearchDomainsResponseResultsItemWithAvailableFalseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SearchDomainsResponseResultsItemWithYearsModel extends SearchDomainsResponseResultsItem {
+final class SearchDomainsResponseResultsItemWithYearsModel
+    extends SearchDomainsResponseResultsItem {
   final SearchDomainsResponseResultsItemWithYears value;
   const SearchDomainsResponseResultsItemWithYearsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -5,296 +5,402 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._(this.value);
+  const GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction.fromJson(String value) =>
-    GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._(value);
+  factory GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._(value);
 
-  static const challenge = GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._('challenge');
-  static const deny = GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._('deny');
-  static const log = GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._('log');
-  static const rateLimit = GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._('rate_limit');
+  static const challenge =
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._(
+          'challenge');
+  static const deny =
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._('deny');
+  static const log =
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._('log');
+  static const rateLimit =
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction._(
+          'rate_limit');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction && other.value == value;
+      other is GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._(this.value);
+  const GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo.fromJson(String value) =>
-    GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._(value);
+  factory GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._(value);
 
-  static const fixedWindow = GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._('fixed_window');
-  static const tokenBucket = GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._('token_bucket');
+  static const fixedWindow =
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._(
+          'fixed_window');
+  static const tokenBucket =
+      GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo._(
+          'token_bucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo && other.value == value;
+      other is GetFirewallConfigResponseRulesetsObjectMapValueRateLimitAlgo &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent {
-
   final bool value;
 
-  const GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(this.value);
+  const GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent.fromJson(bool value) =>
-    GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(value);
+  factory GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent.fromJson(
+          bool value) =>
+      GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(value);
 
-  static const false_ = GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(false);
-  static const true_ = GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(true);
+  static const false_ =
+      GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(false);
+  static const true_ =
+      GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesetsObjectMapValueRedirectPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset._(this.value);
+  const GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset.fromJson(String value) =>
-    GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset._(value);
+  factory GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset
+          ._(value);
 
-  static const unknown = GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset._('*');
+  static const unknown =
+      GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset
+          ._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesetsObjectListItemActionMitigateLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset._(this.value);
+  const GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset.fromJson(String value) =>
-    GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset._(value);
+  factory GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset._(value);
 
-  static const unknown = GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset._('*');
+  static const unknown =
+      GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset._('*');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesetsObjectMapValueLogHeadersPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(this.value);
+  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction.fromJson(String value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          value);
 
-  static const allow = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('allow');
-  static const bypass = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('bypass');
-  static const challenge = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('challenge');
-  static const deny = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('deny');
-  static const log = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('log');
-  static const rateLimit = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('rate_limit');
-  static const redirect = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._('redirect');
+  static const allow =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'allow');
+  static const bypass =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'bypass');
+  static const challenge =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'challenge');
+  static const deny =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'deny');
+  static const log =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'log');
+  static const rateLimit =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'rate_limit');
+  static const redirect =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction._(
+          'redirect');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem {
-
   final bool value;
 
-  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem._(this.value);
+  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem.fromJson(bool value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem.fromJson(
+          bool value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem
+          ._(value);
 
-  static const false_ = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem._(false);
-  static const true_ = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem._(true);
+  static const false_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem
+          ._(false);
+  static const true_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateBypassSystem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._(this.value);
+  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction.fromJson(String value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction
+          ._(value);
 
-  static const challenge = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._('challenge');
-  static const deny = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._('deny');
-  static const log = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._('log');
-  static const rateLimit = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction._('rate_limit');
+  static const challenge =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction
+          ._('challenge');
+  static const deny =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction
+          ._('deny');
+  static const log =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction
+          ._('log');
+  static const rateLimit =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction
+          ._('rate_limit');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo {
-
   final String value;
 
-  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo._(this.value);
+  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo.fromJson(String value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo.fromJson(
+          String value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo
+          ._(value);
 
-  static const fixedWindow = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo._('fixed_window');
-  static const tokenBucket = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo._('token_bucket');
+  static const fixedWindow =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo
+          ._('fixed_window');
+  static const tokenBucket =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo
+          ._('token_bucket');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent {
-
   final bool value;
 
-  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent._(this.value);
+  const GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent.fromJson(bool value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent.fromJson(
+          bool value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent
+          ._(value);
 
-  static const false_ = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent._(false);
-  static const true_ = GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent._(true);
+  static const false_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent
+          ._(false);
+  static const true_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRedirectPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueActive {
-
   final bool value;
 
   const GetFirewallConfigResponseRulesItemWithValidTrueActive._(this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueActive.fromJson(bool value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueActive._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueActive.fromJson(
+          bool value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueActive._(value);
 
-  static const false_ = GetFirewallConfigResponseRulesItemWithValidTrueActive._(false);
-  static const true_ = GetFirewallConfigResponseRulesItemWithValidTrueActive._(true);
+  static const false_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueActive._(false);
+  static const true_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueActive && other.value == value;
+      other is GetFirewallConfigResponseRulesItemWithValidTrueActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg {
-
   final bool value;
 
-  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg._(this.value);
+  const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg._(
+      this.value);
 
-  factory GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg.fromJson(bool value) =>
-    GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg._(value);
+  factory GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg.fromJson(
+          bool value) =>
+      GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg
+          ._(value);
 
-  static const false_ = GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg._(false);
-  static const true_ = GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg._(true);
+  static const false_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg
+          ._(false);
+  static const true_ =
+      GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg && other.value == value;
+      other
+          is GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemNeg &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

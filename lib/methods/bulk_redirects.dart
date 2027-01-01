@@ -39,7 +39,8 @@ Future<StageRedirectsResponse> stageRedirects(ClientConfig config,
             'redirects': SdkUtils.optional(redirects)
           },
           operationId: 'stageRedirects',
-          fromJsonRaw: (value) => StageRedirectsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              StageRedirectsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -157,7 +158,8 @@ Future<EditRedirectResponse> editRedirect(ClientConfig config,
             'restore': SdkUtils.optional(restore)
           },
           operationId: 'editRedirect',
-          fromJsonRaw: (value) => EditRedirectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              EditRedirectResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -191,7 +193,8 @@ Future<RestoreRedirectsResponse> restoreRedirects(ClientConfig config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {'redirects': redirects, 'name': SdkUtils.optional(name)},
           operationId: 'restoreRedirects',
-          fromJsonRaw: (value) => RestoreRedirectsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              RestoreRedirectsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -213,7 +216,8 @@ Future<GetVersionsResponse> getVersions(ClientConfig config,
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getVersions',
-          fromJsonRaw: (value) => GetVersionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetVersionsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -243,7 +247,8 @@ Future<UpdateVersionResponse> updateVersion(ClientConfig config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {'id': id, 'action': action, 'name': SdkUtils.optional(name)},
           operationId: 'updateVersion',
-          fromJsonRaw: (value) => UpdateVersionResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateVersionResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

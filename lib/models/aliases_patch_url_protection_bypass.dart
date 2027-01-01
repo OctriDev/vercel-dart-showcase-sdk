@@ -7,37 +7,49 @@ part of 'aliases.dart';
 class PatchUrlProtectionBypassBodyWithTtlRevoke implements SdkJsonModel {
   /// Sharebale link to revoked
   final String secret;
+
   /// Whether or not a new shareable link should be created after the provided secret is revoked
   final bool regenerate;
 
-  const PatchUrlProtectionBypassBodyWithTtlRevoke({required this.secret, required this.regenerate});
+  const PatchUrlProtectionBypassBodyWithTtlRevoke(
+      {required this.secret, required this.regenerate});
 
-  PatchUrlProtectionBypassBodyWithTtlRevoke Function({String secret, bool regenerate}) get copyWith => _copyWith;
+  PatchUrlProtectionBypassBodyWithTtlRevoke Function(
+      {String secret, bool regenerate}) get copyWith => _copyWith;
 
   PatchUrlProtectionBypassBodyWithTtlRevoke _copyWith({
     Object? secret = sdkOmittedValue,
     Object? regenerate = sdkOmittedValue,
-  }) => PatchUrlProtectionBypassBodyWithTtlRevoke(
-    secret: identical(secret, sdkOmittedValue) ? this.secret : secret as String,
-    regenerate: identical(regenerate, sdkOmittedValue) ? this.regenerate : regenerate as bool,
-  );
+  }) =>
+      PatchUrlProtectionBypassBodyWithTtlRevoke(
+        secret:
+            identical(secret, sdkOmittedValue) ? this.secret : secret as String,
+        regenerate: identical(regenerate, sdkOmittedValue)
+            ? this.regenerate
+            : regenerate as bool,
+      );
 
-  factory PatchUrlProtectionBypassBodyWithTtlRevoke.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchUrlProtectionBypassBodyWithTtlRevoke(
-    secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
-    regenerate: sdkRequired<bool>(json['regenerate'] as bool?, 'regenerate'),
-  ), json);
+  factory PatchUrlProtectionBypassBodyWithTtlRevoke.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchUrlProtectionBypassBodyWithTtlRevoke(
+            secret: sdkRequired<String>(json['secret'] as String?, 'secret'),
+            regenerate:
+                sdkRequired<bool>(json['regenerate'] as bool?, 'regenerate'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'secret': secret,
-    'regenerate': regenerate,
-  };
+        'secret': secret,
+        'regenerate': regenerate,
+      };
 }
 
 class PatchUrlProtectionBypassBodyWithTtl implements SdkJsonModel {
   /// Optional time the shareable link is valid for in seconds. If not provided, the shareable link will never expire.
   final double? ttl;
+
   /// Optional instructions for revoking and regenerating a shareable link
   final PatchUrlProtectionBypassBodyWithTtlRevoke? revoke;
 
@@ -51,36 +63,46 @@ class PatchUrlProtectionBypassBodyWithTtl implements SdkJsonModel {
   PatchUrlProtectionBypassBodyWithTtl _copyWith({
     Object? ttl = sdkOmittedValue,
     Object? revoke = sdkOmittedValue,
-  }) => PatchUrlProtectionBypassBodyWithTtl(
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-    revoke: identical(revoke, sdkOmittedValue) ? this.revoke : revoke as PatchUrlProtectionBypassBodyWithTtlRevoke?,
-  );
+  }) =>
+      PatchUrlProtectionBypassBodyWithTtl(
+        ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+        revoke: identical(revoke, sdkOmittedValue)
+            ? this.revoke
+            : revoke as PatchUrlProtectionBypassBodyWithTtlRevoke?,
+      );
 
-  factory PatchUrlProtectionBypassBodyWithTtl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchUrlProtectionBypassBodyWithTtl(
-    ttl: (json['ttl'] as num?)?.toDouble(),
-    revoke: json['revoke'] != null
-      ? PatchUrlProtectionBypassBodyWithTtlRevoke.fromJson(json['revoke'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory PatchUrlProtectionBypassBodyWithTtl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchUrlProtectionBypassBodyWithTtl(
+            ttl: (json['ttl'] as num?)?.toDouble(),
+            revoke: json['revoke'] != null
+                ? PatchUrlProtectionBypassBodyWithTtlRevoke.fromJson(
+                    json['revoke'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ttl case final value?) 'ttl': value,
-    if (revoke case final value?) 'revoke': value.toJson(),
-  };
+        if (ttl case final value?) 'ttl': value,
+        if (revoke case final value?) 'revoke': value.toJson(),
+      };
 }
 
 /// Instructions for creating a user scoped protection bypass
 class PatchUrlProtectionBypassBodyWithScopeScope implements SdkJsonModel {
   /// Specified user id for the scoped bypass.
   final String? userId;
+
   /// Specified email for the scoped bypass.
   final String? email;
+
   /// Invitation status for the user scoped bypass.
   final PatchUrlProtectionBypassBodyWithScopeScopeAccess? access;
 
-  const PatchUrlProtectionBypassBodyWithScopeScope({this.userId, this.email, this.access});
+  const PatchUrlProtectionBypassBodyWithScopeScope(
+      {this.userId, this.email, this.access});
 
   PatchUrlProtectionBypassBodyWithScopeScope Function({
     String? userId,
@@ -92,30 +114,40 @@ class PatchUrlProtectionBypassBodyWithScopeScope implements SdkJsonModel {
     Object? userId = sdkOmittedValue,
     Object? email = sdkOmittedValue,
     Object? access = sdkOmittedValue,
-  }) => PatchUrlProtectionBypassBodyWithScopeScope(
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String?,
-    access: identical(
-      access,
-      sdkOmittedValue,
-    ) ? this.access : access as PatchUrlProtectionBypassBodyWithScopeScopeAccess?,
-  );
+  }) =>
+      PatchUrlProtectionBypassBodyWithScopeScope(
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        email:
+            identical(email, sdkOmittedValue) ? this.email : email as String?,
+        access: identical(
+          access,
+          sdkOmittedValue,
+        )
+            ? this.access
+            : access as PatchUrlProtectionBypassBodyWithScopeScopeAccess?,
+      );
 
-  factory PatchUrlProtectionBypassBodyWithScopeScope.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchUrlProtectionBypassBodyWithScopeScope(
-    userId: json['userId'] as String?,
-    email: json['email'] as String?,
-    access: json['access'] != null
-      ? PatchUrlProtectionBypassBodyWithScopeScopeAccess.fromJson(json['access'] as String)
-      : null,
-  ), json);
+  factory PatchUrlProtectionBypassBodyWithScopeScope.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchUrlProtectionBypassBodyWithScopeScope(
+            userId: json['userId'] as String?,
+            email: json['email'] as String?,
+            access: json['access'] != null
+                ? PatchUrlProtectionBypassBodyWithScopeScopeAccess.fromJson(
+                    json['access'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (userId case final value?) 'userId': value,
-    if (email case final value?) 'email': value,
-    if (access case final value?) 'access': value.toJson(),
-  };
+        if (userId case final value?) 'userId': value,
+        if (email case final value?) 'email': value,
+        if (access case final value?) 'access': value.toJson(),
+      };
 }
 
 class PatchUrlProtectionBypassBodyWithScope implements SdkJsonModel {
@@ -124,37 +156,44 @@ class PatchUrlProtectionBypassBodyWithScope implements SdkJsonModel {
 
   const PatchUrlProtectionBypassBodyWithScope({required this.scope});
 
-  PatchUrlProtectionBypassBodyWithScope Function({
-    PatchUrlProtectionBypassBodyWithScopeScope scope
-  }) get copyWith => _copyWith;
+  PatchUrlProtectionBypassBodyWithScope Function(
+          {PatchUrlProtectionBypassBodyWithScopeScope scope})
+      get copyWith => _copyWith;
 
   PatchUrlProtectionBypassBodyWithScope _copyWith(
-    {Object? scope = sdkOmittedValue}
-  ) => PatchUrlProtectionBypassBodyWithScope(
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as PatchUrlProtectionBypassBodyWithScopeScope,
-  );
+          {Object? scope = sdkOmittedValue}) =>
+      PatchUrlProtectionBypassBodyWithScope(
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as PatchUrlProtectionBypassBodyWithScopeScope,
+      );
 
-  factory PatchUrlProtectionBypassBodyWithScope.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchUrlProtectionBypassBodyWithScope(
-    scope: sdkRequired<PatchUrlProtectionBypassBodyWithScopeScope>(
-      json['scope'] != null
-        ? PatchUrlProtectionBypassBodyWithScopeScope.fromJson(json['scope'] as Map<String, dynamic>)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory PatchUrlProtectionBypassBodyWithScope.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchUrlProtectionBypassBodyWithScope(
+            scope: sdkRequired<PatchUrlProtectionBypassBodyWithScopeScope>(
+              json['scope'] != null
+                  ? PatchUrlProtectionBypassBodyWithScopeScope.fromJson(
+                      json['scope'] as Map<String, dynamic>)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'scope': scope.toJson(),
-  };
+        'scope': scope.toJson(),
+      };
 }
 
 class PatchUrlProtectionBypassBodyWithOverrideOverride implements SdkJsonModel {
   final PatchUrlProtectionBypassBodyWithOverrideOverrideScope scope;
   final PatchUrlProtectionBypassBodyWithOverrideOverrideAction action;
 
-  const PatchUrlProtectionBypassBodyWithOverrideOverride({required this.scope, required this.action});
+  const PatchUrlProtectionBypassBodyWithOverrideOverride(
+      {required this.scope, required this.action});
 
   PatchUrlProtectionBypassBodyWithOverrideOverride Function({
     PatchUrlProtectionBypassBodyWithOverrideOverrideScope scope,
@@ -164,38 +203,50 @@ class PatchUrlProtectionBypassBodyWithOverrideOverride implements SdkJsonModel {
   PatchUrlProtectionBypassBodyWithOverrideOverride _copyWith({
     Object? scope = sdkOmittedValue,
     Object? action = sdkOmittedValue,
-  }) => PatchUrlProtectionBypassBodyWithOverrideOverride(
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as PatchUrlProtectionBypassBodyWithOverrideOverrideScope,
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as PatchUrlProtectionBypassBodyWithOverrideOverrideAction,
-  );
+  }) =>
+      PatchUrlProtectionBypassBodyWithOverrideOverride(
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope as PatchUrlProtectionBypassBodyWithOverrideOverrideScope,
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as PatchUrlProtectionBypassBodyWithOverrideOverrideAction,
+      );
 
-  factory PatchUrlProtectionBypassBodyWithOverrideOverride.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchUrlProtectionBypassBodyWithOverrideOverride(
-    scope: sdkRequired<PatchUrlProtectionBypassBodyWithOverrideOverrideScope>(
-      json['scope'] != null
-        ? PatchUrlProtectionBypassBodyWithOverrideOverrideScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-    action: sdkRequired<PatchUrlProtectionBypassBodyWithOverrideOverrideAction>(
-      json['action'] != null
-        ? PatchUrlProtectionBypassBodyWithOverrideOverrideAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory PatchUrlProtectionBypassBodyWithOverrideOverride.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchUrlProtectionBypassBodyWithOverrideOverride(
+            scope: sdkRequired<
+                PatchUrlProtectionBypassBodyWithOverrideOverrideScope>(
+              json['scope'] != null
+                  ? PatchUrlProtectionBypassBodyWithOverrideOverrideScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+            action: sdkRequired<
+                PatchUrlProtectionBypassBodyWithOverrideOverrideAction>(
+              json['action'] != null
+                  ? PatchUrlProtectionBypassBodyWithOverrideOverrideAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'scope': scope.toJson(),
-    'action': action.toJson(),
-  };
+        'scope': scope.toJson(),
+        'action': action.toJson(),
+      };
 }
 
 class PatchUrlProtectionBypassBodyWithOverride implements SdkJsonModel {
@@ -203,33 +254,40 @@ class PatchUrlProtectionBypassBodyWithOverride implements SdkJsonModel {
 
   const PatchUrlProtectionBypassBodyWithOverride({required this.override_});
 
-  PatchUrlProtectionBypassBodyWithOverride Function({
-    PatchUrlProtectionBypassBodyWithOverrideOverride override_
-  }) get copyWith => _copyWith;
+  PatchUrlProtectionBypassBodyWithOverride Function(
+          {PatchUrlProtectionBypassBodyWithOverrideOverride override_})
+      get copyWith => _copyWith;
 
   PatchUrlProtectionBypassBodyWithOverride _copyWith(
-    {Object? override_ = sdkOmittedValue}
-  ) => PatchUrlProtectionBypassBodyWithOverride(
-    override_: identical(
-      override_,
-      sdkOmittedValue,
-    ) ? this.override_ : override_ as PatchUrlProtectionBypassBodyWithOverrideOverride,
-  );
+          {Object? override_ = sdkOmittedValue}) =>
+      PatchUrlProtectionBypassBodyWithOverride(
+        override_: identical(
+          override_,
+          sdkOmittedValue,
+        )
+            ? this.override_
+            : override_ as PatchUrlProtectionBypassBodyWithOverrideOverride,
+      );
 
-  factory PatchUrlProtectionBypassBodyWithOverride.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(PatchUrlProtectionBypassBodyWithOverride(
-    override_: sdkRequired<PatchUrlProtectionBypassBodyWithOverrideOverride>(
-      json['override'] != null ? PatchUrlProtectionBypassBodyWithOverrideOverride.fromJson(
-        json['override'] as Map<String, dynamic>
-      ) : null,
-      'override',
-    ),
-  ), json);
+  factory PatchUrlProtectionBypassBodyWithOverride.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          PatchUrlProtectionBypassBodyWithOverride(
+            override_:
+                sdkRequired<PatchUrlProtectionBypassBodyWithOverrideOverride>(
+              json['override'] != null
+                  ? PatchUrlProtectionBypassBodyWithOverrideOverride.fromJson(
+                      json['override'] as Map<String, dynamic>)
+                  : null,
+              'override',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'override': override_.toJson(),
-  };
+        'override': override_.toJson(),
+      };
 }
 
 sealed class PatchUrlProtectionBypassBody extends SdkUnion {
@@ -237,30 +295,42 @@ sealed class PatchUrlProtectionBypassBody extends SdkUnion {
   factory PatchUrlProtectionBypassBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<PatchUrlProtectionBypassBody>(json, [
-        () => PatchUrlProtectionBypassBodyWithTtlModel(PatchUrlProtectionBypassBodyWithTtl.fromJson(json)),
-        () => PatchUrlProtectionBypassBodyWithScopeModel(PatchUrlProtectionBypassBodyWithScope.fromJson(json)),
-        () => PatchUrlProtectionBypassBodyWithOverrideModel(PatchUrlProtectionBypassBodyWithOverride.fromJson(json)),
+        () => PatchUrlProtectionBypassBodyWithTtlModel(
+            PatchUrlProtectionBypassBodyWithTtl.fromJson(json)),
+        () => PatchUrlProtectionBypassBodyWithScopeModel(
+            PatchUrlProtectionBypassBodyWithScope.fromJson(json)),
+        () => PatchUrlProtectionBypassBodyWithOverrideModel(
+            PatchUrlProtectionBypassBodyWithOverride.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for PatchUrlProtectionBypassBody");
+    throw FormatException(
+        "No variant matched for PatchUrlProtectionBypassBody");
   }
 }
 
-final class PatchUrlProtectionBypassBodyWithTtlModel extends PatchUrlProtectionBypassBody {
+final class PatchUrlProtectionBypassBodyWithTtlModel
+    extends PatchUrlProtectionBypassBody {
   final PatchUrlProtectionBypassBodyWithTtl value;
   const PatchUrlProtectionBypassBodyWithTtlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class PatchUrlProtectionBypassBodyWithScopeModel extends PatchUrlProtectionBypassBody {
+final class PatchUrlProtectionBypassBodyWithScopeModel
+    extends PatchUrlProtectionBypassBody {
   final PatchUrlProtectionBypassBodyWithScope value;
   const PatchUrlProtectionBypassBodyWithScopeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class PatchUrlProtectionBypassBodyWithOverrideModel extends PatchUrlProtectionBypassBody {
+final class PatchUrlProtectionBypassBodyWithOverrideModel
+    extends PatchUrlProtectionBypassBody {
   final PatchUrlProtectionBypassBodyWithOverride value;
   const PatchUrlProtectionBypassBodyWithOverrideModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

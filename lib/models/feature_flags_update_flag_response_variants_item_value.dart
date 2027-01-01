@@ -6,45 +6,65 @@ part of 'feature_flags_update.dart';
 sealed class UpdateFlagResponseVariantsItemValue extends SdkUnion {
   const UpdateFlagResponseVariantsItemValue();
   factory UpdateFlagResponseVariantsItemValue.fromJson(Object? json) {
-    if (json is String) { return UpdateFlagResponseVariantsItemValueString(json); }
-    if (json is num) { return UpdateFlagResponseVariantsItemValueDouble(json.toDouble()); }
-    if (json is List) { return UpdateFlagResponseVariantsItemValueList(json.map((item) => item).toList()); }
-    if (json is Map) { return UpdateFlagResponseVariantsItemValueMap(Map<String, Object?>.from(json)); }
+    if (json is String) {
+      return UpdateFlagResponseVariantsItemValueString(json);
+    }
+    if (json is num) {
+      return UpdateFlagResponseVariantsItemValueDouble(json.toDouble());
+    }
+    if (json is List) {
+      return UpdateFlagResponseVariantsItemValueList(
+          json.map((item) => item).toList());
+    }
+    if (json is Map) {
+      return UpdateFlagResponseVariantsItemValueMap(
+          Map<String, Object?>.from(json));
+    }
     try {
       return UpdateFlagResponseVariantsItemValuePresetModel(
-        UpdateFlagResponseVariantsItemValuePreset.fromJson(json as bool)
-      );
+          UpdateFlagResponseVariantsItemValuePreset.fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateFlagResponseVariantsItemValue");
+    throw FormatException(
+        "No variant matched for UpdateFlagResponseVariantsItemValue");
   }
 }
 
-final class UpdateFlagResponseVariantsItemValueString extends UpdateFlagResponseVariantsItemValue {
+final class UpdateFlagResponseVariantsItemValueString
+    extends UpdateFlagResponseVariantsItemValue {
   final String value;
   const UpdateFlagResponseVariantsItemValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagResponseVariantsItemValueDouble extends UpdateFlagResponseVariantsItemValue {
+final class UpdateFlagResponseVariantsItemValueDouble
+    extends UpdateFlagResponseVariantsItemValue {
   final double value;
   const UpdateFlagResponseVariantsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagResponseVariantsItemValueMap extends UpdateFlagResponseVariantsItemValue {
+final class UpdateFlagResponseVariantsItemValueMap
+    extends UpdateFlagResponseVariantsItemValue {
   final Map<String, Object?> value;
   const UpdateFlagResponseVariantsItemValueMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagResponseVariantsItemValueList extends UpdateFlagResponseVariantsItemValue {
+final class UpdateFlagResponseVariantsItemValueList
+    extends UpdateFlagResponseVariantsItemValue {
   final List<dynamic> value;
   const UpdateFlagResponseVariantsItemValueList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class UpdateFlagResponseVariantsItemValuePresetModel extends UpdateFlagResponseVariantsItemValue {
+final class UpdateFlagResponseVariantsItemValuePresetModel
+    extends UpdateFlagResponseVariantsItemValue {
   final UpdateFlagResponseVariantsItemValuePreset value;
   const UpdateFlagResponseVariantsItemValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

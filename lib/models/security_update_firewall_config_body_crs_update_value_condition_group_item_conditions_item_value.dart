@@ -3,43 +3,51 @@
 
 part of 'security_update.dart';
 
-sealed class UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue extends SdkUnion {
+sealed class UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue
+    extends SdkUnion {
   const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue();
-  factory UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueString(json);
+      return UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue");
   }
 }
 
 final class UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueString
-  extends UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue {
+    extends UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue {
   final String value;
-  const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueList
-  extends UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue {
+    extends UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueDouble
-  extends UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue {
+    extends UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValue {
   final double value;
-  const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const UpdateFirewallConfigBodyCrsUpdateValueConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

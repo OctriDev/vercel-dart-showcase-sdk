@@ -4,45 +4,66 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem
+    implements SdkJsonModel {
   final List<String>? alias;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned? aliasAssigned;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError? aliasError;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned?
+      aliasAssigned;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError?
+      aliasError;
   final String? aliasFinal;
   final List<String>? automaticAliases;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher? branchMatcher;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher?
+      branchMatcher;
   final double? buildingAt;
-  final List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem>? builds;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion? checksConclusion;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState? checksState;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled? connectBuildsEnabled;
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem>?
+      builds;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion?
+      checksConclusion;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState?
+      checksState;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled?
+      connectBuildsEnabled;
   final String? connectConfigurationId;
   final double createdAt;
   final String createdIn;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator? creator;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator?
+      creator;
   final double? deletedAt;
   final String deploymentHostname;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced? forced;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced?
+      forced;
   final String id;
   final Map<String, String>? meta;
   final String? monorepoManager;
   final String name;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims? oidcTokenClaims;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan plan;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims?
+      oidcTokenClaims;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan
+      plan;
+
   /// Whether or not preview comments are enabled for the deployment
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled? previewCommentsEnabled;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate private;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled?
+      previewCommentsEnabled;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate
+      private;
   final double? readyAt;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState readyState;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate? readySubstate;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState
+      readyState;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate?
+      readySubstate;
   final double? requestedAt;
   final String? target;
   final String? teamId;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType type;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType
+      type;
   final String url;
+
   /// Present for user creators; omitted for app/integration/system creators.
   final String? userId;
-  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache? withCache;
+  final GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache?
+      withCache;
 
   const GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem({
     this.alias,
@@ -85,41 +106,56 @@ class GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem implemen
 
   GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem Function({
     List<String>? alias,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned? aliasAssigned,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError? aliasError,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned?
+        aliasAssigned,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError?
+        aliasError,
     String? aliasFinal,
     List<String>? automaticAliases,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher? branchMatcher,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher?
+        branchMatcher,
     double? buildingAt,
-    List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem>? builds,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion? checksConclusion,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState? checksState,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled? connectBuildsEnabled,
+    List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem>?
+        builds,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion?
+        checksConclusion,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState?
+        checksState,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled?
+        connectBuildsEnabled,
     String? connectConfigurationId,
     double createdAt,
     String createdIn,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator? creator,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator?
+        creator,
     double? deletedAt,
     String deploymentHostname,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced? forced,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced?
+        forced,
     String id,
     Map<String, String>? meta,
     String? monorepoManager,
     String name,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims? oidcTokenClaims,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims?
+        oidcTokenClaims,
     GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan plan,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled? previewCommentsEnabled,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate private,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled?
+        previewCommentsEnabled,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate
+        private,
     double? readyAt,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState readyState,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate? readySubstate,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState
+        readyState,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate?
+        readySubstate,
     double? requestedAt,
     String? target,
     String? teamId,
     GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType type,
     String url,
     String? userId,
-    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache? withCache,
+    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache?
+        withCache,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem _copyWith({
@@ -159,428 +195,595 @@ class GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem implemen
     Object? url = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? withCache = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    )
-      ? this.aliasAssigned
-      : aliasAssigned as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    branchMatcher: identical(
-      branchMatcher,
-      sdkOmittedValue,
-    )
-      ? this.branchMatcher
-      : branchMatcher as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double?,
-    builds: identical(
-      builds,
-      sdkOmittedValue,
-    ) ? this.builds : builds as List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem>?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    )
-      ? this.checksConclusion
-      : checksConclusion as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.connectBuildsEnabled
-      : connectBuildsEnabled as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(
-      creator,
-      sdkOmittedValue,
-    ) ? this.creator : creator as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    deploymentHostname: identical(
-      deploymentHostname,
-      sdkOmittedValue,
-    ) ? this.deploymentHostname : deploymentHostname as String,
-    forced: identical(
-      forced,
-      sdkOmittedValue,
-    ) ? this.forced : forced as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    )
-      ? this.oidcTokenClaims
-      : oidcTokenClaims as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims?,
-    plan: identical(
-      plan,
-      sdkOmittedValue,
-    ) ? this.plan : plan as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.previewCommentsEnabled
-      : previewCommentsEnabled as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled?,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate,
-    readyAt: identical(readyAt, sdkOmittedValue) ? this.readyAt : readyAt as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    )
-      ? this.readySubstate
-      : readySubstate as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate?,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String?,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    withCache: identical(
-      withCache,
-      sdkOmittedValue,
-    ) ? this.withCache : withCache as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        branchMatcher: identical(
+          branchMatcher,
+          sdkOmittedValue,
+        )
+            ? this.branchMatcher
+            : branchMatcher
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double?,
+        builds: identical(
+          builds,
+          sdkOmittedValue,
+        )
+            ? this.builds
+            : builds as List<
+                GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem>?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(
+          creator,
+          sdkOmittedValue,
+        )
+            ? this.creator
+            : creator
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        deploymentHostname: identical(
+          deploymentHostname,
+          sdkOmittedValue,
+        )
+            ? this.deploymentHostname
+            : deploymentHostname as String,
+        forced: identical(
+          forced,
+          sdkOmittedValue,
+        )
+            ? this.forced
+            : forced
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims?,
+        plan: identical(
+          plan,
+          sdkOmittedValue,
+        )
+            ? this.plan
+            : plan
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled?,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate,
+        readyAt: identical(readyAt, sdkOmittedValue)
+            ? this.readyAt
+            : readyAt as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate?,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as String?,
+        teamId: identical(teamId, sdkOmittedValue)
+            ? this.teamId
+            : teamId as String?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        withCache: identical(
+          withCache,
+          sdkOmittedValue,
+        )
+            ? this.withCache
+            : withCache
+                as GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: json['aliasAssigned'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned.fromJson(json['aliasAssigned'])
-      : null,
-    aliasError: json['aliasError'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    branchMatcher: json['branchMatcher'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher.fromJson(
-      json['branchMatcher'] as Map<String, dynamic>
-    ) : null,
-    buildingAt: (json['buildingAt'] as num?)?.toDouble(),
-    builds: (json['builds'] as List?)?.map(
-      (e) => GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    checksConclusion: json['checksConclusion'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState.fromJson(json['checksState'] as String)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: json['creator'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator.fromJson(json['creator'] as Map<String, dynamic>)
-      : null,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    deploymentHostname: sdkRequired<String>(json['deploymentHostname'] as String?, 'deploymentHostname'),
-    forced: json['forced'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced.fromJson(json['forced'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    meta: json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    oidcTokenClaims: json['oidcTokenClaims'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    plan: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan>(
-      json['plan'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan.fromJson(json['plan'] as String)
-        : null,
-      'plan',
-    ),
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    private: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate>(
-      json['private'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    readyAt: (json['readyAt'] as num?)?.toDouble(),
-    readyState: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState>(
-      json['readyState'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState.fromJson(json['readyState'] as String)
-        : null,
-      'readyState',
-    ),
-    readySubstate: json['readySubstate'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    requestedAt: (json['requestedAt'] as num?)?.toDouble(),
-    target: json['target'] as String?,
-    teamId: json['teamId'] as String?,
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userId: json['userId'] as String?,
-    withCache: json['withCache'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache.fromJson(json['withCache'] as bool)
-      : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: json['aliasAssigned'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasAssigned
+                    .fromJson(json['aliasAssigned'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemAliasError
+                    .fromJson(json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            branchMatcher: json['branchMatcher'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBranchMatcher
+                    .fromJson(json['branchMatcher'] as Map<String, dynamic>)
+                : null,
+            buildingAt: (json['buildingAt'] as num?)?.toDouble(),
+            builds: (json['builds'] as List?)
+                ?.map((e) =>
+                    GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemBuildsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            checksConclusion: json['checksConclusion'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksConclusion
+                    .fromJson(json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemChecksState
+                    .fromJson(json['checksState'] as String)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemConnectBuildsEnabled
+                    .fromJson(json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: json['creator'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemCreator
+                    .fromJson(json['creator'] as Map<String, dynamic>)
+                : null,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            deploymentHostname: sdkRequired<String>(
+                json['deploymentHostname'] as String?, 'deploymentHostname'),
+            forced: json['forced'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemForced
+                    .fromJson(json['forced'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            meta: json['meta'] == null
+                ? null
+                : Map<String, dynamic>.from(json['meta'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemOidcTokenClaims
+                    .fromJson(json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            plan: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan>(
+              json['plan'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPlan
+                      .fromJson(json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled
+                    .fromJson(json['previewCommentsEnabled'] as bool)
+                : null,
+            private: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate>(
+              json['private'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPrivate
+                      .fromJson(json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            readyAt: (json['readyAt'] as num?)?.toDouble(),
+            readyState: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState>(
+              json['readyState'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadyState
+                      .fromJson(json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readySubstate: json['readySubstate'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemReadySubstate
+                    .fromJson(json['readySubstate'] as String)
+                : null,
+            requestedAt: (json['requestedAt'] as num?)?.toDouble(),
+            target: json['target'] as String?,
+            teamId: json['teamId'] as String?,
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userId: json['userId'] as String?,
+            withCache: json['withCache'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemWithCache
+                    .fromJson(json['withCache'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
-    if (buildingAt case final value?) 'buildingAt': value,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator?.toJson(),
-    if (deletedAt case final value?) 'deletedAt': value,
-    'deploymentHostname': deploymentHostname,
-    if (forced case final value?) 'forced': value.toJson(),
-    'id': id,
-    if (meta case final value?) 'meta': value,
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    'plan': plan.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    'private': private.toJson(),
-    if (readyAt case final value?) 'readyAt': value,
-    'readyState': readyState.toJson(),
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    if (requestedAt case final value?) 'requestedAt': value,
-    if (target case final value?) 'target': value,
-    if (teamId case final value?) 'teamId': value,
-    'type': type.toJson(),
-    'url': url,
-    if (userId case final value?) 'userId': value,
-    if (withCache case final value?) 'withCache': value.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        if (aliasAssigned case final value?) 'aliasAssigned': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        if (branchMatcher case final value?) 'branchMatcher': value.toJson(),
+        if (buildingAt case final value?) 'buildingAt': value,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator?.toJson(),
+        if (deletedAt case final value?) 'deletedAt': value,
+        'deploymentHostname': deploymentHostname,
+        if (forced case final value?) 'forced': value.toJson(),
+        'id': id,
+        if (meta case final value?) 'meta': value,
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        'plan': plan.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        'private': private.toJson(),
+        if (readyAt case final value?) 'readyAt': value,
+        'readyState': readyState.toJson(),
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        if (requestedAt case final value?) 'requestedAt': value,
+        if (target case final value?) 'target': value,
+        if (teamId case final value?) 'teamId': value,
+        'type': type.toJson(),
+        'url': url,
+        if (userId case final value?) 'userId': value,
+        if (withCache case final value?) 'withCache': value.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig
+    implements SdkJsonModel {
   /// Whether or not to generate OpenID Connect JSON Web Tokens.
-  final GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled? enabled;
-  /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
-  final GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode? issuerMode;
+  final GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled?
+      enabled;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig({this.enabled, this.issuerMode});
+  /// - team: `https://oidc.vercel.com/[team_slug]` - global: `https://oidc.vercel.com`
+  final GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode?
+      issuerMode;
+
+  const GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig(
+      {this.enabled, this.issuerMode});
 
   GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig Function({
     GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled? enabled,
-    GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode? issuerMode,
+    GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode?
+        issuerMode,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? issuerMode = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled?,
-    issuerMode: identical(
-      issuerMode,
-      sdkOmittedValue,
-    ) ? this.issuerMode : issuerMode as GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode?,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled?,
+        issuerMode: identical(
+          issuerMode,
+          sdkOmittedValue,
+        )
+            ? this.issuerMode
+            : issuerMode
+                as GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode?,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig(
-    enabled: json['enabled'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled.fromJson(json['enabled'] as bool)
-      : null,
-    issuerMode: json['issuerMode'] != null
-      ? GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode.fromJson(json['issuerMode'] as String)
-      : null,
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfig(
+            enabled: json['enabled'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigEnabled
+                    .fromJson(json['enabled'] as bool)
+                : null,
+            issuerMode: json['issuerMode'] != null
+                ? GetMicrofrontendsInGroupResponseProjectsItemOidcTokenConfigIssuerMode
+                    .fromJson(json['issuerMode'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-    if (issuerMode case final value?) 'issuerMode': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+        if (issuerMode case final value?) 'issuerMode': value.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem
+    implements SdkJsonModel {
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem({required this.value});
+  const GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem(
+      {required this.value});
 
-  GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem Function(
-    {String value}
-  ) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem
+      Function({String value}) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem _copyWith(
-    {Object? value = sdkOmittedValue}
-  ) => GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem
+      _copyWith({Object? value = sdkOmittedValue}) =>
+          GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem(
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-  };
+        'value': value,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist implements SdkJsonModel {
-  final List<GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem> paths;
+class GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist
+    implements SdkJsonModel {
+  final List<
+          GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem>
+      paths;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist({required this.paths});
+  const GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist(
+      {required this.paths});
 
-  GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist Function({
-    List<GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem> paths
-  }) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist Function(
+      {List<GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem>
+          paths}) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist _copyWith(
-    {Object? paths = sdkOmittedValue}
-  ) => GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist(
-    paths: identical(
-      paths,
-      sdkOmittedValue,
-    ) ? this.paths : paths as List<GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem>,
-  );
+          {Object? paths = sdkOmittedValue}) =>
+      GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist(
+        paths: identical(
+          paths,
+          sdkOmittedValue,
+        )
+            ? this.paths
+            : paths as List<
+                GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem>,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist(
-    paths: sdkRequired<List<GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem>>(
-      (json['paths'] as List?)?.map(
-        (e) => GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'paths',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlist(
+            paths: sdkRequired<
+                List<
+                    GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem>>(
+              (json['paths'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsInGroupResponseProjectsItemOptionsAllowlistPathsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'paths',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'paths': paths.map((item) => item.toJson()).toList(),
-  };
+        'paths': paths.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemPassport implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemPassport
+    implements SdkJsonModel {
   final String connectorId;
-  final GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType deploymentType;
+  final GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType
+      deploymentType;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemPassport({required this.connectorId, required this.deploymentType});
+  const GetMicrofrontendsInGroupResponseProjectsItemPassport(
+      {required this.connectorId, required this.deploymentType});
 
   GetMicrofrontendsInGroupResponseProjectsItemPassport Function({
     String connectorId,
-    GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType deploymentType,
+    GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
   GetMicrofrontendsInGroupResponseProjectsItemPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType,
-  );
+  }) =>
+      GetMicrofrontendsInGroupResponseProjectsItemPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemPassportDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Password protection settings returned without the secret password hash.
-class GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType deploymentType;
+class GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType
+      deploymentType;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection({required this.deploymentType});
+  const GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection(
+      {required this.deploymentType});
 
-  GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection Function({
-    GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection Function(
+      {GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType,
-  );
+  GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType,
+      );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection(
-    deploymentType: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemPasswordProtection(
+            deploymentType: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemPasswordProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }

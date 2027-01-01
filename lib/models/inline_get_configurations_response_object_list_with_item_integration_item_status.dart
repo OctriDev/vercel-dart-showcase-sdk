@@ -6,294 +6,366 @@ part of 'inline.dart';
 // Inline operation models
 /// The configuration status. Optional. If not defined, assume 'ready'.
 final class GetConfigurationsResponseObjectListWithItemIntegrationItemStatus {
-
   final String value;
 
-  const GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(this.value);
+  const GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+      this.value);
 
-  factory GetConfigurationsResponseObjectListWithItemIntegrationItemStatus.fromJson(String value) =>
-    GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(value);
+  factory GetConfigurationsResponseObjectListWithItemIntegrationItemStatus.fromJson(
+          String value) =>
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(value);
 
-  static const error = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('error');
-  static const onboarding = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('onboarding');
-  static const pending = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('pending');
-  static const ready = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('ready');
-  static const resumed = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('resumed');
-  static const suspended = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('suspended');
-  static const uninstalled = GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._('uninstalled');
+  static const error =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'error');
+  static const onboarding =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'onboarding');
+  static const pending =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'pending');
+  static const ready =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'ready');
+  static const resumed =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'resumed');
+  static const suspended =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'suspended');
+  static const uninstalled =
+      GetConfigurationsResponseObjectListWithItemIntegrationItemStatus._(
+          'uninstalled');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationsResponseObjectListWithItemIntegrationItemStatus && other.value == value;
+      other
+          is GetConfigurationsResponseObjectListWithItemIntegrationItemStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConfigurationsResponseObjectListWithItemIntegrationItemType {
-
   final String value;
 
-  const GetConfigurationsResponseObjectListWithItemIntegrationItemType._(this.value);
+  const GetConfigurationsResponseObjectListWithItemIntegrationItemType._(
+      this.value);
 
-  factory GetConfigurationsResponseObjectListWithItemIntegrationItemType.fromJson(String value) =>
-    GetConfigurationsResponseObjectListWithItemIntegrationItemType._(value);
+  factory GetConfigurationsResponseObjectListWithItemIntegrationItemType.fromJson(
+          String value) =>
+      GetConfigurationsResponseObjectListWithItemIntegrationItemType._(value);
 
   static const integrationConfiguration =
-    GetConfigurationsResponseObjectListWithItemIntegrationItemType._('integration-configuration');
+      GetConfigurationsResponseObjectListWithItemIntegrationItemType._(
+          'integration-configuration');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetConfigurationsResponseObjectListWithItemIntegrationItemType && other.value == value;
+      other is GetConfigurationsResponseObjectListWithItemIntegrationItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConnectorTokenRequestSubjectTypeAppType {
-
   final String value;
 
   const GetConnectorTokenRequestSubjectTypeAppType._(this.value);
 
   factory GetConnectorTokenRequestSubjectTypeAppType.fromJson(String value) =>
-    GetConnectorTokenRequestSubjectTypeAppType._(value);
+      GetConnectorTokenRequestSubjectTypeAppType._(value);
 
   static const app = GetConnectorTokenRequestSubjectTypeAppType._('app');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConnectorTokenRequestSubjectTypeAppType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConnectorTokenRequestSubjectTypeAppType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConnectorTokenRequestSubjectTypeUserType {
-
   final String value;
 
   const GetConnectorTokenRequestSubjectTypeUserType._(this.value);
 
   factory GetConnectorTokenRequestSubjectTypeUserType.fromJson(String value) =>
-    GetConnectorTokenRequestSubjectTypeUserType._(value);
+      GetConnectorTokenRequestSubjectTypeUserType._(value);
 
   static const user = GetConnectorTokenRequestSubjectTypeUserType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConnectorTokenRequestSubjectTypeUserType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConnectorTokenRequestSubjectTypeUserType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConnectorTokenRequestSubjectTypeJwtBearerType {
-
   final String value;
 
   const GetConnectorTokenRequestSubjectTypeJwtBearerType._(this.value);
 
-  factory GetConnectorTokenRequestSubjectTypeJwtBearerType.fromJson(String value) =>
-    GetConnectorTokenRequestSubjectTypeJwtBearerType._(value);
+  factory GetConnectorTokenRequestSubjectTypeJwtBearerType.fromJson(
+          String value) =>
+      GetConnectorTokenRequestSubjectTypeJwtBearerType._(value);
 
-  static const jwtBearer = GetConnectorTokenRequestSubjectTypeJwtBearerType._('jwt-bearer');
+  static const jwtBearer =
+      GetConnectorTokenRequestSubjectTypeJwtBearerType._('jwt-bearer');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConnectorTokenRequestSubjectTypeJwtBearerType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConnectorTokenRequestSubjectTypeJwtBearerType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConnectorTokenRequestSubjectTypeTokenType {
-
   final String value;
 
   const GetConnectorTokenRequestSubjectTypeTokenType._(this.value);
 
   factory GetConnectorTokenRequestSubjectTypeTokenType.fromJson(String value) =>
-    GetConnectorTokenRequestSubjectTypeTokenType._(value);
+      GetConnectorTokenRequestSubjectTypeTokenType._(value);
 
   static const token = GetConnectorTokenRequestSubjectTypeTokenType._('token');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConnectorTokenRequestSubjectTypeTokenType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConnectorTokenRequestSubjectTypeTokenType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetConnectorTokenRequestSubjectTypeOtherType {
-
   final String value;
 
   const GetConnectorTokenRequestSubjectTypeOtherType._(this.value);
 
   factory GetConnectorTokenRequestSubjectTypeOtherType.fromJson(String value) =>
-    GetConnectorTokenRequestSubjectTypeOtherType._(value);
+      GetConnectorTokenRequestSubjectTypeOtherType._(value);
 
   static const app = GetConnectorTokenRequestSubjectTypeOtherType._('app');
   static const user = GetConnectorTokenRequestSubjectTypeOtherType._('user');
-  static const jwtBearer = GetConnectorTokenRequestSubjectTypeOtherType._('jwt-bearer');
+  static const jwtBearer =
+      GetConnectorTokenRequestSubjectTypeOtherType._('jwt-bearer');
   static const token = GetConnectorTokenRequestSubjectTypeOtherType._('token');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetConnectorTokenRequestSubjectTypeOtherType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetConnectorTokenRequestSubjectTypeOtherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdBlocks {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdBlocks._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdBlocks._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdBlocks._(value);
 
-  static const buildStart = GetDeploymentCheckRunResponseWithCheckIdBlocks._('build-start');
-  static const deploymentAlias = GetDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = GetDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = GetDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-start');
+  static const buildStart =
+      GetDeploymentCheckRunResponseWithCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      GetDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      GetDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-promotion');
+  static const deploymentStart =
+      GetDeploymentCheckRunResponseWithCheckIdBlocks._('deployment-start');
   static const none = GetDeploymentCheckRunResponseWithCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentCheckRunResponseWithCheckIdBlocks && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentCheckRunResponseWithCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdConclusion {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdConclusion._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdConclusion._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._(value);
 
-  static const canceled = GetDeploymentCheckRunResponseWithCheckIdConclusion._('canceled');
-  static const failed = GetDeploymentCheckRunResponseWithCheckIdConclusion._('failed');
-  static const neutral = GetDeploymentCheckRunResponseWithCheckIdConclusion._('neutral');
-  static const skipped = GetDeploymentCheckRunResponseWithCheckIdConclusion._('skipped');
-  static const succeeded = GetDeploymentCheckRunResponseWithCheckIdConclusion._('succeeded');
-  static const timeout = GetDeploymentCheckRunResponseWithCheckIdConclusion._('timeout');
+  static const canceled =
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._('canceled');
+  static const failed =
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._('failed');
+  static const neutral =
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._('neutral');
+  static const skipped =
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._('skipped');
+  static const succeeded =
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._('succeeded');
+  static const timeout =
+      GetDeploymentCheckRunResponseWithCheckIdConclusion._('timeout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentCheckRunResponseWithCheckIdConclusion && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentCheckRunResponseWithCheckIdConclusion &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdRequires {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdRequires._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdRequires.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdRequires._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdRequires.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdRequires._(value);
 
-  static const buildReady = GetDeploymentCheckRunResponseWithCheckIdRequires._('build-ready');
-  static const deploymentUrl = GetDeploymentCheckRunResponseWithCheckIdRequires._('deployment-url');
-  static const none = GetDeploymentCheckRunResponseWithCheckIdRequires._('none');
+  static const buildReady =
+      GetDeploymentCheckRunResponseWithCheckIdRequires._('build-ready');
+  static const deploymentUrl =
+      GetDeploymentCheckRunResponseWithCheckIdRequires._('deployment-url');
+  static const none =
+      GetDeploymentCheckRunResponseWithCheckIdRequires._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentCheckRunResponseWithCheckIdRequires && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentCheckRunResponseWithCheckIdRequires &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdStatus {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithCheckIdStatus._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdStatus.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdStatus._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdStatus.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdStatus._(value);
 
-  static const completed = GetDeploymentCheckRunResponseWithCheckIdStatus._('completed');
-  static const queued = GetDeploymentCheckRunResponseWithCheckIdStatus._('queued');
-  static const running = GetDeploymentCheckRunResponseWithCheckIdStatus._('running');
+  static const completed =
+      GetDeploymentCheckRunResponseWithCheckIdStatus._('completed');
+  static const queued =
+      GetDeploymentCheckRunResponseWithCheckIdStatus._('queued');
+  static const running =
+      GetDeploymentCheckRunResponseWithCheckIdStatus._('running');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentCheckRunResponseWithCheckIdStatus && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentCheckRunResponseWithCheckIdStatus &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithoutCheckIdBlocks {
-
   final String value;
 
   const GetDeploymentCheckRunResponseWithoutCheckIdBlocks._(this.value);
 
-  factory GetDeploymentCheckRunResponseWithoutCheckIdBlocks.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithoutCheckIdBlocks._(value);
+  factory GetDeploymentCheckRunResponseWithoutCheckIdBlocks.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithoutCheckIdBlocks._(value);
 
-  static const buildStart = GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('build-start');
-  static const deploymentAlias = GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-alias');
-  static const deploymentPromotion = GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-promotion');
-  static const deploymentStart = GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-start');
-  static const none = GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('none');
+  static const buildStart =
+      GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('build-start');
+  static const deploymentAlias =
+      GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-alias');
+  static const deploymentPromotion =
+      GetDeploymentCheckRunResponseWithoutCheckIdBlocks._(
+          'deployment-promotion');
+  static const deploymentStart =
+      GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('deployment-start');
+  static const none =
+      GetDeploymentCheckRunResponseWithoutCheckIdBlocks._('none');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentCheckRunResponseWithoutCheckIdBlocks && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentCheckRunResponseWithoutCheckIdBlocks &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

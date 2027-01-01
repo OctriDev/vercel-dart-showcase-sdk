@@ -4,22 +4,31 @@
 part of 'microfrontends.dart';
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSslModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSsl value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSsl
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecretModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecret value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecret
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
-  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionString value;
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint {
+  final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionString
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class DomainsRegistrarNamespace {
   final ClientConfig _config;
   DomainsRegistrarNamespace(ClientConfig config) : _config = config;
+
   /// Searches for domain registration availability and pricing for a batch of exact domain names. Provide between 1 and
   /// 200 valid domain names in `domains`; results are returned in input order and include registration and renewal
   /// prices in USD for available domains. This operation does not require authentication.
@@ -31,7 +32,8 @@ class DomainsRegistrarNamespace {
   /// Get a list of TLDs supported by Vercel
   Future<List<String>> getSupportedTlds(
       {String? teamId, RequestOptions? requestOptions}) async {
-    return domains_registrar_methods.getSupportedTlds(_config, teamId: teamId, requestOptions: requestOptions);
+    return domains_registrar_methods.getSupportedTlds(_config,
+        teamId: teamId, requestOptions: requestOptions);
   }
 
   /// Retrieves metadata for a specific top-level domain. Use this operation to find the language codes supported for
@@ -42,7 +44,8 @@ class DomainsRegistrarNamespace {
       {required String tld,
       String? teamId,
       RequestOptions? requestOptions}) async {
-    return domains_registrar_methods.getTld(_config, tld: tld, teamId: teamId, requestOptions: requestOptions);
+    return domains_registrar_methods.getTld(_config,
+        tld: tld, teamId: teamId, requestOptions: requestOptions);
   }
 
   /// Retrieves base price data for a top-level domain (TLD); premium domains may have different prices. Use `years` to
@@ -362,5 +365,4 @@ class DomainsRegistrarNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

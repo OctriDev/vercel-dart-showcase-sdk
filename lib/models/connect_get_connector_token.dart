@@ -9,35 +9,43 @@ class GetConnectorTokenRequestSubjectTypeApp implements SdkJsonModel {
 
   const GetConnectorTokenRequestSubjectTypeApp({
     required this.type,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
-  GetConnectorTokenRequestSubjectTypeApp Function({
-    GetConnectorTokenRequestSubjectTypeAppType type
-  }) get copyWith => _copyWith;
+  GetConnectorTokenRequestSubjectTypeApp Function(
+          {GetConnectorTokenRequestSubjectTypeAppType type})
+      get copyWith => _copyWith;
 
   GetConnectorTokenRequestSubjectTypeApp _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => GetConnectorTokenRequestSubjectTypeApp(
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetConnectorTokenRequestSubjectTypeAppType,
-    additionalProperties: additionalProperties,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      GetConnectorTokenRequestSubjectTypeApp(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetConnectorTokenRequestSubjectTypeAppType,
+        additionalProperties: additionalProperties,
+      );
 
-  factory GetConnectorTokenRequestSubjectTypeApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConnectorTokenRequestSubjectTypeApp(
-    type: sdkRequired<GetConnectorTokenRequestSubjectTypeAppType>(
-      json['type'] != null ? GetConnectorTokenRequestSubjectTypeAppType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type'}.contains(key)),
-  ), json);
+  factory GetConnectorTokenRequestSubjectTypeApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConnectorTokenRequestSubjectTypeApp(
+            type: sdkRequired<GetConnectorTokenRequestSubjectTypeAppType>(
+              json['type'] != null
+                  ? GetConnectorTokenRequestSubjectTypeAppType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{'type'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type.toJson(),
-  };
+        ...additionalProperties,
+        'type': type.toJson(),
+      };
 }
 
 class GetConnectorTokenRequestSubjectTypeUser implements SdkJsonModel {
@@ -50,8 +58,7 @@ class GetConnectorTokenRequestSubjectTypeUser implements SdkJsonModel {
     required this.type,
     this.id,
     this.issuer,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   GetConnectorTokenRequestSubjectTypeUser Function({
@@ -64,31 +71,44 @@ class GetConnectorTokenRequestSubjectTypeUser implements SdkJsonModel {
     Object? type = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? issuer = sdkOmittedValue,
-  }) => GetConnectorTokenRequestSubjectTypeUser(
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetConnectorTokenRequestSubjectTypeUserType,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    issuer: identical(issuer, sdkOmittedValue) ? this.issuer : issuer as String?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      GetConnectorTokenRequestSubjectTypeUser(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetConnectorTokenRequestSubjectTypeUserType,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        issuer: identical(issuer, sdkOmittedValue)
+            ? this.issuer
+            : issuer as String?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory GetConnectorTokenRequestSubjectTypeUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConnectorTokenRequestSubjectTypeUser(
-    type: sdkRequired<GetConnectorTokenRequestSubjectTypeUserType>(
-      json['type'] != null ? GetConnectorTokenRequestSubjectTypeUserType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    id: json['id'] as String?,
-    issuer: json['issuer'] as String?,
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type', 'id', 'issuer'}.contains(key)),
-  ), json);
+  factory GetConnectorTokenRequestSubjectTypeUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConnectorTokenRequestSubjectTypeUser(
+            type: sdkRequired<GetConnectorTokenRequestSubjectTypeUserType>(
+              json['type'] != null
+                  ? GetConnectorTokenRequestSubjectTypeUserType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            id: json['id'] as String?,
+            issuer: json['issuer'] as String?,
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) =>
+                  const <String>{'type', 'id', 'issuer'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type.toJson(),
-    if (id case final value?) 'id': value,
-    if (issuer case final value?) 'issuer': value,
-  };
+        ...additionalProperties,
+        'type': type.toJson(),
+        if (id case final value?) 'id': value,
+        if (issuer case final value?) 'issuer': value,
+      };
 }
 
 class GetConnectorTokenRequestSubjectTypeJwtBearer implements SdkJsonModel {
@@ -105,8 +125,7 @@ class GetConnectorTokenRequestSubjectTypeJwtBearer implements SdkJsonModel {
     this.iss,
     this.aud,
     this.additionalClaims,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   GetConnectorTokenRequestSubjectTypeJwtBearer Function({
@@ -123,51 +142,69 @@ class GetConnectorTokenRequestSubjectTypeJwtBearer implements SdkJsonModel {
     Object? iss = sdkOmittedValue,
     Object? aud = sdkOmittedValue,
     Object? additionalClaims = sdkOmittedValue,
-  }) => GetConnectorTokenRequestSubjectTypeJwtBearer(
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetConnectorTokenRequestSubjectTypeJwtBearerType,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String?,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String?,
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String?,
-    additionalClaims: identical(
-      additionalClaims,
-      sdkOmittedValue,
-    ) ? this.additionalClaims : additionalClaims as Map<String, Object?>?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      GetConnectorTokenRequestSubjectTypeJwtBearer(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetConnectorTokenRequestSubjectTypeJwtBearerType,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String?,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String?,
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String?,
+        additionalClaims: identical(
+          additionalClaims,
+          sdkOmittedValue,
+        )
+            ? this.additionalClaims
+            : additionalClaims as Map<String, Object?>?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConnectorTokenRequestSubjectTypeJwtBearer(
-    type: sdkRequired<GetConnectorTokenRequestSubjectTypeJwtBearerType>(
-      json['type'] != null ? GetConnectorTokenRequestSubjectTypeJwtBearerType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    sub: json['sub'] as String?,
-    iss: json['iss'] as String?,
-    aud: json['aud'] as String?,
-    additionalClaims: json['additionalClaims'] == null
-      ? null
-      : Map<String, dynamic>.from(json['additionalClaims'] as Map).map((key, value) => MapEntry(key, value)),
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{'type', 'sub', 'iss', 'aud', 'additionalClaims'}.contains(key)
-    ),
-  ), json);
+  factory GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConnectorTokenRequestSubjectTypeJwtBearer(
+            type: sdkRequired<GetConnectorTokenRequestSubjectTypeJwtBearerType>(
+              json['type'] != null
+                  ? GetConnectorTokenRequestSubjectTypeJwtBearerType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            sub: json['sub'] as String?,
+            iss: json['iss'] as String?,
+            aud: json['aud'] as String?,
+            additionalClaims: json['additionalClaims'] == null
+                ? null
+                : Map<String, dynamic>.from(json['additionalClaims'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'type',
+                    'sub',
+                    'iss',
+                    'aud',
+                    'additionalClaims'
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type.toJson(),
-    if (sub case final value?) 'sub': value,
-    if (iss case final value?) 'iss': value,
-    if (aud case final value?) 'aud': value,
-    if (additionalClaims case final value?) 'additionalClaims': value,
-  };
+        ...additionalProperties,
+        'type': type.toJson(),
+        if (sub case final value?) 'sub': value,
+        if (iss case final value?) 'iss': value,
+        if (aud case final value?) 'aud': value,
+        if (additionalClaims case final value?) 'additionalClaims': value,
+      };
 }
 
 class GetConnectorTokenRequestSubjectTypeToken implements SdkJsonModel {
   final GetConnectorTokenRequestSubjectTypeTokenType type;
   final String token;
 
-  const GetConnectorTokenRequestSubjectTypeToken({required this.type, required this.token});
+  const GetConnectorTokenRequestSubjectTypeToken(
+      {required this.type, required this.token});
 
   GetConnectorTokenRequestSubjectTypeToken Function({
     GetConnectorTokenRequestSubjectTypeTokenType type,
@@ -177,25 +214,34 @@ class GetConnectorTokenRequestSubjectTypeToken implements SdkJsonModel {
   GetConnectorTokenRequestSubjectTypeToken _copyWith({
     Object? type = sdkOmittedValue,
     Object? token = sdkOmittedValue,
-  }) => GetConnectorTokenRequestSubjectTypeToken(
-    type: identical(type, sdkOmittedValue) ? this.type : type as GetConnectorTokenRequestSubjectTypeTokenType,
-    token: identical(token, sdkOmittedValue) ? this.token : token as String,
-  );
+  }) =>
+      GetConnectorTokenRequestSubjectTypeToken(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as GetConnectorTokenRequestSubjectTypeTokenType,
+        token: identical(token, sdkOmittedValue) ? this.token : token as String,
+      );
 
-  factory GetConnectorTokenRequestSubjectTypeToken.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConnectorTokenRequestSubjectTypeToken(
-    type: sdkRequired<GetConnectorTokenRequestSubjectTypeTokenType>(
-      json['type'] != null ? GetConnectorTokenRequestSubjectTypeTokenType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    token: sdkRequired<String>(json['token'] as String?, 'token'),
-  ), json);
+  factory GetConnectorTokenRequestSubjectTypeToken.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConnectorTokenRequestSubjectTypeToken(
+            type: sdkRequired<GetConnectorTokenRequestSubjectTypeTokenType>(
+              json['type'] != null
+                  ? GetConnectorTokenRequestSubjectTypeTokenType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            token: sdkRequired<String>(json['token'] as String?, 'token'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'token': token,
-  };
+        'type': type.toJson(),
+        'token': token,
+      };
 }
 
 class GetConnectorTokenRequestSubjectTypeOther implements SdkJsonModel {
@@ -204,83 +250,112 @@ class GetConnectorTokenRequestSubjectTypeOther implements SdkJsonModel {
 
   const GetConnectorTokenRequestSubjectTypeOther({
     required this.type,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
-  GetConnectorTokenRequestSubjectTypeOther Function({String type}) get copyWith => _copyWith;
+  GetConnectorTokenRequestSubjectTypeOther Function({String type})
+      get copyWith => _copyWith;
 
   GetConnectorTokenRequestSubjectTypeOther _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => GetConnectorTokenRequestSubjectTypeOther(
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    additionalProperties: additionalProperties,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      GetConnectorTokenRequestSubjectTypeOther(
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+        additionalProperties: additionalProperties,
+      );
 
-  factory GetConnectorTokenRequestSubjectTypeOther.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConnectorTokenRequestSubjectTypeOther(
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    additionalProperties: Map.of(json)..removeWhere((key, _) => const <String>{'type'}.contains(key)),
-  ), json);
+  factory GetConnectorTokenRequestSubjectTypeOther.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConnectorTokenRequestSubjectTypeOther(
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{'type'}.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'type': type,
-  };
+        ...additionalProperties,
+        'type': type,
+      };
 }
 
 sealed class GetConnectorTokenRequestSubject extends SdkUnion {
   const GetConnectorTokenRequestSubject();
   factory GetConnectorTokenRequestSubject.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetConnectorTokenRequestSubject>(json, [
-        () => GetConnectorTokenRequestSubjectTypeAppModel(GetConnectorTokenRequestSubjectTypeApp.fromJson(json)),
-        () => GetConnectorTokenRequestSubjectTypeUserModel(GetConnectorTokenRequestSubjectTypeUser.fromJson(json)),
-        () => GetConnectorTokenRequestSubjectTypeJwtBearerModel(
-          GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(json)
-        ),
-        () => GetConnectorTokenRequestSubjectType(GetConnectorTokenRequestSubjectTypeToken.fromJson(json)),
-        () => GetConnectorTokenRequestSubjectTypeOtherModel(GetConnectorTokenRequestSubjectTypeOther.fromJson(json)),
-      ], undeclared: (member) => switch (member) {
-        GetConnectorTokenRequestSubjectTypeAppModel(:final value) => value.additionalProperties,
-        GetConnectorTokenRequestSubjectTypeUserModel(:final value) => value.additionalProperties,
-        GetConnectorTokenRequestSubjectTypeJwtBearerModel(:final value) => value.additionalProperties,
-        GetConnectorTokenRequestSubjectTypeOtherModel(:final value) => value.additionalProperties,
-        _ => null,
-      });
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<GetConnectorTokenRequestSubject>(
+          json,
+          [
+            () => GetConnectorTokenRequestSubjectTypeAppModel(
+                GetConnectorTokenRequestSubjectTypeApp.fromJson(json)),
+            () => GetConnectorTokenRequestSubjectTypeUserModel(
+                GetConnectorTokenRequestSubjectTypeUser.fromJson(json)),
+            () => GetConnectorTokenRequestSubjectTypeJwtBearerModel(
+                GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(json)),
+            () => GetConnectorTokenRequestSubjectType(
+                GetConnectorTokenRequestSubjectTypeToken.fromJson(json)),
+            () => GetConnectorTokenRequestSubjectTypeOtherModel(
+                GetConnectorTokenRequestSubjectTypeOther.fromJson(json)),
+          ],
+          undeclared: (member) => switch (member) {
+                GetConnectorTokenRequestSubjectTypeAppModel(:final value) =>
+                  value.additionalProperties,
+                GetConnectorTokenRequestSubjectTypeUserModel(:final value) =>
+                  value.additionalProperties,
+                GetConnectorTokenRequestSubjectTypeJwtBearerModel(
+                  :final value
+                ) =>
+                  value.additionalProperties,
+                GetConnectorTokenRequestSubjectTypeOtherModel(:final value) =>
+                  value.additionalProperties,
+                _ => null,
+              });
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetConnectorTokenRequestSubject");
+    throw FormatException(
+        "No variant matched for GetConnectorTokenRequestSubject");
   }
 }
 
-final class GetConnectorTokenRequestSubjectTypeAppModel extends GetConnectorTokenRequestSubject {
+final class GetConnectorTokenRequestSubjectTypeAppModel
+    extends GetConnectorTokenRequestSubject {
   final GetConnectorTokenRequestSubjectTypeApp value;
   const GetConnectorTokenRequestSubjectTypeAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetConnectorTokenRequestSubjectTypeUserModel extends GetConnectorTokenRequestSubject {
+final class GetConnectorTokenRequestSubjectTypeUserModel
+    extends GetConnectorTokenRequestSubject {
   final GetConnectorTokenRequestSubjectTypeUser value;
   const GetConnectorTokenRequestSubjectTypeUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetConnectorTokenRequestSubjectTypeJwtBearerModel extends GetConnectorTokenRequestSubject {
+final class GetConnectorTokenRequestSubjectTypeJwtBearerModel
+    extends GetConnectorTokenRequestSubject {
   final GetConnectorTokenRequestSubjectTypeJwtBearer value;
   const GetConnectorTokenRequestSubjectTypeJwtBearerModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetConnectorTokenRequestSubjectType extends GetConnectorTokenRequestSubject {
+final class GetConnectorTokenRequestSubjectType
+    extends GetConnectorTokenRequestSubject {
   final GetConnectorTokenRequestSubjectTypeToken value;
   const GetConnectorTokenRequestSubjectType(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetConnectorTokenRequestSubjectTypeOtherModel extends GetConnectorTokenRequestSubject {
+final class GetConnectorTokenRequestSubjectTypeOtherModel
+    extends GetConnectorTokenRequestSubject {
   final GetConnectorTokenRequestSubjectTypeOther value;
   const GetConnectorTokenRequestSubjectTypeOtherModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

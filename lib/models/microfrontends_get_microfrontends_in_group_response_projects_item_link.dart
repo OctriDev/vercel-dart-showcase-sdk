@@ -5,92 +5,111 @@ part of 'microfrontends.dart';
 
 sealed class GetMicrofrontendsInGroupResponseProjectsItemLink extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemLink();
-  factory GetMicrofrontendsInGroupResponseProjectsItemLink.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemLink.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemLink>(json, [
+      final closest =
+          sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemLink>(
+              json, [
         () => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(json)
-        ),
-        () => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited.fromJson(json)
-        ),
-        () => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(
+                json)),
+        () =>
+            GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(
+                GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited
+                    .fromJson(json)),
+        () =>
+            GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(
+                GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost
+                    .fromJson(json)),
         () => GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkGitlab.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemLinkGitlab.fromJson(
+                json)),
         () => GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucket.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucket.fromJson(
+                json)),
         () => GetMicrofrontendsInGroupResponseProjectsItemLinkVercelModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkVercel.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemLinkVercel.fromJson(
+                json)),
         () => GetMicrofrontendsInGroupResponseProjectsItemLinkV0Model(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkV0.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemLinkV0.fromJson(json)),
         () => GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel(
-          GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOrigin.fromJson(json)
-        ),
+            GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOrigin
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemLink");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemLink");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkGithub value;
   const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited value;
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost value;
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkGitlab value;
   const GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucket value;
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkVercelModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkVercel value;
   const GetMicrofrontendsInGroupResponseProjectsItemLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkV0Model
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkV0 value;
   const GetMicrofrontendsInGroupResponseProjectsItemLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemLink {
+    extends GetMicrofrontendsInGroupResponseProjectsItemLink {
   final GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOrigin value;
-  const GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

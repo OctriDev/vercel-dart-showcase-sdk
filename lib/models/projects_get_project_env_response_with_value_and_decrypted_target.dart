@@ -5,31 +5,37 @@ part of 'projects_get.dart';
 
 sealed class GetProjectEnvResponseWithValueAndDecryptedTarget extends SdkUnion {
   const GetProjectEnvResponseWithValueAndDecryptedTarget();
-  factory GetProjectEnvResponseWithValueAndDecryptedTarget.fromJson(Object? json) {
+  factory GetProjectEnvResponseWithValueAndDecryptedTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetProjectEnvResponseWithValueAndDecryptedTargetList(
-        json.map((item) => GetProjectEnvResponseWithValueAndDecryptedTargetItem.fromJson(item as String)).toList()
-      );
+      return GetProjectEnvResponseWithValueAndDecryptedTargetList(json
+          .map((item) =>
+              GetProjectEnvResponseWithValueAndDecryptedTargetItem.fromJson(
+                  item as String))
+          .toList());
     }
     try {
       return GetProjectEnvResponseWithValueAndDecryptedTargetPresetModel(
-        GetProjectEnvResponseWithValueAndDecryptedTargetPreset.fromJson(json as String)
-      );
+          GetProjectEnvResponseWithValueAndDecryptedTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetProjectEnvResponseWithValueAndDecryptedTarget");
+    throw FormatException(
+        "No variant matched for GetProjectEnvResponseWithValueAndDecryptedTarget");
   }
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedTargetList
-  extends GetProjectEnvResponseWithValueAndDecryptedTarget {
+    extends GetProjectEnvResponseWithValueAndDecryptedTarget {
   final List<GetProjectEnvResponseWithValueAndDecryptedTargetItem> value;
   const GetProjectEnvResponseWithValueAndDecryptedTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class GetProjectEnvResponseWithValueAndDecryptedTargetPresetModel
-  extends GetProjectEnvResponseWithValueAndDecryptedTarget {
+    extends GetProjectEnvResponseWithValueAndDecryptedTarget {
   final GetProjectEnvResponseWithValueAndDecryptedTargetPreset value;
   const GetProjectEnvResponseWithValueAndDecryptedTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

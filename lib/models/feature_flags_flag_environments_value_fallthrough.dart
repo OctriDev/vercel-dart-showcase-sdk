@@ -7,7 +7,8 @@ class FlagEnvironmentsValueFallthroughVariant implements SdkJsonModel {
   final FlagEnvironmentsValueFallthroughVariantType type;
   final String variantId;
 
-  const FlagEnvironmentsValueFallthroughVariant({required this.type, required this.variantId});
+  const FlagEnvironmentsValueFallthroughVariant(
+      {required this.type, required this.variantId});
 
   FlagEnvironmentsValueFallthroughVariant Function({
     FlagEnvironmentsValueFallthroughVariantType type,
@@ -17,25 +18,37 @@ class FlagEnvironmentsValueFallthroughVariant implements SdkJsonModel {
   FlagEnvironmentsValueFallthroughVariant _copyWith({
     Object? type = sdkOmittedValue,
     Object? variantId = sdkOmittedValue,
-  }) => FlagEnvironmentsValueFallthroughVariant(
-    type: identical(type, sdkOmittedValue) ? this.type : type as FlagEnvironmentsValueFallthroughVariantType,
-    variantId: identical(variantId, sdkOmittedValue) ? this.variantId : variantId as String,
-  );
+  }) =>
+      FlagEnvironmentsValueFallthroughVariant(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as FlagEnvironmentsValueFallthroughVariantType,
+        variantId: identical(variantId, sdkOmittedValue)
+            ? this.variantId
+            : variantId as String,
+      );
 
-  factory FlagEnvironmentsValueFallthroughVariant.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughVariant(
-    type: sdkRequired<FlagEnvironmentsValueFallthroughVariantType>(
-      json['type'] != null ? FlagEnvironmentsValueFallthroughVariantType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    variantId: sdkRequired<String>(json['variantId'] as String?, 'variantId'),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughVariant.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughVariant(
+            type: sdkRequired<FlagEnvironmentsValueFallthroughVariantType>(
+              json['type'] != null
+                  ? FlagEnvironmentsValueFallthroughVariantType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            variantId:
+                sdkRequired<String>(json['variantId'] as String?, 'variantId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'variantId': variantId,
-  };
+        'type': type.toJson(),
+        'variantId': variantId,
+      };
 }
 
 class FlagEnvironmentsValueFallthroughSplitBase implements SdkJsonModel {
@@ -43,7 +56,8 @@ class FlagEnvironmentsValueFallthroughSplitBase implements SdkJsonModel {
   final String kind;
   final FlagEnvironmentsValueFallthroughSplitBaseType type;
 
-  const FlagEnvironmentsValueFallthroughSplitBase({required this.attribute, required this.kind, required this.type});
+  const FlagEnvironmentsValueFallthroughSplitBase(
+      {required this.attribute, required this.kind, required this.type});
 
   FlagEnvironmentsValueFallthroughSplitBase Function({
     String attribute,
@@ -55,28 +69,40 @@ class FlagEnvironmentsValueFallthroughSplitBase implements SdkJsonModel {
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FlagEnvironmentsValueFallthroughSplitBase(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as FlagEnvironmentsValueFallthroughSplitBaseType,
-  );
+  }) =>
+      FlagEnvironmentsValueFallthroughSplitBase(
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as FlagEnvironmentsValueFallthroughSplitBaseType,
+      );
 
-  factory FlagEnvironmentsValueFallthroughSplitBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughSplitBase(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<FlagEnvironmentsValueFallthroughSplitBaseType>(
-      json['type'] != null ? FlagEnvironmentsValueFallthroughSplitBaseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughSplitBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughSplitBase(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<FlagEnvironmentsValueFallthroughSplitBaseType>(
+              json['type'] != null
+                  ? FlagEnvironmentsValueFallthroughSplitBaseType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
 class FlagEnvironmentsValueFallthroughSplit implements SdkJsonModel {
@@ -104,41 +130,59 @@ class FlagEnvironmentsValueFallthroughSplit implements SdkJsonModel {
     Object? defaultVariantId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? weights = sdkOmittedValue,
-  }) => FlagEnvironmentsValueFallthroughSplit(
-    base: identical(base, sdkOmittedValue) ? this.base : base as FlagEnvironmentsValueFallthroughSplitBase,
-    defaultVariantId: identical(defaultVariantId, sdkOmittedValue) ? this.defaultVariantId : defaultVariantId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as FlagEnvironmentsValueFallthroughSplitType,
-    weights: identical(weights, sdkOmittedValue) ? this.weights : weights as Map<String, double>,
-  );
+  }) =>
+      FlagEnvironmentsValueFallthroughSplit(
+        base: identical(base, sdkOmittedValue)
+            ? this.base
+            : base as FlagEnvironmentsValueFallthroughSplitBase,
+        defaultVariantId: identical(defaultVariantId, sdkOmittedValue)
+            ? this.defaultVariantId
+            : defaultVariantId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as FlagEnvironmentsValueFallthroughSplitType,
+        weights: identical(weights, sdkOmittedValue)
+            ? this.weights
+            : weights as Map<String, double>,
+      );
 
-  factory FlagEnvironmentsValueFallthroughSplit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughSplit(
-    base: sdkRequired<FlagEnvironmentsValueFallthroughSplitBase>(
-      json['base'] != null
-        ? FlagEnvironmentsValueFallthroughSplitBase.fromJson(json['base'] as Map<String, dynamic>)
-        : null,
-      'base',
-    ),
-    defaultVariantId: sdkRequired<String>(json['defaultVariantId'] as String?, 'defaultVariantId'),
-    type: sdkRequired<FlagEnvironmentsValueFallthroughSplitType>(
-      json['type'] != null ? FlagEnvironmentsValueFallthroughSplitType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    weights: sdkRequired<Map<String, double>>(
-      json['weights'] == null ? null : Map<String, dynamic>.from(json['weights'] as Map).map(
-        (key, value) => MapEntry(key, (value as num).toDouble())
-      ),
-      'weights',
-    ),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughSplit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughSplit(
+            base: sdkRequired<FlagEnvironmentsValueFallthroughSplitBase>(
+              json['base'] != null
+                  ? FlagEnvironmentsValueFallthroughSplitBase.fromJson(
+                      json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            defaultVariantId: sdkRequired<String>(
+                json['defaultVariantId'] as String?, 'defaultVariantId'),
+            type: sdkRequired<FlagEnvironmentsValueFallthroughSplitType>(
+              json['type'] != null
+                  ? FlagEnvironmentsValueFallthroughSplitType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            weights: sdkRequired<Map<String, double>>(
+              json['weights'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['weights'] as Map).map(
+                      (key, value) => MapEntry(key, (value as num).toDouble())),
+              'weights',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'base': base.toJson(),
-    'defaultVariantId': defaultVariantId,
-    'type': type.toJson(),
-    'weights': weights,
-  };
+        'base': base.toJson(),
+        'defaultVariantId': defaultVariantId,
+        'type': type.toJson(),
+        'weights': weights,
+      };
 }
 
 class FlagEnvironmentsValueFallthroughRolloutBase implements SdkJsonModel {
@@ -146,7 +190,8 @@ class FlagEnvironmentsValueFallthroughRolloutBase implements SdkJsonModel {
   final String kind;
   final FlagEnvironmentsValueFallthroughRolloutBaseType type;
 
-  const FlagEnvironmentsValueFallthroughRolloutBase({required this.attribute, required this.kind, required this.type});
+  const FlagEnvironmentsValueFallthroughRolloutBase(
+      {required this.attribute, required this.kind, required this.type});
 
   FlagEnvironmentsValueFallthroughRolloutBase Function({
     String attribute,
@@ -158,35 +203,48 @@ class FlagEnvironmentsValueFallthroughRolloutBase implements SdkJsonModel {
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FlagEnvironmentsValueFallthroughRolloutBase(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as FlagEnvironmentsValueFallthroughRolloutBaseType,
-  );
+  }) =>
+      FlagEnvironmentsValueFallthroughRolloutBase(
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as FlagEnvironmentsValueFallthroughRolloutBaseType,
+      );
 
-  factory FlagEnvironmentsValueFallthroughRolloutBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughRolloutBase(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<FlagEnvironmentsValueFallthroughRolloutBaseType>(
-      json['type'] != null ? FlagEnvironmentsValueFallthroughRolloutBaseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughRolloutBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughRolloutBase(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<FlagEnvironmentsValueFallthroughRolloutBaseType>(
+              json['type'] != null
+                  ? FlagEnvironmentsValueFallthroughRolloutBaseType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
 class FlagEnvironmentsValueFallthroughRolloutSlotsItem implements SdkJsonModel {
   final double durationMs;
   final double promille;
 
-  const FlagEnvironmentsValueFallthroughRolloutSlotsItem({required this.durationMs, required this.promille});
+  const FlagEnvironmentsValueFallthroughRolloutSlotsItem(
+      {required this.durationMs, required this.promille});
 
   FlagEnvironmentsValueFallthroughRolloutSlotsItem Function({
     double durationMs,
@@ -196,22 +254,32 @@ class FlagEnvironmentsValueFallthroughRolloutSlotsItem implements SdkJsonModel {
   FlagEnvironmentsValueFallthroughRolloutSlotsItem _copyWith({
     Object? durationMs = sdkOmittedValue,
     Object? promille = sdkOmittedValue,
-  }) => FlagEnvironmentsValueFallthroughRolloutSlotsItem(
-    durationMs: identical(durationMs, sdkOmittedValue) ? this.durationMs : durationMs as double,
-    promille: identical(promille, sdkOmittedValue) ? this.promille : promille as double,
-  );
+  }) =>
+      FlagEnvironmentsValueFallthroughRolloutSlotsItem(
+        durationMs: identical(durationMs, sdkOmittedValue)
+            ? this.durationMs
+            : durationMs as double,
+        promille: identical(promille, sdkOmittedValue)
+            ? this.promille
+            : promille as double,
+      );
 
-  factory FlagEnvironmentsValueFallthroughRolloutSlotsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughRolloutSlotsItem(
-    durationMs: sdkRequired<double>((json['durationMs'] as num?)?.toDouble(), 'durationMs'),
-    promille: sdkRequired<double>((json['promille'] as num?)?.toDouble(), 'promille'),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughRolloutSlotsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughRolloutSlotsItem(
+            durationMs: sdkRequired<double>(
+                (json['durationMs'] as num?)?.toDouble(), 'durationMs'),
+            promille: sdkRequired<double>(
+                (json['promille'] as num?)?.toDouble(), 'promille'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'durationMs': durationMs,
-    'promille': promille,
-  };
+        'durationMs': durationMs,
+        'promille': promille,
+      };
 }
 
 class FlagEnvironmentsValueFallthroughRollout implements SdkJsonModel {
@@ -255,59 +323,90 @@ class FlagEnvironmentsValueFallthroughRollout implements SdkJsonModel {
     Object? slots = sdkOmittedValue,
     Object? startTimestamp = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => FlagEnvironmentsValueFallthroughRollout(
-    base: identical(base, sdkOmittedValue) ? this.base : base as FlagEnvironmentsValueFallthroughRolloutBase,
-    defaultVariantId: identical(defaultVariantId, sdkOmittedValue) ? this.defaultVariantId : defaultVariantId as String,
-    finalPromille: identical(finalPromille, sdkOmittedValue) ? this.finalPromille : finalPromille as double?,
-    rollFromVariantId: identical(
-      rollFromVariantId,
-      sdkOmittedValue,
-    ) ? this.rollFromVariantId : rollFromVariantId as String,
-    rollToVariantId: identical(rollToVariantId, sdkOmittedValue) ? this.rollToVariantId : rollToVariantId as String,
-    slots: identical(
-      slots,
-      sdkOmittedValue,
-    ) ? this.slots : slots as List<FlagEnvironmentsValueFallthroughRolloutSlotsItem>,
-    startTimestamp: identical(startTimestamp, sdkOmittedValue) ? this.startTimestamp : startTimestamp as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as FlagEnvironmentsValueFallthroughRolloutType,
-  );
+  }) =>
+      FlagEnvironmentsValueFallthroughRollout(
+        base: identical(base, sdkOmittedValue)
+            ? this.base
+            : base as FlagEnvironmentsValueFallthroughRolloutBase,
+        defaultVariantId: identical(defaultVariantId, sdkOmittedValue)
+            ? this.defaultVariantId
+            : defaultVariantId as String,
+        finalPromille: identical(finalPromille, sdkOmittedValue)
+            ? this.finalPromille
+            : finalPromille as double?,
+        rollFromVariantId: identical(
+          rollFromVariantId,
+          sdkOmittedValue,
+        )
+            ? this.rollFromVariantId
+            : rollFromVariantId as String,
+        rollToVariantId: identical(rollToVariantId, sdkOmittedValue)
+            ? this.rollToVariantId
+            : rollToVariantId as String,
+        slots: identical(
+          slots,
+          sdkOmittedValue,
+        )
+            ? this.slots
+            : slots as List<FlagEnvironmentsValueFallthroughRolloutSlotsItem>,
+        startTimestamp: identical(startTimestamp, sdkOmittedValue)
+            ? this.startTimestamp
+            : startTimestamp as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as FlagEnvironmentsValueFallthroughRolloutType,
+      );
 
-  factory FlagEnvironmentsValueFallthroughRollout.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughRollout(
-    base: sdkRequired<FlagEnvironmentsValueFallthroughRolloutBase>(
-      json['base'] != null
-        ? FlagEnvironmentsValueFallthroughRolloutBase.fromJson(json['base'] as Map<String, dynamic>)
-        : null,
-      'base',
-    ),
-    defaultVariantId: sdkRequired<String>(json['defaultVariantId'] as String?, 'defaultVariantId'),
-    finalPromille: (json['finalPromille'] as num?)?.toDouble(),
-    rollFromVariantId: sdkRequired<String>(json['rollFromVariantId'] as String?, 'rollFromVariantId'),
-    rollToVariantId: sdkRequired<String>(json['rollToVariantId'] as String?, 'rollToVariantId'),
-    slots: sdkRequired<List<FlagEnvironmentsValueFallthroughRolloutSlotsItem>>(
-      (json['slots'] as List?)?.map(
-        (e) => FlagEnvironmentsValueFallthroughRolloutSlotsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'slots',
-    ),
-    startTimestamp: sdkRequired<double>((json['startTimestamp'] as num?)?.toDouble(), 'startTimestamp'),
-    type: sdkRequired<FlagEnvironmentsValueFallthroughRolloutType>(
-      json['type'] != null ? FlagEnvironmentsValueFallthroughRolloutType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughRollout.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughRollout(
+            base: sdkRequired<FlagEnvironmentsValueFallthroughRolloutBase>(
+              json['base'] != null
+                  ? FlagEnvironmentsValueFallthroughRolloutBase.fromJson(
+                      json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            defaultVariantId: sdkRequired<String>(
+                json['defaultVariantId'] as String?, 'defaultVariantId'),
+            finalPromille: (json['finalPromille'] as num?)?.toDouble(),
+            rollFromVariantId: sdkRequired<String>(
+                json['rollFromVariantId'] as String?, 'rollFromVariantId'),
+            rollToVariantId: sdkRequired<String>(
+                json['rollToVariantId'] as String?, 'rollToVariantId'),
+            slots: sdkRequired<
+                List<FlagEnvironmentsValueFallthroughRolloutSlotsItem>>(
+              (json['slots'] as List?)
+                  ?.map((e) =>
+                      FlagEnvironmentsValueFallthroughRolloutSlotsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'slots',
+            ),
+            startTimestamp: sdkRequired<double>(
+                (json['startTimestamp'] as num?)?.toDouble(), 'startTimestamp'),
+            type: sdkRequired<FlagEnvironmentsValueFallthroughRolloutType>(
+              json['type'] != null
+                  ? FlagEnvironmentsValueFallthroughRolloutType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'base': base.toJson(),
-    'defaultVariantId': defaultVariantId,
-    if (finalPromille case final value?) 'finalPromille': value,
-    'rollFromVariantId': rollFromVariantId,
-    'rollToVariantId': rollToVariantId,
-    'slots': slots.map((item) => item.toJson()).toList(),
-    'startTimestamp': startTimestamp,
-    'type': type.toJson(),
-  };
+        'base': base.toJson(),
+        'defaultVariantId': defaultVariantId,
+        if (finalPromille case final value?) 'finalPromille': value,
+        'rollFromVariantId': rollFromVariantId,
+        'rollToVariantId': rollToVariantId,
+        'slots': slots.map((item) => item.toJson()).toList(),
+        'startTimestamp': startTimestamp,
+        'type': type.toJson(),
+      };
 }
 
 class FlagEnvironmentsValueFallthroughExperiment implements SdkJsonModel {
@@ -315,28 +414,36 @@ class FlagEnvironmentsValueFallthroughExperiment implements SdkJsonModel {
 
   const FlagEnvironmentsValueFallthroughExperiment({required this.type});
 
-  FlagEnvironmentsValueFallthroughExperiment Function({
-    FlagEnvironmentsValueFallthroughExperimentType type
-  }) get copyWith => _copyWith;
+  FlagEnvironmentsValueFallthroughExperiment Function(
+          {FlagEnvironmentsValueFallthroughExperimentType type})
+      get copyWith => _copyWith;
 
   FlagEnvironmentsValueFallthroughExperiment _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => FlagEnvironmentsValueFallthroughExperiment(
-    type: identical(type, sdkOmittedValue) ? this.type : type as FlagEnvironmentsValueFallthroughExperimentType,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      FlagEnvironmentsValueFallthroughExperiment(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as FlagEnvironmentsValueFallthroughExperimentType,
+      );
 
-  factory FlagEnvironmentsValueFallthroughExperiment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(FlagEnvironmentsValueFallthroughExperiment(
-    type: sdkRequired<FlagEnvironmentsValueFallthroughExperimentType>(
-      json['type'] != null ? FlagEnvironmentsValueFallthroughExperimentType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory FlagEnvironmentsValueFallthroughExperiment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          FlagEnvironmentsValueFallthroughExperiment(
+            type: sdkRequired<FlagEnvironmentsValueFallthroughExperimentType>(
+              json['type'] != null
+                  ? FlagEnvironmentsValueFallthroughExperimentType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 sealed class FlagEnvironmentsValueFallthrough extends SdkUnion {
@@ -344,39 +451,52 @@ sealed class FlagEnvironmentsValueFallthrough extends SdkUnion {
   factory FlagEnvironmentsValueFallthrough.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<FlagEnvironmentsValueFallthrough>(json, [
-        () => FlagEnvironmentsValueFallthroughVariantModel(FlagEnvironmentsValueFallthroughVariant.fromJson(json)),
-        () => FlagEnvironmentsValueFallthroughSplitModel(FlagEnvironmentsValueFallthroughSplit.fromJson(json)),
-        () => FlagEnvironmentsValueFallthroughRolloutModel(FlagEnvironmentsValueFallthroughRollout.fromJson(json)),
+        () => FlagEnvironmentsValueFallthroughVariantModel(
+            FlagEnvironmentsValueFallthroughVariant.fromJson(json)),
+        () => FlagEnvironmentsValueFallthroughSplitModel(
+            FlagEnvironmentsValueFallthroughSplit.fromJson(json)),
+        () => FlagEnvironmentsValueFallthroughRolloutModel(
+            FlagEnvironmentsValueFallthroughRollout.fromJson(json)),
         () => FlagEnvironmentsValueFallthroughExperimentModel(
-          FlagEnvironmentsValueFallthroughExperiment.fromJson(json)
-        ),
+            FlagEnvironmentsValueFallthroughExperiment.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for FlagEnvironmentsValueFallthrough");
+    throw FormatException(
+        "No variant matched for FlagEnvironmentsValueFallthrough");
   }
 }
 
-final class FlagEnvironmentsValueFallthroughVariantModel extends FlagEnvironmentsValueFallthrough {
+final class FlagEnvironmentsValueFallthroughVariantModel
+    extends FlagEnvironmentsValueFallthrough {
   final FlagEnvironmentsValueFallthroughVariant value;
   const FlagEnvironmentsValueFallthroughVariantModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class FlagEnvironmentsValueFallthroughSplitModel extends FlagEnvironmentsValueFallthrough {
+final class FlagEnvironmentsValueFallthroughSplitModel
+    extends FlagEnvironmentsValueFallthrough {
   final FlagEnvironmentsValueFallthroughSplit value;
   const FlagEnvironmentsValueFallthroughSplitModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class FlagEnvironmentsValueFallthroughRolloutModel extends FlagEnvironmentsValueFallthrough {
+final class FlagEnvironmentsValueFallthroughRolloutModel
+    extends FlagEnvironmentsValueFallthrough {
   final FlagEnvironmentsValueFallthroughRollout value;
   const FlagEnvironmentsValueFallthroughRolloutModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class FlagEnvironmentsValueFallthroughExperimentModel extends FlagEnvironmentsValueFallthrough {
+final class FlagEnvironmentsValueFallthroughExperimentModel
+    extends FlagEnvironmentsValueFallthrough {
   final FlagEnvironmentsValueFallthroughExperiment value;
   const FlagEnvironmentsValueFallthroughExperimentModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

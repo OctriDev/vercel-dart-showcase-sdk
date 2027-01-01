@@ -4,22 +4,30 @@
 part of 'projects_update_microfrontends.dart';
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel
-  extends UpdateMicrofrontendsResponseEnvItemContentHint {
-  final UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString value;
-  const UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString
+      value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

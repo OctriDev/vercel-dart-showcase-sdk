@@ -5,14 +5,16 @@ part of 'microfrontends.dart';
 
 /// Development configuration for the default application.
 class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Fallback for local development, could point to any environment. This is required for the default app. This value
   /// is used as the fallback for child apps as well if they do not have a fallback. If passing a string, include the
   /// protocol (optional), host (required) and port (optional). For example: `https://this.ismyhost:8080`. If omitted,
   /// the protocol defaults to HTTPS. If omitted, the port defaults to `80` for HTTP and `443` for HTTPS. See
   /// https://vercel.com/docs/microfrontends/local-development.
   final String fallback;
-  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal? local;
+  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal?
+      local;
+
   /// The task to run when starting the development server. Should reference a script in the package.json of the
   /// application. The default value is "dev". See https://vercel.com/docs/microfrontends/local-development.
   final String? task;
@@ -23,47 +25,63 @@ class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelo
     this.task,
   });
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment Function({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
+      Function({
     String fallback,
-    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal? local,
+    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal?
+        local,
     String? task,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment _copyWith({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
+      _copyWith({
     Object? fallback = sdkOmittedValue,
     Object? local = sdkOmittedValue,
     Object? task = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment(
-    fallback: identical(fallback, sdkOmittedValue) ? this.fallback : fallback as String,
-    local: identical(
-      local,
-      sdkOmittedValue,
-    )
-      ? this.local
-      : local as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal?,
-    task: identical(task, sdkOmittedValue) ? this.task : task as String?,
-  );
+  }) =>
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment(
+            fallback: identical(fallback, sdkOmittedValue)
+                ? this.fallback
+                : fallback as String,
+            local: identical(
+              local,
+              sdkOmittedValue,
+            )
+                ? this.local
+                : local
+                    as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal?,
+            task:
+                identical(task, sdkOmittedValue) ? this.task : task as String?,
+          );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment(
-    fallback: sdkRequired<String>(json['fallback'] as String?, 'fallback'),
-    local: json['local'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal.fromJson(json['local'])
-      : null,
-    task: json['task'] as String?,
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment(
+            fallback:
+                sdkRequired<String>(json['fallback'] as String?, 'fallback'),
+            local: json['local'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal
+                    .fromJson(json['local'])
+                : null,
+            task: json['task'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'fallback': fallback,
-    if (local case final value?) 'local': value.toJson(),
-    if (task case final value?) 'task': value,
-  };
+        'fallback': fallback,
+        if (local case final value?) 'local': value.toJson(),
+        if (task case final value?) 'task': value,
+      };
 }
 
-class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment implements SdkJsonModel {
+class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment
+    implements SdkJsonModel {
   /// Development configuration for the default application.
-  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment development;
+  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
+      development;
+
   /// The name used to run the application, e.g. the `name` field in the `package.json`. This is used by the local proxy
   /// to map the application config to the locally running app. This is only necessary when the application name does
   /// not match the `name` used in `package.json`. See
@@ -77,56 +95,73 @@ class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelo
     required this.projectId,
   });
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment Function({
-    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment development,
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment
+      Function({
+    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
+        development,
     String? packageName,
     String projectId,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment _copyWith({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment
+      _copyWith({
     Object? development = sdkOmittedValue,
     Object? packageName = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment(
-    development: identical(
-      development,
-      sdkOmittedValue,
-    )
-      ? this.development
-      : development as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment,
-    packageName: identical(packageName, sdkOmittedValue) ? this.packageName : packageName as String?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment(
+            development: identical(
+              development,
+              sdkOmittedValue,
+            )
+                ? this.development
+                : development
+                    as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment,
+            packageName: identical(packageName, sdkOmittedValue)
+                ? this.packageName
+                : packageName as String?,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+          );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment(
-    development: sdkRequired<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment>(
-      json['development'] != null
-        ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment.fromJson(
-        json['development'] as Map<String, dynamic>
-      ) : null,
-      'development',
-    ),
-    packageName: json['packageName'] as String?,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment(
+            development: sdkRequired<
+                GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment>(
+              json['development'] != null
+                  ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
+                      .fromJson(json['development'] as Map<String, dynamic>)
+                  : null,
+              'development',
+            ),
+            packageName: json['packageName'] as String?,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'development': development.toJson(),
-    if (packageName case final value?) 'packageName': value,
-    'projectId': projectId,
-  };
+        'development': development.toJson(),
+        if (packageName case final value?) 'packageName': value,
+        'projectId': projectId,
+      };
 }
 
 /// Development configuration for the child application.
-class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment implements SdkJsonModel {
+class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment
+    implements SdkJsonModel {
   /// Fallback for local development, could point to any environment. If not provided for child apps, the fallback of
   /// the default app will be used. If passing a string, include the protocol (optional), host (required) and port
   /// (optional). For example: `https://this.ismyhost:8080`. If omitted, the protocol defaults to HTTPS. If omitted, the
   /// port defaults to `80` for HTTP and `443` for HTTPS. See https://vercel.com/docs/microfrontends/local-development.
   final String? fallback;
-  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal? local;
+  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal?
+      local;
+
   /// The task to run when starting the development server. Should reference a script in the package.json of the
   /// application. The default value is "dev". See https://vercel.com/docs/microfrontends/local-development.
   final String? task;
@@ -137,52 +172,67 @@ class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutin
     this.task,
   });
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment Function({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment
+      Function({
     String? fallback,
-    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal? local,
+    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal?
+        local,
     String? task,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment _copyWith({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment
+      _copyWith({
     Object? fallback = sdkOmittedValue,
     Object? local = sdkOmittedValue,
     Object? task = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment(
-    fallback: identical(fallback, sdkOmittedValue) ? this.fallback : fallback as String?,
-    local: identical(
-      local,
-      sdkOmittedValue,
-    )
-      ? this.local
-      : local as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal?,
-    task: identical(task, sdkOmittedValue) ? this.task : task as String?,
-  );
+  }) =>
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment(
+            fallback: identical(fallback, sdkOmittedValue)
+                ? this.fallback
+                : fallback as String?,
+            local: identical(
+              local,
+              sdkOmittedValue,
+            )
+                ? this.local
+                : local
+                    as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal?,
+            task:
+                identical(task, sdkOmittedValue) ? this.task : task as String?,
+          );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment(
-    fallback: json['fallback'] as String?,
-    local: json['local'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal.fromJson(json['local'])
-      : null,
-    task: json['task'] as String?,
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment(
+            fallback: json['fallback'] as String?,
+            local: json['local'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal
+                    .fromJson(json['local'])
+                : null,
+            task: json['task'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (fallback case final value?) 'fallback': value,
-    if (local case final value?) 'local': value.toJson(),
-    if (task case final value?) 'task': value,
-  };
+        if (fallback case final value?) 'fallback': value,
+        if (local case final value?) 'local': value.toJson(),
+        if (task case final value?) 'task': value,
+      };
 }
 
 /// Groups of path expressions that are routed to this application. See
 /// https://vercel.com/docs/microfrontends/path-routing.
-class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem implements SdkJsonModel {
+class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem
+    implements SdkJsonModel {
   /// The name of the feature flag that controls routing for this group of paths. See
   /// https://vercel.com/docs/microfrontends/path-routing#routing-changes-safely-with-flags.
   final String? flag;
+
   /// Group name for the paths.
   final String? group;
+
   /// A list of path expressions that are routed to this application. See
   /// https://vercel.com/docs/microfrontends/path-routing#supported-path-expressions.
   final List<String> paths;
@@ -193,38 +243,52 @@ class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutin
     required this.paths,
   });
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem Function({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem
+      Function({
     String? flag,
     String? group,
     List<String> paths,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem _copyWith({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem
+      _copyWith({
     Object? flag = sdkOmittedValue,
     Object? group = sdkOmittedValue,
     Object? paths = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem(
-    flag: identical(flag, sdkOmittedValue) ? this.flag : flag as String?,
-    group: identical(group, sdkOmittedValue) ? this.group : group as String?,
-    paths: identical(paths, sdkOmittedValue) ? this.paths : paths as List<String>,
-  );
+  }) =>
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem(
+            flag:
+                identical(flag, sdkOmittedValue) ? this.flag : flag as String?,
+            group: identical(group, sdkOmittedValue)
+                ? this.group
+                : group as String?,
+            paths: identical(paths, sdkOmittedValue)
+                ? this.paths
+                : paths as List<String>,
+          );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem(
-    flag: json['flag'] as String?,
-    group: json['group'] as String?,
-    paths: sdkRequired<List<String>>((json['paths'] as List?)?.map((e) => e as String).toList(), 'paths'),
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem(
+            flag: json['flag'] as String?,
+            group: json['group'] as String?,
+            paths: sdkRequired<List<String>>(
+                (json['paths'] as List?)?.map((e) => e as String).toList(),
+                'paths'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (flag case final value?) 'flag': value,
-    if (group case final value?) 'group': value,
-    'paths': paths,
-  };
+        if (flag case final value?) 'flag': value,
+        if (group case final value?) 'group': value,
+        'paths': paths,
+      };
 }
 
-class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting implements SdkJsonModel {
+class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting
+    implements SdkJsonModel {
   /// The name of the asset prefix to use instead of the auto-generated name. The asset prefix is used to prefix all
   /// paths to static assets, such as JS, CSS, or images that are served by a specific application. It is necessary to
   /// ensure there are no conflicts with other applications on the same domain. An auto-generated asset prefix of the
@@ -235,16 +299,22 @@ class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutin
   /// default value is the auto-generated asset prefix of the form `vc-ap-&lt;hash&gt;`. See
   /// https://vercel.com/docs/microfrontends/path-routing#asset-prefix.
   final String? assetPrefix;
+
   /// Development configuration for the child application.
-  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment? development;
+  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment?
+      development;
+
   /// The name used to run the application, e.g. the `name` field in the `package.json`. This is used by the local proxy
   /// to map the application config to the locally running app. This is only necessary when the application name does
   /// not match the `name` used in `package.json`. See
   /// https://vercel.com/docs/microfrontends/configuration#application-naming.
   final String? packageName;
+
   /// Groups of path expressions that are routed to this application. See
   /// https://vercel.com/docs/microfrontends/path-routing.
-  final List<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem> routing;
+  final List<
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem>
+      routing;
   final String projectId;
 
   const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting({
@@ -255,153 +325,199 @@ class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutin
     required this.projectId,
   });
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting Function({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting
+      Function({
     String? assetPrefix,
-    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment? development,
+    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment?
+        development,
     String? packageName,
-    List<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem> routing,
+    List<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem>
+        routing,
     String projectId,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting _copyWith({
+  GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting
+      _copyWith({
     Object? assetPrefix = sdkOmittedValue,
     Object? development = sdkOmittedValue,
     Object? packageName = sdkOmittedValue,
     Object? routing = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting(
-    assetPrefix: identical(assetPrefix, sdkOmittedValue) ? this.assetPrefix : assetPrefix as String?,
-    development: identical(
-      development,
-      sdkOmittedValue,
-    )
-      ? this.development
-      : development as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment?,
-    packageName: identical(packageName, sdkOmittedValue) ? this.packageName : packageName as String?,
-    routing: identical(
-      routing,
-      sdkOmittedValue,
-    )
-      ? this.routing
-      : routing as List<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem>,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting(
+            assetPrefix: identical(assetPrefix, sdkOmittedValue)
+                ? this.assetPrefix
+                : assetPrefix as String?,
+            development: identical(
+              development,
+              sdkOmittedValue,
+            )
+                ? this.development
+                : development
+                    as GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment?,
+            packageName: identical(packageName, sdkOmittedValue)
+                ? this.packageName
+                : packageName as String?,
+            routing: identical(
+              routing,
+              sdkOmittedValue,
+            )
+                ? this.routing
+                : routing as List<
+                    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem>,
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+          );
 
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting(
-    assetPrefix: json['assetPrefix'] as String?,
-    development: json['development'] != null
-      ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment.fromJson(
-      json['development'] as Map<String, dynamic>
-    ) : null,
-    packageName: json['packageName'] as String?,
-    routing: sdkRequired<List<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem>>(
-      (json['routing'] as List?)?.map(
-        (e) => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'routing',
-    ),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting(
+            assetPrefix: json['assetPrefix'] as String?,
+            development: json['development'] != null
+                ? GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopment
+                    .fromJson(json['development'] as Map<String, dynamic>)
+                : null,
+            packageName: json['packageName'] as String?,
+            routing: sdkRequired<
+                List<
+                    GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem>>(
+              (json['routing'] as List?)
+                  ?.map((e) =>
+                      GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingRoutingItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'routing',
+            ),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (assetPrefix case final value?) 'assetPrefix': value,
-    if (development case final value?) 'development': value.toJson(),
-    if (packageName case final value?) 'packageName': value,
-    'routing': routing.map((item) => item.toJson()).toList(),
-    'projectId': projectId,
-  };
+        if (assetPrefix case final value?) 'assetPrefix': value,
+        if (development case final value?) 'development': value.toJson(),
+        if (packageName case final value?) 'packageName': value,
+        'routing': routing.map((item) => item.toJson()).toList(),
+        'projectId': projectId,
+      };
 }
 
-sealed class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue extends SdkUnion {
+sealed class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue
+    extends SdkUnion {
   const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue();
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue.fromJson(Object? json) {
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>(json, [
+      final closest = sdkClosestMember<
+              GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>(
+          json, [
         () => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel(
-          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment.fromJson(json)
-        ),
+            GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment
+                .fromJson(json)),
         () => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel(
-          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting.fromJson(json)
-        ),
+            GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue");
+    throw FormatException(
+        "No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue");
   }
 }
 
 final class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel
-  extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue {
-  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment value;
-  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue {
+  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment
+      value;
+  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel
-  extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue {
-  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting value;
-  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue {
+  final GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting
+      value;
+  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 sealed class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal
-  extends SdkUnion {
+    extends SdkUnion {
   const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal();
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal.fromJson(Object? json) {
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalString(json);
+      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalString(
+          json);
     }
     if (json is num) {
-      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalDouble(json.toDouble());
+      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal"
-    );
+        "No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal");
   }
 }
 
 final class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalString
-  extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal {
+    extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal {
   final String value;
-  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalString(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalDouble
-  extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal {
+    extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocal {
   final double value;
-  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalDouble(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopmentLocalDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 sealed class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal
-  extends SdkUnion {
+    extends SdkUnion {
   const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal();
-  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal.fromJson(Object? json) {
+  factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalString(json);
+      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalString(
+          json);
     }
     if (json is num) {
-      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalDouble(json.toDouble());
+      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal"
-    );
+        "No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal");
   }
 }
 
 final class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalString
-  extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal {
+    extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal {
   final String value;
-  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalString(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalDouble
-  extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal {
+    extends GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocal {
   final double value;
-  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalDouble(this.value);
-  @override Object? toJson() => value;
+  const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingDevelopmentLocalDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

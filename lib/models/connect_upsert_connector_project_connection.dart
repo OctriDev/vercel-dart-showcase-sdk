@@ -11,24 +11,30 @@ class ConnectUpsertProjectConnectionRequest implements SdkJsonModel {
 
   const ConnectUpsertProjectConnectionRequest({required this.environments});
 
-  ConnectUpsertProjectConnectionRequest Function({List<String> environments}) get copyWith => _copyWith;
+  ConnectUpsertProjectConnectionRequest Function({List<String> environments})
+      get copyWith => _copyWith;
 
   ConnectUpsertProjectConnectionRequest _copyWith(
-    {Object? environments = sdkOmittedValue}
-  ) => ConnectUpsertProjectConnectionRequest(
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-  );
+          {Object? environments = sdkOmittedValue}) =>
+      ConnectUpsertProjectConnectionRequest(
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>,
+      );
 
-  factory ConnectUpsertProjectConnectionRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectUpsertProjectConnectionRequest(
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-  ), json);
+  factory ConnectUpsertProjectConnectionRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectUpsertProjectConnectionRequest(
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'environments': environments,
-  };
+        'environments': environments,
+      };
 }

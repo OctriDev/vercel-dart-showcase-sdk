@@ -15,11 +15,15 @@ class RemoveProjectEnvResponseWithoutSystem implements SdkJsonModel {
   final String? edgeConfigTokenId;
   final String? gitBranch;
   final String? id;
+
   /// Similar to `contentHints`, but should not be exposed to the user.
-  final RemoveProjectEnvResponseWithoutSystemInternalContentHint? internalContentHint;
+  final RemoveProjectEnvResponseWithoutSystemInternalContentHint?
+      internalContentHint;
   final String key;
+
   /// Legacy now-encryption ciphertext, present after migration swaps value/vsmValue
   final String? legacyValue;
+
   /// This is used to identify variables that have been migrated from type secret to sensitive.
   final String? sunsetSecretId;
   final RemoveProjectEnvResponseWithoutSystemTarget? target;
@@ -27,6 +31,7 @@ class RemoveProjectEnvResponseWithoutSystem implements SdkJsonModel {
   final double? updatedAt;
   final String? updatedBy;
   final String value;
+
   /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and
   /// callers fall back to existing `type` behavior.
   final RemoveProjectEnvResponseWithoutSystemVisibility? visibility;
@@ -67,7 +72,8 @@ class RemoveProjectEnvResponseWithoutSystem implements SdkJsonModel {
     String? edgeConfigTokenId,
     String? gitBranch,
     String? id,
-    RemoveProjectEnvResponseWithoutSystemInternalContentHint? internalContentHint,
+    RemoveProjectEnvResponseWithoutSystemInternalContentHint?
+        internalContentHint,
     String key,
     String? legacyValue,
     String? sunsetSecretId,
@@ -101,125 +107,184 @@ class RemoveProjectEnvResponseWithoutSystem implements SdkJsonModel {
     Object? updatedBy = sdkOmittedValue,
     Object? value = sdkOmittedValue,
     Object? visibility = sdkOmittedValue,
-  }) => RemoveProjectEnvResponseWithoutSystem(
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String?,
-    contentHint: identical(
-      contentHint,
-      sdkOmittedValue,
-    ) ? this.contentHint : contentHint as RemoveProjectEnvResponseWithoutSystemContentHint?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    decrypted: identical(
-      decrypted,
-      sdkOmittedValue,
-    ) ? this.decrypted : decrypted as RemoveProjectEnvResponseWithoutSystemDecrypted?,
-    edgeConfigId: identical(edgeConfigId, sdkOmittedValue) ? this.edgeConfigId : edgeConfigId as String?,
-    edgeConfigTokenId: identical(
-      edgeConfigTokenId,
-      sdkOmittedValue,
-    ) ? this.edgeConfigTokenId : edgeConfigTokenId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String?,
-    internalContentHint: identical(
-      internalContentHint,
-      sdkOmittedValue,
-    ) ? this.internalContentHint : internalContentHint as RemoveProjectEnvResponseWithoutSystemInternalContentHint?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    legacyValue: identical(legacyValue, sdkOmittedValue) ? this.legacyValue : legacyValue as String?,
-    sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue) ? this.sunsetSecretId : sunsetSecretId as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as RemoveProjectEnvResponseWithoutSystemTarget?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as RemoveProjectEnvResponseWithoutSystemType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    updatedBy: identical(updatedBy, sdkOmittedValue) ? this.updatedBy : updatedBy as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    visibility: identical(
-      visibility,
-      sdkOmittedValue,
-    ) ? this.visibility : visibility as RemoveProjectEnvResponseWithoutSystemVisibility?,
-  );
+  }) =>
+      RemoveProjectEnvResponseWithoutSystem(
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String?,
+        contentHint: identical(
+          contentHint,
+          sdkOmittedValue,
+        )
+            ? this.contentHint
+            : contentHint as RemoveProjectEnvResponseWithoutSystemContentHint?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        decrypted: identical(
+          decrypted,
+          sdkOmittedValue,
+        )
+            ? this.decrypted
+            : decrypted as RemoveProjectEnvResponseWithoutSystemDecrypted?,
+        edgeConfigId: identical(edgeConfigId, sdkOmittedValue)
+            ? this.edgeConfigId
+            : edgeConfigId as String?,
+        edgeConfigTokenId: identical(
+          edgeConfigTokenId,
+          sdkOmittedValue,
+        )
+            ? this.edgeConfigTokenId
+            : edgeConfigTokenId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String?,
+        internalContentHint: identical(
+          internalContentHint,
+          sdkOmittedValue,
+        )
+            ? this.internalContentHint
+            : internalContentHint
+                as RemoveProjectEnvResponseWithoutSystemInternalContentHint?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        legacyValue: identical(legacyValue, sdkOmittedValue)
+            ? this.legacyValue
+            : legacyValue as String?,
+        sunsetSecretId: identical(sunsetSecretId, sdkOmittedValue)
+            ? this.sunsetSecretId
+            : sunsetSecretId as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as RemoveProjectEnvResponseWithoutSystemTarget?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as RemoveProjectEnvResponseWithoutSystemType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        updatedBy: identical(updatedBy, sdkOmittedValue)
+            ? this.updatedBy
+            : updatedBy as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        visibility: identical(
+          visibility,
+          sdkOmittedValue,
+        )
+            ? this.visibility
+            : visibility as RemoveProjectEnvResponseWithoutSystemVisibility?,
+      );
 
-  factory RemoveProjectEnvResponseWithoutSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(RemoveProjectEnvResponseWithoutSystem(
-    comment: json['comment'] as String?,
-    configurationId: json['configurationId'] as String?,
-    contentHint: json['contentHint'] != null
-      ? RemoveProjectEnvResponseWithoutSystemContentHint.fromJson(json['contentHint'])
-      : null,
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    createdBy: json['createdBy'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    decrypted: json['decrypted'] != null
-      ? RemoveProjectEnvResponseWithoutSystemDecrypted.fromJson(json['decrypted'] as bool)
-      : null,
-    edgeConfigId: json['edgeConfigId'] as String?,
-    edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    id: json['id'] as String?,
-    internalContentHint: json['internalContentHint'] != null
-      ? RemoveProjectEnvResponseWithoutSystemInternalContentHint.fromJson(
-      json['internalContentHint'] as Map<String, dynamic>
-    ) : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    legacyValue: json['legacyValue'] as String?,
-    sunsetSecretId: json['sunsetSecretId'] as String?,
-    target: json['target'] != null ? RemoveProjectEnvResponseWithoutSystemTarget.fromJson(json['target']) : null,
-    type: sdkRequired<RemoveProjectEnvResponseWithoutSystemType>(
-      json['type'] != null ? RemoveProjectEnvResponseWithoutSystemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    updatedBy: json['updatedBy'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    visibility: json['visibility'] != null
-      ? RemoveProjectEnvResponseWithoutSystemVisibility.fromJson(json['visibility'] as String)
-      : null,
-  ), json);
+  factory RemoveProjectEnvResponseWithoutSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          RemoveProjectEnvResponseWithoutSystem(
+            comment: json['comment'] as String?,
+            configurationId: json['configurationId'] as String?,
+            contentHint: json['contentHint'] != null
+                ? RemoveProjectEnvResponseWithoutSystemContentHint.fromJson(
+                    json['contentHint'])
+                : null,
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            createdBy: json['createdBy'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            decrypted: json['decrypted'] != null
+                ? RemoveProjectEnvResponseWithoutSystemDecrypted.fromJson(
+                    json['decrypted'] as bool)
+                : null,
+            edgeConfigId: json['edgeConfigId'] as String?,
+            edgeConfigTokenId: json['edgeConfigTokenId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            id: json['id'] as String?,
+            internalContentHint: json['internalContentHint'] != null
+                ? RemoveProjectEnvResponseWithoutSystemInternalContentHint
+                    .fromJson(
+                        json['internalContentHint'] as Map<String, dynamic>)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            legacyValue: json['legacyValue'] as String?,
+            sunsetSecretId: json['sunsetSecretId'] as String?,
+            target: json['target'] != null
+                ? RemoveProjectEnvResponseWithoutSystemTarget.fromJson(
+                    json['target'])
+                : null,
+            type: sdkRequired<RemoveProjectEnvResponseWithoutSystemType>(
+              json['type'] != null
+                  ? RemoveProjectEnvResponseWithoutSystemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            updatedBy: json['updatedBy'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            visibility: json['visibility'] != null
+                ? RemoveProjectEnvResponseWithoutSystemVisibility.fromJson(
+                    json['visibility'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (comment case final value?) 'comment': value,
-    if (configurationId case final value?) 'configurationId': value,
-    if (contentHint case final value?) 'contentHint': value.toJson(),
-    if (createdAt case final value?) 'createdAt': value,
-    if (createdBy case final value?) 'createdBy': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (decrypted case final value?) 'decrypted': value.toJson(),
-    if (edgeConfigId case final value?) 'edgeConfigId': value,
-    if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (id case final value?) 'id': value,
-    if (internalContentHint case final value?) 'internalContentHint': value.toJson(),
-    'key': key,
-    if (legacyValue case final value?) 'legacyValue': value,
-    if (sunsetSecretId case final value?) 'sunsetSecretId': value,
-    if (target case final value?) 'target': value.toJson(),
-    'type': type.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (updatedBy case final value?) 'updatedBy': value,
-    'value': value,
-    if (visibility case final value?) 'visibility': value.toJson(),
-  };
+        if (comment case final value?) 'comment': value,
+        if (configurationId case final value?) 'configurationId': value,
+        if (contentHint case final value?) 'contentHint': value.toJson(),
+        if (createdAt case final value?) 'createdAt': value,
+        if (createdBy case final value?) 'createdBy': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (decrypted case final value?) 'decrypted': value.toJson(),
+        if (edgeConfigId case final value?) 'edgeConfigId': value,
+        if (edgeConfigTokenId case final value?) 'edgeConfigTokenId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (id case final value?) 'id': value,
+        if (internalContentHint case final value?)
+          'internalContentHint': value.toJson(),
+        'key': key,
+        if (legacyValue case final value?) 'legacyValue': value,
+        if (sunsetSecretId case final value?) 'sunsetSecretId': value,
+        if (target case final value?) 'target': value.toJson(),
+        'type': type.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (updatedBy case final value?) 'updatedBy': value,
+        'value': value,
+        if (visibility case final value?) 'visibility': value.toJson(),
+      };
 }
 
 sealed class RemoveProjectEnvResponse extends SdkUnion {
   const RemoveProjectEnvResponse();
   factory RemoveProjectEnvResponse.fromJson(Object? json) {
     if (json is List) {
-      return RemoveProjectEnvResponseList(
-        json.map((item) => item == null ? null : item as Map<String, dynamic>).toList()
-      );
+      return RemoveProjectEnvResponseList(json
+          .map((item) => item == null ? null : item as Map<String, dynamic>)
+          .toList());
     }
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<RemoveProjectEnvResponse>(json, [
-        () => RemoveProjectEnvResponseWithSystemModel(RemoveProjectEnvResponseWithSystem.fromJson(json)),
-        () => RemoveProjectEnvResponseWithoutSystemModel(RemoveProjectEnvResponseWithoutSystem.fromJson(json)),
+        () => RemoveProjectEnvResponseWithSystemModel(
+            RemoveProjectEnvResponseWithSystem.fromJson(json)),
+        () => RemoveProjectEnvResponseWithoutSystemModel(
+            RemoveProjectEnvResponseWithoutSystem.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for RemoveProjectEnvResponse");
   }
@@ -228,17 +293,22 @@ sealed class RemoveProjectEnvResponse extends SdkUnion {
 final class RemoveProjectEnvResponseList extends RemoveProjectEnvResponse {
   final List<Map<String, dynamic>?> value;
   const RemoveProjectEnvResponseList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class RemoveProjectEnvResponseWithSystemModel extends RemoveProjectEnvResponse {
+final class RemoveProjectEnvResponseWithSystemModel
+    extends RemoveProjectEnvResponse {
   final RemoveProjectEnvResponseWithSystem value;
   const RemoveProjectEnvResponseWithSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class RemoveProjectEnvResponseWithoutSystemModel extends RemoveProjectEnvResponse {
+final class RemoveProjectEnvResponseWithoutSystemModel
+    extends RemoveProjectEnvResponse {
   final RemoveProjectEnvResponseWithoutSystem value;
   const RemoveProjectEnvResponseWithoutSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

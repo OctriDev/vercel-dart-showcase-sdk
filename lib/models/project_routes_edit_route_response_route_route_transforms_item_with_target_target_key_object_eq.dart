@@ -3,29 +3,38 @@
 
 part of 'project_routes_edit.dart';
 
-sealed class EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq extends SdkUnion {
+sealed class EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq
+    extends SdkUnion {
   const EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq();
-  factory EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(Object? json) {
-    if (json is String) { return EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqString(json); }
+  factory EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqString(
+          json);
+    }
     if (json is num) {
-      return EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqDouble(json.toDouble());
+      return EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq"
-    );
+        "No variant matched for EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq");
   }
 }
 
 final class EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqString
-  extends EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq {
+    extends EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq {
   final String value;
-  const EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqDouble
-  extends EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq {
+    extends EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq {
   final double value;
-  const EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const EditRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

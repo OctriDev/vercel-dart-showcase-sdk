@@ -10,38 +10,49 @@ class StopSessionResponseWithOnlySession implements SdkJsonModel {
 
   const StopSessionResponseWithOnlySession({required this.session});
 
-  StopSessionResponseWithOnlySession Function({Session session}) get copyWith => _copyWith;
+  StopSessionResponseWithOnlySession Function({Session session}) get copyWith =>
+      _copyWith;
 
   StopSessionResponseWithOnlySession _copyWith(
-    {Object? session = sdkOmittedValue}
-  ) => StopSessionResponseWithOnlySession(
-    session: identical(session, sdkOmittedValue) ? this.session : session as Session,
-  );
+          {Object? session = sdkOmittedValue}) =>
+      StopSessionResponseWithOnlySession(
+        session: identical(session, sdkOmittedValue)
+            ? this.session
+            : session as Session,
+      );
 
-  factory StopSessionResponseWithOnlySession.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StopSessionResponseWithOnlySession(
-    session: sdkRequired<Session>(
-      json['session'] != null ? Session.fromJson(json['session'] as Map<String, dynamic>) : null,
-      'session',
-    ),
-  ), json);
+  factory StopSessionResponseWithOnlySession.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          StopSessionResponseWithOnlySession(
+            session: sdkRequired<Session>(
+              json['session'] != null
+                  ? Session.fromJson(json['session'] as Map<String, dynamic>)
+                  : null,
+              'session',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'session': session.toJson(),
-  };
+        'session': session.toJson(),
+      };
 }
 
 class StopSessionResponseWithSandbox implements SdkJsonModel {
   /// This object contains information related to a Vercel NamedSandbox.
   final NamedSandbox sandbox;
+
   /// This object contains information related to a Vercel Sandbox Session. v2 endpoints return "session" instead of
   /// "sandbox" as the response wrapper key.
   final Session session;
+
   /// This object contains information related to a Snapshot of a Vercel Sandbox session (v2 API).
   final Snapshot snapshot;
 
-  const StopSessionResponseWithSandbox({required this.sandbox, required this.session, required this.snapshot});
+  const StopSessionResponseWithSandbox(
+      {required this.sandbox, required this.session, required this.snapshot});
 
   StopSessionResponseWithSandbox Function({
     NamedSandbox sandbox,
@@ -53,34 +64,50 @@ class StopSessionResponseWithSandbox implements SdkJsonModel {
     Object? sandbox = sdkOmittedValue,
     Object? session = sdkOmittedValue,
     Object? snapshot = sdkOmittedValue,
-  }) => StopSessionResponseWithSandbox(
-    sandbox: identical(sandbox, sdkOmittedValue) ? this.sandbox : sandbox as NamedSandbox,
-    session: identical(session, sdkOmittedValue) ? this.session : session as Session,
-    snapshot: identical(snapshot, sdkOmittedValue) ? this.snapshot : snapshot as Snapshot,
-  );
+  }) =>
+      StopSessionResponseWithSandbox(
+        sandbox: identical(sandbox, sdkOmittedValue)
+            ? this.sandbox
+            : sandbox as NamedSandbox,
+        session: identical(session, sdkOmittedValue)
+            ? this.session
+            : session as Session,
+        snapshot: identical(snapshot, sdkOmittedValue)
+            ? this.snapshot
+            : snapshot as Snapshot,
+      );
 
   factory StopSessionResponseWithSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StopSessionResponseWithSandbox(
-    sandbox: sdkRequired<NamedSandbox>(
-      json['sandbox'] != null ? NamedSandbox.fromJson(json['sandbox'] as Map<String, dynamic>) : null,
-      'sandbox',
-    ),
-    session: sdkRequired<Session>(
-      json['session'] != null ? Session.fromJson(json['session'] as Map<String, dynamic>) : null,
-      'session',
-    ),
-    snapshot: sdkRequired<Snapshot>(
-      json['snapshot'] != null ? Snapshot.fromJson(json['snapshot'] as Map<String, dynamic>) : null,
-      'snapshot',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          StopSessionResponseWithSandbox(
+            sandbox: sdkRequired<NamedSandbox>(
+              json['sandbox'] != null
+                  ? NamedSandbox.fromJson(
+                      json['sandbox'] as Map<String, dynamic>)
+                  : null,
+              'sandbox',
+            ),
+            session: sdkRequired<Session>(
+              json['session'] != null
+                  ? Session.fromJson(json['session'] as Map<String, dynamic>)
+                  : null,
+              'session',
+            ),
+            snapshot: sdkRequired<Snapshot>(
+              json['snapshot'] != null
+                  ? Snapshot.fromJson(json['snapshot'] as Map<String, dynamic>)
+                  : null,
+              'snapshot',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'sandbox': sandbox.toJson(),
-    'session': session.toJson(),
-    'snapshot': snapshot.toJson(),
-  };
+        'sandbox': sandbox.toJson(),
+        'session': session.toJson(),
+        'snapshot': snapshot.toJson(),
+      };
 }
 
 sealed class StopSessionResponse extends SdkUnion {
@@ -88,10 +115,14 @@ sealed class StopSessionResponse extends SdkUnion {
   factory StopSessionResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<StopSessionResponse>(json, [
-        () => StopSessionResponseWithOnly(StopSessionResponseWithOnlySession.fromJson(json)),
-        () => StopSessionResponseWithSandboxModel(StopSessionResponseWithSandbox.fromJson(json)),
+        () => StopSessionResponseWithOnly(
+            StopSessionResponseWithOnlySession.fromJson(json)),
+        () => StopSessionResponseWithSandboxModel(
+            StopSessionResponseWithSandbox.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for StopSessionResponse");
   }
@@ -100,11 +131,13 @@ sealed class StopSessionResponse extends SdkUnion {
 final class StopSessionResponseWithOnly extends StopSessionResponse {
   final StopSessionResponseWithOnlySession value;
   const StopSessionResponseWithOnly(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class StopSessionResponseWithSandboxModel extends StopSessionResponse {
   final StopSessionResponseWithSandbox value;
   const StopSessionResponseWithSandboxModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -42,40 +42,59 @@ class UserEventPayloadWithActorTokenIdAndDeletedCount implements SdkJsonModel {
     Object? reqId = sdkOmittedValue,
     Object? reqUrl = sdkOmittedValue,
     Object? userAgent = sdkOmittedValue,
-  }) => UserEventPayloadWithActorTokenIdAndDeletedCount(
-    actorTokenId: identical(actorTokenId, sdkOmittedValue) ? this.actorTokenId : actorTokenId as String,
-    deletedCount: identical(deletedCount, sdkOmittedValue) ? this.deletedCount : deletedCount as double,
-    geolocation: identical(
-      geolocation,
-      sdkOmittedValue,
-    ) ? this.geolocation : geolocation as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocation?,
-    ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String?,
-    reqId: identical(reqId, sdkOmittedValue) ? this.reqId : reqId as String?,
-    reqUrl: identical(reqUrl, sdkOmittedValue) ? this.reqUrl : reqUrl as String?,
-    userAgent: identical(userAgent, sdkOmittedValue) ? this.userAgent : userAgent as String?,
-  );
+  }) =>
+      UserEventPayloadWithActorTokenIdAndDeletedCount(
+        actorTokenId: identical(actorTokenId, sdkOmittedValue)
+            ? this.actorTokenId
+            : actorTokenId as String,
+        deletedCount: identical(deletedCount, sdkOmittedValue)
+            ? this.deletedCount
+            : deletedCount as double,
+        geolocation: identical(
+          geolocation,
+          sdkOmittedValue,
+        )
+            ? this.geolocation
+            : geolocation
+                as UserEventPayloadWithActorTokenIdAndDeletedCountGeolocation?,
+        ip: identical(ip, sdkOmittedValue) ? this.ip : ip as String?,
+        reqId:
+            identical(reqId, sdkOmittedValue) ? this.reqId : reqId as String?,
+        reqUrl: identical(reqUrl, sdkOmittedValue)
+            ? this.reqUrl
+            : reqUrl as String?,
+        userAgent: identical(userAgent, sdkOmittedValue)
+            ? this.userAgent
+            : userAgent as String?,
+      );
 
-  factory UserEventPayloadWithActorTokenIdAndDeletedCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActorTokenIdAndDeletedCount(
-    actorTokenId: sdkRequired<String>(json['actorTokenId'] as String?, 'actorTokenId'),
-    deletedCount: sdkRequired<double>((json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
-    geolocation: json['geolocation'] != null ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocation.fromJson(
-      json['geolocation'] as Map<String, dynamic>
-    ) : null,
-    ip: json['ip'] as String?,
-    reqId: json['reqId'] as String?,
-    reqUrl: json['reqUrl'] as String?,
-    userAgent: json['userAgent'] as String?,
-  ), json);
+  factory UserEventPayloadWithActorTokenIdAndDeletedCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActorTokenIdAndDeletedCount(
+            actorTokenId: sdkRequired<String>(
+                json['actorTokenId'] as String?, 'actorTokenId'),
+            deletedCount: sdkRequired<double>(
+                (json['deletedCount'] as num?)?.toDouble(), 'deletedCount'),
+            geolocation: json['geolocation'] != null
+                ? UserEventPayloadWithActorTokenIdAndDeletedCountGeolocation
+                    .fromJson(json['geolocation'] as Map<String, dynamic>)
+                : null,
+            ip: json['ip'] as String?,
+            reqId: json['reqId'] as String?,
+            reqUrl: json['reqUrl'] as String?,
+            userAgent: json['userAgent'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actorTokenId': actorTokenId,
-    'deletedCount': deletedCount,
-    if (geolocation case final value?) 'geolocation': value.toJson(),
-    if (ip case final value?) 'ip': value,
-    if (reqId case final value?) 'reqId': value,
-    if (reqUrl case final value?) 'reqUrl': value,
-    if (userAgent case final value?) 'userAgent': value,
-  };
+        'actorTokenId': actorTokenId,
+        'deletedCount': deletedCount,
+        if (geolocation case final value?) 'geolocation': value.toJson(),
+        if (ip case final value?) 'ip': value,
+        if (reqId case final value?) 'reqId': value,
+        if (reqUrl case final value?) 'reqUrl': value,
+        if (userAgent case final value?) 'userAgent': value,
+      };
 }

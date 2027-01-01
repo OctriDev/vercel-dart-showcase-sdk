@@ -3,33 +3,38 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher extends SdkUnion {
+sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher.fromJson(
+      Object? json) {
     if (json is String) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherString(json);
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherString(
+          json);
     }
     if (json is List) {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherString
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher {
   final String value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherString(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherList
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcher {
   final List<String> value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherList(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigMiddlewareMatcherList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

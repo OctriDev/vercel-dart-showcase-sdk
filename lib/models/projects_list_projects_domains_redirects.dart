@@ -5,22 +5,25 @@ part of 'projects_list_projects_domains.dart';
 
 /// Excludes redirect project domains when "false". Includes redirect project domains when "true" (default).
 final class ListProjectsDomainsRedirects {
-
   final String value;
 
   const ListProjectsDomainsRedirects._(this.value);
 
-  factory ListProjectsDomainsRedirects.fromJson(String value) => ListProjectsDomainsRedirects._(value);
+  factory ListProjectsDomainsRedirects.fromJson(String value) =>
+      ListProjectsDomainsRedirects._(value);
 
   static const true_ = ListProjectsDomainsRedirects._('true');
   static const false_ = ListProjectsDomainsRedirects._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsDomainsRedirects && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsDomainsRedirects && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

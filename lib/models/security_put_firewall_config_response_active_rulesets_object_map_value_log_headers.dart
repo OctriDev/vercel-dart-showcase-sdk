@@ -3,33 +3,40 @@
 
 part of 'security_put.dart';
 
-sealed class PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders extends SdkUnion {
+sealed class PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders
+    extends SdkUnion {
   const PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders();
-  factory PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders.fromJson(Object? json) {
+  factory PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPresetModel(
-        PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPreset.fromJson(json as String)
-      );
+          PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders");
+    throw FormatException(
+        "No variant matched for PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders");
   }
 }
 
 final class PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersList
-  extends PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders {
+    extends PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders {
   final List<String> value;
-  const PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPresetModel
-  extends PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders {
-  final PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPreset value;
-  const PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders {
+  final PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPreset
+      value;
+  const PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

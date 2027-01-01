@@ -10,7 +10,11 @@ class UserEventPayloadWithMethod implements SdkJsonModel {
   final UserEventPayloadWithMethodMethod method;
   final String reason;
 
-  const UserEventPayloadWithMethod({this.flowId, this.loginSessionId, required this.method, required this.reason});
+  const UserEventPayloadWithMethod(
+      {this.flowId,
+      this.loginSessionId,
+      required this.method,
+      required this.reason});
 
   UserEventPayloadWithMethod Function({
     String? flowId,
@@ -24,35 +28,50 @@ class UserEventPayloadWithMethod implements SdkJsonModel {
     Object? loginSessionId = sdkOmittedValue,
     Object? method = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadWithMethod(
-    flowId: identical(flowId, sdkOmittedValue) ? this.flowId : flowId as String?,
-    loginSessionId: identical(loginSessionId, sdkOmittedValue) ? this.loginSessionId : loginSessionId as String?,
-    method: identical(method, sdkOmittedValue) ? this.method : method as UserEventPayloadWithMethodMethod,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      UserEventPayloadWithMethod(
+        flowId: identical(flowId, sdkOmittedValue)
+            ? this.flowId
+            : flowId as String?,
+        loginSessionId: identical(loginSessionId, sdkOmittedValue)
+            ? this.loginSessionId
+            : loginSessionId as String?,
+        method: identical(method, sdkOmittedValue)
+            ? this.method
+            : method as UserEventPayloadWithMethodMethod,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
-  factory UserEventPayloadWithMethod.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithMethod(
-    flowId: json['flowId'] as String?,
-    loginSessionId: json['loginSessionId'] as String?,
-    method: sdkRequired<UserEventPayloadWithMethodMethod>(
-      json['method'] != null ? UserEventPayloadWithMethodMethod.fromJson(json['method'] as String) : null,
-      'method',
-    ),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+  factory UserEventPayloadWithMethod.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMethod(
+            flowId: json['flowId'] as String?,
+            loginSessionId: json['loginSessionId'] as String?,
+            method: sdkRequired<UserEventPayloadWithMethodMethod>(
+              json['method'] != null
+                  ? UserEventPayloadWithMethodMethod.fromJson(
+                      json['method'] as String)
+                  : null,
+              'method',
+            ),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (flowId case final value?) 'flowId': value,
-    if (loginSessionId case final value?) 'loginSessionId': value,
-    'method': method.toJson(),
-    'reason': reason,
-  };
+        if (flowId case final value?) 'flowId': value,
+        if (loginSessionId case final value?) 'loginSessionId': value,
+        'method': method.toJson(),
+        'reason': reason,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithAllowedMethods implements SdkJsonModel {
-  final List<UserEventPayloadWithAllowedMethodsAllowedMethodsItem> allowedMethods;
+  final List<UserEventPayloadWithAllowedMethodsAllowedMethodsItem>
+      allowedMethods;
   final String firstFactor;
   final String flowId;
   final String? loginSessionId;
@@ -76,36 +95,52 @@ class UserEventPayloadWithAllowedMethods implements SdkJsonModel {
     Object? firstFactor = sdkOmittedValue,
     Object? flowId = sdkOmittedValue,
     Object? loginSessionId = sdkOmittedValue,
-  }) => UserEventPayloadWithAllowedMethods(
-    allowedMethods: identical(
-      allowedMethods,
-      sdkOmittedValue,
-    ) ? this.allowedMethods : allowedMethods as List<UserEventPayloadWithAllowedMethodsAllowedMethodsItem>,
-    firstFactor: identical(firstFactor, sdkOmittedValue) ? this.firstFactor : firstFactor as String,
-    flowId: identical(flowId, sdkOmittedValue) ? this.flowId : flowId as String,
-    loginSessionId: identical(loginSessionId, sdkOmittedValue) ? this.loginSessionId : loginSessionId as String?,
-  );
+  }) =>
+      UserEventPayloadWithAllowedMethods(
+        allowedMethods: identical(
+          allowedMethods,
+          sdkOmittedValue,
+        )
+            ? this.allowedMethods
+            : allowedMethods
+                as List<UserEventPayloadWithAllowedMethodsAllowedMethodsItem>,
+        firstFactor: identical(firstFactor, sdkOmittedValue)
+            ? this.firstFactor
+            : firstFactor as String,
+        flowId:
+            identical(flowId, sdkOmittedValue) ? this.flowId : flowId as String,
+        loginSessionId: identical(loginSessionId, sdkOmittedValue)
+            ? this.loginSessionId
+            : loginSessionId as String?,
+      );
 
-  factory UserEventPayloadWithAllowedMethods.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAllowedMethods(
-    allowedMethods: sdkRequired<List<UserEventPayloadWithAllowedMethodsAllowedMethodsItem>>(
-      (json['allowedMethods'] as List?)?.map(
-        (e) => UserEventPayloadWithAllowedMethodsAllowedMethodsItem.fromJson(e as String)
-      ).toList(),
-      'allowedMethods',
-    ),
-    firstFactor: sdkRequired<String>(json['firstFactor'] as String?, 'firstFactor'),
-    flowId: sdkRequired<String>(json['flowId'] as String?, 'flowId'),
-    loginSessionId: json['loginSessionId'] as String?,
-  ), json);
+  factory UserEventPayloadWithAllowedMethods.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAllowedMethods(
+            allowedMethods: sdkRequired<
+                List<UserEventPayloadWithAllowedMethodsAllowedMethodsItem>>(
+              (json['allowedMethods'] as List?)
+                  ?.map((e) =>
+                      UserEventPayloadWithAllowedMethodsAllowedMethodsItem
+                          .fromJson(e as String))
+                  .toList(),
+              'allowedMethods',
+            ),
+            firstFactor: sdkRequired<String>(
+                json['firstFactor'] as String?, 'firstFactor'),
+            flowId: sdkRequired<String>(json['flowId'] as String?, 'flowId'),
+            loginSessionId: json['loginSessionId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'allowedMethods': allowedMethods.map((item) => item.toJson()).toList(),
-    'firstFactor': firstFactor,
-    'flowId': flowId,
-    if (loginSessionId case final value?) 'loginSessionId': value,
-  };
+        'allowedMethods': allowedMethods.map((item) => item.toJson()).toList(),
+        'firstFactor': firstFactor,
+        'flowId': flowId,
+        if (loginSessionId case final value?) 'loginSessionId': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -113,7 +148,8 @@ class UserEventPayloadWithActionAddPasskey implements SdkJsonModel {
   final UserEventPayloadWithActionAddPasskeyAction action;
   final String reason;
 
-  const UserEventPayloadWithActionAddPasskey({required this.action, required this.reason});
+  const UserEventPayloadWithActionAddPasskey(
+      {required this.action, required this.reason});
 
   UserEventPayloadWithActionAddPasskey Function({
     UserEventPayloadWithActionAddPasskeyAction action,
@@ -123,32 +159,43 @@ class UserEventPayloadWithActionAddPasskey implements SdkJsonModel {
   UserEventPayloadWithActionAddPasskey _copyWith({
     Object? action = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => UserEventPayloadWithActionAddPasskey(
-    action: identical(action, sdkOmittedValue) ? this.action : action as UserEventPayloadWithActionAddPasskeyAction,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-  );
+  }) =>
+      UserEventPayloadWithActionAddPasskey(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as UserEventPayloadWithActionAddPasskeyAction,
+        reason:
+            identical(reason, sdkOmittedValue) ? this.reason : reason as String,
+      );
 
-  factory UserEventPayloadWithActionAddPasskey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithActionAddPasskey(
-    action: sdkRequired<UserEventPayloadWithActionAddPasskeyAction>(
-      json['action'] != null ? UserEventPayloadWithActionAddPasskeyAction.fromJson(json['action'] as String) : null,
-      'action',
-    ),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-  ), json);
+  factory UserEventPayloadWithActionAddPasskey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithActionAddPasskey(
+            action: sdkRequired<UserEventPayloadWithActionAddPasskeyAction>(
+              json['action'] != null
+                  ? UserEventPayloadWithActionAddPasskeyAction.fromJson(
+                      json['action'] as String)
+                  : null,
+              'action',
+            ),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'reason': reason,
-  };
+        'action': action.toJson(),
+        'reason': reason,
+      };
 }
 
 class UserEventPayloadWithMethodPasskeyNext implements SdkJsonModel {
   final UserEventPayloadWithMethodPasskeyNextEnabled enabled;
   final UserEventPayloadWithMethodPasskeyNextTotpVerified totpVerified;
 
-  const UserEventPayloadWithMethodPasskeyNext({required this.enabled, required this.totpVerified});
+  const UserEventPayloadWithMethodPasskeyNext(
+      {required this.enabled, required this.totpVerified});
 
   UserEventPayloadWithMethodPasskeyNext Function({
     UserEventPayloadWithMethodPasskeyNextEnabled enabled,
@@ -158,43 +205,57 @@ class UserEventPayloadWithMethodPasskeyNext implements SdkJsonModel {
   UserEventPayloadWithMethodPasskeyNext _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? totpVerified = sdkOmittedValue,
-  }) => UserEventPayloadWithMethodPasskeyNext(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithMethodPasskeyNextEnabled,
-    totpVerified: identical(
-      totpVerified,
-      sdkOmittedValue,
-    ) ? this.totpVerified : totpVerified as UserEventPayloadWithMethodPasskeyNextTotpVerified,
-  );
+  }) =>
+      UserEventPayloadWithMethodPasskeyNext(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithMethodPasskeyNextEnabled,
+        totpVerified: identical(
+          totpVerified,
+          sdkOmittedValue,
+        )
+            ? this.totpVerified
+            : totpVerified as UserEventPayloadWithMethodPasskeyNextTotpVerified,
+      );
 
-  factory UserEventPayloadWithMethodPasskeyNext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMethodPasskeyNext(
-    enabled: sdkRequired<UserEventPayloadWithMethodPasskeyNextEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithMethodPasskeyNextEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    totpVerified: sdkRequired<UserEventPayloadWithMethodPasskeyNextTotpVerified>(
-      json['totpVerified'] != null
-        ? UserEventPayloadWithMethodPasskeyNextTotpVerified.fromJson(json['totpVerified'] as bool)
-        : null,
-      'totpVerified',
-    ),
-  ), json);
+  factory UserEventPayloadWithMethodPasskeyNext.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMethodPasskeyNext(
+            enabled: sdkRequired<UserEventPayloadWithMethodPasskeyNextEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithMethodPasskeyNextEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            totpVerified:
+                sdkRequired<UserEventPayloadWithMethodPasskeyNextTotpVerified>(
+              json['totpVerified'] != null
+                  ? UserEventPayloadWithMethodPasskeyNextTotpVerified.fromJson(
+                      json['totpVerified'] as bool)
+                  : null,
+              'totpVerified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'totpVerified': totpVerified.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'totpVerified': totpVerified.toJson(),
+      };
 }
 
 class UserEventPayloadWithMethodPasskeyPrevious implements SdkJsonModel {
   final UserEventPayloadWithMethodPasskeyPreviousEnabled enabled;
   final UserEventPayloadWithMethodPasskeyPreviousTotpVerified totpVerified;
 
-  const UserEventPayloadWithMethodPasskeyPrevious({required this.enabled, required this.totpVerified});
+  const UserEventPayloadWithMethodPasskeyPrevious(
+      {required this.enabled, required this.totpVerified});
 
   UserEventPayloadWithMethodPasskeyPrevious Function({
     UserEventPayloadWithMethodPasskeyPreviousEnabled enabled,
@@ -204,38 +265,51 @@ class UserEventPayloadWithMethodPasskeyPrevious implements SdkJsonModel {
   UserEventPayloadWithMethodPasskeyPrevious _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? totpVerified = sdkOmittedValue,
-  }) => UserEventPayloadWithMethodPasskeyPrevious(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithMethodPasskeyPreviousEnabled,
-    totpVerified: identical(
-      totpVerified,
-      sdkOmittedValue,
-    ) ? this.totpVerified : totpVerified as UserEventPayloadWithMethodPasskeyPreviousTotpVerified,
-  );
+  }) =>
+      UserEventPayloadWithMethodPasskeyPrevious(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithMethodPasskeyPreviousEnabled,
+        totpVerified: identical(
+          totpVerified,
+          sdkOmittedValue,
+        )
+            ? this.totpVerified
+            : totpVerified
+                as UserEventPayloadWithMethodPasskeyPreviousTotpVerified,
+      );
 
-  factory UserEventPayloadWithMethodPasskeyPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMethodPasskeyPrevious(
-    enabled: sdkRequired<UserEventPayloadWithMethodPasskeyPreviousEnabled>(
-      json['enabled'] != null
-        ? UserEventPayloadWithMethodPasskeyPreviousEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    totpVerified: sdkRequired<UserEventPayloadWithMethodPasskeyPreviousTotpVerified>(
-      json['totpVerified'] != null
-        ? UserEventPayloadWithMethodPasskeyPreviousTotpVerified.fromJson(json['totpVerified'] as bool)
-        : null,
-      'totpVerified',
-    ),
-  ), json);
+  factory UserEventPayloadWithMethodPasskeyPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMethodPasskeyPrevious(
+            enabled:
+                sdkRequired<UserEventPayloadWithMethodPasskeyPreviousEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithMethodPasskeyPreviousEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            totpVerified: sdkRequired<
+                UserEventPayloadWithMethodPasskeyPreviousTotpVerified>(
+              json['totpVerified'] != null
+                  ? UserEventPayloadWithMethodPasskeyPreviousTotpVerified
+                      .fromJson(json['totpVerified'] as bool)
+                  : null,
+              'totpVerified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'totpVerified': totpVerified.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'totpVerified': totpVerified.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -244,7 +318,8 @@ class UserEventPayloadWithMethodPasskey implements SdkJsonModel {
   final UserEventPayloadWithMethodPasskeyNext next;
   final UserEventPayloadWithMethodPasskeyPrevious previous;
 
-  const UserEventPayloadWithMethodPasskey({this.method, required this.next, required this.previous});
+  const UserEventPayloadWithMethodPasskey(
+      {this.method, required this.next, required this.previous});
 
   UserEventPayloadWithMethodPasskey Function({
     UserEventPayloadWithMethodPasskeyMethod? method,
@@ -256,38 +331,53 @@ class UserEventPayloadWithMethodPasskey implements SdkJsonModel {
     Object? method = sdkOmittedValue,
     Object? next = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
-  }) => UserEventPayloadWithMethodPasskey(
-    method: identical(method, sdkOmittedValue) ? this.method : method as UserEventPayloadWithMethodPasskeyMethod?,
-    next: identical(next, sdkOmittedValue) ? this.next : next as UserEventPayloadWithMethodPasskeyNext,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithMethodPasskeyPrevious,
-  );
+  }) =>
+      UserEventPayloadWithMethodPasskey(
+        method: identical(method, sdkOmittedValue)
+            ? this.method
+            : method as UserEventPayloadWithMethodPasskeyMethod?,
+        next: identical(next, sdkOmittedValue)
+            ? this.next
+            : next as UserEventPayloadWithMethodPasskeyNext,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithMethodPasskeyPrevious,
+      );
 
-  factory UserEventPayloadWithMethodPasskey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMethodPasskey(
-    method: json['method'] != null ? UserEventPayloadWithMethodPasskeyMethod.fromJson(json['method'] as String) : null,
-    next: sdkRequired<UserEventPayloadWithMethodPasskeyNext>(
-      json['next'] != null
-        ? UserEventPayloadWithMethodPasskeyNext.fromJson(json['next'] as Map<String, dynamic>)
-        : null,
-      'next',
-    ),
-    previous: sdkRequired<UserEventPayloadWithMethodPasskeyPrevious>(
-      json['previous'] != null ? UserEventPayloadWithMethodPasskeyPrevious.fromJson(
-        json['previous'] as Map<String, dynamic>
-      ) : null,
-      'previous',
-    ),
-  ), json);
+  factory UserEventPayloadWithMethodPasskey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMethodPasskey(
+            method: json['method'] != null
+                ? UserEventPayloadWithMethodPasskeyMethod.fromJson(
+                    json['method'] as String)
+                : null,
+            next: sdkRequired<UserEventPayloadWithMethodPasskeyNext>(
+              json['next'] != null
+                  ? UserEventPayloadWithMethodPasskeyNext.fromJson(
+                      json['next'] as Map<String, dynamic>)
+                  : null,
+              'next',
+            ),
+            previous: sdkRequired<UserEventPayloadWithMethodPasskeyPrevious>(
+              json['previous'] != null
+                  ? UserEventPayloadWithMethodPasskeyPrevious.fromJson(
+                      json['previous'] as Map<String, dynamic>)
+                  : null,
+              'previous',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (method case final value?) 'method': value.toJson(),
-    'next': next.toJson(),
-    'previous': previous.toJson(),
-  };
+        if (method case final value?) 'method': value.toJson(),
+        'next': next.toJson(),
+        'previous': previous.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -306,22 +396,33 @@ class UserEventPayloadWithRemaining implements SdkJsonModel {
   UserEventPayloadWithRemaining _copyWith({
     Object? context = sdkOmittedValue,
     Object? remaining = sdkOmittedValue,
-  }) => UserEventPayloadWithRemaining(
-    context: identical(context, sdkOmittedValue) ? this.context : context as UserEventPayloadWithRemainingContext?,
-    remaining: identical(remaining, sdkOmittedValue) ? this.remaining : remaining as double,
-  );
+  }) =>
+      UserEventPayloadWithRemaining(
+        context: identical(context, sdkOmittedValue)
+            ? this.context
+            : context as UserEventPayloadWithRemainingContext?,
+        remaining: identical(remaining, sdkOmittedValue)
+            ? this.remaining
+            : remaining as double,
+      );
 
   factory UserEventPayloadWithRemaining.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRemaining(
-    context: json['context'] != null ? UserEventPayloadWithRemainingContext.fromJson(json['context'] as String) : null,
-    remaining: sdkRequired<double>((json['remaining'] as num?)?.toDouble(), 'remaining'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithRemaining(
+            context: json['context'] != null
+                ? UserEventPayloadWithRemainingContext.fromJson(
+                    json['context'] as String)
+                : null,
+            remaining: sdkRequired<double>(
+                (json['remaining'] as num?)?.toDouble(), 'remaining'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (context case final value?) 'context': value.toJson(),
-    'remaining': remaining,
-  };
+        if (context case final value?) 'context': value.toJson(),
+        'remaining': remaining,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -330,36 +431,46 @@ class UserEventPayloadWithMfaEnabled implements SdkJsonModel {
 
   const UserEventPayloadWithMfaEnabled({required this.mfaEnabled});
 
-  UserEventPayloadWithMfaEnabled Function({
-    UserEventPayloadWithMfaEnabledMfaEnabled mfaEnabled
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithMfaEnabled Function(
+          {UserEventPayloadWithMfaEnabledMfaEnabled mfaEnabled})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithMfaEnabled _copyWith({Object? mfaEnabled = sdkOmittedValue}) => UserEventPayloadWithMfaEnabled(
-    mfaEnabled: identical(
-      mfaEnabled,
-      sdkOmittedValue,
-    ) ? this.mfaEnabled : mfaEnabled as UserEventPayloadWithMfaEnabledMfaEnabled,
-  );
+  UserEventPayloadWithMfaEnabled _copyWith(
+          {Object? mfaEnabled = sdkOmittedValue}) =>
+      UserEventPayloadWithMfaEnabled(
+        mfaEnabled: identical(
+          mfaEnabled,
+          sdkOmittedValue,
+        )
+            ? this.mfaEnabled
+            : mfaEnabled as UserEventPayloadWithMfaEnabledMfaEnabled,
+      );
 
   factory UserEventPayloadWithMfaEnabled.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMfaEnabled(
-    mfaEnabled: sdkRequired<UserEventPayloadWithMfaEnabledMfaEnabled>(
-      json['mfaEnabled'] != null ? UserEventPayloadWithMfaEnabledMfaEnabled.fromJson(json['mfaEnabled'] as bool) : null,
-      'mfaEnabled',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithMfaEnabled(
+            mfaEnabled: sdkRequired<UserEventPayloadWithMfaEnabledMfaEnabled>(
+              json['mfaEnabled'] != null
+                  ? UserEventPayloadWithMfaEnabledMfaEnabled.fromJson(
+                      json['mfaEnabled'] as bool)
+                  : null,
+              'mfaEnabled',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mfaEnabled': mfaEnabled.toJson(),
-  };
+        'mfaEnabled': mfaEnabled.toJson(),
+      };
 }
 
 class UserEventPayloadWithMfaMfa implements SdkJsonModel {
   final UserEventPayloadWithMfaMfaEnabled enabled;
   final UserEventPayloadWithMfaMfaTotpVerified totpVerified;
 
-  const UserEventPayloadWithMfaMfa({required this.enabled, required this.totpVerified});
+  const UserEventPayloadWithMfaMfa(
+      {required this.enabled, required this.totpVerified});
 
   UserEventPayloadWithMfaMfa Function({
     UserEventPayloadWithMfaMfaEnabled enabled,
@@ -369,32 +480,44 @@ class UserEventPayloadWithMfaMfa implements SdkJsonModel {
   UserEventPayloadWithMfaMfa _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? totpVerified = sdkOmittedValue,
-  }) => UserEventPayloadWithMfaMfa(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as UserEventPayloadWithMfaMfaEnabled,
-    totpVerified: identical(
-      totpVerified,
-      sdkOmittedValue,
-    ) ? this.totpVerified : totpVerified as UserEventPayloadWithMfaMfaTotpVerified,
-  );
+  }) =>
+      UserEventPayloadWithMfaMfa(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as UserEventPayloadWithMfaMfaEnabled,
+        totpVerified: identical(
+          totpVerified,
+          sdkOmittedValue,
+        )
+            ? this.totpVerified
+            : totpVerified as UserEventPayloadWithMfaMfaTotpVerified,
+      );
 
-  factory UserEventPayloadWithMfaMfa.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithMfaMfa(
-    enabled: sdkRequired<UserEventPayloadWithMfaMfaEnabled>(
-      json['enabled'] != null ? UserEventPayloadWithMfaMfaEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    totpVerified: sdkRequired<UserEventPayloadWithMfaMfaTotpVerified>(
-      json['totpVerified'] != null
-        ? UserEventPayloadWithMfaMfaTotpVerified.fromJson(json['totpVerified'] as bool)
-        : null,
-      'totpVerified',
-    ),
-  ), json);
+  factory UserEventPayloadWithMfaMfa.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMfaMfa(
+            enabled: sdkRequired<UserEventPayloadWithMfaMfaEnabled>(
+              json['enabled'] != null
+                  ? UserEventPayloadWithMfaMfaEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            totpVerified: sdkRequired<UserEventPayloadWithMfaMfaTotpVerified>(
+              json['totpVerified'] != null
+                  ? UserEventPayloadWithMfaMfaTotpVerified.fromJson(
+                      json['totpVerified'] as bool)
+                  : null,
+              'totpVerified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'totpVerified': totpVerified.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'totpVerified': totpVerified.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -403,21 +526,31 @@ class UserEventPayloadWithMfa implements SdkJsonModel {
 
   const UserEventPayloadWithMfa({required this.mfa});
 
-  UserEventPayloadWithMfa Function({UserEventPayloadWithMfaMfa mfa}) get copyWith => _copyWith;
+  UserEventPayloadWithMfa Function({UserEventPayloadWithMfaMfa mfa})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithMfa _copyWith({Object? mfa = sdkOmittedValue}) => UserEventPayloadWithMfa(
-    mfa: identical(mfa, sdkOmittedValue) ? this.mfa : mfa as UserEventPayloadWithMfaMfa,
-  );
+  UserEventPayloadWithMfa _copyWith({Object? mfa = sdkOmittedValue}) =>
+      UserEventPayloadWithMfa(
+        mfa: identical(mfa, sdkOmittedValue)
+            ? this.mfa
+            : mfa as UserEventPayloadWithMfaMfa,
+      );
 
-  factory UserEventPayloadWithMfa.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithMfa(
-    mfa: sdkRequired<UserEventPayloadWithMfaMfa>(
-      json['mfa'] != null ? UserEventPayloadWithMfaMfa.fromJson(json['mfa'] as Map<String, dynamic>) : null,
-      'mfa',
-    ),
-  ), json);
+  factory UserEventPayloadWithMfa.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMfa(
+            mfa: sdkRequired<UserEventPayloadWithMfaMfa>(
+              json['mfa'] != null
+                  ? UserEventPayloadWithMfaMfa.fromJson(
+                      json['mfa'] as Map<String, dynamic>)
+                  : null,
+              'mfa',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mfa': mfa.toJson(),
-  };
+        'mfa': mfa.toJson(),
+      };
 }

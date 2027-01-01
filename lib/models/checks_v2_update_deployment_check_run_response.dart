@@ -3,7 +3,8 @@
 
 part of 'checks_v2.dart';
 
-class UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef implements SdkJsonModel {
+class UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef
+    implements SdkJsonModel {
   final double invocationAttempt;
   final String invocationId;
   final String jobDefinitionId;
@@ -28,34 +29,52 @@ class UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef implements SdkJs
     Object? invocationId = sdkOmittedValue,
     Object? jobDefinitionId = sdkOmittedValue,
     Object? jobRunAttempt = sdkOmittedValue,
-  }) => UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef(
-    invocationAttempt: identical(
-      invocationAttempt,
-      sdkOmittedValue,
-    ) ? this.invocationAttempt : invocationAttempt as double,
-    invocationId: identical(invocationId, sdkOmittedValue) ? this.invocationId : invocationId as String,
-    jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue) ? this.jobDefinitionId : jobDefinitionId as String,
-    jobRunAttempt: identical(jobRunAttempt, sdkOmittedValue) ? this.jobRunAttempt : jobRunAttempt as double,
-  );
+  }) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef(
+        invocationAttempt: identical(
+          invocationAttempt,
+          sdkOmittedValue,
+        )
+            ? this.invocationAttempt
+            : invocationAttempt as double,
+        invocationId: identical(invocationId, sdkOmittedValue)
+            ? this.invocationId
+            : invocationId as String,
+        jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue)
+            ? this.jobDefinitionId
+            : jobDefinitionId as String,
+        jobRunAttempt: identical(jobRunAttempt, sdkOmittedValue)
+            ? this.jobRunAttempt
+            : jobRunAttempt as double,
+      );
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef(
-    invocationAttempt: sdkRequired<double>((json['invocationAttempt'] as num?)?.toDouble(), 'invocationAttempt'),
-    invocationId: sdkRequired<String>(json['invocationId'] as String?, 'invocationId'),
-    jobDefinitionId: sdkRequired<String>(json['jobDefinitionId'] as String?, 'jobDefinitionId'),
-    jobRunAttempt: sdkRequired<double>((json['jobRunAttempt'] as num?)?.toDouble(), 'jobRunAttempt'),
-  ), json);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef(
+            invocationAttempt: sdkRequired<double>(
+                (json['invocationAttempt'] as num?)?.toDouble(),
+                'invocationAttempt'),
+            invocationId: sdkRequired<String>(
+                json['invocationId'] as String?, 'invocationId'),
+            jobDefinitionId: sdkRequired<String>(
+                json['jobDefinitionId'] as String?, 'jobDefinitionId'),
+            jobRunAttempt: sdkRequired<double>(
+                (json['jobRunAttempt'] as num?)?.toDouble(), 'jobRunAttempt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'invocationAttempt': invocationAttempt,
-    'invocationId': invocationId,
-    'jobDefinitionId': jobDefinitionId,
-    'jobRunAttempt': jobRunAttempt,
-  };
+        'invocationAttempt': invocationAttempt,
+        'invocationId': invocationId,
+        'jobDefinitionId': jobDefinitionId,
+        'jobRunAttempt': jobRunAttempt,
+      };
 }
 
-class UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary implements SdkJsonModel {
+class UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary
+    implements SdkJsonModel {
   final double failed;
   final double pending;
   final double succeeded;
@@ -80,28 +99,41 @@ class UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary implements SdkJsonM
     Object? pending = sdkOmittedValue,
     Object? succeeded = sdkOmittedValue,
     Object? total = sdkOmittedValue,
-  }) => UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary(
-    failed: identical(failed, sdkOmittedValue) ? this.failed : failed as double,
-    pending: identical(pending, sdkOmittedValue) ? this.pending : pending as double,
-    succeeded: identical(succeeded, sdkOmittedValue) ? this.succeeded : succeeded as double,
-    total: identical(total, sdkOmittedValue) ? this.total : total as double,
-  );
+  }) =>
+      UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary(
+        failed:
+            identical(failed, sdkOmittedValue) ? this.failed : failed as double,
+        pending: identical(pending, sdkOmittedValue)
+            ? this.pending
+            : pending as double,
+        succeeded: identical(succeeded, sdkOmittedValue)
+            ? this.succeeded
+            : succeeded as double,
+        total: identical(total, sdkOmittedValue) ? this.total : total as double,
+      );
 
-  factory UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary(
-    failed: sdkRequired<double>((json['failed'] as num?)?.toDouble(), 'failed'),
-    pending: sdkRequired<double>((json['pending'] as num?)?.toDouble(), 'pending'),
-    succeeded: sdkRequired<double>((json['succeeded'] as num?)?.toDouble(), 'succeeded'),
-    total: sdkRequired<double>((json['total'] as num?)?.toDouble(), 'total'),
-  ), json);
+  factory UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary(
+            failed: sdkRequired<double>(
+                (json['failed'] as num?)?.toDouble(), 'failed'),
+            pending: sdkRequired<double>(
+                (json['pending'] as num?)?.toDouble(), 'pending'),
+            succeeded: sdkRequired<double>(
+                (json['succeeded'] as num?)?.toDouble(), 'succeeded'),
+            total: sdkRequired<double>(
+                (json['total'] as num?)?.toDouble(), 'total'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'failed': failed,
-    'pending': pending,
-    'succeeded': succeeded,
-    'total': total,
-  };
+        'failed': failed,
+        'pending': pending,
+        'succeeded': succeeded,
+        'total': total,
+      };
 }
 
 /// Check run backed by a project-level `check` definition.
@@ -112,7 +144,9 @@ class UpdateDeploymentCheckRunResponseWithCheckId implements SdkJsonModel {
   final String? conclusionText;
   final double createdAt;
   final String deploymentId;
-  final UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef? expectationRef;
+  final UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef?
+      expectationRef;
+
   /// Latest aggregate revision applied to this check run.
   final double? expectationRevision;
   final String? externalId;
@@ -211,135 +245,205 @@ class UpdateDeploymentCheckRunResponseWithCheckId implements SdkJsonModel {
     Object? updatedAt = sdkOmittedValue,
     Object? checkId = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UpdateDeploymentCheckRunResponseWithCheckId(
-    blocks: identical(
-      blocks,
-      sdkOmittedValue,
-    ) ? this.blocks : blocks as UpdateDeploymentCheckRunResponseWithCheckIdBlocks?,
-    completedAt: identical(completedAt, sdkOmittedValue) ? this.completedAt : completedAt as double?,
-    conclusion: identical(
-      conclusion,
-      sdkOmittedValue,
-    ) ? this.conclusion : conclusion as UpdateDeploymentCheckRunResponseWithCheckIdConclusion?,
-    conclusionText: identical(conclusionText, sdkOmittedValue) ? this.conclusionText : conclusionText as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    expectationRef: identical(
-      expectationRef,
-      sdkOmittedValue,
-    ) ? this.expectationRef : expectationRef as UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef?,
-    expectationRevision: identical(
-      expectationRevision,
-      sdkOmittedValue,
-    ) ? this.expectationRevision : expectationRevision as double?,
-    externalId: identical(externalId, sdkOmittedValue) ? this.externalId : externalId as String?,
-    externalUrl: identical(externalUrl, sdkOmittedValue) ? this.externalUrl : externalUrl as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    output: identical(output, sdkOmittedValue) ? this.output : output as Map<String, Object?>?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    requires: identical(
-      requires,
-      sdkOmittedValue,
-    ) ? this.requires : requires as UpdateDeploymentCheckRunResponseWithCheckIdRequires?,
-    startedAt: identical(startedAt, sdkOmittedValue) ? this.startedAt : startedAt as double?,
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as UpdateDeploymentCheckRunResponseWithCheckIdStatus,
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>?,
-    taskSummary: identical(
-      taskSummary,
-      sdkOmittedValue,
-    ) ? this.taskSummary : taskSummary as UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary?,
-    timeout: identical(timeout, sdkOmittedValue) ? this.timeout : timeout as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    checkId: identical(checkId, sdkOmittedValue) ? this.checkId : checkId as String,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as UpdateDeploymentCheckRunResponseWithCheckIdSource,
-  );
+  }) =>
+      UpdateDeploymentCheckRunResponseWithCheckId(
+        blocks: identical(
+          blocks,
+          sdkOmittedValue,
+        )
+            ? this.blocks
+            : blocks as UpdateDeploymentCheckRunResponseWithCheckIdBlocks?,
+        completedAt: identical(completedAt, sdkOmittedValue)
+            ? this.completedAt
+            : completedAt as double?,
+        conclusion: identical(
+          conclusion,
+          sdkOmittedValue,
+        )
+            ? this.conclusion
+            : conclusion
+                as UpdateDeploymentCheckRunResponseWithCheckIdConclusion?,
+        conclusionText: identical(conclusionText, sdkOmittedValue)
+            ? this.conclusionText
+            : conclusionText as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        expectationRef: identical(
+          expectationRef,
+          sdkOmittedValue,
+        )
+            ? this.expectationRef
+            : expectationRef
+                as UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef?,
+        expectationRevision: identical(
+          expectationRevision,
+          sdkOmittedValue,
+        )
+            ? this.expectationRevision
+            : expectationRevision as double?,
+        externalId: identical(externalId, sdkOmittedValue)
+            ? this.externalId
+            : externalId as String?,
+        externalUrl: identical(externalUrl, sdkOmittedValue)
+            ? this.externalUrl
+            : externalUrl as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        output: identical(output, sdkOmittedValue)
+            ? this.output
+            : output as Map<String, Object?>?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        requires: identical(
+          requires,
+          sdkOmittedValue,
+        )
+            ? this.requires
+            : requires as UpdateDeploymentCheckRunResponseWithCheckIdRequires?,
+        startedAt: identical(startedAt, sdkOmittedValue)
+            ? this.startedAt
+            : startedAt as double?,
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as UpdateDeploymentCheckRunResponseWithCheckIdStatus,
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>?,
+        taskSummary: identical(
+          taskSummary,
+          sdkOmittedValue,
+        )
+            ? this.taskSummary
+            : taskSummary
+                as UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary?,
+        timeout: identical(timeout, sdkOmittedValue)
+            ? this.timeout
+            : timeout as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        checkId: identical(checkId, sdkOmittedValue)
+            ? this.checkId
+            : checkId as String,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source as UpdateDeploymentCheckRunResponseWithCheckIdSource,
+      );
 
-  factory UpdateDeploymentCheckRunResponseWithCheckId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDeploymentCheckRunResponseWithCheckId(
-    blocks: json['blocks'] != null
-      ? UpdateDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(json['blocks'] as String)
-      : null,
-    completedAt: (json['completedAt'] as num?)?.toDouble(),
-    conclusion: json['conclusion'] != null
-      ? UpdateDeploymentCheckRunResponseWithCheckIdConclusion.fromJson(json['conclusion'] as String)
-      : null,
-    conclusionText: json['conclusionText'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    expectationRef: json['expectationRef'] != null ? UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef.fromJson(
-      json['expectationRef'] as Map<String, dynamic>
-    ) : null,
-    expectationRevision: (json['expectationRevision'] as num?)?.toDouble(),
-    externalId: json['externalId'] as String?,
-    externalUrl: json['externalUrl'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    output: json['output'] == null
-      ? null
-      : Map<String, dynamic>.from(json['output'] as Map).map((key, value) => MapEntry(key, value)),
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    projectId: json['projectId'] as String?,
-    requires: json['requires'] != null
-      ? UpdateDeploymentCheckRunResponseWithCheckIdRequires.fromJson(json['requires'] as String)
-      : null,
-    startedAt: (json['startedAt'] as num?)?.toDouble(),
-    status: sdkRequired<UpdateDeploymentCheckRunResponseWithCheckIdStatus>(
-      json['status'] != null
-        ? UpdateDeploymentCheckRunResponseWithCheckIdStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    targets: (json['targets'] as List?)?.map((e) => e as String).toList(),
-    taskSummary: json['taskSummary'] != null ? UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary.fromJson(
-      json['taskSummary'] as Map<String, dynamic>
-    ) : null,
-    timeout: sdkRequired<double>((json['timeout'] as num?)?.toDouble(), 'timeout'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
-    source: sdkRequired<UpdateDeploymentCheckRunResponseWithCheckIdSource>(
-      json['source'] != null ? UpdateDeploymentCheckRunResponseWithCheckIdSource.fromJson(json['source']) : null,
-      'source',
-    ),
-  ), json);
+  factory UpdateDeploymentCheckRunResponseWithCheckId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDeploymentCheckRunResponseWithCheckId(
+            blocks: json['blocks'] != null
+                ? UpdateDeploymentCheckRunResponseWithCheckIdBlocks.fromJson(
+                    json['blocks'] as String)
+                : null,
+            completedAt: (json['completedAt'] as num?)?.toDouble(),
+            conclusion: json['conclusion'] != null
+                ? UpdateDeploymentCheckRunResponseWithCheckIdConclusion
+                    .fromJson(json['conclusion'] as String)
+                : null,
+            conclusionText: json['conclusionText'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            expectationRef: json['expectationRef'] != null
+                ? UpdateDeploymentCheckRunResponseWithCheckIdExpectationRef
+                    .fromJson(json['expectationRef'] as Map<String, dynamic>)
+                : null,
+            expectationRevision:
+                (json['expectationRevision'] as num?)?.toDouble(),
+            externalId: json['externalId'] as String?,
+            externalUrl: json['externalUrl'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            output: json['output'] == null
+                ? null
+                : Map<String, dynamic>.from(json['output'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            projectId: json['projectId'] as String?,
+            requires: json['requires'] != null
+                ? UpdateDeploymentCheckRunResponseWithCheckIdRequires.fromJson(
+                    json['requires'] as String)
+                : null,
+            startedAt: (json['startedAt'] as num?)?.toDouble(),
+            status:
+                sdkRequired<UpdateDeploymentCheckRunResponseWithCheckIdStatus>(
+              json['status'] != null
+                  ? UpdateDeploymentCheckRunResponseWithCheckIdStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            targets:
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+            taskSummary: json['taskSummary'] != null
+                ? UpdateDeploymentCheckRunResponseWithCheckIdTaskSummary
+                    .fromJson(json['taskSummary'] as Map<String, dynamic>)
+                : null,
+            timeout: sdkRequired<double>(
+                (json['timeout'] as num?)?.toDouble(), 'timeout'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+            checkId: sdkRequired<String>(json['checkId'] as String?, 'checkId'),
+            source:
+                sdkRequired<UpdateDeploymentCheckRunResponseWithCheckIdSource>(
+              json['source'] != null
+                  ? UpdateDeploymentCheckRunResponseWithCheckIdSource.fromJson(
+                      json['source'])
+                  : null,
+              'source',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blocks case final value?) 'blocks': value.toJson(),
-    if (completedAt case final value?) 'completedAt': value,
-    if (conclusion case final value?) 'conclusion': value.toJson(),
-    if (conclusionText case final value?) 'conclusionText': value,
-    'createdAt': createdAt,
-    'deploymentId': deploymentId,
-    if (expectationRef case final value?) 'expectationRef': value.toJson(),
-    if (expectationRevision case final value?) 'expectationRevision': value,
-    if (externalId case final value?) 'externalId': value,
-    if (externalUrl case final value?) 'externalUrl': value,
-    'id': id,
-    'name': name,
-    if (output case final value?) 'output': value,
-    'ownerId': ownerId,
-    if (projectId case final value?) 'projectId': value,
-    if (requires case final value?) 'requires': value.toJson(),
-    if (startedAt case final value?) 'startedAt': value,
-    'status': status.toJson(),
-    if (targets case final value?) 'targets': value,
-    if (taskSummary case final value?) 'taskSummary': value.toJson(),
-    'timeout': timeout,
-    'updatedAt': updatedAt,
-    'checkId': checkId,
-    'source': source.toJson(),
-  };
+        if (blocks case final value?) 'blocks': value.toJson(),
+        if (completedAt case final value?) 'completedAt': value,
+        if (conclusion case final value?) 'conclusion': value.toJson(),
+        if (conclusionText case final value?) 'conclusionText': value,
+        'createdAt': createdAt,
+        'deploymentId': deploymentId,
+        if (expectationRef case final value?) 'expectationRef': value.toJson(),
+        if (expectationRevision case final value?) 'expectationRevision': value,
+        if (externalId case final value?) 'externalId': value,
+        if (externalUrl case final value?) 'externalUrl': value,
+        'id': id,
+        'name': name,
+        if (output case final value?) 'output': value,
+        'ownerId': ownerId,
+        if (projectId case final value?) 'projectId': value,
+        if (requires case final value?) 'requires': value.toJson(),
+        if (startedAt case final value?) 'startedAt': value,
+        'status': status.toJson(),
+        if (targets case final value?) 'targets': value,
+        if (taskSummary case final value?) 'taskSummary': value.toJson(),
+        'timeout': timeout,
+        'updatedAt': updatedAt,
+        'checkId': checkId,
+        'source': source.toJson(),
+      };
 }
 
-class UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef implements SdkJsonModel {
+class UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef
+    implements SdkJsonModel {
   final double invocationAttempt;
   final String invocationId;
   final String jobDefinitionId;
@@ -364,34 +468,52 @@ class UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef implements Sd
     Object? invocationId = sdkOmittedValue,
     Object? jobDefinitionId = sdkOmittedValue,
     Object? jobRunAttempt = sdkOmittedValue,
-  }) => UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef(
-    invocationAttempt: identical(
-      invocationAttempt,
-      sdkOmittedValue,
-    ) ? this.invocationAttempt : invocationAttempt as double,
-    invocationId: identical(invocationId, sdkOmittedValue) ? this.invocationId : invocationId as String,
-    jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue) ? this.jobDefinitionId : jobDefinitionId as String,
-    jobRunAttempt: identical(jobRunAttempt, sdkOmittedValue) ? this.jobRunAttempt : jobRunAttempt as double,
-  );
+  }) =>
+      UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef(
+        invocationAttempt: identical(
+          invocationAttempt,
+          sdkOmittedValue,
+        )
+            ? this.invocationAttempt
+            : invocationAttempt as double,
+        invocationId: identical(invocationId, sdkOmittedValue)
+            ? this.invocationId
+            : invocationId as String,
+        jobDefinitionId: identical(jobDefinitionId, sdkOmittedValue)
+            ? this.jobDefinitionId
+            : jobDefinitionId as String,
+        jobRunAttempt: identical(jobRunAttempt, sdkOmittedValue)
+            ? this.jobRunAttempt
+            : jobRunAttempt as double,
+      );
 
-  factory UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef(
-    invocationAttempt: sdkRequired<double>((json['invocationAttempt'] as num?)?.toDouble(), 'invocationAttempt'),
-    invocationId: sdkRequired<String>(json['invocationId'] as String?, 'invocationId'),
-    jobDefinitionId: sdkRequired<String>(json['jobDefinitionId'] as String?, 'jobDefinitionId'),
-    jobRunAttempt: sdkRequired<double>((json['jobRunAttempt'] as num?)?.toDouble(), 'jobRunAttempt'),
-  ), json);
+  factory UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDeploymentCheckRunResponseWithoutCheckIdExpectationRef(
+            invocationAttempt: sdkRequired<double>(
+                (json['invocationAttempt'] as num?)?.toDouble(),
+                'invocationAttempt'),
+            invocationId: sdkRequired<String>(
+                json['invocationId'] as String?, 'invocationId'),
+            jobDefinitionId: sdkRequired<String>(
+                json['jobDefinitionId'] as String?, 'jobDefinitionId'),
+            jobRunAttempt: sdkRequired<double>(
+                (json['jobRunAttempt'] as num?)?.toDouble(), 'jobRunAttempt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'invocationAttempt': invocationAttempt,
-    'invocationId': invocationId,
-    'jobDefinitionId': jobDefinitionId,
-    'jobRunAttempt': jobRunAttempt,
-  };
+        'invocationAttempt': invocationAttempt,
+        'invocationId': invocationId,
+        'jobDefinitionId': jobDefinitionId,
+        'jobRunAttempt': jobRunAttempt,
+      };
 }
 
-class UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary implements SdkJsonModel {
+class UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary
+    implements SdkJsonModel {
   final double failed;
   final double pending;
   final double succeeded;
@@ -416,26 +538,39 @@ class UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary implements SdkJs
     Object? pending = sdkOmittedValue,
     Object? succeeded = sdkOmittedValue,
     Object? total = sdkOmittedValue,
-  }) => UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary(
-    failed: identical(failed, sdkOmittedValue) ? this.failed : failed as double,
-    pending: identical(pending, sdkOmittedValue) ? this.pending : pending as double,
-    succeeded: identical(succeeded, sdkOmittedValue) ? this.succeeded : succeeded as double,
-    total: identical(total, sdkOmittedValue) ? this.total : total as double,
-  );
+  }) =>
+      UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary(
+        failed:
+            identical(failed, sdkOmittedValue) ? this.failed : failed as double,
+        pending: identical(pending, sdkOmittedValue)
+            ? this.pending
+            : pending as double,
+        succeeded: identical(succeeded, sdkOmittedValue)
+            ? this.succeeded
+            : succeeded as double,
+        total: identical(total, sdkOmittedValue) ? this.total : total as double,
+      );
 
-  factory UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary(
-    failed: sdkRequired<double>((json['failed'] as num?)?.toDouble(), 'failed'),
-    pending: sdkRequired<double>((json['pending'] as num?)?.toDouble(), 'pending'),
-    succeeded: sdkRequired<double>((json['succeeded'] as num?)?.toDouble(), 'succeeded'),
-    total: sdkRequired<double>((json['total'] as num?)?.toDouble(), 'total'),
-  ), json);
+  factory UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateDeploymentCheckRunResponseWithoutCheckIdTaskSummary(
+            failed: sdkRequired<double>(
+                (json['failed'] as num?)?.toDouble(), 'failed'),
+            pending: sdkRequired<double>(
+                (json['pending'] as num?)?.toDouble(), 'pending'),
+            succeeded: sdkRequired<double>(
+                (json['succeeded'] as num?)?.toDouble(), 'succeeded'),
+            total: sdkRequired<double>(
+                (json['total'] as num?)?.toDouble(), 'total'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'failed': failed,
-    'pending': pending,
-    'succeeded': succeeded,
-    'total': total,
-  };
+        'failed': failed,
+        'pending': pending,
+        'succeeded': succeeded,
+        'total': total,
+      };
 }

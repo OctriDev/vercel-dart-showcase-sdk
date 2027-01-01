@@ -14,6 +14,7 @@ class VerifyProjectDomainResponse implements SdkJsonModel {
   final String? redirect;
   final VerifyProjectDomainResponseRedirectStatusCode? redirectStatusCode;
   final double? updatedAt;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
   final VerifyProjectDomainResponseVerified verified;
@@ -55,56 +56,86 @@ class VerifyProjectDomainResponse implements SdkJsonModel {
     Object? redirectStatusCode = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => VerifyProjectDomainResponse(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as VerifyProjectDomainResponseRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verified: identical(verified, sdkOmittedValue) ? this.verified : verified as VerifyProjectDomainResponseVerified,
-  );
+  }) =>
+      VerifyProjectDomainResponse(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as VerifyProjectDomainResponseRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verified: identical(verified, sdkOmittedValue)
+            ? this.verified
+            : verified as VerifyProjectDomainResponseVerified,
+      );
 
-  factory VerifyProjectDomainResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(VerifyProjectDomainResponse(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null ? VerifyProjectDomainResponseRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verified: sdkRequired<VerifyProjectDomainResponseVerified>(
-      json['verified'] != null ? VerifyProjectDomainResponseVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory VerifyProjectDomainResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          VerifyProjectDomainResponse(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? VerifyProjectDomainResponseRedirectStatusCode.fromJson(
+                    (json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verified: sdkRequired<VerifyProjectDomainResponseVerified>(
+              json['verified'] != null
+                  ? VerifyProjectDomainResponseVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        'verified': verified.toJson(),
+      };
 }
 
 class CreateProjectEnvResponseFailedItemError implements SdkJsonModel {
@@ -160,49 +191,75 @@ class CreateProjectEnvResponseFailedItemError implements SdkJsonModel {
     Object? project = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateProjectEnvResponseFailedItemError(
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    envVarId: identical(envVarId, sdkOmittedValue) ? this.envVarId : envVarId as String?,
-    envVarKey: identical(envVarKey, sdkOmittedValue) ? this.envVarKey : envVarKey as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    link: identical(link, sdkOmittedValue) ? this.link : link as String?,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as CreateProjectEnvResponseFailedItemErrorTarget?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as CreateProjectEnvResponseFailedItemErrorValue?,
-  );
+  }) =>
+      CreateProjectEnvResponseFailedItemError(
+        action: identical(action, sdkOmittedValue)
+            ? this.action
+            : action as String?,
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        envVarId: identical(envVarId, sdkOmittedValue)
+            ? this.envVarId
+            : envVarId as String?,
+        envVarKey: identical(envVarKey, sdkOmittedValue)
+            ? this.envVarKey
+            : envVarKey as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        link: identical(link, sdkOmittedValue) ? this.link : link as String?,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as CreateProjectEnvResponseFailedItemErrorTarget?,
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as CreateProjectEnvResponseFailedItemErrorValue?,
+      );
 
-  factory CreateProjectEnvResponseFailedItemError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectEnvResponseFailedItemError(
-    action: json['action'] as String?,
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    envVarId: json['envVarId'] as String?,
-    envVarKey: json['envVarKey'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    key: json['key'] as String?,
-    link: json['link'] as String?,
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    project: json['project'] as String?,
-    target: json['target'] != null ? CreateProjectEnvResponseFailedItemErrorTarget.fromJson(json['target']) : null,
-    value: json['value'] != null ? CreateProjectEnvResponseFailedItemErrorValue.fromJson(json['value']) : null,
-  ), json);
+  factory CreateProjectEnvResponseFailedItemError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectEnvResponseFailedItemError(
+            action: json['action'] as String?,
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            envVarId: json['envVarId'] as String?,
+            envVarKey: json['envVarKey'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            key: json['key'] as String?,
+            link: json['link'] as String?,
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            project: json['project'] as String?,
+            target: json['target'] != null
+                ? CreateProjectEnvResponseFailedItemErrorTarget.fromJson(
+                    json['target'])
+                : null,
+            value: json['value'] != null
+                ? CreateProjectEnvResponseFailedItemErrorValue.fromJson(
+                    json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value,
-    'code': code,
-    if (envVarId case final value?) 'envVarId': value,
-    if (envVarKey case final value?) 'envVarKey': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (key case final value?) 'key': value,
-    if (link case final value?) 'link': value,
-    'message': message,
-    if (project case final value?) 'project': value,
-    if (target case final value?) 'target': value.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (action case final value?) 'action': value,
+        'code': code,
+        if (envVarId case final value?) 'envVarId': value,
+        if (envVarKey case final value?) 'envVarKey': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (key case final value?) 'key': value,
+        if (link case final value?) 'link': value,
+        'message': message,
+        if (project case final value?) 'project': value,
+        if (target case final value?) 'target': value.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 class CreateProjectEnvResponseFailedItem implements SdkJsonModel {
@@ -210,28 +267,36 @@ class CreateProjectEnvResponseFailedItem implements SdkJsonModel {
 
   const CreateProjectEnvResponseFailedItem({required this.error});
 
-  CreateProjectEnvResponseFailedItem Function({
-    CreateProjectEnvResponseFailedItemError error
-  }) get copyWith => _copyWith;
+  CreateProjectEnvResponseFailedItem Function(
+          {CreateProjectEnvResponseFailedItemError error})
+      get copyWith => _copyWith;
 
-  CreateProjectEnvResponseFailedItem _copyWith({Object? error = sdkOmittedValue}) => CreateProjectEnvResponseFailedItem(
-    error: identical(error, sdkOmittedValue) ? this.error : error as CreateProjectEnvResponseFailedItemError,
-  );
+  CreateProjectEnvResponseFailedItem _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      CreateProjectEnvResponseFailedItem(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as CreateProjectEnvResponseFailedItemError,
+      );
 
-  factory CreateProjectEnvResponseFailedItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateProjectEnvResponseFailedItem(
-    error: sdkRequired<CreateProjectEnvResponseFailedItemError>(
-      json['error'] != null
-        ? CreateProjectEnvResponseFailedItemError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory CreateProjectEnvResponseFailedItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectEnvResponseFailedItem(
+            error: sdkRequired<CreateProjectEnvResponseFailedItemError>(
+              json['error'] != null
+                  ? CreateProjectEnvResponseFailedItemError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 class CreateProjectEnvResponse implements SdkJsonModel {
@@ -248,43 +313,61 @@ class CreateProjectEnvResponse implements SdkJsonModel {
   CreateProjectEnvResponse _copyWith({
     Object? created = sdkOmittedValue,
     Object? failed = sdkOmittedValue,
-  }) => CreateProjectEnvResponse(
-    created: identical(created, sdkOmittedValue) ? this.created : created as CreateProjectEnvResponseCreated?,
-    failed: identical(failed, sdkOmittedValue) ? this.failed : failed as List<CreateProjectEnvResponseFailedItem>,
-  );
+  }) =>
+      CreateProjectEnvResponse(
+        created: identical(created, sdkOmittedValue)
+            ? this.created
+            : created as CreateProjectEnvResponseCreated?,
+        failed: identical(failed, sdkOmittedValue)
+            ? this.failed
+            : failed as List<CreateProjectEnvResponseFailedItem>,
+      );
 
-  factory CreateProjectEnvResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateProjectEnvResponse(
-    created: json['created'] != null ? CreateProjectEnvResponseCreated.fromJson(json['created']) : null,
-    failed: sdkRequired<List<CreateProjectEnvResponseFailedItem>>(
-      (json['failed'] as List?)?.map(
-        (e) => CreateProjectEnvResponseFailedItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'failed',
-    ),
-  ), json);
+  factory CreateProjectEnvResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectEnvResponse(
+            created: json['created'] != null
+                ? CreateProjectEnvResponseCreated.fromJson(json['created'])
+                : null,
+            failed: sdkRequired<List<CreateProjectEnvResponseFailedItem>>(
+              (json['failed'] as List?)
+                  ?.map((e) => CreateProjectEnvResponseFailedItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'failed',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (created case final value?) 'created': value.toJson(),
-    'failed': failed.map((item) => item.toJson()).toList(),
-  };
+        if (created case final value?) 'created': value.toJson(),
+        'failed': failed.map((item) => item.toJson()).toList(),
+      };
 }
 
 class EditProjectEnvRequestBody implements SdkJsonModel {
   /// The name of the environment variable
   final String? key;
+
   /// The target environment of the environment variable
   final List<EditProjectEnvRequestBodyTargetItem>? target;
+
   /// If defined, the git branch of the environment variable (must have target=preview)
   final String? gitBranch;
+
   /// The type of environment variable
   final EditProjectEnvRequestBodyType? type;
+
   /// The value of the environment variable
   final String? value;
+
   /// The custom environments that the environment variable should be synced to
   final List<String>? customEnvironmentIds;
+
   /// A comment to add context on what this env var is for
   final String? comment;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -317,41 +400,65 @@ class EditProjectEnvRequestBody implements SdkJsonModel {
     Object? value = sdkOmittedValue,
     Object? customEnvironmentIds = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
-  }) => EditProjectEnvRequestBody(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as List<EditProjectEnvRequestBodyTargetItem>?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvRequestBodyType?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    clear: clear,
-  );
+  }) =>
+      EditProjectEnvRequestBody(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as List<EditProjectEnvRequestBodyTargetItem>?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvRequestBodyType?,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        clear: clear,
+      );
 
-  factory EditProjectEnvRequestBody.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(EditProjectEnvRequestBody(
-    key: json['key'] as String?,
-    target: (json['target'] as List?)?.map((e) => EditProjectEnvRequestBodyTargetItem.fromJson(e as String)).toList(),
-    gitBranch: json['gitBranch'] as String?,
-    type: json['type'] != null ? EditProjectEnvRequestBodyType.fromJson(json['type'] as String) : null,
-    value: json['value'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-    comment: json['comment'] as String?,
-  ), json);
+  factory EditProjectEnvRequestBody.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvRequestBody(
+            key: json['key'] as String?,
+            target: (json['target'] as List?)
+                ?.map((e) =>
+                    EditProjectEnvRequestBodyTargetItem.fromJson(e as String))
+                .toList(),
+            gitBranch: json['gitBranch'] as String?,
+            type: json['type'] != null
+                ? EditProjectEnvRequestBodyType.fromJson(json['type'] as String)
+                : null,
+            value: json['value'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            comment: json['comment'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'gitBranch'}),
-    if (key case final value?) 'key': value,
-    if (target case final value?) 'target': value.map((item) => item.toJson()).toList(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (type case final value?) 'type': value.toJson(),
-    if (value case final value?) 'value': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-    if (comment case final value?) 'comment': value,
-  };
+        ...sdkClearedFields(clear, const {'gitBranch'}),
+        if (key case final value?) 'key': value,
+        if (target case final value?)
+          'target': value.map((item) => item.toJson()).toList(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (type case final value?) 'type': value.toJson(),
+        if (value case final value?) 'value': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+        if (comment case final value?) 'comment': value,
+      };
 }
 
 /// Similar to `contentHints`, but should not be exposed to the user.
@@ -361,7 +468,8 @@ class EditProjectEnvResponseInternalContentHint implements SdkJsonModel {
   final String encryptedValue;
   final EditProjectEnvResponseInternalContentHintType type;
 
-  const EditProjectEnvResponseInternalContentHint({required this.encryptedValue, required this.type});
+  const EditProjectEnvResponseInternalContentHint(
+      {required this.encryptedValue, required this.type});
 
   EditProjectEnvResponseInternalContentHint Function({
     String encryptedValue,
@@ -371,23 +479,35 @@ class EditProjectEnvResponseInternalContentHint implements SdkJsonModel {
   EditProjectEnvResponseInternalContentHint _copyWith({
     Object? encryptedValue = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => EditProjectEnvResponseInternalContentHint(
-    encryptedValue: identical(encryptedValue, sdkOmittedValue) ? this.encryptedValue : encryptedValue as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as EditProjectEnvResponseInternalContentHintType,
-  );
+  }) =>
+      EditProjectEnvResponseInternalContentHint(
+        encryptedValue: identical(encryptedValue, sdkOmittedValue)
+            ? this.encryptedValue
+            : encryptedValue as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as EditProjectEnvResponseInternalContentHintType,
+      );
 
-  factory EditProjectEnvResponseInternalContentHint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(EditProjectEnvResponseInternalContentHint(
-    encryptedValue: sdkRequired<String>(json['encryptedValue'] as String?, 'encryptedValue'),
-    type: sdkRequired<EditProjectEnvResponseInternalContentHintType>(
-      json['type'] != null ? EditProjectEnvResponseInternalContentHintType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory EditProjectEnvResponseInternalContentHint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          EditProjectEnvResponseInternalContentHint(
+            encryptedValue: sdkRequired<String>(
+                json['encryptedValue'] as String?, 'encryptedValue'),
+            type: sdkRequired<EditProjectEnvResponseInternalContentHintType>(
+              json['type'] != null
+                  ? EditProjectEnvResponseInternalContentHintType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'encryptedValue': encryptedValue,
-    'type': type.toJson(),
-  };
+        'encryptedValue': encryptedValue,
+        'type': type.toJson(),
+      };
 }

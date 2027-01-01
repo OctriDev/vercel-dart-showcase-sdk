@@ -7,26 +7,31 @@ sealed class DeleteProjectAvatarResponseSecurityLogHeaders extends SdkUnion {
   const DeleteProjectAvatarResponseSecurityLogHeaders();
   factory DeleteProjectAvatarResponseSecurityLogHeaders.fromJson(Object? json) {
     if (json is List) {
-      return DeleteProjectAvatarResponseSecurityLogHeadersList(json.map((item) => item as String).toList());
+      return DeleteProjectAvatarResponseSecurityLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return DeleteProjectAvatarResponseSecurityLogHeadersPresetModel(
-        DeleteProjectAvatarResponseSecurityLogHeadersPreset.fromJson(json as String)
-      );
+          DeleteProjectAvatarResponseSecurityLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseSecurityLogHeaders");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseSecurityLogHeaders");
   }
 }
 
-final class DeleteProjectAvatarResponseSecurityLogHeadersList extends DeleteProjectAvatarResponseSecurityLogHeaders {
+final class DeleteProjectAvatarResponseSecurityLogHeadersList
+    extends DeleteProjectAvatarResponseSecurityLogHeaders {
   final List<String> value;
   const DeleteProjectAvatarResponseSecurityLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseSecurityLogHeadersPresetModel
-  extends DeleteProjectAvatarResponseSecurityLogHeaders {
+    extends DeleteProjectAvatarResponseSecurityLogHeaders {
   final DeleteProjectAvatarResponseSecurityLogHeadersPreset value;
   const DeleteProjectAvatarResponseSecurityLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

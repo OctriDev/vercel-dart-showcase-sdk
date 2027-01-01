@@ -5,22 +5,25 @@ part of 'projects_list_projects_domains.dart';
 
 /// Domains sort order by createdAt
 final class ListProjectsDomainsOrder {
-
   final String value;
 
   const ListProjectsDomainsOrder._(this.value);
 
-  factory ListProjectsDomainsOrder.fromJson(String value) => ListProjectsDomainsOrder._(value);
+  factory ListProjectsDomainsOrder.fromJson(String value) =>
+      ListProjectsDomainsOrder._(value);
 
   static const asc = ListProjectsDomainsOrder._('ASC');
   static const desc = ListProjectsDomainsOrder._('DESC');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsDomainsOrder && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsDomainsOrder && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

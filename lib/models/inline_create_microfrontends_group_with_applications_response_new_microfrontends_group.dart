@@ -4,9 +4,11 @@
 part of 'inline.dart';
 
 // Inline operation models
-class CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup implements SdkJsonModel {
+class CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup
+    implements SdkJsonModel {
   final double createdAt;
-  final CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting enablePolyrepoBranchRouting;
+  final CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting
+      enablePolyrepoBranchRouting;
   final String fallbackEnvironment;
   final String id;
   final String name;
@@ -23,9 +25,11 @@ class CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup im
     required this.updatedAt,
   });
 
-  CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup Function({
+  CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup
+      Function({
     double createdAt,
-    CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting enablePolyrepoBranchRouting,
+    CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting
+        enablePolyrepoBranchRouting,
     String fallbackEnvironment,
     String id,
     String name,
@@ -33,7 +37,8 @@ class CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup im
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup _copyWith({
+  CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup
+      _copyWith({
     Object? createdAt = sdkOmittedValue,
     Object? enablePolyrepoBranchRouting = sdkOmittedValue,
     Object? fallbackEnvironment = sdkOmittedValue,
@@ -41,91 +46,116 @@ class CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup im
     Object? name = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    enablePolyrepoBranchRouting: identical(
-      enablePolyrepoBranchRouting,
-      sdkOmittedValue,
-    )
-      ? this.enablePolyrepoBranchRouting
-      : enablePolyrepoBranchRouting as CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting,
-    fallbackEnvironment: identical(
-      fallbackEnvironment,
-      sdkOmittedValue,
-    ) ? this.fallbackEnvironment : fallbackEnvironment as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup(
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            enablePolyrepoBranchRouting: identical(
+              enablePolyrepoBranchRouting,
+              sdkOmittedValue,
+            )
+                ? this.enablePolyrepoBranchRouting
+                : enablePolyrepoBranchRouting
+                    as CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting,
+            fallbackEnvironment: identical(
+              fallbackEnvironment,
+              sdkOmittedValue,
+            )
+                ? this.fallbackEnvironment
+                : fallbackEnvironment as String,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            name: identical(name, sdkOmittedValue) ? this.name : name as String,
+            slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    enablePolyrepoBranchRouting: sdkRequired<CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting>(
-      json['enablePolyrepoBranchRouting'] != null
-        ? CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting.fromJson(
-        json['enablePolyrepoBranchRouting'] as bool
-      ) : null,
-      'enablePolyrepoBranchRouting',
-    ),
-    fallbackEnvironment: sdkRequired<String>(json['fallbackEnvironment'] as String?, 'fallbackEnvironment'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'enablePolyrepoBranchRouting': enablePolyrepoBranchRouting.toJson(),
-    'fallbackEnvironment': fallbackEnvironment,
-    'id': id,
-    'name': name,
-    'slug': slug,
-    'updatedAt': updatedAt,
-  };
-}
-
-class CreateMicrofrontendsGroupWithApplicationsResponse implements SdkJsonModel {
-  final CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup newMicrofrontendsGroup;
-
-  const CreateMicrofrontendsGroupWithApplicationsResponse({required this.newMicrofrontendsGroup});
-
-  CreateMicrofrontendsGroupWithApplicationsResponse Function({
-    CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup newMicrofrontendsGroup
-  }) get copyWith => _copyWith;
-
-  CreateMicrofrontendsGroupWithApplicationsResponse _copyWith({
-    Object? newMicrofrontendsGroup = sdkOmittedValue
-  }) => CreateMicrofrontendsGroupWithApplicationsResponse(
-    newMicrofrontendsGroup: identical(
-      newMicrofrontendsGroup,
-      sdkOmittedValue,
-    )
-      ? this.newMicrofrontendsGroup
-      : newMicrofrontendsGroup as CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup,
-  );
-
-  factory CreateMicrofrontendsGroupWithApplicationsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateMicrofrontendsGroupWithApplicationsResponse(
-    newMicrofrontendsGroup: sdkRequired<CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup>(
-      json['newMicrofrontendsGroup'] != null
-        ? CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup.fromJson(
-        json['newMicrofrontendsGroup'] as Map<String, dynamic>
-      ) : null,
-      'newMicrofrontendsGroup',
-    ),
-  ), json);
+  factory CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            enablePolyrepoBranchRouting: sdkRequired<
+                CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting>(
+              json['enablePolyrepoBranchRouting'] != null
+                  ? CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroupEnablePolyrepoBranchRouting
+                      .fromJson(json['enablePolyrepoBranchRouting'] as bool)
+                  : null,
+              'enablePolyrepoBranchRouting',
+            ),
+            fallbackEnvironment: sdkRequired<String>(
+                json['fallbackEnvironment'] as String?, 'fallbackEnvironment'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'newMicrofrontendsGroup': newMicrofrontendsGroup.toJson(),
-  };
+        'createdAt': createdAt,
+        'enablePolyrepoBranchRouting': enablePolyrepoBranchRouting.toJson(),
+        'fallbackEnvironment': fallbackEnvironment,
+        'id': id,
+        'name': name,
+        'slug': slug,
+        'updatedAt': updatedAt,
+      };
 }
 
-class GetObservabilityConfigurationProjectsResponseDisabledProjectsItem implements SdkJsonModel {
+class CreateMicrofrontendsGroupWithApplicationsResponse
+    implements SdkJsonModel {
+  final CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup
+      newMicrofrontendsGroup;
+
+  const CreateMicrofrontendsGroupWithApplicationsResponse(
+      {required this.newMicrofrontendsGroup});
+
+  CreateMicrofrontendsGroupWithApplicationsResponse Function(
+      {CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup
+          newMicrofrontendsGroup}) get copyWith => _copyWith;
+
+  CreateMicrofrontendsGroupWithApplicationsResponse _copyWith(
+          {Object? newMicrofrontendsGroup = sdkOmittedValue}) =>
+      CreateMicrofrontendsGroupWithApplicationsResponse(
+        newMicrofrontendsGroup: identical(
+          newMicrofrontendsGroup,
+          sdkOmittedValue,
+        )
+            ? this.newMicrofrontendsGroup
+            : newMicrofrontendsGroup
+                as CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup,
+      );
+
+  factory CreateMicrofrontendsGroupWithApplicationsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateMicrofrontendsGroupWithApplicationsResponse(
+            newMicrofrontendsGroup: sdkRequired<
+                CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup>(
+              json['newMicrofrontendsGroup'] != null
+                  ? CreateMicrofrontendsGroupWithApplicationsResponseNewMicrofrontendsGroup
+                      .fromJson(json['newMicrofrontendsGroup']
+                          as Map<String, dynamic>)
+                  : null,
+              'newMicrofrontendsGroup',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'newMicrofrontendsGroup': newMicrofrontendsGroup.toJson(),
+      };
+}
+
+class GetObservabilityConfigurationProjectsResponseDisabledProjectsItem
+    implements SdkJsonModel {
   final double disabledAt;
   final String id;
   final String? name;
@@ -146,148 +176,193 @@ class GetObservabilityConfigurationProjectsResponseDisabledProjectsItem implemen
     Object? disabledAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => GetObservabilityConfigurationProjectsResponseDisabledProjectsItem(
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      GetObservabilityConfigurationProjectsResponseDisabledProjectsItem(
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory GetObservabilityConfigurationProjectsResponseDisabledProjectsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetObservabilityConfigurationProjectsResponseDisabledProjectsItem(
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-  ), json);
+  factory GetObservabilityConfigurationProjectsResponseDisabledProjectsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetObservabilityConfigurationProjectsResponseDisabledProjectsItem(
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'disabledAt': disabledAt,
-    'id': id,
-    if (name case final value?) 'name': value,
-  };
+        'disabledAt': disabledAt,
+        'id': id,
+        if (name case final value?) 'name': value,
+      };
 }
 
 class GetObservabilityConfigurationProjectsResponse implements SdkJsonModel {
-  final List<GetObservabilityConfigurationProjectsResponseDisabledProjectsItem> disabledProjects;
+  final List<GetObservabilityConfigurationProjectsResponseDisabledProjectsItem>
+      disabledProjects;
 
-  const GetObservabilityConfigurationProjectsResponse({required this.disabledProjects});
+  const GetObservabilityConfigurationProjectsResponse(
+      {required this.disabledProjects});
 
-  GetObservabilityConfigurationProjectsResponse Function({
-    List<GetObservabilityConfigurationProjectsResponseDisabledProjectsItem> disabledProjects
-  }) get copyWith => _copyWith;
+  GetObservabilityConfigurationProjectsResponse Function(
+      {List<GetObservabilityConfigurationProjectsResponseDisabledProjectsItem>
+          disabledProjects}) get copyWith => _copyWith;
 
-  GetObservabilityConfigurationProjectsResponse _copyWith({
-    Object? disabledProjects = sdkOmittedValue
-  }) => GetObservabilityConfigurationProjectsResponse(
-    disabledProjects: identical(
-      disabledProjects,
-      sdkOmittedValue,
-    )
-      ? this.disabledProjects
-      : disabledProjects as List<GetObservabilityConfigurationProjectsResponseDisabledProjectsItem>,
-  );
+  GetObservabilityConfigurationProjectsResponse _copyWith(
+          {Object? disabledProjects = sdkOmittedValue}) =>
+      GetObservabilityConfigurationProjectsResponse(
+        disabledProjects: identical(
+          disabledProjects,
+          sdkOmittedValue,
+        )
+            ? this.disabledProjects
+            : disabledProjects as List<
+                GetObservabilityConfigurationProjectsResponseDisabledProjectsItem>,
+      );
 
-  factory GetObservabilityConfigurationProjectsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetObservabilityConfigurationProjectsResponse(
-    disabledProjects: sdkRequired<List<GetObservabilityConfigurationProjectsResponseDisabledProjectsItem>>(
-      (json['disabledProjects'] as List?)?.map(
-        (e) => GetObservabilityConfigurationProjectsResponseDisabledProjectsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'disabledProjects',
-    ),
-  ), json);
+  factory GetObservabilityConfigurationProjectsResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetObservabilityConfigurationProjectsResponse(
+            disabledProjects: sdkRequired<
+                List<
+                    GetObservabilityConfigurationProjectsResponseDisabledProjectsItem>>(
+              (json['disabledProjects'] as List?)
+                  ?.map((e) =>
+                      GetObservabilityConfigurationProjectsResponseDisabledProjectsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'disabledProjects',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'disabledProjects': disabledProjects.map((item) => item.toJson()).toList(),
-  };
+        'disabledProjects':
+            disabledProjects.map((item) => item.toJson()).toList(),
+      };
 }
 
-class UpdateObservabilityConfigurationProjectRequestBody implements SdkJsonModel {
+class UpdateObservabilityConfigurationProjectRequestBody
+    implements SdkJsonModel {
   /// Whether Observability Plus should be disabled for the project
   final bool disabled;
 
-  const UpdateObservabilityConfigurationProjectRequestBody({required this.disabled});
+  const UpdateObservabilityConfigurationProjectRequestBody(
+      {required this.disabled});
 
-  UpdateObservabilityConfigurationProjectRequestBody Function({bool disabled}) get copyWith => _copyWith;
+  UpdateObservabilityConfigurationProjectRequestBody Function({bool disabled})
+      get copyWith => _copyWith;
 
   UpdateObservabilityConfigurationProjectRequestBody _copyWith(
-    {Object? disabled = sdkOmittedValue}
-  ) => UpdateObservabilityConfigurationProjectRequestBody(
-    disabled: identical(disabled, sdkOmittedValue) ? this.disabled : disabled as bool,
-  );
+          {Object? disabled = sdkOmittedValue}) =>
+      UpdateObservabilityConfigurationProjectRequestBody(
+        disabled: identical(disabled, sdkOmittedValue)
+            ? this.disabled
+            : disabled as bool,
+      );
 
-  factory UpdateObservabilityConfigurationProjectRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateObservabilityConfigurationProjectRequestBody(
-    disabled: sdkRequired<bool>(json['disabled'] as bool?, 'disabled'),
-  ), json);
+  factory UpdateObservabilityConfigurationProjectRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateObservabilityConfigurationProjectRequestBody(
+            disabled: sdkRequired<bool>(json['disabled'] as bool?, 'disabled'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'disabled': disabled,
-  };
+        'disabled': disabled,
+      };
 }
 
 class UpdateObservabilityConfigurationProjectResponse implements SdkJsonModel {
   final double? disabledAt;
   final String id;
 
-  const UpdateObservabilityConfigurationProjectResponse({this.disabledAt, required this.id});
+  const UpdateObservabilityConfigurationProjectResponse(
+      {this.disabledAt, required this.id});
 
-  UpdateObservabilityConfigurationProjectResponse Function({double? disabledAt, String id}) get copyWith => _copyWith;
+  UpdateObservabilityConfigurationProjectResponse Function(
+      {double? disabledAt, String id}) get copyWith => _copyWith;
 
   UpdateObservabilityConfigurationProjectResponse _copyWith({
     Object? disabledAt = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => UpdateObservabilityConfigurationProjectResponse(
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      UpdateObservabilityConfigurationProjectResponse(
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory UpdateObservabilityConfigurationProjectResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateObservabilityConfigurationProjectResponse(
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory UpdateObservabilityConfigurationProjectResponse.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateObservabilityConfigurationProjectResponse(
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (disabledAt case final value?) 'disabledAt': value,
-    'id': id,
-  };
+        if (disabledAt case final value?) 'disabledAt': value,
+        'id': id,
+      };
 }
 
 class CreateObservabilityQueryRequestBody implements SdkJsonModel {
   /// Metric id
   final String metric;
+
   /// Owner or project scope for the query
   final Map<String, dynamic> scope;
+
   /// Aggregation function to apply. Some aggregations require a dimension: use &lt;agg&gt;/&lt;dimension&gt;, for
   /// example unique/visitor_id.
   final String? aggregation;
+
   /// Dimensions to group results by. JSON dimensions support nested refs, for example event_data/checkout_step. Nested
   /// keys containing characters that OData cannot parse as an identifier, such as '-', spaces, quotes, or '/', must be
   /// wrapped in single quotes (escape embedded single quotes by doubling them), for example
   /// flags/'enable-comments-view' or event_data/'some property''s/value'.
   final List<String>? groupBy;
+
   /// Filter to apply to the query. JSON dimensions support nested refs, for example event_data/checkout_step eq
   /// 'payment'. Nested keys containing characters that OData cannot parse as an identifier, such as '-', spaces,
   /// quotes, or '/', must be wrapped in single quotes (escape embedded single quotes by doubling them), for example
   /// flags/'enable-comments-view' eq true or event_data/'some property''s/value' eq true.
   final String? filter;
+
   /// Maximum number of results
   final double? limit;
+
   /// Rollup column to order grouped results by. Use the generated rollup key for the requested metric and aggregation.
   /// Defaults to the query engine count rollup.
   final String? orderBy;
+
   /// Direction to order grouped results by. Defaults to desc.
   final CreateObservabilityQueryRequestBodyOrderDirection? orderDirection;
+
   /// Time bucket size
   final Map<String, dynamic>? granularity;
+
   /// Start timestamp
   final String? startTime;
+
   /// End timestamp
   final String? endTime;
+
   /// IANA timezone (e.g. Europe/Paris) used only to align calendar buckets (1d/1mo) to that zone's day/month
   /// boundaries. startTime/endTime and all output timestamps are always UTC. No effect on sub-day granularities.
   final String? bucketTimezone;
@@ -306,8 +381,7 @@ class CreateObservabilityQueryRequestBody implements SdkJsonModel {
     this.startTime,
     this.endTime,
     this.bucketTimezone,
-    this.additionalProperties = const <String,
-    dynamic>{},
+    this.additionalProperties = const <String, dynamic>{},
   });
 
   CreateObservabilityQueryRequestBody Function({
@@ -338,107 +412,148 @@ class CreateObservabilityQueryRequestBody implements SdkJsonModel {
     Object? startTime = sdkOmittedValue,
     Object? endTime = sdkOmittedValue,
     Object? bucketTimezone = sdkOmittedValue,
-  }) => CreateObservabilityQueryRequestBody(
-    metric: identical(metric, sdkOmittedValue) ? this.metric : metric as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as Map<String, dynamic>,
-    aggregation: identical(aggregation, sdkOmittedValue) ? this.aggregation : aggregation as String?,
-    groupBy: identical(groupBy, sdkOmittedValue) ? this.groupBy : groupBy as List<String>?,
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as String?,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double?,
-    orderBy: identical(orderBy, sdkOmittedValue) ? this.orderBy : orderBy as String?,
-    orderDirection: identical(
-      orderDirection,
-      sdkOmittedValue,
-    ) ? this.orderDirection : orderDirection as CreateObservabilityQueryRequestBodyOrderDirection?,
-    granularity: identical(granularity, sdkOmittedValue) ? this.granularity : granularity as Map<String, dynamic>?,
-    startTime: identical(startTime, sdkOmittedValue) ? this.startTime : startTime as String?,
-    endTime: identical(endTime, sdkOmittedValue) ? this.endTime : endTime as String?,
-    bucketTimezone: identical(bucketTimezone, sdkOmittedValue) ? this.bucketTimezone : bucketTimezone as String?,
-    additionalProperties: additionalProperties,
-  );
+  }) =>
+      CreateObservabilityQueryRequestBody(
+        metric:
+            identical(metric, sdkOmittedValue) ? this.metric : metric as String,
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as Map<String, dynamic>,
+        aggregation: identical(aggregation, sdkOmittedValue)
+            ? this.aggregation
+            : aggregation as String?,
+        groupBy: identical(groupBy, sdkOmittedValue)
+            ? this.groupBy
+            : groupBy as List<String>?,
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as String?,
+        limit:
+            identical(limit, sdkOmittedValue) ? this.limit : limit as double?,
+        orderBy: identical(orderBy, sdkOmittedValue)
+            ? this.orderBy
+            : orderBy as String?,
+        orderDirection: identical(
+          orderDirection,
+          sdkOmittedValue,
+        )
+            ? this.orderDirection
+            : orderDirection
+                as CreateObservabilityQueryRequestBodyOrderDirection?,
+        granularity: identical(granularity, sdkOmittedValue)
+            ? this.granularity
+            : granularity as Map<String, dynamic>?,
+        startTime: identical(startTime, sdkOmittedValue)
+            ? this.startTime
+            : startTime as String?,
+        endTime: identical(endTime, sdkOmittedValue)
+            ? this.endTime
+            : endTime as String?,
+        bucketTimezone: identical(bucketTimezone, sdkOmittedValue)
+            ? this.bucketTimezone
+            : bucketTimezone as String?,
+        additionalProperties: additionalProperties,
+      );
 
-  factory CreateObservabilityQueryRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateObservabilityQueryRequestBody(
-    metric: sdkRequired<String>(json['metric'] as String?, 'metric'),
-    scope: sdkRequired<Map<String, dynamic>>(
-      json['scope'] == null ? null : json['scope'] as Map<String, dynamic>,
-      'scope',
-    ),
-    aggregation: json['aggregation'] as String?,
-    groupBy: (json['groupBy'] as List?)?.map((e) => e as String).toList(),
-    filter: json['filter'] as String?,
-    limit: (json['limit'] as num?)?.toDouble(),
-    orderBy: json['orderBy'] as String?,
-    orderDirection: json['orderDirection'] != null
-      ? CreateObservabilityQueryRequestBodyOrderDirection.fromJson(json['orderDirection'] as String)
-      : null,
-    granularity: json['granularity'] == null ? null : json['granularity'] as Map<String, dynamic>,
-    startTime: json['startTime'] as String?,
-    endTime: json['endTime'] as String?,
-    bucketTimezone: json['bucketTimezone'] as String?,
-    additionalProperties: Map.of(json)..removeWhere(
-      (key, _) => const <String>{
-        'metric',
-        'scope',
-        'aggregation',
-        'groupBy',
-        'filter',
-        'limit',
-        'orderBy',
-        'orderDirection',
-        'granularity',
-        'startTime',
-        'endTime',
-        'bucketTimezone',
-      }.contains(key)
-    ),
-  ), json);
+  factory CreateObservabilityQueryRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateObservabilityQueryRequestBody(
+            metric: sdkRequired<String>(json['metric'] as String?, 'metric'),
+            scope: sdkRequired<Map<String, dynamic>>(
+              json['scope'] == null
+                  ? null
+                  : json['scope'] as Map<String, dynamic>,
+              'scope',
+            ),
+            aggregation: json['aggregation'] as String?,
+            groupBy:
+                (json['groupBy'] as List?)?.map((e) => e as String).toList(),
+            filter: json['filter'] as String?,
+            limit: (json['limit'] as num?)?.toDouble(),
+            orderBy: json['orderBy'] as String?,
+            orderDirection: json['orderDirection'] != null
+                ? CreateObservabilityQueryRequestBodyOrderDirection.fromJson(
+                    json['orderDirection'] as String)
+                : null,
+            granularity: json['granularity'] == null
+                ? null
+                : json['granularity'] as Map<String, dynamic>,
+            startTime: json['startTime'] as String?,
+            endTime: json['endTime'] as String?,
+            bucketTimezone: json['bucketTimezone'] as String?,
+            additionalProperties: Map.of(json)
+              ..removeWhere((key, _) => const <String>{
+                    'metric',
+                    'scope',
+                    'aggregation',
+                    'groupBy',
+                    'filter',
+                    'limit',
+                    'orderBy',
+                    'orderDirection',
+                    'granularity',
+                    'startTime',
+                    'endTime',
+                    'bucketTimezone',
+                  }.contains(key)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...additionalProperties,
-    'metric': metric,
-    'scope': scope,
-    if (aggregation case final value?) 'aggregation': value,
-    if (groupBy case final value?) 'groupBy': value,
-    if (filter case final value?) 'filter': value,
-    if (limit case final value?) 'limit': value,
-    if (orderBy case final value?) 'orderBy': value,
-    if (orderDirection case final value?) 'orderDirection': value.toJson(),
-    if (granularity case final value?) 'granularity': value,
-    if (startTime case final value?) 'startTime': value,
-    if (endTime case final value?) 'endTime': value,
-    if (bucketTimezone case final value?) 'bucketTimezone': value,
-  };
+        ...additionalProperties,
+        'metric': metric,
+        'scope': scope,
+        if (aggregation case final value?) 'aggregation': value,
+        if (groupBy case final value?) 'groupBy': value,
+        if (filter case final value?) 'filter': value,
+        if (limit case final value?) 'limit': value,
+        if (orderBy case final value?) 'orderBy': value,
+        if (orderDirection case final value?) 'orderDirection': value.toJson(),
+        if (granularity case final value?) 'granularity': value,
+        if (startTime case final value?) 'startTime': value,
+        if (endTime case final value?) 'endTime': value,
+        if (bucketTimezone case final value?) 'bucketTimezone': value,
+      };
 }
 
 class GetObservabilitySchemaResponseMetricsItem implements SdkJsonModel {
   final String description;
   final String id;
 
-  const GetObservabilitySchemaResponseMetricsItem({required this.description, required this.id});
+  const GetObservabilitySchemaResponseMetricsItem(
+      {required this.description, required this.id});
 
-  GetObservabilitySchemaResponseMetricsItem Function({String description, String id}) get copyWith => _copyWith;
+  GetObservabilitySchemaResponseMetricsItem Function(
+      {String description, String id}) get copyWith => _copyWith;
 
   GetObservabilitySchemaResponseMetricsItem _copyWith({
     Object? description = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => GetObservabilitySchemaResponseMetricsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      GetObservabilitySchemaResponseMetricsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory GetObservabilitySchemaResponseMetricsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetObservabilitySchemaResponseMetricsItem(
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory GetObservabilitySchemaResponseMetricsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetObservabilitySchemaResponseMetricsItem(
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'description': description,
-    'id': id,
-  };
+        'description': description,
+        'id': id,
+      };
 }
 
 class GetObservabilitySchemaResponse implements SdkJsonModel {
@@ -446,29 +561,38 @@ class GetObservabilitySchemaResponse implements SdkJsonModel {
 
   const GetObservabilitySchemaResponse({required this.metrics});
 
-  GetObservabilitySchemaResponse Function({
-    List<GetObservabilitySchemaResponseMetricsItem> metrics
-  }) get copyWith => _copyWith;
+  GetObservabilitySchemaResponse Function(
+          {List<GetObservabilitySchemaResponseMetricsItem> metrics})
+      get copyWith => _copyWith;
 
-  GetObservabilitySchemaResponse _copyWith({Object? metrics = sdkOmittedValue}) => GetObservabilitySchemaResponse(
-    metrics: identical(
-      metrics,
-      sdkOmittedValue,
-    ) ? this.metrics : metrics as List<GetObservabilitySchemaResponseMetricsItem>,
-  );
+  GetObservabilitySchemaResponse _copyWith(
+          {Object? metrics = sdkOmittedValue}) =>
+      GetObservabilitySchemaResponse(
+        metrics: identical(
+          metrics,
+          sdkOmittedValue,
+        )
+            ? this.metrics
+            : metrics as List<GetObservabilitySchemaResponseMetricsItem>,
+      );
 
   factory GetObservabilitySchemaResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetObservabilitySchemaResponse(
-    metrics: sdkRequired<List<GetObservabilitySchemaResponseMetricsItem>>(
-      (json['metrics'] as List?)?.map(
-        (e) => GetObservabilitySchemaResponseMetricsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'metrics',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetObservabilitySchemaResponse(
+            metrics:
+                sdkRequired<List<GetObservabilitySchemaResponseMetricsItem>>(
+              (json['metrics'] as List?)
+                  ?.map((e) =>
+                      GetObservabilitySchemaResponseMetricsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'metrics',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'metrics': metrics.map((item) => item.toJson()).toList(),
-  };
+        'metrics': metrics.map((item) => item.toJson()).toList(),
+      };
 }

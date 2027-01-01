@@ -3,110 +3,149 @@
 
 part of 'drains_get.dart';
 
-class GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment implements SdkJsonModel {
-  final List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>? environments;
+class GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment
+    implements SdkJsonModel {
+  final List<
+          GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>?
+      environments;
 
-  const GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment({this.environments});
+  const GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment(
+      {this.environments});
 
-  GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment Function({
-    List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>? environments
-  }) get copyWith => _copyWith;
+  GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment Function(
+      {List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>?
+          environments}) get copyWith => _copyWith;
 
   GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment _copyWith(
-    {Object? environments = sdkOmittedValue}
-  ) => GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment(
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>?,
-  );
+          {Object? environments = sdkOmittedValue}) =>
+      GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment(
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>?,
+      );
 
-  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment(
-    environments: (json['environments'] as List?)?.map(
-      (e) => GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment(
+            environments: (json['environments'] as List?)
+                ?.map((e) =>
+                    GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (environments case final value?) 'environments': value.map((item) => item.toJson()).toList(),
-  };
+        if (environments case final value?)
+          'environments': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog implements SdkJsonModel {
-  final GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs? legacyExcludeCachedStaticAssetLogs;
-  final List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem>? sources;
+class GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog
+    implements SdkJsonModel {
+  final GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs?
+      legacyExcludeCachedStaticAssetLogs;
+  final List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem>?
+      sources;
 
-  const GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog({this.legacyExcludeCachedStaticAssetLogs, this.sources});
+  const GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog(
+      {this.legacyExcludeCachedStaticAssetLogs, this.sources});
 
   GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog Function({
-    GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs? legacyExcludeCachedStaticAssetLogs,
-    List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem>? sources,
+    GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs?
+        legacyExcludeCachedStaticAssetLogs,
+    List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem>?
+        sources,
   }) get copyWith => _copyWith;
 
   GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog _copyWith({
     Object? legacyExcludeCachedStaticAssetLogs = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog(
-    legacyExcludeCachedStaticAssetLogs: identical(
-      legacyExcludeCachedStaticAssetLogs,
-      sdkOmittedValue,
-    )
-      ? this.legacyExcludeCachedStaticAssetLogs
-      : legacyExcludeCachedStaticAssetLogs as GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs?,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem>?,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog(
+        legacyExcludeCachedStaticAssetLogs: identical(
+          legacyExcludeCachedStaticAssetLogs,
+          sdkOmittedValue,
+        )
+            ? this.legacyExcludeCachedStaticAssetLogs
+            : legacyExcludeCachedStaticAssetLogs
+                as GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs?,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<
+                GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem>?,
+      );
 
-  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog(
-    legacyExcludeCachedStaticAssetLogs: json['legacy_excludeCachedStaticAssetLogs'] != null
-      ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs.fromJson(
-      json['legacy_excludeCachedStaticAssetLogs'] as bool
-    ) : null,
-    sources: (json['sources'] as List?)?.map(
-      (e) => GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog(
+            legacyExcludeCachedStaticAssetLogs: json[
+                        'legacy_excludeCachedStaticAssetLogs'] !=
+                    null
+                ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogLegacyExcludeCachedStaticAssetLogs
+                    .fromJson(
+                        json['legacy_excludeCachedStaticAssetLogs'] as bool)
+                : null,
+            sources: (json['sources'] as List?)
+                ?.map((e) =>
+                    GetDrainsResponseDrainsItemFilterV2FilterValueBasicLogSourcesItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (legacyExcludeCachedStaticAssetLogs case final value?) 'legacy_excludeCachedStaticAssetLogs': value.toJson(),
-    if (sources case final value?) 'sources': value.map((item) => item.toJson()).toList(),
-  };
+        if (legacyExcludeCachedStaticAssetLogs case final value?)
+          'legacy_excludeCachedStaticAssetLogs': value.toJson(),
+        if (sources case final value?)
+          'sources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject implements SdkJsonModel {
+class GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject
+    implements SdkJsonModel {
   final List<String>? ids;
 
   const GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject({this.ids});
 
-  GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject Function({List<String>? ids}) get copyWith => _copyWith;
+  GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject Function(
+      {List<String>? ids}) get copyWith => _copyWith;
 
   GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject _copyWith(
-    {Object? ids = sdkOmittedValue}
-  ) => GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject(
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
-  );
+          {Object? ids = sdkOmittedValue}) =>
+      GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject(
+        ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
+      );
 
-  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject(
-    ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject(
+            ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ids case final value?) 'ids': value,
-  };
+        if (ids case final value?) 'ids': value,
+      };
 }
 
-class GetDrainsResponseDrainsItemFilterV2FilterValueBasic implements SdkJsonModel {
-  final GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment? deployment;
+class GetDrainsResponseDrainsItemFilterV2FilterValueBasic
+    implements SdkJsonModel {
+  final GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment?
+      deployment;
   final GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog? log;
   final GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject? project;
   final GetDrainsResponseDrainsItemFilterV2FilterValueBasicType type;
@@ -130,55 +169,76 @@ class GetDrainsResponseDrainsItemFilterV2FilterValueBasic implements SdkJsonMode
     Object? log = sdkOmittedValue,
     Object? project = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemFilterV2FilterValueBasic(
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment?,
-    log: identical(log, sdkOmittedValue) ? this.log : log as GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog?,
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDrainsResponseDrainsItemFilterV2FilterValueBasicType,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemFilterV2FilterValueBasic(
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment
+                as GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment?,
+        log: identical(log, sdkOmittedValue)
+            ? this.log
+            : log as GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog?,
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project
+                as GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as GetDrainsResponseDrainsItemFilterV2FilterValueBasicType,
+      );
 
-  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemFilterV2FilterValueBasic(
-    deployment: json['deployment'] != null ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    log: json['log'] != null
-      ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog.fromJson(json['log'] as Map<String, dynamic>)
-      : null,
-    project: json['project'] != null
-      ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject.fromJson(json['project'] as Map<String, dynamic>)
-      : null,
-    type: sdkRequired<GetDrainsResponseDrainsItemFilterV2FilterValueBasicType>(
-      json['type'] != null
-        ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemFilterV2FilterValueBasic(
+            deployment: json['deployment'] != null
+                ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment
+                    .fromJson(json['deployment'] as Map<String, dynamic>)
+                : null,
+            log: json['log'] != null
+                ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicLog
+                    .fromJson(json['log'] as Map<String, dynamic>)
+                : null,
+            project: json['project'] != null
+                ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicProject
+                    .fromJson(json['project'] as Map<String, dynamic>)
+                : null,
+            type: sdkRequired<
+                GetDrainsResponseDrainsItemFilterV2FilterValueBasicType>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemFilterV2FilterValueBasicType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deployment case final value?) 'deployment': value.toJson(),
-    if (log case final value?) 'log': value.toJson(),
-    if (project case final value?) 'project': value.toJson(),
-    'type': type.toJson(),
-  };
+        if (deployment case final value?) 'deployment': value.toJson(),
+        if (log case final value?) 'log': value.toJson(),
+        if (project case final value?) 'project': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetDrainsResponseDrainsItemFilterV2FilterValueOdata implements SdkJsonModel {
+class GetDrainsResponseDrainsItemFilterV2FilterValueOdata
+    implements SdkJsonModel {
   final String text;
   final GetDrainsResponseDrainsItemFilterV2FilterValueOdataType type;
 
-  const GetDrainsResponseDrainsItemFilterV2FilterValueOdata({required this.text, required this.type});
+  const GetDrainsResponseDrainsItemFilterV2FilterValueOdata(
+      {required this.text, required this.type});
 
   GetDrainsResponseDrainsItemFilterV2FilterValueOdata Function({
     String text,
@@ -188,60 +248,74 @@ class GetDrainsResponseDrainsItemFilterV2FilterValueOdata implements SdkJsonMode
   GetDrainsResponseDrainsItemFilterV2FilterValueOdata _copyWith({
     Object? text = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainsResponseDrainsItemFilterV2FilterValueOdata(
-    text: identical(text, sdkOmittedValue) ? this.text : text as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDrainsResponseDrainsItemFilterV2FilterValueOdataType,
-  );
+  }) =>
+      GetDrainsResponseDrainsItemFilterV2FilterValueOdata(
+        text: identical(text, sdkOmittedValue) ? this.text : text as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as GetDrainsResponseDrainsItemFilterV2FilterValueOdataType,
+      );
 
-  factory GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainsResponseDrainsItemFilterV2FilterValueOdata(
-    text: sdkRequired<String>(json['text'] as String?, 'text'),
-    type: sdkRequired<GetDrainsResponseDrainsItemFilterV2FilterValueOdataType>(
-      json['type'] != null
-        ? GetDrainsResponseDrainsItemFilterV2FilterValueOdataType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainsResponseDrainsItemFilterV2FilterValueOdata(
+            text: sdkRequired<String>(json['text'] as String?, 'text'),
+            type: sdkRequired<
+                GetDrainsResponseDrainsItemFilterV2FilterValueOdataType>(
+              json['type'] != null
+                  ? GetDrainsResponseDrainsItemFilterV2FilterValueOdataType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'text': text,
-    'type': type.toJson(),
-  };
+        'text': text,
+        'type': type.toJson(),
+      };
 }
 
 sealed class GetDrainsResponseDrainsItemFilterV2FilterValue extends SdkUnion {
   const GetDrainsResponseDrainsItemFilterV2FilterValue();
-  factory GetDrainsResponseDrainsItemFilterV2FilterValue.fromJson(Object? json) {
+  factory GetDrainsResponseDrainsItemFilterV2FilterValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDrainsResponseDrainsItemFilterV2FilterValue>(json, [
+      final closest =
+          sdkClosestMember<GetDrainsResponseDrainsItemFilterV2FilterValue>(
+              json, [
         () => GetDrainsResponseDrainsItemFilterV2FilterValueBasicModel(
-          GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(json)
-        ),
+            GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(json)),
         () => GetDrainsResponseDrainsItemFilterV2FilterValueOdataModel(
-          GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(json)
-        ),
+            GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetDrainsResponseDrainsItemFilterV2FilterValue");
+    throw FormatException(
+        "No variant matched for GetDrainsResponseDrainsItemFilterV2FilterValue");
   }
 }
 
 final class GetDrainsResponseDrainsItemFilterV2FilterValueBasicModel
-  extends GetDrainsResponseDrainsItemFilterV2FilterValue {
+    extends GetDrainsResponseDrainsItemFilterV2FilterValue {
   final GetDrainsResponseDrainsItemFilterV2FilterValueBasic value;
   const GetDrainsResponseDrainsItemFilterV2FilterValueBasicModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDrainsResponseDrainsItemFilterV2FilterValueOdataModel
-  extends GetDrainsResponseDrainsItemFilterV2FilterValue {
+    extends GetDrainsResponseDrainsItemFilterV2FilterValue {
   final GetDrainsResponseDrainsItemFilterV2FilterValueOdata value;
   const GetDrainsResponseDrainsItemFilterV2FilterValueOdataModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -28,28 +28,35 @@ class SearchVercelCiLogsRateLimitErrorError implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => SearchVercelCiLogsRateLimitErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-  );
+  }) =>
+      SearchVercelCiLogsRateLimitErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+      );
 
-  factory SearchVercelCiLogsRateLimitErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchVercelCiLogsRateLimitErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-  ), json);
+  factory SearchVercelCiLogsRateLimitErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchVercelCiLogsRateLimitErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'name': name,
-    'message': message,
-    'limit': limit,
-  };
+        'code': code,
+        'name': name,
+        'message': message,
+        'limit': limit,
+      };
 }
 
 class SearchVercelCiLogsRateLimitError implements SdkJsonModel {
@@ -57,24 +64,33 @@ class SearchVercelCiLogsRateLimitError implements SdkJsonModel {
 
   const SearchVercelCiLogsRateLimitError({required this.error});
 
-  SearchVercelCiLogsRateLimitError Function({SearchVercelCiLogsRateLimitErrorError error}) get copyWith => _copyWith;
+  SearchVercelCiLogsRateLimitError Function(
+      {SearchVercelCiLogsRateLimitErrorError error}) get copyWith => _copyWith;
 
-  SearchVercelCiLogsRateLimitError _copyWith({Object? error = sdkOmittedValue}) => SearchVercelCiLogsRateLimitError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as SearchVercelCiLogsRateLimitErrorError,
-  );
+  SearchVercelCiLogsRateLimitError _copyWith(
+          {Object? error = sdkOmittedValue}) =>
+      SearchVercelCiLogsRateLimitError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as SearchVercelCiLogsRateLimitErrorError,
+      );
 
-  factory SearchVercelCiLogsRateLimitError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SearchVercelCiLogsRateLimitError(
-    error: sdkRequired<SearchVercelCiLogsRateLimitErrorError>(
-      json['error'] != null
-        ? SearchVercelCiLogsRateLimitErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory SearchVercelCiLogsRateLimitError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SearchVercelCiLogsRateLimitError(
+            error: sdkRequired<SearchVercelCiLogsRateLimitErrorError>(
+              json['error'] != null
+                  ? SearchVercelCiLogsRateLimitErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

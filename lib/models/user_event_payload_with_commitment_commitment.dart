@@ -20,31 +20,39 @@ class UserEventPayloadWithCommitmentCommitment implements SdkJsonModel {
   UserEventPayloadWithCommitmentCommitment _copyWith({
     Object? deferredInvoiceTargetBalance = sdkOmittedValue,
     Object? maximumMonthlySpend = sdkOmittedValue,
-  }) => UserEventPayloadWithCommitmentCommitment(
-    deferredInvoiceTargetBalance: identical(
-      deferredInvoiceTargetBalance,
-      sdkOmittedValue,
-    ) ? this.deferredInvoiceTargetBalance : deferredInvoiceTargetBalance as String,
-    maximumMonthlySpend: identical(
-      maximumMonthlySpend,
-      sdkOmittedValue,
-    ) ? this.maximumMonthlySpend : maximumMonthlySpend as String?,
-  );
+  }) =>
+      UserEventPayloadWithCommitmentCommitment(
+        deferredInvoiceTargetBalance: identical(
+          deferredInvoiceTargetBalance,
+          sdkOmittedValue,
+        )
+            ? this.deferredInvoiceTargetBalance
+            : deferredInvoiceTargetBalance as String,
+        maximumMonthlySpend: identical(
+          maximumMonthlySpend,
+          sdkOmittedValue,
+        )
+            ? this.maximumMonthlySpend
+            : maximumMonthlySpend as String?,
+      );
 
-  factory UserEventPayloadWithCommitmentCommitment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCommitmentCommitment(
-    deferredInvoiceTargetBalance: sdkRequired<String>(
-      json['deferredInvoiceTargetBalance'] as String?,
-      'deferredInvoiceTargetBalance',
-    ),
-    maximumMonthlySpend: json['maximumMonthlySpend'] as String?,
-  ), json);
+  factory UserEventPayloadWithCommitmentCommitment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCommitmentCommitment(
+            deferredInvoiceTargetBalance: sdkRequired<String>(
+              json['deferredInvoiceTargetBalance'] as String?,
+              'deferredInvoiceTargetBalance',
+            ),
+            maximumMonthlySpend: json['maximumMonthlySpend'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deferredInvoiceTargetBalance': deferredInvoiceTargetBalance,
-    'maximumMonthlySpend': maximumMonthlySpend,
-  };
+        'deferredInvoiceTargetBalance': deferredInvoiceTargetBalance,
+        'maximumMonthlySpend': maximumMonthlySpend,
+      };
 }
 
 class UserEventPayloadWithCommitmentPrevious implements SdkJsonModel {
@@ -68,28 +76,40 @@ class UserEventPayloadWithCommitmentPrevious implements SdkJsonModel {
     Object? maximumMonthlySpend = sdkOmittedValue,
     Object? minimumBalance = sdkOmittedValue,
     Object? targetBalance = sdkOmittedValue,
-  }) => UserEventPayloadWithCommitmentPrevious(
-    maximumMonthlySpend: identical(
-      maximumMonthlySpend,
-      sdkOmittedValue,
-    ) ? this.maximumMonthlySpend : maximumMonthlySpend as String?,
-    minimumBalance: identical(minimumBalance, sdkOmittedValue) ? this.minimumBalance : minimumBalance as String,
-    targetBalance: identical(targetBalance, sdkOmittedValue) ? this.targetBalance : targetBalance as String,
-  );
+  }) =>
+      UserEventPayloadWithCommitmentPrevious(
+        maximumMonthlySpend: identical(
+          maximumMonthlySpend,
+          sdkOmittedValue,
+        )
+            ? this.maximumMonthlySpend
+            : maximumMonthlySpend as String?,
+        minimumBalance: identical(minimumBalance, sdkOmittedValue)
+            ? this.minimumBalance
+            : minimumBalance as String,
+        targetBalance: identical(targetBalance, sdkOmittedValue)
+            ? this.targetBalance
+            : targetBalance as String,
+      );
 
-  factory UserEventPayloadWithCommitmentPrevious.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCommitmentPrevious(
-    maximumMonthlySpend: json['maximumMonthlySpend'] as String?,
-    minimumBalance: sdkRequired<String>(json['minimumBalance'] as String?, 'minimumBalance'),
-    targetBalance: sdkRequired<String>(json['targetBalance'] as String?, 'targetBalance'),
-  ), json);
+  factory UserEventPayloadWithCommitmentPrevious.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCommitmentPrevious(
+            maximumMonthlySpend: json['maximumMonthlySpend'] as String?,
+            minimumBalance: sdkRequired<String>(
+                json['minimumBalance'] as String?, 'minimumBalance'),
+            targetBalance: sdkRequired<String>(
+                json['targetBalance'] as String?, 'targetBalance'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'maximumMonthlySpend': maximumMonthlySpend,
-    'minimumBalance': minimumBalance,
-    'targetBalance': targetBalance,
-  };
+        'maximumMonthlySpend': maximumMonthlySpend,
+        'minimumBalance': minimumBalance,
+        'targetBalance': targetBalance,
+      };
 }
 
 class UserEventPayloadWithCommitmentSettings implements SdkJsonModel {
@@ -113,28 +133,40 @@ class UserEventPayloadWithCommitmentSettings implements SdkJsonModel {
     Object? maximumMonthlySpend = sdkOmittedValue,
     Object? minimumBalance = sdkOmittedValue,
     Object? targetBalance = sdkOmittedValue,
-  }) => UserEventPayloadWithCommitmentSettings(
-    maximumMonthlySpend: identical(
-      maximumMonthlySpend,
-      sdkOmittedValue,
-    ) ? this.maximumMonthlySpend : maximumMonthlySpend as String?,
-    minimumBalance: identical(minimumBalance, sdkOmittedValue) ? this.minimumBalance : minimumBalance as String,
-    targetBalance: identical(targetBalance, sdkOmittedValue) ? this.targetBalance : targetBalance as String,
-  );
+  }) =>
+      UserEventPayloadWithCommitmentSettings(
+        maximumMonthlySpend: identical(
+          maximumMonthlySpend,
+          sdkOmittedValue,
+        )
+            ? this.maximumMonthlySpend
+            : maximumMonthlySpend as String?,
+        minimumBalance: identical(minimumBalance, sdkOmittedValue)
+            ? this.minimumBalance
+            : minimumBalance as String,
+        targetBalance: identical(targetBalance, sdkOmittedValue)
+            ? this.targetBalance
+            : targetBalance as String,
+      );
 
-  factory UserEventPayloadWithCommitmentSettings.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCommitmentSettings(
-    maximumMonthlySpend: json['maximumMonthlySpend'] as String?,
-    minimumBalance: sdkRequired<String>(json['minimumBalance'] as String?, 'minimumBalance'),
-    targetBalance: sdkRequired<String>(json['targetBalance'] as String?, 'targetBalance'),
-  ), json);
+  factory UserEventPayloadWithCommitmentSettings.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithCommitmentSettings(
+            maximumMonthlySpend: json['maximumMonthlySpend'] as String?,
+            minimumBalance: sdkRequired<String>(
+                json['minimumBalance'] as String?, 'minimumBalance'),
+            targetBalance: sdkRequired<String>(
+                json['targetBalance'] as String?, 'targetBalance'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'maximumMonthlySpend': maximumMonthlySpend,
-    'minimumBalance': minimumBalance,
-    'targetBalance': targetBalance,
-  };
+        'maximumMonthlySpend': maximumMonthlySpend,
+        'minimumBalance': minimumBalance,
+        'targetBalance': targetBalance,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -144,7 +176,8 @@ class UserEventPayloadWithCommitment implements SdkJsonModel {
   final UserEventPayloadWithCommitmentPrevious? previous;
   final UserEventPayloadWithCommitmentSettings? settings;
 
-  const UserEventPayloadWithCommitment({required this.change, this.commitment, this.previous, this.settings});
+  const UserEventPayloadWithCommitment(
+      {required this.change, this.commitment, this.previous, this.settings});
 
   UserEventPayloadWithCommitment Function({
     UserEventPayloadWithCommitmentChange change,
@@ -158,46 +191,63 @@ class UserEventPayloadWithCommitment implements SdkJsonModel {
     Object? commitment = sdkOmittedValue,
     Object? previous = sdkOmittedValue,
     Object? settings = sdkOmittedValue,
-  }) => UserEventPayloadWithCommitment(
-    change: identical(change, sdkOmittedValue) ? this.change : change as UserEventPayloadWithCommitmentChange,
-    commitment: identical(
-      commitment,
-      sdkOmittedValue,
-    ) ? this.commitment : commitment as UserEventPayloadWithCommitmentCommitment?,
-    previous: identical(
-      previous,
-      sdkOmittedValue,
-    ) ? this.previous : previous as UserEventPayloadWithCommitmentPrevious?,
-    settings: identical(
-      settings,
-      sdkOmittedValue,
-    ) ? this.settings : settings as UserEventPayloadWithCommitmentSettings?,
-  );
+  }) =>
+      UserEventPayloadWithCommitment(
+        change: identical(change, sdkOmittedValue)
+            ? this.change
+            : change as UserEventPayloadWithCommitmentChange,
+        commitment: identical(
+          commitment,
+          sdkOmittedValue,
+        )
+            ? this.commitment
+            : commitment as UserEventPayloadWithCommitmentCommitment?,
+        previous: identical(
+          previous,
+          sdkOmittedValue,
+        )
+            ? this.previous
+            : previous as UserEventPayloadWithCommitmentPrevious?,
+        settings: identical(
+          settings,
+          sdkOmittedValue,
+        )
+            ? this.settings
+            : settings as UserEventPayloadWithCommitmentSettings?,
+      );
 
   factory UserEventPayloadWithCommitment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithCommitment(
-    change: sdkRequired<UserEventPayloadWithCommitmentChange>(
-      json['change'] != null ? UserEventPayloadWithCommitmentChange.fromJson(json['change'] as String) : null,
-      'change',
-    ),
-    commitment: json['commitment'] != null ? UserEventPayloadWithCommitmentCommitment.fromJson(
-      json['commitment'] as Map<String, dynamic>
-    ) : null,
-    previous: json['previous'] != null ? UserEventPayloadWithCommitmentPrevious.fromJson(
-      json['previous'] as Map<String, dynamic>
-    ) : null,
-    settings: json['settings'] != null ? UserEventPayloadWithCommitmentSettings.fromJson(
-      json['settings'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithCommitment(
+            change: sdkRequired<UserEventPayloadWithCommitmentChange>(
+              json['change'] != null
+                  ? UserEventPayloadWithCommitmentChange.fromJson(
+                      json['change'] as String)
+                  : null,
+              'change',
+            ),
+            commitment: json['commitment'] != null
+                ? UserEventPayloadWithCommitmentCommitment.fromJson(
+                    json['commitment'] as Map<String, dynamic>)
+                : null,
+            previous: json['previous'] != null
+                ? UserEventPayloadWithCommitmentPrevious.fromJson(
+                    json['previous'] as Map<String, dynamic>)
+                : null,
+            settings: json['settings'] != null
+                ? UserEventPayloadWithCommitmentSettings.fromJson(
+                    json['settings'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'change': change.toJson(),
-    if (commitment case final value?) 'commitment': value.toJson(),
-    if (previous case final value?) 'previous': value.toJson(),
-    if (settings case final value?) 'settings': value.toJson(),
-  };
+        'change': change.toJson(),
+        if (commitment case final value?) 'commitment': value.toJson(),
+        if (previous case final value?) 'previous': value.toJson(),
+        if (settings case final value?) 'settings': value.toJson(),
+      };
 }
 
 /// Spend budget on an AI Gateway API key, as surfaced in activity messages. Defined locally (rather than imported from
@@ -206,6 +256,7 @@ class UserEventPayloadWithCommitment implements SdkJsonModel {
 /// `@api/pubsub-types/event-payloads/api-keys`.
 class UserEventPayloadWithScopeTypeApiKeyBudget implements SdkJsonModel {
   final List<double>? alertThresholds;
+
   /// Spend cap, in dollars.
   final double limitAmount;
   final UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod refreshPeriod;
@@ -226,36 +277,52 @@ class UserEventPayloadWithScopeTypeApiKeyBudget implements SdkJsonModel {
     Object? alertThresholds = sdkOmittedValue,
     Object? limitAmount = sdkOmittedValue,
     Object? refreshPeriod = sdkOmittedValue,
-  }) => UserEventPayloadWithScopeTypeApiKeyBudget(
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<double>?,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod,
-  );
+  }) =>
+      UserEventPayloadWithScopeTypeApiKeyBudget(
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<double>?,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod
+                as UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod,
+      );
 
-  factory UserEventPayloadWithScopeTypeApiKeyBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithScopeTypeApiKeyBudget(
-    alertThresholds: (json['alertThresholds'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    refreshPeriod: sdkRequired<UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod>(
-      json['refreshPeriod'] != null
-        ? UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-        : null,
-      'refreshPeriod',
-    ),
-  ), json);
+  factory UserEventPayloadWithScopeTypeApiKeyBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithScopeTypeApiKeyBudget(
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            refreshPeriod: sdkRequired<
+                UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod>(
+              json['refreshPeriod'] != null
+                  ? UserEventPayloadWithScopeTypeApiKeyBudgetRefreshPeriod
+                      .fromJson(json['refreshPeriod'] as String)
+                  : null,
+              'refreshPeriod',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alertThresholds case final value?) 'alertThresholds': value,
-    'limitAmount': limitAmount,
-    'refreshPeriod': refreshPeriod.toJson(),
-  };
+        if (alertThresholds case final value?) 'alertThresholds': value,
+        'limitAmount': limitAmount,
+        'refreshPeriod': refreshPeriod.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -268,7 +335,8 @@ class UserEventPayloadWithScopeTypeApiKey implements SdkJsonModel {
   final UserEventPayloadWithScopeTypeApiKeyChange change;
   final UserEventPayloadWithScopeTypeApiKeyScopeType scopeType;
 
-  const UserEventPayloadWithScopeTypeApiKey({this.budget, required this.change, required this.scopeType});
+  const UserEventPayloadWithScopeTypeApiKey(
+      {this.budget, required this.change, required this.scopeType});
 
   UserEventPayloadWithScopeTypeApiKey Function({
     UserEventPayloadWithScopeTypeApiKeyBudget? budget,
@@ -280,38 +348,54 @@ class UserEventPayloadWithScopeTypeApiKey implements SdkJsonModel {
     Object? budget = sdkOmittedValue,
     Object? change = sdkOmittedValue,
     Object? scopeType = sdkOmittedValue,
-  }) => UserEventPayloadWithScopeTypeApiKey(
-    budget: identical(budget, sdkOmittedValue) ? this.budget : budget as UserEventPayloadWithScopeTypeApiKeyBudget?,
-    change: identical(change, sdkOmittedValue) ? this.change : change as UserEventPayloadWithScopeTypeApiKeyChange,
-    scopeType: identical(
-      scopeType,
-      sdkOmittedValue,
-    ) ? this.scopeType : scopeType as UserEventPayloadWithScopeTypeApiKeyScopeType,
-  );
+  }) =>
+      UserEventPayloadWithScopeTypeApiKey(
+        budget: identical(budget, sdkOmittedValue)
+            ? this.budget
+            : budget as UserEventPayloadWithScopeTypeApiKeyBudget?,
+        change: identical(change, sdkOmittedValue)
+            ? this.change
+            : change as UserEventPayloadWithScopeTypeApiKeyChange,
+        scopeType: identical(
+          scopeType,
+          sdkOmittedValue,
+        )
+            ? this.scopeType
+            : scopeType as UserEventPayloadWithScopeTypeApiKeyScopeType,
+      );
 
-  factory UserEventPayloadWithScopeTypeApiKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithScopeTypeApiKey(
-    budget: json['budget'] != null
-      ? UserEventPayloadWithScopeTypeApiKeyBudget.fromJson(json['budget'] as Map<String, dynamic>)
-      : null,
-    change: sdkRequired<UserEventPayloadWithScopeTypeApiKeyChange>(
-      json['change'] != null ? UserEventPayloadWithScopeTypeApiKeyChange.fromJson(json['change'] as String) : null,
-      'change',
-    ),
-    scopeType: sdkRequired<UserEventPayloadWithScopeTypeApiKeyScopeType>(
-      json['scopeType'] != null
-        ? UserEventPayloadWithScopeTypeApiKeyScopeType.fromJson(json['scopeType'] as String)
-        : null,
-      'scopeType',
-    ),
-  ), json);
+  factory UserEventPayloadWithScopeTypeApiKey.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithScopeTypeApiKey(
+            budget: json['budget'] != null
+                ? UserEventPayloadWithScopeTypeApiKeyBudget.fromJson(
+                    json['budget'] as Map<String, dynamic>)
+                : null,
+            change: sdkRequired<UserEventPayloadWithScopeTypeApiKeyChange>(
+              json['change'] != null
+                  ? UserEventPayloadWithScopeTypeApiKeyChange.fromJson(
+                      json['change'] as String)
+                  : null,
+              'change',
+            ),
+            scopeType:
+                sdkRequired<UserEventPayloadWithScopeTypeApiKeyScopeType>(
+              json['scopeType'] != null
+                  ? UserEventPayloadWithScopeTypeApiKeyScopeType.fromJson(
+                      json['scopeType'] as String)
+                  : null,
+              'scopeType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (budget case final value?) 'budget': value.toJson(),
-    'change': change.toJson(),
-    'scopeType': scopeType.toJson(),
-  };
+        if (budget case final value?) 'budget': value.toJson(),
+        'change': change.toJson(),
+        'scopeType': scopeType.toJson(),
+      };
 }
 
 /// Spend budget on an AI Gateway API key, as surfaced in activity messages. Defined locally (rather than imported from
@@ -320,6 +404,7 @@ class UserEventPayloadWithScopeTypeApiKey implements SdkJsonModel {
 /// `@api/pubsub-types/event-payloads/api-keys`.
 class UserEventPayloadWithUserNameBudget implements SdkJsonModel {
   final List<double>? alertThresholds;
+
   /// Spend cap, in dollars.
   final double limitAmount;
   final UserEventPayloadWithUserNameBudgetRefreshPeriod refreshPeriod;
@@ -340,36 +425,51 @@ class UserEventPayloadWithUserNameBudget implements SdkJsonModel {
     Object? alertThresholds = sdkOmittedValue,
     Object? limitAmount = sdkOmittedValue,
     Object? refreshPeriod = sdkOmittedValue,
-  }) => UserEventPayloadWithUserNameBudget(
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<double>?,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as UserEventPayloadWithUserNameBudgetRefreshPeriod,
-  );
+  }) =>
+      UserEventPayloadWithUserNameBudget(
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<double>?,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod as UserEventPayloadWithUserNameBudgetRefreshPeriod,
+      );
 
-  factory UserEventPayloadWithUserNameBudget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithUserNameBudget(
-    alertThresholds: (json['alertThresholds'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    refreshPeriod: sdkRequired<UserEventPayloadWithUserNameBudgetRefreshPeriod>(
-      json['refreshPeriod'] != null
-        ? UserEventPayloadWithUserNameBudgetRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-        : null,
-      'refreshPeriod',
-    ),
-  ), json);
+  factory UserEventPayloadWithUserNameBudget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithUserNameBudget(
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            refreshPeriod:
+                sdkRequired<UserEventPayloadWithUserNameBudgetRefreshPeriod>(
+              json['refreshPeriod'] != null
+                  ? UserEventPayloadWithUserNameBudgetRefreshPeriod.fromJson(
+                      json['refreshPeriod'] as String)
+                  : null,
+              'refreshPeriod',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alertThresholds case final value?) 'alertThresholds': value,
-    'limitAmount': limitAmount,
-    'refreshPeriod': refreshPeriod.toJson(),
-  };
+        if (alertThresholds case final value?) 'alertThresholds': value,
+        'limitAmount': limitAmount,
+        'refreshPeriod': refreshPeriod.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -380,10 +480,12 @@ class UserEventPayloadWithUserName implements SdkJsonModel {
   /// `@api/pubsub-types/event-payloads/api-keys`.
   final UserEventPayloadWithUserNameBudget? budget;
   final UserEventPayloadWithUserNameChange change;
+
   /// Associates the event with a project for filtering; not rendered.
   final String? projectId;
   final String? projectName;
   final UserEventPayloadWithUserNameScopeType scopeType;
+
   /// Associates the event with a member for filtering; not rendered.
   final String? userId;
   final String? userName;
@@ -416,48 +518,72 @@ class UserEventPayloadWithUserName implements SdkJsonModel {
     Object? scopeType = sdkOmittedValue,
     Object? userId = sdkOmittedValue,
     Object? userName = sdkOmittedValue,
-  }) => UserEventPayloadWithUserName(
-    budget: identical(budget, sdkOmittedValue) ? this.budget : budget as UserEventPayloadWithUserNameBudget?,
-    change: identical(change, sdkOmittedValue) ? this.change : change as UserEventPayloadWithUserNameChange,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    scopeType: identical(
-      scopeType,
-      sdkOmittedValue,
-    ) ? this.scopeType : scopeType as UserEventPayloadWithUserNameScopeType,
-    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String?,
-    userName: identical(userName, sdkOmittedValue) ? this.userName : userName as String?,
-  );
+  }) =>
+      UserEventPayloadWithUserName(
+        budget: identical(budget, sdkOmittedValue)
+            ? this.budget
+            : budget as UserEventPayloadWithUserNameBudget?,
+        change: identical(change, sdkOmittedValue)
+            ? this.change
+            : change as UserEventPayloadWithUserNameChange,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        scopeType: identical(
+          scopeType,
+          sdkOmittedValue,
+        )
+            ? this.scopeType
+            : scopeType as UserEventPayloadWithUserNameScopeType,
+        userId: identical(userId, sdkOmittedValue)
+            ? this.userId
+            : userId as String?,
+        userName: identical(userName, sdkOmittedValue)
+            ? this.userName
+            : userName as String?,
+      );
 
   factory UserEventPayloadWithUserName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithUserName(
-    budget: json['budget'] != null
-      ? UserEventPayloadWithUserNameBudget.fromJson(json['budget'] as Map<String, dynamic>)
-      : null,
-    change: sdkRequired<UserEventPayloadWithUserNameChange>(
-      json['change'] != null ? UserEventPayloadWithUserNameChange.fromJson(json['change'] as String) : null,
-      'change',
-    ),
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    scopeType: sdkRequired<UserEventPayloadWithUserNameScopeType>(
-      json['scopeType'] != null ? UserEventPayloadWithUserNameScopeType.fromJson(json['scopeType'] as String) : null,
-      'scopeType',
-    ),
-    userId: json['userId'] as String?,
-    userName: json['userName'] as String?,
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithUserName(
+            budget: json['budget'] != null
+                ? UserEventPayloadWithUserNameBudget.fromJson(
+                    json['budget'] as Map<String, dynamic>)
+                : null,
+            change: sdkRequired<UserEventPayloadWithUserNameChange>(
+              json['change'] != null
+                  ? UserEventPayloadWithUserNameChange.fromJson(
+                      json['change'] as String)
+                  : null,
+              'change',
+            ),
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            scopeType: sdkRequired<UserEventPayloadWithUserNameScopeType>(
+              json['scopeType'] != null
+                  ? UserEventPayloadWithUserNameScopeType.fromJson(
+                      json['scopeType'] as String)
+                  : null,
+              'scopeType',
+            ),
+            userId: json['userId'] as String?,
+            userName: json['userName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (budget case final value?) 'budget': value.toJson(),
-    'change': change.toJson(),
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    'scopeType': scopeType.toJson(),
-    if (userId case final value?) 'userId': value,
-    if (userName case final value?) 'userName': value,
-  };
+        if (budget case final value?) 'budget': value.toJson(),
+        'change': change.toJson(),
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        'scopeType': scopeType.toJson(),
+        if (userId case final value?) 'userId': value,
+        if (userName case final value?) 'userName': value,
+      };
 }
 
 class UserEventPayloadWithOnlyCredentialCredential implements SdkJsonModel {
@@ -481,23 +607,30 @@ class UserEventPayloadWithOnlyCredentialCredential implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? providerSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyCredentialCredential(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    providerSlug: identical(providerSlug, sdkOmittedValue) ? this.providerSlug : providerSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyCredentialCredential(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        providerSlug: identical(providerSlug, sdkOmittedValue)
+            ? this.providerSlug
+            : providerSlug as String,
+      );
 
-  factory UserEventPayloadWithOnlyCredentialCredential.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyCredentialCredential(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    providerSlug: sdkRequired<String>(json['providerSlug'] as String?, 'providerSlug'),
-  ), json);
+  factory UserEventPayloadWithOnlyCredentialCredential.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyCredentialCredential(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            providerSlug: sdkRequired<String>(
+                json['providerSlug'] as String?, 'providerSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-    'providerSlug': providerSlug,
-  };
+        'id': id,
+        'name': name,
+        'providerSlug': providerSlug,
+      };
 }

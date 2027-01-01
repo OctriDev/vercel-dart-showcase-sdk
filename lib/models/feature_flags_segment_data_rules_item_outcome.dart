@@ -8,24 +8,33 @@ class SegmentDataRulesItemOutcomeAll implements SdkJsonModel {
 
   const SegmentDataRulesItemOutcomeAll({required this.type});
 
-  SegmentDataRulesItemOutcomeAll Function({SegmentDataRulesItemOutcomeAllType type}) get copyWith => _copyWith;
+  SegmentDataRulesItemOutcomeAll Function(
+      {SegmentDataRulesItemOutcomeAllType type}) get copyWith => _copyWith;
 
-  SegmentDataRulesItemOutcomeAll _copyWith({Object? type = sdkOmittedValue}) => SegmentDataRulesItemOutcomeAll(
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemOutcomeAllType,
-  );
+  SegmentDataRulesItemOutcomeAll _copyWith({Object? type = sdkOmittedValue}) =>
+      SegmentDataRulesItemOutcomeAll(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemOutcomeAllType,
+      );
 
   factory SegmentDataRulesItemOutcomeAll.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemOutcomeAll(
-    type: sdkRequired<SegmentDataRulesItemOutcomeAllType>(
-      json['type'] != null ? SegmentDataRulesItemOutcomeAllType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          SegmentDataRulesItemOutcomeAll(
+            type: sdkRequired<SegmentDataRulesItemOutcomeAllType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemOutcomeAllType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'type': type.toJson(),
+      };
 }
 
 class SegmentDataRulesItemOutcomeSplitBase implements SdkJsonModel {
@@ -33,7 +42,8 @@ class SegmentDataRulesItemOutcomeSplitBase implements SdkJsonModel {
   final String kind;
   final SegmentDataRulesItemOutcomeSplitBaseType type;
 
-  const SegmentDataRulesItemOutcomeSplitBase({required this.attribute, required this.kind, required this.type});
+  const SegmentDataRulesItemOutcomeSplitBase(
+      {required this.attribute, required this.kind, required this.type});
 
   SegmentDataRulesItemOutcomeSplitBase Function({
     String attribute,
@@ -45,28 +55,40 @@ class SegmentDataRulesItemOutcomeSplitBase implements SdkJsonModel {
     Object? attribute = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => SegmentDataRulesItemOutcomeSplitBase(
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemOutcomeSplitBaseType,
-  );
+  }) =>
+      SegmentDataRulesItemOutcomeSplitBase(
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemOutcomeSplitBaseType,
+      );
 
-  factory SegmentDataRulesItemOutcomeSplitBase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemOutcomeSplitBase(
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    type: sdkRequired<SegmentDataRulesItemOutcomeSplitBaseType>(
-      json['type'] != null ? SegmentDataRulesItemOutcomeSplitBaseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory SegmentDataRulesItemOutcomeSplitBase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemOutcomeSplitBase(
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            type: sdkRequired<SegmentDataRulesItemOutcomeSplitBaseType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemOutcomeSplitBaseType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'attribute': attribute,
-    'kind': kind,
-    'type': type.toJson(),
-  };
+        'attribute': attribute,
+        'kind': kind,
+        'type': type.toJson(),
+      };
 }
 
 class SegmentDataRulesItemOutcomeSplit implements SdkJsonModel {
@@ -74,7 +96,8 @@ class SegmentDataRulesItemOutcomeSplit implements SdkJsonModel {
   final double passPromille;
   final SegmentDataRulesItemOutcomeSplitType type;
 
-  const SegmentDataRulesItemOutcomeSplit({required this.base, required this.passPromille, required this.type});
+  const SegmentDataRulesItemOutcomeSplit(
+      {required this.base, required this.passPromille, required this.type});
 
   SegmentDataRulesItemOutcomeSplit Function({
     SegmentDataRulesItemOutcomeSplitBase base,
@@ -86,31 +109,48 @@ class SegmentDataRulesItemOutcomeSplit implements SdkJsonModel {
     Object? base = sdkOmittedValue,
     Object? passPromille = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => SegmentDataRulesItemOutcomeSplit(
-    base: identical(base, sdkOmittedValue) ? this.base : base as SegmentDataRulesItemOutcomeSplitBase,
-    passPromille: identical(passPromille, sdkOmittedValue) ? this.passPromille : passPromille as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as SegmentDataRulesItemOutcomeSplitType,
-  );
+  }) =>
+      SegmentDataRulesItemOutcomeSplit(
+        base: identical(base, sdkOmittedValue)
+            ? this.base
+            : base as SegmentDataRulesItemOutcomeSplitBase,
+        passPromille: identical(passPromille, sdkOmittedValue)
+            ? this.passPromille
+            : passPromille as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as SegmentDataRulesItemOutcomeSplitType,
+      );
 
-  factory SegmentDataRulesItemOutcomeSplit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemOutcomeSplit(
-    base: sdkRequired<SegmentDataRulesItemOutcomeSplitBase>(
-      json['base'] != null ? SegmentDataRulesItemOutcomeSplitBase.fromJson(json['base'] as Map<String, dynamic>) : null,
-      'base',
-    ),
-    passPromille: sdkRequired<double>((json['passPromille'] as num?)?.toDouble(), 'passPromille'),
-    type: sdkRequired<SegmentDataRulesItemOutcomeSplitType>(
-      json['type'] != null ? SegmentDataRulesItemOutcomeSplitType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory SegmentDataRulesItemOutcomeSplit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemOutcomeSplit(
+            base: sdkRequired<SegmentDataRulesItemOutcomeSplitBase>(
+              json['base'] != null
+                  ? SegmentDataRulesItemOutcomeSplitBase.fromJson(
+                      json['base'] as Map<String, dynamic>)
+                  : null,
+              'base',
+            ),
+            passPromille: sdkRequired<double>(
+                (json['passPromille'] as num?)?.toDouble(), 'passPromille'),
+            type: sdkRequired<SegmentDataRulesItemOutcomeSplitType>(
+              json['type'] != null
+                  ? SegmentDataRulesItemOutcomeSplitType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'base': base.toJson(),
-    'passPromille': passPromille,
-    'type': type.toJson(),
-  };
+        'base': base.toJson(),
+        'passPromille': passPromille,
+        'type': type.toJson(),
+      };
 }
 
 sealed class SegmentDataRulesItemOutcome extends SdkUnion {
@@ -118,23 +158,31 @@ sealed class SegmentDataRulesItemOutcome extends SdkUnion {
   factory SegmentDataRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<SegmentDataRulesItemOutcome>(json, [
-        () => SegmentDataRulesItemOutcomeAllModel(SegmentDataRulesItemOutcomeAll.fromJson(json)),
-        () => SegmentDataRulesItemOutcomeSplitModel(SegmentDataRulesItemOutcomeSplit.fromJson(json)),
+        () => SegmentDataRulesItemOutcomeAllModel(
+            SegmentDataRulesItemOutcomeAll.fromJson(json)),
+        () => SegmentDataRulesItemOutcomeSplitModel(
+            SegmentDataRulesItemOutcomeSplit.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for SegmentDataRulesItemOutcome");
   }
 }
 
-final class SegmentDataRulesItemOutcomeAllModel extends SegmentDataRulesItemOutcome {
+final class SegmentDataRulesItemOutcomeAllModel
+    extends SegmentDataRulesItemOutcome {
   final SegmentDataRulesItemOutcomeAll value;
   const SegmentDataRulesItemOutcomeAllModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class SegmentDataRulesItemOutcomeSplitModel extends SegmentDataRulesItemOutcome {
+final class SegmentDataRulesItemOutcomeSplitModel
+    extends SegmentDataRulesItemOutcome {
   final SegmentDataRulesItemOutcomeSplit value;
   const SegmentDataRulesItemOutcomeSplitModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

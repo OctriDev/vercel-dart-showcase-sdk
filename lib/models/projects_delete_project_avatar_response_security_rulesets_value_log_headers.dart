@@ -3,33 +3,39 @@
 
 part of 'projects_delete.dart';
 
-sealed class DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
+sealed class DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders
+    extends SdkUnion {
   const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders();
-  factory DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {
+  factory DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel(
-        DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset.fromJson(json as String)
-      );
+          DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders");
   }
 }
 
 final class DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersList
-  extends DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders {
+    extends DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders {
   final List<String> value;
-  const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel
-  extends DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders {
+    extends DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders {
   final DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPreset value;
-  const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

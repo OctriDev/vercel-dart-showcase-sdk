@@ -6,18 +6,25 @@ part of 'projects_create.dart';
 class CreateProjectEnvBodyObject implements SdkJsonModel {
   /// The name of the environment variable
   final String key;
+
   /// The value of the environment variable
   final String value;
+
   /// The type of environment variable
   final CreateProjectEnvBodyObjectType type;
+
   /// The target environment of the environment variable
   final List<CreateProjectEnvBodyObjectTargetItem>? target;
+
   /// If defined, the git branch of the environment variable (must have target=preview)
   final String? gitBranch;
+
   /// A comment to add context on what this environment variable is for
   final String? comment;
+
   /// The custom environment IDs associated with the environment variable
   final List<String>? customEnvironmentIds;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -50,61 +57,92 @@ class CreateProjectEnvBodyObject implements SdkJsonModel {
     Object? gitBranch = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
     Object? customEnvironmentIds = sdkOmittedValue,
-  }) => CreateProjectEnvBodyObject(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateProjectEnvBodyObjectType,
-    target: identical(target, sdkOmittedValue) ? this.target : target as List<CreateProjectEnvBodyObjectTargetItem>?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    clear: clear,
-  );
+  }) =>
+      CreateProjectEnvBodyObject(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateProjectEnvBodyObjectType,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as List<CreateProjectEnvBodyObjectTargetItem>?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        clear: clear,
+      );
 
-  factory CreateProjectEnvBodyObject.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateProjectEnvBodyObject(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    type: sdkRequired<CreateProjectEnvBodyObjectType>(
-      json['type'] != null ? CreateProjectEnvBodyObjectType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    target: (json['target'] as List?)?.map((e) => CreateProjectEnvBodyObjectTargetItem.fromJson(e as String)).toList(),
-    gitBranch: json['gitBranch'] as String?,
-    comment: json['comment'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory CreateProjectEnvBodyObject.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectEnvBodyObject(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            type: sdkRequired<CreateProjectEnvBodyObjectType>(
+              json['type'] != null
+                  ? CreateProjectEnvBodyObjectType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            target: (json['target'] as List?)
+                ?.map((e) =>
+                    CreateProjectEnvBodyObjectTargetItem.fromJson(e as String))
+                .toList(),
+            gitBranch: json['gitBranch'] as String?,
+            comment: json['comment'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'gitBranch'}),
-    'key': key,
-    'value': value,
-    'type': type.toJson(),
-    if (target case final value?) 'target': value.map((item) => item.toJson()).toList(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (comment case final value?) 'comment': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-  };
+        ...sdkClearedFields(clear, const {'gitBranch'}),
+        'key': key,
+        'value': value,
+        'type': type.toJson(),
+        if (target case final value?)
+          'target': value.map((item) => item.toJson()).toList(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (comment case final value?) 'comment': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+      };
 }
 
 class CreateProjectEnvBodyItem implements SdkJsonModel {
   /// The name of the environment variable
   final String key;
+
   /// The value of the environment variable
   final String value;
+
   /// The type of environment variable
   final CreateProjectEnvBodyItemType type;
+
   /// The target environment of the environment variable
   final List<CreateProjectEnvBodyItemTargetItem>? target;
+
   /// If defined, the git branch of the environment variable (must have target=preview)
   final String? gitBranch;
+
   /// A comment to add context on what this environment variable is for
   final String? comment;
+
   /// The custom environment IDs associated with the environment variable
   final List<String>? customEnvironmentIds;
+
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
 
@@ -137,52 +175,80 @@ class CreateProjectEnvBodyItem implements SdkJsonModel {
     Object? gitBranch = sdkOmittedValue,
     Object? comment = sdkOmittedValue,
     Object? customEnvironmentIds = sdkOmittedValue,
-  }) => CreateProjectEnvBodyItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CreateProjectEnvBodyItemType,
-    target: identical(target, sdkOmittedValue) ? this.target : target as List<CreateProjectEnvBodyItemTargetItem>?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    comment: identical(comment, sdkOmittedValue) ? this.comment : comment as String?,
-    customEnvironmentIds: identical(
-      customEnvironmentIds,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentIds : customEnvironmentIds as List<String>?,
-    clear: clear,
-  );
+  }) =>
+      CreateProjectEnvBodyItem(
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CreateProjectEnvBodyItemType,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as List<CreateProjectEnvBodyItemTargetItem>?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        comment: identical(comment, sdkOmittedValue)
+            ? this.comment
+            : comment as String?,
+        customEnvironmentIds: identical(
+          customEnvironmentIds,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentIds
+            : customEnvironmentIds as List<String>?,
+        clear: clear,
+      );
 
-  factory CreateProjectEnvBodyItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CreateProjectEnvBodyItem(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    type: sdkRequired<CreateProjectEnvBodyItemType>(
-      json['type'] != null ? CreateProjectEnvBodyItemType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    target: (json['target'] as List?)?.map((e) => CreateProjectEnvBodyItemTargetItem.fromJson(e as String)).toList(),
-    gitBranch: json['gitBranch'] as String?,
-    comment: json['comment'] as String?,
-    customEnvironmentIds: (json['customEnvironmentIds'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory CreateProjectEnvBodyItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateProjectEnvBodyItem(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            type: sdkRequired<CreateProjectEnvBodyItemType>(
+              json['type'] != null
+                  ? CreateProjectEnvBodyItemType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            target: (json['target'] as List?)
+                ?.map((e) =>
+                    CreateProjectEnvBodyItemTargetItem.fromJson(e as String))
+                .toList(),
+            gitBranch: json['gitBranch'] as String?,
+            comment: json['comment'] as String?,
+            customEnvironmentIds: (json['customEnvironmentIds'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    ...sdkClearedFields(clear, const {'gitBranch'}),
-    'key': key,
-    'value': value,
-    'type': type.toJson(),
-    if (target case final value?) 'target': value.map((item) => item.toJson()).toList(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (comment case final value?) 'comment': value,
-    if (customEnvironmentIds case final value?) 'customEnvironmentIds': value,
-  };
+        ...sdkClearedFields(clear, const {'gitBranch'}),
+        'key': key,
+        'value': value,
+        'type': type.toJson(),
+        if (target case final value?)
+          'target': value.map((item) => item.toJson()).toList(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (comment case final value?) 'comment': value,
+        if (customEnvironmentIds case final value?)
+          'customEnvironmentIds': value,
+      };
 }
 
 sealed class CreateProjectEnvBody extends SdkUnion {
   const CreateProjectEnvBody();
   factory CreateProjectEnvBody.fromJson(Object? json) {
-    if (json is List) { return CreateProjectEnvBodyList(json.map((item) => item as Map<String, dynamic>).toList()); }
+    if (json is List) {
+      return CreateProjectEnvBodyList(
+          json.map((item) => item as Map<String, dynamic>).toList());
+    }
     try {
-      return CreateProjectEnvBodyObjectModel(CreateProjectEnvBodyObject.fromJson(json as Map<String, dynamic>));
+      return CreateProjectEnvBodyObjectModel(
+          CreateProjectEnvBodyObject.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for CreateProjectEnvBody");
   }
@@ -191,11 +257,13 @@ sealed class CreateProjectEnvBody extends SdkUnion {
 final class CreateProjectEnvBodyObjectModel extends CreateProjectEnvBody {
   final CreateProjectEnvBodyObject value;
   const CreateProjectEnvBodyObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateProjectEnvBodyList extends CreateProjectEnvBody {
   final List<Map<String, dynamic>> value;
   const CreateProjectEnvBodyList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

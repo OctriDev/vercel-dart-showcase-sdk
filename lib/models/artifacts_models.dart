@@ -32,31 +32,41 @@ class ArtifactQueryResponseValueWithSize implements SdkJsonModel {
     Object? size = sdkOmittedValue,
     Object? tag = sdkOmittedValue,
     Object? taskDurationMs = sdkOmittedValue,
-  }) => ArtifactQueryResponseValueWithSize(
-    dirtyHash: identical(dirtyHash, sdkOmittedValue) ? this.dirtyHash : dirtyHash as String?,
-    sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
-    size: identical(size, sdkOmittedValue) ? this.size : size as double,
-    tag: identical(tag, sdkOmittedValue) ? this.tag : tag as String?,
-    taskDurationMs: identical(taskDurationMs, sdkOmittedValue) ? this.taskDurationMs : taskDurationMs as double,
-  );
+  }) =>
+      ArtifactQueryResponseValueWithSize(
+        dirtyHash: identical(dirtyHash, sdkOmittedValue)
+            ? this.dirtyHash
+            : dirtyHash as String?,
+        sha: identical(sha, sdkOmittedValue) ? this.sha : sha as String?,
+        size: identical(size, sdkOmittedValue) ? this.size : size as double,
+        tag: identical(tag, sdkOmittedValue) ? this.tag : tag as String?,
+        taskDurationMs: identical(taskDurationMs, sdkOmittedValue)
+            ? this.taskDurationMs
+            : taskDurationMs as double,
+      );
 
-  factory ArtifactQueryResponseValueWithSize.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ArtifactQueryResponseValueWithSize(
-    dirtyHash: json['dirtyHash'] as String?,
-    sha: json['sha'] as String?,
-    size: sdkRequired<double>((json['size'] as num?)?.toDouble(), 'size'),
-    tag: json['tag'] as String?,
-    taskDurationMs: sdkRequired<double>((json['taskDurationMs'] as num?)?.toDouble(), 'taskDurationMs'),
-  ), json);
+  factory ArtifactQueryResponseValueWithSize.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ArtifactQueryResponseValueWithSize(
+            dirtyHash: json['dirtyHash'] as String?,
+            sha: json['sha'] as String?,
+            size:
+                sdkRequired<double>((json['size'] as num?)?.toDouble(), 'size'),
+            tag: json['tag'] as String?,
+            taskDurationMs: sdkRequired<double>(
+                (json['taskDurationMs'] as num?)?.toDouble(), 'taskDurationMs'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dirtyHash case final value?) 'dirtyHash': value,
-    if (sha case final value?) 'sha': value,
-    'size': size,
-    if (tag case final value?) 'tag': value,
-    'taskDurationMs': taskDurationMs,
-  };
+        if (dirtyHash case final value?) 'dirtyHash': value,
+        if (sha case final value?) 'sha': value,
+        'size': size,
+        if (tag case final value?) 'tag': value,
+        'taskDurationMs': taskDurationMs,
+      };
 }
 
 class ArtifactQueryResponseValueWithErrorError implements SdkJsonModel {
@@ -64,23 +74,29 @@ class ArtifactQueryResponseValueWithErrorError implements SdkJsonModel {
 
   const ArtifactQueryResponseValueWithErrorError({required this.message});
 
-  ArtifactQueryResponseValueWithErrorError Function({String message}) get copyWith => _copyWith;
+  ArtifactQueryResponseValueWithErrorError Function({String message})
+      get copyWith => _copyWith;
 
   ArtifactQueryResponseValueWithErrorError _copyWith(
-    {Object? message = sdkOmittedValue}
-  ) => ArtifactQueryResponseValueWithErrorError(
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+          {Object? message = sdkOmittedValue}) =>
+      ArtifactQueryResponseValueWithErrorError(
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ArtifactQueryResponseValueWithErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ArtifactQueryResponseValueWithErrorError(
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ArtifactQueryResponseValueWithErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ArtifactQueryResponseValueWithErrorError(
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'message': message,
-  };
+        'message': message,
+      };
 }
 
 class ArtifactQueryResponseValueWithError implements SdkJsonModel {
@@ -88,30 +104,36 @@ class ArtifactQueryResponseValueWithError implements SdkJsonModel {
 
   const ArtifactQueryResponseValueWithError({required this.error});
 
-  ArtifactQueryResponseValueWithError Function({
-    ArtifactQueryResponseValueWithErrorError error
-  }) get copyWith => _copyWith;
+  ArtifactQueryResponseValueWithError Function(
+          {ArtifactQueryResponseValueWithErrorError error})
+      get copyWith => _copyWith;
 
   ArtifactQueryResponseValueWithError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => ArtifactQueryResponseValueWithError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as ArtifactQueryResponseValueWithErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      ArtifactQueryResponseValueWithError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as ArtifactQueryResponseValueWithErrorError,
+      );
 
-  factory ArtifactQueryResponseValueWithError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ArtifactQueryResponseValueWithError(
-    error: sdkRequired<ArtifactQueryResponseValueWithErrorError>(
-      json['error'] != null
-        ? ArtifactQueryResponseValueWithErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory ArtifactQueryResponseValueWithError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ArtifactQueryResponseValueWithError(
+            error: sdkRequired<ArtifactQueryResponseValueWithErrorError>(
+              json['error'] != null
+                  ? ArtifactQueryResponseValueWithErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }
 
 sealed class ArtifactQueryResponseValue extends SdkUnion {
@@ -119,25 +141,33 @@ sealed class ArtifactQueryResponseValue extends SdkUnion {
   factory ArtifactQueryResponseValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ArtifactQueryResponseValue>(json, [
-        () => ArtifactQueryResponseValueWithSizeModel(ArtifactQueryResponseValueWithSize.fromJson(json)),
-        () => ArtifactQueryResponseValueWithErrorModel(ArtifactQueryResponseValueWithError.fromJson(json)),
+        () => ArtifactQueryResponseValueWithSizeModel(
+            ArtifactQueryResponseValueWithSize.fromJson(json)),
+        () => ArtifactQueryResponseValueWithErrorModel(
+            ArtifactQueryResponseValueWithError.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for ArtifactQueryResponseValue");
   }
 }
 
-final class ArtifactQueryResponseValueWithSizeModel extends ArtifactQueryResponseValue {
+final class ArtifactQueryResponseValueWithSizeModel
+    extends ArtifactQueryResponseValue {
   final ArtifactQueryResponseValueWithSize value;
   const ArtifactQueryResponseValueWithSizeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ArtifactQueryResponseValueWithErrorModel extends ArtifactQueryResponseValue {
+final class ArtifactQueryResponseValueWithErrorModel
+    extends ArtifactQueryResponseValue {
   final ArtifactQueryResponseValueWithError value;
   const ArtifactQueryResponseValueWithErrorModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 class StatusResponseWithStringStatus implements SdkJsonModel {
@@ -145,21 +175,27 @@ class StatusResponseWithStringStatus implements SdkJsonModel {
 
   const StatusResponseWithStringStatus({required this.status});
 
-  StatusResponseWithStringStatus Function({String status}) get copyWith => _copyWith;
+  StatusResponseWithStringStatus Function({String status}) get copyWith =>
+      _copyWith;
 
-  StatusResponseWithStringStatus _copyWith({Object? status = sdkOmittedValue}) => StatusResponseWithStringStatus(
-    status: identical(status, sdkOmittedValue) ? this.status : status as String,
-  );
+  StatusResponseWithStringStatus _copyWith(
+          {Object? status = sdkOmittedValue}) =>
+      StatusResponseWithStringStatus(
+        status:
+            identical(status, sdkOmittedValue) ? this.status : status as String,
+      );
 
   factory StatusResponseWithStringStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StatusResponseWithStringStatus(
-    status: sdkRequired<String>(json['status'] as String?, 'status'),
-  ), json);
+      sdkKeepRawJson(
+          StatusResponseWithStringStatus(
+            status: sdkRequired<String>(json['status'] as String?, 'status'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status,
-  };
+        'status': status,
+      };
 }
 
 class StatusResponseWithStatusDisabledAndOnlyStatus implements SdkJsonModel {
@@ -167,33 +203,40 @@ class StatusResponseWithStatusDisabledAndOnlyStatus implements SdkJsonModel {
 
   const StatusResponseWithStatusDisabledAndOnlyStatus({required this.status});
 
-  StatusResponseWithStatusDisabledAndOnlyStatus Function({
-    StatusResponseWithStatusDisabledAndOnlyStatusStatus status
-  }) get copyWith => _copyWith;
+  StatusResponseWithStatusDisabledAndOnlyStatus Function(
+          {StatusResponseWithStatusDisabledAndOnlyStatusStatus status})
+      get copyWith => _copyWith;
 
   StatusResponseWithStatusDisabledAndOnlyStatus _copyWith(
-    {Object? status = sdkOmittedValue}
-  ) => StatusResponseWithStatusDisabledAndOnlyStatus(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as StatusResponseWithStatusDisabledAndOnlyStatusStatus,
-  );
+          {Object? status = sdkOmittedValue}) =>
+      StatusResponseWithStatusDisabledAndOnlyStatus(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status as StatusResponseWithStatusDisabledAndOnlyStatusStatus,
+      );
 
-  factory StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(StatusResponseWithStatusDisabledAndOnlyStatus(
-    status: sdkRequired<StatusResponseWithStatusDisabledAndOnlyStatusStatus>(
-      json['status'] != null
-        ? StatusResponseWithStatusDisabledAndOnlyStatusStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          StatusResponseWithStatusDisabledAndOnlyStatus(
+            status: sdkRequired<
+                StatusResponseWithStatusDisabledAndOnlyStatusStatus>(
+              json['status'] != null
+                  ? StatusResponseWithStatusDisabledAndOnlyStatusStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }
 
 class StatusResponseWithReadOnly implements SdkJsonModel {
@@ -211,24 +254,38 @@ class StatusResponseWithReadOnly implements SdkJsonModel {
   StatusResponseWithReadOnly _copyWith({
     Object? readOnly = sdkOmittedValue,
     Object? status = sdkOmittedValue,
-  }) => StatusResponseWithReadOnly(
-    readOnly: identical(readOnly, sdkOmittedValue) ? this.readOnly : readOnly as StatusResponseWithReadOnlyReadOnly?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as StatusResponseWithReadOnlyStatus,
-  );
+  }) =>
+      StatusResponseWithReadOnly(
+        readOnly: identical(readOnly, sdkOmittedValue)
+            ? this.readOnly
+            : readOnly as StatusResponseWithReadOnlyReadOnly?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as StatusResponseWithReadOnlyStatus,
+      );
 
-  factory StatusResponseWithReadOnly.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(StatusResponseWithReadOnly(
-    readOnly: json['readOnly'] != null ? StatusResponseWithReadOnlyReadOnly.fromJson(json['readOnly'] as bool) : null,
-    status: sdkRequired<StatusResponseWithReadOnlyStatus>(
-      json['status'] != null ? StatusResponseWithReadOnlyStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-  ), json);
+  factory StatusResponseWithReadOnly.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          StatusResponseWithReadOnly(
+            readOnly: json['readOnly'] != null
+                ? StatusResponseWithReadOnlyReadOnly.fromJson(
+                    json['readOnly'] as bool)
+                : null,
+            status: sdkRequired<StatusResponseWithReadOnlyStatus>(
+              json['status'] != null
+                  ? StatusResponseWithReadOnlyStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (readOnly case final value?) 'readOnly': value.toJson(),
-    'status': status.toJson(),
-  };
+        if (readOnly case final value?) 'readOnly': value.toJson(),
+        'status': status.toJson(),
+      };
 }
 
 sealed class StatusResponse extends SdkUnion {
@@ -236,11 +293,16 @@ sealed class StatusResponse extends SdkUnion {
   factory StatusResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<StatusResponse>(json, [
-        () => StatusResponseWithString(StatusResponseWithStringStatus.fromJson(json)),
-        () => StatusResponseWithDisabledAndOnly(StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(json)),
-        () => StatusResponseWithReadOnlyModel(StatusResponseWithReadOnly.fromJson(json)),
+        () => StatusResponseWithString(
+            StatusResponseWithStringStatus.fromJson(json)),
+        () => StatusResponseWithDisabledAndOnly(
+            StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(json)),
+        () => StatusResponseWithReadOnlyModel(
+            StatusResponseWithReadOnly.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for StatusResponse");
   }
@@ -249,17 +311,20 @@ sealed class StatusResponse extends SdkUnion {
 final class StatusResponseWithString extends StatusResponse {
   final StatusResponseWithStringStatus value;
   const StatusResponseWithString(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class StatusResponseWithDisabledAndOnly extends StatusResponse {
   final StatusResponseWithStatusDisabledAndOnlyStatus value;
   const StatusResponseWithDisabledAndOnly(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class StatusResponseWithReadOnlyModel extends StatusResponse {
   final StatusResponseWithReadOnly value;
   const StatusResponseWithReadOnlyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

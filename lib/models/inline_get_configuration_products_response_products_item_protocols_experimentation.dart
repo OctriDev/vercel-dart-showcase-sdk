@@ -4,62 +4,83 @@
 part of 'inline.dart';
 
 // Inline operation models
-class GetConfigurationProductsResponseProductsItemProtocolsExperimentation implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus status;
-  final GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport? edgeConfigSyncingSupport;
+class GetConfigurationProductsResponseProductsItemProtocolsExperimentation
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus
+      status;
+  final GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport?
+      edgeConfigSyncingSupport;
 
   const GetConfigurationProductsResponseProductsItemProtocolsExperimentation({
     required this.status,
     this.edgeConfigSyncingSupport,
   });
 
-  GetConfigurationProductsResponseProductsItemProtocolsExperimentation Function({
-    GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus status,
-    GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport? edgeConfigSyncingSupport,
+  GetConfigurationProductsResponseProductsItemProtocolsExperimentation
+      Function({
+    GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus
+        status,
+    GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport?
+        edgeConfigSyncingSupport,
   }) get copyWith => _copyWith;
 
-  GetConfigurationProductsResponseProductsItemProtocolsExperimentation _copyWith({
+  GetConfigurationProductsResponseProductsItemProtocolsExperimentation
+      _copyWith({
     Object? status = sdkOmittedValue,
     Object? edgeConfigSyncingSupport = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemProtocolsExperimentation(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus,
-    edgeConfigSyncingSupport: identical(
-      edgeConfigSyncingSupport,
-      sdkOmittedValue,
-    )
-      ? this.edgeConfigSyncingSupport
-      : edgeConfigSyncingSupport as GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport?,
-  );
+  }) =>
+          GetConfigurationProductsResponseProductsItemProtocolsExperimentation(
+            status: identical(
+              status,
+              sdkOmittedValue,
+            )
+                ? this.status
+                : status
+                    as GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus,
+            edgeConfigSyncingSupport: identical(
+              edgeConfigSyncingSupport,
+              sdkOmittedValue,
+            )
+                ? this.edgeConfigSyncingSupport
+                : edgeConfigSyncingSupport
+                    as GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport?,
+          );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsExperimentation.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsExperimentation(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    edgeConfigSyncingSupport: json['edgeConfigSyncingSupport'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport.fromJson(
-      json['edgeConfigSyncingSupport'] as bool
-    ) : null,
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsExperimentation.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsExperimentation(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsExperimentationStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            edgeConfigSyncingSupport: json['edgeConfigSyncingSupport'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsExperimentationEdgeConfigSyncingSupport
+                    .fromJson(json['edgeConfigSyncingSupport'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    if (edgeConfigSyncingSupport case final value?) 'edgeConfigSyncingSupport': value.toJson(),
-  };
+        'status': status.toJson(),
+        if (edgeConfigSyncingSupport case final value?)
+          'edgeConfigSyncingSupport': value.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsLogDrain implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus status;
+class GetConfigurationProductsResponseProductsItemProtocolsLogDrain
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus
+      status;
   final String endpoint;
   final Map<String, String>? headers;
-  final GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat format;
+  final GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat
+      format;
 
   const GetConfigurationProductsResponseProductsItemProtocolsLogDrain({
     required this.status,
@@ -80,153 +101,208 @@ class GetConfigurationProductsResponseProductsItemProtocolsLogDrain implements S
     Object? endpoint = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? format = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemProtocolsLogDrain(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>?,
-    format: identical(
-      format,
-      sdkOmittedValue,
-    ) ? this.format : format as GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat,
-  );
+  }) =>
+      GetConfigurationProductsResponseProductsItemProtocolsLogDrain(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>?,
+        format: identical(
+          format,
+          sdkOmittedValue,
+        )
+            ? this.format
+            : format
+                as GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsLogDrain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsLogDrain(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    headers: json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    format: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat>(
-      json['format'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat.fromJson(json['format'] as String)
-        : null,
-      'format',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsLogDrain.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsLogDrain(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsLogDrainStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            headers: json['headers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['headers'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            format: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat>(
+              json['format'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsLogDrainFormat
+                      .fromJson(json['format'] as String)
+                  : null,
+              'format',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'endpoint': endpoint,
-    if (headers case final value?) 'headers': value,
-    'format': format.toJson(),
-  };
+        'status': status.toJson(),
+        'endpoint': endpoint,
+        if (headers case final value?) 'headers': value,
+        'format': format.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsMessaging implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus status;
+class GetConfigurationProductsResponseProductsItemProtocolsMessaging
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus
+      status;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsMessaging({required this.status});
+  const GetConfigurationProductsResponseProductsItemProtocolsMessaging(
+      {required this.status});
 
-  GetConfigurationProductsResponseProductsItemProtocolsMessaging Function({
-    GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus status
-  }) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemProtocolsMessaging Function(
+      {GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus
+          status}) get copyWith => _copyWith;
 
   GetConfigurationProductsResponseProductsItemProtocolsMessaging _copyWith(
-    {Object? status = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemProtocolsMessaging(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus,
-  );
+          {Object? status = sdkOmittedValue}) =>
+      GetConfigurationProductsResponseProductsItemProtocolsMessaging(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsMessaging.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsMessaging(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsMessaging.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsMessaging(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsMessagingStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsObservability implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus status;
+class GetConfigurationProductsResponseProductsItemProtocolsObservability
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus
+      status;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsObservability({required this.status});
+  const GetConfigurationProductsResponseProductsItemProtocolsObservability(
+      {required this.status});
 
-  GetConfigurationProductsResponseProductsItemProtocolsObservability Function({
-    GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus status
-  }) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemProtocolsObservability Function(
+      {GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus
+          status}) get copyWith => _copyWith;
 
   GetConfigurationProductsResponseProductsItemProtocolsObservability _copyWith(
-    {Object? status = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemProtocolsObservability(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus,
-  );
+          {Object? status = sdkOmittedValue}) =>
+      GetConfigurationProductsResponseProductsItemProtocolsObservability(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsObservability.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsObservability(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsObservability.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsObservability(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsObservabilityStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsOther implements SdkJsonModel {
+class GetConfigurationProductsResponseProductsItemProtocolsOther
+    implements SdkJsonModel {
   final GetConfigurationProductsResponseProductsItemProtocolsOtherStatus status;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsOther({required this.status});
+  const GetConfigurationProductsResponseProductsItemProtocolsOther(
+      {required this.status});
 
-  GetConfigurationProductsResponseProductsItemProtocolsOther Function({
-    GetConfigurationProductsResponseProductsItemProtocolsOtherStatus status
-  }) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemProtocolsOther Function(
+      {GetConfigurationProductsResponseProductsItemProtocolsOtherStatus
+          status}) get copyWith => _copyWith;
 
   GetConfigurationProductsResponseProductsItemProtocolsOther _copyWith(
-    {Object? status = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemProtocolsOther(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsOtherStatus,
-  );
+          {Object? status = sdkOmittedValue}) =>
+      GetConfigurationProductsResponseProductsItemProtocolsOther(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsOtherStatus,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsOther.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsOther(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsOtherStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsOtherStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsOther.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsOther(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsOtherStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsOtherStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsStorageRepl implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled enabled;
-  final GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode supportsReadOnlyMode;
+class GetConfigurationProductsResponseProductsItemProtocolsStorageRepl
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled
+      enabled;
+  final GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
+      supportsReadOnlyMode;
   final String? welcomeMessage;
 
   const GetConfigurationProductsResponseProductsItemProtocolsStorageRepl({
@@ -236,8 +312,10 @@ class GetConfigurationProductsResponseProductsItemProtocolsStorageRepl implement
   });
 
   GetConfigurationProductsResponseProductsItemProtocolsStorageRepl Function({
-    GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled enabled,
-    GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode supportsReadOnlyMode,
+    GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled
+        enabled,
+    GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
+        supportsReadOnlyMode,
     String? welcomeMessage,
   }) get copyWith => _copyWith;
 
@@ -245,50 +323,67 @@ class GetConfigurationProductsResponseProductsItemProtocolsStorageRepl implement
     Object? enabled = sdkOmittedValue,
     Object? supportsReadOnlyMode = sdkOmittedValue,
     Object? welcomeMessage = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemProtocolsStorageRepl(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled,
-    supportsReadOnlyMode: identical(
-      supportsReadOnlyMode,
-      sdkOmittedValue,
-    )
-      ? this.supportsReadOnlyMode
-      : supportsReadOnlyMode as GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode,
-    welcomeMessage: identical(welcomeMessage, sdkOmittedValue) ? this.welcomeMessage : welcomeMessage as String?,
-  );
+  }) =>
+      GetConfigurationProductsResponseProductsItemProtocolsStorageRepl(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled,
+        supportsReadOnlyMode: identical(
+          supportsReadOnlyMode,
+          sdkOmittedValue,
+        )
+            ? this.supportsReadOnlyMode
+            : supportsReadOnlyMode
+                as GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode,
+        welcomeMessage: identical(welcomeMessage, sdkOmittedValue)
+            ? this.welcomeMessage
+            : welcomeMessage as String?,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsStorageRepl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsStorageRepl(
-    enabled: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled>(
-      json['enabled'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    supportsReadOnlyMode: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode>(
-      json['supportsReadOnlyMode'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode.fromJson(json['supportsReadOnlyMode'] as bool)
-        : null,
-      'supportsReadOnlyMode',
-    ),
-    welcomeMessage: json['welcomeMessage'] as String?,
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsStorageRepl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsStorageRepl(
+            enabled: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled>(
+              json['enabled'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsStorageReplEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            supportsReadOnlyMode: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode>(
+              json['supportsReadOnlyMode'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsStorageReplSupportsReadOnlyMode
+                      .fromJson(json['supportsReadOnlyMode'] as bool)
+                  : null,
+              'supportsReadOnlyMode',
+            ),
+            welcomeMessage: json['welcomeMessage'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'supportsReadOnlyMode': supportsReadOnlyMode.toJson(),
-    if (welcomeMessage case final value?) 'welcomeMessage': value,
-  };
+        'enabled': enabled.toJson(),
+        'supportsReadOnlyMode': supportsReadOnlyMode.toJson(),
+        if (welcomeMessage case final value?) 'welcomeMessage': value,
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsStorage implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsStorageStatus status;
+class GetConfigurationProductsResponseProductsItemProtocolsStorage
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsStorageStatus
+      status;
   final GetConfigurationProductsResponseProductsItemProtocolsStorageRepl? repl;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsStorage({required this.status, this.repl});
+  const GetConfigurationProductsResponseProductsItemProtocolsStorage(
+      {required this.status, this.repl});
 
   GetConfigurationProductsResponseProductsItemProtocolsStorage Function({
     GetConfigurationProductsResponseProductsItemProtocolsStorageStatus status,
@@ -298,42 +393,58 @@ class GetConfigurationProductsResponseProductsItemProtocolsStorage implements Sd
   GetConfigurationProductsResponseProductsItemProtocolsStorage _copyWith({
     Object? status = sdkOmittedValue,
     Object? repl = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemProtocolsStorage(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsStorageStatus,
-    repl: identical(
-      repl,
-      sdkOmittedValue,
-    ) ? this.repl : repl as GetConfigurationProductsResponseProductsItemProtocolsStorageRepl?,
-  );
+  }) =>
+      GetConfigurationProductsResponseProductsItemProtocolsStorage(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsStorageStatus,
+        repl: identical(
+          repl,
+          sdkOmittedValue,
+        )
+            ? this.repl
+            : repl
+                as GetConfigurationProductsResponseProductsItemProtocolsStorageRepl?,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsStorage.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsStorage(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsStorageStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsStorageStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    repl: json['repl'] != null
-      ? GetConfigurationProductsResponseProductsItemProtocolsStorageRepl.fromJson(json['repl'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsStorage.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsStorage(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsStorageStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsStorageStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            repl: json['repl'] != null
+                ? GetConfigurationProductsResponseProductsItemProtocolsStorageRepl
+                    .fromJson(json['repl'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    if (repl case final value?) 'repl': value.toJson(),
-  };
+        'status': status.toJson(),
+        if (repl case final value?) 'repl': value.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsTraceDrain implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus status;
+class GetConfigurationProductsResponseProductsItemProtocolsTraceDrain
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus
+      status;
   final String endpoint;
   final Map<String, String>? headers;
-  final GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat format;
+  final GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat
+      format;
 
   const GetConfigurationProductsResponseProductsItemProtocolsTraceDrain({
     required this.status,
@@ -343,10 +454,12 @@ class GetConfigurationProductsResponseProductsItemProtocolsTraceDrain implements
   });
 
   GetConfigurationProductsResponseProductsItemProtocolsTraceDrain Function({
-    GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus status,
+    GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus
+        status,
     String endpoint,
     Map<String, String>? headers,
-    GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat format,
+    GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat
+        format,
   }) get copyWith => _copyWith;
 
   GetConfigurationProductsResponseProductsItemProtocolsTraceDrain _copyWith({
@@ -354,112 +467,153 @@ class GetConfigurationProductsResponseProductsItemProtocolsTraceDrain implements
     Object? endpoint = sdkOmittedValue,
     Object? headers = sdkOmittedValue,
     Object? format = sdkOmittedValue,
-  }) => GetConfigurationProductsResponseProductsItemProtocolsTraceDrain(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus,
-    endpoint: identical(endpoint, sdkOmittedValue) ? this.endpoint : endpoint as String,
-    headers: identical(headers, sdkOmittedValue) ? this.headers : headers as Map<String, String>?,
-    format: identical(
-      format,
-      sdkOmittedValue,
-    ) ? this.format : format as GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat,
-  );
+  }) =>
+      GetConfigurationProductsResponseProductsItemProtocolsTraceDrain(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus,
+        endpoint: identical(endpoint, sdkOmittedValue)
+            ? this.endpoint
+            : endpoint as String,
+        headers: identical(headers, sdkOmittedValue)
+            ? this.headers
+            : headers as Map<String, String>?,
+        format: identical(
+          format,
+          sdkOmittedValue,
+        )
+            ? this.format
+            : format
+                as GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsTraceDrain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsTraceDrain(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-    endpoint: sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
-    headers: json['headers'] == null ? null : Map<String, dynamic>.from(json['headers'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-    format: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat>(
-      json['format'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat.fromJson(json['format'] as String)
-        : null,
-      'format',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsTraceDrain.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsTraceDrain(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsTraceDrainStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+            endpoint:
+                sdkRequired<String>(json['endpoint'] as String?, 'endpoint'),
+            headers: json['headers'] == null
+                ? null
+                : Map<String, dynamic>.from(json['headers'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            format: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat>(
+              json['format'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsTraceDrainFormat
+                      .fromJson(json['format'] as String)
+                  : null,
+              'format',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'endpoint': endpoint,
-    if (headers case final value?) 'headers': value,
-    'format': format.toJson(),
-  };
+        'status': status.toJson(),
+        'endpoint': endpoint,
+        if (headers case final value?) 'headers': value,
+        'format': format.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsVideo implements SdkJsonModel {
+class GetConfigurationProductsResponseProductsItemProtocolsVideo
+    implements SdkJsonModel {
   final GetConfigurationProductsResponseProductsItemProtocolsVideoStatus status;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsVideo({required this.status});
+  const GetConfigurationProductsResponseProductsItemProtocolsVideo(
+      {required this.status});
 
-  GetConfigurationProductsResponseProductsItemProtocolsVideo Function({
-    GetConfigurationProductsResponseProductsItemProtocolsVideoStatus status
-  }) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemProtocolsVideo Function(
+      {GetConfigurationProductsResponseProductsItemProtocolsVideoStatus
+          status}) get copyWith => _copyWith;
 
   GetConfigurationProductsResponseProductsItemProtocolsVideo _copyWith(
-    {Object? status = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemProtocolsVideo(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsVideoStatus,
-  );
+          {Object? status = sdkOmittedValue}) =>
+      GetConfigurationProductsResponseProductsItemProtocolsVideo(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsVideoStatus,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsVideo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsVideo(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsVideoStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsVideoStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsVideo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsVideo(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsVideoStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsVideoStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }
 
-class GetConfigurationProductsResponseProductsItemProtocolsWorkflow implements SdkJsonModel {
-  final GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus status;
+class GetConfigurationProductsResponseProductsItemProtocolsWorkflow
+    implements SdkJsonModel {
+  final GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus
+      status;
 
-  const GetConfigurationProductsResponseProductsItemProtocolsWorkflow({required this.status});
+  const GetConfigurationProductsResponseProductsItemProtocolsWorkflow(
+      {required this.status});
 
-  GetConfigurationProductsResponseProductsItemProtocolsWorkflow Function({
-    GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus status
-  }) get copyWith => _copyWith;
+  GetConfigurationProductsResponseProductsItemProtocolsWorkflow Function(
+      {GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus
+          status}) get copyWith => _copyWith;
 
   GetConfigurationProductsResponseProductsItemProtocolsWorkflow _copyWith(
-    {Object? status = sdkOmittedValue}
-  ) => GetConfigurationProductsResponseProductsItemProtocolsWorkflow(
-    status: identical(
-      status,
-      sdkOmittedValue,
-    ) ? this.status : status as GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus,
-  );
+          {Object? status = sdkOmittedValue}) =>
+      GetConfigurationProductsResponseProductsItemProtocolsWorkflow(
+        status: identical(
+          status,
+          sdkOmittedValue,
+        )
+            ? this.status
+            : status
+                as GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus,
+      );
 
-  factory GetConfigurationProductsResponseProductsItemProtocolsWorkflow.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetConfigurationProductsResponseProductsItemProtocolsWorkflow(
-    status: sdkRequired<GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus>(
-      json['status'] != null
-        ? GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus.fromJson(json['status'] as String)
-        : null,
-      'status',
-    ),
-  ), json);
+  factory GetConfigurationProductsResponseProductsItemProtocolsWorkflow.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetConfigurationProductsResponseProductsItemProtocolsWorkflow(
+            status: sdkRequired<
+                GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus>(
+              json['status'] != null
+                  ? GetConfigurationProductsResponseProductsItemProtocolsWorkflowStatus
+                      .fromJson(json['status'] as String)
+                  : null,
+              'status',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-  };
+        'status': status.toJson(),
+      };
 }

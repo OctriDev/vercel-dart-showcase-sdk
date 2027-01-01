@@ -12,20 +12,26 @@ class TeamBilling implements SdkJsonModel {
   TeamBilling Function({TeamBillingPlan plan}) get copyWith => _copyWith;
 
   TeamBilling _copyWith({Object? plan = sdkOmittedValue}) => TeamBilling(
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as TeamBillingPlan,
-  );
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as TeamBillingPlan,
+      );
 
-  factory TeamBilling.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamBilling(
-    plan: sdkRequired<TeamBillingPlan>(
-      json['plan'] != null ? TeamBillingPlan.fromJson(json['plan'] as String) : null,
-      'plan',
-    ),
-  ), json);
+  factory TeamBilling.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TeamBilling(
+        plan: sdkRequired<TeamBillingPlan>(
+          json['plan'] != null
+              ? TeamBillingPlan.fromJson(json['plan'] as String)
+              : null,
+          'plan',
+        ),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'plan': plan.toJson(),
-  };
+        'plan': plan.toJson(),
+      };
 }
 
 class TeamConnect implements SdkJsonModel {
@@ -36,65 +42,88 @@ class TeamConnect implements SdkJsonModel {
   TeamConnect Function({TeamConnectEnabled? enabled}) get copyWith => _copyWith;
 
   TeamConnect _copyWith({Object? enabled = sdkOmittedValue}) => TeamConnect(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as TeamConnectEnabled?,
-  );
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as TeamConnectEnabled?,
+      );
 
-  factory TeamConnect.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamConnect(
-    enabled: json['enabled'] != null ? TeamConnectEnabled.fromJson(json['enabled'] as bool) : null,
-  ), json);
+  factory TeamConnect.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TeamConnect(
+        enabled: json['enabled'] != null
+            ? TeamConnectEnabled.fromJson(json['enabled'] as bool)
+            : null,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+      };
 }
 
-class TeamDefaultDeploymentProtectionPasswordProtection implements SdkJsonModel {
+class TeamDefaultDeploymentProtectionPasswordProtection
+    implements SdkJsonModel {
   final String deploymentType;
 
-  const TeamDefaultDeploymentProtectionPasswordProtection({required this.deploymentType});
+  const TeamDefaultDeploymentProtectionPasswordProtection(
+      {required this.deploymentType});
 
-  TeamDefaultDeploymentProtectionPasswordProtection Function({String deploymentType}) get copyWith => _copyWith;
+  TeamDefaultDeploymentProtectionPasswordProtection Function(
+      {String deploymentType}) get copyWith => _copyWith;
 
-  TeamDefaultDeploymentProtectionPasswordProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => TeamDefaultDeploymentProtectionPasswordProtection(
-    deploymentType: identical(deploymentType, sdkOmittedValue) ? this.deploymentType : deploymentType as String,
-  );
+  TeamDefaultDeploymentProtectionPasswordProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      TeamDefaultDeploymentProtectionPasswordProtection(
+        deploymentType: identical(deploymentType, sdkOmittedValue)
+            ? this.deploymentType
+            : deploymentType as String,
+      );
 
-  factory TeamDefaultDeploymentProtectionPasswordProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultDeploymentProtectionPasswordProtection(
-    deploymentType: sdkRequired<String>(json['deploymentType'] as String?, 'deploymentType'),
-  ), json);
+  factory TeamDefaultDeploymentProtectionPasswordProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultDeploymentProtectionPasswordProtection(
+            deploymentType: sdkRequired<String>(
+                json['deploymentType'] as String?, 'deploymentType'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType,
-  };
+        'deploymentType': deploymentType,
+      };
 }
 
 class TeamDefaultDeploymentProtectionSsoProtection implements SdkJsonModel {
   final String deploymentType;
 
-  const TeamDefaultDeploymentProtectionSsoProtection({required this.deploymentType});
+  const TeamDefaultDeploymentProtectionSsoProtection(
+      {required this.deploymentType});
 
-  TeamDefaultDeploymentProtectionSsoProtection Function({String deploymentType}) get copyWith => _copyWith;
+  TeamDefaultDeploymentProtectionSsoProtection Function({String deploymentType})
+      get copyWith => _copyWith;
 
-  TeamDefaultDeploymentProtectionSsoProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => TeamDefaultDeploymentProtectionSsoProtection(
-    deploymentType: identical(deploymentType, sdkOmittedValue) ? this.deploymentType : deploymentType as String,
-  );
+  TeamDefaultDeploymentProtectionSsoProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      TeamDefaultDeploymentProtectionSsoProtection(
+        deploymentType: identical(deploymentType, sdkOmittedValue)
+            ? this.deploymentType
+            : deploymentType as String,
+      );
 
-  factory TeamDefaultDeploymentProtectionSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultDeploymentProtectionSsoProtection(
-    deploymentType: sdkRequired<String>(json['deploymentType'] as String?, 'deploymentType'),
-  ), json);
+  factory TeamDefaultDeploymentProtectionSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultDeploymentProtectionSsoProtection(
+            deploymentType: sdkRequired<String>(
+                json['deploymentType'] as String?, 'deploymentType'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType,
-  };
+        'deploymentType': deploymentType,
+      };
 }
 
 /// Default deployment protection for this team null indicates protection is disabled
@@ -102,7 +131,8 @@ class TeamDefaultDeploymentProtection implements SdkJsonModel {
   final TeamDefaultDeploymentProtectionPasswordProtection? passwordProtection;
   final TeamDefaultDeploymentProtectionSsoProtection? ssoProtection;
 
-  const TeamDefaultDeploymentProtection({this.passwordProtection, this.ssoProtection});
+  const TeamDefaultDeploymentProtection(
+      {this.passwordProtection, this.ssoProtection});
 
   TeamDefaultDeploymentProtection Function({
     TeamDefaultDeploymentProtectionPasswordProtection? passwordProtection,
@@ -112,32 +142,43 @@ class TeamDefaultDeploymentProtection implements SdkJsonModel {
   TeamDefaultDeploymentProtection _copyWith({
     Object? passwordProtection = sdkOmittedValue,
     Object? ssoProtection = sdkOmittedValue,
-  }) => TeamDefaultDeploymentProtection(
-    passwordProtection: identical(
-      passwordProtection,
-      sdkOmittedValue,
-    ) ? this.passwordProtection : passwordProtection as TeamDefaultDeploymentProtectionPasswordProtection?,
-    ssoProtection: identical(
-      ssoProtection,
-      sdkOmittedValue,
-    ) ? this.ssoProtection : ssoProtection as TeamDefaultDeploymentProtectionSsoProtection?,
-  );
+  }) =>
+      TeamDefaultDeploymentProtection(
+        passwordProtection: identical(
+          passwordProtection,
+          sdkOmittedValue,
+        )
+            ? this.passwordProtection
+            : passwordProtection
+                as TeamDefaultDeploymentProtectionPasswordProtection?,
+        ssoProtection: identical(
+          ssoProtection,
+          sdkOmittedValue,
+        )
+            ? this.ssoProtection
+            : ssoProtection as TeamDefaultDeploymentProtectionSsoProtection?,
+      );
 
   factory TeamDefaultDeploymentProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultDeploymentProtection(
-    passwordProtection: json['passwordProtection'] != null ? TeamDefaultDeploymentProtectionPasswordProtection.fromJson(
-      json['passwordProtection'] as Map<String, dynamic>
-    ) : null,
-    ssoProtection: json['ssoProtection'] != null ? TeamDefaultDeploymentProtectionSsoProtection.fromJson(
-      json['ssoProtection'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          TeamDefaultDeploymentProtection(
+            passwordProtection: json['passwordProtection'] != null
+                ? TeamDefaultDeploymentProtectionPasswordProtection.fromJson(
+                    json['passwordProtection'] as Map<String, dynamic>)
+                : null,
+            ssoProtection: json['ssoProtection'] != null
+                ? TeamDefaultDeploymentProtectionSsoProtection.fromJson(
+                    json['ssoProtection'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (passwordProtection case final value?) 'passwordProtection': value.toJson(),
-    if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
-  };
+        if (passwordProtection case final value?)
+          'passwordProtection': value.toJson(),
+        if (ssoProtection case final value?) 'ssoProtection': value.toJson(),
+      };
 }
 
 /// Default deployment expiration settings for this team
@@ -145,12 +186,16 @@ class TeamDefaultExpirationSettings implements SdkJsonModel {
   /// Minimum number of production deployments to keep for this project, even if they are over the production expiration
   /// limit.
   final double? deploymentsToKeep;
+
   /// Number of days to keep non-production deployments (mostly preview deployments) before soft deletion.
   final double? expirationDays;
+
   /// Number of days to keep canceled deployments before soft deletion.
   final double? expirationDaysCanceled;
+
   /// Number of days to keep errored deployments before soft deletion.
   final double? expirationDaysErrored;
+
   /// Number of days to keep production deployments before soft deletion.
   final double? expirationDaysProduction;
 
@@ -176,53 +221,74 @@ class TeamDefaultExpirationSettings implements SdkJsonModel {
     Object? expirationDaysCanceled = sdkOmittedValue,
     Object? expirationDaysErrored = sdkOmittedValue,
     Object? expirationDaysProduction = sdkOmittedValue,
-  }) => TeamDefaultExpirationSettings(
-    deploymentsToKeep: identical(
-      deploymentsToKeep,
-      sdkOmittedValue,
-    ) ? this.deploymentsToKeep : deploymentsToKeep as double?,
-    expirationDays: identical(expirationDays, sdkOmittedValue) ? this.expirationDays : expirationDays as double?,
-    expirationDaysCanceled: identical(
-      expirationDaysCanceled,
-      sdkOmittedValue,
-    ) ? this.expirationDaysCanceled : expirationDaysCanceled as double?,
-    expirationDaysErrored: identical(
-      expirationDaysErrored,
-      sdkOmittedValue,
-    ) ? this.expirationDaysErrored : expirationDaysErrored as double?,
-    expirationDaysProduction: identical(
-      expirationDaysProduction,
-      sdkOmittedValue,
-    ) ? this.expirationDaysProduction : expirationDaysProduction as double?,
-  );
+  }) =>
+      TeamDefaultExpirationSettings(
+        deploymentsToKeep: identical(
+          deploymentsToKeep,
+          sdkOmittedValue,
+        )
+            ? this.deploymentsToKeep
+            : deploymentsToKeep as double?,
+        expirationDays: identical(expirationDays, sdkOmittedValue)
+            ? this.expirationDays
+            : expirationDays as double?,
+        expirationDaysCanceled: identical(
+          expirationDaysCanceled,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysCanceled
+            : expirationDaysCanceled as double?,
+        expirationDaysErrored: identical(
+          expirationDaysErrored,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysErrored
+            : expirationDaysErrored as double?,
+        expirationDaysProduction: identical(
+          expirationDaysProduction,
+          sdkOmittedValue,
+        )
+            ? this.expirationDaysProduction
+            : expirationDaysProduction as double?,
+      );
 
   factory TeamDefaultExpirationSettings.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultExpirationSettings(
-    deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
-    expirationDays: (json['expirationDays'] as num?)?.toDouble(),
-    expirationDaysCanceled: (json['expirationDaysCanceled'] as num?)?.toDouble(),
-    expirationDaysErrored: (json['expirationDaysErrored'] as num?)?.toDouble(),
-    expirationDaysProduction: (json['expirationDaysProduction'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          TeamDefaultExpirationSettings(
+            deploymentsToKeep: (json['deploymentsToKeep'] as num?)?.toDouble(),
+            expirationDays: (json['expirationDays'] as num?)?.toDouble(),
+            expirationDaysCanceled:
+                (json['expirationDaysCanceled'] as num?)?.toDouble(),
+            expirationDaysErrored:
+                (json['expirationDaysErrored'] as num?)?.toDouble(),
+            expirationDaysProduction:
+                (json['expirationDaysProduction'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
-    if (expirationDays case final value?) 'expirationDays': value,
-    if (expirationDaysCanceled case final value?) 'expirationDaysCanceled': value,
-    if (expirationDaysErrored case final value?) 'expirationDaysErrored': value,
-    if (expirationDaysProduction case final value?) 'expirationDaysProduction': value,
-  };
+        if (deploymentsToKeep case final value?) 'deploymentsToKeep': value,
+        if (expirationDays case final value?) 'expirationDays': value,
+        if (expirationDaysCanceled case final value?)
+          'expirationDaysCanceled': value,
+        if (expirationDaysErrored case final value?)
+          'expirationDaysErrored': value,
+        if (expirationDaysProduction case final value?)
+          'expirationDaysProduction': value,
+      };
 }
 
 /// Default Passport configuration for new projects in this team.
 class TeamDefaultPassport implements SdkJsonModel {
   /// Default Passport configuration for new projects in this team.
   final String connectorId;
+
   /// Default Passport configuration for new projects in this team.
   final TeamDefaultPassportDeploymentType deploymentType;
 
-  const TeamDefaultPassport({required this.connectorId, required this.deploymentType});
+  const TeamDefaultPassport(
+      {required this.connectorId, required this.deploymentType});
 
   TeamDefaultPassport Function({
     String connectorId,
@@ -232,29 +298,39 @@ class TeamDefaultPassport implements SdkJsonModel {
   TeamDefaultPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => TeamDefaultPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as TeamDefaultPassportDeploymentType,
-  );
+  }) =>
+      TeamDefaultPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType as TeamDefaultPassportDeploymentType,
+      );
 
-  factory TeamDefaultPassport.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamDefaultPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: sdkRequired<TeamDefaultPassportDeploymentType>(
-      json['deploymentType'] != null
-        ? TeamDefaultPassportDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory TeamDefaultPassport.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: sdkRequired<TeamDefaultPassportDeploymentType>(
+              json['deploymentType'] != null
+                  ? TeamDefaultPassportDeploymentType.fromJson(
+                      json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    'deploymentType': deploymentType.toJson(),
-  };
+        'connectorId': connectorId,
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 /// Default job configuration applied to new projects created in this team.
@@ -264,23 +340,31 @@ class TeamDefaultProjectJobsFlagDefinitionsPresent implements SdkJsonModel {
 
   const TeamDefaultProjectJobsFlagDefinitionsPresent({required this.targets});
 
-  TeamDefaultProjectJobsFlagDefinitionsPresent Function({List<String> targets}) get copyWith => _copyWith;
+  TeamDefaultProjectJobsFlagDefinitionsPresent Function({List<String> targets})
+      get copyWith => _copyWith;
 
   TeamDefaultProjectJobsFlagDefinitionsPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => TeamDefaultProjectJobsFlagDefinitionsPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      TeamDefaultProjectJobsFlagDefinitionsPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory TeamDefaultProjectJobsFlagDefinitionsPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultProjectJobsFlagDefinitionsPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory TeamDefaultProjectJobsFlagDefinitionsPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultProjectJobsFlagDefinitionsPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 /// Default job configuration applied to new projects created in this team.
@@ -290,20 +374,29 @@ class TeamDefaultProjectJobsLint implements SdkJsonModel {
 
   const TeamDefaultProjectJobsLint({required this.targets});
 
-  TeamDefaultProjectJobsLint Function({List<String> targets}) get copyWith => _copyWith;
+  TeamDefaultProjectJobsLint Function({List<String> targets}) get copyWith =>
+      _copyWith;
 
-  TeamDefaultProjectJobsLint _copyWith({Object? targets = sdkOmittedValue}) => TeamDefaultProjectJobsLint(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+  TeamDefaultProjectJobsLint _copyWith({Object? targets = sdkOmittedValue}) =>
+      TeamDefaultProjectJobsLint(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory TeamDefaultProjectJobsLint.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamDefaultProjectJobsLint(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory TeamDefaultProjectJobsLint.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultProjectJobsLint(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 /// Default job configuration applied to new projects created in this team.
@@ -313,23 +406,31 @@ class TeamDefaultProjectJobsMfeConfigPresent implements SdkJsonModel {
 
   const TeamDefaultProjectJobsMfeConfigPresent({required this.targets});
 
-  TeamDefaultProjectJobsMfeConfigPresent Function({List<String> targets}) get copyWith => _copyWith;
+  TeamDefaultProjectJobsMfeConfigPresent Function({List<String> targets})
+      get copyWith => _copyWith;
 
   TeamDefaultProjectJobsMfeConfigPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => TeamDefaultProjectJobsMfeConfigPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      TeamDefaultProjectJobsMfeConfigPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory TeamDefaultProjectJobsMfeConfigPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultProjectJobsMfeConfigPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory TeamDefaultProjectJobsMfeConfigPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultProjectJobsMfeConfigPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 /// Default job configuration applied to new projects created in this team.
@@ -339,19 +440,28 @@ class TeamDefaultProjectJobsTypecheck implements SdkJsonModel {
 
   const TeamDefaultProjectJobsTypecheck({required this.targets});
 
-  TeamDefaultProjectJobsTypecheck Function({List<String> targets}) get copyWith => _copyWith;
+  TeamDefaultProjectJobsTypecheck Function({List<String> targets})
+      get copyWith => _copyWith;
 
-  TeamDefaultProjectJobsTypecheck _copyWith({Object? targets = sdkOmittedValue}) => TeamDefaultProjectJobsTypecheck(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+  TeamDefaultProjectJobsTypecheck _copyWith(
+          {Object? targets = sdkOmittedValue}) =>
+      TeamDefaultProjectJobsTypecheck(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
   factory TeamDefaultProjectJobsTypecheck.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDefaultProjectJobsTypecheck(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+      sdkKeepRawJson(
+          TeamDefaultProjectJobsTypecheck(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }

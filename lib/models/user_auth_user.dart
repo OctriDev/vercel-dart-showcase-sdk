@@ -8,33 +8,39 @@ class AuthUserAccountUpdateContextOrganization implements SdkJsonModel {
   final String name;
   final String slug;
 
-  const AuthUserAccountUpdateContextOrganization({required this.id, required this.name, required this.slug});
+  const AuthUserAccountUpdateContextOrganization(
+      {required this.id, required this.name, required this.slug});
 
-  AuthUserAccountUpdateContextOrganization Function({String id, String name, String slug}) get copyWith => _copyWith;
+  AuthUserAccountUpdateContextOrganization Function(
+      {String id, String name, String slug}) get copyWith => _copyWith;
 
   AuthUserAccountUpdateContextOrganization _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? slug = sdkOmittedValue,
-  }) => AuthUserAccountUpdateContextOrganization(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-  );
+  }) =>
+      AuthUserAccountUpdateContextOrganization(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+      );
 
-  factory AuthUserAccountUpdateContextOrganization.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserAccountUpdateContextOrganization(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-  ), json);
+  factory AuthUserAccountUpdateContextOrganization.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserAccountUpdateContextOrganization(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-    'slug': slug,
-  };
+        'id': id,
+        'name': name,
+        'slug': slug,
+      };
 }
 
 class AuthUserAccountUpdateContextManagedTeamsItem implements SdkJsonModel {
@@ -66,31 +72,41 @@ class AuthUserAccountUpdateContextManagedTeamsItem implements SdkJsonModel {
     Object? slug = sdkOmittedValue,
     Object? teamId = sdkOmittedValue,
     Object? workEmail = sdkOmittedValue,
-  }) => AuthUserAccountUpdateContextManagedTeamsItem(
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
-    workEmail: identical(workEmail, sdkOmittedValue) ? this.workEmail : workEmail as String,
-  );
+  }) =>
+      AuthUserAccountUpdateContextManagedTeamsItem(
+        avatar: identical(avatar, sdkOmittedValue)
+            ? this.avatar
+            : avatar as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        teamId:
+            identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+        workEmail: identical(workEmail, sdkOmittedValue)
+            ? this.workEmail
+            : workEmail as String,
+      );
 
-  factory AuthUserAccountUpdateContextManagedTeamsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserAccountUpdateContextManagedTeamsItem(
-    avatar: json['avatar'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
-    workEmail: sdkRequired<String>(json['workEmail'] as String?, 'workEmail'),
-  ), json);
+  factory AuthUserAccountUpdateContextManagedTeamsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserAccountUpdateContextManagedTeamsItem(
+            avatar: json['avatar'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+            workEmail:
+                sdkRequired<String>(json['workEmail'] as String?, 'workEmail'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'avatar': avatar,
-    'name': name,
-    'slug': slug,
-    'teamId': teamId,
-    'workEmail': workEmail,
-  };
+        'avatar': avatar,
+        'name': name,
+        'slug': slug,
+        'teamId': teamId,
+        'workEmail': workEmail,
+      };
 }
 
 /// Context for the Update Account screen. Present only when `isAccountUpdateRequired` is true. `managedTeams` is empty
@@ -121,53 +137,74 @@ class AuthUserAccountUpdateContext implements SdkJsonModel {
     Object? managedTeams = sdkOmittedValue,
     Object? organization = sdkOmittedValue,
     Object? verifiedEmuDomains = sdkOmittedValue,
-  }) => AuthUserAccountUpdateContext(
-    canOptOut: identical(
-      canOptOut,
-      sdkOmittedValue,
-    ) ? this.canOptOut : canOptOut as AuthUserAccountUpdateContextCanOptOut,
-    managedTeams: identical(
-      managedTeams,
-      sdkOmittedValue,
-    ) ? this.managedTeams : managedTeams as List<AuthUserAccountUpdateContextManagedTeamsItem>,
-    organization: identical(
-      organization,
-      sdkOmittedValue,
-    ) ? this.organization : organization as AuthUserAccountUpdateContextOrganization?,
-    verifiedEmuDomains: identical(
-      verifiedEmuDomains,
-      sdkOmittedValue,
-    ) ? this.verifiedEmuDomains : verifiedEmuDomains as List<String>,
-  );
+  }) =>
+      AuthUserAccountUpdateContext(
+        canOptOut: identical(
+          canOptOut,
+          sdkOmittedValue,
+        )
+            ? this.canOptOut
+            : canOptOut as AuthUserAccountUpdateContextCanOptOut,
+        managedTeams: identical(
+          managedTeams,
+          sdkOmittedValue,
+        )
+            ? this.managedTeams
+            : managedTeams
+                as List<AuthUserAccountUpdateContextManagedTeamsItem>,
+        organization: identical(
+          organization,
+          sdkOmittedValue,
+        )
+            ? this.organization
+            : organization as AuthUserAccountUpdateContextOrganization?,
+        verifiedEmuDomains: identical(
+          verifiedEmuDomains,
+          sdkOmittedValue,
+        )
+            ? this.verifiedEmuDomains
+            : verifiedEmuDomains as List<String>,
+      );
 
   factory AuthUserAccountUpdateContext.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserAccountUpdateContext(
-    canOptOut: sdkRequired<AuthUserAccountUpdateContextCanOptOut>(
-      json['canOptOut'] != null ? AuthUserAccountUpdateContextCanOptOut.fromJson(json['canOptOut'] as bool) : null,
-      'canOptOut',
-    ),
-    managedTeams: sdkRequired<List<AuthUserAccountUpdateContextManagedTeamsItem>>(
-      (json['managedTeams'] as List?)?.map(
-        (e) => AuthUserAccountUpdateContextManagedTeamsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'managedTeams',
-    ),
-    organization: json['organization'] != null ? AuthUserAccountUpdateContextOrganization.fromJson(
-      json['organization'] as Map<String, dynamic>
-    ) : null,
-    verifiedEmuDomains: sdkRequired<List<String>>(
-      (json['verifiedEmuDomains'] as List?)?.map((e) => e as String).toList(),
-      'verifiedEmuDomains',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          AuthUserAccountUpdateContext(
+            canOptOut: sdkRequired<AuthUserAccountUpdateContextCanOptOut>(
+              json['canOptOut'] != null
+                  ? AuthUserAccountUpdateContextCanOptOut.fromJson(
+                      json['canOptOut'] as bool)
+                  : null,
+              'canOptOut',
+            ),
+            managedTeams:
+                sdkRequired<List<AuthUserAccountUpdateContextManagedTeamsItem>>(
+              (json['managedTeams'] as List?)
+                  ?.map((e) =>
+                      AuthUserAccountUpdateContextManagedTeamsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'managedTeams',
+            ),
+            organization: json['organization'] != null
+                ? AuthUserAccountUpdateContextOrganization.fromJson(
+                    json['organization'] as Map<String, dynamic>)
+                : null,
+            verifiedEmuDomains: sdkRequired<List<String>>(
+              (json['verifiedEmuDomains'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'verifiedEmuDomains',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'canOptOut': canOptOut.toJson(),
-    'managedTeams': managedTeams.map((item) => item.toJson()).toList(),
-    if (organization case final value?) 'organization': value.toJson(),
-    'verifiedEmuDomains': verifiedEmuDomains,
-  };
+        'canOptOut': canOptOut.toJson(),
+        'managedTeams': managedTeams.map((item) => item.toJson()).toList(),
+        if (organization case final value?) 'organization': value.toJson(),
+        'verifiedEmuDomains': verifiedEmuDomains,
+      };
 }
 
 /// data cache settings
@@ -176,25 +213,36 @@ class AuthUserDataCache implements SdkJsonModel {
 
   const AuthUserDataCache({this.excessBillingEnabled});
 
-  AuthUserDataCache Function({AuthUserDataCacheExcessBillingEnabled? excessBillingEnabled}) get copyWith => _copyWith;
+  AuthUserDataCache Function(
+          {AuthUserDataCacheExcessBillingEnabled? excessBillingEnabled})
+      get copyWith => _copyWith;
 
-  AuthUserDataCache _copyWith({Object? excessBillingEnabled = sdkOmittedValue}) => AuthUserDataCache(
-    excessBillingEnabled: identical(
-      excessBillingEnabled,
-      sdkOmittedValue,
-    ) ? this.excessBillingEnabled : excessBillingEnabled as AuthUserDataCacheExcessBillingEnabled?,
-  );
+  AuthUserDataCache _copyWith(
+          {Object? excessBillingEnabled = sdkOmittedValue}) =>
+      AuthUserDataCache(
+        excessBillingEnabled: identical(
+          excessBillingEnabled,
+          sdkOmittedValue,
+        )
+            ? this.excessBillingEnabled
+            : excessBillingEnabled as AuthUserDataCacheExcessBillingEnabled?,
+      );
 
-  factory AuthUserDataCache.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserDataCache(
-    excessBillingEnabled: json['excessBillingEnabled'] != null
-      ? AuthUserDataCacheExcessBillingEnabled.fromJson(json['excessBillingEnabled'] as bool)
-      : null,
-  ), json);
+  factory AuthUserDataCache.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserDataCache(
+            excessBillingEnabled: json['excessBillingEnabled'] != null
+                ? AuthUserDataCacheExcessBillingEnabled.fromJson(
+                    json['excessBillingEnabled'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (excessBillingEnabled case final value?) 'excessBillingEnabled': value.toJson(),
-  };
+        if (excessBillingEnabled case final value?)
+          'excessBillingEnabled': value.toJson(),
+      };
 }
 
 /// Client-facing view of the `speedInsightsFree` ingestion block. The dashboard needs `blockReason` to tell usage
@@ -203,7 +251,8 @@ class AuthUserFeatureBlocksSpeedInsightsFree implements SdkJsonModel {
   final double? blockedFrom;
   final double? blockedUntil;
   final AuthUserFeatureBlocksSpeedInsightsFreeBlockReason blockReason;
-  final AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked isCurrentlyBlocked;
+  final AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked
+      isCurrentlyBlocked;
 
   const AuthUserFeatureBlocksSpeedInsightsFree({
     this.blockedFrom,
@@ -224,44 +273,61 @@ class AuthUserFeatureBlocksSpeedInsightsFree implements SdkJsonModel {
     Object? blockedUntil = sdkOmittedValue,
     Object? blockReason = sdkOmittedValue,
     Object? isCurrentlyBlocked = sdkOmittedValue,
-  }) => AuthUserFeatureBlocksSpeedInsightsFree(
-    blockedFrom: identical(blockedFrom, sdkOmittedValue) ? this.blockedFrom : blockedFrom as double?,
-    blockedUntil: identical(blockedUntil, sdkOmittedValue) ? this.blockedUntil : blockedUntil as double?,
-    blockReason: identical(
-      blockReason,
-      sdkOmittedValue,
-    ) ? this.blockReason : blockReason as AuthUserFeatureBlocksSpeedInsightsFreeBlockReason,
-    isCurrentlyBlocked: identical(
-      isCurrentlyBlocked,
-      sdkOmittedValue,
-    ) ? this.isCurrentlyBlocked : isCurrentlyBlocked as AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked,
-  );
+  }) =>
+      AuthUserFeatureBlocksSpeedInsightsFree(
+        blockedFrom: identical(blockedFrom, sdkOmittedValue)
+            ? this.blockedFrom
+            : blockedFrom as double?,
+        blockedUntil: identical(blockedUntil, sdkOmittedValue)
+            ? this.blockedUntil
+            : blockedUntil as double?,
+        blockReason: identical(
+          blockReason,
+          sdkOmittedValue,
+        )
+            ? this.blockReason
+            : blockReason as AuthUserFeatureBlocksSpeedInsightsFreeBlockReason,
+        isCurrentlyBlocked: identical(
+          isCurrentlyBlocked,
+          sdkOmittedValue,
+        )
+            ? this.isCurrentlyBlocked
+            : isCurrentlyBlocked
+                as AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked,
+      );
 
-  factory AuthUserFeatureBlocksSpeedInsightsFree.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserFeatureBlocksSpeedInsightsFree(
-    blockedFrom: (json['blockedFrom'] as num?)?.toDouble(),
-    blockedUntil: (json['blockedUntil'] as num?)?.toDouble(),
-    blockReason: sdkRequired<AuthUserFeatureBlocksSpeedInsightsFreeBlockReason>(
-      json['blockReason'] != null
-        ? AuthUserFeatureBlocksSpeedInsightsFreeBlockReason.fromJson(json['blockReason'] as String)
-        : null,
-      'blockReason',
-    ),
-    isCurrentlyBlocked: sdkRequired<AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked>(
-      json['isCurrentlyBlocked'] != null
-        ? AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked.fromJson(json['isCurrentlyBlocked'] as bool)
-        : null,
-      'isCurrentlyBlocked',
-    ),
-  ), json);
+  factory AuthUserFeatureBlocksSpeedInsightsFree.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserFeatureBlocksSpeedInsightsFree(
+            blockedFrom: (json['blockedFrom'] as num?)?.toDouble(),
+            blockedUntil: (json['blockedUntil'] as num?)?.toDouble(),
+            blockReason:
+                sdkRequired<AuthUserFeatureBlocksSpeedInsightsFreeBlockReason>(
+              json['blockReason'] != null
+                  ? AuthUserFeatureBlocksSpeedInsightsFreeBlockReason.fromJson(
+                      json['blockReason'] as String)
+                  : null,
+              'blockReason',
+            ),
+            isCurrentlyBlocked: sdkRequired<
+                AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked>(
+              json['isCurrentlyBlocked'] != null
+                  ? AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked
+                      .fromJson(json['isCurrentlyBlocked'] as bool)
+                  : null,
+              'isCurrentlyBlocked',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blockedFrom case final value?) 'blockedFrom': value,
-    if (blockedUntil case final value?) 'blockedUntil': value,
-    'blockReason': blockReason.toJson(),
-    'isCurrentlyBlocked': isCurrentlyBlocked.toJson(),
-  };
+        if (blockedFrom case final value?) 'blockedFrom': value,
+        if (blockedUntil case final value?) 'blockedUntil': value,
+        'blockReason': blockReason.toJson(),
+        'isCurrentlyBlocked': isCurrentlyBlocked.toJson(),
+      };
 }
 
 class AuthUserFeatureBlocksWebAnalytics implements SdkJsonModel {
@@ -269,7 +335,8 @@ class AuthUserFeatureBlocksWebAnalytics implements SdkJsonModel {
   final double? blockedUntil;
   final AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked isCurrentlyBlocked;
 
-  const AuthUserFeatureBlocksWebAnalytics({this.blockedFrom, this.blockedUntil, required this.isCurrentlyBlocked});
+  const AuthUserFeatureBlocksWebAnalytics(
+      {this.blockedFrom, this.blockedUntil, required this.isCurrentlyBlocked});
 
   AuthUserFeatureBlocksWebAnalytics Function({
     double? blockedFrom,
@@ -281,33 +348,46 @@ class AuthUserFeatureBlocksWebAnalytics implements SdkJsonModel {
     Object? blockedFrom = sdkOmittedValue,
     Object? blockedUntil = sdkOmittedValue,
     Object? isCurrentlyBlocked = sdkOmittedValue,
-  }) => AuthUserFeatureBlocksWebAnalytics(
-    blockedFrom: identical(blockedFrom, sdkOmittedValue) ? this.blockedFrom : blockedFrom as double?,
-    blockedUntil: identical(blockedUntil, sdkOmittedValue) ? this.blockedUntil : blockedUntil as double?,
-    isCurrentlyBlocked: identical(
-      isCurrentlyBlocked,
-      sdkOmittedValue,
-    ) ? this.isCurrentlyBlocked : isCurrentlyBlocked as AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked,
-  );
+  }) =>
+      AuthUserFeatureBlocksWebAnalytics(
+        blockedFrom: identical(blockedFrom, sdkOmittedValue)
+            ? this.blockedFrom
+            : blockedFrom as double?,
+        blockedUntil: identical(blockedUntil, sdkOmittedValue)
+            ? this.blockedUntil
+            : blockedUntil as double?,
+        isCurrentlyBlocked: identical(
+          isCurrentlyBlocked,
+          sdkOmittedValue,
+        )
+            ? this.isCurrentlyBlocked
+            : isCurrentlyBlocked
+                as AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked,
+      );
 
-  factory AuthUserFeatureBlocksWebAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserFeatureBlocksWebAnalytics(
-    blockedFrom: (json['blockedFrom'] as num?)?.toDouble(),
-    blockedUntil: (json['blockedUntil'] as num?)?.toDouble(),
-    isCurrentlyBlocked: sdkRequired<AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked>(
-      json['isCurrentlyBlocked'] != null
-        ? AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked.fromJson(json['isCurrentlyBlocked'] as bool)
-        : null,
-      'isCurrentlyBlocked',
-    ),
-  ), json);
+  factory AuthUserFeatureBlocksWebAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserFeatureBlocksWebAnalytics(
+            blockedFrom: (json['blockedFrom'] as num?)?.toDouble(),
+            blockedUntil: (json['blockedUntil'] as num?)?.toDouble(),
+            isCurrentlyBlocked: sdkRequired<
+                AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked>(
+              json['isCurrentlyBlocked'] != null
+                  ? AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked
+                      .fromJson(json['isCurrentlyBlocked'] as bool)
+                  : null,
+              'isCurrentlyBlocked',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (blockedFrom case final value?) 'blockedFrom': value,
-    if (blockedUntil case final value?) 'blockedUntil': value,
-    'isCurrentlyBlocked': isCurrentlyBlocked.toJson(),
-  };
+        if (blockedFrom case final value?) 'blockedFrom': value,
+        if (blockedUntil case final value?) 'blockedUntil': value,
+        'isCurrentlyBlocked': isCurrentlyBlocked.toJson(),
+      };
 }
 
 /// Feature blocks for the user
@@ -327,31 +407,42 @@ class AuthUserFeatureBlocks implements SdkJsonModel {
   AuthUserFeatureBlocks _copyWith({
     Object? speedInsightsFree = sdkOmittedValue,
     Object? webAnalytics = sdkOmittedValue,
-  }) => AuthUserFeatureBlocks(
-    speedInsightsFree: identical(
-      speedInsightsFree,
-      sdkOmittedValue,
-    ) ? this.speedInsightsFree : speedInsightsFree as AuthUserFeatureBlocksSpeedInsightsFree?,
-    webAnalytics: identical(
-      webAnalytics,
-      sdkOmittedValue,
-    ) ? this.webAnalytics : webAnalytics as AuthUserFeatureBlocksWebAnalytics?,
-  );
+  }) =>
+      AuthUserFeatureBlocks(
+        speedInsightsFree: identical(
+          speedInsightsFree,
+          sdkOmittedValue,
+        )
+            ? this.speedInsightsFree
+            : speedInsightsFree as AuthUserFeatureBlocksSpeedInsightsFree?,
+        webAnalytics: identical(
+          webAnalytics,
+          sdkOmittedValue,
+        )
+            ? this.webAnalytics
+            : webAnalytics as AuthUserFeatureBlocksWebAnalytics?,
+      );
 
-  factory AuthUserFeatureBlocks.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserFeatureBlocks(
-    speedInsightsFree: json['speedInsightsFree'] != null ? AuthUserFeatureBlocksSpeedInsightsFree.fromJson(
-      json['speedInsightsFree'] as Map<String, dynamic>
-    ) : null,
-    webAnalytics: json['webAnalytics'] != null ? AuthUserFeatureBlocksWebAnalytics.fromJson(
-      json['webAnalytics'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory AuthUserFeatureBlocks.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserFeatureBlocks(
+            speedInsightsFree: json['speedInsightsFree'] != null
+                ? AuthUserFeatureBlocksSpeedInsightsFree.fromJson(
+                    json['speedInsightsFree'] as Map<String, dynamic>)
+                : null,
+            webAnalytics: json['webAnalytics'] != null
+                ? AuthUserFeatureBlocksWebAnalytics.fromJson(
+                    json['webAnalytics'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (speedInsightsFree case final value?) 'speedInsightsFree': value.toJson(),
-    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
-  };
+        if (speedInsightsFree case final value?)
+          'speedInsightsFree': value.toJson(),
+        if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+      };
 }
 
 /// remote caching settings
@@ -360,20 +451,29 @@ class AuthUserRemoteCaching implements SdkJsonModel {
 
   const AuthUserRemoteCaching({this.enabled});
 
-  AuthUserRemoteCaching Function({AuthUserRemoteCachingEnabled? enabled}) get copyWith => _copyWith;
+  AuthUserRemoteCaching Function({AuthUserRemoteCachingEnabled? enabled})
+      get copyWith => _copyWith;
 
-  AuthUserRemoteCaching _copyWith({Object? enabled = sdkOmittedValue}) => AuthUserRemoteCaching(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as AuthUserRemoteCachingEnabled?,
-  );
+  AuthUserRemoteCaching _copyWith({Object? enabled = sdkOmittedValue}) =>
+      AuthUserRemoteCaching(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as AuthUserRemoteCachingEnabled?,
+      );
 
-  factory AuthUserRemoteCaching.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserRemoteCaching(
-    enabled: json['enabled'] != null ? AuthUserRemoteCachingEnabled.fromJson(json['enabled'] as bool) : null,
-  ), json);
+  factory AuthUserRemoteCaching.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserRemoteCaching(
+            enabled: json['enabled'] != null
+                ? AuthUserRemoteCachingEnabled.fromJson(json['enabled'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+      };
 }
 
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
@@ -383,30 +483,37 @@ class AuthUserResourceConfigBuildEntitlements implements SdkJsonModel {
 
   const AuthUserResourceConfigBuildEntitlements({this.enhancedBuilds});
 
-  AuthUserResourceConfigBuildEntitlements Function({
-    AuthUserResourceConfigBuildEntitlementsEnhancedBuilds? enhancedBuilds
-  }) get copyWith => _copyWith;
+  AuthUserResourceConfigBuildEntitlements Function(
+      {AuthUserResourceConfigBuildEntitlementsEnhancedBuilds?
+          enhancedBuilds}) get copyWith => _copyWith;
 
-  AuthUserResourceConfigBuildEntitlements _copyWith({
-    Object? enhancedBuilds = sdkOmittedValue
-  }) => AuthUserResourceConfigBuildEntitlements(
-    enhancedBuilds: identical(
-      enhancedBuilds,
-      sdkOmittedValue,
-    ) ? this.enhancedBuilds : enhancedBuilds as AuthUserResourceConfigBuildEntitlementsEnhancedBuilds?,
-  );
+  AuthUserResourceConfigBuildEntitlements _copyWith(
+          {Object? enhancedBuilds = sdkOmittedValue}) =>
+      AuthUserResourceConfigBuildEntitlements(
+        enhancedBuilds: identical(
+          enhancedBuilds,
+          sdkOmittedValue,
+        )
+            ? this.enhancedBuilds
+            : enhancedBuilds
+                as AuthUserResourceConfigBuildEntitlementsEnhancedBuilds?,
+      );
 
-  factory AuthUserResourceConfigBuildEntitlements.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserResourceConfigBuildEntitlements(
-    enhancedBuilds: json['enhancedBuilds'] != null
-      ? AuthUserResourceConfigBuildEntitlementsEnhancedBuilds.fromJson(json['enhancedBuilds'] as bool)
-      : null,
-  ), json);
+  factory AuthUserResourceConfigBuildEntitlements.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserResourceConfigBuildEntitlements(
+            enhancedBuilds: json['enhancedBuilds'] != null
+                ? AuthUserResourceConfigBuildEntitlementsEnhancedBuilds
+                    .fromJson(json['enhancedBuilds'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enhancedBuilds case final value?) 'enhancedBuilds': value.toJson(),
-  };
+        if (enhancedBuilds case final value?) 'enhancedBuilds': value.toJson(),
+      };
 }
 
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
@@ -416,28 +523,34 @@ class AuthUserResourceConfigBuildQueue implements SdkJsonModel {
 
   const AuthUserResourceConfigBuildQueue({this.configuration});
 
-  AuthUserResourceConfigBuildQueue Function({
-    AuthUserResourceConfigBuildQueueConfiguration? configuration
-  }) get copyWith => _copyWith;
+  AuthUserResourceConfigBuildQueue Function(
+          {AuthUserResourceConfigBuildQueueConfiguration? configuration})
+      get copyWith => _copyWith;
 
   AuthUserResourceConfigBuildQueue _copyWith(
-    {Object? configuration = sdkOmittedValue}
-  ) => AuthUserResourceConfigBuildQueue(
-    configuration: identical(
-      configuration,
-      sdkOmittedValue,
-    ) ? this.configuration : configuration as AuthUserResourceConfigBuildQueueConfiguration?,
-  );
+          {Object? configuration = sdkOmittedValue}) =>
+      AuthUserResourceConfigBuildQueue(
+        configuration: identical(
+          configuration,
+          sdkOmittedValue,
+        )
+            ? this.configuration
+            : configuration as AuthUserResourceConfigBuildQueueConfiguration?,
+      );
 
-  factory AuthUserResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AuthUserResourceConfigBuildQueue(
-    configuration: json['configuration'] != null
-      ? AuthUserResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
-      : null,
-  ), json);
+  factory AuthUserResourceConfigBuildQueue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AuthUserResourceConfigBuildQueue(
+            configuration: json['configuration'] != null
+                ? AuthUserResourceConfigBuildQueueConfiguration.fromJson(
+                    json['configuration'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuration case final value?) 'configuration': value.toJson(),
-  };
+        if (configuration case final value?) 'configuration': value.toJson(),
+      };
 }

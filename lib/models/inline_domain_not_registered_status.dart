@@ -5,108 +5,123 @@ part of 'inline.dart';
 
 // Inline operation models
 final class DomainNotRegisteredStatus {
-
   final int value;
 
   const DomainNotRegisteredStatus._(this.value);
 
-  factory DomainNotRegisteredStatus.fromJson(int value) => DomainNotRegisteredStatus._(value);
+  factory DomainNotRegisteredStatus.fromJson(int value) =>
+      DomainNotRegisteredStatus._(value);
 
   static const v400 = DomainNotRegisteredStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DomainNotRegisteredStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DomainNotRegisteredStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DomainNotRenewableCode {
-
   final String value;
 
   const DomainNotRenewableCode._(this.value);
 
-  factory DomainNotRenewableCode.fromJson(String value) => DomainNotRenewableCode._(value);
+  factory DomainNotRenewableCode.fromJson(String value) =>
+      DomainNotRenewableCode._(value);
 
-  static const domainNotRenewable = DomainNotRenewableCode._('domain_not_renewable');
+  static const domainNotRenewable =
+      DomainNotRenewableCode._('domain_not_renewable');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DomainNotRenewableCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DomainNotRenewableCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DomainNotRenewableStatus {
-
   final int value;
 
   const DomainNotRenewableStatus._(this.value);
 
-  factory DomainNotRenewableStatus.fromJson(int value) => DomainNotRenewableStatus._(value);
+  factory DomainNotRenewableStatus.fromJson(int value) =>
+      DomainNotRenewableStatus._(value);
 
   static const v400 = DomainNotRenewableStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DomainNotRenewableStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DomainNotRenewableStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DomainTooShortCode {
-
   final String value;
 
   const DomainTooShortCode._(this.value);
 
-  factory DomainTooShortCode.fromJson(String value) => DomainTooShortCode._(value);
+  factory DomainTooShortCode.fromJson(String value) =>
+      DomainTooShortCode._(value);
 
   static const domainTooShort = DomainTooShortCode._('domain_too_short');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DomainTooShortCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DomainTooShortCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DomainTooShortStatus {
-
   final int value;
 
   const DomainTooShortStatus._(this.value);
 
-  factory DomainTooShortStatus.fromJson(int value) => DomainTooShortStatus._(value);
+  factory DomainTooShortStatus.fromJson(int value) =>
+      DomainTooShortStatus._(value);
 
   static const v400 = DomainTooShortStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DomainTooShortStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DomainTooShortStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this drive is managed by v0 on the customer's behalf.
 final class DriveV0 {
-
   final bool value;
 
   const DriveV0._(this.value);
@@ -118,52 +133,60 @@ final class DriveV0 {
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DriveV0 && other.value == value;
+  @override
+  bool operator ==(Object other) => other is DriveV0 && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DuplicateDomainsCode {
-
   final String value;
 
   const DuplicateDomainsCode._(this.value);
 
-  factory DuplicateDomainsCode.fromJson(String value) => DuplicateDomainsCode._(value);
+  factory DuplicateDomainsCode.fromJson(String value) =>
+      DuplicateDomainsCode._(value);
 
   static const duplicateDomains = DuplicateDomainsCode._('duplicate_domains');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DuplicateDomainsCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DuplicateDomainsCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DuplicateDomainsStatus {
-
   final int value;
 
   const DuplicateDomainsStatus._(this.value);
 
-  factory DuplicateDomainsStatus.fromJson(int value) => DuplicateDomainsStatus._(value);
+  factory DuplicateDomainsStatus.fromJson(int value) =>
+      DuplicateDomainsStatus._(value);
 
   static const v400 = DuplicateDomainsStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DuplicateDomainsStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DuplicateDomainsStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum EditProjectEnvResponseContentHintRedisUrlType {
@@ -171,14 +194,18 @@ enum EditProjectEnvResponseContentHintRedisUrlType {
 
   static EditProjectEnvResponseContentHintRedisUrlType fromJson(String value) {
     switch (value) {
-      case 'redis-url': return EditProjectEnvResponseContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError('Unknown EditProjectEnvResponseContentHintRedisUrlType: $value');
+      case 'redis-url':
+        return EditProjectEnvResponseContentHintRedisUrlType.redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown EditProjectEnvResponseContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case EditProjectEnvResponseContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case EditProjectEnvResponseContentHintRedisUrlType.redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -189,16 +216,22 @@ enum EditProjectEnvResponseContentHintRedisUrlType {
 enum EditProjectEnvResponseContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static EditProjectEnvResponseContentHintRedisRestApiUrlType fromJson(String value) {
+  static EditProjectEnvResponseContentHintRedisRestApiUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-rest-api-url': return EditProjectEnvResponseContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError('Unknown EditProjectEnvResponseContentHintRedisRestApiUrlType: $value');
+      case 'redis-rest-api-url':
+        return EditProjectEnvResponseContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown EditProjectEnvResponseContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case EditProjectEnvResponseContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case EditProjectEnvResponseContentHintRedisRestApiUrlType.redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -209,16 +242,21 @@ enum EditProjectEnvResponseContentHintRedisRestApiUrlType {
 enum EditProjectEnvResponseContentHintPostgresUserType {
   postgresUser;
 
-  static EditProjectEnvResponseContentHintPostgresUserType fromJson(String value) {
+  static EditProjectEnvResponseContentHintPostgresUserType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-user': return EditProjectEnvResponseContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown EditProjectEnvResponseContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return EditProjectEnvResponseContentHintPostgresUserType.postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown EditProjectEnvResponseContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case EditProjectEnvResponseContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case EditProjectEnvResponseContentHintPostgresUserType.postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -229,16 +267,21 @@ enum EditProjectEnvResponseContentHintPostgresUserType {
 enum EditProjectEnvResponseContentHintPostgresHostType {
   postgresHost;
 
-  static EditProjectEnvResponseContentHintPostgresHostType fromJson(String value) {
+  static EditProjectEnvResponseContentHintPostgresHostType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-host': return EditProjectEnvResponseContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown EditProjectEnvResponseContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return EditProjectEnvResponseContentHintPostgresHostType.postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown EditProjectEnvResponseContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case EditProjectEnvResponseContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case EditProjectEnvResponseContentHintPostgresHostType.postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -249,16 +292,23 @@ enum EditProjectEnvResponseContentHintPostgresHostType {
 enum EditProjectEnvResponseContentHintPostgresPasswordType {
   postgresPassword;
 
-  static EditProjectEnvResponseContentHintPostgresPasswordType fromJson(String value) {
+  static EditProjectEnvResponseContentHintPostgresPasswordType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-password': return EditProjectEnvResponseContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError('Unknown EditProjectEnvResponseContentHintPostgresPasswordType: $value');
+      case 'postgres-password':
+        return EditProjectEnvResponseContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown EditProjectEnvResponseContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case EditProjectEnvResponseContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case EditProjectEnvResponseContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -269,16 +319,23 @@ enum EditProjectEnvResponseContentHintPostgresPasswordType {
 enum EditProjectEnvResponseContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static EditProjectEnvResponseContentHintPostgresDatabaseType fromJson(String value) {
+  static EditProjectEnvResponseContentHintPostgresDatabaseType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-database': return EditProjectEnvResponseContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError('Unknown EditProjectEnvResponseContentHintPostgresDatabaseType: $value');
+      case 'postgres-database':
+        return EditProjectEnvResponseContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown EditProjectEnvResponseContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case EditProjectEnvResponseContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case EditProjectEnvResponseContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 

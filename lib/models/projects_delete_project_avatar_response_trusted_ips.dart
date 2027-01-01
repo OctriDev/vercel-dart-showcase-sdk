@@ -3,11 +3,13 @@
 
 part of 'projects_delete.dart';
 
-class DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
+class DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem
+    implements SdkJsonModel {
   final String? note;
   final String value;
 
-  const DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem({this.note, required this.value});
+  const DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
+      {this.note, required this.value});
 
   DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem Function({
     String? note,
@@ -17,28 +19,36 @@ class DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem implements
   DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
-class DeleteProjectAvatarResponseTrustedIpsWithAddresses implements SdkJsonModel {
-  final List<DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem> addresses;
-  final DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType deploymentType;
-  final DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode protectionMode;
+class DeleteProjectAvatarResponseTrustedIpsWithAddresses
+    implements SdkJsonModel {
+  final List<DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>
+      addresses;
+  final DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType
+      deploymentType;
+  final DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode
+      protectionMode;
 
   const DeleteProjectAvatarResponseTrustedIpsWithAddresses({
     required this.addresses,
@@ -47,123 +57,163 @@ class DeleteProjectAvatarResponseTrustedIpsWithAddresses implements SdkJsonModel
   });
 
   DeleteProjectAvatarResponseTrustedIpsWithAddresses Function({
-    List<DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem> addresses,
-    DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType deploymentType,
-    DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode protectionMode,
+    List<DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>
+        addresses,
+    DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType
+        deploymentType,
+    DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode
+        protectionMode,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseTrustedIpsWithAddresses _copyWith({
     Object? addresses = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
     Object? protectionMode = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseTrustedIpsWithAddresses(
-    addresses: identical(
-      addresses,
-      sdkOmittedValue,
-    ) ? this.addresses : addresses as List<DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType,
-    protectionMode: identical(
-      protectionMode,
-      sdkOmittedValue,
-    ) ? this.protectionMode : protectionMode as DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode,
-  );
+  }) =>
+      DeleteProjectAvatarResponseTrustedIpsWithAddresses(
+        addresses: identical(
+          addresses,
+          sdkOmittedValue,
+        )
+            ? this.addresses
+            : addresses as List<
+                DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType,
+        protectionMode: identical(
+          protectionMode,
+          sdkOmittedValue,
+        )
+            ? this.protectionMode
+            : protectionMode
+                as DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode,
+      );
 
-  factory DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseTrustedIpsWithAddresses(
-    addresses: sdkRequired<List<DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>>(
-      (json['addresses'] as List?)?.map(
-        (e) => DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'addresses',
-    ),
-    deploymentType: sdkRequired<DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType>(
-      json['deploymentType'] != null
-        ? DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-    protectionMode: sdkRequired<DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode>(
-      json['protectionMode'] != null
-        ? DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode.fromJson(json['protectionMode'] as String)
-        : null,
-      'protectionMode',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseTrustedIpsWithAddresses(
+            addresses: sdkRequired<
+                List<
+                    DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem>>(
+              (json['addresses'] as List?)
+                  ?.map((e) =>
+                      DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'addresses',
+            ),
+            deploymentType: sdkRequired<
+                DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType>(
+              json['deploymentType'] != null
+                  ? DeleteProjectAvatarResponseTrustedIpsWithAddressesDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+            protectionMode: sdkRequired<
+                DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode>(
+              json['protectionMode'] != null
+                  ? DeleteProjectAvatarResponseTrustedIpsWithAddressesProtectionMode
+                      .fromJson(json['protectionMode'] as String)
+                  : null,
+              'protectionMode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'addresses': addresses.map((item) => item.toJson()).toList(),
-    'deploymentType': deploymentType.toJson(),
-    'protectionMode': protectionMode.toJson(),
-  };
+        'addresses': addresses.map((item) => item.toJson()).toList(),
+        'deploymentType': deploymentType.toJson(),
+        'protectionMode': protectionMode.toJson(),
+      };
 }
 
-class DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType implements SdkJsonModel {
-  final DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType;
+class DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType
+    implements SdkJsonModel {
+  final DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+      deploymentType;
 
-  const DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType({required this.deploymentType});
+  const DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
+      {required this.deploymentType});
 
-  DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType Function({
-    DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType Function(
+      {DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+          deploymentType}) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
-  );
+  DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType,
+      );
 
-  factory DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
-    deploymentType: sdkRequired<DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
-      json['deploymentType'] != null
-        ? DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType(
+            deploymentType: sdkRequired<
+                DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType>(
+              json['deploymentType'] != null
+                  ? DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 sealed class DeleteProjectAvatarResponseTrustedIps extends SdkUnion {
   const DeleteProjectAvatarResponseTrustedIps();
   factory DeleteProjectAvatarResponseTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<DeleteProjectAvatarResponseTrustedIps>(json, [
+      final closest =
+          sdkClosestMember<DeleteProjectAvatarResponseTrustedIps>(json, [
         () => DeleteProjectAvatarResponseTrustedIpsWithAddressesModel(
-          DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json)),
         () => DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(
-          DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(json)
-        ),
+            DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseTrustedIps");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseTrustedIps");
   }
 }
 
-final class DeleteProjectAvatarResponseTrustedIpsWithAddressesModel extends DeleteProjectAvatarResponseTrustedIps {
+final class DeleteProjectAvatarResponseTrustedIpsWithAddressesModel
+    extends DeleteProjectAvatarResponseTrustedIps {
   final DeleteProjectAvatarResponseTrustedIpsWithAddresses value;
   const DeleteProjectAvatarResponseTrustedIpsWithAddressesModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel
-  extends DeleteProjectAvatarResponseTrustedIps {
+    extends DeleteProjectAvatarResponseTrustedIps {
   final DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType value;
-  const DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

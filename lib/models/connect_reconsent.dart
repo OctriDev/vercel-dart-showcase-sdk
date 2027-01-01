@@ -10,21 +10,30 @@ class ConnectReconsent implements SdkJsonModel {
 
   const ConnectReconsent({required this.scope});
 
-  ConnectReconsent Function({ConnectReconsentScope scope}) get copyWith => _copyWith;
+  ConnectReconsent Function({ConnectReconsentScope scope}) get copyWith =>
+      _copyWith;
 
-  ConnectReconsent _copyWith({Object? scope = sdkOmittedValue}) => ConnectReconsent(
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as ConnectReconsentScope,
-  );
+  ConnectReconsent _copyWith({Object? scope = sdkOmittedValue}) =>
+      ConnectReconsent(
+        scope: identical(scope, sdkOmittedValue)
+            ? this.scope
+            : scope as ConnectReconsentScope,
+      );
 
-  factory ConnectReconsent.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ConnectReconsent(
-    scope: sdkRequired<ConnectReconsentScope>(
-      json['scope'] != null ? ConnectReconsentScope.fromJson(json['scope'] as String) : null,
-      'scope',
-    ),
-  ), json);
+  factory ConnectReconsent.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectReconsent(
+            scope: sdkRequired<ConnectReconsentScope>(
+              json['scope'] != null
+                  ? ConnectReconsentScope.fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'scope': scope.toJson(),
-  };
+        'scope': scope.toJson(),
+      };
 }

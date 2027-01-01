@@ -9,7 +9,8 @@ class TooManyDomains implements SdkJsonModel {
   final TooManyDomainsCode code;
   final String message;
 
-  const TooManyDomains({required this.status, required this.code, required this.message});
+  const TooManyDomains(
+      {required this.status, required this.code, required this.message});
 
   TooManyDomains Function({
     TooManyDomainsStatus status,
@@ -21,30 +22,43 @@ class TooManyDomains implements SdkJsonModel {
     Object? status = sdkOmittedValue,
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => TooManyDomains(
-    status: identical(status, sdkOmittedValue) ? this.status : status as TooManyDomainsStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as TooManyDomainsCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      TooManyDomains(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as TooManyDomainsStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as TooManyDomainsCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory TooManyDomains.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TooManyDomains(
-    status: sdkRequired<TooManyDomainsStatus>(
-      json['status'] != null ? TooManyDomainsStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<TooManyDomainsCode>(
-      json['code'] != null ? TooManyDomainsCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory TooManyDomains.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TooManyDomains(
+        status: sdkRequired<TooManyDomainsStatus>(
+          json['status'] != null
+              ? TooManyDomainsStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<TooManyDomainsCode>(
+          json['code'] != null
+              ? TooManyDomainsCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+      };
 }
 
 class TooManyRequestsRetryAfter implements SdkJsonModel {
@@ -53,26 +67,32 @@ class TooManyRequestsRetryAfter implements SdkJsonModel {
 
   const TooManyRequestsRetryAfter({required this.value, required this.str});
 
-  TooManyRequestsRetryAfter Function({double value, String str}) get copyWith => _copyWith;
+  TooManyRequestsRetryAfter Function({double value, String str}) get copyWith =>
+      _copyWith;
 
   TooManyRequestsRetryAfter _copyWith({
     Object? value = sdkOmittedValue,
     Object? str = sdkOmittedValue,
-  }) => TooManyRequestsRetryAfter(
-    value: identical(value, sdkOmittedValue) ? this.value : value as double,
-    str: identical(str, sdkOmittedValue) ? this.str : str as String,
-  );
+  }) =>
+      TooManyRequestsRetryAfter(
+        value: identical(value, sdkOmittedValue) ? this.value : value as double,
+        str: identical(str, sdkOmittedValue) ? this.str : str as String,
+      );
 
-  factory TooManyRequestsRetryAfter.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TooManyRequestsRetryAfter(
-    value: sdkRequired<double>((json['value'] as num?)?.toDouble(), 'value'),
-    str: sdkRequired<String>(json['str'] as String?, 'str'),
-  ), json);
+  factory TooManyRequestsRetryAfter.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TooManyRequestsRetryAfter(
+            value: sdkRequired<double>(
+                (json['value'] as num?)?.toDouble(), 'value'),
+            str: sdkRequired<String>(json['str'] as String?, 'str'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    'str': str,
-  };
+        'value': value,
+        'str': str,
+      };
 }
 
 class TooManyRequestsLimit implements SdkJsonModel {
@@ -80,32 +100,43 @@ class TooManyRequestsLimit implements SdkJsonModel {
   final double remaining;
   final double reset;
 
-  const TooManyRequestsLimit({required this.total, required this.remaining, required this.reset});
+  const TooManyRequestsLimit(
+      {required this.total, required this.remaining, required this.reset});
 
-  TooManyRequestsLimit Function({double total, double remaining, double reset}) get copyWith => _copyWith;
+  TooManyRequestsLimit Function({double total, double remaining, double reset})
+      get copyWith => _copyWith;
 
   TooManyRequestsLimit _copyWith({
     Object? total = sdkOmittedValue,
     Object? remaining = sdkOmittedValue,
     Object? reset = sdkOmittedValue,
-  }) => TooManyRequestsLimit(
-    total: identical(total, sdkOmittedValue) ? this.total : total as double,
-    remaining: identical(remaining, sdkOmittedValue) ? this.remaining : remaining as double,
-    reset: identical(reset, sdkOmittedValue) ? this.reset : reset as double,
-  );
+  }) =>
+      TooManyRequestsLimit(
+        total: identical(total, sdkOmittedValue) ? this.total : total as double,
+        remaining: identical(remaining, sdkOmittedValue)
+            ? this.remaining
+            : remaining as double,
+        reset: identical(reset, sdkOmittedValue) ? this.reset : reset as double,
+      );
 
-  factory TooManyRequestsLimit.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TooManyRequestsLimit(
-    total: sdkRequired<double>((json['total'] as num?)?.toDouble(), 'total'),
-    remaining: sdkRequired<double>((json['remaining'] as num?)?.toDouble(), 'remaining'),
-    reset: sdkRequired<double>((json['reset'] as num?)?.toDouble(), 'reset'),
-  ), json);
+  factory TooManyRequestsLimit.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TooManyRequestsLimit(
+            total: sdkRequired<double>(
+                (json['total'] as num?)?.toDouble(), 'total'),
+            remaining: sdkRequired<double>(
+                (json['remaining'] as num?)?.toDouble(), 'remaining'),
+            reset: sdkRequired<double>(
+                (json['reset'] as num?)?.toDouble(), 'reset'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'total': total,
-    'remaining': remaining,
-    'reset': reset,
-  };
+        'total': total,
+        'remaining': remaining,
+        'reset': reset,
+      };
 }
 
 class TooManyRequests implements SdkJsonModel {
@@ -137,42 +168,63 @@ class TooManyRequests implements SdkJsonModel {
     Object? message = sdkOmittedValue,
     Object? retryAfter = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
-  }) => TooManyRequests(
-    status: identical(status, sdkOmittedValue) ? this.status : status as TooManyRequestsStatus,
-    code: identical(code, sdkOmittedValue) ? this.code : code as TooManyRequestsCode,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    retryAfter: identical(retryAfter, sdkOmittedValue) ? this.retryAfter : retryAfter as TooManyRequestsRetryAfter,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as TooManyRequestsLimit,
-  );
+  }) =>
+      TooManyRequests(
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as TooManyRequestsStatus,
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as TooManyRequestsCode,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        retryAfter: identical(retryAfter, sdkOmittedValue)
+            ? this.retryAfter
+            : retryAfter as TooManyRequestsRetryAfter,
+        limit: identical(limit, sdkOmittedValue)
+            ? this.limit
+            : limit as TooManyRequestsLimit,
+      );
 
-  factory TooManyRequests.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TooManyRequests(
-    status: sdkRequired<TooManyRequestsStatus>(
-      json['status'] != null ? TooManyRequestsStatus.fromJson((json['status'] as num).toInt()) : null,
-      'status',
-    ),
-    code: sdkRequired<TooManyRequestsCode>(
-      json['code'] != null ? TooManyRequestsCode.fromJson(json['code'] as String) : null,
-      'code',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    retryAfter: sdkRequired<TooManyRequestsRetryAfter>(
-      json['retryAfter'] != null ? TooManyRequestsRetryAfter.fromJson(
-        json['retryAfter'] as Map<String, dynamic>
-      ) : null,
-      'retryAfter',
-    ),
-    limit: sdkRequired<TooManyRequestsLimit>(
-      json['limit'] != null ? TooManyRequestsLimit.fromJson(json['limit'] as Map<String, dynamic>) : null,
-      'limit',
-    ),
-  ), json);
+  factory TooManyRequests.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      TooManyRequests(
+        status: sdkRequired<TooManyRequestsStatus>(
+          json['status'] != null
+              ? TooManyRequestsStatus.fromJson((json['status'] as num).toInt())
+              : null,
+          'status',
+        ),
+        code: sdkRequired<TooManyRequestsCode>(
+          json['code'] != null
+              ? TooManyRequestsCode.fromJson(json['code'] as String)
+              : null,
+          'code',
+        ),
+        message: sdkRequired<String>(json['message'] as String?, 'message'),
+        retryAfter: sdkRequired<TooManyRequestsRetryAfter>(
+          json['retryAfter'] != null
+              ? TooManyRequestsRetryAfter.fromJson(
+                  json['retryAfter'] as Map<String, dynamic>)
+              : null,
+          'retryAfter',
+        ),
+        limit: sdkRequired<TooManyRequestsLimit>(
+          json['limit'] != null
+              ? TooManyRequestsLimit.fromJson(
+                  json['limit'] as Map<String, dynamic>)
+              : null,
+          'limit',
+        ),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'status': status.toJson(),
-    'code': code.toJson(),
-    'message': message,
-    'retryAfter': retryAfter.toJson(),
-    'limit': limit.toJson(),
-  };
+        'status': status.toJson(),
+        'code': code.toJson(),
+        'message': message,
+        'retryAfter': retryAfter.toJson(),
+        'limit': limit.toJson(),
+      };
 }

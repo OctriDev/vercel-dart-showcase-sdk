@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class ConnectNamespace {
   final ClientConfig _config;
   ConnectNamespace(ClientConfig config) : _config = config;
+
   /// Lists connectors that belong to a team and returns them in cursor-paginated pages. Use filters such as
   /// `projectId`, `type`, and `service` to narrow the results, and pass the returned `pagination.next` cursor to
   /// retrieve another page.
@@ -312,7 +313,8 @@ class ConnectNamespace {
       List<String>? audience,
       List<String>? scopes,
       List<String>? resources,
-      List<GetConnectorTokenRequestBodyAuthorizationDetailsItem>? authorizationDetails,
+      List<GetConnectorTokenRequestBodyAuthorizationDetailsItem>?
+          authorizationDetails,
       double? validityBufferMs,
       RequestOptions? requestOptions}) async {
     return connect_methods.getConnectorToken(
@@ -343,7 +345,8 @@ class ConnectNamespace {
           List<String>? audience,
           List<String>? scopes,
           List<String>? resources,
-          List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>? authorizationDetails,
+          List<CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem>?
+              authorizationDetails,
           double? validityBufferMs,
           String? returnUrl,
           String? webhook,
@@ -371,5 +374,4 @@ class ConnectNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

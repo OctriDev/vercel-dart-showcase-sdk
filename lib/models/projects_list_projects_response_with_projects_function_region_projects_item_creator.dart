@@ -3,36 +3,44 @@
 
 part of 'projects_list_projects_response.dart';
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser
+    implements SdkJsonModel {
   final String id;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser({required this.id});
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser(
+      {required this.id});
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser Function(
-    {String id}
-  ) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser
+      Function({String id}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser _copyWith(
-    {Object? id = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser
+      _copyWith({Object? id = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser(
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-  };
+        'id': id,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType type;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia? via;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser user;
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType
+      type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia?
+      via;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser
+      user;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser({
     required this.type,
@@ -40,62 +48,87 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCr
     required this.user,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType type,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia? via,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser user,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType
+        type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia?
+        via,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser
+        user,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? via = sdkOmittedValue,
     Object? user = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType,
-    via: identical(
-      via,
-      sdkOmittedValue,
-    ) ? this.via : via as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia?,
-    user: identical(
-      user,
-      sdkOmittedValue,
-    ) ? this.user : user as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType,
+            via: identical(
+              via,
+              sdkOmittedValue,
+            )
+                ? this.via
+                : via
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia?,
+            user: identical(
+              user,
+              sdkOmittedValue,
+            )
+                ? this.user
+                : user
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser(
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    via: json['via'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia.fromJson(json['via'])
-      : null,
-    user: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser>(
-      json['user'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser.fromJson(json['user'] as Map<String, dynamic>)
-        : null,
-      'user',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser(
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            via: json['via'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia
+                    .fromJson(json['via'])
+                : null,
+            user: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser>(
+              json['user'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserUser
+                      .fromJson(json['user'] as Map<String, dynamic>)
+                  : null,
+              'user',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'via': via?.toJson(),
-    'user': user.toJson(),
-  };
+        'type': type.toJson(),
+        'via': via?.toJson(),
+        'user': user.toJson(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp
+    implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
@@ -104,85 +137,114 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCr
     required this.id,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp
+      Function({
     String? clientId,
     String id,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp
+      _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp(
+            clientId: identical(clientId, sdkOmittedValue)
+                ? this.clientId
+                : clientId as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp app;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType type;
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp
+      app;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType
+      type;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp({
     required this.app,
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp app,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType type,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp
+        app,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp
+      _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp(
-    app: identical(
-      app,
-      sdkOmittedValue,
-    ) ? this.app : app as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp(
+            app: identical(
+              app,
+              sdkOmittedValue,
+            )
+                ? this.app
+                : app
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp(
-    app: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp>(
-      json['app'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp(
+            app: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp>(
+              json['app'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppApp
+                      .fromJson(json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -191,175 +253,228 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCr
     required this.integrationId,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration
+      Function({
     String configurationId,
     String integrationId,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration integration;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType type;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration
+      integration;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType
+      type;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration({
     required this.integration,
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration integration,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType type,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration
+        integration,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration
+      _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    )
-      ? this.integration
-      : integration as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration(
+            integration: identical(
+              integration,
+              sdkOmittedValue,
+            )
+                ? this.integration
+                : integration
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration(
-    integration: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration>(
-      json['integration'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
-
-  @override
-  Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
-}
-
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType type;
-
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem({required this.type});
-
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType type
-  }) get copyWith => _copyWith;
-
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType,
-  );
-
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem(
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration(
+            integration: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration>(
+              json['integration'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator extends SdkUnion {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType
+      type;
+
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem(
+      {required this.type});
+
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem Function(
+      {ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType
+          type}) get copyWith => _copyWith;
+
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem
+      _copyWith({Object? type = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType,
+          );
+
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem(
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+        'type': type.toJson(),
+      };
+}
+
+sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator>(
-        json,
-        [
-          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserModel(
-            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser.fromJson(json)
-          ),
-          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppModel(
-            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp.fromJson(json)
-          ),
-          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationModel(
-            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration.fromJson(json)
-          ),
-          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemModel(
-            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator>(
+          json, [
+        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser
+                .fromJson(json)),
+        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp
+                .fromJson(json)),
+        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration
+                .fromJson(json)),
+        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUser
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorApp
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegration
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorIntegrationModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreator {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystem
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorSystemModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

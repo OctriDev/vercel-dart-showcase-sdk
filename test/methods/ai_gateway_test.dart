@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/ai_gateway.dart' as ai_gateway_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -102,7 +103,8 @@ void main() {
 
     test('getAiGatewayVirtualModelConfigBySlug', () async {
       final example = MethodExample('getAiGatewayVirtualModelConfigBySlug');
-      final actual = await ai_gateway_methods.getAiGatewayVirtualModelConfigBySlug(
+      final actual =
+          await ai_gateway_methods.getAiGatewayVirtualModelConfigBySlug(
         config,
         vmcSlug: 'vmcSlug',
         ownerId: 'owner-1',
@@ -127,7 +129,8 @@ void main() {
       final actual = await ai_gateway_methods.listAiGatewayBudgets(
         config,
         scopeType: ListAiGatewayBudgetsScopeType.fromJson('team'),
-        includeDefaultCovered: ListAiGatewayBudgetsIncludeDefaultCovered.fromJson('true'),
+        includeDefaultCovered:
+            ListAiGatewayBudgetsIncludeDefaultCovered.fromJson('true'),
         limit: 1,
         cursor: 'cursor',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -167,7 +170,8 @@ void main() {
         ownerId: 'owner-1',
         limit: 1,
         cursor: 'cursor',
-        includeArchived: ListAiGatewayVirtualModelConfigsIncludeArchived.fromJson('true'),
+        includeArchived:
+            ListAiGatewayVirtualModelConfigsIncludeArchived.fromJson('true'),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
       );
@@ -196,7 +200,8 @@ void main() {
 
     test('updateAiGatewayVirtualModelConfigBySlug', () async {
       final example = MethodExample('updateAiGatewayVirtualModelConfigBySlug');
-      final actual = await ai_gateway_methods.updateAiGatewayVirtualModelConfigBySlug(
+      final actual =
+          await ai_gateway_methods.updateAiGatewayVirtualModelConfigBySlug(
         config,
         vmcSlug: 'vmcSlug',
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
@@ -215,9 +220,12 @@ void main() {
         slug: 'my-team-url-slug',
         projectId: 'project-1',
         userId: 'user-1',
-        refreshPeriod: UpsertAiGatewayBudgetRequestBodyRefreshPeriod.fromJson('monthly'),
+        refreshPeriod:
+            UpsertAiGatewayBudgetRequestBodyRefreshPeriod.fromJson('monthly'),
         includeByokInQuota: false,
-        alertThresholds: [UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem.fromJson(50)],
+        alertThresholds: [
+          UpsertAiGatewayBudgetRequestBodyAlertThresholdsItem.fromJson(50)
+        ],
       );
       example.expectAnswer(actual);
     });
@@ -226,12 +234,18 @@ void main() {
       final example = MethodExample('upsertAiGatewayBudgetDefault');
       final actual = await ai_gateway_methods.upsertAiGatewayBudgetDefault(
         config,
-        scopeType: UpsertAiGatewayBudgetDefaultRequestBodyScopeType.fromJson('team'),
+        scopeType:
+            UpsertAiGatewayBudgetDefaultRequestBodyScopeType.fromJson('team'),
         limitAmount: 1,
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
-        refreshPeriod: UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod.fromJson('daily'),
-        alertThresholds: [UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem.fromJson(50)],
+        refreshPeriod:
+            UpsertAiGatewayBudgetDefaultRequestBodyRefreshPeriod.fromJson(
+                'daily'),
+        alertThresholds: [
+          UpsertAiGatewayBudgetDefaultRequestBodyAlertThresholdsItem.fromJson(
+              50)
+        ],
       );
       example.expectAnswer(actual);
     });

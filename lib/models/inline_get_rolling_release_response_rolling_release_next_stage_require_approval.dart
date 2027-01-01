@@ -6,313 +6,422 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether or not this stage requires manual approval to proceed
 final class GetRollingReleaseResponseRollingReleaseNextStageRequireApproval {
-
   final bool value;
 
-  const GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(this.value);
+  const GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(
+      this.value);
 
-  factory GetRollingReleaseResponseRollingReleaseNextStageRequireApproval.fromJson(bool value) =>
-    GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(value);
+  factory GetRollingReleaseResponseRollingReleaseNextStageRequireApproval.fromJson(
+          bool value) =>
+      GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(value);
 
-  static const false_ = GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(false);
-  static const true_ = GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(true);
+  static const false_ =
+      GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(false);
+  static const true_ =
+      GetRollingReleaseResponseRollingReleaseNextStageRequireApproval._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseResponseRollingReleaseNextStageRequireApproval && other.value == value;
+      other
+          is GetRollingReleaseResponseRollingReleaseNextStageRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage is the final stage (targetPercentage === 100)
 final class GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage {
-
   final bool value;
 
-  const GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(this.value);
+  const GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(
+      this.value);
 
-  factory GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage.fromJson(bool value) =>
-    GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(value);
+  factory GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage.fromJson(
+          bool value) =>
+      GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(value);
 
-  static const false_ = GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(false);
-  static const true_ = GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(true);
+  static const false_ =
+      GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(false);
+  static const true_ =
+      GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage && other.value == value;
+      other is GetRollingReleaseResponseRollingReleaseStagesItemIsFinalStage &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to linearly shift traffic over the duration of this stage
 final class GetRollingReleaseResponseRollingReleaseStagesItemLinearShift {
-
   final bool value;
 
-  const GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(this.value);
+  const GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(
+      this.value);
 
-  factory GetRollingReleaseResponseRollingReleaseStagesItemLinearShift.fromJson(bool value) =>
-    GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(value);
+  factory GetRollingReleaseResponseRollingReleaseStagesItemLinearShift.fromJson(
+          bool value) =>
+      GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(value);
 
-  static const false_ = GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(false);
-  static const true_ = GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(true);
+  static const false_ =
+      GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(false);
+  static const true_ =
+      GetRollingReleaseResponseRollingReleaseStagesItemLinearShift._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseResponseRollingReleaseStagesItemLinearShift && other.value == value;
+      other is GetRollingReleaseResponseRollingReleaseStagesItemLinearShift &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage requires manual approval to proceed
 final class GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval {
-
   final bool value;
 
-  const GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(this.value);
+  const GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(
+      this.value);
 
-  factory GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval.fromJson(bool value) =>
-    GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(value);
+  factory GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval.fromJson(
+          bool value) =>
+      GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(value);
 
-  static const false_ = GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(false);
-  static const true_ = GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(true);
+  static const false_ =
+      GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(false);
+  static const true_ =
+      GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval && other.value == value;
+      other
+          is GetRollingReleaseResponseRollingReleaseStagesItemRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The current state of the rolling release
 final class GetRollingReleaseResponseRollingReleaseState {
-
   final String value;
 
   const GetRollingReleaseResponseRollingReleaseState._(this.value);
 
   factory GetRollingReleaseResponseRollingReleaseState.fromJson(String value) =>
-    GetRollingReleaseResponseRollingReleaseState._(value);
+      GetRollingReleaseResponseRollingReleaseState._(value);
 
-  static const aborted = GetRollingReleaseResponseRollingReleaseState._('ABORTED');
-  static const active = GetRollingReleaseResponseRollingReleaseState._('ACTIVE');
-  static const complete = GetRollingReleaseResponseRollingReleaseState._('COMPLETE');
+  static const aborted =
+      GetRollingReleaseResponseRollingReleaseState._('ABORTED');
+  static const active =
+      GetRollingReleaseResponseRollingReleaseState._('ACTIVE');
+  static const complete =
+      GetRollingReleaseResponseRollingReleaseState._('COMPLETE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRollingReleaseResponseRollingReleaseState && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRollingReleaseResponseRollingReleaseState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// When set to `PAUSED`, the rollout is frozen at the current percentage until continued.
 final class GetRollingReleaseResponseRollingReleaseSubstate {
-
   final String value;
 
   const GetRollingReleaseResponseRollingReleaseSubstate._(this.value);
 
-  factory GetRollingReleaseResponseRollingReleaseSubstate.fromJson(String value) =>
-    GetRollingReleaseResponseRollingReleaseSubstate._(value);
+  factory GetRollingReleaseResponseRollingReleaseSubstate.fromJson(
+          String value) =>
+      GetRollingReleaseResponseRollingReleaseSubstate._(value);
 
-  static const paused = GetRollingReleaseResponseRollingReleaseSubstate._('PAUSED');
+  static const paused =
+      GetRollingReleaseResponseRollingReleaseSubstate._('PAUSED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRollingReleaseResponseRollingReleaseSubstate && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRollingReleaseResponseRollingReleaseSubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage is the final stage (targetPercentage === 100)
 final class ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage {
-
   final bool value;
 
-  const ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(this.value);
+  const ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(
+      this.value);
 
-  factory ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage.fromJson(bool value) =>
-    ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(value);
+  factory ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage.fromJson(
+          bool value) =>
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(
+          value);
 
-  static const false_ = ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(false);
-  static const true_ = ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(true);
+  static const false_ =
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(
+          false);
+  static const true_ =
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage && other.value == value;
+      other
+          is ApproveRollingReleaseStageResponseRollingReleaseActiveStageIsFinalStage &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to linearly shift traffic over the duration of this stage
 final class ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift {
-
   final bool value;
 
-  const ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(this.value);
+  const ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(
+      this.value);
 
-  factory ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift.fromJson(bool value) =>
-    ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(value);
+  factory ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift.fromJson(
+          bool value) =>
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(
+          value);
 
-  static const false_ = ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(false);
-  static const true_ = ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(true);
+  static const false_ =
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(
+          false);
+  static const true_ =
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift && other.value == value;
+      other
+          is ApproveRollingReleaseStageResponseRollingReleaseActiveStageLinearShift &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage requires manual approval to proceed
 final class ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval {
-
   final bool value;
 
-  const ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval._(this.value);
+  const ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval._(
+      this.value);
 
-  factory ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval.fromJson(bool value) =>
-    ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval._(value);
+  factory ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval.fromJson(
+          bool value) =>
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval
+          ._(value);
 
-  static const false_ = ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval._(false);
-  static const true_ = ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval._(true);
+  static const false_ =
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval
+          ._(false);
+  static const true_ =
+      ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval && other.value == value;
+      other
+          is ApproveRollingReleaseStageResponseRollingReleaseActiveStageRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The advancement type of the rolling release
 final class ApproveRollingReleaseStageResponseRollingReleaseAdvancementType {
-
   final String value;
 
-  const ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._(this.value);
+  const ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._(
+      this.value);
 
-  factory ApproveRollingReleaseStageResponseRollingReleaseAdvancementType.fromJson(String value) =>
-    ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._(value);
+  factory ApproveRollingReleaseStageResponseRollingReleaseAdvancementType.fromJson(
+          String value) =>
+      ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._(value);
 
-  static const automatic = ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._('automatic');
-  static const manualApproval = ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._('manual-approval');
+  static const automatic =
+      ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._(
+          'automatic');
+  static const manualApproval =
+      ApproveRollingReleaseStageResponseRollingReleaseAdvancementType._(
+          'manual-approval');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ApproveRollingReleaseStageResponseRollingReleaseAdvancementType && other.value == value;
+      other
+          is ApproveRollingReleaseStageResponseRollingReleaseAdvancementType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state
 final class ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState {
-
   final String value;
 
-  const ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._(this.value);
+  const ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._(
+      this.value);
 
-  factory ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState.fromJson(String value) =>
-    ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._(value);
+  factory ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState.fromJson(
+          String value) =>
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._(value);
 
-  static const blocked = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('BLOCKED');
-  static const building = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('BUILDING');
-  static const canceled = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('CANCELED');
-  static const error = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('ERROR');
-  static const initializing = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('INITIALIZING');
-  static const queued = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('QUEUED');
-  static const ready = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState._('READY');
+  static const blocked =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('BLOCKED');
+  static const building =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('BUILDING');
+  static const canceled =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('CANCELED');
+  static const error =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('ERROR');
+  static const initializing =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('INITIALIZING');
+  static const queued =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('QUEUED');
+  static const ready =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState
+          ._('READY');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState && other.value == value;
+      other
+          is ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentReadyState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Where was the deployment created from. Best-effort guess for metrics only — not authoritative; do not gate behavior
 /// on it.
 final class ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource {
-
   final String value;
 
-  const ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(this.value);
+  const ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+      this.value);
 
-  factory ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource.fromJson(String value) =>
-    ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(value);
+  factory ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource.fromJson(
+          String value) =>
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          value);
 
   static const apiTriggerGitDeploy =
-    ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('api-trigger-git-deploy');
-  static const cli = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('cli');
-  static const cloneRepo = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('clone/repo');
-  static const drop = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('drop');
-  static const git = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('git');
-  static const gitDeployHook = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('git-deploy-hook');
-  static const import = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('import');
-  static const importRepo = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('import/repo');
-  static const redeploy = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('redeploy');
-  static const v0Web = ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._('v0-web');
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'api-trigger-git-deploy');
+  static const cli =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'cli');
+  static const cloneRepo =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'clone/repo');
+  static const drop =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'drop');
+  static const git =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'git');
+  static const gitDeployHook =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'git-deploy-hook');
+  static const import =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'import');
+  static const importRepo =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'import/repo');
+  static const redeploy =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'redeploy');
+  static const v0Web =
+      ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource._(
+          'v0-web');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource && other.value == value;
+      other
+          is ApproveRollingReleaseStageResponseRollingReleaseCanaryDeploymentSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

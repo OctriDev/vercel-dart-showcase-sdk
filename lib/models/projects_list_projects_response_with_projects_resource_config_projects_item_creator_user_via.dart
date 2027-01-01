@@ -4,10 +4,11 @@
 part of 'projects_list_projects_response.dart';
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
   final String? clientId;
+
   /// The internal ID of the Vercel App backing this principal.
   final String id;
 
@@ -16,88 +17,117 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreat
     required this.id,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp
+      Function({
     String? clientId,
     String id,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp
+      _copyWith({
     Object? clientId = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp(
+            clientId: identical(clientId, sdkOmittedValue)
+                ? this.clientId
+                : clientId as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp(
-    clientId: json['clientId'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp(
+            clientId: json['clientId'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    'id': id,
-  };
+        if (clientId case final value?) 'clientId': value,
+        'id': id,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp app;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType type;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp
+      app;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType
+      type;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp({
     required this.app,
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp app,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType type,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp
+        app,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp
+      _copyWith({
     Object? app = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp(
-    app: identical(
-      app,
-      sdkOmittedValue,
-    ) ? this.app : app as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp(
+            app: identical(
+              app,
+              sdkOmittedValue,
+            )
+                ? this.app
+                : app
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp(
-    app: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp>(
-      json['app'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp.fromJson(json['app'] as Map<String, dynamic>)
-        : null,
-      'app',
-    ),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp(
+            app: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp>(
+              json['app'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppApp
+                      .fromJson(json['app'] as Map<String, dynamic>)
+                  : null,
+              'app',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'app': app.toJson(),
-    'type': type.toJson(),
-  };
+        'app': app.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String configurationId;
   final String integrationId;
 
@@ -106,124 +136,160 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreat
     required this.integrationId,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration
+      Function({
     String configurationId,
     String integrationId,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'integrationId': integrationId,
-  };
+        'configurationId': configurationId,
+        'integrationId': integrationId,
+      };
 }
 
 /// Set when a Vercel App or Integration acts on behalf of a {@link User}. Captures user-consented OAuth delegation that
 /// the ACL layer may inspect to evaluate scope restrictions. This is NOT for impersonation or token-exchange provenance
 /// — those live on `auth.token`, not on the principal.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration integration;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType type;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration
+      integration;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType
+      type;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration({
     required this.integration,
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration integration,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType type,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration
+        integration,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration
+      _copyWith({
     Object? integration = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration(
-    integration: identical(
-      integration,
-      sdkOmittedValue,
-    )
-      ? this.integration
-      : integration as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration(
+            integration: identical(
+              integration,
+              sdkOmittedValue,
+            )
+                ? this.integration
+                : integration
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration(
-    integration: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration>(
-      json['integration'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration.fromJson(
-        json['integration'] as Map<String, dynamic>
-      ) : null,
-      'integration',
-    ),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration(
+            integration: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration>(
+              json['integration'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationIntegration
+                      .fromJson(json['integration'] as Map<String, dynamic>)
+                  : null,
+              'integration',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integration': integration.toJson(),
-    'type': type.toJson(),
-  };
+        'integration': integration.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia();
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia>(
-        json,
-        [
-          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppModel(
-            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp.fromJson(json)
-          ),
-          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationModel(
-            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia>(
+          json, [
+        () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp
+                .fromJson(json)),
+        () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaApp
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaAppModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationModel
-  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration value;
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserVia {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegration
+      value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCreatorUserViaIntegrationModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

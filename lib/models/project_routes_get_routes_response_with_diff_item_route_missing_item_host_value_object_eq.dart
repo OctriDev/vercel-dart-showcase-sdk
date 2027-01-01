@@ -3,31 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq.fromJson(Object? json) {
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqString(json);
+      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqString
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq {
   final String value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqDouble
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEq {
   final double value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

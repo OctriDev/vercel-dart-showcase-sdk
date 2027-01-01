@@ -5,10 +5,12 @@ part of 'sandboxes_update.dart';
 
 class UpdateSandboxResponseWithOnlyRoutesAndSandbox implements SdkJsonModel {
   final List<SandboxPublicRoute> routes;
+
   /// This object contains information related to a Vercel NamedSandbox.
   final NamedSandbox sandbox;
 
-  const UpdateSandboxResponseWithOnlyRoutesAndSandbox({required this.routes, required this.sandbox});
+  const UpdateSandboxResponseWithOnlyRoutesAndSandbox(
+      {required this.routes, required this.sandbox});
 
   UpdateSandboxResponseWithOnlyRoutesAndSandbox Function({
     List<SandboxPublicRoute> routes,
@@ -18,35 +20,51 @@ class UpdateSandboxResponseWithOnlyRoutesAndSandbox implements SdkJsonModel {
   UpdateSandboxResponseWithOnlyRoutesAndSandbox _copyWith({
     Object? routes = sdkOmittedValue,
     Object? sandbox = sdkOmittedValue,
-  }) => UpdateSandboxResponseWithOnlyRoutesAndSandbox(
-    routes: identical(routes, sdkOmittedValue) ? this.routes : routes as List<SandboxPublicRoute>,
-    sandbox: identical(sandbox, sdkOmittedValue) ? this.sandbox : sandbox as NamedSandbox,
-  );
+  }) =>
+      UpdateSandboxResponseWithOnlyRoutesAndSandbox(
+        routes: identical(routes, sdkOmittedValue)
+            ? this.routes
+            : routes as List<SandboxPublicRoute>,
+        sandbox: identical(sandbox, sdkOmittedValue)
+            ? this.sandbox
+            : sandbox as NamedSandbox,
+      );
 
-  factory UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSandboxResponseWithOnlyRoutesAndSandbox(
-    routes: sdkRequired<List<SandboxPublicRoute>>(
-      (json['routes'] as List?)?.map((e) => SandboxPublicRoute.fromJson(e as Map<String, dynamic>)).toList(),
-      'routes',
-    ),
-    sandbox: sdkRequired<NamedSandbox>(
-      json['sandbox'] != null ? NamedSandbox.fromJson(json['sandbox'] as Map<String, dynamic>) : null,
-      'sandbox',
-    ),
-  ), json);
+  factory UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSandboxResponseWithOnlyRoutesAndSandbox(
+            routes: sdkRequired<List<SandboxPublicRoute>>(
+              (json['routes'] as List?)
+                  ?.map((e) =>
+                      SandboxPublicRoute.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'routes',
+            ),
+            sandbox: sdkRequired<NamedSandbox>(
+              json['sandbox'] != null
+                  ? NamedSandbox.fromJson(
+                      json['sandbox'] as Map<String, dynamic>)
+                  : null,
+              'sandbox',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'routes': routes.map((item) => item.toJson()).toList(),
-    'sandbox': sandbox.toJson(),
-  };
+        'routes': routes.map((item) => item.toJson()).toList(),
+        'sandbox': sandbox.toJson(),
+      };
 }
 
 class UpdateSandboxResponseWithResumed implements SdkJsonModel {
   final UpdateSandboxResponseWithResumedResumed resumed;
   final List<SandboxPublicRoute> routes;
+
   /// This object contains information related to a Vercel NamedSandbox.
   final NamedSandbox sandbox;
+
   /// This object contains information related to a Vercel Sandbox Session. v2 endpoints return "session" instead of
   /// "sandbox" as the response wrapper key.
   final Session session;
@@ -70,40 +88,63 @@ class UpdateSandboxResponseWithResumed implements SdkJsonModel {
     Object? routes = sdkOmittedValue,
     Object? sandbox = sdkOmittedValue,
     Object? session = sdkOmittedValue,
-  }) => UpdateSandboxResponseWithResumed(
-    resumed: identical(resumed, sdkOmittedValue) ? this.resumed : resumed as UpdateSandboxResponseWithResumedResumed,
-    routes: identical(routes, sdkOmittedValue) ? this.routes : routes as List<SandboxPublicRoute>,
-    sandbox: identical(sandbox, sdkOmittedValue) ? this.sandbox : sandbox as NamedSandbox,
-    session: identical(session, sdkOmittedValue) ? this.session : session as Session,
-  );
+  }) =>
+      UpdateSandboxResponseWithResumed(
+        resumed: identical(resumed, sdkOmittedValue)
+            ? this.resumed
+            : resumed as UpdateSandboxResponseWithResumedResumed,
+        routes: identical(routes, sdkOmittedValue)
+            ? this.routes
+            : routes as List<SandboxPublicRoute>,
+        sandbox: identical(sandbox, sdkOmittedValue)
+            ? this.sandbox
+            : sandbox as NamedSandbox,
+        session: identical(session, sdkOmittedValue)
+            ? this.session
+            : session as Session,
+      );
 
-  factory UpdateSandboxResponseWithResumed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSandboxResponseWithResumed(
-    resumed: sdkRequired<UpdateSandboxResponseWithResumedResumed>(
-      json['resumed'] != null ? UpdateSandboxResponseWithResumedResumed.fromJson(json['resumed'] as bool) : null,
-      'resumed',
-    ),
-    routes: sdkRequired<List<SandboxPublicRoute>>(
-      (json['routes'] as List?)?.map((e) => SandboxPublicRoute.fromJson(e as Map<String, dynamic>)).toList(),
-      'routes',
-    ),
-    sandbox: sdkRequired<NamedSandbox>(
-      json['sandbox'] != null ? NamedSandbox.fromJson(json['sandbox'] as Map<String, dynamic>) : null,
-      'sandbox',
-    ),
-    session: sdkRequired<Session>(
-      json['session'] != null ? Session.fromJson(json['session'] as Map<String, dynamic>) : null,
-      'session',
-    ),
-  ), json);
+  factory UpdateSandboxResponseWithResumed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSandboxResponseWithResumed(
+            resumed: sdkRequired<UpdateSandboxResponseWithResumedResumed>(
+              json['resumed'] != null
+                  ? UpdateSandboxResponseWithResumedResumed.fromJson(
+                      json['resumed'] as bool)
+                  : null,
+              'resumed',
+            ),
+            routes: sdkRequired<List<SandboxPublicRoute>>(
+              (json['routes'] as List?)
+                  ?.map((e) =>
+                      SandboxPublicRoute.fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'routes',
+            ),
+            sandbox: sdkRequired<NamedSandbox>(
+              json['sandbox'] != null
+                  ? NamedSandbox.fromJson(
+                      json['sandbox'] as Map<String, dynamic>)
+                  : null,
+              'sandbox',
+            ),
+            session: sdkRequired<Session>(
+              json['session'] != null
+                  ? Session.fromJson(json['session'] as Map<String, dynamic>)
+                  : null,
+              'session',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'resumed': resumed.toJson(),
-    'routes': routes.map((item) => item.toJson()).toList(),
-    'sandbox': sandbox.toJson(),
-    'session': session.toJson(),
-  };
+        'resumed': resumed.toJson(),
+        'routes': routes.map((item) => item.toJson()).toList(),
+        'sandbox': sandbox.toJson(),
+        'session': session.toJson(),
+      };
 }
 
 sealed class UpdateSandboxResponse extends SdkUnion {
@@ -111,23 +152,31 @@ sealed class UpdateSandboxResponse extends SdkUnion {
   factory UpdateSandboxResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateSandboxResponse>(json, [
-        () => UpdateSandboxResponseWithOnlyRoutesAnd(UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(json)),
-        () => UpdateSandboxResponseWithResumedModel(UpdateSandboxResponseWithResumed.fromJson(json)),
+        () => UpdateSandboxResponseWithOnlyRoutesAnd(
+            UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(json)),
+        () => UpdateSandboxResponseWithResumedModel(
+            UpdateSandboxResponseWithResumed.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for UpdateSandboxResponse");
   }
 }
 
-final class UpdateSandboxResponseWithOnlyRoutesAnd extends UpdateSandboxResponse {
+final class UpdateSandboxResponseWithOnlyRoutesAnd
+    extends UpdateSandboxResponse {
   final UpdateSandboxResponseWithOnlyRoutesAndSandbox value;
   const UpdateSandboxResponseWithOnlyRoutesAnd(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateSandboxResponseWithResumedModel extends UpdateSandboxResponse {
+final class UpdateSandboxResponseWithResumedModel
+    extends UpdateSandboxResponse {
   final UpdateSandboxResponseWithResumed value;
   const UpdateSandboxResponseWithResumedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

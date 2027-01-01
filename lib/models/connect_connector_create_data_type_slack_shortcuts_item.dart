@@ -6,10 +6,13 @@ part of 'connect.dart';
 class ConnectConnectorCreateDataTypeSlackShortcutsItem implements SdkJsonModel {
   /// Where Slack exposes the shortcut.
   final ConnectConnectorCreateDataTypeSlackShortcutsItemType type;
+
   /// Shortcut display name.
   final String name;
+
   /// Identifier included in the shortcut callback.
   final String callbackId;
+
   /// Description shown for the shortcut in Slack.
   final String description;
 
@@ -32,52 +35,75 @@ class ConnectConnectorCreateDataTypeSlackShortcutsItem implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? callbackId = sdkOmittedValue,
     Object? description = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataTypeSlackShortcutsItem(
-    type: identical(type, sdkOmittedValue) ? this.type : type as ConnectConnectorCreateDataTypeSlackShortcutsItemType,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    callbackId: identical(callbackId, sdkOmittedValue) ? this.callbackId : callbackId as String,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-  );
+  }) =>
+      ConnectConnectorCreateDataTypeSlackShortcutsItem(
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as ConnectConnectorCreateDataTypeSlackShortcutsItemType,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        callbackId: identical(callbackId, sdkOmittedValue)
+            ? this.callbackId
+            : callbackId as String,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+      );
 
-  factory ConnectConnectorCreateDataTypeSlackShortcutsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataTypeSlackShortcutsItem(
-    type: sdkRequired<ConnectConnectorCreateDataTypeSlackShortcutsItemType>(
-      json['type'] != null
-        ? ConnectConnectorCreateDataTypeSlackShortcutsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    callbackId: sdkRequired<String>(json['callbackId'] as String?, 'callbackId'),
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-  ), json);
+  factory ConnectConnectorCreateDataTypeSlackShortcutsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataTypeSlackShortcutsItem(
+            type: sdkRequired<
+                ConnectConnectorCreateDataTypeSlackShortcutsItemType>(
+              json['type'] != null
+                  ? ConnectConnectorCreateDataTypeSlackShortcutsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            callbackId: sdkRequired<String>(
+                json['callbackId'] as String?, 'callbackId'),
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'name': name,
-    'callbackId': callbackId,
-    'description': description,
-  };
+        'type': type.toJson(),
+        'name': name,
+        'callbackId': callbackId,
+        'description': description,
+      };
 }
 
 class ConnectConnectorCreateDataTypeSlack implements SdkJsonModel {
   /// Slack app ID.
   final String appId;
+
   /// Slack app display name.
   final String appName;
+
   /// OAuth client ID assigned by Slack.
   final String clientId;
+
   /// Slack workspace metadata.
   final ConnectConnectorCreateDataTypeSlackSlackTeam? slackTeam;
+
   /// OAuth scopes requested for Slack bot tokens.
   final List<String>? botScopes;
+
   /// OAuth scopes requested for Slack user tokens.
   final List<String>? userScopes;
+
   /// Slash commands configured for the managed Slack app.
-  final List<ConnectConnectorCreateDataTypeSlackSlashCommandsItem>? slashCommands;
+  final List<ConnectConnectorCreateDataTypeSlackSlashCommandsItem>?
+      slashCommands;
+
   /// Global and message shortcuts configured for the Slack app.
   final List<ConnectConnectorCreateDataTypeSlackShortcutsItem>? shortcuts;
+
   /// Additional provider metadata stored with the connector.
   final Map<String, dynamic>? extras;
 
@@ -115,67 +141,104 @@ class ConnectConnectorCreateDataTypeSlack implements SdkJsonModel {
     Object? slashCommands = sdkOmittedValue,
     Object? shortcuts = sdkOmittedValue,
     Object? extras = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataTypeSlack(
-    appId: identical(appId, sdkOmittedValue) ? this.appId : appId as String,
-    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    slackTeam: identical(
-      slackTeam,
-      sdkOmittedValue,
-    ) ? this.slackTeam : slackTeam as ConnectConnectorCreateDataTypeSlackSlackTeam?,
-    botScopes: identical(botScopes, sdkOmittedValue) ? this.botScopes : botScopes as List<String>?,
-    userScopes: identical(userScopes, sdkOmittedValue) ? this.userScopes : userScopes as List<String>?,
-    slashCommands: identical(
-      slashCommands,
-      sdkOmittedValue,
-    ) ? this.slashCommands : slashCommands as List<ConnectConnectorCreateDataTypeSlackSlashCommandsItem>?,
-    shortcuts: identical(
-      shortcuts,
-      sdkOmittedValue,
-    ) ? this.shortcuts : shortcuts as List<ConnectConnectorCreateDataTypeSlackShortcutsItem>?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataTypeSlack(
+        appId: identical(appId, sdkOmittedValue) ? this.appId : appId as String,
+        appName: identical(appName, sdkOmittedValue)
+            ? this.appName
+            : appName as String,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        slackTeam: identical(
+          slackTeam,
+          sdkOmittedValue,
+        )
+            ? this.slackTeam
+            : slackTeam as ConnectConnectorCreateDataTypeSlackSlackTeam?,
+        botScopes: identical(botScopes, sdkOmittedValue)
+            ? this.botScopes
+            : botScopes as List<String>?,
+        userScopes: identical(userScopes, sdkOmittedValue)
+            ? this.userScopes
+            : userScopes as List<String>?,
+        slashCommands: identical(
+          slashCommands,
+          sdkOmittedValue,
+        )
+            ? this.slashCommands
+            : slashCommands
+                as List<ConnectConnectorCreateDataTypeSlackSlashCommandsItem>?,
+        shortcuts: identical(
+          shortcuts,
+          sdkOmittedValue,
+        )
+            ? this.shortcuts
+            : shortcuts
+                as List<ConnectConnectorCreateDataTypeSlackShortcutsItem>?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorCreateDataTypeSlack.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataTypeSlack(
-    appId: sdkRequired<String>(json['appId'] as String?, 'appId'),
-    appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    slackTeam: json['slackTeam'] != null ? ConnectConnectorCreateDataTypeSlackSlackTeam.fromJson(
-      json['slackTeam'] as Map<String, dynamic>
-    ) : null,
-    botScopes: (json['botScopes'] as List?)?.map((e) => e as String).toList(),
-    userScopes: (json['userScopes'] as List?)?.map((e) => e as String).toList(),
-    slashCommands: (json['slashCommands'] as List?)?.map(
-      (e) => ConnectConnectorCreateDataTypeSlackSlashCommandsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    shortcuts: (json['shortcuts'] as List?)?.map(
-      (e) => ConnectConnectorCreateDataTypeSlackShortcutsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    extras: json['extras'] == null ? null : json['extras'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorCreateDataTypeSlack.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataTypeSlack(
+            appId: sdkRequired<String>(json['appId'] as String?, 'appId'),
+            appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            slackTeam: json['slackTeam'] != null
+                ? ConnectConnectorCreateDataTypeSlackSlackTeam.fromJson(
+                    json['slackTeam'] as Map<String, dynamic>)
+                : null,
+            botScopes:
+                (json['botScopes'] as List?)?.map((e) => e as String).toList(),
+            userScopes:
+                (json['userScopes'] as List?)?.map((e) => e as String).toList(),
+            slashCommands: (json['slashCommands'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorCreateDataTypeSlackSlashCommandsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            shortcuts: (json['shortcuts'] as List?)
+                ?.map((e) =>
+                    ConnectConnectorCreateDataTypeSlackShortcutsItem.fromJson(
+                        e as Map<String, dynamic>))
+                .toList(),
+            extras: json['extras'] == null
+                ? null
+                : json['extras'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'appId': appId,
-    'appName': appName,
-    'clientId': clientId,
-    if (slackTeam case final value?) 'slackTeam': value.toJson(),
-    if (botScopes case final value?) 'botScopes': value,
-    if (userScopes case final value?) 'userScopes': value,
-    if (slashCommands case final value?) 'slashCommands': value.map((item) => item.toJson()).toList(),
-    if (shortcuts case final value?) 'shortcuts': value.map((item) => item.toJson()).toList(),
-    if (extras case final value?) 'extras': value,
-  };
+        'appId': appId,
+        'appName': appName,
+        'clientId': clientId,
+        if (slackTeam case final value?) 'slackTeam': value.toJson(),
+        if (botScopes case final value?) 'botScopes': value,
+        if (userScopes case final value?) 'userScopes': value,
+        if (slashCommands case final value?)
+          'slashCommands': value.map((item) => item.toJson()).toList(),
+        if (shortcuts case final value?)
+          'shortcuts': value.map((item) => item.toJson()).toList(),
+        if (extras case final value?) 'extras': value,
+      };
 }
 
 class ConnectConnectorCreateDataTypeSnowflake implements SdkJsonModel {
   /// Snowflake OAuth client name.
   final String? clientName;
+
   /// Snowflake account identifier.
   final String accountIdentifier;
+
   /// Default Snowflake role for created sessions.
   final String? defaultSessionRole;
+
   /// Additional provider metadata stored with the connector.
   final Map<String, dynamic>? extras;
 
@@ -198,45 +261,63 @@ class ConnectConnectorCreateDataTypeSnowflake implements SdkJsonModel {
     Object? accountIdentifier = sdkOmittedValue,
     Object? defaultSessionRole = sdkOmittedValue,
     Object? extras = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataTypeSnowflake(
-    clientName: identical(clientName, sdkOmittedValue) ? this.clientName : clientName as String?,
-    accountIdentifier: identical(
-      accountIdentifier,
-      sdkOmittedValue,
-    ) ? this.accountIdentifier : accountIdentifier as String,
-    defaultSessionRole: identical(
-      defaultSessionRole,
-      sdkOmittedValue,
-    ) ? this.defaultSessionRole : defaultSessionRole as String?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataTypeSnowflake(
+        clientName: identical(clientName, sdkOmittedValue)
+            ? this.clientName
+            : clientName as String?,
+        accountIdentifier: identical(
+          accountIdentifier,
+          sdkOmittedValue,
+        )
+            ? this.accountIdentifier
+            : accountIdentifier as String,
+        defaultSessionRole: identical(
+          defaultSessionRole,
+          sdkOmittedValue,
+        )
+            ? this.defaultSessionRole
+            : defaultSessionRole as String?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorCreateDataTypeSnowflake.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataTypeSnowflake(
-    clientName: json['clientName'] as String?,
-    accountIdentifier: sdkRequired<String>(json['accountIdentifier'] as String?, 'accountIdentifier'),
-    defaultSessionRole: json['defaultSessionRole'] as String?,
-    extras: json['extras'] == null ? null : json['extras'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorCreateDataTypeSnowflake.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataTypeSnowflake(
+            clientName: json['clientName'] as String?,
+            accountIdentifier: sdkRequired<String>(
+                json['accountIdentifier'] as String?, 'accountIdentifier'),
+            defaultSessionRole: json['defaultSessionRole'] as String?,
+            extras: json['extras'] == null
+                ? null
+                : json['extras'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientName case final value?) 'clientName': value,
-    'accountIdentifier': accountIdentifier,
-    if (defaultSessionRole case final value?) 'defaultSessionRole': value,
-    if (extras case final value?) 'extras': value,
-  };
+        if (clientName case final value?) 'clientName': value,
+        'accountIdentifier': accountIdentifier,
+        if (defaultSessionRole case final value?) 'defaultSessionRole': value,
+        if (extras case final value?) 'extras': value,
+      };
 }
 
 class ConnectConnectorCreateDataTypeSnowflakeWif implements SdkJsonModel {
   /// Snowflake client name.
   final String? clientName;
+
   /// Snowflake account identifier.
   final String? accountIdentifier;
+
   /// Additional provider metadata stored with the connector.
   final Map<String, dynamic>? extras;
 
-  const ConnectConnectorCreateDataTypeSnowflakeWif({this.clientName, this.accountIdentifier, this.extras});
+  const ConnectConnectorCreateDataTypeSnowflakeWif(
+      {this.clientName, this.accountIdentifier, this.extras});
 
   ConnectConnectorCreateDataTypeSnowflakeWif Function({
     String? clientName,
@@ -248,28 +329,40 @@ class ConnectConnectorCreateDataTypeSnowflakeWif implements SdkJsonModel {
     Object? clientName = sdkOmittedValue,
     Object? accountIdentifier = sdkOmittedValue,
     Object? extras = sdkOmittedValue,
-  }) => ConnectConnectorCreateDataTypeSnowflakeWif(
-    clientName: identical(clientName, sdkOmittedValue) ? this.clientName : clientName as String?,
-    accountIdentifier: identical(
-      accountIdentifier,
-      sdkOmittedValue,
-    ) ? this.accountIdentifier : accountIdentifier as String?,
-    extras: identical(extras, sdkOmittedValue) ? this.extras : extras as Map<String, dynamic>?,
-  );
+  }) =>
+      ConnectConnectorCreateDataTypeSnowflakeWif(
+        clientName: identical(clientName, sdkOmittedValue)
+            ? this.clientName
+            : clientName as String?,
+        accountIdentifier: identical(
+          accountIdentifier,
+          sdkOmittedValue,
+        )
+            ? this.accountIdentifier
+            : accountIdentifier as String?,
+        extras: identical(extras, sdkOmittedValue)
+            ? this.extras
+            : extras as Map<String, dynamic>?,
+      );
 
-  factory ConnectConnectorCreateDataTypeSnowflakeWif.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataTypeSnowflakeWif(
-    clientName: json['clientName'] as String?,
-    accountIdentifier: json['accountIdentifier'] as String?,
-    extras: json['extras'] == null ? null : json['extras'] as Map<String, dynamic>,
-  ), json);
+  factory ConnectConnectorCreateDataTypeSnowflakeWif.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataTypeSnowflakeWif(
+            clientName: json['clientName'] as String?,
+            accountIdentifier: json['accountIdentifier'] as String?,
+            extras: json['extras'] == null
+                ? null
+                : json['extras'] as Map<String, dynamic>,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientName case final value?) 'clientName': value,
-    if (accountIdentifier case final value?) 'accountIdentifier': value,
-    if (extras case final value?) 'extras': value,
-  };
+        if (clientName case final value?) 'clientName': value,
+        if (accountIdentifier case final value?) 'accountIdentifier': value,
+        if (extras case final value?) 'extras': value,
+      };
 }
 
 class ConnectConnectorCreateDataTypePhoton implements SdkJsonModel {
@@ -278,23 +371,30 @@ class ConnectConnectorCreateDataTypePhoton implements SdkJsonModel {
 
   const ConnectConnectorCreateDataTypePhoton({required this.projectId});
 
-  ConnectConnectorCreateDataTypePhoton Function({String projectId}) get copyWith => _copyWith;
+  ConnectConnectorCreateDataTypePhoton Function({String projectId})
+      get copyWith => _copyWith;
 
   ConnectConnectorCreateDataTypePhoton _copyWith(
-    {Object? projectId = sdkOmittedValue}
-  ) => ConnectConnectorCreateDataTypePhoton(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+          {Object? projectId = sdkOmittedValue}) =>
+      ConnectConnectorCreateDataTypePhoton(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory ConnectConnectorCreateDataTypePhoton.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorCreateDataTypePhoton(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory ConnectConnectorCreateDataTypePhoton.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorCreateDataTypePhoton(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-  };
+        'projectId': projectId,
+      };
 }
 
 sealed class ConnectConnectorCreateData extends SdkUnion {
@@ -303,165 +403,209 @@ sealed class ConnectConnectorCreateData extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = ConnectConnectorCreateDataTypeOauth.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeOauthModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeOauthModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeApiKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeApiKeyModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeApiKeyModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeGithubModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeGithubModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeLinear.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeLinearModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeLinearModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeLinq.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeLinqModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeLinqModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeSalesforce.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeSalesforceModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeSalesforceModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeSendblue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeSendblueModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeSendblueModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeSlack.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeSlackModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeSlackModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeSnowflake.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeSnowflakeModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeSnowflakeModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypeSnowflakeWif.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypeSnowflakeWifModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypeSnowflakeWifModel(value);
+        }
       } catch (_) {}
       try {
         final value = ConnectConnectorCreateDataTypePhoton.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateDataTypePhotonModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return ConnectConnectorCreateDataTypePhotonModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return ConnectConnectorCreateDataMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return ConnectConnectorCreateDataMap(Map<String, Object?>.from(json));
+    }
     try {
       return ConnectConnectorCreateDataTypeOauthModel(
-        ConnectConnectorCreateDataTypeOauth.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeOauth.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeApiKeyModel(
-        ConnectConnectorCreateDataTypeApiKey.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeApiKey.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeGithubModel(
-        ConnectConnectorCreateDataTypeGithub.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeGithub.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeLinearModel(
-        ConnectConnectorCreateDataTypeLinear.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeLinear.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeLinqModel(
-        ConnectConnectorCreateDataTypeLinq.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeLinq.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeSalesforceModel(
-        ConnectConnectorCreateDataTypeSalesforce.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeSalesforce.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeSendblueModel(
-        ConnectConnectorCreateDataTypeSendblue.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeSendblue.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeSlackModel(
-        ConnectConnectorCreateDataTypeSlack.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeSlack.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeSnowflakeModel(
-        ConnectConnectorCreateDataTypeSnowflake.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeSnowflake.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypeSnowflakeWifModel(
-        ConnectConnectorCreateDataTypeSnowflakeWif.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypeSnowflakeWif.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     try {
       return ConnectConnectorCreateDataTypePhotonModel(
-        ConnectConnectorCreateDataTypePhoton.fromJson(json as Map<String, dynamic>)
-      );
+          ConnectConnectorCreateDataTypePhoton.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for ConnectConnectorCreateData");
   }
 }
 
-final class ConnectConnectorCreateDataTypeOauthModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeOauthModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeOauth value;
   const ConnectConnectorCreateDataTypeOauthModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeApiKeyModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeApiKeyModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeApiKey value;
   const ConnectConnectorCreateDataTypeApiKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeGithubModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeGithubModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeGithub value;
   const ConnectConnectorCreateDataTypeGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeLinearModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeLinearModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeLinear value;
   const ConnectConnectorCreateDataTypeLinearModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeLinqModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeLinqModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeLinq value;
   const ConnectConnectorCreateDataTypeLinqModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeSalesforceModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeSalesforceModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeSalesforce value;
   const ConnectConnectorCreateDataTypeSalesforceModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeSendblueModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeSendblueModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeSendblue value;
   const ConnectConnectorCreateDataTypeSendblueModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeSlackModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeSlackModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeSlack value;
   const ConnectConnectorCreateDataTypeSlackModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeSnowflakeModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeSnowflakeModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeSnowflake value;
   const ConnectConnectorCreateDataTypeSnowflakeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ConnectConnectorCreateDataTypeSnowflakeWifModel extends ConnectConnectorCreateData {
+final class ConnectConnectorCreateDataTypeSnowflakeWifModel
+    extends ConnectConnectorCreateData {
   final ConnectConnectorCreateDataTypeSnowflakeWif value;
   const ConnectConnectorCreateDataTypeSnowflakeWifModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

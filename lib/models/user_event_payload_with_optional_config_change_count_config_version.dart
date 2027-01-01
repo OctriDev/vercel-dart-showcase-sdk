@@ -3,25 +3,38 @@
 
 part of 'user.dart';
 
-sealed class UserEventPayloadWithOptionalConfigChangeCountConfigVersion extends SdkUnion {
+sealed class UserEventPayloadWithOptionalConfigChangeCountConfigVersion
+    extends SdkUnion {
   const UserEventPayloadWithOptionalConfigChangeCountConfigVersion();
-  factory UserEventPayloadWithOptionalConfigChangeCountConfigVersion.fromJson(Object? json) {
-    if (json is String) { return UserEventPayloadWithOptionalConfigChangeCountConfigVersionString(json); }
-    if (json is num) { return UserEventPayloadWithOptionalConfigChangeCountConfigVersionDouble(json.toDouble()); }
-    throw FormatException("No variant matched for UserEventPayloadWithOptionalConfigChangeCountConfigVersion");
+  factory UserEventPayloadWithOptionalConfigChangeCountConfigVersion.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UserEventPayloadWithOptionalConfigChangeCountConfigVersionString(
+          json);
+    }
+    if (json is num) {
+      return UserEventPayloadWithOptionalConfigChangeCountConfigVersionDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithOptionalConfigChangeCountConfigVersion");
   }
 }
 
 final class UserEventPayloadWithOptionalConfigChangeCountConfigVersionString
-  extends UserEventPayloadWithOptionalConfigChangeCountConfigVersion {
+    extends UserEventPayloadWithOptionalConfigChangeCountConfigVersion {
   final String value;
-  const UserEventPayloadWithOptionalConfigChangeCountConfigVersionString(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithOptionalConfigChangeCountConfigVersionString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithOptionalConfigChangeCountConfigVersionDouble
-  extends UserEventPayloadWithOptionalConfigChangeCountConfigVersion {
+    extends UserEventPayloadWithOptionalConfigChangeCountConfigVersion {
   final double value;
-  const UserEventPayloadWithOptionalConfigChangeCountConfigVersionDouble(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithOptionalConfigChangeCountConfigVersionDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

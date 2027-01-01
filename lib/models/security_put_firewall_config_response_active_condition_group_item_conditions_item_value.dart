@@ -4,43 +4,50 @@
 part of 'security_put.dart';
 
 sealed class PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue
-  extends SdkUnion {
+    extends SdkUnion {
   const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue();
-  factory PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue.fromJson(Object? json) {
+  factory PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue.fromJson(
+      Object? json) {
     if (json is String) {
-      return PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(json);
+      return PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(
+          json);
     }
     if (json is num) {
-      return PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(json.toDouble());
+      return PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(
+          json.toDouble());
     }
     if (json is List) {
       return PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue"
-    );
+        "No variant matched for PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue");
   }
 }
 
 final class PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueString
-  extends PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
+    extends PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
   final String value;
-  const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble
-  extends PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
+    extends PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
   final double value;
-  const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueList
-  extends PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
+    extends PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValue {
   final List<String> value;
-  const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueList(this.value);
-  @override Object? toJson() => value;
+  const PutFirewallConfigResponseActiveRulesItemWithValidFalseConditionGroupItemConditionsItemValueList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

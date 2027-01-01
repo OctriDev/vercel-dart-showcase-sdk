@@ -92,7 +92,8 @@ Future<AddProjectMemberResponse> addProjectMember(ClientConfig config,
             'email': SdkUtils.optional(email)
           },
           operationId: 'addProjectMember',
-          fromJsonRaw: (value) => AddProjectMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AddProjectMemberResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -112,13 +113,15 @@ Future<RemoveProjectMemberResponse> removeProjectMember(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RemoveProjectMemberResponse>('DELETE',
+  return (await sdkRequest<RemoveProjectMemberResponse>(
+          'DELETE',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/members'
               '/${SdkUtils.pathSegment('uid', uid)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'removeProjectMember',
-          fromJsonRaw: (value) => RemoveProjectMemberResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RemoveProjectMemberResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

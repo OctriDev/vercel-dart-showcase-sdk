@@ -3,31 +3,38 @@
 
 part of 'feature_flags_update.dart';
 
-class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType implements SdkJsonModel {
+class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType
+    implements SdkJsonModel {
   final dynamic type;
 
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType({required this.type});
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType(
+      {required this.type});
 
-  UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType Function({dynamic type}) get copyWith => _copyWith;
+  UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType Function(
+      {dynamic type}) get copyWith => _copyWith;
 
   UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType _copyWith(
-    {Object? type = sdkOmittedValue}
-  ) => UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType(
-    type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
-  );
+          {Object? type = sdkOmittedValue}) =>
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType(
+        type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
+      );
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType(
-    type: json['type'],
-  ), json);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType(
+            type: json['type'],
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-  };
+        'type': type,
+      };
 }
 
-class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind implements SdkJsonModel {
+class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind
+    implements SdkJsonModel {
   final dynamic type;
   final String kind;
   final String attribute;
@@ -48,55 +55,74 @@ class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind implements 
     Object? type = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? attribute = sdkOmittedValue,
-  }) => UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind(
-    type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    attribute: identical(attribute, sdkOmittedValue) ? this.attribute : attribute as String,
-  );
+  }) =>
+      UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind(
+        type: identical(type, sdkOmittedValue) ? this.type : type as dynamic,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        attribute: identical(attribute, sdkOmittedValue)
+            ? this.attribute
+            : attribute as String,
+      );
 
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind(
-    type: json['type'],
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    attribute: sdkRequired<String>(json['attribute'] as String?, 'attribute'),
-  ), json);
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind(
+            type: json['type'],
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            attribute:
+                sdkRequired<String>(json['attribute'] as String?, 'attribute'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type,
-    'kind': kind,
-    'attribute': attribute,
-  };
+        'type': type,
+        'kind': kind,
+        'attribute': attribute,
+      };
 }
 
-sealed class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs extends SdkUnion {
+sealed class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs
+    extends SdkUnion {
   const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs();
-  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs.fromJson(Object? json) {
+  factory UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs>(json, [
+      final closest = sdkClosestMember<
+          UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs>(json, [
         () => UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel(
-          UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType.fromJson(json)
-        ),
-        () => UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(
-          UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind.fromJson(json)
-        ),
+            UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType
+                .fromJson(json)),
+        () =>
+            UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(
+                UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs");
+    throw FormatException(
+        "No variant matched for UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs");
   }
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs {
-  final UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs {
+  final UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType
+      value;
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel
-  extends UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs {
+    extends UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs {
   final UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind value;
-  const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const UpdateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

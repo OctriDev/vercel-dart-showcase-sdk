@@ -3,25 +3,38 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-sealed class CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId extends SdkUnion {
+sealed class CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId
+    extends SdkUnion {
   const CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId();
-  factory CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdString(json); }
-    if (json is num) { return CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId");
+  factory CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdString(
+          json);
+    }
+    if (json is num) {
+      return CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId");
   }
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdString
-  extends CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId {
+    extends CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId {
   final String value;
-  const CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdString(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdDouble
-  extends CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId {
+    extends CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoId {
   final double value;
-  const CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  const CreateDeploymentResponseLambdasGitSourceGithubLimitedRepoIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

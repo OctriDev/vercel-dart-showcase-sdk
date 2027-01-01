@@ -3,7 +3,8 @@
 
 part of 'checks_v2.dart';
 
-class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration implements SdkJsonModel {
+class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration
+    implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
   final String integrationId;
@@ -32,55 +33,75 @@ class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration implements SdkJs
     Object? integrationId = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? resourceId = sdkOmittedValue,
-  }) => ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration(
-    externalResourceId: identical(
-      externalResourceId,
-      sdkOmittedValue,
-    ) ? this.externalResourceId : externalResourceId as String?,
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String?,
-  );
+  }) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration(
+        externalResourceId: identical(
+          externalResourceId,
+          sdkOmittedValue,
+        )
+            ? this.externalResourceId
+            : externalResourceId as String?,
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String?,
+      );
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration(
-    externalResourceId: json['externalResourceId'] as String?,
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    kind: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind>(
-      json['kind'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    resourceId: json['resourceId'] as String?,
-  ), json);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration(
+            externalResourceId: json['externalResourceId'] as String?,
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            kind: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind>(
+              json['kind'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            resourceId: json['resourceId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (externalResourceId case final value?) 'externalResourceId': value,
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'kind': kind.toJson(),
-    if (resourceId case final value?) 'resourceId': value,
-  };
+        if (externalResourceId case final value?) 'externalResourceId': value,
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'kind': kind.toJson(),
+        if (resourceId case final value?) 'resourceId': value,
+      };
 }
 
-class ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook implements SdkJsonModel {
+class ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook
+    implements SdkJsonModel {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind kind;
   final String? webhookId;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook({required this.kind, this.webhookId});
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook(
+      {required this.kind, this.webhookId});
 
   ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook Function({
     ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind kind,
@@ -90,36 +111,48 @@ class ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook implements SdkJsonMo
   ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook _copyWith({
     Object? kind = sdkOmittedValue,
     Object? webhookId = sdkOmittedValue,
-  }) => ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook(
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind,
-    webhookId: identical(webhookId, sdkOmittedValue) ? this.webhookId : webhookId as String?,
-  );
+  }) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook(
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind as ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind,
+        webhookId: identical(webhookId, sdkOmittedValue)
+            ? this.webhookId
+            : webhookId as String?,
+      );
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook(
-    kind: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind>(
-      json['kind'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    webhookId: json['webhookId'] as String?,
-  ), json);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook(
+            kind: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind>(
+              json['kind'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            webhookId: json['webhookId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'kind': kind.toJson(),
-    if (webhookId case final value?) 'webhookId': value,
-  };
+        'kind': kind.toJson(),
+        if (webhookId case final value?) 'webhookId': value,
+      };
 }
 
-class ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider implements SdkJsonModel {
+class ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider
+    implements SdkJsonModel {
   final String externalCheckName;
   final ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind kind;
-  final ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider provider;
+  final ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider
+      provider;
 
   const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider({
     required this.externalCheckName,
@@ -137,91 +170,127 @@ class ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider implements SdkJs
     Object? externalCheckName = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? provider = sdkOmittedValue,
-  }) => ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider(
-    externalCheckName: identical(
-      externalCheckName,
-      sdkOmittedValue,
-    ) ? this.externalCheckName : externalCheckName as String,
-    kind: identical(
-      kind,
-      sdkOmittedValue,
-    ) ? this.kind : kind as ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind,
-    provider: identical(
-      provider,
-      sdkOmittedValue,
-    ) ? this.provider : provider as ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider,
-  );
+  }) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider(
+        externalCheckName: identical(
+          externalCheckName,
+          sdkOmittedValue,
+        )
+            ? this.externalCheckName
+            : externalCheckName as String,
+        kind: identical(
+          kind,
+          sdkOmittedValue,
+        )
+            ? this.kind
+            : kind
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind,
+        provider: identical(
+          provider,
+          sdkOmittedValue,
+        )
+            ? this.provider
+            : provider
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider,
+      );
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider(
-    externalCheckName: sdkRequired<String>(json['externalCheckName'] as String?, 'externalCheckName'),
-    kind: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind>(
-      json['kind'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind.fromJson(json['kind'] as String)
-        : null,
-      'kind',
-    ),
-    provider: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider>(
-      json['provider'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider.fromJson(json['provider'] as String)
-        : null,
-      'provider',
-    ),
-  ), json);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider(
+            externalCheckName: sdkRequired<String>(
+                json['externalCheckName'] as String?, 'externalCheckName'),
+            kind: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind>(
+              json['kind'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderKind
+                      .fromJson(json['kind'] as String)
+                  : null,
+              'kind',
+            ),
+            provider: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider>(
+              json['provider'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderProvider
+                      .fromJson(json['provider'] as String)
+                  : null,
+              'provider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'externalCheckName': externalCheckName,
-    'kind': kind.toJson(),
-    'provider': provider.toJson(),
-  };
+        'externalCheckName': externalCheckName,
+        'kind': kind.toJson(),
+        'provider': provider.toJson(),
+      };
 }
 
 /// Native Vercel checks — check definition and check run `source`.
-class ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck implements SdkJsonModel {
-  final ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin? origin;
-  final ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind? subKind;
+class ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck
+    implements SdkJsonModel {
+  final ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin?
+      origin;
+  final ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind?
+      subKind;
 
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck({this.origin, this.subKind});
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck(
+      {this.origin, this.subKind});
 
   ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck Function({
-    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin? origin,
-    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind? subKind,
+    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin?
+        origin,
+    ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind?
+        subKind,
   }) get copyWith => _copyWith;
 
   ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck _copyWith({
     Object? origin = sdkOmittedValue,
     Object? subKind = sdkOmittedValue,
-  }) => ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck(
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin?,
-    subKind: identical(
-      subKind,
-      sdkOmittedValue,
-    ) ? this.subKind : subKind as ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind?,
-  );
+  }) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck(
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin?,
+        subKind: identical(
+          subKind,
+          sdkOmittedValue,
+        )
+            ? this.subKind
+            : subKind
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind?,
+      );
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck(
-    origin: json['origin'] != null
-      ? ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin.fromJson(json['origin'] as String)
-      : null,
-    subKind: json['subKind'] != null
-      ? ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind.fromJson(json['subKind'] as String)
-      : null,
-  ), json);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck(
+            origin: json['origin'] != null
+                ? ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin
+                    .fromJson(json['origin'] as String)
+                : null,
+            subKind: json['subKind'] != null
+                ? ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckSubKind
+                    .fromJson(json['subKind'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (origin case final value?) 'origin': value.toJson(),
-    if (subKind case final value?) 'subKind': value.toJson(),
-  };
+        if (origin case final value?) 'origin': value.toJson(),
+        if (subKind case final value?) 'subKind': value.toJson(),
+      };
 }
 
 /// Project-defined CI requirement; its selection is frozen on each check run.
-class ListCheckRunsResponseRunsItemWithCheckIdSourceApi implements SdkJsonModel {
+class ListCheckRunsResponseRunsItemWithCheckIdSourceApi
+    implements SdkJsonModel {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin origin;
   final ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection selection;
   final ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind subKind;
@@ -242,109 +311,139 @@ class ListCheckRunsResponseRunsItemWithCheckIdSourceApi implements SdkJsonModel 
     Object? origin = sdkOmittedValue,
     Object? selection = sdkOmittedValue,
     Object? subKind = sdkOmittedValue,
-  }) => ListCheckRunsResponseRunsItemWithCheckIdSourceApi(
-    origin: identical(
-      origin,
-      sdkOmittedValue,
-    ) ? this.origin : origin as ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin,
-    selection: identical(
-      selection,
-      sdkOmittedValue,
-    ) ? this.selection : selection as ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection,
-    subKind: identical(
-      subKind,
-      sdkOmittedValue,
-    ) ? this.subKind : subKind as ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind,
-  );
+  }) =>
+      ListCheckRunsResponseRunsItemWithCheckIdSourceApi(
+        origin: identical(
+          origin,
+          sdkOmittedValue,
+        )
+            ? this.origin
+            : origin as ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin,
+        selection: identical(
+          selection,
+          sdkOmittedValue,
+        )
+            ? this.selection
+            : selection
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection,
+        subKind: identical(
+          subKind,
+          sdkOmittedValue,
+        )
+            ? this.subKind
+            : subKind
+                as ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind,
+      );
 
-  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListCheckRunsResponseRunsItemWithCheckIdSourceApi(
-    origin: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin>(
-      json['origin'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin.fromJson(json['origin'] as String)
-        : null,
-      'origin',
-    ),
-    selection: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection>(
-      json['selection'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection.fromJson(json['selection'])
-        : null,
-      'selection',
-    ),
-    subKind: sdkRequired<ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind>(
-      json['subKind'] != null
-        ? ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind.fromJson(json['subKind'] as String)
-        : null,
-      'subKind',
-    ),
-  ), json);
+  factory ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceApi(
+            origin: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin>(
+              json['origin'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceApiOrigin
+                      .fromJson(json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            selection: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection>(
+              json['selection'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceApiSelection
+                      .fromJson(json['selection'])
+                  : null,
+              'selection',
+            ),
+            subKind: sdkRequired<
+                ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind>(
+              json['subKind'] != null
+                  ? ListCheckRunsResponseRunsItemWithCheckIdSourceApiSubKind
+                      .fromJson(json['subKind'] as String)
+                  : null,
+              'subKind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'origin': origin.toJson(),
-    'selection': selection.toJson(),
-    'subKind': subKind.toJson(),
-  };
+        'origin': origin.toJson(),
+        'selection': selection.toJson(),
+        'subKind': subKind.toJson(),
+      };
 }
 
 sealed class ListCheckRunsResponseRunsItemWithCheckIdSource extends SdkUnion {
   const ListCheckRunsResponseRunsItemWithCheckIdSource();
-  factory ListCheckRunsResponseRunsItemWithCheckIdSource.fromJson(Object? json) {
+  factory ListCheckRunsResponseRunsItemWithCheckIdSource.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<ListCheckRunsResponseRunsItemWithCheckIdSource>(json, [
+      final closest =
+          sdkClosestMember<ListCheckRunsResponseRunsItemWithCheckIdSource>(
+              json, [
         () => ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(
-          ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json)
-        ),
+            ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(
+                json)),
         () => ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(
-          ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json)
-        ),
+            ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(
+                json)),
         () => ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(
-          ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json)
-        ),
+            ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(
+                json)),
         () => ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(
-          ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json)
-        ),
+            ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck
+                .fromJson(json)),
         () => ListCheckRunsResponseRunsItemWithCheckIdSourceApiModel(
-          ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json)
-        ),
+            ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListCheckRunsResponseRunsItemWithCheckIdSource");
+    throw FormatException(
+        "No variant matched for ListCheckRunsResponseRunsItemWithCheckIdSource");
   }
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel
-  extends ListCheckRunsResponseRunsItemWithCheckIdSource {
+    extends ListCheckRunsResponseRunsItemWithCheckIdSource {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration value;
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel
-  extends ListCheckRunsResponseRunsItemWithCheckIdSource {
+    extends ListCheckRunsResponseRunsItemWithCheckIdSource {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook value;
   const ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel
-  extends ListCheckRunsResponseRunsItemWithCheckIdSource {
+    extends ListCheckRunsResponseRunsItemWithCheckIdSource {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider value;
-  const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNative
-  extends ListCheckRunsResponseRunsItemWithCheckIdSource {
+    extends ListCheckRunsResponseRunsItemWithCheckIdSource {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck value;
   const ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListCheckRunsResponseRunsItemWithCheckIdSourceApiModel
-  extends ListCheckRunsResponseRunsItemWithCheckIdSource {
+    extends ListCheckRunsResponseRunsItemWithCheckIdSource {
   final ListCheckRunsResponseRunsItemWithCheckIdSourceApi value;
   const ListCheckRunsResponseRunsItemWithCheckIdSourceApiModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

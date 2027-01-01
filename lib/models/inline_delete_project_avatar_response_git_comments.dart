@@ -7,10 +7,12 @@ part of 'inline.dart';
 class DeleteProjectAvatarResponseGitComments implements SdkJsonModel {
   /// Whether the Vercel bot should comment on commits
   final DeleteProjectAvatarResponseGitCommentsOnCommit onCommit;
+
   /// Whether the Vercel bot should comment on PRs
   final DeleteProjectAvatarResponseGitCommentsOnPullRequest onPullRequest;
 
-  const DeleteProjectAvatarResponseGitComments({required this.onCommit, required this.onPullRequest});
+  const DeleteProjectAvatarResponseGitComments(
+      {required this.onCommit, required this.onPullRequest});
 
   DeleteProjectAvatarResponseGitComments Function({
     DeleteProjectAvatarResponseGitCommentsOnCommit onCommit,
@@ -20,117 +22,159 @@ class DeleteProjectAvatarResponseGitComments implements SdkJsonModel {
   DeleteProjectAvatarResponseGitComments _copyWith({
     Object? onCommit = sdkOmittedValue,
     Object? onPullRequest = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseGitComments(
-    onCommit: identical(
-      onCommit,
-      sdkOmittedValue,
-    ) ? this.onCommit : onCommit as DeleteProjectAvatarResponseGitCommentsOnCommit,
-    onPullRequest: identical(
-      onPullRequest,
-      sdkOmittedValue,
-    ) ? this.onPullRequest : onPullRequest as DeleteProjectAvatarResponseGitCommentsOnPullRequest,
-  );
+  }) =>
+      DeleteProjectAvatarResponseGitComments(
+        onCommit: identical(
+          onCommit,
+          sdkOmittedValue,
+        )
+            ? this.onCommit
+            : onCommit as DeleteProjectAvatarResponseGitCommentsOnCommit,
+        onPullRequest: identical(
+          onPullRequest,
+          sdkOmittedValue,
+        )
+            ? this.onPullRequest
+            : onPullRequest
+                as DeleteProjectAvatarResponseGitCommentsOnPullRequest,
+      );
 
-  factory DeleteProjectAvatarResponseGitComments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseGitComments(
-    onCommit: sdkRequired<DeleteProjectAvatarResponseGitCommentsOnCommit>(
-      json['onCommit'] != null
-        ? DeleteProjectAvatarResponseGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
-        : null,
-      'onCommit',
-    ),
-    onPullRequest: sdkRequired<DeleteProjectAvatarResponseGitCommentsOnPullRequest>(
-      json['onPullRequest'] != null
-        ? DeleteProjectAvatarResponseGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
-        : null,
-      'onPullRequest',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseGitComments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseGitComments(
+            onCommit:
+                sdkRequired<DeleteProjectAvatarResponseGitCommentsOnCommit>(
+              json['onCommit'] != null
+                  ? DeleteProjectAvatarResponseGitCommentsOnCommit.fromJson(
+                      json['onCommit'] as bool)
+                  : null,
+              'onCommit',
+            ),
+            onPullRequest: sdkRequired<
+                DeleteProjectAvatarResponseGitCommentsOnPullRequest>(
+              json['onPullRequest'] != null
+                  ? DeleteProjectAvatarResponseGitCommentsOnPullRequest
+                      .fromJson(json['onPullRequest'] as bool)
+                  : null,
+              'onPullRequest',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'onCommit': onCommit.toJson(),
-    'onPullRequest': onPullRequest.toJson(),
-  };
+        'onCommit': onCommit.toJson(),
+        'onPullRequest': onPullRequest.toJson(),
+      };
 }
 
 /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
 /// commit status instead of individual statuses for each deployment.
-class DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus implements SdkJsonModel {
+class DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+    implements SdkJsonModel {
   /// Whether consolidated commit status is enabled.
-  final DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled;
+  final DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+      enabled;
+
   /// Whether to propagate individual deployment failures to the consolidated status.
-  final DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures;
+  final DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+      propagateFailures;
 
   const DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus({
     required this.enabled,
     required this.propagateFailures,
   });
 
-  DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus Function({
-    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled enabled,
-    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures propagateFailures,
+  DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+      Function({
+    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+        enabled,
+    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+        propagateFailures,
   }) get copyWith => _copyWith;
 
-  DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus _copyWith({
+  DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+      _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? propagateFailures = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled,
-    propagateFailures: identical(
-      propagateFailures,
-      sdkOmittedValue,
-    )
-      ? this.propagateFailures
-      : propagateFailures as DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
-  );
+  }) =>
+          DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled,
+            propagateFailures: identical(
+              propagateFailures,
+              sdkOmittedValue,
+            )
+                ? this.propagateFailures
+                : propagateFailures
+                    as DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures,
+          );
 
-  factory DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
-    enabled: sdkRequired<DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
-      json['enabled'] != null
-        ? DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    propagateFailures: sdkRequired<DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
-      json['propagateFailures'] != null
-        ? DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures.fromJson(json['propagateFailures'] as bool)
-        : null,
-      'propagateFailures',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus(
+            enabled: sdkRequired<
+                DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled>(
+              json['enabled'] != null
+                  ? DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            propagateFailures: sdkRequired<
+                DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures>(
+              json['propagateFailures'] != null
+                  ? DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatusPropagateFailures
+                      .fromJson(json['propagateFailures'] as bool)
+                  : null,
+              'propagateFailures',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'propagateFailures': propagateFailures.toJson(),
-  };
+        'enabled': enabled.toJson(),
+        'propagateFailures': propagateFailures.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseGitProviderOptions implements SdkJsonModel {
   /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
   /// commit status instead of individual statuses for each deployment.
-  final DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus;
+  final DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?
+      consolidatedGitCommitStatus;
+
   /// Whether the Vercel bot should automatically create GitHub deployments
   /// https://docs.github.com/en/rest/deployments/deployments#about-deployments NOTE: repository-dispatch events should
   /// be used instead
-  final DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments createDeployments;
+  final DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments
+      createDeployments;
+
   /// Whether the Vercel bot should not automatically create GitHub repository-dispatch events on deployment events.
   /// https://vercel.com/docs/git/vercel-for-github#repository-dispatch-events - `true`: disable repository-dispatch
   /// events for this project (explicit override of the team setting). - `false`: enable repository-dispatch events for
   /// this project (explicit override of the team setting). - absent: inherit from
   /// `team.disableRepositoryDispatchEvents`.
-  final DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents;
+  final DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?
+      disableRepositoryDispatchEvents;
+
   /// Whether Vercel should post commit statuses for this project. When omitted, commit statuses remain enabled.
-  final DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus? gitCommitStatus;
+  final DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus?
+      gitCommitStatus;
+
   /// Whether the project requires commits to be signed & verified before deployments will be created. - `true`: require
   /// verified commits for this project (explicit override of the team setting). - `false`: do not require verified
   /// commits (explicit override of the team setting). - absent: inherit from `team.requireVerifiedCommits`.
-  final DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits;
+  final DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?
+      requireVerifiedCommits;
 
   const DeleteProjectAvatarResponseGitProviderOptions({
     this.consolidatedGitCommitStatus,
@@ -141,11 +185,16 @@ class DeleteProjectAvatarResponseGitProviderOptions implements SdkJsonModel {
   });
 
   DeleteProjectAvatarResponseGitProviderOptions Function({
-    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus? consolidatedGitCommitStatus,
-    DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments createDeployments,
-    DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents? disableRepositoryDispatchEvents,
-    DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus? gitCommitStatus,
-    DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits? requireVerifiedCommits,
+    DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?
+        consolidatedGitCommitStatus,
+    DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments
+        createDeployments,
+    DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?
+        disableRepositoryDispatchEvents,
+    DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus?
+        gitCommitStatus,
+    DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?
+        requireVerifiedCommits,
   }) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseGitProviderOptions _copyWith({
@@ -154,67 +203,92 @@ class DeleteProjectAvatarResponseGitProviderOptions implements SdkJsonModel {
     Object? disableRepositoryDispatchEvents = sdkOmittedValue,
     Object? gitCommitStatus = sdkOmittedValue,
     Object? requireVerifiedCommits = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseGitProviderOptions(
-    consolidatedGitCommitStatus: identical(
-      consolidatedGitCommitStatus,
-      sdkOmittedValue,
-    )
-      ? this.consolidatedGitCommitStatus
-      : consolidatedGitCommitStatus as DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?,
-    createDeployments: identical(
-      createDeployments,
-      sdkOmittedValue,
-    ) ? this.createDeployments : createDeployments as DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments,
-    disableRepositoryDispatchEvents: identical(
-      disableRepositoryDispatchEvents,
-      sdkOmittedValue,
-    )
-      ? this.disableRepositoryDispatchEvents
-      : disableRepositoryDispatchEvents as DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?,
-    gitCommitStatus: identical(
-      gitCommitStatus,
-      sdkOmittedValue,
-    ) ? this.gitCommitStatus : gitCommitStatus as DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus?,
-    requireVerifiedCommits: identical(
-      requireVerifiedCommits,
-      sdkOmittedValue,
-    )
-      ? this.requireVerifiedCommits
-      : requireVerifiedCommits as DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseGitProviderOptions(
+        consolidatedGitCommitStatus: identical(
+          consolidatedGitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.consolidatedGitCommitStatus
+            : consolidatedGitCommitStatus
+                as DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus?,
+        createDeployments: identical(
+          createDeployments,
+          sdkOmittedValue,
+        )
+            ? this.createDeployments
+            : createDeployments
+                as DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments,
+        disableRepositoryDispatchEvents: identical(
+          disableRepositoryDispatchEvents,
+          sdkOmittedValue,
+        )
+            ? this.disableRepositoryDispatchEvents
+            : disableRepositoryDispatchEvents
+                as DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents?,
+        gitCommitStatus: identical(
+          gitCommitStatus,
+          sdkOmittedValue,
+        )
+            ? this.gitCommitStatus
+            : gitCommitStatus
+                as DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus?,
+        requireVerifiedCommits: identical(
+          requireVerifiedCommits,
+          sdkOmittedValue,
+        )
+            ? this.requireVerifiedCommits
+            : requireVerifiedCommits
+                as DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits?,
+      );
 
-  factory DeleteProjectAvatarResponseGitProviderOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseGitProviderOptions(
-    consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] != null
-      ? DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus.fromJson(
-      json['consolidatedGitCommitStatus'] as Map<String, dynamic>
-    ) : null,
-    createDeployments: sdkRequired<DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments>(
-      json['createDeployments'] != null
-        ? DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments.fromJson(json['createDeployments'] as String)
-        : null,
-      'createDeployments',
-    ),
-    disableRepositoryDispatchEvents: json['disableRepositoryDispatchEvents'] != null
-      ? DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents.fromJson(
-      json['disableRepositoryDispatchEvents'] as bool
-    ) : null,
-    gitCommitStatus: json['gitCommitStatus'] != null
-      ? DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus.fromJson(json['gitCommitStatus'] as bool)
-      : null,
-    requireVerifiedCommits: json['requireVerifiedCommits'] != null
-      ? DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits.fromJson(json['requireVerifiedCommits'] as bool)
-      : null,
-  ), json);
+  factory DeleteProjectAvatarResponseGitProviderOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseGitProviderOptions(
+            consolidatedGitCommitStatus: json['consolidatedGitCommitStatus'] !=
+                    null
+                ? DeleteProjectAvatarResponseGitProviderOptionsConsolidatedGitCommitStatus
+                    .fromJson(json['consolidatedGitCommitStatus']
+                        as Map<String, dynamic>)
+                : null,
+            createDeployments: sdkRequired<
+                DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments>(
+              json['createDeployments'] != null
+                  ? DeleteProjectAvatarResponseGitProviderOptionsCreateDeployments
+                      .fromJson(json['createDeployments'] as String)
+                  : null,
+              'createDeployments',
+            ),
+            disableRepositoryDispatchEvents: json[
+                        'disableRepositoryDispatchEvents'] !=
+                    null
+                ? DeleteProjectAvatarResponseGitProviderOptionsDisableRepositoryDispatchEvents
+                    .fromJson(json['disableRepositoryDispatchEvents'] as bool)
+                : null,
+            gitCommitStatus: json['gitCommitStatus'] != null
+                ? DeleteProjectAvatarResponseGitProviderOptionsGitCommitStatus
+                    .fromJson(json['gitCommitStatus'] as bool)
+                : null,
+            requireVerifiedCommits: json['requireVerifiedCommits'] != null
+                ? DeleteProjectAvatarResponseGitProviderOptionsRequireVerifiedCommits
+                    .fromJson(json['requireVerifiedCommits'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (consolidatedGitCommitStatus case final value?) 'consolidatedGitCommitStatus': value.toJson(),
-    'createDeployments': createDeployments.toJson(),
-    if (disableRepositoryDispatchEvents case final value?) 'disableRepositoryDispatchEvents': value.toJson(),
-    if (gitCommitStatus case final value?) 'gitCommitStatus': value.toJson(),
-    if (requireVerifiedCommits case final value?) 'requireVerifiedCommits': value.toJson(),
-  };
+        if (consolidatedGitCommitStatus case final value?)
+          'consolidatedGitCommitStatus': value.toJson(),
+        'createDeployments': createDeployments.toJson(),
+        if (disableRepositoryDispatchEvents case final value?)
+          'disableRepositoryDispatchEvents': value.toJson(),
+        if (gitCommitStatus case final value?)
+          'gitCommitStatus': value.toJson(),
+        if (requireVerifiedCommits case final value?)
+          'requireVerifiedCommits': value.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseIpBucketsItem implements SdkJsonModel {
@@ -222,7 +296,8 @@ class DeleteProjectAvatarResponseIpBucketsItem implements SdkJsonModel {
   final DeleteProjectAvatarResponseIpBucketsItemDefault? default_;
   final double? supportUntil;
 
-  const DeleteProjectAvatarResponseIpBucketsItem({required this.bucket, this.default_, this.supportUntil});
+  const DeleteProjectAvatarResponseIpBucketsItem(
+      {required this.bucket, this.default_, this.supportUntil});
 
   DeleteProjectAvatarResponseIpBucketsItem Function({
     String bucket,
@@ -234,54 +309,74 @@ class DeleteProjectAvatarResponseIpBucketsItem implements SdkJsonModel {
     Object? bucket = sdkOmittedValue,
     Object? default_ = sdkOmittedValue,
     Object? supportUntil = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseIpBucketsItem(
-    bucket: identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
-    default_: identical(
-      default_,
-      sdkOmittedValue,
-    ) ? this.default_ : default_ as DeleteProjectAvatarResponseIpBucketsItemDefault?,
-    supportUntil: identical(supportUntil, sdkOmittedValue) ? this.supportUntil : supportUntil as double?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseIpBucketsItem(
+        bucket:
+            identical(bucket, sdkOmittedValue) ? this.bucket : bucket as String,
+        default_: identical(
+          default_,
+          sdkOmittedValue,
+        )
+            ? this.default_
+            : default_ as DeleteProjectAvatarResponseIpBucketsItemDefault?,
+        supportUntil: identical(supportUntil, sdkOmittedValue)
+            ? this.supportUntil
+            : supportUntil as double?,
+      );
 
-  factory DeleteProjectAvatarResponseIpBucketsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseIpBucketsItem(
-    bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
-    default_: json['default'] != null
-      ? DeleteProjectAvatarResponseIpBucketsItemDefault.fromJson(json['default'] as bool)
-      : null,
-    supportUntil: (json['supportUntil'] as num?)?.toDouble(),
-  ), json);
+  factory DeleteProjectAvatarResponseIpBucketsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseIpBucketsItem(
+            bucket: sdkRequired<String>(json['bucket'] as String?, 'bucket'),
+            default_: json['default'] != null
+                ? DeleteProjectAvatarResponseIpBucketsItemDefault.fromJson(
+                    json['default'] as bool)
+                : null,
+            supportUntil: (json['supportUntil'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'bucket': bucket,
-    if (default_ case final value?) 'default': value.toJson(),
-    if (supportUntil case final value?) 'supportUntil': value,
-  };
+        'bucket': bucket,
+        if (default_ case final value?) 'default': value.toJson(),
+        if (supportUntil case final value?) 'supportUntil': value,
+      };
 }
 
-class DeleteProjectAvatarResponseJobsFlagDefinitionsPresent implements SdkJsonModel {
+class DeleteProjectAvatarResponseJobsFlagDefinitionsPresent
+    implements SdkJsonModel {
   final List<String> targets;
 
-  const DeleteProjectAvatarResponseJobsFlagDefinitionsPresent({required this.targets});
+  const DeleteProjectAvatarResponseJobsFlagDefinitionsPresent(
+      {required this.targets});
 
-  DeleteProjectAvatarResponseJobsFlagDefinitionsPresent Function({List<String> targets}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseJobsFlagDefinitionsPresent Function(
+      {List<String> targets}) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseJobsFlagDefinitionsPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseJobsFlagDefinitionsPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseJobsFlagDefinitionsPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory DeleteProjectAvatarResponseJobsFlagDefinitionsPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseJobsFlagDefinitionsPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory DeleteProjectAvatarResponseJobsFlagDefinitionsPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseJobsFlagDefinitionsPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class DeleteProjectAvatarResponseJobsLint implements SdkJsonModel {
@@ -289,47 +384,64 @@ class DeleteProjectAvatarResponseJobsLint implements SdkJsonModel {
 
   const DeleteProjectAvatarResponseJobsLint({required this.targets});
 
-  DeleteProjectAvatarResponseJobsLint Function({List<String> targets}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseJobsLint Function({List<String> targets})
+      get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseJobsLint _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseJobsLint(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseJobsLint(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory DeleteProjectAvatarResponseJobsLint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseJobsLint(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory DeleteProjectAvatarResponseJobsLint.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseJobsLint(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class DeleteProjectAvatarResponseJobsMfeConfigPresent implements SdkJsonModel {
   final List<String> targets;
 
-  const DeleteProjectAvatarResponseJobsMfeConfigPresent({required this.targets});
+  const DeleteProjectAvatarResponseJobsMfeConfigPresent(
+      {required this.targets});
 
-  DeleteProjectAvatarResponseJobsMfeConfigPresent Function({List<String> targets}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseJobsMfeConfigPresent Function(
+      {List<String> targets}) get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseJobsMfeConfigPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseJobsMfeConfigPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseJobsMfeConfigPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory DeleteProjectAvatarResponseJobsMfeConfigPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseJobsMfeConfigPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory DeleteProjectAvatarResponseJobsMfeConfigPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseJobsMfeConfigPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class DeleteProjectAvatarResponseJobsTypecheck implements SdkJsonModel {
@@ -337,27 +449,36 @@ class DeleteProjectAvatarResponseJobsTypecheck implements SdkJsonModel {
 
   const DeleteProjectAvatarResponseJobsTypecheck({required this.targets});
 
-  DeleteProjectAvatarResponseJobsTypecheck Function({List<String> targets}) get copyWith => _copyWith;
+  DeleteProjectAvatarResponseJobsTypecheck Function({List<String> targets})
+      get copyWith => _copyWith;
 
   DeleteProjectAvatarResponseJobsTypecheck _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => DeleteProjectAvatarResponseJobsTypecheck(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      DeleteProjectAvatarResponseJobsTypecheck(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory DeleteProjectAvatarResponseJobsTypecheck.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseJobsTypecheck(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory DeleteProjectAvatarResponseJobsTypecheck.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseJobsTypecheck(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class DeleteProjectAvatarResponseJobs implements SdkJsonModel {
-  final DeleteProjectAvatarResponseJobsFlagDefinitionsPresent? flagDefinitionsPresent;
+  final DeleteProjectAvatarResponseJobsFlagDefinitionsPresent?
+      flagDefinitionsPresent;
   final DeleteProjectAvatarResponseJobsLint? lint;
   final DeleteProjectAvatarResponseJobsMfeConfigPresent? mfeConfigPresent;
   final DeleteProjectAvatarResponseJobsTypecheck? typecheck;
@@ -370,7 +491,8 @@ class DeleteProjectAvatarResponseJobs implements SdkJsonModel {
   });
 
   DeleteProjectAvatarResponseJobs Function({
-    DeleteProjectAvatarResponseJobsFlagDefinitionsPresent? flagDefinitionsPresent,
+    DeleteProjectAvatarResponseJobsFlagDefinitionsPresent?
+        flagDefinitionsPresent,
     DeleteProjectAvatarResponseJobsLint? lint,
     DeleteProjectAvatarResponseJobsMfeConfigPresent? mfeConfigPresent,
     DeleteProjectAvatarResponseJobsTypecheck? typecheck,
@@ -381,50 +503,70 @@ class DeleteProjectAvatarResponseJobs implements SdkJsonModel {
     Object? lint = sdkOmittedValue,
     Object? mfeConfigPresent = sdkOmittedValue,
     Object? typecheck = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseJobs(
-    flagDefinitionsPresent: identical(
-      flagDefinitionsPresent,
-      sdkOmittedValue,
-    ) ? this.flagDefinitionsPresent : flagDefinitionsPresent as DeleteProjectAvatarResponseJobsFlagDefinitionsPresent?,
-    lint: identical(lint, sdkOmittedValue) ? this.lint : lint as DeleteProjectAvatarResponseJobsLint?,
-    mfeConfigPresent: identical(
-      mfeConfigPresent,
-      sdkOmittedValue,
-    ) ? this.mfeConfigPresent : mfeConfigPresent as DeleteProjectAvatarResponseJobsMfeConfigPresent?,
-    typecheck: identical(
-      typecheck,
-      sdkOmittedValue,
-    ) ? this.typecheck : typecheck as DeleteProjectAvatarResponseJobsTypecheck?,
-  );
+  }) =>
+      DeleteProjectAvatarResponseJobs(
+        flagDefinitionsPresent: identical(
+          flagDefinitionsPresent,
+          sdkOmittedValue,
+        )
+            ? this.flagDefinitionsPresent
+            : flagDefinitionsPresent
+                as DeleteProjectAvatarResponseJobsFlagDefinitionsPresent?,
+        lint: identical(lint, sdkOmittedValue)
+            ? this.lint
+            : lint as DeleteProjectAvatarResponseJobsLint?,
+        mfeConfigPresent: identical(
+          mfeConfigPresent,
+          sdkOmittedValue,
+        )
+            ? this.mfeConfigPresent
+            : mfeConfigPresent
+                as DeleteProjectAvatarResponseJobsMfeConfigPresent?,
+        typecheck: identical(
+          typecheck,
+          sdkOmittedValue,
+        )
+            ? this.typecheck
+            : typecheck as DeleteProjectAvatarResponseJobsTypecheck?,
+      );
 
   factory DeleteProjectAvatarResponseJobs.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseJobs(
-    flagDefinitionsPresent: json['flag-definitions-present'] != null
-      ? DeleteProjectAvatarResponseJobsFlagDefinitionsPresent.fromJson(
-      json['flag-definitions-present'] as Map<String, dynamic>
-    ) : null,
-    lint: json['lint'] != null
-      ? DeleteProjectAvatarResponseJobsLint.fromJson(json['lint'] as Map<String, dynamic>)
-      : null,
-    mfeConfigPresent: json['mfe-config-present'] != null ? DeleteProjectAvatarResponseJobsMfeConfigPresent.fromJson(
-      json['mfe-config-present'] as Map<String, dynamic>
-    ) : null,
-    typecheck: json['typecheck'] != null ? DeleteProjectAvatarResponseJobsTypecheck.fromJson(
-      json['typecheck'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseJobs(
+            flagDefinitionsPresent: json['flag-definitions-present'] != null
+                ? DeleteProjectAvatarResponseJobsFlagDefinitionsPresent
+                    .fromJson(json['flag-definitions-present']
+                        as Map<String, dynamic>)
+                : null,
+            lint: json['lint'] != null
+                ? DeleteProjectAvatarResponseJobsLint.fromJson(
+                    json['lint'] as Map<String, dynamic>)
+                : null,
+            mfeConfigPresent: json['mfe-config-present'] != null
+                ? DeleteProjectAvatarResponseJobsMfeConfigPresent.fromJson(
+                    json['mfe-config-present'] as Map<String, dynamic>)
+                : null,
+            typecheck: json['typecheck'] != null
+                ? DeleteProjectAvatarResponseJobsTypecheck.fromJson(
+                    json['typecheck'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (flagDefinitionsPresent case final value?) 'flag-definitions-present': value.toJson(),
-    if (lint case final value?) 'lint': value.toJson(),
-    if (mfeConfigPresent case final value?) 'mfe-config-present': value.toJson(),
-    if (typecheck case final value?) 'typecheck': value.toJson(),
-  };
+        if (flagDefinitionsPresent case final value?)
+          'flag-definitions-present': value.toJson(),
+        if (lint case final value?) 'lint': value.toJson(),
+        if (mfeConfigPresent case final value?)
+          'mfe-config-present': value.toJson(),
+        if (typecheck case final value?) 'typecheck': value.toJson(),
+      };
 }
 
 class DeleteProjectAvatarResponseLastAliasRequest implements SdkJsonModel {
   final String? fromDeploymentId;
+
   /// If rolling back from a rolling release, fromDeploymentId captures the "base" of that rolling release, and
   /// fromRollingReleaseId captures the "target" of that rolling release.
   final String? fromRollingReleaseId;
@@ -458,49 +600,73 @@ class DeleteProjectAvatarResponseLastAliasRequest implements SdkJsonModel {
     Object? requestedAt = sdkOmittedValue,
     Object? toDeploymentId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => DeleteProjectAvatarResponseLastAliasRequest(
-    fromDeploymentId: identical(
-      fromDeploymentId,
-      sdkOmittedValue,
-    ) ? this.fromDeploymentId : fromDeploymentId as String?,
-    fromRollingReleaseId: identical(
-      fromRollingReleaseId,
-      sdkOmittedValue,
-    ) ? this.fromRollingReleaseId : fromRollingReleaseId as String?,
-    jobStatus: identical(
-      jobStatus,
-      sdkOmittedValue,
-    ) ? this.jobStatus : jobStatus as DeleteProjectAvatarResponseLastAliasRequestJobStatus,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double,
-    toDeploymentId: identical(toDeploymentId, sdkOmittedValue) ? this.toDeploymentId : toDeploymentId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as DeleteProjectAvatarResponseLastAliasRequestType,
-  );
+  }) =>
+      DeleteProjectAvatarResponseLastAliasRequest(
+        fromDeploymentId: identical(
+          fromDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.fromDeploymentId
+            : fromDeploymentId as String?,
+        fromRollingReleaseId: identical(
+          fromRollingReleaseId,
+          sdkOmittedValue,
+        )
+            ? this.fromRollingReleaseId
+            : fromRollingReleaseId as String?,
+        jobStatus: identical(
+          jobStatus,
+          sdkOmittedValue,
+        )
+            ? this.jobStatus
+            : jobStatus as DeleteProjectAvatarResponseLastAliasRequestJobStatus,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double,
+        toDeploymentId: identical(toDeploymentId, sdkOmittedValue)
+            ? this.toDeploymentId
+            : toDeploymentId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as DeleteProjectAvatarResponseLastAliasRequestType,
+      );
 
-  factory DeleteProjectAvatarResponseLastAliasRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteProjectAvatarResponseLastAliasRequest(
-    fromDeploymentId: json['fromDeploymentId'] as String?,
-    fromRollingReleaseId: json['fromRollingReleaseId'] as String?,
-    jobStatus: sdkRequired<DeleteProjectAvatarResponseLastAliasRequestJobStatus>(
-      json['jobStatus'] != null
-        ? DeleteProjectAvatarResponseLastAliasRequestJobStatus.fromJson(json['jobStatus'] as String)
-        : null,
-      'jobStatus',
-    ),
-    requestedAt: sdkRequired<double>((json['requestedAt'] as num?)?.toDouble(), 'requestedAt'),
-    toDeploymentId: sdkRequired<String>(json['toDeploymentId'] as String?, 'toDeploymentId'),
-    type: sdkRequired<DeleteProjectAvatarResponseLastAliasRequestType>(
-      json['type'] != null ? DeleteProjectAvatarResponseLastAliasRequestType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory DeleteProjectAvatarResponseLastAliasRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteProjectAvatarResponseLastAliasRequest(
+            fromDeploymentId: json['fromDeploymentId'] as String?,
+            fromRollingReleaseId: json['fromRollingReleaseId'] as String?,
+            jobStatus: sdkRequired<
+                DeleteProjectAvatarResponseLastAliasRequestJobStatus>(
+              json['jobStatus'] != null
+                  ? DeleteProjectAvatarResponseLastAliasRequestJobStatus
+                      .fromJson(json['jobStatus'] as String)
+                  : null,
+              'jobStatus',
+            ),
+            requestedAt: sdkRequired<double>(
+                (json['requestedAt'] as num?)?.toDouble(), 'requestedAt'),
+            toDeploymentId: sdkRequired<String>(
+                json['toDeploymentId'] as String?, 'toDeploymentId'),
+            type: sdkRequired<DeleteProjectAvatarResponseLastAliasRequestType>(
+              json['type'] != null
+                  ? DeleteProjectAvatarResponseLastAliasRequestType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'fromDeploymentId': fromDeploymentId,
-    if (fromRollingReleaseId case final value?) 'fromRollingReleaseId': value,
-    'jobStatus': jobStatus.toJson(),
-    'requestedAt': requestedAt,
-    'toDeploymentId': toDeploymentId,
-    'type': type.toJson(),
-  };
+        'fromDeploymentId': fromDeploymentId,
+        if (fromRollingReleaseId case final value?)
+          'fromRollingReleaseId': value,
+        'jobStatus': jobStatus.toJson(),
+        'requestedAt': requestedAt,
+        'toDeploymentId': toDeploymentId,
+        'type': type.toJson(),
+      };
 }

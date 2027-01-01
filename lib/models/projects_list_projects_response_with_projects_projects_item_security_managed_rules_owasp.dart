@@ -4,171 +4,221 @@
 part of 'projects_list_projects_response.dart';
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction? action;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction?
+      action;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
+      active;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction? action,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive active,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction?
+        action,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction? action;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction?
+      action;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
+      active;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction? action,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive active,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction?
+        action,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction? action;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction?
+      action;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
+      active;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction? action,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive active,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction?
+        action,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots aiBots;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter botFilter;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp owasp;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources trafficSources;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset vercelRuleset;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots
+      aiBots;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter
+      botFilter;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp
+      owasp;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources
+      trafficSources;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset
+      vercelRuleset;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules({
     required this.aiBots,
@@ -178,103 +228,127 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     required this.vercelRuleset,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots aiBots,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter botFilter,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp owasp,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources trafficSources,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset vercelRuleset,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots
+        aiBots,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter
+        botFilter,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp
+        owasp,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources
+        trafficSources,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset
+        vercelRuleset,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules
+      _copyWith({
     Object? aiBots = sdkOmittedValue,
     Object? botFilter = sdkOmittedValue,
     Object? owasp = sdkOmittedValue,
     Object? trafficSources = sdkOmittedValue,
     Object? vercelRuleset = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules(
-    aiBots: identical(
-      aiBots,
-      sdkOmittedValue,
-    )
-      ? this.aiBots
-      : aiBots as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots,
-    botFilter: identical(
-      botFilter,
-      sdkOmittedValue,
-    )
-      ? this.botFilter
-      : botFilter as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter,
-    owasp: identical(
-      owasp,
-      sdkOmittedValue,
-    )
-      ? this.owasp
-      : owasp as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp,
-    trafficSources: identical(
-      trafficSources,
-      sdkOmittedValue,
-    )
-      ? this.trafficSources
-      : trafficSources as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources,
-    vercelRuleset: identical(
-      vercelRuleset,
-      sdkOmittedValue,
-    )
-      ? this.vercelRuleset
-      : vercelRuleset as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules(
+            aiBots: identical(
+              aiBots,
+              sdkOmittedValue,
+            )
+                ? this.aiBots
+                : aiBots
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots,
+            botFilter: identical(
+              botFilter,
+              sdkOmittedValue,
+            )
+                ? this.botFilter
+                : botFilter
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter,
+            owasp: identical(
+              owasp,
+              sdkOmittedValue,
+            )
+                ? this.owasp
+                : owasp
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp,
+            trafficSources: identical(
+              trafficSources,
+              sdkOmittedValue,
+            )
+                ? this.trafficSources
+                : trafficSources
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources,
+            vercelRuleset: identical(
+              vercelRuleset,
+              sdkOmittedValue,
+            )
+                ? this.vercelRuleset
+                : vercelRuleset
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules(
-    aiBots: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots>(
-      json['ai_bots'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots.fromJson(json['ai_bots'] as Map<String, dynamic>)
-        : null,
-      'ai_bots',
-    ),
-    botFilter: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter>(
-      json['bot_filter'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter.fromJson(
-        json['bot_filter'] as Map<String, dynamic>
-      ) : null,
-      'bot_filter',
-    ),
-    owasp: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp>(
-      json['owasp'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp.fromJson(json['owasp'] as Map<String, dynamic>)
-        : null,
-      'owasp',
-    ),
-    trafficSources: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources>(
-      json['traffic_sources'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources.fromJson(
-        json['traffic_sources'] as Map<String, dynamic>
-      ) : null,
-      'traffic_sources',
-    ),
-    vercelRuleset: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset>(
-      json['vercel_ruleset'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset.fromJson(
-        json['vercel_ruleset'] as Map<String, dynamic>
-      ) : null,
-      'vercel_ruleset',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules(
+            aiBots: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots>(
+              json['ai_bots'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesAiBots
+                      .fromJson(json['ai_bots'] as Map<String, dynamic>)
+                  : null,
+              'ai_bots',
+            ),
+            botFilter: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter>(
+              json['bot_filter'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesBotFilter
+                      .fromJson(json['bot_filter'] as Map<String, dynamic>)
+                  : null,
+              'bot_filter',
+            ),
+            owasp: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp>(
+              json['owasp'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesOwasp
+                      .fromJson(json['owasp'] as Map<String, dynamic>)
+                  : null,
+              'owasp',
+            ),
+            trafficSources: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources>(
+              json['traffic_sources'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesTrafficSources
+                      .fromJson(json['traffic_sources'] as Map<String, dynamic>)
+                  : null,
+              'traffic_sources',
+            ),
+            vercelRuleset: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset>(
+              json['vercel_ruleset'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRulesVercelRuleset
+                      .fromJson(json['vercel_ruleset'] as Map<String, dynamic>)
+                  : null,
+              'vercel_ruleset',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ai_bots': aiBots.toJson(),
-    'bot_filter': botFilter.toJson(),
-    'owasp': owasp.toJson(),
-    'traffic_sources': trafficSources.toJson(),
-    'vercel_ruleset': vercelRuleset.toJson(),
-  };
+        'ai_bots': aiBots.toJson(),
+        'bot_filter': botFilter.toJson(),
+        'owasp': owasp.toJson(),
+        'traffic_sources': trafficSources.toJson(),
+        'vercel_ruleset': vercelRuleset.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo algo;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
+      algo;
   final List<String> keys;
   final double limit;
   final double window;
@@ -286,106 +360,145 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     required this.window,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo algo,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
+        algo,
     List<String> keys,
     double limit,
     double window,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit
+      _copyWith({
     Object? algo = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    )
-      ? this.algo
-      : algo as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit(
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit(
-    algo: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo>(
-      json['algo'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit(
+            algo: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo>(
+              json['algo'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String location;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent permanent;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
+      permanent;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect({
     required this.location,
     required this.permanent,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect
+      Function({
     String location,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent permanent,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
+        permanent,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect
+      _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    )
-      ? this.permanent
-      : permanent as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect(
+            location: identical(location, sdkOmittedValue)
+                ? this.location
+                : location as String,
+            permanent: identical(
+              permanent,
+              sdkOmittedValue,
+            )
+                ? this.permanent
+                : permanent
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent>(
-      json['permanent'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent>(
+              json['permanent'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction action;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+      action;
   final String? actionDuration;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem? bypassSystem;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders? logHeaders;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit? rateLimit;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect? redirect;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem?
+      bypassSystem;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders?
+      logHeaders;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit?
+      rateLimit;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect?
+      redirect;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue({
     required this.action,
@@ -396,95 +509,118 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.redirect,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction action,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+        action,
     String? actionDuration,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem? bypassSystem,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders? logHeaders,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit? rateLimit,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect? redirect,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem?
+        bypassSystem,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders?
+        logHeaders,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit?
+        rateLimit,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect?
+        redirect,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? actionDuration = sdkOmittedValue,
     Object? bypassSystem = sdkOmittedValue,
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    )
-      ? this.bypassSystem
-      : bypassSystem as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    )
-      ? this.rateLimit
-      : rateLimit as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    )
-      ? this.redirect
-      : redirect as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction,
+            actionDuration: identical(actionDuration, sdkOmittedValue)
+                ? this.actionDuration
+                : actionDuration as String?,
+            bypassSystem: identical(
+              bypassSystem,
+              sdkOmittedValue,
+            )
+                ? this.bypassSystem
+                : bypassSystem
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders?,
+            rateLimit: identical(
+              rateLimit,
+              sdkOmittedValue,
+            )
+                ? this.rateLimit
+                : rateLimit
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit?,
+            redirect: identical(
+              redirect,
+              sdkOmittedValue,
+            )
+                ? this.redirect
+                : redirect
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue(
-    action: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction>(
-      json['action'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue(
+            action: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction>(
+              json['action'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValueRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo algo;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo
+      algo;
   final List<String> keys;
   final double limit;
   final double window;
@@ -496,57 +632,80 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     required this.window,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo algo,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo
+        algo,
     List<String> keys,
     double limit,
     double window,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl
+      _copyWith({
     Object? algo = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    )
-      ? this.algo
-      : algo as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl(
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl(
-    algo: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo>(
-      json['algo'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl(
+            algo: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo>(
+              json['algo'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErlAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction action;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl? erl;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders? logHeaders;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction
+      action;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl?
+      erl;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders?
+      logHeaders;
   final String ruleId;
   final double? ttl;
 
@@ -558,67 +717,85 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.ttl,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate Function({
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction action,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl? erl,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders? logHeaders,
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate
+      Function({
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction
+        action,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl?
+        erl,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders?
+        logHeaders,
     String ruleId,
     double? ttl,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? erl = sdkOmittedValue,
     Object? logHeaders = sdkOmittedValue,
     Object? ruleId = sdkOmittedValue,
     Object? ttl = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction,
-    erl: identical(
-      erl,
-      sdkOmittedValue,
-    )
-      ? this.erl
-      : erl as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders?,
-    ruleId: identical(ruleId, sdkOmittedValue) ? this.ruleId : ruleId as String,
-    ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction,
+            erl: identical(
+              erl,
+              sdkOmittedValue,
+            )
+                ? this.erl
+                : erl
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders?,
+            ruleId: identical(ruleId, sdkOmittedValue)
+                ? this.ruleId
+                : ruleId as String,
+            ttl: identical(ttl, sdkOmittedValue) ? this.ttl : ttl as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate(
-    action: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction>(
-      json['action'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    erl: json['erl'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl.fromJson(json['erl'] as Map<String, dynamic>)
-      : null,
-    logHeaders: json['log_headers'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders.fromJson(json['log_headers'])
-      : null,
-    ruleId: sdkRequired<String>(json['rule_id'] as String?, 'rule_id'),
-    ttl: (json['ttl'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate(
+            action: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction>(
+              json['action'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            erl: json['erl'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateErl
+                    .fromJson(json['erl'] as Map<String, dynamic>)
+                : null,
+            logHeaders: json['log_headers'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigateLogHeaders
+                    .fromJson(json['log_headers'])
+                : null,
+            ruleId: sdkRequired<String>(json['rule_id'] as String?, 'rule_id'),
+            ttl: (json['ttl'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (erl case final value?) 'erl': value.toJson(),
-    if (logHeaders case final value?) 'log_headers': value.toJson(),
-    'rule_id': ruleId,
-    if (ttl case final value?) 'ttl': value,
-  };
+        'action': action.toJson(),
+        if (erl case final value?) 'erl': value.toJson(),
+        if (logHeaders case final value?) 'log_headers': value.toJson(),
+        'rule_id': ruleId,
+        if (ttl case final value?) 'ttl': value,
+      };
 }

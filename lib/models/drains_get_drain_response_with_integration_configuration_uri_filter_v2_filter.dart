@@ -3,120 +3,163 @@
 
 part of 'drains_get.dart';
 
-class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment implements SdkJsonModel {
-  final List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>? environments;
+class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment
+    implements SdkJsonModel {
+  final List<
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>?
+      environments;
 
-  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment({this.environments});
+  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment(
+      {this.environments});
 
-  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment Function({
-    List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>? environments
-  }) get copyWith => _copyWith;
+  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment Function(
+      {List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>?
+          environments}) get copyWith => _copyWith;
 
-  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment _copyWith(
-    {Object? environments = sdkOmittedValue}
-  ) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment(
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    )
-      ? this.environments
-      : environments as List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>?,
-  );
+  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment
+      _copyWith({Object? environments = sdkOmittedValue}) =>
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment(
+            environments: identical(
+              environments,
+              sdkOmittedValue,
+            )
+                ? this.environments
+                : environments as List<
+                    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>?,
+          );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment(
-    environments: (json['environments'] as List?)?.map(
-      (e) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment(
+            environments: (json['environments'] as List?)
+                ?.map((e) =>
+                    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (environments case final value?) 'environments': value.map((item) => item.toJson()).toList(),
-  };
+        if (environments case final value?)
+          'environments': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog implements SdkJsonModel {
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs? legacyExcludeCachedStaticAssetLogs;
-  final List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem>? sources;
+class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog
+    implements SdkJsonModel {
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs?
+      legacyExcludeCachedStaticAssetLogs;
+  final List<
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem>?
+      sources;
 
   const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog({
     this.legacyExcludeCachedStaticAssetLogs,
     this.sources,
   });
 
-  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog Function({
-    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs? legacyExcludeCachedStaticAssetLogs,
-    List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem>? sources,
+  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog
+      Function({
+    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs?
+        legacyExcludeCachedStaticAssetLogs,
+    List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem>?
+        sources,
   }) get copyWith => _copyWith;
 
-  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog _copyWith({
+  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog
+      _copyWith({
     Object? legacyExcludeCachedStaticAssetLogs = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog(
-    legacyExcludeCachedStaticAssetLogs: identical(
-      legacyExcludeCachedStaticAssetLogs,
-      sdkOmittedValue,
-    )
-      ? this.legacyExcludeCachedStaticAssetLogs
-      : legacyExcludeCachedStaticAssetLogs as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs?,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    )
-      ? this.sources
-      : sources as List<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem>?,
-  );
+  }) =>
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog(
+            legacyExcludeCachedStaticAssetLogs: identical(
+              legacyExcludeCachedStaticAssetLogs,
+              sdkOmittedValue,
+            )
+                ? this.legacyExcludeCachedStaticAssetLogs
+                : legacyExcludeCachedStaticAssetLogs
+                    as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs?,
+            sources: identical(
+              sources,
+              sdkOmittedValue,
+            )
+                ? this.sources
+                : sources as List<
+                    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem>?,
+          );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog(
-    legacyExcludeCachedStaticAssetLogs: json['legacy_excludeCachedStaticAssetLogs'] != null
-      ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs.fromJson(
-      json['legacy_excludeCachedStaticAssetLogs'] as bool
-    ) : null,
-    sources: (json['sources'] as List?)?.map(
-      (e) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog(
+            legacyExcludeCachedStaticAssetLogs: json[
+                        'legacy_excludeCachedStaticAssetLogs'] !=
+                    null
+                ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogLegacyExcludeCachedStaticAssetLogs
+                    .fromJson(
+                        json['legacy_excludeCachedStaticAssetLogs'] as bool)
+                : null,
+            sources: (json['sources'] as List?)
+                ?.map((e) =>
+                    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLogSourcesItem
+                        .fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (legacyExcludeCachedStaticAssetLogs case final value?) 'legacy_excludeCachedStaticAssetLogs': value.toJson(),
-    if (sources case final value?) 'sources': value.map((item) => item.toJson()).toList(),
-  };
+        if (legacyExcludeCachedStaticAssetLogs case final value?)
+          'legacy_excludeCachedStaticAssetLogs': value.toJson(),
+        if (sources case final value?)
+          'sources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject implements SdkJsonModel {
+class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject
+    implements SdkJsonModel {
   final List<String>? ids;
 
-  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject({this.ids});
+  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject(
+      {this.ids});
 
-  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject Function(
-    {List<String>? ids}
-  ) get copyWith => _copyWith;
+  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject
+      Function({List<String>? ids}) get copyWith => _copyWith;
 
-  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject _copyWith(
-    {Object? ids = sdkOmittedValue}
-  ) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject(
-    ids: identical(ids, sdkOmittedValue) ? this.ids : ids as List<String>?,
-  );
+  GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject
+      _copyWith({Object? ids = sdkOmittedValue}) =>
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject(
+            ids: identical(ids, sdkOmittedValue)
+                ? this.ids
+                : ids as List<String>?,
+          );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject(
-    ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject(
+            ids: (json['ids'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ids case final value?) 'ids': value,
-  };
+        if (ids case final value?) 'ids': value,
+      };
 }
 
-class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic implements SdkJsonModel {
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment? deployment;
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog? log;
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject? project;
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType type;
+class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic
+    implements SdkJsonModel {
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment?
+      deployment;
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog?
+      log;
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject?
+      project;
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType
+      type;
 
   const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic({
     this.deployment,
@@ -126,9 +169,11 @@ class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic impleme
   });
 
   GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic Function({
-    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment? deployment,
+    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment?
+        deployment,
     GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog? log,
-    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject? project,
+    GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject?
+        project,
     GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType type,
   }) get copyWith => _copyWith;
 
@@ -137,59 +182,82 @@ class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic impleme
     Object? log = sdkOmittedValue,
     Object? project = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic(
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment?,
-    log: identical(
-      log,
-      sdkOmittedValue,
-    ) ? this.log : log as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog?,
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType,
-  );
+  }) =>
+      GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic(
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment
+                as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment?,
+        log: identical(
+          log,
+          sdkOmittedValue,
+        )
+            ? this.log
+            : log
+                as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog?,
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project
+                as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject?,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType,
+      );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic(
-    deployment: json['deployment'] != null
-      ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    log: json['log'] != null
-      ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog.fromJson(json['log'] as Map<String, dynamic>)
-      : null,
-    project: json['project'] != null
-      ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject.fromJson(json['project'] as Map<String, dynamic>)
-      : null,
-    type: sdkRequired<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType>(
-      json['type'] != null
-        ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic(
+            deployment: json['deployment'] != null
+                ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeployment
+                    .fromJson(json['deployment'] as Map<String, dynamic>)
+                : null,
+            log: json['log'] != null
+                ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicLog
+                    .fromJson(json['log'] as Map<String, dynamic>)
+                : null,
+            project: json['project'] != null
+                ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicProject
+                    .fromJson(json['project'] as Map<String, dynamic>)
+                : null,
+            type: sdkRequired<
+                GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType>(
+              json['type'] != null
+                  ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deployment case final value?) 'deployment': value.toJson(),
-    if (log case final value?) 'log': value.toJson(),
-    if (project case final value?) 'project': value.toJson(),
-    'type': type.toJson(),
-  };
+        if (deployment case final value?) 'deployment': value.toJson(),
+        if (log case final value?) 'log': value.toJson(),
+        if (project case final value?) 'project': value.toJson(),
+        'type': type.toJson(),
+      };
 }
 
-class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata implements SdkJsonModel {
+class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata
+    implements SdkJsonModel {
   final String text;
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType type;
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType
+      type;
 
-  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata({required this.text, required this.type});
+  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata(
+      {required this.text, required this.type});
 
   GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata Function({
     String text,
@@ -199,60 +267,81 @@ class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata impleme
   GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata _copyWith({
     Object? text = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata(
-    text: identical(text, sdkOmittedValue) ? this.text : text as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType,
-  );
+  }) =>
+      GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata(
+        text: identical(text, sdkOmittedValue) ? this.text : text as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType,
+      );
 
-  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata(
-    text: sdkRequired<String>(json['text'] as String?, 'text'),
-    type: sdkRequired<GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType>(
-      json['type'] != null
-        ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata(
+            text: sdkRequired<String>(json['text'] as String?, 'text'),
+            type: sdkRequired<
+                GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType>(
+              json['type'] != null
+                  ? GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'text': text,
-    'type': type.toJson(),
-  };
+        'text': text,
+        'type': type.toJson(),
+      };
 }
 
-sealed class GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter extends SdkUnion {
+sealed class GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter
+    extends SdkUnion {
   const GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter();
-  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter.fromJson(Object? json) {
+  factory GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter>(json, [
+      final closest = sdkClosestMember<
+          GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter>(json, [
         () => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicModel(
-          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic.fromJson(json)
-        ),
+            GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic
+                .fromJson(json)),
         () => GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataModel(
-          GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata.fromJson(json)
-        ),
+            GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter");
+    throw FormatException(
+        "No variant matched for GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter");
   }
 }
 
 final class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicModel
-  extends GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter {
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic value;
-  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter {
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasic
+      value;
+  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataModel
-  extends GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter {
-  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata value;
-  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetDrainResponseWithIntegrationConfigurationUriFilterV2Filter {
+  final GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdata
+      value;
+  const GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterOdataModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

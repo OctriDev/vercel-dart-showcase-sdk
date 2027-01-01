@@ -4,10 +4,12 @@
 part of 'projects_list_projects_response.dart';
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? key;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType type;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue? value;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType
+      type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue?
+      value;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem({
     this.key,
@@ -15,59 +17,74 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.value,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem
+      Function({
     String? key,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType type,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue? value,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType
+        type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem(
-    key: json['key'] as String?,
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem(
+            key: json['key'] as String?,
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (key case final value?) 'key': value,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? key;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType type;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue? value;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType
+      type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue?
+      value;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem({
     this.key,
@@ -75,59 +92,74 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.value,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem
+      Function({
     String? key,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType type,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue? value,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType
+        type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem(
-    key: json['key'] as String?,
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem(
+            key: json['key'] as String?,
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (key case final value?) 'key': value,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? key;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType type;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue? value;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType
+      type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue?
+      value;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem({
     this.key,
@@ -135,89 +167,106 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.value,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem
+      Function({
     String? key,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType type,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue? value,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType
+        type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue?
+        value,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    )
-      ? this.value
-      : value as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem(
-    key: json['key'] as String?,
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: json['value'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue.fromJson(json['value'])
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem(
+            key: json['key'] as String?,
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: json['value'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItemValue
+                    .fromJson(json['value'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (key case final value?) 'key': value,
-    'type': type.toJson(),
-    if (value case final value?) 'value': value.toJson(),
-  };
+        if (key case final value?) 'key': value,
+        'type': type.toJson(),
+        if (value case final value?) 'value': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String key;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget(
-    {required this.key}
-  );
+      {required this.key});
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget Function(
-    {String key}
-  ) get copyWith => _copyWith;
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget
+      Function({String key}) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget _copyWith(
-    {Object? key = sdkOmittedValue}
-  ) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget(
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-  );
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget
+      _copyWith({Object? key = sdkOmittedValue}) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget(
+            key: identical(key, sdkOmittedValue) ? this.key : key as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget(
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget(
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key,
-  };
+        'key': key,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String args;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp op;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget target;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType type;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp
+      op;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget
+      target;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType
+      type;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem({
     required this.args,
@@ -226,84 +275,114 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     required this.type,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem
+      Function({
     String args,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp op,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget target,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType type,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp
+        op,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget
+        target,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType
+        type,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem
+      _copyWith({
     Object? args = sdkOmittedValue,
     Object? op = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem(
-    args: identical(args, sdkOmittedValue) ? this.args : args as String,
-    op: identical(
-      op,
-      sdkOmittedValue,
-    )
-      ? this.op
-      : op as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp,
-    target: identical(
-      target,
-      sdkOmittedValue,
-    )
-      ? this.target
-      : target as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem(
+            args: identical(args, sdkOmittedValue) ? this.args : args as String,
+            op: identical(
+              op,
+              sdkOmittedValue,
+            )
+                ? this.op
+                : op
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp,
+            target: identical(
+              target,
+              sdkOmittedValue,
+            )
+                ? this.target
+                : target
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem(
-    args: sdkRequired<String>(json['args'] as String?, 'args'),
-    op: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp>(
-      json['op'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp.fromJson(json['op'] as String)
-        : null,
-      'op',
-    ),
-    target: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget>(
-      json['target'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget.fromJson(json['target'] as Map<String, dynamic>)
-        : null,
-      'target',
-    ),
-    type: sdkRequired<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType>(
-      json['type'] != null
-        ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem(
+            args: sdkRequired<String>(json['args'] as String?, 'args'),
+            op: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp>(
+              json['op'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemOp
+                      .fromJson(json['op'] as String)
+                  : null,
+              'op',
+            ),
+            target: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget>(
+              json['target'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemTarget
+                      .fromJson(json['target'] as Map<String, dynamic>)
+                  : null,
+              'target',
+            ),
+            type: sdkRequired<
+                ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType>(
+              json['type'] != null
+                  ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItemType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'args': args,
-    'op': op.toJson(),
-    'target': target.toJson(),
-    'type': type.toJson(),
-  };
+        'args': args,
+        'op': op.toJson(),
+        'target': target.toJson(),
+        'type': type.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? dest;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle? handle;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem>? has;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem>? missing;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate? mitigate;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem>? responseHas;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc? src;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle?
+      handle;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem>?
+      has;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem>?
+      missing;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate?
+      mitigate;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem>?
+      responseHas;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc?
+      src;
   final double? status;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement? tierRequirement;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem>? transforms;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement?
+      tierRequirement;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem>?
+      transforms;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem({
     this.dest,
@@ -318,20 +397,30 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.transforms,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem
+      Function({
     String? dest,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle? handle,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem>? has,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem>? missing,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate? mitigate,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem>? responseHas,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc? src,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle?
+        handle,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem>?
+        has,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem>?
+        missing,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate?
+        mitigate,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem>?
+        responseHas,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc?
+        src,
     double? status,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement? tierRequirement,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem>? transforms,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement?
+        tierRequirement,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem>?
+        transforms,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem
+      _copyWith({
     Object? dest = sdkOmittedValue,
     Object? handle = sdkOmittedValue,
     Object? has = sdkOmittedValue,
@@ -342,125 +431,171 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     Object? status = sdkOmittedValue,
     Object? tierRequirement = sdkOmittedValue,
     Object? transforms = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem(
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    handle: identical(
-      handle,
-      sdkOmittedValue,
-    )
-      ? this.handle
-      : handle as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle?,
-    has: identical(
-      has,
-      sdkOmittedValue,
-    )
-      ? this.has
-      : has as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem>?,
-    missing: identical(
-      missing,
-      sdkOmittedValue,
-    )
-      ? this.missing
-      : missing as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem>?,
-    mitigate: identical(
-      mitigate,
-      sdkOmittedValue,
-    )
-      ? this.mitigate
-      : mitigate as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate?,
-    responseHas: identical(
-      responseHas,
-      sdkOmittedValue,
-    )
-      ? this.responseHas
-      : responseHas as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem>?,
-    src: identical(
-      src,
-      sdkOmittedValue,
-    )
-      ? this.src
-      : src as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as double?,
-    tierRequirement: identical(
-      tierRequirement,
-      sdkOmittedValue,
-    )
-      ? this.tierRequirement
-      : tierRequirement as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement?,
-    transforms: identical(
-      transforms,
-      sdkOmittedValue,
-    )
-      ? this.transforms
-      : transforms as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem>?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem(
+            dest:
+                identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+            handle: identical(
+              handle,
+              sdkOmittedValue,
+            )
+                ? this.handle
+                : handle
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle?,
+            has: identical(
+              has,
+              sdkOmittedValue,
+            )
+                ? this.has
+                : has as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem>?,
+            missing: identical(
+              missing,
+              sdkOmittedValue,
+            )
+                ? this.missing
+                : missing as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem>?,
+            mitigate: identical(
+              mitigate,
+              sdkOmittedValue,
+            )
+                ? this.mitigate
+                : mitigate
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate?,
+            responseHas: identical(
+              responseHas,
+              sdkOmittedValue,
+            )
+                ? this.responseHas
+                : responseHas as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem>?,
+            src: identical(
+              src,
+              sdkOmittedValue,
+            )
+                ? this.src
+                : src
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc?,
+            status: identical(status, sdkOmittedValue)
+                ? this.status
+                : status as double?,
+            tierRequirement: identical(
+              tierRequirement,
+              sdkOmittedValue,
+            )
+                ? this.tierRequirement
+                : tierRequirement
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement?,
+            transforms: identical(
+              transforms,
+              sdkOmittedValue,
+            )
+                ? this.transforms
+                : transforms as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem>?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem(
-    dest: json['dest'] as String?,
-    handle: json['handle'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle.fromJson(json['handle'] as String)
-      : null,
-    has: (json['has'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    missing: (json['missing'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    mitigate: json['mitigate'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate.fromJson(
-      json['mitigate'] as Map<String, dynamic>
-    ) : null,
-    responseHas: (json['response_has'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    src: json['src'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc.fromJson(json['src'])
-      : null,
-    status: (json['status'] as num?)?.toDouble(),
-    tierRequirement: json['tierRequirement'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement.fromJson(json['tierRequirement'] as String)
-      : null,
-    transforms: (json['transforms'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem(
+            dest: json['dest'] as String?,
+            handle: json['handle'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHandle
+                    .fromJson(json['handle'] as String)
+                : null,
+            has: (json['has'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemHasItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            missing: (json['missing'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMissingItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            mitigate: json['mitigate'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemMitigate
+                    .fromJson(json['mitigate'] as Map<String, dynamic>)
+                : null,
+            responseHas: (json['response_has'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemResponseHasItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            src: json['src'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemSrc
+                    .fromJson(json['src'])
+                : null,
+            status: (json['status'] as num?)?.toDouble(),
+            tierRequirement: json['tierRequirement'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTierRequirement
+                    .fromJson(json['tierRequirement'] as String)
+                : null,
+            transforms: (json['transforms'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItemTransformsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dest case final value?) 'dest': value,
-    if (handle case final value?) 'handle': value.toJson(),
-    if (has case final value?) 'has': value.map((item) => item.toJson()).toList(),
-    if (missing case final value?) 'missing': value.map((item) => item.toJson()).toList(),
-    if (mitigate case final value?) 'mitigate': value.toJson(),
-    if (responseHas case final value?) 'response_has': value.map((item) => item.toJson()).toList(),
-    if (src case final value?) 'src': value.toJson(),
-    if (status case final value?) 'status': value,
-    if (tierRequirement case final value?) 'tierRequirement': value.toJson(),
-    if (transforms case final value?) 'transforms': value.map((item) => item.toJson()).toList(),
-  };
+        if (dest case final value?) 'dest': value,
+        if (handle case final value?) 'handle': value.toJson(),
+        if (has case final value?)
+          'has': value.map((item) => item.toJson()).toList(),
+        if (missing case final value?)
+          'missing': value.map((item) => item.toJson()).toList(),
+        if (mitigate case final value?) 'mitigate': value.toJson(),
+        if (responseHas case final value?)
+          'response_has': value.map((item) => item.toJson()).toList(),
+        if (src case final value?) 'src': value.toJson(),
+        if (status case final value?) 'status': value,
+        if (tierRequirement case final value?)
+          'tierRequirement': value.toJson(),
+        if (transforms case final value?)
+          'transforms': value.map((item) => item.toJson()).toList(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity
+    implements SdkJsonModel {
   final double? attackModeActiveUntil;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled? attackModeEnabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled?
+      attackModeEnabled;
   final double? attackModeUpdatedAt;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled? botIdEnabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled?
+      botIdEnabled;
   final List<String>? firewallBypassIps;
   final double? firewallConfigVersion;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled? firewallEnabled;
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem>? firewallRoutes;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled? firewallSeawallEnabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled?
+      firewallEnabled;
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem>?
+      firewallRoutes;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled?
+      firewallSeawallEnabled;
   final double? firewallUpdatedAt;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled? ja3Enabled;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled? ja4Enabled;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders? logHeaders;
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules? managedRules;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled?
+      ja3Enabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled?
+      ja4Enabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders?
+      logHeaders;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules?
+      managedRules;
+
   /// Whether Page Integrity is enabled for this project. Used by the metadata service to gate DynamoDB lookups against
   /// the page-integrity-inventory table.
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled? pageIntegrityEnabled;
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled?
+      pageIntegrityEnabled;
   final List<String>? requestLogsKey;
-  final Map<String, ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue>? rulesets;
+  final Map<String,
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue>?
+      rulesets;
 
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity({
     this.attackModeActiveUntil,
@@ -482,27 +617,41 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     this.rulesets,
   });
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity Function({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity
+      Function({
     double? attackModeActiveUntil,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled? attackModeEnabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled?
+        attackModeEnabled,
     double? attackModeUpdatedAt,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled? botIdEnabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled?
+        botIdEnabled,
     List<String>? firewallBypassIps,
     double? firewallConfigVersion,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled? firewallEnabled,
-    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem>? firewallRoutes,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled? firewallSeawallEnabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled?
+        firewallEnabled,
+    List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem>?
+        firewallRoutes,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled?
+        firewallSeawallEnabled,
     double? firewallUpdatedAt,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled? ja3Enabled,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled? ja4Enabled,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders? logHeaders,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules? managedRules,
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled? pageIntegrityEnabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled?
+        ja3Enabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled?
+        ja4Enabled,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders?
+        logHeaders,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules?
+        managedRules,
+    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled?
+        pageIntegrityEnabled,
     List<String>? requestLogsKey,
-    Map<String, ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue>? rulesets,
+    Map<String,
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue>?
+        rulesets,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity _copyWith({
+  ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity
+      _copyWith({
     Object? attackModeActiveUntil = sdkOmittedValue,
     Object? attackModeEnabled = sdkOmittedValue,
     Object? attackModeUpdatedAt = sdkOmittedValue,
@@ -520,161 +669,215 @@ class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSe
     Object? pageIntegrityEnabled = sdkOmittedValue,
     Object? requestLogsKey = sdkOmittedValue,
     Object? rulesets = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity(
-    attackModeActiveUntil: identical(
-      attackModeActiveUntil,
-      sdkOmittedValue,
-    ) ? this.attackModeActiveUntil : attackModeActiveUntil as double?,
-    attackModeEnabled: identical(
-      attackModeEnabled,
-      sdkOmittedValue,
-    )
-      ? this.attackModeEnabled
-      : attackModeEnabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled?,
-    attackModeUpdatedAt: identical(
-      attackModeUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.attackModeUpdatedAt : attackModeUpdatedAt as double?,
-    botIdEnabled: identical(
-      botIdEnabled,
-      sdkOmittedValue,
-    )
-      ? this.botIdEnabled
-      : botIdEnabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled?,
-    firewallBypassIps: identical(
-      firewallBypassIps,
-      sdkOmittedValue,
-    ) ? this.firewallBypassIps : firewallBypassIps as List<String>?,
-    firewallConfigVersion: identical(
-      firewallConfigVersion,
-      sdkOmittedValue,
-    ) ? this.firewallConfigVersion : firewallConfigVersion as double?,
-    firewallEnabled: identical(
-      firewallEnabled,
-      sdkOmittedValue,
-    )
-      ? this.firewallEnabled
-      : firewallEnabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled?,
-    firewallRoutes: identical(
-      firewallRoutes,
-      sdkOmittedValue,
-    )
-      ? this.firewallRoutes
-      : firewallRoutes as List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem>?,
-    firewallSeawallEnabled: identical(
-      firewallSeawallEnabled,
-      sdkOmittedValue,
-    )
-      ? this.firewallSeawallEnabled
-      : firewallSeawallEnabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled?,
-    firewallUpdatedAt: identical(
-      firewallUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.firewallUpdatedAt : firewallUpdatedAt as double?,
-    ja3Enabled: identical(
-      ja3Enabled,
-      sdkOmittedValue,
-    )
-      ? this.ja3Enabled
-      : ja3Enabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled?,
-    ja4Enabled: identical(
-      ja4Enabled,
-      sdkOmittedValue,
-    )
-      ? this.ja4Enabled
-      : ja4Enabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders?,
-    managedRules: identical(
-      managedRules,
-      sdkOmittedValue,
-    )
-      ? this.managedRules
-      : managedRules as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules?,
-    pageIntegrityEnabled: identical(
-      pageIntegrityEnabled,
-      sdkOmittedValue,
-    )
-      ? this.pageIntegrityEnabled
-      : pageIntegrityEnabled as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled?,
-    requestLogsKey: identical(requestLogsKey, sdkOmittedValue) ? this.requestLogsKey : requestLogsKey as List<String>?,
-    rulesets: identical(
-      rulesets,
-      sdkOmittedValue,
-    )
-      ? this.rulesets
-      : rulesets as Map<String, ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue>?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity(
+            attackModeActiveUntil: identical(
+              attackModeActiveUntil,
+              sdkOmittedValue,
+            )
+                ? this.attackModeActiveUntil
+                : attackModeActiveUntil as double?,
+            attackModeEnabled: identical(
+              attackModeEnabled,
+              sdkOmittedValue,
+            )
+                ? this.attackModeEnabled
+                : attackModeEnabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled?,
+            attackModeUpdatedAt: identical(
+              attackModeUpdatedAt,
+              sdkOmittedValue,
+            )
+                ? this.attackModeUpdatedAt
+                : attackModeUpdatedAt as double?,
+            botIdEnabled: identical(
+              botIdEnabled,
+              sdkOmittedValue,
+            )
+                ? this.botIdEnabled
+                : botIdEnabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled?,
+            firewallBypassIps: identical(
+              firewallBypassIps,
+              sdkOmittedValue,
+            )
+                ? this.firewallBypassIps
+                : firewallBypassIps as List<String>?,
+            firewallConfigVersion: identical(
+              firewallConfigVersion,
+              sdkOmittedValue,
+            )
+                ? this.firewallConfigVersion
+                : firewallConfigVersion as double?,
+            firewallEnabled: identical(
+              firewallEnabled,
+              sdkOmittedValue,
+            )
+                ? this.firewallEnabled
+                : firewallEnabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled?,
+            firewallRoutes: identical(
+              firewallRoutes,
+              sdkOmittedValue,
+            )
+                ? this.firewallRoutes
+                : firewallRoutes as List<
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem>?,
+            firewallSeawallEnabled: identical(
+              firewallSeawallEnabled,
+              sdkOmittedValue,
+            )
+                ? this.firewallSeawallEnabled
+                : firewallSeawallEnabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled?,
+            firewallUpdatedAt: identical(
+              firewallUpdatedAt,
+              sdkOmittedValue,
+            )
+                ? this.firewallUpdatedAt
+                : firewallUpdatedAt as double?,
+            ja3Enabled: identical(
+              ja3Enabled,
+              sdkOmittedValue,
+            )
+                ? this.ja3Enabled
+                : ja3Enabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled?,
+            ja4Enabled: identical(
+              ja4Enabled,
+              sdkOmittedValue,
+            )
+                ? this.ja4Enabled
+                : ja4Enabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders?,
+            managedRules: identical(
+              managedRules,
+              sdkOmittedValue,
+            )
+                ? this.managedRules
+                : managedRules
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules?,
+            pageIntegrityEnabled: identical(
+              pageIntegrityEnabled,
+              sdkOmittedValue,
+            )
+                ? this.pageIntegrityEnabled
+                : pageIntegrityEnabled
+                    as ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled?,
+            requestLogsKey: identical(requestLogsKey, sdkOmittedValue)
+                ? this.requestLogsKey
+                : requestLogsKey as List<String>?,
+            rulesets: identical(
+              rulesets,
+              sdkOmittedValue,
+            )
+                ? this.rulesets
+                : rulesets as Map<String,
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue>?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity(
-    attackModeActiveUntil: (json['attackModeActiveUntil'] as num?)?.toDouble(),
-    attackModeEnabled: json['attackModeEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled.fromJson(json['attackModeEnabled'] as bool)
-      : null,
-    attackModeUpdatedAt: (json['attackModeUpdatedAt'] as num?)?.toDouble(),
-    botIdEnabled: json['botIdEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled.fromJson(json['botIdEnabled'] as bool)
-      : null,
-    firewallBypassIps: (json['firewallBypassIps'] as List?)?.map((e) => e as String).toList(),
-    firewallConfigVersion: (json['firewallConfigVersion'] as num?)?.toDouble(),
-    firewallEnabled: json['firewallEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled.fromJson(json['firewallEnabled'] as bool)
-      : null,
-    firewallRoutes: (json['firewallRoutes'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled.fromJson(json['firewallSeawallEnabled'] as bool)
-      : null,
-    firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
-    ja3Enabled: json['ja3Enabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled.fromJson(json['ja3Enabled'] as bool)
-      : null,
-    ja4Enabled: json['ja4Enabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled.fromJson(json['ja4Enabled'] as bool)
-      : null,
-    logHeaders: json['log_headers'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders.fromJson(json['log_headers'])
-      : null,
-    managedRules: json['managedRules'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules.fromJson(
-      json['managedRules'] as Map<String, dynamic>
-    ) : null,
-    pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled.fromJson(json['pageIntegrityEnabled'] as bool)
-      : null,
-    requestLogsKey: (json['requestLogsKey'] as List?)?.map((e) => e as String).toList(),
-    rulesets: json['rulesets'] == null ? null : Map<String, dynamic>.from(json['rulesets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurity(
+            attackModeActiveUntil:
+                (json['attackModeActiveUntil'] as num?)?.toDouble(),
+            attackModeEnabled: json['attackModeEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityAttackModeEnabled
+                    .fromJson(json['attackModeEnabled'] as bool)
+                : null,
+            attackModeUpdatedAt:
+                (json['attackModeUpdatedAt'] as num?)?.toDouble(),
+            botIdEnabled: json['botIdEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityBotIdEnabled
+                    .fromJson(json['botIdEnabled'] as bool)
+                : null,
+            firewallBypassIps: (json['firewallBypassIps'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            firewallConfigVersion:
+                (json['firewallConfigVersion'] as num?)?.toDouble(),
+            firewallEnabled: json['firewallEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallEnabled
+                    .fromJson(json['firewallEnabled'] as bool)
+                : null,
+            firewallRoutes: (json['firewallRoutes'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallRoutesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityFirewallSeawallEnabled
+                    .fromJson(json['firewallSeawallEnabled'] as bool)
+                : null,
+            firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
+            ja3Enabled: json['ja3Enabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa3Enabled
+                    .fromJson(json['ja3Enabled'] as bool)
+                : null,
+            ja4Enabled: json['ja4Enabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityJa4Enabled
+                    .fromJson(json['ja4Enabled'] as bool)
+                : null,
+            logHeaders: json['log_headers'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityLogHeaders
+                    .fromJson(json['log_headers'])
+                : null,
+            managedRules: json['managedRules'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityManagedRules
+                    .fromJson(json['managedRules'] as Map<String, dynamic>)
+                : null,
+            pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityPageIntegrityEnabled
+                    .fromJson(json['pageIntegrityEnabled'] as bool)
+                : null,
+            requestLogsKey: (json['requestLogsKey'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            rulesets: json['rulesets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['rulesets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSecurityRulesetsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (attackModeActiveUntil case final value?) 'attackModeActiveUntil': value,
-    if (attackModeEnabled case final value?) 'attackModeEnabled': value.toJson(),
-    if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
-    if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
-    if (firewallBypassIps case final value?) 'firewallBypassIps': value,
-    if (firewallConfigVersion case final value?) 'firewallConfigVersion': value,
-    if (firewallEnabled case final value?) 'firewallEnabled': value.toJson(),
-    if (firewallRoutes case final value?) 'firewallRoutes': value.map((item) => item.toJson()).toList(),
-    if (firewallSeawallEnabled case final value?) 'firewallSeawallEnabled': value.toJson(),
-    if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
-    if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
-    if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
-    if (logHeaders case final value?) 'log_headers': value.toJson(),
-    if (managedRules case final value?) 'managedRules': value.toJson(),
-    if (pageIntegrityEnabled case final value?) 'pageIntegrityEnabled': value.toJson(),
-    if (requestLogsKey case final value?) 'requestLogsKey': value,
-    if (rulesets case final value?) 'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (attackModeActiveUntil case final value?)
+          'attackModeActiveUntil': value,
+        if (attackModeEnabled case final value?)
+          'attackModeEnabled': value.toJson(),
+        if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
+        if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
+        if (firewallBypassIps case final value?) 'firewallBypassIps': value,
+        if (firewallConfigVersion case final value?)
+          'firewallConfigVersion': value,
+        if (firewallEnabled case final value?)
+          'firewallEnabled': value.toJson(),
+        if (firewallRoutes case final value?)
+          'firewallRoutes': value.map((item) => item.toJson()).toList(),
+        if (firewallSeawallEnabled case final value?)
+          'firewallSeawallEnabled': value.toJson(),
+        if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
+        if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
+        if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
+        if (logHeaders case final value?) 'log_headers': value.toJson(),
+        if (managedRules case final value?) 'managedRules': value.toJson(),
+        if (pageIntegrityEnabled case final value?)
+          'pageIntegrityEnabled': value.toJson(),
+        if (requestLogsKey case final value?) 'requestLogsKey': value,
+        if (rulesets case final value?)
+          'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }

@@ -3,11 +3,13 @@
 
 part of 'projects_get.dart';
 
-class GetProjectEnvResponseWithoutValueContentHintPostgresHost implements SdkJsonModel {
+class GetProjectEnvResponseWithoutValueContentHintPostgresHost
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithoutValueContentHintPostgresHostType type;
 
-  const GetProjectEnvResponseWithoutValueContentHintPostgresHost({required this.storeId, required this.type});
+  const GetProjectEnvResponseWithoutValueContentHintPostgresHost(
+      {required this.storeId, required this.type});
 
   GetProjectEnvResponseWithoutValueContentHintPostgresHost Function({
     String storeId,
@@ -17,37 +19,50 @@ class GetProjectEnvResponseWithoutValueContentHintPostgresHost implements SdkJso
   GetProjectEnvResponseWithoutValueContentHintPostgresHost _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValueContentHintPostgresHost(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithoutValueContentHintPostgresHostType,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValueContentHintPostgresHost(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithoutValueContentHintPostgresHostType,
+      );
 
-  factory GetProjectEnvResponseWithoutValueContentHintPostgresHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValueContentHintPostgresHost(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectEnvResponseWithoutValueContentHintPostgresHostType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithoutValueContentHintPostgresHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithoutValueContentHintPostgresHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValueContentHintPostgresHost(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithoutValueContentHintPostgresHostType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueContentHintPostgresHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectEnvResponseWithoutValueContentHintPostgresPassword implements SdkJsonModel {
+class GetProjectEnvResponseWithoutValueContentHintPostgresPassword
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType type;
 
-  const GetProjectEnvResponseWithoutValueContentHintPostgresPassword({required this.storeId, required this.type});
+  const GetProjectEnvResponseWithoutValueContentHintPostgresPassword(
+      {required this.storeId, required this.type});
 
   GetProjectEnvResponseWithoutValueContentHintPostgresPassword Function({
     String storeId,
@@ -57,37 +72,50 @@ class GetProjectEnvResponseWithoutValueContentHintPostgresPassword implements Sd
   GetProjectEnvResponseWithoutValueContentHintPostgresPassword _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValueContentHintPostgresPassword(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValueContentHintPostgresPassword(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType,
+      );
 
-  factory GetProjectEnvResponseWithoutValueContentHintPostgresPassword.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValueContentHintPostgresPassword(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithoutValueContentHintPostgresPassword.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValueContentHintPostgresPassword(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueContentHintPostgresPasswordType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectEnvResponseWithoutValueContentHintPostgresDatabase implements SdkJsonModel {
+class GetProjectEnvResponseWithoutValueContentHintPostgresDatabase
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType type;
 
-  const GetProjectEnvResponseWithoutValueContentHintPostgresDatabase({required this.storeId, required this.type});
+  const GetProjectEnvResponseWithoutValueContentHintPostgresDatabase(
+      {required this.storeId, required this.type});
 
   GetProjectEnvResponseWithoutValueContentHintPostgresDatabase Function({
     String storeId,
@@ -97,37 +125,50 @@ class GetProjectEnvResponseWithoutValueContentHintPostgresDatabase implements Sd
   GetProjectEnvResponseWithoutValueContentHintPostgresDatabase _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValueContentHintPostgresDatabase(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValueContentHintPostgresDatabase(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType,
+      );
 
-  factory GetProjectEnvResponseWithoutValueContentHintPostgresDatabase.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValueContentHintPostgresDatabase(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithoutValueContentHintPostgresDatabase.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValueContentHintPostgresDatabase(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl implements SdkJsonModel {
+class GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl
+    implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType type;
 
-  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl({required this.storeId, required this.type});
+  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl(
+      {required this.storeId, required this.type});
 
   GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl Function({
     String storeId,
@@ -137,38 +178,51 @@ class GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl implements Sd
   GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl _copyWith({
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl(
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl(
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType,
+      );
 
-  factory GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl(
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl(
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret implements SdkJsonModel {
+class GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret
+    implements SdkJsonModel {
   final String integrationConfigurationId;
   final String integrationId;
   final String integrationProductId;
   final String storeId;
-  final GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType type;
+  final GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType
+      type;
 
   const GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret({
     required this.integrationConfigurationId,
@@ -192,53 +246,75 @@ class GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret impleme
     Object? integrationProductId = sdkOmittedValue,
     Object? storeId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret(
-    integrationConfigurationId: identical(
-      integrationConfigurationId,
-      sdkOmittedValue,
-    ) ? this.integrationConfigurationId : integrationConfigurationId as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductId: identical(
-      integrationProductId,
-      sdkOmittedValue,
-    ) ? this.integrationProductId : integrationProductId as String,
-    storeId: identical(storeId, sdkOmittedValue) ? this.storeId : storeId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret(
+        integrationConfigurationId: identical(
+          integrationConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.integrationConfigurationId
+            : integrationConfigurationId as String,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductId: identical(
+          integrationProductId,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductId
+            : integrationProductId as String,
+        storeId: identical(storeId, sdkOmittedValue)
+            ? this.storeId
+            : storeId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType,
+      );
 
-  factory GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret(
-    integrationConfigurationId: sdkRequired<String>(
-      json['integrationConfigurationId'] as String?,
-      'integrationConfigurationId',
-    ),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductId: sdkRequired<String>(json['integrationProductId'] as String?, 'integrationProductId'),
-    storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
-    type: sdkRequired<GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret(
+            integrationConfigurationId: sdkRequired<String>(
+              json['integrationConfigurationId'] as String?,
+              'integrationConfigurationId',
+            ),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductId: sdkRequired<String>(
+                json['integrationProductId'] as String?,
+                'integrationProductId'),
+            storeId: sdkRequired<String>(json['storeId'] as String?, 'storeId'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationConfigurationId': integrationConfigurationId,
-    'integrationId': integrationId,
-    'integrationProductId': integrationProductId,
-    'storeId': storeId,
-    'type': type.toJson(),
-  };
+        'integrationConfigurationId': integrationConfigurationId,
+        'integrationId': integrationId,
+        'integrationProductId': integrationProductId,
+        'storeId': storeId,
+        'type': type.toJson(),
+      };
 }
 
-class GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString implements SdkJsonModel {
+class GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString
+    implements SdkJsonModel {
   final String projectId;
-  final GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType type;
+  final GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType
+      type;
 
   const GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString({
     required this.projectId,
@@ -253,189 +329,239 @@ class GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString implemen
   GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType,
-  );
+  }) =>
+      GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType,
+      );
 
-  factory GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    type: sdkRequired<GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType>(
-      json['type'] != null
-        ? GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            type: sdkRequired<
+                GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType>(
+              json['type'] != null
+                  ? GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    'type': type.toJson(),
-  };
+        'projectId': projectId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class GetProjectEnvResponseWithoutValueContentHint extends SdkUnion {
   const GetProjectEnvResponseWithoutValueContentHint();
   factory GetProjectEnvResponseWithoutValueContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetProjectEnvResponseWithoutValueContentHint>(json, [
+      final closest =
+          sdkClosestMember<GetProjectEnvResponseWithoutValueContentHint>(json, [
         () => GetProjectEnvResponseWithoutValueContentHintRedisUrlModel(
-          GetProjectEnvResponseWithoutValueContentHintRedisUrl.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintRedisUrl.fromJson(
+                json)),
         () => GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrlModel(
-          GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrl.fromJson(json)
-        ),
-        () => GetProjectEnvResponseWithoutValueContentHintRedisRestApiTokenModel(
-          GetProjectEnvResponseWithoutValueContentHintRedisRestApiToken.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrl
+                .fromJson(json)),
+        () =>
+            GetProjectEnvResponseWithoutValueContentHintRedisRestApiTokenModel(
+                GetProjectEnvResponseWithoutValueContentHintRedisRestApiToken
+                    .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyTokenModel(
-          GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyToken.fromJson(json)
-        ),
-        () => GetProjectEnvResponseWithoutValueContentHintBlobReadWriteTokenModel(
-          GetProjectEnvResponseWithoutValueContentHintBlobReadWriteToken.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyToken
+                .fromJson(json)),
+        () =>
+            GetProjectEnvResponseWithoutValueContentHintBlobReadWriteTokenModel(
+                GetProjectEnvResponseWithoutValueContentHintBlobReadWriteToken
+                    .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintBlobStoreIdModel(
-          GetProjectEnvResponseWithoutValueContentHintBlobStoreId.fromJson(json)
-        ),
-        () => GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKeyModel(
-          GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKey.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintBlobStoreId.fromJson(
+                json)),
+        () =>
+            GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKeyModel(
+                GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKey
+                    .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintPostgresUrlModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresUrl.fromJson(json)
-        ),
-        () => GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPoolingModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPooling.fromJson(json)
-        ),
-        () => GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrlModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrl.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintPostgresUrl.fromJson(
+                json)),
+        () =>
+            GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPoolingModel(
+                GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPooling
+                    .fromJson(json)),
+        () =>
+            GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrlModel(
+                GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrl
+                    .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintPostgresUserModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresUser.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintPostgresUser.fromJson(
+                json)),
         () => GetProjectEnvResponseWithoutValueContentHintPostgresHostModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresHost.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintPostgresHost.fromJson(
+                json)),
         () => GetProjectEnvResponseWithoutValueContentHintPostgresPasswordModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresPassword.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintPostgresPassword
+                .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresDatabase.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintPostgresDatabase
+                .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSslModel(
-          GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintPostgresUrlNoSsl
+                .fromJson(json)),
         () => GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecretModel(
-          GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret.fromJson(json)
-        ),
-        () => GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringModel(
-          GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString.fromJson(json)
-        ),
+            GetProjectEnvResponseWithoutValueContentHintIntegrationStoreSecret
+                .fromJson(json)),
+        () =>
+            GetProjectEnvResponseWithoutValueContentHintFlagsConnectionStringModel(
+                GetProjectEnvResponseWithoutValueContentHintFlagsConnectionString
+                    .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetProjectEnvResponseWithoutValueContentHint");
+    throw FormatException(
+        "No variant matched for GetProjectEnvResponseWithoutValueContentHint");
   }
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintRedisUrlModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintRedisUrl value;
   const GetProjectEnvResponseWithoutValueContentHintRedisUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrlModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrl value;
-  const GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintRedisRestApiUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintRedisRestApiTokenModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintRedisRestApiToken value;
-  const GetProjectEnvResponseWithoutValueContentHintRedisRestApiTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintRedisRestApiTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyTokenModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
-  final GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyToken value;
-  const GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithoutValueContentHint {
+  final GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyToken
+      value;
+  const GetProjectEnvResponseWithoutValueContentHintRedisRestApiReadOnlyTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintBlobReadWriteTokenModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintBlobReadWriteToken value;
-  const GetProjectEnvResponseWithoutValueContentHintBlobReadWriteTokenModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintBlobReadWriteTokenModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintBlobStoreIdModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintBlobStoreId value;
-  const GetProjectEnvResponseWithoutValueContentHintBlobStoreIdModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintBlobStoreIdModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKeyModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKey value;
-  const GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKeyModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintBlobWebhookPublicKeyModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresUrlModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresUrl value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPoolingModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPooling value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPoolingModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresUrlNonPoolingModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrlModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrl value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrlModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresPrismaUrlModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresUserModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresUser value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresUserModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresUserModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresHostModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresHost value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresPasswordModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresPassword value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresPasswordModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresPasswordModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseModel
-  extends GetProjectEnvResponseWithoutValueContentHint {
+    extends GetProjectEnvResponseWithoutValueContentHint {
   final GetProjectEnvResponseWithoutValueContentHintPostgresDatabase value;
-  const GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetProjectEnvResponseWithoutValueContentHintPostgresDatabaseModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

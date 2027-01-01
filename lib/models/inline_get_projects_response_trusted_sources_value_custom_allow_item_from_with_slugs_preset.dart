@@ -5,112 +5,144 @@ part of 'inline.dart';
 
 // Inline operation models
 final class GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset {
-
   final String value;
 
-  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(this.value);
+  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(String value) =>
-    GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._(value);
+  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._(value);
 
-  static const allCustom = GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset._('all-custom');
+  static const allCustom =
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset && other.value == value;
+      other
+          is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset {
-
   final String value;
 
-  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(this.value);
+  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(String value) =>
-    GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._(value);
+  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._(value);
 
-  static const allCustom = GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset._('all-custom');
+  static const allCustom =
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset && other.value == value;
+      other
+          is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset {
-
   final String value;
 
-  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(this.value);
+  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(String value) =>
-    GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._(value);
+  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._(value);
 
-  static const allCustom = GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset._('all-custom');
+  static const allCustom =
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset && other.value == value;
+      other
+          is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset {
-
   final String value;
 
-  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(this.value);
+  const GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(
+      this.value);
 
-  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(String value) =>
-    GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._(value);
+  factory GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset.fromJson(
+          String value) =>
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._(value);
 
-  static const allCustom = GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset._('all-custom');
+  static const allCustom =
+      GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset
+          ._('all-custom');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset && other.value == value;
+      other
+          is GetProjectsResponseTrustedSourcesProjectsValueCustomAllowItemToWithPresetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRecordsResponseWithOnlyRecordsRecordsItemType {
-
   final String value;
 
   const GetRecordsResponseWithOnlyRecordsRecordsItemType._(this.value);
 
-  factory GetRecordsResponseWithOnlyRecordsRecordsItemType.fromJson(String value) =>
-    GetRecordsResponseWithOnlyRecordsRecordsItemType._(value);
+  factory GetRecordsResponseWithOnlyRecordsRecordsItemType.fromJson(
+          String value) =>
+      GetRecordsResponseWithOnlyRecordsRecordsItemType._(value);
 
   static const a = GetRecordsResponseWithOnlyRecordsRecordsItemType._('A');
-  static const aaaa = GetRecordsResponseWithOnlyRecordsRecordsItemType._('AAAA');
-  static const alias = GetRecordsResponseWithOnlyRecordsRecordsItemType._('ALIAS');
+  static const aaaa =
+      GetRecordsResponseWithOnlyRecordsRecordsItemType._('AAAA');
+  static const alias =
+      GetRecordsResponseWithOnlyRecordsRecordsItemType._('ALIAS');
   static const caa = GetRecordsResponseWithOnlyRecordsRecordsItemType._('CAA');
-  static const cname = GetRecordsResponseWithOnlyRecordsRecordsItemType._('CNAME');
-  static const https = GetRecordsResponseWithOnlyRecordsRecordsItemType._('HTTPS');
+  static const cname =
+      GetRecordsResponseWithOnlyRecordsRecordsItemType._('CNAME');
+  static const https =
+      GetRecordsResponseWithOnlyRecordsRecordsItemType._('HTTPS');
   static const mx = GetRecordsResponseWithOnlyRecordsRecordsItemType._('MX');
   static const ns = GetRecordsResponseWithOnlyRecordsRecordsItemType._('NS');
   static const srv = GetRecordsResponseWithOnlyRecordsRecordsItemType._('SRV');
@@ -118,30 +150,36 @@ final class GetRecordsResponseWithOnlyRecordsRecordsItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRecordsResponseWithOnlyRecordsRecordsItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRecordsResponseWithOnlyRecordsRecordsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRecordsResponseWithPaginationRecordsItemType {
-
   final String value;
 
   const GetRecordsResponseWithPaginationRecordsItemType._(this.value);
 
-  factory GetRecordsResponseWithPaginationRecordsItemType.fromJson(String value) =>
-    GetRecordsResponseWithPaginationRecordsItemType._(value);
+  factory GetRecordsResponseWithPaginationRecordsItemType.fromJson(
+          String value) =>
+      GetRecordsResponseWithPaginationRecordsItemType._(value);
 
   static const a = GetRecordsResponseWithPaginationRecordsItemType._('A');
   static const aaaa = GetRecordsResponseWithPaginationRecordsItemType._('AAAA');
-  static const alias = GetRecordsResponseWithPaginationRecordsItemType._('ALIAS');
+  static const alias =
+      GetRecordsResponseWithPaginationRecordsItemType._('ALIAS');
   static const caa = GetRecordsResponseWithPaginationRecordsItemType._('CAA');
-  static const cname = GetRecordsResponseWithPaginationRecordsItemType._('CNAME');
-  static const https = GetRecordsResponseWithPaginationRecordsItemType._('HTTPS');
+  static const cname =
+      GetRecordsResponseWithPaginationRecordsItemType._('CNAME');
+  static const https =
+      GetRecordsResponseWithPaginationRecordsItemType._('HTTPS');
   static const mx = GetRecordsResponseWithPaginationRecordsItemType._('MX');
   static const ns = GetRecordsResponseWithPaginationRecordsItemType._('NS');
   static const srv = GetRecordsResponseWithPaginationRecordsItemType._('SRV');
@@ -149,176 +187,217 @@ final class GetRecordsResponseWithPaginationRecordsItemType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRecordsResponseWithPaginationRecordsItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRecordsResponseWithPaginationRecordsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsDiffOnly {
-
   final String value;
 
   const GetRedirectsDiffOnly._(this.value);
 
-  factory GetRedirectsDiffOnly.fromJson(String value) => GetRedirectsDiffOnly._(value);
+  factory GetRedirectsDiffOnly.fromJson(String value) =>
+      GetRedirectsDiffOnly._(value);
 
   static const only = GetRedirectsDiffOnly._('only');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRedirectsDiffOnly && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRedirectsDiffOnly && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive {
-
   final bool value;
 
-  const GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(this.value);
+  const GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(
+      this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(value);
+  factory GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(
+          value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(
+          false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive && other.value == value;
+      other
+          is GetRedirectsResponseWithOptionalVersionRedirectsItemCaseSensitive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent {
-
   final bool value;
 
-  const GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(this.value);
+  const GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(
+      this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(value);
+  factory GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent && other.value == value;
+      other is GetRedirectsResponseWithOptionalVersionRedirectsItemPermanent &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams {
-
   final bool value;
 
-  const GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(this.value);
+  const GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(
+      this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(value);
+  factory GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(
+          value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(
+          false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams && other.value == value;
+      other
+          is GetRedirectsResponseWithOptionalVersionRedirectsItemPreserveQueryParams &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithOptionalVersionRedirectsItemQuery {
-
   final bool value;
 
   const GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionRedirectsItemQuery.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(value);
+  factory GetRedirectsResponseWithOptionalVersionRedirectsItemQuery.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemQuery._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionRedirectsItemQuery && other.value == value;
+      other is GetRedirectsResponseWithOptionalVersionRedirectsItemQuery &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive {
-
   final bool value;
 
-  const GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(this.value);
+  const GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(
+      this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(value);
+  factory GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive && other.value == value;
+      other is GetRedirectsResponseWithOptionalVersionRedirectsItemSensitive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether this version is currently live in production.
 final class GetRedirectsResponseWithOptionalVersionVersionIsLive {
-
   final bool value;
 
   const GetRedirectsResponseWithOptionalVersionVersionIsLive._(this.value);
 
-  factory GetRedirectsResponseWithOptionalVersionVersionIsLive.fromJson(bool value) =>
-    GetRedirectsResponseWithOptionalVersionVersionIsLive._(value);
+  factory GetRedirectsResponseWithOptionalVersionVersionIsLive.fromJson(
+          bool value) =>
+      GetRedirectsResponseWithOptionalVersionVersionIsLive._(value);
 
-  static const false_ = GetRedirectsResponseWithOptionalVersionVersionIsLive._(false);
-  static const true_ = GetRedirectsResponseWithOptionalVersionVersionIsLive._(true);
+  static const false_ =
+      GetRedirectsResponseWithOptionalVersionVersionIsLive._(false);
+  static const true_ =
+      GetRedirectsResponseWithOptionalVersionVersionIsLive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRedirectsResponseWithOptionalVersionVersionIsLive && other.value == value;
+      other is GetRedirectsResponseWithOptionalVersionVersionIsLive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -53,75 +53,107 @@ class UpdateProjectResponseAliasItem implements SdkJsonModel {
     Object? redirect = sdkOmittedValue,
     Object? redirectStatusCode = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => UpdateProjectResponseAliasItem(
-    configuredBy: identical(
-      configuredBy,
-      sdkOmittedValue,
-    ) ? this.configuredBy : configuredBy as UpdateProjectResponseAliasItemConfiguredBy?,
-    configuredChangedAt: identical(
-      configuredChangedAt,
-      sdkOmittedValue,
-    ) ? this.configuredChangedAt : configuredChangedAt as double?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    deployment: identical(
-      deployment,
-      sdkOmittedValue,
-    ) ? this.deployment : deployment as UpdateProjectResponseAliasItemDeployment?,
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    environment: identical(
-      environment,
-      sdkOmittedValue,
-    ) ? this.environment : environment as UpdateProjectResponseAliasItemEnvironment,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    ) ? this.redirectStatusCode : redirectStatusCode as UpdateProjectResponseAliasItemRedirectStatusCode?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as UpdateProjectResponseAliasItemTarget,
-  );
+  }) =>
+      UpdateProjectResponseAliasItem(
+        configuredBy: identical(
+          configuredBy,
+          sdkOmittedValue,
+        )
+            ? this.configuredBy
+            : configuredBy as UpdateProjectResponseAliasItemConfiguredBy?,
+        configuredChangedAt: identical(
+          configuredChangedAt,
+          sdkOmittedValue,
+        )
+            ? this.configuredChangedAt
+            : configuredChangedAt as double?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        deployment: identical(
+          deployment,
+          sdkOmittedValue,
+        )
+            ? this.deployment
+            : deployment as UpdateProjectResponseAliasItemDeployment?,
+        domain:
+            identical(domain, sdkOmittedValue) ? this.domain : domain as String,
+        environment: identical(
+          environment,
+          sdkOmittedValue,
+        )
+            ? this.environment
+            : environment as UpdateProjectResponseAliasItemEnvironment,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as UpdateProjectResponseAliasItemRedirectStatusCode?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as UpdateProjectResponseAliasItemTarget,
+      );
 
   factory UpdateProjectResponseAliasItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseAliasItem(
-    configuredBy: json['configuredBy'] != null
-      ? UpdateProjectResponseAliasItemConfiguredBy.fromJson(json['configuredBy'] as String)
-      : null,
-    configuredChangedAt: (json['configuredChangedAt'] as num?)?.toDouble(),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    deployment: json['deployment'] != null ? UpdateProjectResponseAliasItemDeployment.fromJson(
-      json['deployment'] as Map<String, dynamic>
-    ) : null,
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    environment: sdkRequired<UpdateProjectResponseAliasItemEnvironment>(
-      json['environment'] != null
-        ? UpdateProjectResponseAliasItemEnvironment.fromJson(json['environment'] as String)
-        : null,
-      'environment',
-    ),
-    gitBranch: json['gitBranch'] as String?,
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null ? UpdateProjectResponseAliasItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    target: sdkRequired<UpdateProjectResponseAliasItemTarget>(
-      json['target'] != null ? UpdateProjectResponseAliasItemTarget.fromJson(json['target'] as String) : null,
-      'target',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseAliasItem(
+            configuredBy: json['configuredBy'] != null
+                ? UpdateProjectResponseAliasItemConfiguredBy.fromJson(
+                    json['configuredBy'] as String)
+                : null,
+            configuredChangedAt:
+                (json['configuredChangedAt'] as num?)?.toDouble(),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            deployment: json['deployment'] != null
+                ? UpdateProjectResponseAliasItemDeployment.fromJson(
+                    json['deployment'] as Map<String, dynamic>)
+                : null,
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            environment: sdkRequired<UpdateProjectResponseAliasItemEnvironment>(
+              json['environment'] != null
+                  ? UpdateProjectResponseAliasItemEnvironment.fromJson(
+                      json['environment'] as String)
+                  : null,
+              'environment',
+            ),
+            gitBranch: json['gitBranch'] as String?,
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? UpdateProjectResponseAliasItemRedirectStatusCode.fromJson(
+                    (json['redirectStatusCode'] as num).toDouble())
+                : null,
+            target: sdkRequired<UpdateProjectResponseAliasItemTarget>(
+              json['target'] != null
+                  ? UpdateProjectResponseAliasItemTarget.fromJson(
+                      json['target'] as String)
+                  : null,
+              'target',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (configuredBy case final value?) 'configuredBy': value.toJson(),
-    if (configuredChangedAt case final value?) 'configuredChangedAt': value,
-    if (createdAt case final value?) 'createdAt': value,
-    'deployment': deployment?.toJson(),
-    'domain': domain,
-    'environment': environment.toJson(),
-    if (gitBranch case final value?) 'gitBranch': value,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    'target': target.toJson(),
-  };
+        if (configuredBy case final value?) 'configuredBy': value.toJson(),
+        if (configuredChangedAt case final value?) 'configuredChangedAt': value,
+        if (createdAt case final value?) 'createdAt': value,
+        'deployment': deployment?.toJson(),
+        'domain': domain,
+        'environment': environment.toJson(),
+        if (gitBranch case final value?) 'gitBranch': value,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        'target': target.toJson(),
+      };
 }
 
 class UpdateProjectResponseAnalytics implements SdkJsonModel {
@@ -161,43 +193,61 @@ class UpdateProjectResponseAnalytics implements SdkJsonModel {
     Object? paidAt = sdkOmittedValue,
     Object? sampleRatePercent = sdkOmittedValue,
     Object? spendLimitInDollars = sdkOmittedValue,
-  }) => UpdateProjectResponseAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-    sampleRatePercent: identical(
-      sampleRatePercent,
-      sdkOmittedValue,
-    ) ? this.sampleRatePercent : sampleRatePercent as double?,
-    spendLimitInDollars: identical(
-      spendLimitInDollars,
-      sdkOmittedValue,
-    ) ? this.spendLimitInDollars : spendLimitInDollars as double?,
-  );
+  }) =>
+      UpdateProjectResponseAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        paidAt: identical(paidAt, sdkOmittedValue)
+            ? this.paidAt
+            : paidAt as double?,
+        sampleRatePercent: identical(
+          sampleRatePercent,
+          sdkOmittedValue,
+        )
+            ? this.sampleRatePercent
+            : sampleRatePercent as double?,
+        spendLimitInDollars: identical(
+          spendLimitInDollars,
+          sdkOmittedValue,
+        )
+            ? this.spendLimitInDollars
+            : spendLimitInDollars as double?,
+      );
 
   factory UpdateProjectResponseAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: sdkRequired<double>((json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-    sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
-    spendLimitInDollars: (json['spendLimitInDollars'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: sdkRequired<double>(
+                (json['disabledAt'] as num?)?.toDouble(), 'disabledAt'),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+            sampleRatePercent: (json['sampleRatePercent'] as num?)?.toDouble(),
+            spendLimitInDollars:
+                (json['spendLimitInDollars'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-    if (sampleRatePercent case final value?) 'sampleRatePercent': value,
-    if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+        if (sampleRatePercent case final value?) 'sampleRatePercent': value,
+        if (spendLimitInDollars case final value?) 'spendLimitInDollars': value,
+      };
 }
 
 class UpdateProjectResponseBlobs implements SdkJsonModel {
@@ -209,32 +259,44 @@ class UpdateProjectResponseBlobs implements SdkJsonModel {
 
   const UpdateProjectResponseBlobs({this.isDefaultApp});
 
-  UpdateProjectResponseBlobs Function({UpdateProjectResponseBlobsIsDefaultApp? isDefaultApp}) get copyWith => _copyWith;
+  UpdateProjectResponseBlobs Function(
+          {UpdateProjectResponseBlobsIsDefaultApp? isDefaultApp})
+      get copyWith => _copyWith;
 
-  UpdateProjectResponseBlobs _copyWith({Object? isDefaultApp = sdkOmittedValue}) => UpdateProjectResponseBlobs(
-    isDefaultApp: identical(
-      isDefaultApp,
-      sdkOmittedValue,
-    ) ? this.isDefaultApp : isDefaultApp as UpdateProjectResponseBlobsIsDefaultApp?,
-  );
+  UpdateProjectResponseBlobs _copyWith(
+          {Object? isDefaultApp = sdkOmittedValue}) =>
+      UpdateProjectResponseBlobs(
+        isDefaultApp: identical(
+          isDefaultApp,
+          sdkOmittedValue,
+        )
+            ? this.isDefaultApp
+            : isDefaultApp as UpdateProjectResponseBlobsIsDefaultApp?,
+      );
 
-  factory UpdateProjectResponseBlobs.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateProjectResponseBlobs(
-    isDefaultApp: json['isDefaultApp'] != null
-      ? UpdateProjectResponseBlobsIsDefaultApp.fromJson(json['isDefaultApp'] as bool)
-      : null,
-  ), json);
+  factory UpdateProjectResponseBlobs.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseBlobs(
+            isDefaultApp: json['isDefaultApp'] != null
+                ? UpdateProjectResponseBlobsIsDefaultApp.fromJson(
+                    json['isDefaultApp'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
-  };
+        if (isDefaultApp case final value?) 'isDefaultApp': value.toJson(),
+      };
 }
 
-class UpdateProjectResponseConnectConfigurationsItemAws implements SdkJsonModel {
+class UpdateProjectResponseConnectConfigurationsItemAws
+    implements SdkJsonModel {
   final String? securityGroupId;
   final List<String> subnetIds;
 
-  const UpdateProjectResponseConnectConfigurationsItemAws({this.securityGroupId, required this.subnetIds});
+  const UpdateProjectResponseConnectConfigurationsItemAws(
+      {this.securityGroupId, required this.subnetIds});
 
   UpdateProjectResponseConnectConfigurationsItemAws Function({
     String? securityGroupId,
@@ -244,27 +306,38 @@ class UpdateProjectResponseConnectConfigurationsItemAws implements SdkJsonModel 
   UpdateProjectResponseConnectConfigurationsItemAws _copyWith({
     Object? securityGroupId = sdkOmittedValue,
     Object? subnetIds = sdkOmittedValue,
-  }) => UpdateProjectResponseConnectConfigurationsItemAws(
-    securityGroupId: identical(securityGroupId, sdkOmittedValue) ? this.securityGroupId : securityGroupId as String?,
-    subnetIds: identical(subnetIds, sdkOmittedValue) ? this.subnetIds : subnetIds as List<String>,
-  );
+  }) =>
+      UpdateProjectResponseConnectConfigurationsItemAws(
+        securityGroupId: identical(securityGroupId, sdkOmittedValue)
+            ? this.securityGroupId
+            : securityGroupId as String?,
+        subnetIds: identical(subnetIds, sdkOmittedValue)
+            ? this.subnetIds
+            : subnetIds as List<String>,
+      );
 
-  factory UpdateProjectResponseConnectConfigurationsItemAws.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseConnectConfigurationsItemAws(
-    securityGroupId: json['securityGroupId'] as String?,
-    subnetIds: sdkRequired<List<String>>((json['subnetIds'] as List?)?.map((e) => e as String).toList(), 'subnetIds'),
-  ), json);
+  factory UpdateProjectResponseConnectConfigurationsItemAws.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseConnectConfigurationsItemAws(
+            securityGroupId: json['securityGroupId'] as String?,
+            subnetIds: sdkRequired<List<String>>(
+                (json['subnetIds'] as List?)?.map((e) => e as String).toList(),
+                'subnetIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (securityGroupId case final value?) 'securityGroupId': value,
-    'subnetIds': subnetIds,
-  };
+        if (securityGroupId case final value?) 'securityGroupId': value,
+        'subnetIds': subnetIds,
+      };
 }
 
 class UpdateProjectResponseConnectConfigurationsItem implements SdkJsonModel {
   final UpdateProjectResponseConnectConfigurationsItemAws? aws;
-  final UpdateProjectResponseConnectConfigurationsItemBuildsEnabled buildsEnabled;
+  final UpdateProjectResponseConnectConfigurationsItemBuildsEnabled
+      buildsEnabled;
   final String connectConfigurationId;
   final double createdAt;
   final String? dc;
@@ -303,82 +376,117 @@ class UpdateProjectResponseConnectConfigurationsItem implements SdkJsonModel {
     Object? envId = sdkOmittedValue,
     Object? passive = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateProjectResponseConnectConfigurationsItem(
-    aws: identical(aws, sdkOmittedValue) ? this.aws : aws as UpdateProjectResponseConnectConfigurationsItemAws?,
-    buildsEnabled: identical(
-      buildsEnabled,
-      sdkOmittedValue,
-    ) ? this.buildsEnabled : buildsEnabled as UpdateProjectResponseConnectConfigurationsItemBuildsEnabled,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
-    envId: identical(
-      envId,
-      sdkOmittedValue,
-    ) ? this.envId : envId as UpdateProjectResponseConnectConfigurationsItemEnvId,
-    passive: identical(
-      passive,
-      sdkOmittedValue,
-    ) ? this.passive : passive as UpdateProjectResponseConnectConfigurationsItemPassive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UpdateProjectResponseConnectConfigurationsItem(
+        aws: identical(aws, sdkOmittedValue)
+            ? this.aws
+            : aws as UpdateProjectResponseConnectConfigurationsItemAws?,
+        buildsEnabled: identical(
+          buildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.buildsEnabled
+            : buildsEnabled
+                as UpdateProjectResponseConnectConfigurationsItemBuildsEnabled,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
+        envId: identical(
+          envId,
+          sdkOmittedValue,
+        )
+            ? this.envId
+            : envId as UpdateProjectResponseConnectConfigurationsItemEnvId,
+        passive: identical(
+          passive,
+          sdkOmittedValue,
+        )
+            ? this.passive
+            : passive as UpdateProjectResponseConnectConfigurationsItemPassive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UpdateProjectResponseConnectConfigurationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseConnectConfigurationsItem(
-    aws: json['aws'] != null
-      ? UpdateProjectResponseConnectConfigurationsItemAws.fromJson(json['aws'] as Map<String, dynamic>)
-      : null,
-    buildsEnabled: sdkRequired<UpdateProjectResponseConnectConfigurationsItemBuildsEnabled>(
-      json['buildsEnabled'] != null
-        ? UpdateProjectResponseConnectConfigurationsItemBuildsEnabled.fromJson(json['buildsEnabled'] as bool)
-        : null,
-      'buildsEnabled',
-    ),
-    connectConfigurationId: sdkRequired<String>(json['connectConfigurationId'] as String?, 'connectConfigurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dc: json['dc'] as String?,
-    envId: sdkRequired<UpdateProjectResponseConnectConfigurationsItemEnvId>(
-      json['envId'] != null
-        ? UpdateProjectResponseConnectConfigurationsItemEnvId.fromJson(json['envId'] as String)
-        : null,
-      'envId',
-    ),
-    passive: sdkRequired<UpdateProjectResponseConnectConfigurationsItemPassive>(
-      json['passive'] != null
-        ? UpdateProjectResponseConnectConfigurationsItemPassive.fromJson(json['passive'] as bool)
-        : null,
-      'passive',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UpdateProjectResponseConnectConfigurationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseConnectConfigurationsItem(
+            aws: json['aws'] != null
+                ? UpdateProjectResponseConnectConfigurationsItemAws.fromJson(
+                    json['aws'] as Map<String, dynamic>)
+                : null,
+            buildsEnabled: sdkRequired<
+                UpdateProjectResponseConnectConfigurationsItemBuildsEnabled>(
+              json['buildsEnabled'] != null
+                  ? UpdateProjectResponseConnectConfigurationsItemBuildsEnabled
+                      .fromJson(json['buildsEnabled'] as bool)
+                  : null,
+              'buildsEnabled',
+            ),
+            connectConfigurationId: sdkRequired<String>(
+                json['connectConfigurationId'] as String?,
+                'connectConfigurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            dc: json['dc'] as String?,
+            envId: sdkRequired<
+                UpdateProjectResponseConnectConfigurationsItemEnvId>(
+              json['envId'] != null
+                  ? UpdateProjectResponseConnectConfigurationsItemEnvId
+                      .fromJson(json['envId'] as String)
+                  : null,
+              'envId',
+            ),
+            passive: sdkRequired<
+                UpdateProjectResponseConnectConfigurationsItemPassive>(
+              json['passive'] != null
+                  ? UpdateProjectResponseConnectConfigurationsItemPassive
+                      .fromJson(json['passive'] as bool)
+                  : null,
+              'passive',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aws case final value?) 'aws': value.toJson(),
-    'buildsEnabled': buildsEnabled.toJson(),
-    'connectConfigurationId': connectConfigurationId,
-    'createdAt': createdAt,
-    if (dc case final value?) 'dc': value,
-    'envId': envId.toJson(),
-    'passive': passive.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (aws case final value?) 'aws': value.toJson(),
+        'buildsEnabled': buildsEnabled.toJson(),
+        'connectConfigurationId': connectConfigurationId,
+        'createdAt': createdAt,
+        if (dc case final value?) 'dc': value,
+        'envId': envId.toJson(),
+        'passive': passive.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class UpdateProjectResponseCronsDefinitionsItem implements SdkJsonModel {
   /// A human-readable description of what this cron job does.
   final String? description;
+
   /// The hostname that should be used.
   final String host;
+
   /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
   final UpdateProjectResponseCronsDefinitionsItemHostInferred? hostInferred;
+
   /// The path that should be called for the cronjob.
   final String path;
+
   /// The cron expression.
   final String schedule;
+
   /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
   /// (vercel.json).
   final UpdateProjectResponseCronsDefinitionsItemSource? source;
@@ -408,52 +516,71 @@ class UpdateProjectResponseCronsDefinitionsItem implements SdkJsonModel {
     Object? path = sdkOmittedValue,
     Object? schedule = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UpdateProjectResponseCronsDefinitionsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    hostInferred: identical(
-      hostInferred,
-      sdkOmittedValue,
-    ) ? this.hostInferred : hostInferred as UpdateProjectResponseCronsDefinitionsItemHostInferred?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    schedule: identical(schedule, sdkOmittedValue) ? this.schedule : schedule as String,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as UpdateProjectResponseCronsDefinitionsItemSource?,
-  );
+  }) =>
+      UpdateProjectResponseCronsDefinitionsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        hostInferred: identical(
+          hostInferred,
+          sdkOmittedValue,
+        )
+            ? this.hostInferred
+            : hostInferred
+                as UpdateProjectResponseCronsDefinitionsItemHostInferred?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        schedule: identical(schedule, sdkOmittedValue)
+            ? this.schedule
+            : schedule as String,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source as UpdateProjectResponseCronsDefinitionsItemSource?,
+      );
 
-  factory UpdateProjectResponseCronsDefinitionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseCronsDefinitionsItem(
-    description: json['description'] as String?,
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    hostInferred: json['hostInferred'] != null
-      ? UpdateProjectResponseCronsDefinitionsItemHostInferred.fromJson(json['hostInferred'] as bool)
-      : null,
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    schedule: sdkRequired<String>(json['schedule'] as String?, 'schedule'),
-    source: json['source'] != null
-      ? UpdateProjectResponseCronsDefinitionsItemSource.fromJson(json['source'] as String)
-      : null,
-  ), json);
+  factory UpdateProjectResponseCronsDefinitionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCronsDefinitionsItem(
+            description: json['description'] as String?,
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            hostInferred: json['hostInferred'] != null
+                ? UpdateProjectResponseCronsDefinitionsItemHostInferred
+                    .fromJson(json['hostInferred'] as bool)
+                : null,
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            schedule:
+                sdkRequired<String>(json['schedule'] as String?, 'schedule'),
+            source: json['source'] != null
+                ? UpdateProjectResponseCronsDefinitionsItemSource.fromJson(
+                    json['source'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'host': host,
-    if (hostInferred case final value?) 'hostInferred': value.toJson(),
-    'path': path,
-    'schedule': schedule,
-    if (source case final value?) 'source': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        'host': host,
+        if (hostInferred case final value?) 'hostInferred': value.toJson(),
+        'path': path,
+        'schedule': schedule,
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
 class UpdateProjectResponseCrons implements SdkJsonModel {
   final List<UpdateProjectResponseCronsDefinitionsItem> definitions;
+
   /// The ID of the Deployment from which the definitions originated.
   final String? deploymentId;
+
   /// The time the feature was disabled for this project.
   final double? disabledAt;
+
   /// The time the feature was enabled for this project. Note: It enables automatically with the first Deployment that
   /// outputs cronjobs.
   final double enabledAt;
@@ -481,36 +608,55 @@ class UpdateProjectResponseCrons implements SdkJsonModel {
     Object? disabledAt = sdkOmittedValue,
     Object? enabledAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UpdateProjectResponseCrons(
-    definitions: identical(
-      definitions,
-      sdkOmittedValue,
-    ) ? this.definitions : definitions as List<UpdateProjectResponseCronsDefinitionsItem>,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UpdateProjectResponseCrons(
+        definitions: identical(
+          definitions,
+          sdkOmittedValue,
+        )
+            ? this.definitions
+            : definitions as List<UpdateProjectResponseCronsDefinitionsItem>,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UpdateProjectResponseCrons.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateProjectResponseCrons(
-    definitions: sdkRequired<List<UpdateProjectResponseCronsDefinitionsItem>>(
-      (json['definitions'] as List?)?.map(
-        (e) => UpdateProjectResponseCronsDefinitionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'definitions',
-    ),
-    deploymentId: json['deploymentId'] as String?,
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UpdateProjectResponseCrons.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseCrons(
+            definitions:
+                sdkRequired<List<UpdateProjectResponseCronsDefinitionsItem>>(
+              (json['definitions'] as List?)
+                  ?.map((e) =>
+                      UpdateProjectResponseCronsDefinitionsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'definitions',
+            ),
+            deploymentId: json['deploymentId'] as String?,
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definitions': definitions.map((item) => item.toJson()).toList(),
-    'deploymentId': deploymentId,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'updatedAt': updatedAt,
-  };
+        'definitions': definitions.map((item) => item.toJson()).toList(),
+        'deploymentId': deploymentId,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'updatedAt': updatedAt,
+      };
 }

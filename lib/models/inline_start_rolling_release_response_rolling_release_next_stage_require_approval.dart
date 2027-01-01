@@ -6,223 +6,269 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether or not this stage requires manual approval to proceed
 final class StartRollingReleaseResponseRollingReleaseNextStageRequireApproval {
-
   final bool value;
 
-  const StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(this.value);
+  const StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(
+      this.value);
 
-  factory StartRollingReleaseResponseRollingReleaseNextStageRequireApproval.fromJson(bool value) =>
-    StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(value);
+  factory StartRollingReleaseResponseRollingReleaseNextStageRequireApproval.fromJson(
+          bool value) =>
+      StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(
+          value);
 
-  static const false_ = StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(false);
-  static const true_ = StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(true);
+  static const false_ =
+      StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(
+          false);
+  static const true_ =
+      StartRollingReleaseResponseRollingReleaseNextStageRequireApproval._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is StartRollingReleaseResponseRollingReleaseNextStageRequireApproval && other.value == value;
+      other
+          is StartRollingReleaseResponseRollingReleaseNextStageRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage is the final stage (targetPercentage === 100)
 final class StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage {
-
   final bool value;
 
-  const StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(this.value);
+  const StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(
+      this.value);
 
-  factory StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage.fromJson(bool value) =>
-    StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(value);
+  factory StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage.fromJson(
+          bool value) =>
+      StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(value);
 
-  static const false_ = StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(false);
-  static const true_ = StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(true);
+  static const false_ =
+      StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(false);
+  static const true_ =
+      StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage && other.value == value;
+      other
+          is StartRollingReleaseResponseRollingReleaseStagesItemIsFinalStage &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether to linearly shift traffic over the duration of this stage
 final class StartRollingReleaseResponseRollingReleaseStagesItemLinearShift {
-
   final bool value;
 
-  const StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(this.value);
+  const StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(
+      this.value);
 
-  factory StartRollingReleaseResponseRollingReleaseStagesItemLinearShift.fromJson(bool value) =>
-    StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(value);
+  factory StartRollingReleaseResponseRollingReleaseStagesItemLinearShift.fromJson(
+          bool value) =>
+      StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(value);
 
-  static const false_ = StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(false);
-  static const true_ = StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(true);
+  static const false_ =
+      StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(false);
+  static const true_ =
+      StartRollingReleaseResponseRollingReleaseStagesItemLinearShift._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is StartRollingReleaseResponseRollingReleaseStagesItemLinearShift && other.value == value;
+      other is StartRollingReleaseResponseRollingReleaseStagesItemLinearShift &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether or not this stage requires manual approval to proceed
 final class StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval {
-
   final bool value;
 
-  const StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(this.value);
+  const StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(
+      this.value);
 
-  factory StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval.fromJson(bool value) =>
-    StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(value);
+  factory StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval.fromJson(
+          bool value) =>
+      StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(
+          value);
 
-  static const false_ = StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(false);
-  static const true_ = StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(true);
+  static const false_ =
+      StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(
+          false);
+  static const true_ =
+      StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval && other.value == value;
+      other
+          is StartRollingReleaseResponseRollingReleaseStagesItemRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The current state of the rolling release
 final class StartRollingReleaseResponseRollingReleaseState {
-
   final String value;
 
   const StartRollingReleaseResponseRollingReleaseState._(this.value);
 
-  factory StartRollingReleaseResponseRollingReleaseState.fromJson(String value) =>
-    StartRollingReleaseResponseRollingReleaseState._(value);
+  factory StartRollingReleaseResponseRollingReleaseState.fromJson(
+          String value) =>
+      StartRollingReleaseResponseRollingReleaseState._(value);
 
-  static const aborted = StartRollingReleaseResponseRollingReleaseState._('ABORTED');
-  static const active = StartRollingReleaseResponseRollingReleaseState._('ACTIVE');
-  static const complete = StartRollingReleaseResponseRollingReleaseState._('COMPLETE');
+  static const aborted =
+      StartRollingReleaseResponseRollingReleaseState._('ABORTED');
+  static const active =
+      StartRollingReleaseResponseRollingReleaseState._('ACTIVE');
+  static const complete =
+      StartRollingReleaseResponseRollingReleaseState._('COMPLETE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is StartRollingReleaseResponseRollingReleaseState && other.value == value;
+  bool operator ==(Object other) =>
+      other is StartRollingReleaseResponseRollingReleaseState &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// When set to `PAUSED`, the rollout is frozen at the current percentage until continued.
 final class StartRollingReleaseResponseRollingReleaseSubstate {
-
   final String value;
 
   const StartRollingReleaseResponseRollingReleaseSubstate._(this.value);
 
-  factory StartRollingReleaseResponseRollingReleaseSubstate.fromJson(String value) =>
-    StartRollingReleaseResponseRollingReleaseSubstate._(value);
+  factory StartRollingReleaseResponseRollingReleaseSubstate.fromJson(
+          String value) =>
+      StartRollingReleaseResponseRollingReleaseSubstate._(value);
 
-  static const paused = StartRollingReleaseResponseRollingReleaseSubstate._('PAUSED');
+  static const paused =
+      StartRollingReleaseResponseRollingReleaseSubstate._('PAUSED');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is StartRollingReleaseResponseRollingReleaseSubstate && other.value == value;
+  bool operator ==(Object other) =>
+      other is StartRollingReleaseResponseRollingReleaseSubstate &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateStaticIpsResponseItemBuildsEnabled {
-
   final bool value;
 
   const UpdateStaticIpsResponseItemBuildsEnabled._(this.value);
 
   factory UpdateStaticIpsResponseItemBuildsEnabled.fromJson(bool value) =>
-    UpdateStaticIpsResponseItemBuildsEnabled._(value);
+      UpdateStaticIpsResponseItemBuildsEnabled._(value);
 
   static const false_ = UpdateStaticIpsResponseItemBuildsEnabled._(false);
   static const true_ = UpdateStaticIpsResponseItemBuildsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateStaticIpsResponseItemBuildsEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateStaticIpsResponseItemBuildsEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateStaticIpsResponseItemEnvId {
-
   final String value;
 
   const UpdateStaticIpsResponseItemEnvId._(this.value);
 
-  factory UpdateStaticIpsResponseItemEnvId.fromJson(String value) => UpdateStaticIpsResponseItemEnvId._(value);
+  factory UpdateStaticIpsResponseItemEnvId.fromJson(String value) =>
+      UpdateStaticIpsResponseItemEnvId._(value);
 
   static const preview = UpdateStaticIpsResponseItemEnvId._('preview');
   static const production = UpdateStaticIpsResponseItemEnvId._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateStaticIpsResponseItemEnvId && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateStaticIpsResponseItemEnvId && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateStaticIpsResponseItemPassive {
-
   final bool value;
 
   const UpdateStaticIpsResponseItemPassive._(this.value);
 
-  factory UpdateStaticIpsResponseItemPassive.fromJson(bool value) => UpdateStaticIpsResponseItemPassive._(value);
+  factory UpdateStaticIpsResponseItemPassive.fromJson(bool value) =>
+      UpdateStaticIpsResponseItemPassive._(value);
 
   static const false_ = UpdateStaticIpsResponseItemPassive._(false);
   static const true_ = UpdateStaticIpsResponseItemPassive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateStaticIpsResponseItemPassive && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateStaticIpsResponseItemPassive && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRuntimeLogsResponseLevel {
-
   final String value;
 
   const GetRuntimeLogsResponseLevel._(this.value);
 
-  factory GetRuntimeLogsResponseLevel.fromJson(String value) => GetRuntimeLogsResponseLevel._(value);
+  factory GetRuntimeLogsResponseLevel.fromJson(String value) =>
+      GetRuntimeLogsResponseLevel._(value);
 
   static const debug = GetRuntimeLogsResponseLevel._('debug');
   static const error = GetRuntimeLogsResponseLevel._('error');
@@ -233,81 +279,96 @@ final class GetRuntimeLogsResponseLevel {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRuntimeLogsResponseLevel && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRuntimeLogsResponseLevel && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRuntimeLogsResponseMessageTruncated {
-
   final bool value;
 
   const GetRuntimeLogsResponseMessageTruncated._(this.value);
 
   factory GetRuntimeLogsResponseMessageTruncated.fromJson(bool value) =>
-    GetRuntimeLogsResponseMessageTruncated._(value);
+      GetRuntimeLogsResponseMessageTruncated._(value);
 
   static const false_ = GetRuntimeLogsResponseMessageTruncated._(false);
   static const true_ = GetRuntimeLogsResponseMessageTruncated._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRuntimeLogsResponseMessageTruncated && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRuntimeLogsResponseMessageTruncated && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRuntimeLogsResponseSource {
-
   final String value;
 
   const GetRuntimeLogsResponseSource._(this.value);
 
-  factory GetRuntimeLogsResponseSource.fromJson(String value) => GetRuntimeLogsResponseSource._(value);
+  factory GetRuntimeLogsResponseSource.fromJson(String value) =>
+      GetRuntimeLogsResponseSource._(value);
 
   static const delimiter = GetRuntimeLogsResponseSource._('delimiter');
   static const edgeFunction = GetRuntimeLogsResponseSource._('edge-function');
-  static const edgeMiddleware = GetRuntimeLogsResponseSource._('edge-middleware');
+  static const edgeMiddleware =
+      GetRuntimeLogsResponseSource._('edge-middleware');
   static const request = GetRuntimeLogsResponseSource._('request');
   static const serverless = GetRuntimeLogsResponseSource._('serverless');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRuntimeLogsResponseSource && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRuntimeLogsResponseSource && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseAliasItemConfiguredBy {
-
   final String value;
 
   const UpdateMicrofrontendsResponseAliasItemConfiguredBy._(this.value);
 
-  factory UpdateMicrofrontendsResponseAliasItemConfiguredBy.fromJson(String value) =>
-    UpdateMicrofrontendsResponseAliasItemConfiguredBy._(value);
+  factory UpdateMicrofrontendsResponseAliasItemConfiguredBy.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseAliasItemConfiguredBy._(value);
 
   static const a = UpdateMicrofrontendsResponseAliasItemConfiguredBy._('A');
-  static const cname = UpdateMicrofrontendsResponseAliasItemConfiguredBy._('CNAME');
-  static const dns01 = UpdateMicrofrontendsResponseAliasItemConfiguredBy._('dns-01');
-  static const http = UpdateMicrofrontendsResponseAliasItemConfiguredBy._('http');
+  static const cname =
+      UpdateMicrofrontendsResponseAliasItemConfiguredBy._('CNAME');
+  static const dns01 =
+      UpdateMicrofrontendsResponseAliasItemConfiguredBy._('dns-01');
+  static const http =
+      UpdateMicrofrontendsResponseAliasItemConfiguredBy._('http');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseAliasItemConfiguredBy && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseAliasItemConfiguredBy &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

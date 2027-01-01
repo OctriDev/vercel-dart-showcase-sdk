@@ -3,25 +3,35 @@
 
 part of 'deployments_create_deployment_request.dart';
 
-sealed class CreateDeploymentRequestGitSourceGithubLimitedRepoId extends SdkUnion {
+sealed class CreateDeploymentRequestGitSourceGithubLimitedRepoId
+    extends SdkUnion {
   const CreateDeploymentRequestGitSourceGithubLimitedRepoId();
-  factory CreateDeploymentRequestGitSourceGithubLimitedRepoId.fromJson(Object? json) {
-    if (json is String) { return CreateDeploymentRequestGitSourceGithubLimitedRepoIdString(json); }
-    if (json is num) { return CreateDeploymentRequestGitSourceGithubLimitedRepoIdDouble(json.toDouble()); }
-    throw FormatException("No variant matched for CreateDeploymentRequestGitSourceGithubLimitedRepoId");
+  factory CreateDeploymentRequestGitSourceGithubLimitedRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return CreateDeploymentRequestGitSourceGithubLimitedRepoIdString(json);
+    }
+    if (json is num) {
+      return CreateDeploymentRequestGitSourceGithubLimitedRepoIdDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for CreateDeploymentRequestGitSourceGithubLimitedRepoId");
   }
 }
 
 final class CreateDeploymentRequestGitSourceGithubLimitedRepoIdDouble
-  extends CreateDeploymentRequestGitSourceGithubLimitedRepoId {
+    extends CreateDeploymentRequestGitSourceGithubLimitedRepoId {
   final double value;
   const CreateDeploymentRequestGitSourceGithubLimitedRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class CreateDeploymentRequestGitSourceGithubLimitedRepoIdString
-  extends CreateDeploymentRequestGitSourceGithubLimitedRepoId {
+    extends CreateDeploymentRequestGitSourceGithubLimitedRepoId {
   final String value;
   const CreateDeploymentRequestGitSourceGithubLimitedRepoIdString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

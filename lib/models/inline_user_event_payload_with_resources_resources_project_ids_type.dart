@@ -5,293 +5,350 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithResourcesResourcesProjectIdsType {
-
   final String value;
 
   const UserEventPayloadWithResourcesResourcesProjectIdsType._(this.value);
 
-  factory UserEventPayloadWithResourcesResourcesProjectIdsType.fromJson(String value) =>
-    UserEventPayloadWithResourcesResourcesProjectIdsType._(value);
+  factory UserEventPayloadWithResourcesResourcesProjectIdsType.fromJson(
+          String value) =>
+      UserEventPayloadWithResourcesResourcesProjectIdsType._(value);
 
-  static const list = UserEventPayloadWithResourcesResourcesProjectIdsType._('list');
+  static const list =
+      UserEventPayloadWithResourcesResourcesProjectIdsType._('list');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithResourcesResourcesProjectIdsType && other.value == value;
+      other is UserEventPayloadWithResourcesResourcesProjectIdsType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithAttackModeEnabledAttackModeEnabled {
-
   final bool value;
 
   const UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(this.value);
 
-  factory UserEventPayloadWithAttackModeEnabledAttackModeEnabled.fromJson(bool value) =>
-    UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(value);
+  factory UserEventPayloadWithAttackModeEnabledAttackModeEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(value);
 
-  static const false_ = UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(false);
-  static const true_ = UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithAttackModeEnabledAttackModeEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAttackModeEnabledAttackModeEnabled && other.value == value;
+      other is UserEventPayloadWithAttackModeEnabledAttackModeEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(this.value);
+  const UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled.fromJson(bool value) =>
-    UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(value);
+  factory UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(value);
 
-  static const false_ = UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(false);
-  static const true_ = UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(false);
+  static const true_ =
+      UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled && other.value == value;
+      other is UserEventPayloadWithAttackModeEnabledPrevAttackModeEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs {
-
   final bool value;
 
-  const UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(this.value);
+  const UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(
+      this.value);
 
-  factory UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs.fromJson(bool value) =>
-    UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(value);
+  factory UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs.fromJson(
+          bool value) =>
+      UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(value);
 
-  static const false_ = UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(false);
-  static const true_ = UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(true);
+  static const false_ =
+      UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(false);
+  static const true_ =
+      UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs && other.value == value;
+      other is UserEventPayloadWithAutoExposeSystemEnvsAutoExposeSystemEnvs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithNewInvoiceIdSettlementMethod {
-
   final String value;
 
   const UserEventPayloadWithNewInvoiceIdSettlementMethod._(this.value);
 
-  factory UserEventPayloadWithNewInvoiceIdSettlementMethod.fromJson(String value) =>
-    UserEventPayloadWithNewInvoiceIdSettlementMethod._(value);
+  factory UserEventPayloadWithNewInvoiceIdSettlementMethod.fromJson(
+          String value) =>
+      UserEventPayloadWithNewInvoiceIdSettlementMethod._(value);
 
-  static const creditedPaid = UserEventPayloadWithNewInvoiceIdSettlementMethod._('credited-paid');
-  static const creditedPaymentPending = UserEventPayloadWithNewInvoiceIdSettlementMethod._('credited-payment-pending');
-  static const refundedPaid = UserEventPayloadWithNewInvoiceIdSettlementMethod._('refunded-paid');
-  static const refundedPaymentPending = UserEventPayloadWithNewInvoiceIdSettlementMethod._('refunded-payment-pending');
+  static const creditedPaid =
+      UserEventPayloadWithNewInvoiceIdSettlementMethod._('credited-paid');
+  static const creditedPaymentPending =
+      UserEventPayloadWithNewInvoiceIdSettlementMethod._(
+          'credited-payment-pending');
+  static const refundedPaid =
+      UserEventPayloadWithNewInvoiceIdSettlementMethod._('refunded-paid');
+  static const refundedPaymentPending =
+      UserEventPayloadWithNewInvoiceIdSettlementMethod._(
+          'refunded-payment-pending');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithNewInvoiceIdSettlementMethod && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithNewInvoiceIdSettlementMethod &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithChangedFieldsChangedFieldsItem {
-
   final String value;
 
   const UserEventPayloadWithChangedFieldsChangedFieldsItem._(this.value);
 
-  factory UserEventPayloadWithChangedFieldsChangedFieldsItem.fromJson(String value) =>
-    UserEventPayloadWithChangedFieldsChangedFieldsItem._(value);
+  factory UserEventPayloadWithChangedFieldsChangedFieldsItem.fromJson(
+          String value) =>
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._(value);
 
-  static const address = UserEventPayloadWithChangedFieldsChangedFieldsItem._('address');
-  static const email = UserEventPayloadWithChangedFieldsChangedFieldsItem._('email');
-  static const language = UserEventPayloadWithChangedFieldsChangedFieldsItem._('language');
-  static const name2 = UserEventPayloadWithChangedFieldsChangedFieldsItem._('name');
-  static const purchaseorder = UserEventPayloadWithChangedFieldsChangedFieldsItem._('purchaseOrder');
-  static const tax = UserEventPayloadWithChangedFieldsChangedFieldsItem._('tax');
+  static const address =
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._('address');
+  static const email =
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._('email');
+  static const language =
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._('language');
+  static const name2 =
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._('name');
+  static const purchaseorder =
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._('purchaseOrder');
+  static const tax =
+      UserEventPayloadWithChangedFieldsChangedFieldsItem._('tax');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithChangedFieldsChangedFieldsItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithChangedFieldsChangedFieldsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadCancelPlanAction {
-
   final String value;
 
   const UserEventPayloadCancelPlanAction._(this.value);
 
-  factory UserEventPayloadCancelPlanAction.fromJson(String value) => UserEventPayloadCancelPlanAction._(value);
+  factory UserEventPayloadCancelPlanAction.fromJson(String value) =>
+      UserEventPayloadCancelPlanAction._(value);
 
   static const cancelPlan = UserEventPayloadCancelPlanAction._('cancel_plan');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadCancelPlanAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadCancelPlanAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadCancelPlanDataPlanSlug {
-
   final String value;
 
   const UserEventPayloadCancelPlanDataPlanSlug._(this.value);
 
   factory UserEventPayloadCancelPlanDataPlanSlug.fromJson(String value) =>
-    UserEventPayloadCancelPlanDataPlanSlug._(value);
+      UserEventPayloadCancelPlanDataPlanSlug._(value);
 
-  static const v0Business = UserEventPayloadCancelPlanDataPlanSlug._('v0_business');
+  static const v0Business =
+      UserEventPayloadCancelPlanDataPlanSlug._('v0_business');
   static const v0Teams = UserEventPayloadCancelPlanDataPlanSlug._('v0_teams');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadCancelPlanDataPlanSlug && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadCancelPlanDataPlanSlug && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadCancelPlanDataReason {
-
   final String value;
 
   const UserEventPayloadCancelPlanDataReason._(this.value);
 
-  factory UserEventPayloadCancelPlanDataReason.fromJson(String value) => UserEventPayloadCancelPlanDataReason._(value);
+  factory UserEventPayloadCancelPlanDataReason.fromJson(String value) =>
+      UserEventPayloadCancelPlanDataReason._(value);
 
-  static const nonPayment = UserEventPayloadCancelPlanDataReason._('non-payment');
+  static const nonPayment =
+      UserEventPayloadCancelPlanDataReason._('non-payment');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadCancelPlanDataReason && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadCancelPlanDataReason && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadResumePlanAction {
-
   final String value;
 
   const UserEventPayloadResumePlanAction._(this.value);
 
-  factory UserEventPayloadResumePlanAction.fromJson(String value) => UserEventPayloadResumePlanAction._(value);
+  factory UserEventPayloadResumePlanAction.fromJson(String value) =>
+      UserEventPayloadResumePlanAction._(value);
 
   static const resumePlan = UserEventPayloadResumePlanAction._('resume_plan');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadResumePlanAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadResumePlanAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadResumePlanDataPlanSlug {
-
   final String value;
 
   const UserEventPayloadResumePlanDataPlanSlug._(this.value);
 
   factory UserEventPayloadResumePlanDataPlanSlug.fromJson(String value) =>
-    UserEventPayloadResumePlanDataPlanSlug._(value);
+      UserEventPayloadResumePlanDataPlanSlug._(value);
 
-  static const v0Business = UserEventPayloadResumePlanDataPlanSlug._('v0_business');
+  static const v0Business =
+      UserEventPayloadResumePlanDataPlanSlug._('v0_business');
   static const v0Teams = UserEventPayloadResumePlanDataPlanSlug._('v0_teams');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadResumePlanDataPlanSlug && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadResumePlanDataPlanSlug && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadMutateAction {
-
   final String value;
 
   const UserEventPayloadMutateAction._(this.value);
 
-  factory UserEventPayloadMutateAction.fromJson(String value) => UserEventPayloadMutateAction._(value);
+  factory UserEventPayloadMutateAction.fromJson(String value) =>
+      UserEventPayloadMutateAction._(value);
 
   static const mutate = UserEventPayloadMutateAction._('mutate');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadMutateAction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadMutateAction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithCustomAndCnCustom {
-
   final bool value;
 
   const UserEventPayloadWithCustomAndCnCustom._(this.value);
 
-  factory UserEventPayloadWithCustomAndCnCustom.fromJson(bool value) => UserEventPayloadWithCustomAndCnCustom._(value);
+  factory UserEventPayloadWithCustomAndCnCustom.fromJson(bool value) =>
+      UserEventPayloadWithCustomAndCnCustom._(value);
 
   static const false_ = UserEventPayloadWithCustomAndCnCustom._(false);
   static const true_ = UserEventPayloadWithCustomAndCnCustom._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithCustomAndCnCustom && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithCustomAndCnCustom && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

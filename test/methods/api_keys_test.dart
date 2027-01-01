@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/api_keys.dart' as api_keys_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -18,8 +19,8 @@ void main() {
         name: 'API Key for App 123',
         expiresAt: 1,
         aiGatewayQuota: CreateApiKeysRequestBodyAiGatewayQuota.fromJson(
-          (example.argument('aiGatewayQuota') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('aiGatewayQuota') as Map)
+                .cast<String, dynamic>()),
         metadata: {},
       );
       example.expectAnswer(actual);
@@ -36,8 +37,8 @@ void main() {
           name: 'API Key for App 123',
           expiresAt: 1,
           aiGatewayQuota: CreateApiKeysRequestBodyAiGatewayQuota.fromJson(
-            (example.argument('aiGatewayQuota') as Map).cast<String, dynamic>()
-          ),
+              (example.argument('aiGatewayQuota') as Map)
+                  .cast<String, dynamic>()),
           metadata: {},
         ),
       );

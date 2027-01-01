@@ -45,44 +45,66 @@ class UserEventPayloadWithEvents implements SdkJsonModel {
     Object? outputTokens = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
     Object? useCase = sdkOmittedValue,
-  }) => UserEventPayloadWithEvents(
-    chatId: identical(chatId, sdkOmittedValue) ? this.chatId : chatId as String,
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<UserEventPayloadWithEventsEventsItem>,
-    inputTokens: identical(inputTokens, sdkOmittedValue) ? this.inputTokens : inputTokens as double,
-    messageId: identical(messageId, sdkOmittedValue) ? this.messageId : messageId as String,
-    model: identical(model, sdkOmittedValue) ? this.model : model as String,
-    outputTokens: identical(outputTokens, sdkOmittedValue) ? this.outputTokens : outputTokens as double,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as double,
-    useCase: identical(useCase, sdkOmittedValue) ? this.useCase : useCase as String,
-  );
+  }) =>
+      UserEventPayloadWithEvents(
+        chatId:
+            identical(chatId, sdkOmittedValue) ? this.chatId : chatId as String,
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<UserEventPayloadWithEventsEventsItem>,
+        inputTokens: identical(inputTokens, sdkOmittedValue)
+            ? this.inputTokens
+            : inputTokens as double,
+        messageId: identical(messageId, sdkOmittedValue)
+            ? this.messageId
+            : messageId as String,
+        model: identical(model, sdkOmittedValue) ? this.model : model as String,
+        outputTokens: identical(outputTokens, sdkOmittedValue)
+            ? this.outputTokens
+            : outputTokens as double,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as double,
+        useCase: identical(useCase, sdkOmittedValue)
+            ? this.useCase
+            : useCase as String,
+      );
 
-  factory UserEventPayloadWithEvents.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithEvents(
-    chatId: sdkRequired<String>(json['chatId'] as String?, 'chatId'),
-    events: sdkRequired<List<UserEventPayloadWithEventsEventsItem>>(
-      (json['events'] as List?)?.map(
-        (e) => UserEventPayloadWithEventsEventsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'events',
-    ),
-    inputTokens: sdkRequired<double>((json['inputTokens'] as num?)?.toDouble(), 'inputTokens'),
-    messageId: sdkRequired<String>(json['messageId'] as String?, 'messageId'),
-    model: sdkRequired<String>(json['model'] as String?, 'model'),
-    outputTokens: sdkRequired<double>((json['outputTokens'] as num?)?.toDouble(), 'outputTokens'),
-    timestamp: sdkRequired<double>((json['timestamp'] as num?)?.toDouble(), 'timestamp'),
-    useCase: sdkRequired<String>(json['useCase'] as String?, 'useCase'),
-  ), json);
+  factory UserEventPayloadWithEvents.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEvents(
+            chatId: sdkRequired<String>(json['chatId'] as String?, 'chatId'),
+            events: sdkRequired<List<UserEventPayloadWithEventsEventsItem>>(
+              (json['events'] as List?)
+                  ?.map((e) => UserEventPayloadWithEventsEventsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'events',
+            ),
+            inputTokens: sdkRequired<double>(
+                (json['inputTokens'] as num?)?.toDouble(), 'inputTokens'),
+            messageId:
+                sdkRequired<String>(json['messageId'] as String?, 'messageId'),
+            model: sdkRequired<String>(json['model'] as String?, 'model'),
+            outputTokens: sdkRequired<double>(
+                (json['outputTokens'] as num?)?.toDouble(), 'outputTokens'),
+            timestamp: sdkRequired<double>(
+                (json['timestamp'] as num?)?.toDouble(), 'timestamp'),
+            useCase: sdkRequired<String>(json['useCase'] as String?, 'useCase'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'chatId': chatId,
-    'events': events.map((item) => item.toJson()).toList(),
-    'inputTokens': inputTokens,
-    'messageId': messageId,
-    'model': model,
-    'outputTokens': outputTokens,
-    'timestamp': timestamp,
-    'useCase': useCase,
-  };
+        'chatId': chatId,
+        'events': events.map((item) => item.toJson()).toList(),
+        'inputTokens': inputTokens,
+        'messageId': messageId,
+        'model': model,
+        'outputTokens': outputTokens,
+        'timestamp': timestamp,
+        'useCase': useCase,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -91,7 +113,8 @@ class UserEventPayloadWithMessageIdAndChatTitle implements SdkJsonModel {
   final String? chatTitle;
   final String messageId;
 
-  const UserEventPayloadWithMessageIdAndChatTitle({required this.chatId, this.chatTitle, required this.messageId});
+  const UserEventPayloadWithMessageIdAndChatTitle(
+      {required this.chatId, this.chatTitle, required this.messageId});
 
   UserEventPayloadWithMessageIdAndChatTitle Function({
     String chatId,
@@ -103,25 +126,35 @@ class UserEventPayloadWithMessageIdAndChatTitle implements SdkJsonModel {
     Object? chatId = sdkOmittedValue,
     Object? chatTitle = sdkOmittedValue,
     Object? messageId = sdkOmittedValue,
-  }) => UserEventPayloadWithMessageIdAndChatTitle(
-    chatId: identical(chatId, sdkOmittedValue) ? this.chatId : chatId as String,
-    chatTitle: identical(chatTitle, sdkOmittedValue) ? this.chatTitle : chatTitle as String?,
-    messageId: identical(messageId, sdkOmittedValue) ? this.messageId : messageId as String,
-  );
+  }) =>
+      UserEventPayloadWithMessageIdAndChatTitle(
+        chatId:
+            identical(chatId, sdkOmittedValue) ? this.chatId : chatId as String,
+        chatTitle: identical(chatTitle, sdkOmittedValue)
+            ? this.chatTitle
+            : chatTitle as String?,
+        messageId: identical(messageId, sdkOmittedValue)
+            ? this.messageId
+            : messageId as String,
+      );
 
-  factory UserEventPayloadWithMessageIdAndChatTitle.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithMessageIdAndChatTitle(
-    chatId: sdkRequired<String>(json['chatId'] as String?, 'chatId'),
-    chatTitle: json['chatTitle'] as String?,
-    messageId: sdkRequired<String>(json['messageId'] as String?, 'messageId'),
-  ), json);
+  factory UserEventPayloadWithMessageIdAndChatTitle.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithMessageIdAndChatTitle(
+            chatId: sdkRequired<String>(json['chatId'] as String?, 'chatId'),
+            chatTitle: json['chatTitle'] as String?,
+            messageId:
+                sdkRequired<String>(json['messageId'] as String?, 'messageId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'chatId': chatId,
-    if (chatTitle case final value?) 'chatTitle': value,
-    'messageId': messageId,
-  };
+        'chatId': chatId,
+        if (chatTitle case final value?) 'chatTitle': value,
+        'messageId': messageId,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -150,34 +183,47 @@ class UserEventPayloadWithRunId implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
     Object? runId = sdkOmittedValue,
-  }) => UserEventPayloadWithRunId(
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    runId: identical(runId, sdkOmittedValue) ? this.runId : runId as String,
-  );
+  }) =>
+      UserEventPayloadWithRunId(
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        runId: identical(runId, sdkOmittedValue) ? this.runId : runId as String,
+      );
 
-  factory UserEventPayloadWithRunId.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithRunId(
-    deploymentId: sdkRequired<String>(json['deploymentId'] as String?, 'deploymentId'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: json['projectName'] as String?,
-    runId: sdkRequired<String>(json['runId'] as String?, 'runId'),
-  ), json);
+  factory UserEventPayloadWithRunId.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRunId(
+            deploymentId: sdkRequired<String>(
+                json['deploymentId'] as String?, 'deploymentId'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: json['projectName'] as String?,
+            runId: sdkRequired<String>(json['runId'] as String?, 'runId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentId': deploymentId,
-    'projectId': projectId,
-    if (projectName case final value?) 'projectName': value,
-    'runId': runId,
-  };
+        'deploymentId': deploymentId,
+        'projectId': projectId,
+        if (projectName case final value?) 'projectName': value,
+        'runId': runId,
+      };
 }
 
 class UserEventPayloadVcrAppClientAuthenticationUsed implements SdkJsonModel {
   final UserEventPayloadVcrAppClientAuthenticationUsedMethod method;
   final String? secretId;
 
-  const UserEventPayloadVcrAppClientAuthenticationUsed({required this.method, this.secretId});
+  const UserEventPayloadVcrAppClientAuthenticationUsed(
+      {required this.method, this.secretId});
 
   UserEventPayloadVcrAppClientAuthenticationUsed Function({
     UserEventPayloadVcrAppClientAuthenticationUsedMethod method,
@@ -187,40 +233,54 @@ class UserEventPayloadVcrAppClientAuthenticationUsed implements SdkJsonModel {
   UserEventPayloadVcrAppClientAuthenticationUsed _copyWith({
     Object? method = sdkOmittedValue,
     Object? secretId = sdkOmittedValue,
-  }) => UserEventPayloadVcrAppClientAuthenticationUsed(
-    method: identical(
-      method,
-      sdkOmittedValue,
-    ) ? this.method : method as UserEventPayloadVcrAppClientAuthenticationUsedMethod,
-    secretId: identical(secretId, sdkOmittedValue) ? this.secretId : secretId as String?,
-  );
+  }) =>
+      UserEventPayloadVcrAppClientAuthenticationUsed(
+        method: identical(
+          method,
+          sdkOmittedValue,
+        )
+            ? this.method
+            : method as UserEventPayloadVcrAppClientAuthenticationUsedMethod,
+        secretId: identical(secretId, sdkOmittedValue)
+            ? this.secretId
+            : secretId as String?,
+      );
 
-  factory UserEventPayloadVcrAppClientAuthenticationUsed.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadVcrAppClientAuthenticationUsed(
-    method: sdkRequired<UserEventPayloadVcrAppClientAuthenticationUsedMethod>(
-      json['method'] != null
-        ? UserEventPayloadVcrAppClientAuthenticationUsedMethod.fromJson(json['method'] as String)
-        : null,
-      'method',
-    ),
-    secretId: json['secretId'] as String?,
-  ), json);
+  factory UserEventPayloadVcrAppClientAuthenticationUsed.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrAppClientAuthenticationUsed(
+            method: sdkRequired<
+                UserEventPayloadVcrAppClientAuthenticationUsedMethod>(
+              json['method'] != null
+                  ? UserEventPayloadVcrAppClientAuthenticationUsedMethod
+                      .fromJson(json['method'] as String)
+                  : null,
+              'method',
+            ),
+            secretId: json['secretId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'method': method.toJson(),
-    if (secretId case final value?) 'secretId': value,
-  };
+        'method': method.toJson(),
+        if (secretId case final value?) 'secretId': value,
+      };
 }
 
 /// optional since entries prior to 2025-10-13 do not contain app information
 class UserEventPayloadVcrApp implements SdkJsonModel {
   final UserEventPayloadVcrAppClientAuthenticationUsed clientAuthenticationUsed;
   final String clientId;
+
   /// the app's name at the time the event was published (it could have changed since then)
   final String name;
 
-  const UserEventPayloadVcrApp({required this.clientAuthenticationUsed, required this.clientId, required this.name});
+  const UserEventPayloadVcrApp(
+      {required this.clientAuthenticationUsed,
+      required this.clientId,
+      required this.name});
 
   UserEventPayloadVcrApp Function({
     UserEventPayloadVcrAppClientAuthenticationUsed clientAuthenticationUsed,
@@ -232,32 +292,44 @@ class UserEventPayloadVcrApp implements SdkJsonModel {
     Object? clientAuthenticationUsed = sdkOmittedValue,
     Object? clientId = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadVcrApp(
-    clientAuthenticationUsed: identical(
-      clientAuthenticationUsed,
-      sdkOmittedValue,
-    ) ? this.clientAuthenticationUsed : clientAuthenticationUsed as UserEventPayloadVcrAppClientAuthenticationUsed,
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadVcrApp(
+        clientAuthenticationUsed: identical(
+          clientAuthenticationUsed,
+          sdkOmittedValue,
+        )
+            ? this.clientAuthenticationUsed
+            : clientAuthenticationUsed
+                as UserEventPayloadVcrAppClientAuthenticationUsed,
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadVcrApp.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadVcrApp(
-    clientAuthenticationUsed: sdkRequired<UserEventPayloadVcrAppClientAuthenticationUsed>(
-      json['clientAuthenticationUsed'] != null ? UserEventPayloadVcrAppClientAuthenticationUsed.fromJson(
-        json['clientAuthenticationUsed'] as Map<String, dynamic>
-      ) : null,
-      'clientAuthenticationUsed',
-    ),
-    clientId: sdkRequired<String>(json['clientId'] as String?, 'clientId'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadVcrApp.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrApp(
+            clientAuthenticationUsed:
+                sdkRequired<UserEventPayloadVcrAppClientAuthenticationUsed>(
+              json['clientAuthenticationUsed'] != null
+                  ? UserEventPayloadVcrAppClientAuthenticationUsed.fromJson(
+                      json['clientAuthenticationUsed'] as Map<String, dynamic>)
+                  : null,
+              'clientAuthenticationUsed',
+            ),
+            clientId:
+                sdkRequired<String>(json['clientId'] as String?, 'clientId'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'clientAuthenticationUsed': clientAuthenticationUsed.toJson(),
-    'clientId': clientId,
-    'name': name,
-  };
+        'clientAuthenticationUsed': clientAuthenticationUsed.toJson(),
+        'clientId': clientId,
+        'name': name,
+      };
 }
 
 class UserEventPayloadVcrGeolocationCityNames implements SdkJsonModel {
@@ -265,23 +337,27 @@ class UserEventPayloadVcrGeolocationCityNames implements SdkJsonModel {
 
   const UserEventPayloadVcrGeolocationCityNames({required this.en});
 
-  UserEventPayloadVcrGeolocationCityNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadVcrGeolocationCityNames Function({String en}) get copyWith =>
+      _copyWith;
 
   UserEventPayloadVcrGeolocationCityNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadVcrGeolocationCityNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadVcrGeolocationCityNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadVcrGeolocationCityNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadVcrGeolocationCityNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadVcrGeolocationCityNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrGeolocationCityNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 class UserEventPayloadVcrGeolocationCity implements SdkJsonModel {
@@ -289,28 +365,36 @@ class UserEventPayloadVcrGeolocationCity implements SdkJsonModel {
 
   const UserEventPayloadVcrGeolocationCity({required this.names});
 
-  UserEventPayloadVcrGeolocationCity Function({
-    UserEventPayloadVcrGeolocationCityNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadVcrGeolocationCity Function(
+          {UserEventPayloadVcrGeolocationCityNames names})
+      get copyWith => _copyWith;
 
-  UserEventPayloadVcrGeolocationCity _copyWith({Object? names = sdkOmittedValue}) => UserEventPayloadVcrGeolocationCity(
-    names: identical(names, sdkOmittedValue) ? this.names : names as UserEventPayloadVcrGeolocationCityNames,
-  );
+  UserEventPayloadVcrGeolocationCity _copyWith(
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadVcrGeolocationCity(
+        names: identical(names, sdkOmittedValue)
+            ? this.names
+            : names as UserEventPayloadVcrGeolocationCityNames,
+      );
 
-  factory UserEventPayloadVcrGeolocationCity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadVcrGeolocationCity(
-    names: sdkRequired<UserEventPayloadVcrGeolocationCityNames>(
-      json['names'] != null
-        ? UserEventPayloadVcrGeolocationCityNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadVcrGeolocationCity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrGeolocationCity(
+            names: sdkRequired<UserEventPayloadVcrGeolocationCityNames>(
+              json['names'] != null
+                  ? UserEventPayloadVcrGeolocationCityNames.fromJson(
+                      json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
 class UserEventPayloadVcrGeolocationCountryNames implements SdkJsonModel {
@@ -318,23 +402,27 @@ class UserEventPayloadVcrGeolocationCountryNames implements SdkJsonModel {
 
   const UserEventPayloadVcrGeolocationCountryNames({required this.en});
 
-  UserEventPayloadVcrGeolocationCountryNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadVcrGeolocationCountryNames Function({String en})
+      get copyWith => _copyWith;
 
   UserEventPayloadVcrGeolocationCountryNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadVcrGeolocationCountryNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadVcrGeolocationCountryNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadVcrGeolocationCountryNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadVcrGeolocationCountryNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadVcrGeolocationCountryNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrGeolocationCountryNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }
 
 class UserEventPayloadVcrGeolocationCountry implements SdkJsonModel {
@@ -342,52 +430,64 @@ class UserEventPayloadVcrGeolocationCountry implements SdkJsonModel {
 
   const UserEventPayloadVcrGeolocationCountry({required this.names});
 
-  UserEventPayloadVcrGeolocationCountry Function({
-    UserEventPayloadVcrGeolocationCountryNames names
-  }) get copyWith => _copyWith;
+  UserEventPayloadVcrGeolocationCountry Function(
+          {UserEventPayloadVcrGeolocationCountryNames names})
+      get copyWith => _copyWith;
 
   UserEventPayloadVcrGeolocationCountry _copyWith(
-    {Object? names = sdkOmittedValue}
-  ) => UserEventPayloadVcrGeolocationCountry(
-    names: identical(names, sdkOmittedValue) ? this.names : names as UserEventPayloadVcrGeolocationCountryNames,
-  );
+          {Object? names = sdkOmittedValue}) =>
+      UserEventPayloadVcrGeolocationCountry(
+        names: identical(names, sdkOmittedValue)
+            ? this.names
+            : names as UserEventPayloadVcrGeolocationCountryNames,
+      );
 
-  factory UserEventPayloadVcrGeolocationCountry.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadVcrGeolocationCountry(
-    names: sdkRequired<UserEventPayloadVcrGeolocationCountryNames>(
-      json['names'] != null
-        ? UserEventPayloadVcrGeolocationCountryNames.fromJson(json['names'] as Map<String, dynamic>)
-        : null,
-      'names',
-    ),
-  ), json);
+  factory UserEventPayloadVcrGeolocationCountry.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrGeolocationCountry(
+            names: sdkRequired<UserEventPayloadVcrGeolocationCountryNames>(
+              json['names'] != null
+                  ? UserEventPayloadVcrGeolocationCountryNames.fromJson(
+                      json['names'] as Map<String, dynamic>)
+                  : null,
+              'names',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'names': names.toJson(),
-  };
+        'names': names.toJson(),
+      };
 }
 
-class UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames implements SdkJsonModel {
+class UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames
+    implements SdkJsonModel {
   final String en;
 
-  const UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames({required this.en});
+  const UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames(
+      {required this.en});
 
-  UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames Function({String en}) get copyWith => _copyWith;
+  UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames Function(
+      {String en}) get copyWith => _copyWith;
 
   UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames _copyWith(
-    {Object? en = sdkOmittedValue}
-  ) => UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames(
-    en: identical(en, sdkOmittedValue) ? this.en : en as String,
-  );
+          {Object? en = sdkOmittedValue}) =>
+      UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames(
+        en: identical(en, sdkOmittedValue) ? this.en : en as String,
+      );
 
-  factory UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames(
-    en: sdkRequired<String>(json['en'] as String?, 'en'),
-  ), json);
+  factory UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadVcrGeolocationMostSpecificSubdivisionNames(
+            en: sdkRequired<String>(json['en'] as String?, 'en'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'en': en,
-  };
+        'en': en,
+      };
 }

@@ -3,31 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq();
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(Object? json) {
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqString(json);
+      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqString
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq {
   final String value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqDouble
-  extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq {
+    extends GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq {
   final double value;
-  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

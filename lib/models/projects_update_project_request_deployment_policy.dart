@@ -6,67 +6,90 @@ part of 'projects_update_project.dart';
 /// Composable deployment-time policy. Each rule type holds a list of rules, one per environment scope.
 class UpdateProjectRequestDeploymentPolicyObject implements SdkJsonModel {
   final UpdateProjectRequestDeploymentPolicyObjectGitSources? gitSources;
-  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSources? deploymentSources;
+  final UpdateProjectRequestDeploymentPolicyObjectDeploymentSources?
+      deploymentSources;
 
-  const UpdateProjectRequestDeploymentPolicyObject({this.gitSources, this.deploymentSources});
+  const UpdateProjectRequestDeploymentPolicyObject(
+      {this.gitSources, this.deploymentSources});
 
   UpdateProjectRequestDeploymentPolicyObject Function({
     UpdateProjectRequestDeploymentPolicyObjectGitSources? gitSources,
-    UpdateProjectRequestDeploymentPolicyObjectDeploymentSources? deploymentSources,
+    UpdateProjectRequestDeploymentPolicyObjectDeploymentSources?
+        deploymentSources,
   }) get copyWith => _copyWith;
 
   UpdateProjectRequestDeploymentPolicyObject _copyWith({
     Object? gitSources = sdkOmittedValue,
     Object? deploymentSources = sdkOmittedValue,
-  }) => UpdateProjectRequestDeploymentPolicyObject(
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as UpdateProjectRequestDeploymentPolicyObjectGitSources?,
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    ) ? this.deploymentSources : deploymentSources as UpdateProjectRequestDeploymentPolicyObjectDeploymentSources?,
-  );
+  }) =>
+      UpdateProjectRequestDeploymentPolicyObject(
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources
+                as UpdateProjectRequestDeploymentPolicyObjectGitSources?,
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources
+                as UpdateProjectRequestDeploymentPolicyObjectDeploymentSources?,
+      );
 
-  factory UpdateProjectRequestDeploymentPolicyObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestDeploymentPolicyObject(
-    gitSources: json['gitSources'] != null
-      ? UpdateProjectRequestDeploymentPolicyObjectGitSources.fromJson(json['gitSources'])
-      : null,
-    deploymentSources: json['deploymentSources'] != null
-      ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSources.fromJson(json['deploymentSources'])
-      : null,
-  ), json);
+  factory UpdateProjectRequestDeploymentPolicyObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestDeploymentPolicyObject(
+            gitSources: json['gitSources'] != null
+                ? UpdateProjectRequestDeploymentPolicyObjectGitSources.fromJson(
+                    json['gitSources'])
+                : null,
+            deploymentSources: json['deploymentSources'] != null
+                ? UpdateProjectRequestDeploymentPolicyObjectDeploymentSources
+                    .fromJson(json['deploymentSources'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (gitSources case final value?) 'gitSources': value.toJson(),
-    if (deploymentSources case final value?) 'deploymentSources': value.toJson(),
-  };
+        if (gitSources case final value?) 'gitSources': value.toJson(),
+        if (deploymentSources case final value?)
+          'deploymentSources': value.toJson(),
+      };
 }
 
 sealed class UpdateProjectRequestDeploymentPolicy extends SdkUnion {
   const UpdateProjectRequestDeploymentPolicy();
   factory UpdateProjectRequestDeploymentPolicy.fromJson(Object? json) {
-    if (json is String) { return UpdateProjectRequestDeploymentPolicyString(json); }
+    if (json is String) {
+      return UpdateProjectRequestDeploymentPolicyString(json);
+    }
     try {
       return UpdateProjectRequestDeploymentPolicyObjectModel(
-        UpdateProjectRequestDeploymentPolicyObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateProjectRequestDeploymentPolicyObject.fromJson(
+              json as Map<String, dynamic>));
     } catch (_) {}
-    throw FormatException("No variant matched for UpdateProjectRequestDeploymentPolicy");
+    throw FormatException(
+        "No variant matched for UpdateProjectRequestDeploymentPolicy");
   }
 }
 
-final class UpdateProjectRequestDeploymentPolicyObjectModel extends UpdateProjectRequestDeploymentPolicy {
+final class UpdateProjectRequestDeploymentPolicyObjectModel
+    extends UpdateProjectRequestDeploymentPolicy {
   final UpdateProjectRequestDeploymentPolicyObject value;
   const UpdateProjectRequestDeploymentPolicyObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateProjectRequestDeploymentPolicyString extends UpdateProjectRequestDeploymentPolicy {
+final class UpdateProjectRequestDeploymentPolicyString
+    extends UpdateProjectRequestDeploymentPolicy {
   final String value;
   const UpdateProjectRequestDeploymentPolicyString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

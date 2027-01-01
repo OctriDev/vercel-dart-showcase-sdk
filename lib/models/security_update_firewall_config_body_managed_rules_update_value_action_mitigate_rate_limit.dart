@@ -3,8 +3,10 @@
 
 part of 'security_update.dart';
 
-class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject implements SdkJsonModel {
-  final UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo algo;
+class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject
+    implements SdkJsonModel {
+  final UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo
+      algo;
   final double window;
   final double limit;
   final List<String> keys;
@@ -18,80 +20,113 @@ class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObje
     this.action,
   });
 
-  UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject Function({
-    UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo algo,
+  UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject
+      Function({
+    UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo
+        algo,
     double window,
     double limit,
     List<String> keys,
     String? action,
   }) get copyWith => _copyWith;
 
-  UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject _copyWith({
+  UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject
+      _copyWith({
     Object? algo = sdkOmittedValue,
     Object? window = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? action = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    ) ? this.algo : algo as UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    action: identical(action, sdkOmittedValue) ? this.action : action as String?,
-  );
+  }) =>
+          UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject(
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            action: identical(action, sdkOmittedValue)
+                ? this.action
+                : action as String?,
+          );
 
-  factory UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject(
-    algo: sdkRequired<UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo>(
-      json['algo'] != null
-        ? UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    action: json['action'] as String?,
-  ), json);
+  factory UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject(
+            algo: sdkRequired<
+                UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo>(
+              json['algo'] != null
+                  ? UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            action: json['action'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algo': algo.toJson(),
-    'window': window,
-    'limit': limit,
-    'keys': keys,
-    if (action case final value?) 'action': value,
-  };
+        'algo': algo.toJson(),
+        'window': window,
+        'limit': limit,
+        'keys': keys,
+        if (action case final value?) 'action': value,
+      };
 }
 
-sealed class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit extends SdkUnion {
+sealed class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit
+    extends SdkUnion {
   const UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit();
-  factory UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit.fromJson(Object? json) {
-    if (json is String) { return UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitString(json); }
+  factory UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitString(
+          json);
+    }
     try {
       return UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectModel(
-        UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit"
-    );
+        "No variant matched for UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit");
   }
 }
 
 final class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectModel
-  extends UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit {
-  final UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject value;
-  const UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit {
+  final UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObject
+      value;
+  const UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitString
-  extends UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit {
+    extends UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimit {
   final String value;
-  const UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitString(this.value);
-  @override Object? toJson() => value;
+  const UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRateLimitString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

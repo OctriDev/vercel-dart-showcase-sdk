@@ -3,8 +3,10 @@
 
 part of 'rolling_release.dart';
 
-class GetRollingReleaseBillingStatusResponsePlanNotSupported implements SdkJsonModel {
-  final GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots availableSlots;
+class GetRollingReleaseBillingStatusResponsePlanNotSupported
+    implements SdkJsonModel {
+  final GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots
+      availableSlots;
   final String message;
   final GetRollingReleaseBillingStatusResponsePlanNotSupportedReason reason;
 
@@ -15,7 +17,8 @@ class GetRollingReleaseBillingStatusResponsePlanNotSupported implements SdkJsonM
   });
 
   GetRollingReleaseBillingStatusResponsePlanNotSupported Function({
-    GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots availableSlots,
+    GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots
+        availableSlots,
     String message,
     GetRollingReleaseBillingStatusResponsePlanNotSupportedReason reason,
   }) get copyWith => _copyWith;
@@ -24,45 +27,62 @@ class GetRollingReleaseBillingStatusResponsePlanNotSupported implements SdkJsonM
     Object? availableSlots = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => GetRollingReleaseBillingStatusResponsePlanNotSupported(
-    availableSlots: identical(
-      availableSlots,
-      sdkOmittedValue,
-    ) ? this.availableSlots : availableSlots as GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    reason: identical(
-      reason,
-      sdkOmittedValue,
-    ) ? this.reason : reason as GetRollingReleaseBillingStatusResponsePlanNotSupportedReason,
-  );
+  }) =>
+      GetRollingReleaseBillingStatusResponsePlanNotSupported(
+        availableSlots: identical(
+          availableSlots,
+          sdkOmittedValue,
+        )
+            ? this.availableSlots
+            : availableSlots
+                as GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        reason: identical(
+          reason,
+          sdkOmittedValue,
+        )
+            ? this.reason
+            : reason
+                as GetRollingReleaseBillingStatusResponsePlanNotSupportedReason,
+      );
 
-  factory GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseBillingStatusResponsePlanNotSupported(
-    availableSlots: sdkRequired<GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots>(
-      json['availableSlots'] != null
-        ? GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots.fromJson((json['availableSlots'] as num).toInt())
-        : null,
-      'availableSlots',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    reason: sdkRequired<GetRollingReleaseBillingStatusResponsePlanNotSupportedReason>(
-      json['reason'] != null
-        ? GetRollingReleaseBillingStatusResponsePlanNotSupportedReason.fromJson(json['reason'] as String)
-        : null,
-      'reason',
-    ),
-  ), json);
+  factory GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseBillingStatusResponsePlanNotSupported(
+            availableSlots: sdkRequired<
+                GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots>(
+              json['availableSlots'] != null
+                  ? GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots
+                      .fromJson((json['availableSlots'] as num).toInt())
+                  : null,
+              'availableSlots',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            reason: sdkRequired<
+                GetRollingReleaseBillingStatusResponsePlanNotSupportedReason>(
+              json['reason'] != null
+                  ? GetRollingReleaseBillingStatusResponsePlanNotSupportedReason
+                      .fromJson(json['reason'] as String)
+                  : null,
+              'reason',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'availableSlots': availableSlots.toJson(),
-    'message': message,
-    'reason': reason.toJson(),
-  };
+        'availableSlots': availableSlots.toJson(),
+        'message': message,
+        'reason': reason.toJson(),
+      };
 }
 
 class GetRollingReleaseBillingStatusResponseUnlimited implements SdkJsonModel {
-  final GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots availableSlots;
+  final GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots
+      availableSlots;
   final String message;
   final GetRollingReleaseBillingStatusResponseUnlimitedReason reason;
 
@@ -73,7 +93,8 @@ class GetRollingReleaseBillingStatusResponseUnlimited implements SdkJsonModel {
   });
 
   GetRollingReleaseBillingStatusResponseUnlimited Function({
-    GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots availableSlots,
+    GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots
+        availableSlots,
     String message,
     GetRollingReleaseBillingStatusResponseUnlimitedReason reason,
   }) get copyWith => _copyWith;
@@ -82,45 +103,62 @@ class GetRollingReleaseBillingStatusResponseUnlimited implements SdkJsonModel {
     Object? availableSlots = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => GetRollingReleaseBillingStatusResponseUnlimited(
-    availableSlots: identical(
-      availableSlots,
-      sdkOmittedValue,
-    ) ? this.availableSlots : availableSlots as GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    reason: identical(
-      reason,
-      sdkOmittedValue,
-    ) ? this.reason : reason as GetRollingReleaseBillingStatusResponseUnlimitedReason,
-  );
+  }) =>
+      GetRollingReleaseBillingStatusResponseUnlimited(
+        availableSlots: identical(
+          availableSlots,
+          sdkOmittedValue,
+        )
+            ? this.availableSlots
+            : availableSlots
+                as GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        reason: identical(
+          reason,
+          sdkOmittedValue,
+        )
+            ? this.reason
+            : reason as GetRollingReleaseBillingStatusResponseUnlimitedReason,
+      );
 
-  factory GetRollingReleaseBillingStatusResponseUnlimited.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseBillingStatusResponseUnlimited(
-    availableSlots: sdkRequired<GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots>(
-      json['availableSlots'] != null
-        ? GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots.fromJson(json['availableSlots'] as String)
-        : null,
-      'availableSlots',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    reason: sdkRequired<GetRollingReleaseBillingStatusResponseUnlimitedReason>(
-      json['reason'] != null
-        ? GetRollingReleaseBillingStatusResponseUnlimitedReason.fromJson(json['reason'] as String)
-        : null,
-      'reason',
-    ),
-  ), json);
+  factory GetRollingReleaseBillingStatusResponseUnlimited.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseBillingStatusResponseUnlimited(
+            availableSlots: sdkRequired<
+                GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots>(
+              json['availableSlots'] != null
+                  ? GetRollingReleaseBillingStatusResponseUnlimitedAvailableSlots
+                      .fromJson(json['availableSlots'] as String)
+                  : null,
+              'availableSlots',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            reason: sdkRequired<
+                GetRollingReleaseBillingStatusResponseUnlimitedReason>(
+              json['reason'] != null
+                  ? GetRollingReleaseBillingStatusResponseUnlimitedReason
+                      .fromJson(json['reason'] as String)
+                  : null,
+              'reason',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'availableSlots': availableSlots.toJson(),
-    'message': message,
-    'reason': reason.toJson(),
-  };
+        'availableSlots': availableSlots.toJson(),
+        'message': message,
+        'reason': reason.toJson(),
+      };
 }
 
-class GetRollingReleaseBillingStatusResponseNoAvailableSlots implements SdkJsonModel {
-  final GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots availableSlots;
+class GetRollingReleaseBillingStatusResponseNoAvailableSlots
+    implements SdkJsonModel {
+  final GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots
+      availableSlots;
   final List<String> enabledProjects;
   final String message;
   final GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason reason;
@@ -133,7 +171,8 @@ class GetRollingReleaseBillingStatusResponseNoAvailableSlots implements SdkJsonM
   });
 
   GetRollingReleaseBillingStatusResponseNoAvailableSlots Function({
-    GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots availableSlots,
+    GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots
+        availableSlots,
     List<String> enabledProjects,
     String message,
     GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason reason,
@@ -144,53 +183,74 @@ class GetRollingReleaseBillingStatusResponseNoAvailableSlots implements SdkJsonM
     Object? enabledProjects = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => GetRollingReleaseBillingStatusResponseNoAvailableSlots(
-    availableSlots: identical(
-      availableSlots,
-      sdkOmittedValue,
-    ) ? this.availableSlots : availableSlots as GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots,
-    enabledProjects: identical(
-      enabledProjects,
-      sdkOmittedValue,
-    ) ? this.enabledProjects : enabledProjects as List<String>,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    reason: identical(
-      reason,
-      sdkOmittedValue,
-    ) ? this.reason : reason as GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason,
-  );
+  }) =>
+      GetRollingReleaseBillingStatusResponseNoAvailableSlots(
+        availableSlots: identical(
+          availableSlots,
+          sdkOmittedValue,
+        )
+            ? this.availableSlots
+            : availableSlots
+                as GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots,
+        enabledProjects: identical(
+          enabledProjects,
+          sdkOmittedValue,
+        )
+            ? this.enabledProjects
+            : enabledProjects as List<String>,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        reason: identical(
+          reason,
+          sdkOmittedValue,
+        )
+            ? this.reason
+            : reason
+                as GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason,
+      );
 
-  factory GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseBillingStatusResponseNoAvailableSlots(
-    availableSlots: sdkRequired<GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots>(
-      json['availableSlots'] != null
-        ? GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots.fromJson((json['availableSlots'] as num).toInt())
-        : null,
-      'availableSlots',
-    ),
-    enabledProjects: sdkRequired<List<String>>(
-      (json['enabledProjects'] as List?)?.map((e) => e as String).toList(),
-      'enabledProjects',
-    ),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    reason: sdkRequired<GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason>(
-      json['reason'] != null
-        ? GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason.fromJson(json['reason'] as String)
-        : null,
-      'reason',
-    ),
-  ), json);
+  factory GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseBillingStatusResponseNoAvailableSlots(
+            availableSlots: sdkRequired<
+                GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots>(
+              json['availableSlots'] != null
+                  ? GetRollingReleaseBillingStatusResponseNoAvailableSlotsAvailableSlots
+                      .fromJson((json['availableSlots'] as num).toInt())
+                  : null,
+              'availableSlots',
+            ),
+            enabledProjects: sdkRequired<List<String>>(
+              (json['enabledProjects'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'enabledProjects',
+            ),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            reason: sdkRequired<
+                GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason>(
+              json['reason'] != null
+                  ? GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason
+                      .fromJson(json['reason'] as String)
+                  : null,
+              'reason',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'availableSlots': availableSlots.toJson(),
-    'enabledProjects': enabledProjects,
-    'message': message,
-    'reason': reason.toJson(),
-  };
+        'availableSlots': availableSlots.toJson(),
+        'enabledProjects': enabledProjects,
+        'message': message,
+        'reason': reason.toJson(),
+      };
 }
 
-class GetRollingReleaseBillingStatusResponseAvailableSlots implements SdkJsonModel {
+class GetRollingReleaseBillingStatusResponseAvailableSlots
+    implements SdkJsonModel {
   final double availableSlots;
   final String message;
   final GetRollingReleaseBillingStatusResponseAvailableSlotsReason reason;
@@ -211,79 +271,104 @@ class GetRollingReleaseBillingStatusResponseAvailableSlots implements SdkJsonMod
     Object? availableSlots = sdkOmittedValue,
     Object? message = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
-  }) => GetRollingReleaseBillingStatusResponseAvailableSlots(
-    availableSlots: identical(availableSlots, sdkOmittedValue) ? this.availableSlots : availableSlots as double,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-    reason: identical(
-      reason,
-      sdkOmittedValue,
-    ) ? this.reason : reason as GetRollingReleaseBillingStatusResponseAvailableSlotsReason,
-  );
+  }) =>
+      GetRollingReleaseBillingStatusResponseAvailableSlots(
+        availableSlots: identical(availableSlots, sdkOmittedValue)
+            ? this.availableSlots
+            : availableSlots as double,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+        reason: identical(
+          reason,
+          sdkOmittedValue,
+        )
+            ? this.reason
+            : reason
+                as GetRollingReleaseBillingStatusResponseAvailableSlotsReason,
+      );
 
-  factory GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRollingReleaseBillingStatusResponseAvailableSlots(
-    availableSlots: sdkRequired<double>((json['availableSlots'] as num?)?.toDouble(), 'availableSlots'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-    reason: sdkRequired<GetRollingReleaseBillingStatusResponseAvailableSlotsReason>(
-      json['reason'] != null
-        ? GetRollingReleaseBillingStatusResponseAvailableSlotsReason.fromJson(json['reason'] as String)
-        : null,
-      'reason',
-    ),
-  ), json);
+  factory GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRollingReleaseBillingStatusResponseAvailableSlots(
+            availableSlots: sdkRequired<double>(
+                (json['availableSlots'] as num?)?.toDouble(), 'availableSlots'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+            reason: sdkRequired<
+                GetRollingReleaseBillingStatusResponseAvailableSlotsReason>(
+              json['reason'] != null
+                  ? GetRollingReleaseBillingStatusResponseAvailableSlotsReason
+                      .fromJson(json['reason'] as String)
+                  : null,
+              'reason',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'availableSlots': availableSlots,
-    'message': message,
-    'reason': reason.toJson(),
-  };
+        'availableSlots': availableSlots,
+        'message': message,
+        'reason': reason.toJson(),
+      };
 }
 
 sealed class GetRollingReleaseBillingStatusResponse extends SdkUnion {
   const GetRollingReleaseBillingStatusResponse();
   factory GetRollingReleaseBillingStatusResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetRollingReleaseBillingStatusResponse>(json, [
+      final closest =
+          sdkClosestMember<GetRollingReleaseBillingStatusResponse>(json, [
         () => GetRollingReleaseBillingStatusResponsePlanNotSupportedModel(
-          GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(json)
-        ),
+            GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(
+                json)),
         () => GetRollingReleaseBillingStatusResponseUnlimitedModel(
-          GetRollingReleaseBillingStatusResponseUnlimited.fromJson(json)
-        ),
+            GetRollingReleaseBillingStatusResponseUnlimited.fromJson(json)),
         () => GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel(
-          GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(json)
-        ),
+            GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(
+                json)),
         () => GetRollingReleaseBillingStatusResponseAvailableSlotsModel(
-          GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(json)
-        ),
+            GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetRollingReleaseBillingStatusResponse");
+    throw FormatException(
+        "No variant matched for GetRollingReleaseBillingStatusResponse");
   }
 }
 
-final class GetRollingReleaseBillingStatusResponsePlanNotSupportedModel extends GetRollingReleaseBillingStatusResponse {
+final class GetRollingReleaseBillingStatusResponsePlanNotSupportedModel
+    extends GetRollingReleaseBillingStatusResponse {
   final GetRollingReleaseBillingStatusResponsePlanNotSupported value;
   const GetRollingReleaseBillingStatusResponsePlanNotSupportedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetRollingReleaseBillingStatusResponseUnlimitedModel extends GetRollingReleaseBillingStatusResponse {
+final class GetRollingReleaseBillingStatusResponseUnlimitedModel
+    extends GetRollingReleaseBillingStatusResponse {
   final GetRollingReleaseBillingStatusResponseUnlimited value;
   const GetRollingReleaseBillingStatusResponseUnlimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel extends GetRollingReleaseBillingStatusResponse {
+final class GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel
+    extends GetRollingReleaseBillingStatusResponse {
   final GetRollingReleaseBillingStatusResponseNoAvailableSlots value;
   const GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetRollingReleaseBillingStatusResponseAvailableSlotsModel extends GetRollingReleaseBillingStatusResponse {
+final class GetRollingReleaseBillingStatusResponseAvailableSlotsModel
+    extends GetRollingReleaseBillingStatusResponse {
   final GetRollingReleaseBillingStatusResponseAvailableSlots value;
   const GetRollingReleaseBillingStatusResponseAvailableSlotsModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

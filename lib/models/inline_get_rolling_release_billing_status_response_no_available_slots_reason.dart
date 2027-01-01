@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason {
   noAvailableSlots;
 
-  static GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason fromJson(String value) {
+  static GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason fromJson(
+      String value) {
     switch (value) {
-      case 'no_available_slots': return GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason.noAvailableSlots;
-      default: throw ArgumentError('Unknown GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason: $value');
+      case 'no_available_slots':
+        return GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason
+            .noAvailableSlots;
+      default:
+        throw ArgumentError(
+            'Unknown GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason.noAvailableSlots: return 'no_available_slots';
+      case GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason
+            .noAvailableSlots:
+        return 'no_available_slots';
     }
   }
 
@@ -27,16 +34,23 @@ enum GetRollingReleaseBillingStatusResponseNoAvailableSlotsReason {
 enum GetRollingReleaseBillingStatusResponseAvailableSlotsReason {
   availableSlots;
 
-  static GetRollingReleaseBillingStatusResponseAvailableSlotsReason fromJson(String value) {
+  static GetRollingReleaseBillingStatusResponseAvailableSlotsReason fromJson(
+      String value) {
     switch (value) {
-      case 'available_slots': return GetRollingReleaseBillingStatusResponseAvailableSlotsReason.availableSlots;
-      default: throw ArgumentError('Unknown GetRollingReleaseBillingStatusResponseAvailableSlotsReason: $value');
+      case 'available_slots':
+        return GetRollingReleaseBillingStatusResponseAvailableSlotsReason
+            .availableSlots;
+      default:
+        throw ArgumentError(
+            'Unknown GetRollingReleaseBillingStatusResponseAvailableSlotsReason: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetRollingReleaseBillingStatusResponseAvailableSlotsReason.availableSlots: return 'available_slots';
+      case GetRollingReleaseBillingStatusResponseAvailableSlotsReason
+            .availableSlots:
+        return 'available_slots';
     }
   }
 
@@ -45,263 +59,320 @@ enum GetRollingReleaseBillingStatusResponseAvailableSlotsReason {
 }
 
 final class GetRoutesDiffOnly {
-
   final String value;
 
   const GetRoutesDiffOnly._(this.value);
 
-  factory GetRoutesDiffOnly.fromJson(String value) => GetRoutesDiffOnly._(value);
+  factory GetRoutesDiffOnly.fromJson(String value) =>
+      GetRoutesDiffOnly._(value);
 
   static const only = GetRoutesDiffOnly._('only');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetRoutesDiffOnly && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetRoutesDiffOnly && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the routing rule is enabled. Defaults to true.
 final class GetRoutesResponseWithDiffCountRoutesItemEnabled {
-
   final bool value;
 
   const GetRoutesResponseWithDiffCountRoutesItemEnabled._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemEnabled.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemEnabled._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemEnabled.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemEnabled._(value);
 
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemEnabled._(false);
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemEnabled._(false);
   static const true_ = GetRoutesResponseWithDiffCountRoutesItemEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is GetRoutesResponseWithDiffCountRoutesItemEnabled && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive {
-
-  final bool value;
-
-  const GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(this.value);
-
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(value);
-
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(false);
-  static const true_ = GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(true);
-
-  bool toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive && other.value == value;
+      other is GetRoutesResponseWithDiffCountRoutesItemEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive {
+  final bool value;
+
+  const GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(
+      this.value);
+
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(value);
+
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(false);
+  static const true_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive._(true);
+
+  bool toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteCaseSensitive &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteCheck {
-
   final bool value;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteCheck.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteCheck.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(value);
 
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(false);
-  static const true_ = GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(true);
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(false);
+  static const true_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteCheck._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRoutesResponseWithDiffCountRoutesItemRouteCheck && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteCheck &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteContinue {
-
   final bool value;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteContinue.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteContinue.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(value);
 
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(false);
-  static const true_ = GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(true);
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(false);
+  static const true_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteContinue._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithDiffCountRoutesItemRouteContinue && other.value == value;
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteContinue &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteImportant {
-
   final bool value;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteImportant.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteImportant.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(value);
 
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(false);
-  static const true_ = GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(true);
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(false);
+  static const true_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteImportant._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithDiffCountRoutesItemRouteImportant && other.value == value;
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteImportant &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction {
-
   final String value;
 
-  const GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._(this.value);
+  const GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._(
+      this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction.fromJson(String value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction.fromJson(
+          String value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._(value);
 
-  static const challenge = GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._('challenge');
-  static const deny = GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._('deny');
+  static const challenge =
+      GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._(
+          'challenge');
+  static const deny =
+      GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction._('deny');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction && other.value == value;
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteOverride {
-
   final bool value;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteOverride.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteOverride.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(value);
 
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(false);
-  static const true_ = GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(true);
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(false);
+  static const true_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteOverride._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithDiffCountRoutesItemRouteOverride && other.value == value;
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteOverride &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl {
-
   final bool value;
 
-  const GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(this.value);
+  const GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(
+      this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl.fromJson(bool value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl.fromJson(
+          bool value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(
+          value);
 
-  static const false_ = GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(false);
-  static const true_ = GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(true);
+  static const false_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(
+          false);
+  static const true_ =
+      GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl && other.value == value;
+      other
+          is GetRoutesResponseWithDiffCountRoutesItemRouteRespectOriginCacheControl &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Computed route type based on the route configuration. Only present in API responses, not stored in S3.
 final class GetRoutesResponseWithDiffCountRoutesItemRouteType {
-
   final String value;
 
   const GetRoutesResponseWithDiffCountRoutesItemRouteType._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemRouteType.fromJson(String value) =>
-    GetRoutesResponseWithDiffCountRoutesItemRouteType._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemRouteType.fromJson(
+          String value) =>
+      GetRoutesResponseWithDiffCountRoutesItemRouteType._(value);
 
-  static const redirect = GetRoutesResponseWithDiffCountRoutesItemRouteType._('redirect');
-  static const rewrite = GetRoutesResponseWithDiffCountRoutesItemRouteType._('rewrite');
-  static const setStatus = GetRoutesResponseWithDiffCountRoutesItemRouteType._('set_status');
-  static const transform = GetRoutesResponseWithDiffCountRoutesItemRouteType._('transform');
+  static const redirect =
+      GetRoutesResponseWithDiffCountRoutesItemRouteType._('redirect');
+  static const rewrite =
+      GetRoutesResponseWithDiffCountRoutesItemRouteType._('rewrite');
+  static const setStatus =
+      GetRoutesResponseWithDiffCountRoutesItemRouteType._('set_status');
+  static const transform =
+      GetRoutesResponseWithDiffCountRoutesItemRouteType._('transform');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRoutesResponseWithDiffCountRoutesItemRouteType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRoutesResponseWithDiffCountRoutesItemRouteType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The syntax type of the source pattern. Determines how the pattern is compiled to regex.
 final class GetRoutesResponseWithDiffCountRoutesItemSrcSyntax {
-
   final String value;
 
   const GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._(this.value);
 
-  factory GetRoutesResponseWithDiffCountRoutesItemSrcSyntax.fromJson(String value) =>
-    GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._(value);
+  factory GetRoutesResponseWithDiffCountRoutesItemSrcSyntax.fromJson(
+          String value) =>
+      GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._(value);
 
-  static const equals = GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._('equals');
-  static const pathToRegexp = GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._('path-to-regexp');
-  static const regex = GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._('regex');
+  static const equals =
+      GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._('equals');
+  static const pathToRegexp =
+      GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._('path-to-regexp');
+  static const regex =
+      GetRoutesResponseWithDiffCountRoutesItemSrcSyntax._('regex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetRoutesResponseWithDiffCountRoutesItemSrcSyntax && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetRoutesResponseWithDiffCountRoutesItemSrcSyntax &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

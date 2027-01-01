@@ -3,25 +3,38 @@
 
 part of 'connect.dart';
 
-sealed class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt extends SdkUnion {
+sealed class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt
+    extends SdkUnion {
   const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt();
-  factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt.fromJson(Object? json) {
-    if (json is String) { return ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtString(json); }
-    if (json is num) { return ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtInt(json.toInt()); }
-    throw FormatException("No variant matched for ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt");
+  factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt.fromJson(
+      Object? json) {
+    if (json is String) {
+      return ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtString(
+          json);
+    }
+    if (json is num) {
+      return ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtInt(
+          json.toInt());
+    }
+    throw FormatException(
+        "No variant matched for ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt");
   }
 }
 
 final class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtInt
-  extends ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt {
+    extends ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt {
   final int value;
-  const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtInt(this.value);
-  @override Object? toJson() => value;
+  const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtInt(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtString
-  extends ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt {
+    extends ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt {
   final String value;
-  const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtString(this.value);
-  @override Object? toJson() => value;
+  const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAtString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

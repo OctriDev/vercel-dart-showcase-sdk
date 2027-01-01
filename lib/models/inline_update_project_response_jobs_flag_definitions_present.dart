@@ -7,25 +7,34 @@ part of 'inline.dart';
 class UpdateProjectResponseJobsFlagDefinitionsPresent implements SdkJsonModel {
   final List<String> targets;
 
-  const UpdateProjectResponseJobsFlagDefinitionsPresent({required this.targets});
+  const UpdateProjectResponseJobsFlagDefinitionsPresent(
+      {required this.targets});
 
-  UpdateProjectResponseJobsFlagDefinitionsPresent Function({List<String> targets}) get copyWith => _copyWith;
+  UpdateProjectResponseJobsFlagDefinitionsPresent Function(
+      {List<String> targets}) get copyWith => _copyWith;
 
   UpdateProjectResponseJobsFlagDefinitionsPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UpdateProjectResponseJobsFlagDefinitionsPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UpdateProjectResponseJobsFlagDefinitionsPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UpdateProjectResponseJobsFlagDefinitionsPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseJobsFlagDefinitionsPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UpdateProjectResponseJobsFlagDefinitionsPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseJobsFlagDefinitionsPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UpdateProjectResponseJobsLint implements SdkJsonModel {
@@ -33,21 +42,30 @@ class UpdateProjectResponseJobsLint implements SdkJsonModel {
 
   const UpdateProjectResponseJobsLint({required this.targets});
 
-  UpdateProjectResponseJobsLint Function({List<String> targets}) get copyWith => _copyWith;
+  UpdateProjectResponseJobsLint Function({List<String> targets}) get copyWith =>
+      _copyWith;
 
-  UpdateProjectResponseJobsLint _copyWith({Object? targets = sdkOmittedValue}) => UpdateProjectResponseJobsLint(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+  UpdateProjectResponseJobsLint _copyWith(
+          {Object? targets = sdkOmittedValue}) =>
+      UpdateProjectResponseJobsLint(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
   factory UpdateProjectResponseJobsLint.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseJobsLint(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectResponseJobsLint(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UpdateProjectResponseJobsMfeConfigPresent implements SdkJsonModel {
@@ -55,23 +73,31 @@ class UpdateProjectResponseJobsMfeConfigPresent implements SdkJsonModel {
 
   const UpdateProjectResponseJobsMfeConfigPresent({required this.targets});
 
-  UpdateProjectResponseJobsMfeConfigPresent Function({List<String> targets}) get copyWith => _copyWith;
+  UpdateProjectResponseJobsMfeConfigPresent Function({List<String> targets})
+      get copyWith => _copyWith;
 
   UpdateProjectResponseJobsMfeConfigPresent _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UpdateProjectResponseJobsMfeConfigPresent(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UpdateProjectResponseJobsMfeConfigPresent(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UpdateProjectResponseJobsMfeConfigPresent.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseJobsMfeConfigPresent(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UpdateProjectResponseJobsMfeConfigPresent.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseJobsMfeConfigPresent(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UpdateProjectResponseJobsTypecheck implements SdkJsonModel {
@@ -79,23 +105,31 @@ class UpdateProjectResponseJobsTypecheck implements SdkJsonModel {
 
   const UpdateProjectResponseJobsTypecheck({required this.targets});
 
-  UpdateProjectResponseJobsTypecheck Function({List<String> targets}) get copyWith => _copyWith;
+  UpdateProjectResponseJobsTypecheck Function({List<String> targets})
+      get copyWith => _copyWith;
 
   UpdateProjectResponseJobsTypecheck _copyWith(
-    {Object? targets = sdkOmittedValue}
-  ) => UpdateProjectResponseJobsTypecheck(
-    targets: identical(targets, sdkOmittedValue) ? this.targets : targets as List<String>,
-  );
+          {Object? targets = sdkOmittedValue}) =>
+      UpdateProjectResponseJobsTypecheck(
+        targets: identical(targets, sdkOmittedValue)
+            ? this.targets
+            : targets as List<String>,
+      );
 
-  factory UpdateProjectResponseJobsTypecheck.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseJobsTypecheck(
-    targets: sdkRequired<List<String>>((json['targets'] as List?)?.map((e) => e as String).toList(), 'targets'),
-  ), json);
+  factory UpdateProjectResponseJobsTypecheck.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseJobsTypecheck(
+            targets: sdkRequired<List<String>>(
+                (json['targets'] as List?)?.map((e) => e as String).toList(),
+                'targets'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'targets': targets,
-  };
+        'targets': targets,
+      };
 }
 
 class UpdateProjectResponseJobs implements SdkJsonModel {
@@ -104,7 +138,11 @@ class UpdateProjectResponseJobs implements SdkJsonModel {
   final UpdateProjectResponseJobsMfeConfigPresent? mfeConfigPresent;
   final UpdateProjectResponseJobsTypecheck? typecheck;
 
-  const UpdateProjectResponseJobs({this.flagDefinitionsPresent, this.lint, this.mfeConfigPresent, this.typecheck});
+  const UpdateProjectResponseJobs(
+      {this.flagDefinitionsPresent,
+      this.lint,
+      this.mfeConfigPresent,
+      this.typecheck});
 
   UpdateProjectResponseJobs Function({
     UpdateProjectResponseJobsFlagDefinitionsPresent? flagDefinitionsPresent,
@@ -118,47 +156,68 @@ class UpdateProjectResponseJobs implements SdkJsonModel {
     Object? lint = sdkOmittedValue,
     Object? mfeConfigPresent = sdkOmittedValue,
     Object? typecheck = sdkOmittedValue,
-  }) => UpdateProjectResponseJobs(
-    flagDefinitionsPresent: identical(
-      flagDefinitionsPresent,
-      sdkOmittedValue,
-    ) ? this.flagDefinitionsPresent : flagDefinitionsPresent as UpdateProjectResponseJobsFlagDefinitionsPresent?,
-    lint: identical(lint, sdkOmittedValue) ? this.lint : lint as UpdateProjectResponseJobsLint?,
-    mfeConfigPresent: identical(
-      mfeConfigPresent,
-      sdkOmittedValue,
-    ) ? this.mfeConfigPresent : mfeConfigPresent as UpdateProjectResponseJobsMfeConfigPresent?,
-    typecheck: identical(
-      typecheck,
-      sdkOmittedValue,
-    ) ? this.typecheck : typecheck as UpdateProjectResponseJobsTypecheck?,
-  );
+  }) =>
+      UpdateProjectResponseJobs(
+        flagDefinitionsPresent: identical(
+          flagDefinitionsPresent,
+          sdkOmittedValue,
+        )
+            ? this.flagDefinitionsPresent
+            : flagDefinitionsPresent
+                as UpdateProjectResponseJobsFlagDefinitionsPresent?,
+        lint: identical(lint, sdkOmittedValue)
+            ? this.lint
+            : lint as UpdateProjectResponseJobsLint?,
+        mfeConfigPresent: identical(
+          mfeConfigPresent,
+          sdkOmittedValue,
+        )
+            ? this.mfeConfigPresent
+            : mfeConfigPresent as UpdateProjectResponseJobsMfeConfigPresent?,
+        typecheck: identical(
+          typecheck,
+          sdkOmittedValue,
+        )
+            ? this.typecheck
+            : typecheck as UpdateProjectResponseJobsTypecheck?,
+      );
 
-  factory UpdateProjectResponseJobs.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UpdateProjectResponseJobs(
-    flagDefinitionsPresent: json['flag-definitions-present'] != null
-      ? UpdateProjectResponseJobsFlagDefinitionsPresent.fromJson(
-      json['flag-definitions-present'] as Map<String, dynamic>
-    ) : null,
-    lint: json['lint'] != null ? UpdateProjectResponseJobsLint.fromJson(json['lint'] as Map<String, dynamic>) : null,
-    mfeConfigPresent: json['mfe-config-present'] != null ? UpdateProjectResponseJobsMfeConfigPresent.fromJson(
-      json['mfe-config-present'] as Map<String, dynamic>
-    ) : null,
-    typecheck: json['typecheck'] != null ? UpdateProjectResponseJobsTypecheck.fromJson(
-      json['typecheck'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory UpdateProjectResponseJobs.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseJobs(
+            flagDefinitionsPresent: json['flag-definitions-present'] != null
+                ? UpdateProjectResponseJobsFlagDefinitionsPresent.fromJson(
+                    json['flag-definitions-present'] as Map<String, dynamic>)
+                : null,
+            lint: json['lint'] != null
+                ? UpdateProjectResponseJobsLint.fromJson(
+                    json['lint'] as Map<String, dynamic>)
+                : null,
+            mfeConfigPresent: json['mfe-config-present'] != null
+                ? UpdateProjectResponseJobsMfeConfigPresent.fromJson(
+                    json['mfe-config-present'] as Map<String, dynamic>)
+                : null,
+            typecheck: json['typecheck'] != null
+                ? UpdateProjectResponseJobsTypecheck.fromJson(
+                    json['typecheck'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (flagDefinitionsPresent case final value?) 'flag-definitions-present': value.toJson(),
-    if (lint case final value?) 'lint': value.toJson(),
-    if (mfeConfigPresent case final value?) 'mfe-config-present': value.toJson(),
-    if (typecheck case final value?) 'typecheck': value.toJson(),
-  };
+        if (flagDefinitionsPresent case final value?)
+          'flag-definitions-present': value.toJson(),
+        if (lint case final value?) 'lint': value.toJson(),
+        if (mfeConfigPresent case final value?)
+          'mfe-config-present': value.toJson(),
+        if (typecheck case final value?) 'typecheck': value.toJson(),
+      };
 }
 
 class UpdateProjectResponseLastAliasRequest implements SdkJsonModel {
   final String? fromDeploymentId;
+
   /// If rolling back from a rolling release, fromDeploymentId captures the "base" of that rolling release, and
   /// fromRollingReleaseId captures the "target" of that rolling release.
   final String? fromRollingReleaseId;
@@ -192,58 +251,84 @@ class UpdateProjectResponseLastAliasRequest implements SdkJsonModel {
     Object? requestedAt = sdkOmittedValue,
     Object? toDeploymentId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseLastAliasRequest(
-    fromDeploymentId: identical(
-      fromDeploymentId,
-      sdkOmittedValue,
-    ) ? this.fromDeploymentId : fromDeploymentId as String?,
-    fromRollingReleaseId: identical(
-      fromRollingReleaseId,
-      sdkOmittedValue,
-    ) ? this.fromRollingReleaseId : fromRollingReleaseId as String?,
-    jobStatus: identical(
-      jobStatus,
-      sdkOmittedValue,
-    ) ? this.jobStatus : jobStatus as UpdateProjectResponseLastAliasRequestJobStatus,
-    requestedAt: identical(requestedAt, sdkOmittedValue) ? this.requestedAt : requestedAt as double,
-    toDeploymentId: identical(toDeploymentId, sdkOmittedValue) ? this.toDeploymentId : toDeploymentId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as UpdateProjectResponseLastAliasRequestType,
-  );
+  }) =>
+      UpdateProjectResponseLastAliasRequest(
+        fromDeploymentId: identical(
+          fromDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.fromDeploymentId
+            : fromDeploymentId as String?,
+        fromRollingReleaseId: identical(
+          fromRollingReleaseId,
+          sdkOmittedValue,
+        )
+            ? this.fromRollingReleaseId
+            : fromRollingReleaseId as String?,
+        jobStatus: identical(
+          jobStatus,
+          sdkOmittedValue,
+        )
+            ? this.jobStatus
+            : jobStatus as UpdateProjectResponseLastAliasRequestJobStatus,
+        requestedAt: identical(requestedAt, sdkOmittedValue)
+            ? this.requestedAt
+            : requestedAt as double,
+        toDeploymentId: identical(toDeploymentId, sdkOmittedValue)
+            ? this.toDeploymentId
+            : toDeploymentId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as UpdateProjectResponseLastAliasRequestType,
+      );
 
-  factory UpdateProjectResponseLastAliasRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseLastAliasRequest(
-    fromDeploymentId: json['fromDeploymentId'] as String?,
-    fromRollingReleaseId: json['fromRollingReleaseId'] as String?,
-    jobStatus: sdkRequired<UpdateProjectResponseLastAliasRequestJobStatus>(
-      json['jobStatus'] != null
-        ? UpdateProjectResponseLastAliasRequestJobStatus.fromJson(json['jobStatus'] as String)
-        : null,
-      'jobStatus',
-    ),
-    requestedAt: sdkRequired<double>((json['requestedAt'] as num?)?.toDouble(), 'requestedAt'),
-    toDeploymentId: sdkRequired<String>(json['toDeploymentId'] as String?, 'toDeploymentId'),
-    type: sdkRequired<UpdateProjectResponseLastAliasRequestType>(
-      json['type'] != null ? UpdateProjectResponseLastAliasRequestType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseLastAliasRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseLastAliasRequest(
+            fromDeploymentId: json['fromDeploymentId'] as String?,
+            fromRollingReleaseId: json['fromRollingReleaseId'] as String?,
+            jobStatus:
+                sdkRequired<UpdateProjectResponseLastAliasRequestJobStatus>(
+              json['jobStatus'] != null
+                  ? UpdateProjectResponseLastAliasRequestJobStatus.fromJson(
+                      json['jobStatus'] as String)
+                  : null,
+              'jobStatus',
+            ),
+            requestedAt: sdkRequired<double>(
+                (json['requestedAt'] as num?)?.toDouble(), 'requestedAt'),
+            toDeploymentId: sdkRequired<String>(
+                json['toDeploymentId'] as String?, 'toDeploymentId'),
+            type: sdkRequired<UpdateProjectResponseLastAliasRequestType>(
+              json['type'] != null
+                  ? UpdateProjectResponseLastAliasRequestType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'fromDeploymentId': fromDeploymentId,
-    if (fromRollingReleaseId case final value?) 'fromRollingReleaseId': value,
-    'jobStatus': jobStatus.toJson(),
-    'requestedAt': requestedAt,
-    'toDeploymentId': toDeploymentId,
-    'type': type.toJson(),
-  };
+        'fromDeploymentId': fromDeploymentId,
+        if (fromRollingReleaseId case final value?)
+          'fromRollingReleaseId': value,
+        'jobStatus': jobStatus.toJson(),
+        'requestedAt': requestedAt,
+        'toDeploymentId': toDeploymentId,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseLatestDeploymentsItemAliasError implements SdkJsonModel {
+class UpdateProjectResponseLatestDeploymentsItemAliasError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const UpdateProjectResponseLatestDeploymentsItemAliasError({required this.code, required this.message});
+  const UpdateProjectResponseLatestDeploymentsItemAliasError(
+      {required this.code, required this.message});
 
   UpdateProjectResponseLatestDeploymentsItemAliasError Function({
     String code,
@@ -253,31 +338,40 @@ class UpdateProjectResponseLatestDeploymentsItemAliasError implements SdkJsonMod
   UpdateProjectResponseLatestDeploymentsItemAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => UpdateProjectResponseLatestDeploymentsItemAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      UpdateProjectResponseLatestDeploymentsItemAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory UpdateProjectResponseLatestDeploymentsItemAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseLatestDeploymentsItemAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory UpdateProjectResponseLatestDeploymentsItemAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseLatestDeploymentsItemAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class UpdateProjectResponseLatestDeploymentsItemBranchMatcher implements SdkJsonModel {
+class UpdateProjectResponseLatestDeploymentsItemBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final UpdateProjectResponseLatestDeploymentsItemBranchMatcherType type;
 
-  const UpdateProjectResponseLatestDeploymentsItemBranchMatcher({required this.pattern, required this.type});
+  const UpdateProjectResponseLatestDeploymentsItemBranchMatcher(
+      {required this.pattern, required this.type});
 
   UpdateProjectResponseLatestDeploymentsItemBranchMatcher Function({
     String pattern,
@@ -287,38 +381,51 @@ class UpdateProjectResponseLatestDeploymentsItemBranchMatcher implements SdkJson
   UpdateProjectResponseLatestDeploymentsItemBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UpdateProjectResponseLatestDeploymentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UpdateProjectResponseLatestDeploymentsItemBranchMatcherType,
-  );
+  }) =>
+      UpdateProjectResponseLatestDeploymentsItemBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UpdateProjectResponseLatestDeploymentsItemBranchMatcherType,
+      );
 
-  factory UpdateProjectResponseLatestDeploymentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseLatestDeploymentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<UpdateProjectResponseLatestDeploymentsItemBranchMatcherType>(
-      json['type'] != null
-        ? UpdateProjectResponseLatestDeploymentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UpdateProjectResponseLatestDeploymentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseLatestDeploymentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                UpdateProjectResponseLatestDeploymentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? UpdateProjectResponseLatestDeploymentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
-class UpdateProjectResponseLatestDeploymentsItemBuildsItem implements SdkJsonModel {
+class UpdateProjectResponseLatestDeploymentsItemBuildsItem
+    implements SdkJsonModel {
   final String? dest;
   final String? src;
   final String use;
 
-  const UpdateProjectResponseLatestDeploymentsItemBuildsItem({this.dest, this.src, required this.use});
+  const UpdateProjectResponseLatestDeploymentsItemBuildsItem(
+      {this.dest, this.src, required this.use});
 
   UpdateProjectResponseLatestDeploymentsItemBuildsItem Function({
     String? dest,
@@ -330,28 +437,33 @@ class UpdateProjectResponseLatestDeploymentsItemBuildsItem implements SdkJsonMod
     Object? dest = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? use = sdkOmittedValue,
-  }) => UpdateProjectResponseLatestDeploymentsItemBuildsItem(
-    dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    use: identical(use, sdkOmittedValue) ? this.use : use as String,
-  );
+  }) =>
+      UpdateProjectResponseLatestDeploymentsItemBuildsItem(
+        dest: identical(dest, sdkOmittedValue) ? this.dest : dest as String?,
+        src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+        use: identical(use, sdkOmittedValue) ? this.use : use as String,
+      );
 
-  factory UpdateProjectResponseLatestDeploymentsItemBuildsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseLatestDeploymentsItemBuildsItem(
-    dest: json['dest'] as String?,
-    src: json['src'] as String?,
-    use: sdkRequired<String>(json['use'] as String?, 'use'),
-  ), json);
+  factory UpdateProjectResponseLatestDeploymentsItemBuildsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseLatestDeploymentsItemBuildsItem(
+            dest: json['dest'] as String?,
+            src: json['src'] as String?,
+            use: sdkRequired<String>(json['use'] as String?, 'use'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (dest case final value?) 'dest': value,
-    if (src case final value?) 'src': value,
-    'use': use,
-  };
+        if (dest case final value?) 'dest': value,
+        if (src case final value?) 'src': value,
+        'use': use,
+      };
 }
 
-class UpdateProjectResponseLatestDeploymentsItemCreator implements SdkJsonModel {
+class UpdateProjectResponseLatestDeploymentsItemCreator
+    implements SdkJsonModel {
   final String email;
   final String? githubLogin;
   final String? gitlabLogin;
@@ -380,29 +492,40 @@ class UpdateProjectResponseLatestDeploymentsItemCreator implements SdkJsonModel 
     Object? gitlabLogin = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => UpdateProjectResponseLatestDeploymentsItemCreator(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String?,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      UpdateProjectResponseLatestDeploymentsItemCreator(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String?,
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory UpdateProjectResponseLatestDeploymentsItemCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectResponseLatestDeploymentsItemCreator(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    githubLogin: json['githubLogin'] as String?,
-    gitlabLogin: json['gitlabLogin'] as String?,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory UpdateProjectResponseLatestDeploymentsItemCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectResponseLatestDeploymentsItemCreator(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            githubLogin: json['githubLogin'] as String?,
+            gitlabLogin: json['gitlabLogin'] as String?,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (githubLogin case final value?) 'githubLogin': value,
-    if (gitlabLogin case final value?) 'gitlabLogin': value,
-    'uid': uid,
-    'username': username,
-  };
+        'email': email,
+        if (githubLogin case final value?) 'githubLogin': value,
+        if (gitlabLogin case final value?) 'gitlabLogin': value,
+        'uid': uid,
+        'username': username,
+      };
 }

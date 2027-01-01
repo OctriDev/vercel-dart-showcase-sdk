@@ -5,330 +5,558 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDirectoryListing &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType
+          ._(value);
 
-  static const flagsSecret = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType._('flags-secret');
+  static const flagsSecret =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType
+          ._('flags-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemInternalContentHintType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+          ._(value);
 
-  static const encrypted = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._('encrypted');
-  static const plain = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._('plain');
-  static const secret = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._('secret');
-  static const sensitive = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._('sensitive');
-  static const system = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType._('system');
+  static const encrypted =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+          ._('encrypted');
+  static const plain =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+          ._('plain');
+  static const secret =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+          ._('secret');
+  static const sensitive =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+          ._('sensitive');
+  static const system =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
+          ._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility
+          ._(value);
 
-  static const config = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility._('config');
-  static const secret = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility._('secret');
+  static const config =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility
+          ._('config');
+  static const secret =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility
+          ._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework {
-
   final String value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework.fromJson(String value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework.fromJson(
+          String value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._(value);
 
-  static const actixWeb = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('actix-web');
-  static const angular = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('angular');
-  static const ash = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('ash');
-  static const astro = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('astro');
-  static const axum = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('axum');
-  static const blitzjs = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('blitzjs');
-  static const brunch = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('brunch');
-  static const bun = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('bun');
-  static const container = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('container');
-  static const createReactApp = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('create-react-app');
-  static const django = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('django');
-  static const docusaurus = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('docusaurus');
-  static const docusaurus2 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('docusaurus-2');
-  static const dojo = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('dojo');
-  static const eleventy = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('eleventy');
-  static const elysia = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('elysia');
-  static const ember = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('ember');
-  static const eve = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('eve');
-  static const express = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('express');
-  static const factoryEve = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('factory-eve');
-  static const fastapi = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('fastapi');
-  static const fasthtml = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('fasthtml');
-  static const fastify = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('fastify');
-  static const flask = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('flask');
-  static const gatsby = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('gatsby');
-  static const go = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('go');
-  static const gridsome = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('gridsome');
-  static const h3 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('h3');
-  static const hexo = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('hexo');
-  static const hono = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('hono');
-  static const hugo = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('hugo');
-  static const hydrogen = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('hydrogen');
-  static const ionicAngular = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('ionic-angular');
-  static const ionicReact = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('ionic-react');
-  static const jekyll = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('jekyll');
-  static const koa = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('koa');
-  static const mastra = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('mastra');
-  static const middleman = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('middleman');
-  static const nestjs = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('nestjs');
-  static const nextjs = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('nextjs');
-  static const nitro = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('nitro');
-  static const node = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('node');
-  static const nuxtjs = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('nuxtjs');
-  static const parcel = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('parcel');
-  static const polymer = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('polymer');
-  static const preact = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('preact');
-  static const python = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('python');
-  static const reactRouter = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('react-router');
-  static const redwoodjs = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('redwoodjs');
-  static const remix = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('remix');
-  static const ruby = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('ruby');
-  static const rust = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('rust');
-  static const saber = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('saber');
-  static const sanity = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('sanity');
-  static const sanityV2 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('sanity-v2');
-  static const sapper = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('sapper');
-  static const scully = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('scully');
-  static const services = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('services');
-  static const solidstart = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('solidstart');
-  static const solidstart1 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('solidstart-1');
-  static const stencil = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('stencil');
-  static const storybook = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('storybook');
-  static const svelte = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('svelte');
-  static const sveltekit = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('sveltekit');
-  static const sveltekit1 = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('sveltekit-1');
-  static const tanstackStart = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('tanstack-start');
+  static const actixWeb =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('actix-web');
+  static const angular =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('angular');
+  static const ash =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('ash');
+  static const astro =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('astro');
+  static const axum =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('axum');
+  static const blitzjs =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('blitzjs');
+  static const brunch =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('brunch');
+  static const bun =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('bun');
+  static const container =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('container');
+  static const createReactApp =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('create-react-app');
+  static const django =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('django');
+  static const docusaurus =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('docusaurus');
+  static const docusaurus2 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('docusaurus-2');
+  static const dojo =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('dojo');
+  static const eleventy =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('eleventy');
+  static const elysia =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('elysia');
+  static const ember =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('ember');
+  static const eve =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('eve');
+  static const express =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('express');
+  static const factoryEve =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('factory-eve');
+  static const fastapi =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('fastapi');
+  static const fasthtml =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('fasthtml');
+  static const fastify =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('fastify');
+  static const flask =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('flask');
+  static const gatsby =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('gatsby');
+  static const go =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('go');
+  static const gridsome =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('gridsome');
+  static const h3 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('h3');
+  static const hexo =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('hexo');
+  static const hono =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('hono');
+  static const hugo =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('hugo');
+  static const hydrogen =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('hydrogen');
+  static const ionicAngular =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('ionic-angular');
+  static const ionicReact =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('ionic-react');
+  static const jekyll =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('jekyll');
+  static const koa =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('koa');
+  static const mastra =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('mastra');
+  static const middleman =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('middleman');
+  static const nestjs =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('nestjs');
+  static const nextjs =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('nextjs');
+  static const nitro =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('nitro');
+  static const node =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('node');
+  static const nuxtjs =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('nuxtjs');
+  static const parcel =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('parcel');
+  static const polymer =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('polymer');
+  static const preact =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('preact');
+  static const python =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('python');
+  static const reactRouter =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('react-router');
+  static const redwoodjs =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('redwoodjs');
+  static const remix =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('remix');
+  static const ruby =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('ruby');
+  static const rust =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('rust');
+  static const saber =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('saber');
+  static const sanity =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('sanity');
+  static const sanityV2 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('sanity-v2');
+  static const sapper =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('sapper');
+  static const scully =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('scully');
+  static const services =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('services');
+  static const solidstart =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('solidstart');
+  static const solidstart1 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('solidstart-1');
+  static const stencil =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('stencil');
+  static const storybook =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('storybook');
+  static const svelte =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('svelte');
+  static const sveltekit =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('sveltekit');
+  static const sveltekit1 =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('sveltekit-1');
+  static const tanstackStart =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('tanstack-start');
   static const tanstackStartLovable =
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('tanstack-start-lovable');
-  static const umijs = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('umijs');
-  static const vite = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('vite');
-  static const vitepress = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('vitepress');
-  static const vue = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('vue');
-  static const vuepress = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('vuepress');
-  static const xmcp = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('xmcp');
-  static const zola = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework._('zola');
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('tanstack-start-lovable');
+  static const umijs =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('umijs');
+  static const vite =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('vite');
+  static const vitepress =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('vitepress');
+  static const vue =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('vue');
+  static const vuepress =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('vuepress');
+  static const xmcp =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('xmcp');
+  static const zola =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework
+          ._('zola');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemFramework &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on commits
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnCommit &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Vercel bot should comment on PRs
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitCommentsOnPullRequest &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitForkProtection &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether consolidated commit status is enabled.
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled {
-
   final bool value;
 
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(this.value);
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(
+      this.value);
 
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(bool value) =>
-    ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(value);
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled.fromJson(
+          bool value) =>
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(value);
 
-  static const false_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(false);
-  static const true_ = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled._(true);
+  static const false_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(false);
+  static const true_ =
+      ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled
-      && other.value == value;
+      other
+          is ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemGitProviderOptionsConsolidatedGitCommitStatusEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

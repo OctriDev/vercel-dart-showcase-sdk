@@ -5,295 +5,339 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithSamplingSamplingItemType {
-
   final String value;
 
   const UserEventPayloadWithSamplingSamplingItemType._(this.value);
 
   factory UserEventPayloadWithSamplingSamplingItemType.fromJson(String value) =>
-    UserEventPayloadWithSamplingSamplingItemType._(value);
+      UserEventPayloadWithSamplingSamplingItemType._(value);
 
-  static const headSampling = UserEventPayloadWithSamplingSamplingItemType._('head_sampling');
+  static const headSampling =
+      UserEventPayloadWithSamplingSamplingItemType._('head_sampling');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithSamplingSamplingItemType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithSamplingSamplingItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadLimitsExceededReason {
-
   final String value;
 
   const UserEventPayloadLimitsExceededReason._(this.value);
 
-  factory UserEventPayloadLimitsExceededReason.fromJson(String value) => UserEventPayloadLimitsExceededReason._(value);
+  factory UserEventPayloadLimitsExceededReason.fromJson(String value) =>
+      UserEventPayloadLimitsExceededReason._(value);
 
-  static const limitsExceeded = UserEventPayloadLimitsExceededReason._('limits-exceeded');
+  static const limitsExceeded =
+      UserEventPayloadLimitsExceededReason._('limits-exceeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadLimitsExceededReason && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadLimitsExceededReason && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithRecoveryCodesActorType {
-
   final String value;
 
   const UserEventPayloadWithRecoveryCodesActorType._(this.value);
 
   factory UserEventPayloadWithRecoveryCodesActorType.fromJson(String value) =>
-    UserEventPayloadWithRecoveryCodesActorType._(value);
+      UserEventPayloadWithRecoveryCodesActorType._(value);
 
   static const admin = UserEventPayloadWithRecoveryCodesActorType._('admin');
   static const user = UserEventPayloadWithRecoveryCodesActorType._('user');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithRecoveryCodesActorType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithRecoveryCodesActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithRecoveryCodesTotp {
-
   final bool value;
 
   const UserEventPayloadWithRecoveryCodesTotp._(this.value);
 
-  factory UserEventPayloadWithRecoveryCodesTotp.fromJson(bool value) => UserEventPayloadWithRecoveryCodesTotp._(value);
+  factory UserEventPayloadWithRecoveryCodesTotp.fromJson(bool value) =>
+      UserEventPayloadWithRecoveryCodesTotp._(value);
 
   static const false_ = UserEventPayloadWithRecoveryCodesTotp._(false);
   static const true_ = UserEventPayloadWithRecoveryCodesTotp._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithRecoveryCodesTotp && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithRecoveryCodesTotp && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithDeletedAtActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithDeletedAtActorType._(this.value);
 
   factory UserEventPayloadAdminWithDeletedAtActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithDeletedAtActorType._(value);
+      UserEventPayloadAdminWithDeletedAtActorType._(value);
 
   static const admin = UserEventPayloadAdminWithDeletedAtActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is UserEventPayloadAdminWithDeletedAtActorType && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType {
-
-  final String value;
-
-  const UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType._(this.value);
-
-  factory UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType._(value);
-
-  static const admin = UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType._('admin');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType
-      && other.value == value;
+      other is UserEventPayloadAdminWithDeletedAtActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType {
+  final String value;
+
+  const UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType._(
+      this.value);
+
+  factory UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType.fromJson(
+          String value) =>
+      UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType
+          ._(value);
+
+  static const admin =
+      UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType
+          ._('admin');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is UserEventPayloadAdminWithOptionalReasonWithoutPlanWithoutAutoBlockPreventedActorType &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType._(this.value);
 
-  factory UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType._(value);
+  factory UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType.fromJson(
+          String value) =>
+      UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType._(value);
 
-  static const admin = UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType._('admin');
+  static const admin =
+      UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType && other.value == value;
+      other is UserEventPayloadAdminWithOnlyActorIdAndActorTypeActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithEnabledActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithEnabledActorType._(this.value);
 
   factory UserEventPayloadAdminWithEnabledActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithEnabledActorType._(value);
+      UserEventPayloadAdminWithEnabledActorType._(value);
 
   static const admin = UserEventPayloadAdminWithEnabledActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadAdminWithEnabledActorType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadAdminWithEnabledActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithEnabledEnabled {
-
   final bool value;
 
   const UserEventPayloadAdminWithEnabledEnabled._(this.value);
 
   factory UserEventPayloadAdminWithEnabledEnabled.fromJson(bool value) =>
-    UserEventPayloadAdminWithEnabledEnabled._(value);
+      UserEventPayloadAdminWithEnabledEnabled._(value);
 
   static const false_ = UserEventPayloadAdminWithEnabledEnabled._(false);
   static const true_ = UserEventPayloadAdminWithEnabledEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadAdminWithEnabledEnabled && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadAdminWithEnabledEnabled && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithAutoBlockPreventedActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithAutoBlockPreventedActorType._(this.value);
 
-  factory UserEventPayloadAdminWithAutoBlockPreventedActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithAutoBlockPreventedActorType._(value);
+  factory UserEventPayloadAdminWithAutoBlockPreventedActorType.fromJson(
+          String value) =>
+      UserEventPayloadAdminWithAutoBlockPreventedActorType._(value);
 
-  static const admin = UserEventPayloadAdminWithAutoBlockPreventedActorType._('admin');
+  static const admin =
+      UserEventPayloadAdminWithAutoBlockPreventedActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadAdminWithAutoBlockPreventedActorType && other.value == value;
+      other is UserEventPayloadAdminWithAutoBlockPreventedActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented {
-
   final bool value;
 
-  const UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(this.value);
+  const UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(
+      this.value);
 
-  factory UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented.fromJson(bool value) =>
-    UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(value);
+  factory UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented.fromJson(
+          bool value) =>
+      UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(value);
 
-  static const false_ = UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(false);
-  static const true_ = UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(true);
+  static const false_ =
+      UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(false);
+  static const true_ =
+      UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented && other.value == value;
+      other is UserEventPayloadAdminWithAutoBlockPreventedAutoBlockPrevented &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithMethodMethod {
-
   final String value;
 
   const UserEventPayloadWithMethodMethod._(this.value);
 
-  factory UserEventPayloadWithMethodMethod.fromJson(String value) => UserEventPayloadWithMethodMethod._(value);
+  factory UserEventPayloadWithMethodMethod.fromJson(String value) =>
+      UserEventPayloadWithMethodMethod._(value);
 
   static const emailOtp = UserEventPayloadWithMethodMethod._('email-otp');
-  static const recoveryCode = UserEventPayloadWithMethodMethod._('recovery-code');
+  static const recoveryCode =
+      UserEventPayloadWithMethodMethod._('recovery-code');
   static const totp = UserEventPayloadWithMethodMethod._('totp');
   static const webauthn = UserEventPayloadWithMethodMethod._('webauthn');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadWithMethodMethod && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithMethodMethod && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithAllowedMethodsAllowedMethodsItem {
-
   final String value;
 
   const UserEventPayloadWithAllowedMethodsAllowedMethodsItem._(this.value);
 
-  factory UserEventPayloadWithAllowedMethodsAllowedMethodsItem.fromJson(String value) =>
-    UserEventPayloadWithAllowedMethodsAllowedMethodsItem._(value);
+  factory UserEventPayloadWithAllowedMethodsAllowedMethodsItem.fromJson(
+          String value) =>
+      UserEventPayloadWithAllowedMethodsAllowedMethodsItem._(value);
 
-  static const recoveryCode = UserEventPayloadWithAllowedMethodsAllowedMethodsItem._('recovery-code');
-  static const totp = UserEventPayloadWithAllowedMethodsAllowedMethodsItem._('totp');
-  static const webauthn = UserEventPayloadWithAllowedMethodsAllowedMethodsItem._('webauthn');
+  static const recoveryCode =
+      UserEventPayloadWithAllowedMethodsAllowedMethodsItem._('recovery-code');
+  static const totp =
+      UserEventPayloadWithAllowedMethodsAllowedMethodsItem._('totp');
+  static const webauthn =
+      UserEventPayloadWithAllowedMethodsAllowedMethodsItem._('webauthn');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithAllowedMethodsAllowedMethodsItem && other.value == value;
+      other is UserEventPayloadWithAllowedMethodsAllowedMethodsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

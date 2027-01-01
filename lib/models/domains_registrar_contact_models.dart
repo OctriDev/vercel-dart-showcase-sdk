@@ -7,11 +7,13 @@ part of 'domains_registrar_contact.dart';
 /// email is sent to `email`.
 class ContactPendingVerification implements SdkJsonModel {
   final ContactPendingVerificationVerified verified;
+
   /// a string to be decoded into a Date
   final String verifyBy;
   final String email;
 
-  const ContactPendingVerification({required this.verified, required this.verifyBy, required this.email});
+  const ContactPendingVerification(
+      {required this.verified, required this.verifyBy, required this.email});
 
   ContactPendingVerification Function({
     ContactPendingVerificationVerified verified,
@@ -23,27 +25,39 @@ class ContactPendingVerification implements SdkJsonModel {
     Object? verified = sdkOmittedValue,
     Object? verifyBy = sdkOmittedValue,
     Object? email = sdkOmittedValue,
-  }) => ContactPendingVerification(
-    verified: identical(verified, sdkOmittedValue) ? this.verified : verified as ContactPendingVerificationVerified,
-    verifyBy: identical(verifyBy, sdkOmittedValue) ? this.verifyBy : verifyBy as String,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-  );
+  }) =>
+      ContactPendingVerification(
+        verified: identical(verified, sdkOmittedValue)
+            ? this.verified
+            : verified as ContactPendingVerificationVerified,
+        verifyBy: identical(verifyBy, sdkOmittedValue)
+            ? this.verifyBy
+            : verifyBy as String,
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+      );
 
-  factory ContactPendingVerification.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ContactPendingVerification(
-    verified: sdkRequired<ContactPendingVerificationVerified>(
-      json['verified'] != null ? ContactPendingVerificationVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-    verifyBy: sdkRequired<String>(json['verifyBy'] as String?, 'verifyBy'),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-  ), json);
+  factory ContactPendingVerification.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ContactPendingVerification(
+            verified: sdkRequired<ContactPendingVerificationVerified>(
+              json['verified'] != null
+                  ? ContactPendingVerificationVerified.fromJson(
+                      json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+            verifyBy:
+                sdkRequired<String>(json['verifyBy'] as String?, 'verifyBy'),
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'verified': verified.toJson(),
-    'verifyBy': verifyBy,
-    'email': email,
-  };
+        'verified': verified.toJson(),
+        'verifyBy': verifyBy,
+        'email': email,
+      };
 }
 
 /// The registrant contact has been verified.
@@ -52,21 +66,29 @@ class ContactVerified implements SdkJsonModel {
 
   const ContactVerified({required this.verified});
 
-  ContactVerified Function({ContactVerifiedVerified verified}) get copyWith => _copyWith;
+  ContactVerified Function({ContactVerifiedVerified verified}) get copyWith =>
+      _copyWith;
 
-  ContactVerified _copyWith({Object? verified = sdkOmittedValue}) => ContactVerified(
-    verified: identical(verified, sdkOmittedValue) ? this.verified : verified as ContactVerifiedVerified,
-  );
+  ContactVerified _copyWith({Object? verified = sdkOmittedValue}) =>
+      ContactVerified(
+        verified: identical(verified, sdkOmittedValue)
+            ? this.verified
+            : verified as ContactVerifiedVerified,
+      );
 
-  factory ContactVerified.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(ContactVerified(
-    verified: sdkRequired<ContactVerifiedVerified>(
-      json['verified'] != null ? ContactVerifiedVerified.fromJson(json['verified'] as bool) : null,
-      'verified',
-    ),
-  ), json);
+  factory ContactVerified.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      ContactVerified(
+        verified: sdkRequired<ContactVerifiedVerified>(
+          json['verified'] != null
+              ? ContactVerifiedVerified.fromJson(json['verified'] as bool)
+              : null,
+          'verified',
+        ),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'verified': verified.toJson(),
-  };
+        'verified': verified.toJson(),
+      };
 }

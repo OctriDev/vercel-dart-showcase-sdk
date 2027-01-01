@@ -7,16 +7,21 @@ part of 'inline.dart';
 enum UploadProjectAvatarResponseCreatorUserViaAppType {
   app;
 
-  static UploadProjectAvatarResponseCreatorUserViaAppType fromJson(String value) {
+  static UploadProjectAvatarResponseCreatorUserViaAppType fromJson(
+      String value) {
     switch (value) {
-      case 'app': return UploadProjectAvatarResponseCreatorUserViaAppType.app;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseCreatorUserViaAppType: $value');
+      case 'app':
+        return UploadProjectAvatarResponseCreatorUserViaAppType.app;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseCreatorUserViaAppType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseCreatorUserViaAppType.app: return 'app';
+      case UploadProjectAvatarResponseCreatorUserViaAppType.app:
+        return 'app';
     }
   }
 
@@ -27,16 +32,22 @@ enum UploadProjectAvatarResponseCreatorUserViaAppType {
 enum UploadProjectAvatarResponseCreatorUserViaIntegrationType {
   integration;
 
-  static UploadProjectAvatarResponseCreatorUserViaIntegrationType fromJson(String value) {
+  static UploadProjectAvatarResponseCreatorUserViaIntegrationType fromJson(
+      String value) {
     switch (value) {
-      case 'integration': return UploadProjectAvatarResponseCreatorUserViaIntegrationType.integration;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseCreatorUserViaIntegrationType: $value');
+      case 'integration':
+        return UploadProjectAvatarResponseCreatorUserViaIntegrationType
+            .integration;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseCreatorUserViaIntegrationType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseCreatorUserViaIntegrationType.integration: return 'integration';
+      case UploadProjectAvatarResponseCreatorUserViaIntegrationType.integration:
+        return 'integration';
     }
   }
 
@@ -45,46 +56,58 @@ enum UploadProjectAvatarResponseCreatorUserViaIntegrationType {
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType {
   system;
 
   static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'system': return UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -96,18 +119,22 @@ enum UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironment
   custom;
 
   static UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -116,45 +143,58 @@ enum UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironment
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget {
-
   final String value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(String value) =>
-    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._(value);
 
-  static const preview = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('preview');
-  static const production = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget._('production');
+  static const preview =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('preview');
+  static const production =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
+          ._('production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+      fromJson(String value) {
     switch (value) {
-      case 'system': return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -165,18 +205,23 @@ enum UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSy
 enum UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -185,138 +230,181 @@ enum UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCu
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider {
-
   final String value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(String value) =>
-    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._(value);
 
-  static const bitbucket = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('bitbucket');
-  static const github = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('github');
+  static const bitbucket =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('bitbucket');
+  static const github =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
-      && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider {
-
   final String value;
 
-  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(this.value);
+  const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(String value) =>
-    UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(value);
+  factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(
+          String value) =>
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._(value);
 
-  static const gitlab = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._('gitlab');
+  static const gitlab =
+      UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider && other.value == value;
+      other
+          is UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemValuePreset {
-
   final bool value;
 
   const UploadProjectAvatarResponseDismissedToastsItemValuePreset._(this.value);
 
-  factory UploadProjectAvatarResponseDismissedToastsItemValuePreset.fromJson(bool value) =>
-    UploadProjectAvatarResponseDismissedToastsItemValuePreset._(value);
+  factory UploadProjectAvatarResponseDismissedToastsItemValuePreset.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDismissedToastsItemValuePreset._(value);
 
-  static const false_ = UploadProjectAvatarResponseDismissedToastsItemValuePreset._(false);
-  static const true_ = UploadProjectAvatarResponseDismissedToastsItemValuePreset._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDismissedToastsItemValuePreset._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDismissedToastsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDismissedToastsItemValuePreset && other.value == value;
+      other is UploadProjectAvatarResponseDismissedToastsItemValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(this.value);
+  const UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(bool value) =>
-    UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(value);
+  factory UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(value);
 
-  static const false_ = UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(false);
-  static const true_ = UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset && other.value == value;
+      other
+          is UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset {
-
   final bool value;
 
-  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(this.value);
+  const UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+      this.value);
 
-  factory UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(bool value) =>
-    UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(value);
+  factory UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(
+          bool value) =>
+      UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(value);
 
-  static const false_ = UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(false);
-  static const true_ = UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset._(true);
+  static const false_ =
+      UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(false);
+  static const true_ =
+      UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset && other.value == value;
+      other
+          is UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum UploadProjectAvatarResponseEnvItemContentHintRedisUrlType {
   redisUrl;
 
-  static UploadProjectAvatarResponseEnvItemContentHintRedisUrlType fromJson(String value) {
+  static UploadProjectAvatarResponseEnvItemContentHintRedisUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-url': return UploadProjectAvatarResponseEnvItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError('Unknown UploadProjectAvatarResponseEnvItemContentHintRedisUrlType: $value');
+      case 'redis-url':
+        return UploadProjectAvatarResponseEnvItemContentHintRedisUrlType
+            .redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown UploadProjectAvatarResponseEnvItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case UploadProjectAvatarResponseEnvItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case UploadProjectAvatarResponseEnvItemContentHintRedisUrlType.redisUrl:
+        return 'redis-url';
     }
   }
 

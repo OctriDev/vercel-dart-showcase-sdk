@@ -5,12 +5,12 @@ part of 'feature_flags_list.dart';
 
 /// The kind of flags to retrieve.
 final class ListTeamFlagsV2Kind {
-
   final String value;
 
   const ListTeamFlagsV2Kind._(this.value);
 
-  factory ListTeamFlagsV2Kind.fromJson(String value) => ListTeamFlagsV2Kind._(value);
+  factory ListTeamFlagsV2Kind.fromJson(String value) =>
+      ListTeamFlagsV2Kind._(value);
 
   static const boolean = ListTeamFlagsV2Kind._('boolean');
   static const string = ListTeamFlagsV2Kind._('string');
@@ -19,12 +19,15 @@ final class ListTeamFlagsV2Kind {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListTeamFlagsV2Kind && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListTeamFlagsV2Kind && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 sealed class ListTeamFlagsV2ResponseDataItem extends SdkUnion {
@@ -33,60 +36,74 @@ sealed class ListTeamFlagsV2ResponseDataItem extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListTeamFlagsV2ResponseDataItem>(json, [
         () => ListTeamFlagsV2ResponseDataItemFlag(Flag.fromJson(json)),
-        () => ListTeamFlagsV2ResponseDataItemMarketplaceFlag(MarketplaceFlag.fromJson(json)),
+        () => ListTeamFlagsV2ResponseDataItemMarketplaceFlag(
+            MarketplaceFlag.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    if (
-      json is Map<String, dynamic> && json["typeName"] is String && !const {
-        "flag",
-        "marketplaceFlag",
-      }.contains(json["typeName"])
-    ) {
+    if (json is Map<String, dynamic> &&
+        json["typeName"] is String &&
+        !const {
+          "flag",
+          "marketplaceFlag",
+        }.contains(json["typeName"])) {
       return UnknownListTeamFlagsV2ResponseDataItem(json);
     }
-    throw FormatException("No variant matched for ListTeamFlagsV2ResponseDataItem");
+    throw FormatException(
+        "No variant matched for ListTeamFlagsV2ResponseDataItem");
   }
 }
 
-final class ListTeamFlagsV2ResponseDataItemFlag extends ListTeamFlagsV2ResponseDataItem {
+final class ListTeamFlagsV2ResponseDataItemFlag
+    extends ListTeamFlagsV2ResponseDataItem {
   final Flag value;
   const ListTeamFlagsV2ResponseDataItemFlag(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListTeamFlagsV2ResponseDataItemMarketplaceFlag extends ListTeamFlagsV2ResponseDataItem {
+final class ListTeamFlagsV2ResponseDataItemMarketplaceFlag
+    extends ListTeamFlagsV2ResponseDataItem {
   final MarketplaceFlag value;
   const ListTeamFlagsV2ResponseDataItemMarketplaceFlag(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// A [ListTeamFlagsV2ResponseDataItem] whose `typeName` names no branch this SDK knows, kept as received.
-final class UnknownListTeamFlagsV2ResponseDataItem extends ListTeamFlagsV2ResponseDataItem {
+final class UnknownListTeamFlagsV2ResponseDataItem
+    extends ListTeamFlagsV2ResponseDataItem {
   final Map<String, dynamic> raw;
   const UnknownListTeamFlagsV2ResponseDataItem(this.raw);
-  @override bool get isUnknown => true;
-  @override Object? toJson() => raw;
+  @override
+  bool get isUnknown => true;
+  @override
+  Object? toJson() => raw;
 }
 
 /// The state of the flags to retrieve. Defaults to `active`.
 final class ListTeamFlagsV2State {
-
   final String value;
 
   const ListTeamFlagsV2State._(this.value);
 
-  factory ListTeamFlagsV2State.fromJson(String value) => ListTeamFlagsV2State._(value);
+  factory ListTeamFlagsV2State.fromJson(String value) =>
+      ListTeamFlagsV2State._(value);
 
   static const active = ListTeamFlagsV2State._('active');
   static const archived = ListTeamFlagsV2State._('archived');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListTeamFlagsV2State && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListTeamFlagsV2State && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

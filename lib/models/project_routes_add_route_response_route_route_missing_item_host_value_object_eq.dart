@@ -3,25 +3,37 @@
 
 part of 'project_routes_add.dart';
 
-sealed class AddRouteResponseRouteRouteMissingItemHostValueObjectEq extends SdkUnion {
+sealed class AddRouteResponseRouteRouteMissingItemHostValueObjectEq
+    extends SdkUnion {
   const AddRouteResponseRouteRouteMissingItemHostValueObjectEq();
-  factory AddRouteResponseRouteRouteMissingItemHostValueObjectEq.fromJson(Object? json) {
-    if (json is String) { return AddRouteResponseRouteRouteMissingItemHostValueObjectEqString(json); }
-    if (json is num) { return AddRouteResponseRouteRouteMissingItemHostValueObjectEqDouble(json.toDouble()); }
-    throw FormatException("No variant matched for AddRouteResponseRouteRouteMissingItemHostValueObjectEq");
+  factory AddRouteResponseRouteRouteMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
+    if (json is String) {
+      return AddRouteResponseRouteRouteMissingItemHostValueObjectEqString(json);
+    }
+    if (json is num) {
+      return AddRouteResponseRouteRouteMissingItemHostValueObjectEqDouble(
+          json.toDouble());
+    }
+    throw FormatException(
+        "No variant matched for AddRouteResponseRouteRouteMissingItemHostValueObjectEq");
   }
 }
 
 final class AddRouteResponseRouteRouteMissingItemHostValueObjectEqString
-  extends AddRouteResponseRouteRouteMissingItemHostValueObjectEq {
+    extends AddRouteResponseRouteRouteMissingItemHostValueObjectEq {
   final String value;
-  const AddRouteResponseRouteRouteMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const AddRouteResponseRouteRouteMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class AddRouteResponseRouteRouteMissingItemHostValueObjectEqDouble
-  extends AddRouteResponseRouteRouteMissingItemHostValueObjectEq {
+    extends AddRouteResponseRouteRouteMissingItemHostValueObjectEq {
   final double value;
-  const AddRouteResponseRouteRouteMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const AddRouteResponseRouteRouteMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

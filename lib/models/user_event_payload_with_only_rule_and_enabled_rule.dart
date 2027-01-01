@@ -8,7 +8,8 @@ class UserEventPayloadWithOnlyRuleAndEnabledRule implements SdkJsonModel {
   final String? model;
   final String type;
 
-  const UserEventPayloadWithOnlyRuleAndEnabledRule({required this.id, this.model, required this.type});
+  const UserEventPayloadWithOnlyRuleAndEnabledRule(
+      {required this.id, this.model, required this.type});
 
   UserEventPayloadWithOnlyRuleAndEnabledRule Function({
     String id,
@@ -20,25 +21,30 @@ class UserEventPayloadWithOnlyRuleAndEnabledRule implements SdkJsonModel {
     Object? id = sdkOmittedValue,
     Object? model = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyRuleAndEnabledRule(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    model: identical(model, sdkOmittedValue) ? this.model : model as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyRuleAndEnabledRule(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        model:
+            identical(model, sdkOmittedValue) ? this.model : model as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory UserEventPayloadWithOnlyRuleAndEnabledRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyRuleAndEnabledRule(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    model: json['model'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory UserEventPayloadWithOnlyRuleAndEnabledRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyRuleAndEnabledRule(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            model: json['model'] as String?,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (model case final value?) 'model': value,
-    'type': type,
-  };
+        'id': id,
+        if (model case final value?) 'model': value,
+        'type': type,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -46,7 +52,8 @@ class UserEventPayloadWithOnlyRuleAndEnabled implements SdkJsonModel {
   final UserEventPayloadWithOnlyRuleAndEnabledEnabled? enabled;
   final UserEventPayloadWithOnlyRuleAndEnabledRule rule;
 
-  const UserEventPayloadWithOnlyRuleAndEnabled({this.enabled, required this.rule});
+  const UserEventPayloadWithOnlyRuleAndEnabled(
+      {this.enabled, required this.rule});
 
   UserEventPayloadWithOnlyRuleAndEnabled Function({
     UserEventPayloadWithOnlyRuleAndEnabledEnabled? enabled,
@@ -56,35 +63,46 @@ class UserEventPayloadWithOnlyRuleAndEnabled implements SdkJsonModel {
   UserEventPayloadWithOnlyRuleAndEnabled _copyWith({
     Object? enabled = sdkOmittedValue,
     Object? rule = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyRuleAndEnabled(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as UserEventPayloadWithOnlyRuleAndEnabledEnabled?,
-    rule: identical(rule, sdkOmittedValue) ? this.rule : rule as UserEventPayloadWithOnlyRuleAndEnabledRule,
-  );
+  }) =>
+      UserEventPayloadWithOnlyRuleAndEnabled(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as UserEventPayloadWithOnlyRuleAndEnabledEnabled?,
+        rule: identical(rule, sdkOmittedValue)
+            ? this.rule
+            : rule as UserEventPayloadWithOnlyRuleAndEnabledRule,
+      );
 
-  factory UserEventPayloadWithOnlyRuleAndEnabled.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyRuleAndEnabled(
-    enabled: json['enabled'] != null
-      ? UserEventPayloadWithOnlyRuleAndEnabledEnabled.fromJson(json['enabled'] as bool)
-      : null,
-    rule: sdkRequired<UserEventPayloadWithOnlyRuleAndEnabledRule>(
-      json['rule'] != null
-        ? UserEventPayloadWithOnlyRuleAndEnabledRule.fromJson(json['rule'] as Map<String, dynamic>)
-        : null,
-      'rule',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyRuleAndEnabled.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyRuleAndEnabled(
+            enabled: json['enabled'] != null
+                ? UserEventPayloadWithOnlyRuleAndEnabledEnabled.fromJson(
+                    json['enabled'] as bool)
+                : null,
+            rule: sdkRequired<UserEventPayloadWithOnlyRuleAndEnabledRule>(
+              json['rule'] != null
+                  ? UserEventPayloadWithOnlyRuleAndEnabledRule.fromJson(
+                      json['rule'] as Map<String, dynamic>)
+                  : null,
+              'rule',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enabled case final value?) 'enabled': value.toJson(),
-    'rule': rule.toJson(),
-  };
+        if (enabled case final value?) 'enabled': value.toJson(),
+        'rule': rule.toJson(),
+      };
 }
 
-class UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig implements SdkJsonModel {
+class UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig
+    implements SdkJsonModel {
   final String? displayName;
   final String id;
   final String? modelSlug;
@@ -105,63 +123,83 @@ class UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig implements Sd
     Object? displayName = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? modelSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig(
-    displayName: identical(displayName, sdkOmittedValue) ? this.displayName : displayName as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    modelSlug: identical(modelSlug, sdkOmittedValue) ? this.modelSlug : modelSlug as String?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig(
+        displayName: identical(displayName, sdkOmittedValue)
+            ? this.displayName
+            : displayName as String?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        modelSlug: identical(modelSlug, sdkOmittedValue)
+            ? this.modelSlug
+            : modelSlug as String?,
+      );
 
-  factory UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig(
-    displayName: json['displayName'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    modelSlug: json['modelSlug'] as String?,
-  ), json);
+  factory UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig(
+            displayName: json['displayName'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            modelSlug: json['modelSlug'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (displayName case final value?) 'displayName': value,
-    'id': id,
-    if (modelSlug case final value?) 'modelSlug': value,
-  };
+        if (displayName case final value?) 'displayName': value,
+        'id': id,
+        if (modelSlug case final value?) 'modelSlug': value,
+      };
 }
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyVirtualModelConfig implements SdkJsonModel {
-  final UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig virtualModelConfig;
+  final UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig
+      virtualModelConfig;
 
-  const UserEventPayloadWithOnlyVirtualModelConfig({required this.virtualModelConfig});
+  const UserEventPayloadWithOnlyVirtualModelConfig(
+      {required this.virtualModelConfig});
 
-  UserEventPayloadWithOnlyVirtualModelConfig Function({
-    UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig virtualModelConfig
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyVirtualModelConfig Function(
+      {UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig
+          virtualModelConfig}) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyVirtualModelConfig _copyWith({
-    Object? virtualModelConfig = sdkOmittedValue
-  }) => UserEventPayloadWithOnlyVirtualModelConfig(
-    virtualModelConfig: identical(
-      virtualModelConfig,
-      sdkOmittedValue,
-    ) ? this.virtualModelConfig : virtualModelConfig as UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig,
-  );
+  UserEventPayloadWithOnlyVirtualModelConfig _copyWith(
+          {Object? virtualModelConfig = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyVirtualModelConfig(
+        virtualModelConfig: identical(
+          virtualModelConfig,
+          sdkOmittedValue,
+        )
+            ? this.virtualModelConfig
+            : virtualModelConfig
+                as UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig,
+      );
 
-  factory UserEventPayloadWithOnlyVirtualModelConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyVirtualModelConfig(
-    virtualModelConfig: sdkRequired<UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig>(
-      json['virtualModelConfig'] != null ? UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig.fromJson(
-        json['virtualModelConfig'] as Map<String, dynamic>
-      ) : null,
-      'virtualModelConfig',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyVirtualModelConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyVirtualModelConfig(
+            virtualModelConfig: sdkRequired<
+                UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig>(
+              json['virtualModelConfig'] != null
+                  ? UserEventPayloadWithOnlyVirtualModelConfigVirtualModelConfig
+                      .fromJson(
+                          json['virtualModelConfig'] as Map<String, dynamic>)
+                  : null,
+              'virtualModelConfig',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'virtualModelConfig': virtualModelConfig.toJson(),
-  };
+        'virtualModelConfig': virtualModelConfig.toJson(),
+      };
 }
 
-class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig implements SdkJsonModel {
+class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig
+    implements SdkJsonModel {
   final String? displayName;
   final String id;
   final String? modelSlug;
@@ -172,41 +210,55 @@ class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConf
     this.modelSlug,
   });
 
-  UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig Function({
+  UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig
+      Function({
     String? displayName,
     String id,
     String? modelSlug,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig _copyWith({
+  UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig
+      _copyWith({
     Object? displayName = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? modelSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig(
-    displayName: identical(displayName, sdkOmittedValue) ? this.displayName : displayName as String?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    modelSlug: identical(modelSlug, sdkOmittedValue) ? this.modelSlug : modelSlug as String?,
-  );
+  }) =>
+          UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig(
+            displayName: identical(displayName, sdkOmittedValue)
+                ? this.displayName
+                : displayName as String?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            modelSlug: identical(modelSlug, sdkOmittedValue)
+                ? this.modelSlug
+                : modelSlug as String?,
+          );
 
-  factory UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig(
-    displayName: json['displayName'] as String?,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    modelSlug: json['modelSlug'] as String?,
-  ), json);
+  factory UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig(
+            displayName: json['displayName'] as String?,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            modelSlug: json['modelSlug'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (displayName case final value?) 'displayName': value,
-    'id': id,
-    if (modelSlug case final value?) 'modelSlug': value,
-  };
+        if (displayName case final value?) 'displayName': value,
+        'id': id,
+        if (modelSlug case final value?) 'modelSlug': value,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields implements SdkJsonModel {
-  final List<UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem>? changedFields;
-  final UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig virtualModelConfig;
+class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields
+    implements SdkJsonModel {
+  final List<
+          UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem>?
+      changedFields;
+  final UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig
+      virtualModelConfig;
 
   const UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields({
     this.changedFields,
@@ -214,54 +266,69 @@ class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields implements SdkJ
   });
 
   UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields Function({
-    List<UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem>? changedFields,
-    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig virtualModelConfig,
+    List<UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem>?
+        changedFields,
+    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig
+        virtualModelConfig,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields _copyWith({
     Object? changedFields = sdkOmittedValue,
     Object? virtualModelConfig = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields(
-    changedFields: identical(
-      changedFields,
-      sdkOmittedValue,
-    )
-      ? this.changedFields
-      : changedFields as List<UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem>?,
-    virtualModelConfig: identical(
-      virtualModelConfig,
-      sdkOmittedValue,
-    )
-      ? this.virtualModelConfig
-      : virtualModelConfig as UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig,
-  );
+  }) =>
+      UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields(
+        changedFields: identical(
+          changedFields,
+          sdkOmittedValue,
+        )
+            ? this.changedFields
+            : changedFields as List<
+                UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem>?,
+        virtualModelConfig: identical(
+          virtualModelConfig,
+          sdkOmittedValue,
+        )
+            ? this.virtualModelConfig
+            : virtualModelConfig
+                as UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig,
+      );
 
-  factory UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields(
-    changedFields: (json['changedFields'] as List?)?.map(
-      (e) => UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem.fromJson(e as String)
-    ).toList(),
-    virtualModelConfig: sdkRequired<UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig>(
-      json['virtualModelConfig'] != null
-        ? UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig.fromJson(
-        json['virtualModelConfig'] as Map<String, dynamic>
-      ) : null,
-      'virtualModelConfig',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields(
+            changedFields: (json['changedFields'] as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsChangedFieldsItem
+                        .fromJson(e as String))
+                .toList(),
+            virtualModelConfig: sdkRequired<
+                UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig>(
+              json['virtualModelConfig'] != null
+                  ? UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsVirtualModelConfig
+                      .fromJson(
+                          json['virtualModelConfig'] as Map<String, dynamic>)
+                  : null,
+              'virtualModelConfig',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (changedFields case final value?) 'changedFields': value.map((item) => item.toJson()).toList(),
-    'virtualModelConfig': virtualModelConfig.toJson(),
-  };
+        if (changedFields case final value?)
+          'changedFields': value.map((item) => item.toJson()).toList(),
+        'virtualModelConfig': virtualModelConfig.toJson(),
+      };
 }
 
-class UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup implements SdkJsonModel {
+class UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup
+    implements SdkJsonModel {
   final String id;
   final String name;
 
-  const UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup({required this.id, required this.name});
+  const UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup(
+      {required this.id, required this.name});
 
   UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup Function({
     String id,
@@ -271,22 +338,26 @@ class UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup implements SdkJs
   UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -315,68 +386,94 @@ class UserEventPayloadWithEntitlementsAndAccessGroup implements SdkJsonModel {
     Object? entitlements = sdkOmittedValue,
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
-  }) => UserEventPayloadWithEntitlementsAndAccessGroup(
-    accessGroup: identical(
-      accessGroup,
-      sdkOmittedValue,
-    ) ? this.accessGroup : accessGroup as UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup,
-    entitlements: identical(entitlements, sdkOmittedValue) ? this.entitlements : entitlements as List<String>?,
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<String>?,
-    teamRoles: identical(teamRoles, sdkOmittedValue) ? this.teamRoles : teamRoles as List<String>?,
-  );
+  }) =>
+      UserEventPayloadWithEntitlementsAndAccessGroup(
+        accessGroup: identical(
+          accessGroup,
+          sdkOmittedValue,
+        )
+            ? this.accessGroup
+            : accessGroup
+                as UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup,
+        entitlements: identical(entitlements, sdkOmittedValue)
+            ? this.entitlements
+            : entitlements as List<String>?,
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<String>?,
+        teamRoles: identical(teamRoles, sdkOmittedValue)
+            ? this.teamRoles
+            : teamRoles as List<String>?,
+      );
 
-  factory UserEventPayloadWithEntitlementsAndAccessGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithEntitlementsAndAccessGroup(
-    accessGroup: sdkRequired<UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup>(
-      json['accessGroup'] != null ? UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup.fromJson(
-        json['accessGroup'] as Map<String, dynamic>
-      ) : null,
-      'accessGroup',
-    ),
-    entitlements: (json['entitlements'] as List?)?.map((e) => e as String).toList(),
-    teamPermissions: (json['teamPermissions'] as List?)?.map((e) => e as String).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UserEventPayloadWithEntitlementsAndAccessGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithEntitlementsAndAccessGroup(
+            accessGroup: sdkRequired<
+                UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup>(
+              json['accessGroup'] != null
+                  ? UserEventPayloadWithEntitlementsAndAccessGroupAccessGroup
+                      .fromJson(json['accessGroup'] as Map<String, dynamic>)
+                  : null,
+              'accessGroup',
+            ),
+            entitlements: (json['entitlements'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            teamRoles:
+                (json['teamRoles'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroup': accessGroup.toJson(),
-    if (entitlements case final value?) 'entitlements': value,
-    if (teamPermissions case final value?) 'teamPermissions': value,
-    if (teamRoles case final value?) 'teamRoles': value,
-  };
+        'accessGroup': accessGroup.toJson(),
+        if (entitlements case final value?) 'entitlements': value,
+        if (teamPermissions case final value?) 'teamPermissions': value,
+        if (teamRoles case final value?) 'teamRoles': value,
+      };
 }
 
 class UserEventPayloadWithAuthorAccessGroup implements SdkJsonModel {
   final String id;
   final String name;
 
-  const UserEventPayloadWithAuthorAccessGroup({required this.id, required this.name});
+  const UserEventPayloadWithAuthorAccessGroup(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithAuthorAccessGroup Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithAuthorAccessGroup Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithAuthorAccessGroup _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithAuthorAccessGroup(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithAuthorAccessGroup(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithAuthorAccessGroup.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAuthorAccessGroup(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithAuthorAccessGroup.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAuthorAccessGroup(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -384,7 +481,8 @@ class UserEventPayloadWithAuthor implements SdkJsonModel {
   final UserEventPayloadWithAuthorAccessGroup accessGroup;
   final String author;
 
-  const UserEventPayloadWithAuthor({required this.accessGroup, required this.author});
+  const UserEventPayloadWithAuthor(
+      {required this.accessGroup, required this.author});
 
   UserEventPayloadWithAuthor Function({
     UserEventPayloadWithAuthorAccessGroup accessGroup,
@@ -394,27 +492,35 @@ class UserEventPayloadWithAuthor implements SdkJsonModel {
   UserEventPayloadWithAuthor _copyWith({
     Object? accessGroup = sdkOmittedValue,
     Object? author = sdkOmittedValue,
-  }) => UserEventPayloadWithAuthor(
-    accessGroup: identical(
-      accessGroup,
-      sdkOmittedValue,
-    ) ? this.accessGroup : accessGroup as UserEventPayloadWithAuthorAccessGroup,
-    author: identical(author, sdkOmittedValue) ? this.author : author as String,
-  );
+  }) =>
+      UserEventPayloadWithAuthor(
+        accessGroup: identical(
+          accessGroup,
+          sdkOmittedValue,
+        )
+            ? this.accessGroup
+            : accessGroup as UserEventPayloadWithAuthorAccessGroup,
+        author:
+            identical(author, sdkOmittedValue) ? this.author : author as String,
+      );
 
-  factory UserEventPayloadWithAuthor.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithAuthor(
-    accessGroup: sdkRequired<UserEventPayloadWithAuthorAccessGroup>(
-      json['accessGroup'] != null ? UserEventPayloadWithAuthorAccessGroup.fromJson(
-        json['accessGroup'] as Map<String, dynamic>
-      ) : null,
-      'accessGroup',
-    ),
-    author: sdkRequired<String>(json['author'] as String?, 'author'),
-  ), json);
+  factory UserEventPayloadWithAuthor.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithAuthor(
+            accessGroup: sdkRequired<UserEventPayloadWithAuthorAccessGroup>(
+              json['accessGroup'] != null
+                  ? UserEventPayloadWithAuthorAccessGroup.fromJson(
+                      json['accessGroup'] as Map<String, dynamic>)
+                  : null,
+              'accessGroup',
+            ),
+            author: sdkRequired<String>(json['author'] as String?, 'author'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'accessGroup': accessGroup.toJson(),
-    'author': author,
-  };
+        'accessGroup': accessGroup.toJson(),
+        'author': author,
+      };
 }

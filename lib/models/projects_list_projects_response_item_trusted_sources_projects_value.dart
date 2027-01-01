@@ -3,46 +3,63 @@
 
 part of 'projects_list_projects_response.dart';
 
-class ListProjectsResponseItemTrustedSourcesProjectsValue implements SdkJsonModel {
+class ListProjectsResponseItemTrustedSourcesProjectsValue
+    implements SdkJsonModel {
   /// Optional overrides for the default same-env-by-slug matching. Provide explicit rules to allow cross-env access or
   /// presets. An empty array denies all access and is only allowed for the current project.
-  final List<ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem>? customAllow;
+  final List<
+          ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem>?
+      customAllow;
   final String? label;
 
-  const ListProjectsResponseItemTrustedSourcesProjectsValue({this.customAllow, this.label});
+  const ListProjectsResponseItemTrustedSourcesProjectsValue(
+      {this.customAllow, this.label});
 
   ListProjectsResponseItemTrustedSourcesProjectsValue Function({
-    List<ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem>? customAllow,
+    List<ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem>?
+        customAllow,
     String? label,
   }) get copyWith => _copyWith;
 
   ListProjectsResponseItemTrustedSourcesProjectsValue _copyWith({
     Object? customAllow = sdkOmittedValue,
     Object? label = sdkOmittedValue,
-  }) => ListProjectsResponseItemTrustedSourcesProjectsValue(
-    customAllow: identical(
-      customAllow,
-      sdkOmittedValue,
-    ) ? this.customAllow : customAllow as List<ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem>?,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-  );
+  }) =>
+      ListProjectsResponseItemTrustedSourcesProjectsValue(
+        customAllow: identical(
+          customAllow,
+          sdkOmittedValue,
+        )
+            ? this.customAllow
+            : customAllow as List<
+                ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem>?,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+      );
 
-  factory ListProjectsResponseItemTrustedSourcesProjectsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemTrustedSourcesProjectsValue(
-    customAllow: (json['customAllow'] as List?)?.map(
-      (e) => ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    label: json['label'] as String?,
-  ), json);
+  factory ListProjectsResponseItemTrustedSourcesProjectsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemTrustedSourcesProjectsValue(
+            customAllow: (json['customAllow'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            label: json['label'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (customAllow case final value?) 'customAllow': value.map((item) => item.toJson()).toList(),
-    if (label case final value?) 'label': value,
-  };
+        if (customAllow case final value?)
+          'customAllow': value.map((item) => item.toJson()).toList(),
+        if (label case final value?) 'label': value,
+      };
 }
 
-class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem implements SdkJsonModel {
+class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem
+    implements SdkJsonModel {
   final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo to;
   final Map<String, List<String>> claims;
   final String? label;
@@ -63,48 +80,75 @@ class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem implements Sd
     Object? to = sdkOmittedValue,
     Object? claims = sdkOmittedValue,
     Object? label = sdkOmittedValue,
-  }) => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem(
-    to: identical(to, sdkOmittedValue) ? this.to : to as ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo,
-    claims: identical(claims, sdkOmittedValue) ? this.claims : claims as Map<String, List<String>>,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-  );
+  }) =>
+      ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem(
+        to: identical(to, sdkOmittedValue)
+            ? this.to
+            : to
+                as ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo,
+        claims: identical(claims, sdkOmittedValue)
+            ? this.claims
+            : claims as Map<String, List<String>>,
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+      );
 
-  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem(
-    to: sdkRequired<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo>(
-      json['to'] != null ? ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo.fromJson(json['to']) : null,
-      'to',
-    ),
-    claims: sdkRequired<Map<String, List<String>>>(
-      json['claims'] == null ? null : Map<String, dynamic>.from(json['claims'] as Map).map(
-        (key, value) => MapEntry(key, (value as List).map((item) => item as String).toList())
-      ),
-      'claims',
-    ),
-    label: json['label'] as String?,
-  ), json);
+  factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem(
+            to: sdkRequired<
+                ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo>(
+              json['to'] != null
+                  ? ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo
+                      .fromJson(json['to'])
+                  : null,
+              'to',
+            ),
+            claims: sdkRequired<Map<String, List<String>>>(
+              json['claims'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['claims'] as Map).map(
+                      (key, value) => MapEntry(
+                          key,
+                          (value as List)
+                              .map((item) => item as String)
+                              .toList())),
+              'claims',
+            ),
+            label: json['label'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'to': to.toJson(),
-    'claims': claims,
-    if (label case final value?) 'label': value,
-  };
+        'to': to.toJson(),
+        'claims': claims,
+        if (label case final value?) 'label': value,
+      };
 }
 
 class ListProjectsResponseItemTrustedSources implements SdkJsonModel {
   /// Allow same-team Vercel CI access to preview and production deployments built from the CI run's repository, using
   /// the deployment source rather than the current project repository link. Defaults to enabled when not stored;
   /// omitted or null Trusted Sources updates preserve the stored value.
-  final ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository? enableVercelCiSameRepository;
-  final Map<String, List<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem>>? oidcProviders;
-  final Map<String, ListProjectsResponseItemTrustedSourcesProjectsValue>? projects;
+  final ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository?
+      enableVercelCiSameRepository;
+  final Map<String,
+          List<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem>>?
+      oidcProviders;
+  final Map<String, ListProjectsResponseItemTrustedSourcesProjectsValue>?
+      projects;
 
-  const ListProjectsResponseItemTrustedSources({this.enableVercelCiSameRepository, this.oidcProviders, this.projects});
+  const ListProjectsResponseItemTrustedSources(
+      {this.enableVercelCiSameRepository, this.oidcProviders, this.projects});
 
   ListProjectsResponseItemTrustedSources Function({
-    ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository? enableVercelCiSameRepository,
-    Map<String, List<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem>>? oidcProviders,
+    ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository?
+        enableVercelCiSameRepository,
+    Map<String,
+            List<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem>>?
+        oidcProviders,
     Map<String, ListProjectsResponseItemTrustedSourcesProjectsValue>? projects,
   }) get copyWith => _copyWith;
 
@@ -112,55 +156,75 @@ class ListProjectsResponseItemTrustedSources implements SdkJsonModel {
     Object? enableVercelCiSameRepository = sdkOmittedValue,
     Object? oidcProviders = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
-  }) => ListProjectsResponseItemTrustedSources(
-    enableVercelCiSameRepository: identical(
-      enableVercelCiSameRepository,
-      sdkOmittedValue,
-    )
-      ? this.enableVercelCiSameRepository
-      : enableVercelCiSameRepository as ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository?,
-    oidcProviders: identical(
-      oidcProviders,
-      sdkOmittedValue,
-    )
-      ? this.oidcProviders
-      : oidcProviders as Map<String, List<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem>>?,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as Map<String, ListProjectsResponseItemTrustedSourcesProjectsValue>?,
-  );
+  }) =>
+      ListProjectsResponseItemTrustedSources(
+        enableVercelCiSameRepository: identical(
+          enableVercelCiSameRepository,
+          sdkOmittedValue,
+        )
+            ? this.enableVercelCiSameRepository
+            : enableVercelCiSameRepository
+                as ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository?,
+        oidcProviders: identical(
+          oidcProviders,
+          sdkOmittedValue,
+        )
+            ? this.oidcProviders
+            : oidcProviders as Map<
+                String,
+                List<
+                    ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem>>?,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as Map<String,
+                ListProjectsResponseItemTrustedSourcesProjectsValue>?,
+      );
 
-  factory ListProjectsResponseItemTrustedSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemTrustedSources(
-    enableVercelCiSameRepository: json['enableVercelCiSameRepository'] != null
-      ? ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository.fromJson(
-      json['enableVercelCiSameRepository'] as bool
-    ) : null,
-    oidcProviders: json['oidcProviders'] == null ? null : Map<String, dynamic>.from(json['oidcProviders'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        (value as List).map(
-          (item) => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem.fromJson(item as Map<String, dynamic>)
-        ).toList(),
-      )
-    ),
-    projects: json['projects'] == null ? null : Map<String, dynamic>.from(json['projects'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        ListProjectsResponseItemTrustedSourcesProjectsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory ListProjectsResponseItemTrustedSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemTrustedSources(
+            enableVercelCiSameRepository: json[
+                        'enableVercelCiSameRepository'] !=
+                    null
+                ? ListProjectsResponseItemTrustedSourcesEnableVercelCiSameRepository
+                    .fromJson(json['enableVercelCiSameRepository'] as bool)
+                : null,
+            oidcProviders: json['oidcProviders'] == null
+                ? null
+                : Map<String, dynamic>.from(json['oidcProviders'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          (value as List)
+                              .map((item) =>
+                                  ListProjectsResponseItemTrustedSourcesOidcProvidersValueItem
+                                      .fromJson(item as Map<String, dynamic>))
+                              .toList(),
+                        )),
+            projects: json['projects'] == null
+                ? null
+                : Map<String, dynamic>.from(json['projects'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          ListProjectsResponseItemTrustedSourcesProjectsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (enableVercelCiSameRepository case final value?) 'enableVercelCiSameRepository': value.toJson(),
-    if (oidcProviders case final value?) 'oidcProviders': value.map(
-      (key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())
-    ),
-    if (projects case final value?) 'projects': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (enableVercelCiSameRepository case final value?)
+          'enableVercelCiSameRepository': value.toJson(),
+        if (oidcProviders case final value?)
+          'oidcProviders': value.map((key, value) =>
+              MapEntry(key, value.map((item) => item.toJson()).toList())),
+        if (projects case final value?)
+          'projects': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
 class ListProjectsResponseItemWebAnalytics implements SdkJsonModel {
@@ -192,43 +256,58 @@ class ListProjectsResponseItemWebAnalytics implements SdkJsonModel {
     Object? enabledAt = sdkOmittedValue,
     Object? hasData = sdkOmittedValue,
     Object? id = sdkOmittedValue,
-  }) => ListProjectsResponseItemWebAnalytics(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double?,
-    hasData: identical(
-      hasData,
-      sdkOmittedValue,
-    ) ? this.hasData : hasData as ListProjectsResponseItemWebAnalyticsHasData?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-  );
+  }) =>
+      ListProjectsResponseItemWebAnalytics(
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double?,
+        hasData: identical(
+          hasData,
+          sdkOmittedValue,
+        )
+            ? this.hasData
+            : hasData as ListProjectsResponseItemWebAnalyticsHasData?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+      );
 
-  factory ListProjectsResponseItemWebAnalytics.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemWebAnalytics(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: (json['enabledAt'] as num?)?.toDouble(),
-    hasData: json['hasData'] != null
-      ? ListProjectsResponseItemWebAnalyticsHasData.fromJson(json['hasData'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-  ), json);
+  factory ListProjectsResponseItemWebAnalytics.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemWebAnalytics(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: (json['enabledAt'] as num?)?.toDouble(),
+            hasData: json['hasData'] != null
+                ? ListProjectsResponseItemWebAnalyticsHasData.fromJson(
+                    json['hasData'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (enabledAt case final value?) 'enabledAt': value,
-    if (hasData case final value?) 'hasData': value.toJson(),
-    'id': id,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (enabledAt case final value?) 'enabledAt': value,
+        if (hasData case final value?) 'hasData': value.toJson(),
+        'id': id,
+      };
 }
 
-class ListProjectsResponseItemAliasItemDeploymentAliasError implements SdkJsonModel {
+class ListProjectsResponseItemAliasItemDeploymentAliasError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const ListProjectsResponseItemAliasItemDeploymentAliasError({required this.code, required this.message});
+  const ListProjectsResponseItemAliasItemDeploymentAliasError(
+      {required this.code, required this.message});
 
   ListProjectsResponseItemAliasItemDeploymentAliasError Function({
     String code,
@@ -238,31 +317,40 @@ class ListProjectsResponseItemAliasItemDeploymentAliasError implements SdkJsonMo
   ListProjectsResponseItemAliasItemDeploymentAliasError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => ListProjectsResponseItemAliasItemDeploymentAliasError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      ListProjectsResponseItemAliasItemDeploymentAliasError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory ListProjectsResponseItemAliasItemDeploymentAliasError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemAliasItemDeploymentAliasError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory ListProjectsResponseItemAliasItemDeploymentAliasError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemAliasItemDeploymentAliasError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
-class ListProjectsResponseItemAliasItemDeploymentBranchMatcher implements SdkJsonModel {
+class ListProjectsResponseItemAliasItemDeploymentBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final ListProjectsResponseItemAliasItemDeploymentBranchMatcherType type;
 
-  const ListProjectsResponseItemAliasItemDeploymentBranchMatcher({required this.pattern, required this.type});
+  const ListProjectsResponseItemAliasItemDeploymentBranchMatcher(
+      {required this.pattern, required this.type});
 
   ListProjectsResponseItemAliasItemDeploymentBranchMatcher Function({
     String pattern,
@@ -272,33 +360,45 @@ class ListProjectsResponseItemAliasItemDeploymentBranchMatcher implements SdkJso
   ListProjectsResponseItemAliasItemDeploymentBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => ListProjectsResponseItemAliasItemDeploymentBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as ListProjectsResponseItemAliasItemDeploymentBranchMatcherType,
-  );
+  }) =>
+      ListProjectsResponseItemAliasItemDeploymentBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as ListProjectsResponseItemAliasItemDeploymentBranchMatcherType,
+      );
 
-  factory ListProjectsResponseItemAliasItemDeploymentBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemAliasItemDeploymentBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<ListProjectsResponseItemAliasItemDeploymentBranchMatcherType>(
-      json['type'] != null
-        ? ListProjectsResponseItemAliasItemDeploymentBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory ListProjectsResponseItemAliasItemDeploymentBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemAliasItemDeploymentBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                ListProjectsResponseItemAliasItemDeploymentBranchMatcherType>(
+              json['type'] != null
+                  ? ListProjectsResponseItemAliasItemDeploymentBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
-class ListProjectsResponseItemAliasItemDeploymentCreator implements SdkJsonModel {
+class ListProjectsResponseItemAliasItemDeploymentCreator
+    implements SdkJsonModel {
   final String email;
   final String? githubLogin;
   final String? gitlabLogin;
@@ -327,34 +427,46 @@ class ListProjectsResponseItemAliasItemDeploymentCreator implements SdkJsonModel
     Object? gitlabLogin = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? username = sdkOmittedValue,
-  }) => ListProjectsResponseItemAliasItemDeploymentCreator(
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    githubLogin: identical(githubLogin, sdkOmittedValue) ? this.githubLogin : githubLogin as String?,
-    gitlabLogin: identical(gitlabLogin, sdkOmittedValue) ? this.gitlabLogin : gitlabLogin as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
-  );
+  }) =>
+      ListProjectsResponseItemAliasItemDeploymentCreator(
+        email: identical(email, sdkOmittedValue) ? this.email : email as String,
+        githubLogin: identical(githubLogin, sdkOmittedValue)
+            ? this.githubLogin
+            : githubLogin as String?,
+        gitlabLogin: identical(gitlabLogin, sdkOmittedValue)
+            ? this.gitlabLogin
+            : gitlabLogin as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String,
+        username: identical(username, sdkOmittedValue)
+            ? this.username
+            : username as String,
+      );
 
-  factory ListProjectsResponseItemAliasItemDeploymentCreator.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemAliasItemDeploymentCreator(
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    githubLogin: json['githubLogin'] as String?,
-    gitlabLogin: json['gitlabLogin'] as String?,
-    uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
-  ), json);
+  factory ListProjectsResponseItemAliasItemDeploymentCreator.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemAliasItemDeploymentCreator(
+            email: sdkRequired<String>(json['email'] as String?, 'email'),
+            githubLogin: json['githubLogin'] as String?,
+            gitlabLogin: json['gitlabLogin'] as String?,
+            uid: sdkRequired<String>(json['uid'] as String?, 'uid'),
+            username:
+                sdkRequired<String>(json['username'] as String?, 'username'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'email': email,
-    if (githubLogin case final value?) 'githubLogin': value,
-    if (gitlabLogin case final value?) 'gitlabLogin': value,
-    'uid': uid,
-    'username': username,
-  };
+        'email': email,
+        if (githubLogin case final value?) 'githubLogin': value,
+        if (gitlabLogin case final value?) 'gitlabLogin': value,
+        'uid': uid,
+        'username': username,
+      };
 }
 
-class ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims implements SdkJsonModel {
+class ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims
+    implements SdkJsonModel {
   final String aud;
   final String? customEnvironmentId;
   final String? deploymentId;
@@ -415,56 +527,80 @@ class ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims implements SdkJ
     Object? projectId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? sub = sdkOmittedValue,
-  }) => ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims(
-    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
-    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
-    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
-    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
-  );
+  }) =>
+      ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims(
+        aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        environment: identical(environment, sdkOmittedValue)
+            ? this.environment
+            : environment as String,
+        iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+        mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue)
+            ? this.mfeGroupIds
+            : mfeGroupIds as List<String>?,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+        sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+      );
 
-  factory ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims(
-    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
-    customEnvironmentId: json['custom_environment_id'] as String?,
-    deploymentId: json['deployment_id'] as String?,
-    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
-    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
-    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
-    plan: json['plan'] as String?,
-    project: sdkRequired<String>(json['project'] as String?, 'project'),
-    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
-    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
-    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
-  ), json);
+  factory ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseItemAliasItemDeploymentOidcTokenClaims(
+            aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+            customEnvironmentId: json['custom_environment_id'] as String?,
+            deploymentId: json['deployment_id'] as String?,
+            environment: sdkRequired<String>(
+                json['environment'] as String?, 'environment'),
+            iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+            mfeGroupIds: (json['mfe_group_ids'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerId:
+                sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+            plan: json['plan'] as String?,
+            project: sdkRequired<String>(json['project'] as String?, 'project'),
+            projectId: sdkRequired<String>(
+                json['project_id'] as String?, 'project_id'),
+            scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+            sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'aud': aud,
-    if (customEnvironmentId case final value?) 'custom_environment_id': value,
-    if (deploymentId case final value?) 'deployment_id': value,
-    'environment': environment,
-    'iss': iss,
-    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
-    'owner': owner,
-    'owner_id': ownerId,
-    if (plan case final value?) 'plan': value,
-    'project': project,
-    'project_id': projectId,
-    'scope': scope,
-    'sub': sub,
-  };
+        'aud': aud,
+        if (customEnvironmentId case final value?)
+          'custom_environment_id': value,
+        if (deploymentId case final value?) 'deployment_id': value,
+        'environment': environment,
+        'iss': iss,
+        if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+        'owner': owner,
+        'owner_id': ownerId,
+        if (plan case final value?) 'plan': value,
+        'project': project,
+        'project_id': projectId,
+        'scope': scope,
+        'sub': sub,
+      };
 }

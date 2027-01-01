@@ -5,17 +5,28 @@ part of 'projects_list_projects_response.dart';
 
 /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
 /// `enabled: false`.
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate
+    implements SdkJsonModel {
   /// What to do when the gate trips: pause the rollout, or roll it back.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction action;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
+      action;
+
   /// The checks to evaluate. An empty array means nothing is evaluated.
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem> checks;
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem>
+      checks;
+
   /// When true, a tripped gate is only reported — {@link action} is not taken.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun dryRun;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
+      dryRun;
+
   /// Whether automated gating is enabled for this project's rollouts.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled enabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
+      enabled;
+
   /// How many failing evaluations within {@link windowSize} trip the gate. Defaults to `3` when omitted.
   final double? failureThreshold;
+
   /// How many of the most recent evaluations {@link failureThreshold} is counted against. Defaults to `5` when omitted.
   final double? windowSize;
 
@@ -28,105 +39,138 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRolli
     this.windowSize,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction action,
-    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem> checks,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun dryRun,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled enabled,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
+        action,
+    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem>
+        checks,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
+        dryRun,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
+        enabled,
     double? failureThreshold,
     double? windowSize,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? checks = sdkOmittedValue,
     Object? dryRun = sdkOmittedValue,
     Object? enabled = sdkOmittedValue,
     Object? failureThreshold = sdkOmittedValue,
     Object? windowSize = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction,
-    checks: identical(
-      checks,
-      sdkOmittedValue,
-    )
-      ? this.checks
-      : checks as List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem>,
-    dryRun: identical(
-      dryRun,
-      sdkOmittedValue,
-    )
-      ? this.dryRun
-      : dryRun as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    )
-      ? this.enabled
-      : enabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled,
-    failureThreshold: identical(
-      failureThreshold,
-      sdkOmittedValue,
-    ) ? this.failureThreshold : failureThreshold as double?,
-    windowSize: identical(windowSize, sdkOmittedValue) ? this.windowSize : windowSize as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction,
+            checks: identical(
+              checks,
+              sdkOmittedValue,
+            )
+                ? this.checks
+                : checks as List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem>,
+            dryRun: identical(
+              dryRun,
+              sdkOmittedValue,
+            )
+                ? this.dryRun
+                : dryRun
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun,
+            enabled: identical(
+              enabled,
+              sdkOmittedValue,
+            )
+                ? this.enabled
+                : enabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled,
+            failureThreshold: identical(
+              failureThreshold,
+              sdkOmittedValue,
+            )
+                ? this.failureThreshold
+                : failureThreshold as double?,
+            windowSize: identical(windowSize, sdkOmittedValue)
+                ? this.windowSize
+                : windowSize as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate(
-    action: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction>(
-      json['action'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    checks: sdkRequired<List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem>>(
-      (json['checks'] as List?)?.map(
-        (e) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'checks',
-    ),
-    dryRun: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun>(
-      json['dryRun'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun.fromJson(json['dryRun'] as bool)
-        : null,
-      'dryRun',
-    ),
-    enabled: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled>(
-      json['enabled'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
-    windowSize: (json['windowSize'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate(
+            action: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction>(
+              json['action'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            checks: sdkRequired<
+                List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem>>(
+              (json['checks'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateChecksItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'checks',
+            ),
+            dryRun: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun>(
+              json['dryRun'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateDryRun
+                      .fromJson(json['dryRun'] as bool)
+                  : null,
+              'dryRun',
+            ),
+            enabled: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled>(
+              json['enabled'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGateEnabled
+                      .fromJson(json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            failureThreshold: (json['failureThreshold'] as num?)?.toDouble(),
+            windowSize: (json['windowSize'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    'checks': checks.map((item) => item.toJson()).toList(),
-    'dryRun': dryRun.toJson(),
-    'enabled': enabled.toJson(),
-    if (failureThreshold case final value?) 'failureThreshold': value,
-    if (windowSize case final value?) 'windowSize': value,
-  };
+        'action': action.toJson(),
+        'checks': checks.map((item) => item.toJson()).toList(),
+        'dryRun': dryRun.toJson(),
+        'enabled': enabled.toJson(),
+        if (failureThreshold case final value?) 'failureThreshold': value,
+        if (windowSize case final value?) 'windowSize': value,
+      };
 }
 
 /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
 /// advancement rules. The final stage must always have targetPercentage: 100.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   /// Duration in minutes for automatic advancement to the next stage
   final double? duration;
+
   /// Whether to linearly shift traffic over the duration of this stage
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift? linearShift;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift?
+      linearShift;
+
   /// Whether or not this stage requires manual approval to proceed
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval? requireApproval;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval?
+      requireApproval;
+
   /// The percentage of traffic to serve to the canary deployment (0-100)
   final double targetPercentage;
 
@@ -137,67 +181,94 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRolli
     required this.targetPercentage,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem
+      Function({
     double? duration,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift? linearShift,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval? requireApproval,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift?
+        linearShift,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval?
+        requireApproval,
     double targetPercentage,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem
+      _copyWith({
     Object? duration = sdkOmittedValue,
     Object? linearShift = sdkOmittedValue,
     Object? requireApproval = sdkOmittedValue,
     Object? targetPercentage = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem(
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as double?,
-    linearShift: identical(
-      linearShift,
-      sdkOmittedValue,
-    )
-      ? this.linearShift
-      : linearShift as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift?,
-    requireApproval: identical(
-      requireApproval,
-      sdkOmittedValue,
-    )
-      ? this.requireApproval
-      : requireApproval as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval?,
-    targetPercentage: identical(targetPercentage, sdkOmittedValue) ? this.targetPercentage : targetPercentage as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem(
+            duration: identical(duration, sdkOmittedValue)
+                ? this.duration
+                : duration as double?,
+            linearShift: identical(
+              linearShift,
+              sdkOmittedValue,
+            )
+                ? this.linearShift
+                : linearShift
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift?,
+            requireApproval: identical(
+              requireApproval,
+              sdkOmittedValue,
+            )
+                ? this.requireApproval
+                : requireApproval
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval?,
+            targetPercentage: identical(targetPercentage, sdkOmittedValue)
+                ? this.targetPercentage
+                : targetPercentage as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem(
-    duration: (json['duration'] as num?)?.toDouble(),
-    linearShift: json['linearShift'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift.fromJson(json['linearShift'] as bool)
-      : null,
-    requireApproval: json['requireApproval'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval.fromJson(json['requireApproval'] as bool)
-      : null,
-    targetPercentage: sdkRequired<double>((json['targetPercentage'] as num?)?.toDouble(), 'targetPercentage'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem(
+            duration: (json['duration'] as num?)?.toDouble(),
+            linearShift: json['linearShift'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemLinearShift
+                    .fromJson(json['linearShift'] as bool)
+                : null,
+            requireApproval: json['requireApproval'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItemRequireApproval
+                    .fromJson(json['requireApproval'] as bool)
+                : null,
+            targetPercentage: sdkRequired<double>(
+                (json['targetPercentage'] as num?)?.toDouble(),
+                'targetPercentage'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (duration case final value?) 'duration': value,
-    if (linearShift case final value?) 'linearShift': value.toJson(),
-    if (requireApproval case final value?) 'requireApproval': value.toJson(),
-    'targetPercentage': targetPercentage,
-  };
+        if (duration case final value?) 'duration': value,
+        if (linearShift case final value?) 'linearShift': value.toJson(),
+        if (requireApproval case final value?)
+          'requireApproval': value.toJson(),
+        'targetPercentage': targetPercentage,
+      };
 }
 
 /// Project-level rolling release configuration that defines how deployments should be gradually rolled out
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease
+    implements SdkJsonModel {
   /// Whether the request served by a canary deployment should return a header indicating a canary was served. Defaults
   /// to `false` when omitted.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader? canaryResponseHeader;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader?
+      canaryResponseHeader;
+
   /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
   /// `enabled: false`.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate? gate;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate?
+      gate;
+
   /// An array of all the stages required during a deployment release. Each stage defines a target percentage and
   /// advancement rules. The final stage must always have targetPercentage: 100.
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem>? stages;
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem>?
+      stages;
+
   /// The environment that the release targets, currently only supports production. Adding in case we want to configure
   /// with alias groups or custom environments.
   final String target;
@@ -209,369 +280,486 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRolli
     required this.target,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader? canaryResponseHeader,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate? gate,
-    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem>? stages,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader?
+        canaryResponseHeader,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate?
+        gate,
+    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem>?
+        stages,
     String target,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease
+      _copyWith({
     Object? canaryResponseHeader = sdkOmittedValue,
     Object? gate = sdkOmittedValue,
     Object? stages = sdkOmittedValue,
     Object? target = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease(
-    canaryResponseHeader: identical(
-      canaryResponseHeader,
-      sdkOmittedValue,
-    )
-      ? this.canaryResponseHeader
-      : canaryResponseHeader as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader?,
-    gate: identical(
-      gate,
-      sdkOmittedValue,
-    ) ? this.gate : gate as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate?,
-    stages: identical(
-      stages,
-      sdkOmittedValue,
-    )
-      ? this.stages
-      : stages as List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem>?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as String,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease(
+            canaryResponseHeader: identical(
+              canaryResponseHeader,
+              sdkOmittedValue,
+            )
+                ? this.canaryResponseHeader
+                : canaryResponseHeader
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader?,
+            gate: identical(
+              gate,
+              sdkOmittedValue,
+            )
+                ? this.gate
+                : gate
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate?,
+            stages: identical(
+              stages,
+              sdkOmittedValue,
+            )
+                ? this.stages
+                : stages as List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem>?,
+            target: identical(target, sdkOmittedValue)
+                ? this.target
+                : target as String,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease(
-    canaryResponseHeader: json['canaryResponseHeader'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader.fromJson(json['canaryResponseHeader'] as bool)
-      : null,
-    gate: json['gate'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate.fromJson(json['gate'] as Map<String, dynamic>)
-      : null,
-    stages: (json['stages'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    target: sdkRequired<String>(json['target'] as String?, 'target'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingRelease(
+            canaryResponseHeader: json['canaryResponseHeader'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseCanaryResponseHeader
+                    .fromJson(json['canaryResponseHeader'] as bool)
+                : null,
+            gate: json['gate'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate
+                    .fromJson(json['gate'] as Map<String, dynamic>)
+                : null,
+            stages: (json['stages'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseStagesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            target: sdkRequired<String>(json['target'] as String?, 'target'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canaryResponseHeader case final value?) 'canaryResponseHeader': value.toJson(),
-    if (gate case final value?) 'gate': value.toJson(),
-    if (stages case final value?) 'stages': value.map((item) => item.toJson()).toList(),
-    'target': target,
-  };
+        if (canaryResponseHeader case final value?)
+          'canaryResponseHeader': value.toJson(),
+        if (gate case final value?) 'gate': value.toJson(),
+        if (stages case final value?)
+          'stages': value.map((item) => item.toJson()).toList(),
+        'target': target,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox implements SdkJsonModel {
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem>? failoverRegions;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion? region;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox
+    implements SdkJsonModel {
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem>?
+      failoverRegions;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion?
+      region;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox({
     this.failoverRegions,
     this.region,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox Function({
-    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem>? failoverRegions,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion? region,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox
+      Function({
+    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem>?
+        failoverRegions,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion?
+        region,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox
+      _copyWith({
     Object? failoverRegions = sdkOmittedValue,
     Object? region = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox(
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    )
-      ? this.failoverRegions
-      : failoverRegions as List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem>?,
-    region: identical(
-      region,
-      sdkOmittedValue,
-    ) ? this.region : region as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox(
+            failoverRegions: identical(
+              failoverRegions,
+              sdkOmittedValue,
+            )
+                ? this.failoverRegions
+                : failoverRegions as List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem>?,
+            region: identical(
+              region,
+              sdkOmittedValue,
+            )
+                ? this.region
+                : region
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox(
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-    region: json['region'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion.fromJson(json['region'] as String)
-      : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandbox(
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxFailoverRegionsItem
+                        .fromJson(e as String))
+                .toList(),
+            region: json['region'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSandboxRegion
+                    .fromJson(json['region'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-    if (region case final value?) 'region': value.toJson(),
-  };
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+        if (region case final value?) 'region': value.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction? action;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction?
+      action;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive
+      active;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction? action,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive active,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction?
+        action,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBotsActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction? action;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction?
+      action;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive
+      active;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction? action,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive active,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction?
+        action,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilterActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction? action;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction?
+      action;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive
+      active;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction? action,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive active,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction?
+        action,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwaspActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction? action;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction?
+      action;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive
+      active;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction? action,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive active,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction?
+        action,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSourcesActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction? action;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive active;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction?
+      action;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive
+      active;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset({
     this.action,
     required this.active,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction? action,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive active,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction?
+        action,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive
+        active,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? active = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction?,
-    active: identical(
-      active,
-      sdkOmittedValue,
-    )
-      ? this.active
-      : active as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction?,
+            active: identical(
+              active,
+              sdkOmittedValue,
+            )
+                ? this.active
+                : active
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset(
-    action: json['action'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction.fromJson(json['action'] as String)
-      : null,
-    active: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive>(
-      json['active'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive.fromJson(json['active'] as bool)
-        : null,
-      'active',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset(
+            action: json['action'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetAction
+                    .fromJson(json['action'] as String)
+                : null,
+            active: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive>(
+              json['active'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRulesetActive
+                      .fromJson(json['active'] as bool)
+                  : null,
+              'active',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (action case final value?) 'action': value.toJson(),
-    'active': active.toJson(),
-  };
+        if (action case final value?) 'action': value.toJson(),
+        'active': active.toJson(),
+      };
 }

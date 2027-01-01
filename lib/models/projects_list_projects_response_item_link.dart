@@ -8,67 +8,92 @@ sealed class ListProjectsResponseItemLink extends SdkUnion {
   factory ListProjectsResponseItemLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListProjectsResponseItemLink>(json, [
-        () => ListProjectsResponseItemLinkGithubModel(ListProjectsResponseItemLinkGithub.fromJson(json)),
-        () => ListProjectsResponseItemLinkGithubLimitedModel(ListProjectsResponseItemLinkGithubLimited.fromJson(json)),
+        () => ListProjectsResponseItemLinkGithubModel(
+            ListProjectsResponseItemLinkGithub.fromJson(json)),
+        () => ListProjectsResponseItemLinkGithubLimitedModel(
+            ListProjectsResponseItemLinkGithubLimited.fromJson(json)),
         () => ListProjectsResponseItemLinkGithubCustomHostModel(
-          ListProjectsResponseItemLinkGithubCustomHost.fromJson(json)
-        ),
-        () => ListProjectsResponseItemLinkGitlabModel(ListProjectsResponseItemLinkGitlab.fromJson(json)),
-        () => ListProjectsResponseItemLinkBitbucketModel(ListProjectsResponseItemLinkBitbucket.fromJson(json)),
-        () => ListProjectsResponseItemLinkVercelModel(ListProjectsResponseItemLinkVercel.fromJson(json)),
-        () => ListProjectsResponseItemLinkV0Model(ListProjectsResponseItemLinkV0.fromJson(json)),
-        () => ListProjectsResponseItemLinkCursorOriginModel(ListProjectsResponseItemLinkCursorOrigin.fromJson(json)),
+            ListProjectsResponseItemLinkGithubCustomHost.fromJson(json)),
+        () => ListProjectsResponseItemLinkGitlabModel(
+            ListProjectsResponseItemLinkGitlab.fromJson(json)),
+        () => ListProjectsResponseItemLinkBitbucketModel(
+            ListProjectsResponseItemLinkBitbucket.fromJson(json)),
+        () => ListProjectsResponseItemLinkVercelModel(
+            ListProjectsResponseItemLinkVercel.fromJson(json)),
+        () => ListProjectsResponseItemLinkV0Model(
+            ListProjectsResponseItemLinkV0.fromJson(json)),
+        () => ListProjectsResponseItemLinkCursorOriginModel(
+            ListProjectsResponseItemLinkCursorOrigin.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for ListProjectsResponseItemLink");
+    throw FormatException(
+        "No variant matched for ListProjectsResponseItemLink");
   }
 }
 
-final class ListProjectsResponseItemLinkGithubModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGithubModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGithub value;
   const ListProjectsResponseItemLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkGithubLimitedModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGithubLimitedModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGithubLimited value;
   const ListProjectsResponseItemLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkGithubCustomHostModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGithubCustomHostModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGithubCustomHost value;
   const ListProjectsResponseItemLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkGitlabModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkGitlabModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkGitlab value;
   const ListProjectsResponseItemLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkBitbucketModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkBitbucketModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkBitbucket value;
   const ListProjectsResponseItemLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkVercelModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkVercelModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkVercel value;
   const ListProjectsResponseItemLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkV0Model extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkV0Model
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkV0 value;
   const ListProjectsResponseItemLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseItemLinkCursorOriginModel extends ListProjectsResponseItemLink {
+final class ListProjectsResponseItemLinkCursorOriginModel
+    extends ListProjectsResponseItemLink {
   final ListProjectsResponseItemLinkCursorOrigin value;
   const ListProjectsResponseItemLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

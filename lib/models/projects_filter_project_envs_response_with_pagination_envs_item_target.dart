@@ -3,33 +3,41 @@
 
 part of 'projects_filter.dart';
 
-sealed class FilterProjectEnvsResponseWithPaginationEnvsItemTarget extends SdkUnion {
+sealed class FilterProjectEnvsResponseWithPaginationEnvsItemTarget
+    extends SdkUnion {
   const FilterProjectEnvsResponseWithPaginationEnvsItemTarget();
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemTarget.fromJson(Object? json) {
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemTargetList(
-        json.map((item) => FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem.fromJson(item as String)).toList()
-      );
+      return FilterProjectEnvsResponseWithPaginationEnvsItemTargetList(json
+          .map((item) =>
+              FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return FilterProjectEnvsResponseWithPaginationEnvsItemTargetPresetModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset.fromJson(json as String)
-      );
+          FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for FilterProjectEnvsResponseWithPaginationEnvsItemTarget");
+    throw FormatException(
+        "No variant matched for FilterProjectEnvsResponseWithPaginationEnvsItemTarget");
   }
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemTargetList
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemTarget {
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemTarget {
   final List<FilterProjectEnvsResponseWithPaginationEnvsItemTargetItem> value;
   const FilterProjectEnvsResponseWithPaginationEnvsItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemTargetPresetModel
-  extends FilterProjectEnvsResponseWithPaginationEnvsItemTarget {
+    extends FilterProjectEnvsResponseWithPaginationEnvsItemTarget {
   final FilterProjectEnvsResponseWithPaginationEnvsItemTargetPreset value;
-  const FilterProjectEnvsResponseWithPaginationEnvsItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const FilterProjectEnvsResponseWithPaginationEnvsItemTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -43,9 +43,9 @@ Future<List<Network>> listNetworks(ClientConfig config,
             'slug': slug
           },
           operationId: 'listNetworks',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => Network.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => Network.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
@@ -70,7 +70,8 @@ Future<Network> createNetwork(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateLength('name', name, max: 255);
   if (awsAvailabilityZoneIds != null) {
-    validateItems('awsAvailabilityZoneIds', awsAvailabilityZoneIds, min: 2, max: 2);
+    validateItems('awsAvailabilityZoneIds', awsAvailabilityZoneIds,
+        min: 2, max: 2);
   }
 
   return (await sdkRequest<Network>('POST', '/v1/connect/networks',
@@ -83,7 +84,8 @@ Future<Network> createNetwork(ClientConfig config,
             'awsAvailabilityZoneIds': SdkUtils.optional(awsAvailabilityZoneIds)
           },
           operationId: 'createNetwork',
-          fromJsonRaw: (value) => Network.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Network.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -135,7 +137,8 @@ Future<Network> updateNetwork(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'name': name},
           operationId: 'updateNetwork',
-          fromJsonRaw: (value) => Network.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Network.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -159,7 +162,8 @@ Future<Network> readNetwork(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'readNetwork',
-          fromJsonRaw: (value) => Network.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              Network.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -208,7 +212,8 @@ Future<PrivateLinkEndpoint> createPrivateLinkEndpoint(ClientConfig config,
             'enablePrivateDns': SdkUtils.optional(enablePrivateDns)
           },
           operationId: 'createPrivateLinkEndpoint',
-          fromJsonRaw: (value) => PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -232,9 +237,10 @@ Future<List<PrivateLinkEndpoint>> listPrivateLinkEndpoints(ClientConfig config,
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'listPrivateLinkEndpoints',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => PrivateLinkEndpoint.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) =>
+                  PrivateLinkEndpoint.fromJson(item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }
@@ -255,13 +261,15 @@ Future<PrivateLinkEndpoint> readPrivateLinkEndpoint(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<PrivateLinkEndpoint>('GET',
+  return (await sdkRequest<PrivateLinkEndpoint>(
+          'GET',
           '/v1/networking/privatelink/endpoints'
               '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'readPrivateLinkEndpoint',
-          fromJsonRaw: (value) => PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -281,7 +289,8 @@ Future<void> deletePrivateLinkEndpoint(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/networking/privatelink/endpoints'
               '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
@@ -320,7 +329,8 @@ Future<PrivateLinkEndpoint> updatePrivateLinkEndpoint(ClientConfig config,
     validateLength('name', name, max: 255);
   }
 
-  return (await sdkRequest<PrivateLinkEndpoint>('PATCH',
+  return (await sdkRequest<PrivateLinkEndpoint>(
+          'PATCH',
           '/v1/networking/privatelink/endpoints'
               '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
@@ -330,7 +340,8 @@ Future<PrivateLinkEndpoint> updatePrivateLinkEndpoint(ClientConfig config,
             'enablePrivateDns': SdkUtils.optional(enablePrivateDns)
           },
           operationId: 'updatePrivateLinkEndpoint',
-          fromJsonRaw: (value) => PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              PrivateLinkEndpoint.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -356,7 +367,8 @@ Future<List<UpdateStaticIpsResponseItem>> updateStaticIps(ClientConfig config,
     validateItems('regions', regions, min: 0, max: 3);
   }
 
-  return (await sdkRequest<List<UpdateStaticIpsResponseItem>>('PATCH',
+  return (await sdkRequest<List<UpdateStaticIpsResponseItem>>(
+          'PATCH',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
               '/shared-connect-links',
           config: config,
@@ -366,9 +378,10 @@ Future<List<UpdateStaticIpsResponseItem>> updateStaticIps(ClientConfig config,
             'regions': SdkUtils.optional(regions)
           },
           operationId: 'updateStaticIps',
-          fromJsonRaw: (value) => (value as List).map(
-            (item) => UpdateStaticIpsResponseItem.fromJson(item as Map<String, dynamic>)
-          ).toList(),
+          fromJsonRaw: (value) => (value as List)
+              .map((item) => UpdateStaticIpsResponseItem.fromJson(
+                  item as Map<String, dynamic>))
+              .toList(),
           options: requestOptions))
       .data;
 }

@@ -3,26 +3,34 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-final class CreateDeploymentResponseLambdasGitRepoGithubModel extends CreateDeploymentResponseLambdasGitRepo {
+final class CreateDeploymentResponseLambdasGitRepoGithubModel
+    extends CreateDeploymentResponseLambdasGitRepo {
   final CreateDeploymentResponseLambdasGitRepoGithub value;
   const CreateDeploymentResponseLambdasGitRepoGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitRepoBitbucketModel extends CreateDeploymentResponseLambdasGitRepo {
+final class CreateDeploymentResponseLambdasGitRepoBitbucketModel
+    extends CreateDeploymentResponseLambdasGitRepo {
   final CreateDeploymentResponseLambdasGitRepoBitbucket value;
   const CreateDeploymentResponseLambdasGitRepoBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitRepoVercelModel extends CreateDeploymentResponseLambdasGitRepo {
+final class CreateDeploymentResponseLambdasGitRepoVercelModel
+    extends CreateDeploymentResponseLambdasGitRepo {
   final CreateDeploymentResponseLambdasGitRepoVercel value;
   const CreateDeploymentResponseLambdasGitRepoVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateDeploymentResponseLambdasGitRepoCursorOriginModel extends CreateDeploymentResponseLambdasGitRepo {
+final class CreateDeploymentResponseLambdasGitRepoCursorOriginModel
+    extends CreateDeploymentResponseLambdasGitRepo {
   final CreateDeploymentResponseLambdasGitRepoCursorOrigin value;
   const CreateDeploymentResponseLambdasGitRepoCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

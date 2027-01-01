@@ -3,31 +3,38 @@
 
 part of 'security_get_security.dart';
 
-sealed class GetSecurityFirewallConfigResponseActiveLogHeaders extends SdkUnion {
+sealed class GetSecurityFirewallConfigResponseActiveLogHeaders
+    extends SdkUnion {
   const GetSecurityFirewallConfigResponseActiveLogHeaders();
-  factory GetSecurityFirewallConfigResponseActiveLogHeaders.fromJson(Object? json) {
+  factory GetSecurityFirewallConfigResponseActiveLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetSecurityFirewallConfigResponseActiveLogHeadersList(json.map((item) => item as String).toList());
+      return GetSecurityFirewallConfigResponseActiveLogHeadersList(
+          json.map((item) => item as String).toList());
     }
     try {
       return GetSecurityFirewallConfigResponseActiveLogHeadersPresetModel(
-        GetSecurityFirewallConfigResponseActiveLogHeadersPreset.fromJson(json as String)
-      );
+          GetSecurityFirewallConfigResponseActiveLogHeadersPreset.fromJson(
+              json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetSecurityFirewallConfigResponseActiveLogHeaders");
+    throw FormatException(
+        "No variant matched for GetSecurityFirewallConfigResponseActiveLogHeaders");
   }
 }
 
 final class GetSecurityFirewallConfigResponseActiveLogHeadersList
-  extends GetSecurityFirewallConfigResponseActiveLogHeaders {
+    extends GetSecurityFirewallConfigResponseActiveLogHeaders {
   final List<String> value;
   const GetSecurityFirewallConfigResponseActiveLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class GetSecurityFirewallConfigResponseActiveLogHeadersPresetModel
-  extends GetSecurityFirewallConfigResponseActiveLogHeaders {
+    extends GetSecurityFirewallConfigResponseActiveLogHeaders {
   final GetSecurityFirewallConfigResponseActiveLogHeadersPreset value;
-  const GetSecurityFirewallConfigResponseActiveLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetSecurityFirewallConfigResponseActiveLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

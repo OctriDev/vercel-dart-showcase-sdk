@@ -10,7 +10,8 @@ class UserEventPayloadWithUpdated implements SdkJsonModel {
   final List<String>? target;
   final UserEventPayloadWithUpdatedUpdated? updated;
 
-  const UserEventPayloadWithUpdated({this.projectId, this.projectName, this.target, this.updated});
+  const UserEventPayloadWithUpdated(
+      {this.projectId, this.projectName, this.target, this.updated});
 
   UserEventPayloadWithUpdated Function({
     String? projectId,
@@ -24,30 +25,46 @@ class UserEventPayloadWithUpdated implements SdkJsonModel {
     Object? projectName = sdkOmittedValue,
     Object? target = sdkOmittedValue,
     Object? updated = sdkOmittedValue,
-  }) => UserEventPayloadWithUpdated(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-    target: identical(target, sdkOmittedValue) ? this.target : target as List<String>?,
-    updated: identical(updated, sdkOmittedValue) ? this.updated : updated as UserEventPayloadWithUpdatedUpdated?,
-  );
+  }) =>
+      UserEventPayloadWithUpdated(
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+        projectName: identical(projectName, sdkOmittedValue)
+            ? this.projectName
+            : projectName as String?,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as List<String>?,
+        updated: identical(updated, sdkOmittedValue)
+            ? this.updated
+            : updated as UserEventPayloadWithUpdatedUpdated?,
+      );
 
-  factory UserEventPayloadWithUpdated.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithUpdated(
-    projectId: json['projectId'] as String?,
-    projectName: json['projectName'] as String?,
-    target: (json['target'] as List?)?.map((e) => e as String).toList(),
-    updated: json['updated'] != null ? UserEventPayloadWithUpdatedUpdated.fromJson(json['updated'] as bool) : null,
-  ), json);
+  factory UserEventPayloadWithUpdated.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithUpdated(
+            projectId: json['projectId'] as String?,
+            projectName: json['projectName'] as String?,
+            target: (json['target'] as List?)?.map((e) => e as String).toList(),
+            updated: json['updated'] != null
+                ? UserEventPayloadWithUpdatedUpdated.fromJson(
+                    json['updated'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (projectId case final value?) 'projectId': value,
-    if (projectName case final value?) 'projectName': value,
-    if (target case final value?) 'target': value,
-    if (updated case final value?) 'updated': value.toJson(),
-  };
+        if (projectId case final value?) 'projectId': value,
+        if (projectName case final value?) 'projectName': value,
+        if (target case final value?) 'target': value,
+        if (updated case final value?) 'updated': value.toJson(),
+      };
 }
 
-class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws implements SdkJsonModel {
+class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws
+    implements SdkJsonModel {
   final String? securityGroupId;
   final List<String> subnetIds;
 
@@ -56,40 +73,57 @@ class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemA
     required this.subnetIds,
   });
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws Function({
+  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws
+      Function({
     String? securityGroupId,
     List<String> subnetIds,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws _copyWith({
+  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws
+      _copyWith({
     Object? securityGroupId = sdkOmittedValue,
     Object? subnetIds = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws(
-    securityGroupId: identical(securityGroupId, sdkOmittedValue) ? this.securityGroupId : securityGroupId as String?,
-    subnetIds: identical(subnetIds, sdkOmittedValue) ? this.subnetIds : subnetIds as List<String>,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws(
+            securityGroupId: identical(securityGroupId, sdkOmittedValue)
+                ? this.securityGroupId
+                : securityGroupId as String?,
+            subnetIds: identical(subnetIds, sdkOmittedValue)
+                ? this.subnetIds
+                : subnetIds as List<String>,
+          );
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws(
-    securityGroupId: json['securityGroupId'] as String?,
-    subnetIds: sdkRequired<List<String>>((json['subnetIds'] as List?)?.map((e) => e as String).toList(), 'subnetIds'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws(
+            securityGroupId: json['securityGroupId'] as String?,
+            subnetIds: sdkRequired<List<String>>(
+                (json['subnetIds'] as List?)?.map((e) => e as String).toList(),
+                'subnetIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (securityGroupId case final value?) 'securityGroupId': value,
-    'subnetIds': subnetIds,
-  };
+        if (securityGroupId case final value?) 'securityGroupId': value,
+        'subnetIds': subnetIds,
+      };
 }
 
-class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem implements SdkJsonModel {
-  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws? aws;
-  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled buildsEnabled;
+class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem
+    implements SdkJsonModel {
+  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws?
+      aws;
+  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled
+      buildsEnabled;
   final String connectConfigurationId;
   final double createdAt;
   final String? dc;
-  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId envId;
-  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive passive;
+  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId
+      envId;
+  final UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive
+      passive;
   final double updatedAt;
 
   const UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem({
@@ -103,18 +137,24 @@ class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem 
     required this.updatedAt,
   });
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem Function({
-    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws? aws,
-    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled buildsEnabled,
+  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem
+      Function({
+    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws?
+        aws,
+    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled
+        buildsEnabled,
     String connectConfigurationId,
     double createdAt,
     String? dc,
-    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId envId,
-    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive passive,
+    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId
+        envId,
+    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive
+        passive,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem _copyWith({
+  UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem
+      _copyWith({
     Object? aws = sdkOmittedValue,
     Object? buildsEnabled = sdkOmittedValue,
     Object? connectConfigurationId = sdkOmittedValue,
@@ -123,77 +163,109 @@ class UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem 
     Object? envId = sdkOmittedValue,
     Object? passive = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem(
-    aws: identical(
-      aws,
-      sdkOmittedValue,
-    ) ? this.aws : aws as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws?,
-    buildsEnabled: identical(
-      buildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.buildsEnabled
-      : buildsEnabled as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
-    envId: identical(
-      envId,
-      sdkOmittedValue,
-    ) ? this.envId : envId as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId,
-    passive: identical(
-      passive,
-      sdkOmittedValue,
-    ) ? this.passive : passive as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem(
+            aws: identical(
+              aws,
+              sdkOmittedValue,
+            )
+                ? this.aws
+                : aws
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws?,
+            buildsEnabled: identical(
+              buildsEnabled,
+              sdkOmittedValue,
+            )
+                ? this.buildsEnabled
+                : buildsEnabled
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled,
+            connectConfigurationId: identical(
+              connectConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.connectConfigurationId
+                : connectConfigurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
+            envId: identical(
+              envId,
+              sdkOmittedValue,
+            )
+                ? this.envId
+                : envId
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId,
+            passive: identical(
+              passive,
+              sdkOmittedValue,
+            )
+                ? this.passive
+                : passive
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem(
-    aws: json['aws'] != null
-      ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws.fromJson(json['aws'] as Map<String, dynamic>)
-      : null,
-    buildsEnabled: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled>(
-      json['buildsEnabled'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled.fromJson(json['buildsEnabled'] as bool)
-        : null,
-      'buildsEnabled',
-    ),
-    connectConfigurationId: sdkRequired<String>(json['connectConfigurationId'] as String?, 'connectConfigurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dc: json['dc'] as String?,
-    envId: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId>(
-      json['envId'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId.fromJson(json['envId'] as String)
-        : null,
-      'envId',
-    ),
-    passive: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive>(
-      json['passive'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive.fromJson(json['passive'] as bool)
-        : null,
-      'passive',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem(
+            aws: json['aws'] != null
+                ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemAws
+                    .fromJson(json['aws'] as Map<String, dynamic>)
+                : null,
+            buildsEnabled: sdkRequired<
+                UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled>(
+              json['buildsEnabled'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemBuildsEnabled
+                      .fromJson(json['buildsEnabled'] as bool)
+                  : null,
+              'buildsEnabled',
+            ),
+            connectConfigurationId: sdkRequired<String>(
+                json['connectConfigurationId'] as String?,
+                'connectConfigurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            dc: json['dc'] as String?,
+            envId: sdkRequired<
+                UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId>(
+              json['envId'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvId
+                      .fromJson(json['envId'] as String)
+                  : null,
+              'envId',
+            ),
+            passive: sdkRequired<
+                UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive>(
+              json['passive'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemPassive
+                      .fromJson(json['passive'] as bool)
+                  : null,
+              'passive',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aws case final value?) 'aws': value.toJson(),
-    'buildsEnabled': buildsEnabled.toJson(),
-    'connectConfigurationId': connectConfigurationId,
-    'createdAt': createdAt,
-    if (dc case final value?) 'dc': value,
-    'envId': envId.toJson(),
-    'passive': passive.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (aws case final value?) 'aws': value.toJson(),
+        'buildsEnabled': buildsEnabled.toJson(),
+        'connectConfigurationId': connectConfigurationId,
+        'createdAt': createdAt,
+        if (dc case final value?) 'dc': value,
+        'envId': envId.toJson(),
+        'passive': passive.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
-class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws implements SdkJsonModel {
+class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws
+    implements SdkJsonModel {
   final String? securityGroupId;
   final List<String> subnetIds;
 
@@ -202,40 +274,57 @@ class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemA
     required this.subnetIds,
   });
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws Function({
+  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws
+      Function({
     String? securityGroupId,
     List<String> subnetIds,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws _copyWith({
+  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws
+      _copyWith({
     Object? securityGroupId = sdkOmittedValue,
     Object? subnetIds = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws(
-    securityGroupId: identical(securityGroupId, sdkOmittedValue) ? this.securityGroupId : securityGroupId as String?,
-    subnetIds: identical(subnetIds, sdkOmittedValue) ? this.subnetIds : subnetIds as List<String>,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws(
+            securityGroupId: identical(securityGroupId, sdkOmittedValue)
+                ? this.securityGroupId
+                : securityGroupId as String?,
+            subnetIds: identical(subnetIds, sdkOmittedValue)
+                ? this.subnetIds
+                : subnetIds as List<String>,
+          );
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws(
-    securityGroupId: json['securityGroupId'] as String?,
-    subnetIds: sdkRequired<List<String>>((json['subnetIds'] as List?)?.map((e) => e as String).toList(), 'subnetIds'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws(
+            securityGroupId: json['securityGroupId'] as String?,
+            subnetIds: sdkRequired<List<String>>(
+                (json['subnetIds'] as List?)?.map((e) => e as String).toList(),
+                'subnetIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (securityGroupId case final value?) 'securityGroupId': value,
-    'subnetIds': subnetIds,
-  };
+        if (securityGroupId case final value?) 'securityGroupId': value,
+        'subnetIds': subnetIds,
+      };
 }
 
-class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem implements SdkJsonModel {
-  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws? aws;
-  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled buildsEnabled;
+class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem
+    implements SdkJsonModel {
+  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws?
+      aws;
+  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
+      buildsEnabled;
   final String connectConfigurationId;
   final double createdAt;
   final String? dc;
-  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId envId;
-  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive passive;
+  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId
+      envId;
+  final UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive
+      passive;
   final double updatedAt;
 
   const UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem({
@@ -249,18 +338,24 @@ class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem 
     required this.updatedAt,
   });
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem Function({
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws? aws,
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled buildsEnabled,
+  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem
+      Function({
+    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws?
+        aws,
+    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
+        buildsEnabled,
     String connectConfigurationId,
     double createdAt,
     String? dc,
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId envId,
-    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive passive,
+    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId
+        envId,
+    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive
+        passive,
     double updatedAt,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem _copyWith({
+  UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem
+      _copyWith({
     Object? aws = sdkOmittedValue,
     Object? buildsEnabled = sdkOmittedValue,
     Object? connectConfigurationId = sdkOmittedValue,
@@ -269,81 +364,116 @@ class UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem 
     Object? envId = sdkOmittedValue,
     Object? passive = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem(
-    aws: identical(
-      aws,
-      sdkOmittedValue,
-    ) ? this.aws : aws as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws?,
-    buildsEnabled: identical(
-      buildsEnabled,
-      sdkOmittedValue,
-    )
-      ? this.buildsEnabled
-      : buildsEnabled as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
-    envId: identical(
-      envId,
-      sdkOmittedValue,
-    ) ? this.envId : envId as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId,
-    passive: identical(
-      passive,
-      sdkOmittedValue,
-    ) ? this.passive : passive as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem(
+            aws: identical(
+              aws,
+              sdkOmittedValue,
+            )
+                ? this.aws
+                : aws
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws?,
+            buildsEnabled: identical(
+              buildsEnabled,
+              sdkOmittedValue,
+            )
+                ? this.buildsEnabled
+                : buildsEnabled
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled,
+            connectConfigurationId: identical(
+              connectConfigurationId,
+              sdkOmittedValue,
+            )
+                ? this.connectConfigurationId
+                : connectConfigurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
+            envId: identical(
+              envId,
+              sdkOmittedValue,
+            )
+                ? this.envId
+                : envId
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId,
+            passive: identical(
+              passive,
+              sdkOmittedValue,
+            )
+                ? this.passive
+                : passive
+                    as UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive,
+            updatedAt: identical(updatedAt, sdkOmittedValue)
+                ? this.updatedAt
+                : updatedAt as double,
+          );
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem(
-    aws: json['aws'] != null
-      ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws.fromJson(json['aws'] as Map<String, dynamic>)
-      : null,
-    buildsEnabled: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled>(
-      json['buildsEnabled'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled.fromJson(json['buildsEnabled'] as bool)
-        : null,
-      'buildsEnabled',
-    ),
-    connectConfigurationId: sdkRequired<String>(json['connectConfigurationId'] as String?, 'connectConfigurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dc: json['dc'] as String?,
-    envId: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId>(
-      json['envId'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId.fromJson(json['envId'] as String)
-        : null,
-      'envId',
-    ),
-    passive: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive>(
-      json['passive'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive.fromJson(json['passive'] as bool)
-        : null,
-      'passive',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem(
+            aws: json['aws'] != null
+                ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemAws
+                    .fromJson(json['aws'] as Map<String, dynamic>)
+                : null,
+            buildsEnabled: sdkRequired<
+                UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled>(
+              json['buildsEnabled'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemBuildsEnabled
+                      .fromJson(json['buildsEnabled'] as bool)
+                  : null,
+              'buildsEnabled',
+            ),
+            connectConfigurationId: sdkRequired<String>(
+                json['connectConfigurationId'] as String?,
+                'connectConfigurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            dc: json['dc'] as String?,
+            envId: sdkRequired<
+                UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId>(
+              json['envId'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvId
+                      .fromJson(json['envId'] as String)
+                  : null,
+              'envId',
+            ),
+            passive: sdkRequired<
+                UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive>(
+              json['passive'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemPassive
+                      .fromJson(json['passive'] as bool)
+                  : null,
+              'passive',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aws case final value?) 'aws': value.toJson(),
-    'buildsEnabled': buildsEnabled.toJson(),
-    'connectConfigurationId': connectConfigurationId,
-    'createdAt': createdAt,
-    if (dc case final value?) 'dc': value,
-    'envId': envId.toJson(),
-    'passive': passive.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (aws case final value?) 'aws': value.toJson(),
+        'buildsEnabled': buildsEnabled.toJson(),
+        'connectConfigurationId': connectConfigurationId,
+        'createdAt': createdAt,
+        if (dc case final value?) 'dc': value,
+        'envId': envId.toJson(),
+        'passive': passive.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class UserEventPayloadWithOnlyProjectAndTeamProject implements SdkJsonModel {
   final String id;
   final String? name;
-  final List<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem>? newConnectConfigurations;
-  final List<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem>? oldConnectConfigurations;
+  final List<
+          UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem>?
+      newConnectConfigurations;
+  final List<
+          UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem>?
+      oldConnectConfigurations;
 
   const UserEventPayloadWithOnlyProjectAndTeamProject({
     required this.id,
@@ -355,8 +485,10 @@ class UserEventPayloadWithOnlyProjectAndTeamProject implements SdkJsonModel {
   UserEventPayloadWithOnlyProjectAndTeamProject Function({
     String id,
     String? name,
-    List<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem>? newConnectConfigurations,
-    List<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem>? oldConnectConfigurations,
+    List<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem>?
+        newConnectConfigurations,
+    List<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem>?
+        oldConnectConfigurations,
   }) get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyProjectAndTeamProject _copyWith({
@@ -364,71 +496,91 @@ class UserEventPayloadWithOnlyProjectAndTeamProject implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? newConnectConfigurations = sdkOmittedValue,
     Object? oldConnectConfigurations = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeamProject(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    newConnectConfigurations: identical(
-      newConnectConfigurations,
-      sdkOmittedValue,
-    )
-      ? this.newConnectConfigurations
-      : newConnectConfigurations as List<UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem>?,
-    oldConnectConfigurations: identical(
-      oldConnectConfigurations,
-      sdkOmittedValue,
-    )
-      ? this.oldConnectConfigurations
-      : oldConnectConfigurations as List<UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem>?,
-  );
+  }) =>
+      UserEventPayloadWithOnlyProjectAndTeamProject(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        newConnectConfigurations: identical(
+          newConnectConfigurations,
+          sdkOmittedValue,
+        )
+            ? this.newConnectConfigurations
+            : newConnectConfigurations as List<
+                UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem>?,
+        oldConnectConfigurations: identical(
+          oldConnectConfigurations,
+          sdkOmittedValue,
+        )
+            ? this.oldConnectConfigurations
+            : oldConnectConfigurations as List<
+                UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem>?,
+      );
 
-  factory UserEventPayloadWithOnlyProjectAndTeamProject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeamProject(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: json['name'] as String?,
-    newConnectConfigurations: (json['newConnectConfigurations'] as List?)?.map(
-      (e) => UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    oldConnectConfigurations: (json['oldConnectConfigurations'] as List?)?.map(
-      (e) => UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeamProject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeamProject(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: json['name'] as String?,
+            newConnectConfigurations: (json['newConnectConfigurations']
+                    as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            oldConnectConfigurations: (json['oldConnectConfigurations']
+                    as List?)
+                ?.map((e) =>
+                    UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (name case final value?) 'name': value,
-    'newConnectConfigurations': newConnectConfigurations?.map((item) => item.toJson()).toList(),
-    'oldConnectConfigurations': oldConnectConfigurations?.map((item) => item.toJson()).toList(),
-  };
+        'id': id,
+        if (name case final value?) 'name': value,
+        'newConnectConfigurations':
+            newConnectConfigurations?.map((item) => item.toJson()).toList(),
+        'oldConnectConfigurations':
+            oldConnectConfigurations?.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UserEventPayloadWithOnlyProjectAndTeamTeam implements SdkJsonModel {
   final String id;
   final String name;
 
-  const UserEventPayloadWithOnlyProjectAndTeamTeam({required this.id, required this.name});
+  const UserEventPayloadWithOnlyProjectAndTeamTeam(
+      {required this.id, required this.name});
 
-  UserEventPayloadWithOnlyProjectAndTeamTeam Function({String id, String name}) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyProjectAndTeamTeam Function({String id, String name})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyProjectAndTeamTeam _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeamTeam(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyProjectAndTeamTeam(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory UserEventPayloadWithOnlyProjectAndTeamTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeamTeam(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeamTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeamTeam(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -436,7 +588,8 @@ class UserEventPayloadWithOnlyProjectAndTeam implements SdkJsonModel {
   final UserEventPayloadWithOnlyProjectAndTeamProject project;
   final UserEventPayloadWithOnlyProjectAndTeamTeam team;
 
-  const UserEventPayloadWithOnlyProjectAndTeam({required this.project, required this.team});
+  const UserEventPayloadWithOnlyProjectAndTeam(
+      {required this.project, required this.team});
 
   UserEventPayloadWithOnlyProjectAndTeam Function({
     UserEventPayloadWithOnlyProjectAndTeamProject project,
@@ -446,39 +599,50 @@ class UserEventPayloadWithOnlyProjectAndTeam implements SdkJsonModel {
   UserEventPayloadWithOnlyProjectAndTeam _copyWith({
     Object? project = sdkOmittedValue,
     Object? team = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectAndTeam(
-    project: identical(
-      project,
-      sdkOmittedValue,
-    ) ? this.project : project as UserEventPayloadWithOnlyProjectAndTeamProject,
-    team: identical(team, sdkOmittedValue) ? this.team : team as UserEventPayloadWithOnlyProjectAndTeamTeam,
-  );
+  }) =>
+      UserEventPayloadWithOnlyProjectAndTeam(
+        project: identical(
+          project,
+          sdkOmittedValue,
+        )
+            ? this.project
+            : project as UserEventPayloadWithOnlyProjectAndTeamProject,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as UserEventPayloadWithOnlyProjectAndTeamTeam,
+      );
 
-  factory UserEventPayloadWithOnlyProjectAndTeam.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectAndTeam(
-    project: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProject>(
-      json['project'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamProject.fromJson(json['project'] as Map<String, dynamic>)
-        : null,
-      'project',
-    ),
-    team: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamTeam>(
-      json['team'] != null
-        ? UserEventPayloadWithOnlyProjectAndTeamTeam.fromJson(json['team'] as Map<String, dynamic>)
-        : null,
-      'team',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyProjectAndTeam.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectAndTeam(
+            project: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamProject>(
+              json['project'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamProject.fromJson(
+                      json['project'] as Map<String, dynamic>)
+                  : null,
+              'project',
+            ),
+            team: sdkRequired<UserEventPayloadWithOnlyProjectAndTeamTeam>(
+              json['team'] != null
+                  ? UserEventPayloadWithOnlyProjectAndTeamTeam.fromJson(
+                      json['team'] as Map<String, dynamic>)
+                  : null,
+              'team',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'project': project.toJson(),
-    'team': team.toJson(),
-  };
+        'project': project.toJson(),
+        'team': team.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName implements SdkJsonModel {
+class UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName
+    implements SdkJsonModel {
   final String projectId;
   final String? projectName;
 
@@ -487,28 +651,39 @@ class UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName impl
     this.projectName,
   });
 
-  UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName Function({
+  UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName
+      Function({
     String projectId,
     String? projectName,
   }) get copyWith => _copyWith;
 
-  UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName _copyWith({
+  UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName
+      _copyWith({
     Object? projectId = sdkOmittedValue,
     Object? projectName = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName(
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
-  );
+  }) =>
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName(
+            projectId: identical(projectId, sdkOmittedValue)
+                ? this.projectId
+                : projectId as String,
+            projectName: identical(projectName, sdkOmittedValue)
+                ? this.projectName
+                : projectName as String?,
+          );
 
-  factory UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName(
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectName: json['projectName'] as String?,
-  ), json);
+  factory UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyProjectIdAndProjectNameAndOptionalProjectName(
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectName: json['projectName'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'projectId': projectId,
-    if (projectName case final value?) 'projectName': value,
-  };
+        'projectId': projectId,
+        if (projectName case final value?) 'projectName': value,
+      };
 }

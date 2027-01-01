@@ -25,13 +25,15 @@ Future<SignKmsMessageResponse> signKmsMessage(ClientConfig config,
   validateLength('message', message, max: 44000);
   sdkValidatePattern('message', message, '^[A-Za-z0-9+/]*={0,2}\$');
 
-  return (await sdkRequest<SignKmsMessageResponse>('POST',
+  return (await sdkRequest<SignKmsMessageResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/sign'
               '/message',
           config: config,
           body: {'message': message},
           operationId: 'signKmsMessage',
-          fromJsonRaw: (value) => SignKmsMessageResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              SignKmsMessageResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -54,7 +56,8 @@ Future<SignKmsTokenResponse> signKmsToken(ClientConfig config,
     Map<String, dynamic>? headers,
     double? ttl,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<SignKmsTokenResponse>('POST',
+  return (await sdkRequest<SignKmsTokenResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/sign'
               '/token',
           config: config,
@@ -64,7 +67,8 @@ Future<SignKmsTokenResponse> signKmsToken(ClientConfig config,
             'ttl': SdkUtils.optional(ttl)
           },
           operationId: 'signKmsToken',
-          fromJsonRaw: (value) => SignKmsTokenResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              SignKmsTokenResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -96,7 +100,8 @@ Future<ListKmsIssuersResponse> listKmsIssuers(ClientConfig config,
           config: config,
           query: {'limit': limit, 'next': next, 'teamId': teamId, 'slug': slug},
           operationId: 'listKmsIssuers',
-          fromJsonRaw: (value) => ListKmsIssuersResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              ListKmsIssuersResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -145,7 +150,8 @@ Future<CreateKmsIssuerResponse> createKmsIssuer(ClientConfig config,
             'importKeyId': SdkUtils.optional(importKeyId)
           },
           operationId: 'createKmsIssuer',
-          fromJsonRaw: (value) => CreateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -197,13 +203,15 @@ Future<CreateKmsSigningKeyResponse> createKmsSigningKey(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
             'activation': SdkUtils.optional(activation),
-            'revokePreviousAfterHours': SdkUtils.optional(revokePreviousAfterHours),
+            'revokePreviousAfterHours':
+                SdkUtils.optional(revokePreviousAfterHours),
             'revokePreviousAt': SdkUtils.optional(revokePreviousAt),
             'importKey': SdkUtils.optional(importKey),
             'importKeyId': SdkUtils.optional(importKeyId)
           },
           operationId: 'createKmsSigningKey',
-          fromJsonRaw: (value) => CreateKmsSigningKeyResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => CreateKmsSigningKeyResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -232,16 +240,19 @@ Future<ActivateKmsSigningKeyResponse> activateKmsSigningKey(ClientConfig config,
     validateRange('revokePreviousAfterHours', revokePreviousAfterHours, min: 0);
   }
 
-  return (await sdkRequest<ActivateKmsSigningKeyResponse>('POST',
+  return (await sdkRequest<ActivateKmsSigningKeyResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/keys'
               '/${SdkUtils.pathSegment('keyId', keyId)}/activate',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
-            'revokePreviousAfterHours': SdkUtils.optional(revokePreviousAfterHours)
+            'revokePreviousAfterHours':
+                SdkUtils.optional(revokePreviousAfterHours)
           },
           operationId: 'activateKmsSigningKey',
-          fromJsonRaw: (value) => ActivateKmsSigningKeyResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => ActivateKmsSigningKeyResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -262,13 +273,15 @@ Future<RevokeKmsSigningKeyResponse> revokeKmsSigningKey(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<RevokeKmsSigningKeyResponse>('POST',
+  return (await sdkRequest<RevokeKmsSigningKeyResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}/keys'
               '/${SdkUtils.pathSegment('keyId', keyId)}/revoke',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'revokeKmsSigningKey',
-          fromJsonRaw: (value) => RevokeKmsSigningKeyResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => RevokeKmsSigningKeyResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -294,7 +307,8 @@ Future<GetKmsIssuerResponse> getKmsIssuer(ClientConfig config,
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getKmsIssuer',
-          fromJsonRaw: (value) => GetKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -326,7 +340,8 @@ Future<UpdateKmsIssuerResponse> updateKmsIssuer(ClientConfig config,
             'claimsSchema': SdkUtils.optional(claimsSchema)
           },
           operationId: 'updateKmsIssuer',
-          fromJsonRaw: (value) => UpdateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              UpdateKmsIssuerResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -380,7 +395,8 @@ Future<CreateKmsIssuerPolicyResponse> createKmsIssuerPolicy(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateItems('environments', environments, min: 1);
 
-  return (await sdkRequest<CreateKmsIssuerPolicyResponse>('POST',
+  return (await sdkRequest<CreateKmsIssuerPolicyResponse>(
+          'POST',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}'
               '/policies',
           config: config,
@@ -426,7 +442,8 @@ Future<UpdateKmsIssuerPolicyResponse> updateKmsIssuerPolicy(ClientConfig config,
     validateItems('environments', environments, min: 1);
   }
 
-  return (await sdkRequest<UpdateKmsIssuerPolicyResponse>('PATCH',
+  return (await sdkRequest<UpdateKmsIssuerPolicyResponse>(
+          'PATCH',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}'
               '/policies/${SdkUtils.pathSegment('kind', kind)}'
               '/${SdkUtils.pathSegment('policyKey', policyKey)}',
@@ -459,7 +476,8 @@ Future<void> deleteKmsIssuerPolicy(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<void>('DELETE',
+  return (await sdkRequest<void>(
+          'DELETE',
           '/v1/kms/issuers/${SdkUtils.pathSegment('issuerId', issuerId)}'
               '/policies/${SdkUtils.pathSegment('kind', kind)}'
               '/${SdkUtils.pathSegment('policyKey', policyKey)}',

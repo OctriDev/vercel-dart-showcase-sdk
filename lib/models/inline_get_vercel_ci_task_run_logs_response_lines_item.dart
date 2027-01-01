@@ -9,7 +9,8 @@ class GetVercelCiTaskRunLogsResponseLinesItem implements SdkJsonModel {
   final double timestamp;
   final String message;
 
-  const GetVercelCiTaskRunLogsResponseLinesItem({required this.level, required this.timestamp, required this.message});
+  const GetVercelCiTaskRunLogsResponseLinesItem(
+      {required this.level, required this.timestamp, required this.message});
 
   GetVercelCiTaskRunLogsResponseLinesItem Function({
     String level,
@@ -21,25 +22,34 @@ class GetVercelCiTaskRunLogsResponseLinesItem implements SdkJsonModel {
     Object? level = sdkOmittedValue,
     Object? timestamp = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiTaskRunLogsResponseLinesItem(
-    level: identical(level, sdkOmittedValue) ? this.level : level as String,
-    timestamp: identical(timestamp, sdkOmittedValue) ? this.timestamp : timestamp as double,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiTaskRunLogsResponseLinesItem(
+        level: identical(level, sdkOmittedValue) ? this.level : level as String,
+        timestamp: identical(timestamp, sdkOmittedValue)
+            ? this.timestamp
+            : timestamp as double,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiTaskRunLogsResponseLinesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiTaskRunLogsResponseLinesItem(
-    level: sdkRequired<String>(json['level'] as String?, 'level'),
-    timestamp: sdkRequired<double>((json['timestamp'] as num?)?.toDouble(), 'timestamp'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiTaskRunLogsResponseLinesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiTaskRunLogsResponseLinesItem(
+            level: sdkRequired<String>(json['level'] as String?, 'level'),
+            timestamp: sdkRequired<double>(
+                (json['timestamp'] as num?)?.toDouble(), 'timestamp'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'level': level,
-    'timestamp': timestamp,
-    'message': message,
-  };
+        'level': level,
+        'timestamp': timestamp,
+        'message': message,
+      };
 }
 
 class GetVercelCiTaskRunLogsResponse implements SdkJsonModel {
@@ -47,28 +57,34 @@ class GetVercelCiTaskRunLogsResponse implements SdkJsonModel {
 
   const GetVercelCiTaskRunLogsResponse({required this.lines});
 
-  GetVercelCiTaskRunLogsResponse Function({
-    List<GetVercelCiTaskRunLogsResponseLinesItem> lines
-  }) get copyWith => _copyWith;
+  GetVercelCiTaskRunLogsResponse Function(
+          {List<GetVercelCiTaskRunLogsResponseLinesItem> lines})
+      get copyWith => _copyWith;
 
-  GetVercelCiTaskRunLogsResponse _copyWith({Object? lines = sdkOmittedValue}) => GetVercelCiTaskRunLogsResponse(
-    lines: identical(lines, sdkOmittedValue) ? this.lines : lines as List<GetVercelCiTaskRunLogsResponseLinesItem>,
-  );
+  GetVercelCiTaskRunLogsResponse _copyWith({Object? lines = sdkOmittedValue}) =>
+      GetVercelCiTaskRunLogsResponse(
+        lines: identical(lines, sdkOmittedValue)
+            ? this.lines
+            : lines as List<GetVercelCiTaskRunLogsResponseLinesItem>,
+      );
 
   factory GetVercelCiTaskRunLogsResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiTaskRunLogsResponse(
-    lines: sdkRequired<List<GetVercelCiTaskRunLogsResponseLinesItem>>(
-      (json['lines'] as List?)?.map(
-        (e) => GetVercelCiTaskRunLogsResponseLinesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'lines',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          GetVercelCiTaskRunLogsResponse(
+            lines: sdkRequired<List<GetVercelCiTaskRunLogsResponseLinesItem>>(
+              (json['lines'] as List?)
+                  ?.map((e) => GetVercelCiTaskRunLogsResponseLinesItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'lines',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lines': lines.map((item) => item.toJson()).toList(),
-  };
+        'lines': lines.map((item) => item.toJson()).toList(),
+      };
 }
 
 class CreateWebInsightsToggleRequestBody implements SdkJsonModel {
@@ -76,21 +92,27 @@ class CreateWebInsightsToggleRequestBody implements SdkJsonModel {
 
   const CreateWebInsightsToggleRequestBody({required this.value});
 
-  CreateWebInsightsToggleRequestBody Function({bool value}) get copyWith => _copyWith;
+  CreateWebInsightsToggleRequestBody Function({bool value}) get copyWith =>
+      _copyWith;
 
-  CreateWebInsightsToggleRequestBody _copyWith({Object? value = sdkOmittedValue}) => CreateWebInsightsToggleRequestBody(
-    value: identical(value, sdkOmittedValue) ? this.value : value as bool,
-  );
+  CreateWebInsightsToggleRequestBody _copyWith(
+          {Object? value = sdkOmittedValue}) =>
+      CreateWebInsightsToggleRequestBody(
+        value: identical(value, sdkOmittedValue) ? this.value : value as bool,
+      );
 
-  factory CreateWebInsightsToggleRequestBody.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateWebInsightsToggleRequestBody(
-    value: sdkRequired<bool>(json['value'] as bool?, 'value'),
-  ), json);
+  factory CreateWebInsightsToggleRequestBody.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateWebInsightsToggleRequestBody(
+            value: sdkRequired<bool>(json['value'] as bool?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-  };
+        'value': value,
+      };
 }
 
 class CreateWebInsightsToggleResponse implements SdkJsonModel {
@@ -98,24 +120,34 @@ class CreateWebInsightsToggleResponse implements SdkJsonModel {
 
   const CreateWebInsightsToggleResponse({required this.value});
 
-  CreateWebInsightsToggleResponse Function({CreateWebInsightsToggleResponseValue value}) get copyWith => _copyWith;
+  CreateWebInsightsToggleResponse Function(
+      {CreateWebInsightsToggleResponseValue value}) get copyWith => _copyWith;
 
-  CreateWebInsightsToggleResponse _copyWith({Object? value = sdkOmittedValue}) => CreateWebInsightsToggleResponse(
-    value: identical(value, sdkOmittedValue) ? this.value : value as CreateWebInsightsToggleResponseValue,
-  );
+  CreateWebInsightsToggleResponse _copyWith(
+          {Object? value = sdkOmittedValue}) =>
+      CreateWebInsightsToggleResponse(
+        value: identical(value, sdkOmittedValue)
+            ? this.value
+            : value as CreateWebInsightsToggleResponseValue,
+      );
 
   factory CreateWebInsightsToggleResponse.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateWebInsightsToggleResponse(
-    value: sdkRequired<CreateWebInsightsToggleResponseValue>(
-      json['value'] != null ? CreateWebInsightsToggleResponseValue.fromJson(json['value'] as bool) : null,
-      'value',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          CreateWebInsightsToggleResponse(
+            value: sdkRequired<CreateWebInsightsToggleResponseValue>(
+              json['value'] != null
+                  ? CreateWebInsightsToggleResponseValue.fromJson(
+                      json['value'] as bool)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value.toJson(),
-  };
+        'value': value.toJson(),
+      };
 }
 
 class AggregatePageviewsResponseQuery implements SdkJsonModel {
@@ -147,36 +179,47 @@ class AggregatePageviewsResponseQuery implements SdkJsonModel {
     Object? limit = sdkOmittedValue,
     Object? since = sdkOmittedValue,
     Object? until = sdkOmittedValue,
-  }) => AggregatePageviewsResponseQuery(
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as String?,
-    groupBy: identical(
-      groupBy,
-      sdkOmittedValue,
-    ) ? this.groupBy : groupBy as List<AggregatePageviewsResponseQueryGroupByItem>?,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    since: identical(since, sdkOmittedValue) ? this.since : since as String,
-    until: identical(until, sdkOmittedValue) ? this.until : until as String,
-  );
+  }) =>
+      AggregatePageviewsResponseQuery(
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as String?,
+        groupBy: identical(
+          groupBy,
+          sdkOmittedValue,
+        )
+            ? this.groupBy
+            : groupBy as List<AggregatePageviewsResponseQueryGroupByItem>?,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+        since: identical(since, sdkOmittedValue) ? this.since : since as String,
+        until: identical(until, sdkOmittedValue) ? this.until : until as String,
+      );
 
   factory AggregatePageviewsResponseQuery.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AggregatePageviewsResponseQuery(
-    filter: json['filter'] as String?,
-    groupBy: (json['groupBy'] as List?)?.map(
-      (e) => AggregatePageviewsResponseQueryGroupByItem.fromJson(e as String)
-    ).toList(),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    since: sdkRequired<String>(json['since'] as String?, 'since'),
-    until: sdkRequired<String>(json['until'] as String?, 'until'),
-  ), json);
+      sdkKeepRawJson(
+          AggregatePageviewsResponseQuery(
+            filter: json['filter'] as String?,
+            groupBy: (json['groupBy'] as List?)
+                ?.map((e) =>
+                    AggregatePageviewsResponseQueryGroupByItem.fromJson(
+                        e as String))
+                .toList(),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            since: sdkRequired<String>(json['since'] as String?, 'since'),
+            until: sdkRequired<String>(json['until'] as String?, 'until'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (filter case final value?) 'filter': value,
-    if (groupBy case final value?) 'groupBy': value.map((item) => item.toJson()).toList(),
-    'limit': limit,
-    'since': since,
-    'until': until,
-  };
+        if (filter case final value?) 'filter': value,
+        if (groupBy case final value?)
+          'groupBy': value.map((item) => item.toJson()).toList(),
+        'limit': limit,
+        'since': since,
+        'until': until,
+      };
 }
 
 class AggregatePageviewsResponse implements SdkJsonModel {
@@ -184,7 +227,8 @@ class AggregatePageviewsResponse implements SdkJsonModel {
   final AggregatePageviewsResponseQuery query;
   final double version;
 
-  const AggregatePageviewsResponse({required this.data, required this.query, required this.version});
+  const AggregatePageviewsResponse(
+      {required this.data, required this.query, required this.version});
 
   AggregatePageviewsResponse Function({
     AggregatePageviewsResponseData data,
@@ -196,30 +240,46 @@ class AggregatePageviewsResponse implements SdkJsonModel {
     Object? data = sdkOmittedValue,
     Object? query = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => AggregatePageviewsResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as AggregatePageviewsResponseData,
-    query: identical(query, sdkOmittedValue) ? this.query : query as AggregatePageviewsResponseQuery,
-    version: identical(version, sdkOmittedValue) ? this.version : version as double,
-  );
+  }) =>
+      AggregatePageviewsResponse(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as AggregatePageviewsResponseData,
+        query: identical(query, sdkOmittedValue)
+            ? this.query
+            : query as AggregatePageviewsResponseQuery,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as double,
+      );
 
-  factory AggregatePageviewsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AggregatePageviewsResponse(
-    data: sdkRequired<AggregatePageviewsResponseData>(
-      json['data'] != null ? AggregatePageviewsResponseData.fromJson(json['data']) : null,
-      'data',
-    ),
-    query: sdkRequired<AggregatePageviewsResponseQuery>(
-      json['query'] != null ? AggregatePageviewsResponseQuery.fromJson(json['query'] as Map<String, dynamic>) : null,
-      'query',
-    ),
-    version: sdkRequired<double>((json['version'] as num?)?.toDouble(), 'version'),
-  ), json);
+  factory AggregatePageviewsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AggregatePageviewsResponse(
+            data: sdkRequired<AggregatePageviewsResponseData>(
+              json['data'] != null
+                  ? AggregatePageviewsResponseData.fromJson(json['data'])
+                  : null,
+              'data',
+            ),
+            query: sdkRequired<AggregatePageviewsResponseQuery>(
+              json['query'] != null
+                  ? AggregatePageviewsResponseQuery.fromJson(
+                      json['query'] as Map<String, dynamic>)
+                  : null,
+              'query',
+            ),
+            version: sdkRequired<double>(
+                (json['version'] as num?)?.toDouble(), 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    'query': query.toJson(),
-    'version': version,
-  };
+        'data': data.toJson(),
+        'query': query.toJson(),
+        'version': version,
+      };
 }
 
 class AggregateEventsResponseQuery implements SdkJsonModel {
@@ -251,36 +311,46 @@ class AggregateEventsResponseQuery implements SdkJsonModel {
     Object? limit = sdkOmittedValue,
     Object? since = sdkOmittedValue,
     Object? until = sdkOmittedValue,
-  }) => AggregateEventsResponseQuery(
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as String?,
-    groupBy: identical(
-      groupBy,
-      sdkOmittedValue,
-    ) ? this.groupBy : groupBy as List<AggregateEventsResponseQueryGroupByItem>?,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    since: identical(since, sdkOmittedValue) ? this.since : since as String,
-    until: identical(until, sdkOmittedValue) ? this.until : until as String,
-  );
+  }) =>
+      AggregateEventsResponseQuery(
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as String?,
+        groupBy: identical(
+          groupBy,
+          sdkOmittedValue,
+        )
+            ? this.groupBy
+            : groupBy as List<AggregateEventsResponseQueryGroupByItem>?,
+        limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
+        since: identical(since, sdkOmittedValue) ? this.since : since as String,
+        until: identical(until, sdkOmittedValue) ? this.until : until as String,
+      );
 
   factory AggregateEventsResponseQuery.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(AggregateEventsResponseQuery(
-    filter: json['filter'] as String?,
-    groupBy: (json['groupBy'] as List?)?.map(
-      (e) => AggregateEventsResponseQueryGroupByItem.fromJson(e as String)
-    ).toList(),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    since: sdkRequired<String>(json['since'] as String?, 'since'),
-    until: sdkRequired<String>(json['until'] as String?, 'until'),
-  ), json);
+      sdkKeepRawJson(
+          AggregateEventsResponseQuery(
+            filter: json['filter'] as String?,
+            groupBy: (json['groupBy'] as List?)
+                ?.map((e) => AggregateEventsResponseQueryGroupByItem.fromJson(
+                    e as String))
+                .toList(),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            since: sdkRequired<String>(json['since'] as String?, 'since'),
+            until: sdkRequired<String>(json['until'] as String?, 'until'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (filter case final value?) 'filter': value,
-    if (groupBy case final value?) 'groupBy': value.map((item) => item.toJson()).toList(),
-    'limit': limit,
-    'since': since,
-    'until': until,
-  };
+        if (filter case final value?) 'filter': value,
+        if (groupBy case final value?)
+          'groupBy': value.map((item) => item.toJson()).toList(),
+        'limit': limit,
+        'since': since,
+        'until': until,
+      };
 }
 
 class AggregateEventsResponse implements SdkJsonModel {
@@ -288,7 +358,8 @@ class AggregateEventsResponse implements SdkJsonModel {
   final AggregateEventsResponseQuery query;
   final double version;
 
-  const AggregateEventsResponse({required this.data, required this.query, required this.version});
+  const AggregateEventsResponse(
+      {required this.data, required this.query, required this.version});
 
   AggregateEventsResponse Function({
     AggregateEventsResponseData data,
@@ -300,30 +371,46 @@ class AggregateEventsResponse implements SdkJsonModel {
     Object? data = sdkOmittedValue,
     Object? query = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => AggregateEventsResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as AggregateEventsResponseData,
-    query: identical(query, sdkOmittedValue) ? this.query : query as AggregateEventsResponseQuery,
-    version: identical(version, sdkOmittedValue) ? this.version : version as double,
-  );
+  }) =>
+      AggregateEventsResponse(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as AggregateEventsResponseData,
+        query: identical(query, sdkOmittedValue)
+            ? this.query
+            : query as AggregateEventsResponseQuery,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as double,
+      );
 
-  factory AggregateEventsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AggregateEventsResponse(
-    data: sdkRequired<AggregateEventsResponseData>(
-      json['data'] != null ? AggregateEventsResponseData.fromJson(json['data']) : null,
-      'data',
-    ),
-    query: sdkRequired<AggregateEventsResponseQuery>(
-      json['query'] != null ? AggregateEventsResponseQuery.fromJson(json['query'] as Map<String, dynamic>) : null,
-      'query',
-    ),
-    version: sdkRequired<double>((json['version'] as num?)?.toDouble(), 'version'),
-  ), json);
+  factory AggregateEventsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AggregateEventsResponse(
+            data: sdkRequired<AggregateEventsResponseData>(
+              json['data'] != null
+                  ? AggregateEventsResponseData.fromJson(json['data'])
+                  : null,
+              'data',
+            ),
+            query: sdkRequired<AggregateEventsResponseQuery>(
+              json['query'] != null
+                  ? AggregateEventsResponseQuery.fromJson(
+                      json['query'] as Map<String, dynamic>)
+                  : null,
+              'query',
+            ),
+            version: sdkRequired<double>(
+                (json['version'] as num?)?.toDouble(), 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    'query': query.toJson(),
-    'version': version,
-  };
+        'data': data.toJson(),
+        'query': query.toJson(),
+        'version': version,
+      };
 }
 
 class CountPageviewsResponseQuery implements SdkJsonModel {
@@ -331,32 +418,40 @@ class CountPageviewsResponseQuery implements SdkJsonModel {
   final String since;
   final String until;
 
-  const CountPageviewsResponseQuery({this.filter, required this.since, required this.until});
+  const CountPageviewsResponseQuery(
+      {this.filter, required this.since, required this.until});
 
-  CountPageviewsResponseQuery Function({String? filter, String since, String until}) get copyWith => _copyWith;
+  CountPageviewsResponseQuery Function(
+      {String? filter, String since, String until}) get copyWith => _copyWith;
 
   CountPageviewsResponseQuery _copyWith({
     Object? filter = sdkOmittedValue,
     Object? since = sdkOmittedValue,
     Object? until = sdkOmittedValue,
-  }) => CountPageviewsResponseQuery(
-    filter: identical(filter, sdkOmittedValue) ? this.filter : filter as String?,
-    since: identical(since, sdkOmittedValue) ? this.since : since as String,
-    until: identical(until, sdkOmittedValue) ? this.until : until as String,
-  );
+  }) =>
+      CountPageviewsResponseQuery(
+        filter: identical(filter, sdkOmittedValue)
+            ? this.filter
+            : filter as String?,
+        since: identical(since, sdkOmittedValue) ? this.since : since as String,
+        until: identical(until, sdkOmittedValue) ? this.until : until as String,
+      );
 
-  factory CountPageviewsResponseQuery.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CountPageviewsResponseQuery(
-    filter: json['filter'] as String?,
-    since: sdkRequired<String>(json['since'] as String?, 'since'),
-    until: sdkRequired<String>(json['until'] as String?, 'until'),
-  ), json);
+  factory CountPageviewsResponseQuery.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CountPageviewsResponseQuery(
+            filter: json['filter'] as String?,
+            since: sdkRequired<String>(json['since'] as String?, 'since'),
+            until: sdkRequired<String>(json['until'] as String?, 'until'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (filter case final value?) 'filter': value,
-    'since': since,
-    'until': until,
-  };
+        if (filter case final value?) 'filter': value,
+        'since': since,
+        'until': until,
+      };
 }
 
 class CountPageviewsResponse implements SdkJsonModel {
@@ -364,7 +459,8 @@ class CountPageviewsResponse implements SdkJsonModel {
   final CountPageviewsResponseQuery query;
   final double version;
 
-  const CountPageviewsResponse({required this.data, required this.query, required this.version});
+  const CountPageviewsResponse(
+      {required this.data, required this.query, required this.version});
 
   CountPageviewsResponse Function({
     CountPageviewsResponseData data,
@@ -376,28 +472,44 @@ class CountPageviewsResponse implements SdkJsonModel {
     Object? data = sdkOmittedValue,
     Object? query = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => CountPageviewsResponse(
-    data: identical(data, sdkOmittedValue) ? this.data : data as CountPageviewsResponseData,
-    query: identical(query, sdkOmittedValue) ? this.query : query as CountPageviewsResponseQuery,
-    version: identical(version, sdkOmittedValue) ? this.version : version as double,
-  );
+  }) =>
+      CountPageviewsResponse(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as CountPageviewsResponseData,
+        query: identical(query, sdkOmittedValue)
+            ? this.query
+            : query as CountPageviewsResponseQuery,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as double,
+      );
 
-  factory CountPageviewsResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CountPageviewsResponse(
-    data: sdkRequired<CountPageviewsResponseData>(
-      json['data'] != null ? CountPageviewsResponseData.fromJson(json['data']) : null,
-      'data',
-    ),
-    query: sdkRequired<CountPageviewsResponseQuery>(
-      json['query'] != null ? CountPageviewsResponseQuery.fromJson(json['query'] as Map<String, dynamic>) : null,
-      'query',
-    ),
-    version: sdkRequired<double>((json['version'] as num?)?.toDouble(), 'version'),
-  ), json);
+  factory CountPageviewsResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CountPageviewsResponse(
+            data: sdkRequired<CountPageviewsResponseData>(
+              json['data'] != null
+                  ? CountPageviewsResponseData.fromJson(json['data'])
+                  : null,
+              'data',
+            ),
+            query: sdkRequired<CountPageviewsResponseQuery>(
+              json['query'] != null
+                  ? CountPageviewsResponseQuery.fromJson(
+                      json['query'] as Map<String, dynamic>)
+                  : null,
+              'query',
+            ),
+            version: sdkRequired<double>(
+                (json['version'] as num?)?.toDouble(), 'version'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    'query': query.toJson(),
-    'version': version,
-  };
+        'data': data.toJson(),
+        'query': query.toJson(),
+        'version': version,
+      };
 }

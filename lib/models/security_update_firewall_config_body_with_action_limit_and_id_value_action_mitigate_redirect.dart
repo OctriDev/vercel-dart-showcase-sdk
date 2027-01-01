@@ -4,7 +4,7 @@
 part of 'security_update.dart';
 
 class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String location;
   final bool permanent;
 
@@ -13,59 +13,78 @@ class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigat
     required this.permanent,
   });
 
-  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject Function({
+  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject
+      Function({
     String location,
     bool permanent,
   }) get copyWith => _copyWith;
 
-  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject _copyWith({
+  UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject
+      _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(permanent, sdkOmittedValue) ? this.permanent : permanent as bool,
-  );
+  }) =>
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject(
+            location: identical(location, sdkOmittedValue)
+                ? this.location
+                : location as String,
+            permanent: identical(permanent, sdkOmittedValue)
+                ? this.permanent
+                : permanent as bool,
+          );
 
-  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<bool>(json['permanent'] as bool?, 'permanent'),
-  ), json);
+  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent:
+                sdkRequired<bool>(json['permanent'] as bool?, 'permanent'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent,
-  };
+        'location': location,
+        'permanent': permanent,
+      };
 }
 
-sealed class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect extends SdkUnion {
+sealed class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect
+    extends SdkUnion {
   const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect();
-  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect.fromJson(Object? json) {
+  factory UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect.fromJson(
+      Object? json) {
     if (json is String) {
-      return UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectString(json);
+      return UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectString(
+          json);
     }
     try {
       return UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObjectModel(
-        UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject.fromJson(json as Map<String, dynamic>)
-      );
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject
+              .fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect"
-    );
+        "No variant matched for UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect");
   }
 }
 
 final class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObjectModel
-  extends UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect {
-  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject value;
-  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect {
+  final UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObject
+      value;
+  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectObjectModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectString
-  extends UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect {
+    extends UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirect {
   final String value;
-  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectString(this.value);
-  @override Object? toJson() => value;
+  const UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdValueActionMitigateRedirectString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

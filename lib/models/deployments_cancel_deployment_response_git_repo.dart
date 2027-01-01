@@ -48,60 +48,87 @@ class CancelDeploymentResponseGitRepoGitlab implements SdkJsonModel {
     Object? projectId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? url = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitRepoGitlab(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    namespace: identical(namespace, sdkOmittedValue) ? this.namespace : namespace as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as CancelDeploymentResponseGitRepoGitlabOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as CancelDeploymentResponseGitRepoGitlabPrivate,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitRepoGitlabType,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-  );
+  }) =>
+      CancelDeploymentResponseGitRepoGitlab(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        namespace: identical(namespace, sdkOmittedValue)
+            ? this.namespace
+            : namespace as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as CancelDeploymentResponseGitRepoGitlabOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as CancelDeploymentResponseGitRepoGitlabPrivate,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitRepoGitlabType,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+      );
 
-  factory CancelDeploymentResponseGitRepoGitlab.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitRepoGitlab(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    namespace: sdkRequired<String>(json['namespace'] as String?, 'namespace'),
-    ownerType: sdkRequired<CancelDeploymentResponseGitRepoGitlabOwnerType>(
-      json['ownerType'] != null
-        ? CancelDeploymentResponseGitRepoGitlabOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<CancelDeploymentResponseGitRepoGitlabPrivate>(
-      json['private'] != null ? CancelDeploymentResponseGitRepoGitlabPrivate.fromJson(json['private'] as bool) : null,
-      'private',
-    ),
-    projectId: sdkRequired<double>((json['projectId'] as num?)?.toDouble(), 'projectId'),
-    type: sdkRequired<CancelDeploymentResponseGitRepoGitlabType>(
-      json['type'] != null ? CancelDeploymentResponseGitRepoGitlabType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-  ), json);
+  factory CancelDeploymentResponseGitRepoGitlab.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitRepoGitlab(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            namespace:
+                sdkRequired<String>(json['namespace'] as String?, 'namespace'),
+            ownerType:
+                sdkRequired<CancelDeploymentResponseGitRepoGitlabOwnerType>(
+              json['ownerType'] != null
+                  ? CancelDeploymentResponseGitRepoGitlabOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private: sdkRequired<CancelDeploymentResponseGitRepoGitlabPrivate>(
+              json['private'] != null
+                  ? CancelDeploymentResponseGitRepoGitlabPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            projectId: sdkRequired<double>(
+                (json['projectId'] as num?)?.toDouble(), 'projectId'),
+            type: sdkRequired<CancelDeploymentResponseGitRepoGitlabType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitRepoGitlabType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'namespace': namespace,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'projectId': projectId,
-    'type': type.toJson(),
-    'url': url,
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'namespace': namespace,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'projectId': projectId,
+        'type': type.toJson(),
+        'url': url,
+      };
 }
 
 class CancelDeploymentResponseGitRepoGithub implements SdkJsonModel {
@@ -153,63 +180,89 @@ class CancelDeploymentResponseGitRepoGithub implements SdkJsonModel {
     Object? repoId = sdkOmittedValue,
     Object? repoOwnerId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitRepoGithub(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as CancelDeploymentResponseGitRepoGithubOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as CancelDeploymentResponseGitRepoGithubPrivate,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
-    repoOwnerId: identical(repoOwnerId, sdkOmittedValue) ? this.repoOwnerId : repoOwnerId as double,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitRepoGithubType,
-  );
+  }) =>
+      CancelDeploymentResponseGitRepoGithub(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as CancelDeploymentResponseGitRepoGithubOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as CancelDeploymentResponseGitRepoGithubPrivate,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as double,
+        repoOwnerId: identical(repoOwnerId, sdkOmittedValue)
+            ? this.repoOwnerId
+            : repoOwnerId as double,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitRepoGithubType,
+      );
 
-  factory CancelDeploymentResponseGitRepoGithub.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitRepoGithub(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ownerType: sdkRequired<CancelDeploymentResponseGitRepoGithubOwnerType>(
-      json['ownerType'] != null
-        ? CancelDeploymentResponseGitRepoGithubOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<CancelDeploymentResponseGitRepoGithubPrivate>(
-      json['private'] != null ? CancelDeploymentResponseGitRepoGithubPrivate.fromJson(json['private'] as bool) : null,
-      'private',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<double>((json['repoId'] as num?)?.toDouble(), 'repoId'),
-    repoOwnerId: sdkRequired<double>((json['repoOwnerId'] as num?)?.toDouble(), 'repoOwnerId'),
-    type: sdkRequired<CancelDeploymentResponseGitRepoGithubType>(
-      json['type'] != null ? CancelDeploymentResponseGitRepoGithubType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitRepoGithub.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitRepoGithub(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ownerType:
+                sdkRequired<CancelDeploymentResponseGitRepoGithubOwnerType>(
+              json['ownerType'] != null
+                  ? CancelDeploymentResponseGitRepoGithubOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private: sdkRequired<CancelDeploymentResponseGitRepoGithubPrivate>(
+              json['private'] != null
+                  ? CancelDeploymentResponseGitRepoGithubPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<double>(
+                (json['repoId'] as num?)?.toDouble(), 'repoId'),
+            repoOwnerId: sdkRequired<double>(
+                (json['repoOwnerId'] as num?)?.toDouble(), 'repoOwnerId'),
+            type: sdkRequired<CancelDeploymentResponseGitRepoGithubType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitRepoGithubType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'org': org,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repo': repo,
-    'repoId': repoId,
-    'repoOwnerId': repoOwnerId,
-    'type': type.toJson(),
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'org': org,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repo': repo,
+        'repoId': repoId,
+        'repoOwnerId': repoOwnerId,
+        'type': type.toJson(),
+      };
 }
 
 class CancelDeploymentResponseGitRepoBitbucket implements SdkJsonModel {
@@ -261,65 +314,91 @@ class CancelDeploymentResponseGitRepoBitbucket implements SdkJsonModel {
     Object? slug = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? workspaceUuid = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitRepoBitbucket(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as CancelDeploymentResponseGitRepoBitbucketOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as CancelDeploymentResponseGitRepoBitbucketPrivate,
-    repoUuid: identical(repoUuid, sdkOmittedValue) ? this.repoUuid : repoUuid as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitRepoBitbucketType,
-    workspaceUuid: identical(workspaceUuid, sdkOmittedValue) ? this.workspaceUuid : workspaceUuid as String,
-  );
+  }) =>
+      CancelDeploymentResponseGitRepoBitbucket(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as CancelDeploymentResponseGitRepoBitbucketOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as CancelDeploymentResponseGitRepoBitbucketPrivate,
+        repoUuid: identical(repoUuid, sdkOmittedValue)
+            ? this.repoUuid
+            : repoUuid as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitRepoBitbucketType,
+        workspaceUuid: identical(workspaceUuid, sdkOmittedValue)
+            ? this.workspaceUuid
+            : workspaceUuid as String,
+      );
 
-  factory CancelDeploymentResponseGitRepoBitbucket.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitRepoBitbucket(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerType: sdkRequired<CancelDeploymentResponseGitRepoBitbucketOwnerType>(
-      json['ownerType'] != null
-        ? CancelDeploymentResponseGitRepoBitbucketOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<CancelDeploymentResponseGitRepoBitbucketPrivate>(
-      json['private'] != null
-        ? CancelDeploymentResponseGitRepoBitbucketPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    repoUuid: sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    type: sdkRequired<CancelDeploymentResponseGitRepoBitbucketType>(
-      json['type'] != null ? CancelDeploymentResponseGitRepoBitbucketType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    workspaceUuid: sdkRequired<String>(json['workspaceUuid'] as String?, 'workspaceUuid'),
-  ), json);
+  factory CancelDeploymentResponseGitRepoBitbucket.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitRepoBitbucket(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerType:
+                sdkRequired<CancelDeploymentResponseGitRepoBitbucketOwnerType>(
+              json['ownerType'] != null
+                  ? CancelDeploymentResponseGitRepoBitbucketOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private:
+                sdkRequired<CancelDeploymentResponseGitRepoBitbucketPrivate>(
+              json['private'] != null
+                  ? CancelDeploymentResponseGitRepoBitbucketPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repoUuid:
+                sdkRequired<String>(json['repoUuid'] as String?, 'repoUuid'),
+            slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+            type: sdkRequired<CancelDeploymentResponseGitRepoBitbucketType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitRepoBitbucketType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            workspaceUuid: sdkRequired<String>(
+                json['workspaceUuid'] as String?, 'workspaceUuid'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'owner': owner,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repoUuid': repoUuid,
-    'slug': slug,
-    'type': type.toJson(),
-    'workspaceUuid': workspaceUuid,
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'owner': owner,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repoUuid': repoUuid,
+        'slug': slug,
+        'type': type.toJson(),
+        'workspaceUuid': workspaceUuid,
+      };
 }
 
 class CancelDeploymentResponseGitRepoVercel implements SdkJsonModel {
@@ -363,68 +442,91 @@ class CancelDeploymentResponseGitRepoVercel implements SdkJsonModel {
     Object? private = sdkOmittedValue,
     Object? repo = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitRepoVercel(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    org: identical(org, sdkOmittedValue) ? this.org : org as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as CancelDeploymentResponseGitRepoVercelOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as CancelDeploymentResponseGitRepoVercelPrivate,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitRepoVercelType,
-  );
+  }) =>
+      CancelDeploymentResponseGitRepoVercel(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        org: identical(org, sdkOmittedValue) ? this.org : org as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as CancelDeploymentResponseGitRepoVercelOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as CancelDeploymentResponseGitRepoVercelPrivate,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitRepoVercelType,
+      );
 
-  factory CancelDeploymentResponseGitRepoVercel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitRepoVercel(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    org: sdkRequired<String>(json['org'] as String?, 'org'),
-    ownerType: sdkRequired<CancelDeploymentResponseGitRepoVercelOwnerType>(
-      json['ownerType'] != null
-        ? CancelDeploymentResponseGitRepoVercelOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<CancelDeploymentResponseGitRepoVercelPrivate>(
-      json['private'] != null ? CancelDeploymentResponseGitRepoVercelPrivate.fromJson(json['private'] as bool) : null,
-      'private',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    type: sdkRequired<CancelDeploymentResponseGitRepoVercelType>(
-      json['type'] != null ? CancelDeploymentResponseGitRepoVercelType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitRepoVercel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitRepoVercel(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            org: sdkRequired<String>(json['org'] as String?, 'org'),
+            ownerType:
+                sdkRequired<CancelDeploymentResponseGitRepoVercelOwnerType>(
+              json['ownerType'] != null
+                  ? CancelDeploymentResponseGitRepoVercelOwnerType.fromJson(
+                      json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private: sdkRequired<CancelDeploymentResponseGitRepoVercelPrivate>(
+              json['private'] != null
+                  ? CancelDeploymentResponseGitRepoVercelPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            type: sdkRequired<CancelDeploymentResponseGitRepoVercelType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitRepoVercelType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'org': org,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repo': repo,
-    'type': type.toJson(),
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'org': org,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repo': repo,
+        'type': type.toJson(),
+      };
 }
 
 class CancelDeploymentResponseGitRepoCursorOrigin implements SdkJsonModel {
   final String defaultBranch;
   final String name;
+
   /// Owner (namespace) slug.
   final String owner;
   final CancelDeploymentResponseGitRepoCursorOriginOwnerType ownerType;
   final String path;
   final CancelDeploymentResponseGitRepoCursorOriginPrivate private;
   final String repo;
+
   /// Origin repository id.
   final String repoId;
   final CancelDeploymentResponseGitRepoCursorOriginType type;
@@ -463,62 +565,83 @@ class CancelDeploymentResponseGitRepoCursorOrigin implements SdkJsonModel {
     Object? repo = sdkOmittedValue,
     Object? repoId = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CancelDeploymentResponseGitRepoCursorOrigin(
-    defaultBranch: identical(defaultBranch, sdkOmittedValue) ? this.defaultBranch : defaultBranch as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
-    ownerType: identical(
-      ownerType,
-      sdkOmittedValue,
-    ) ? this.ownerType : ownerType as CancelDeploymentResponseGitRepoCursorOriginOwnerType,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    private: identical(
-      private,
-      sdkOmittedValue,
-    ) ? this.private : private as CancelDeploymentResponseGitRepoCursorOriginPrivate,
-    repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseGitRepoCursorOriginType,
-  );
+  }) =>
+      CancelDeploymentResponseGitRepoCursorOrigin(
+        defaultBranch: identical(defaultBranch, sdkOmittedValue)
+            ? this.defaultBranch
+            : defaultBranch as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+        ownerType: identical(
+          ownerType,
+          sdkOmittedValue,
+        )
+            ? this.ownerType
+            : ownerType as CancelDeploymentResponseGitRepoCursorOriginOwnerType,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        private: identical(
+          private,
+          sdkOmittedValue,
+        )
+            ? this.private
+            : private as CancelDeploymentResponseGitRepoCursorOriginPrivate,
+        repo: identical(repo, sdkOmittedValue) ? this.repo : repo as String,
+        repoId:
+            identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseGitRepoCursorOriginType,
+      );
 
-  factory CancelDeploymentResponseGitRepoCursorOrigin.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CancelDeploymentResponseGitRepoCursorOrigin(
-    defaultBranch: sdkRequired<String>(json['defaultBranch'] as String?, 'defaultBranch'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
-    ownerType: sdkRequired<CancelDeploymentResponseGitRepoCursorOriginOwnerType>(
-      json['ownerType'] != null
-        ? CancelDeploymentResponseGitRepoCursorOriginOwnerType.fromJson(json['ownerType'] as String)
-        : null,
-      'ownerType',
-    ),
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    private: sdkRequired<CancelDeploymentResponseGitRepoCursorOriginPrivate>(
-      json['private'] != null
-        ? CancelDeploymentResponseGitRepoCursorOriginPrivate.fromJson(json['private'] as bool)
-        : null,
-      'private',
-    ),
-    repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
-    repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
-    type: sdkRequired<CancelDeploymentResponseGitRepoCursorOriginType>(
-      json['type'] != null ? CancelDeploymentResponseGitRepoCursorOriginType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-  ), json);
+  factory CancelDeploymentResponseGitRepoCursorOrigin.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponseGitRepoCursorOrigin(
+            defaultBranch: sdkRequired<String>(
+                json['defaultBranch'] as String?, 'defaultBranch'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+            ownerType: sdkRequired<
+                CancelDeploymentResponseGitRepoCursorOriginOwnerType>(
+              json['ownerType'] != null
+                  ? CancelDeploymentResponseGitRepoCursorOriginOwnerType
+                      .fromJson(json['ownerType'] as String)
+                  : null,
+              'ownerType',
+            ),
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            private:
+                sdkRequired<CancelDeploymentResponseGitRepoCursorOriginPrivate>(
+              json['private'] != null
+                  ? CancelDeploymentResponseGitRepoCursorOriginPrivate.fromJson(
+                      json['private'] as bool)
+                  : null,
+              'private',
+            ),
+            repo: sdkRequired<String>(json['repo'] as String?, 'repo'),
+            repoId: sdkRequired<String>(json['repoId'] as String?, 'repoId'),
+            type: sdkRequired<CancelDeploymentResponseGitRepoCursorOriginType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseGitRepoCursorOriginType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'defaultBranch': defaultBranch,
-    'name': name,
-    'owner': owner,
-    'ownerType': ownerType.toJson(),
-    'path': path,
-    'private': private.toJson(),
-    'repo': repo,
-    'repoId': repoId,
-    'type': type.toJson(),
-  };
+        'defaultBranch': defaultBranch,
+        'name': name,
+        'owner': owner,
+        'ownerType': ownerType.toJson(),
+        'path': path,
+        'private': private.toJson(),
+        'repo': repo,
+        'repoId': repoId,
+        'type': type.toJson(),
+      };
 }
 
 sealed class CancelDeploymentResponseGitRepo extends SdkUnion {
@@ -526,22 +649,30 @@ sealed class CancelDeploymentResponseGitRepo extends SdkUnion {
   factory CancelDeploymentResponseGitRepo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<CancelDeploymentResponseGitRepo>(json, [
-        () => CancelDeploymentResponseGitRepoGitlabModel(CancelDeploymentResponseGitRepoGitlab.fromJson(json)),
-        () => CancelDeploymentResponseGitRepoGithubModel(CancelDeploymentResponseGitRepoGithub.fromJson(json)),
-        () => CancelDeploymentResponseGitRepoBitbucketModel(CancelDeploymentResponseGitRepoBitbucket.fromJson(json)),
-        () => CancelDeploymentResponseGitRepoVercelModel(CancelDeploymentResponseGitRepoVercel.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoGitlabModel(
+            CancelDeploymentResponseGitRepoGitlab.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoGithubModel(
+            CancelDeploymentResponseGitRepoGithub.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoBitbucketModel(
+            CancelDeploymentResponseGitRepoBitbucket.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoVercelModel(
+            CancelDeploymentResponseGitRepoVercel.fromJson(json)),
         () => CancelDeploymentResponseGitRepoCursorOriginModel(
-          CancelDeploymentResponseGitRepoCursorOrigin.fromJson(json)
-        ),
+            CancelDeploymentResponseGitRepoCursorOrigin.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for CancelDeploymentResponseGitRepo");
+    throw FormatException(
+        "No variant matched for CancelDeploymentResponseGitRepo");
   }
 }
 
-final class CancelDeploymentResponseGitRepoGitlabModel extends CancelDeploymentResponseGitRepo {
+final class CancelDeploymentResponseGitRepoGitlabModel
+    extends CancelDeploymentResponseGitRepo {
   final CancelDeploymentResponseGitRepoGitlab value;
   const CancelDeploymentResponseGitRepoGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,7 +7,8 @@ class GetSessionCommandLogsResponseWithObjectDataData implements SdkJsonModel {
   final GetSessionCommandLogsResponseWithObjectDataDataCode code;
   final GetSessionCommandLogsResponseWithObjectDataDataMessage message;
 
-  const GetSessionCommandLogsResponseWithObjectDataData({required this.code, required this.message});
+  const GetSessionCommandLogsResponseWithObjectDataData(
+      {required this.code, required this.message});
 
   GetSessionCommandLogsResponseWithObjectDataData Function({
     GetSessionCommandLogsResponseWithObjectDataDataCode code,
@@ -17,42 +18,55 @@ class GetSessionCommandLogsResponseWithObjectDataData implements SdkJsonModel {
   GetSessionCommandLogsResponseWithObjectDataData _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetSessionCommandLogsResponseWithObjectDataData(
-    code: identical(code, sdkOmittedValue) ? this.code : code as GetSessionCommandLogsResponseWithObjectDataDataCode,
-    message: identical(
-      message,
-      sdkOmittedValue,
-    ) ? this.message : message as GetSessionCommandLogsResponseWithObjectDataDataMessage,
-  );
+  }) =>
+      GetSessionCommandLogsResponseWithObjectDataData(
+        code: identical(code, sdkOmittedValue)
+            ? this.code
+            : code as GetSessionCommandLogsResponseWithObjectDataDataCode,
+        message: identical(
+          message,
+          sdkOmittedValue,
+        )
+            ? this.message
+            : message as GetSessionCommandLogsResponseWithObjectDataDataMessage,
+      );
 
-  factory GetSessionCommandLogsResponseWithObjectDataData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSessionCommandLogsResponseWithObjectDataData(
-    code: sdkRequired<GetSessionCommandLogsResponseWithObjectDataDataCode>(
-      json['code'] != null
-        ? GetSessionCommandLogsResponseWithObjectDataDataCode.fromJson(json['code'] as String)
-        : null,
-      'code',
-    ),
-    message: sdkRequired<GetSessionCommandLogsResponseWithObjectDataDataMessage>(
-      json['message'] != null
-        ? GetSessionCommandLogsResponseWithObjectDataDataMessage.fromJson(json['message'] as String)
-        : null,
-      'message',
-    ),
-  ), json);
+  factory GetSessionCommandLogsResponseWithObjectDataData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSessionCommandLogsResponseWithObjectDataData(
+            code: sdkRequired<
+                GetSessionCommandLogsResponseWithObjectDataDataCode>(
+              json['code'] != null
+                  ? GetSessionCommandLogsResponseWithObjectDataDataCode
+                      .fromJson(json['code'] as String)
+                  : null,
+              'code',
+            ),
+            message: sdkRequired<
+                GetSessionCommandLogsResponseWithObjectDataDataMessage>(
+              json['message'] != null
+                  ? GetSessionCommandLogsResponseWithObjectDataDataMessage
+                      .fromJson(json['message'] as String)
+                  : null,
+              'message',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code.toJson(),
-    'message': message.toJson(),
-  };
+        'code': code.toJson(),
+        'message': message.toJson(),
+      };
 }
 
 class GetSessionCommandLogsResponseWithObjectData implements SdkJsonModel {
   final GetSessionCommandLogsResponseWithObjectDataData data;
   final String stream;
 
-  const GetSessionCommandLogsResponseWithObjectData({required this.data, required this.stream});
+  const GetSessionCommandLogsResponseWithObjectData(
+      {required this.data, required this.stream});
 
   GetSessionCommandLogsResponseWithObjectData Function({
     GetSessionCommandLogsResponseWithObjectDataData data,
@@ -62,56 +76,71 @@ class GetSessionCommandLogsResponseWithObjectData implements SdkJsonModel {
   GetSessionCommandLogsResponseWithObjectData _copyWith({
     Object? data = sdkOmittedValue,
     Object? stream = sdkOmittedValue,
-  }) => GetSessionCommandLogsResponseWithObjectData(
-    data: identical(data, sdkOmittedValue) ? this.data : data as GetSessionCommandLogsResponseWithObjectDataData,
-    stream: identical(stream, sdkOmittedValue) ? this.stream : stream as String,
-  );
+  }) =>
+      GetSessionCommandLogsResponseWithObjectData(
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as GetSessionCommandLogsResponseWithObjectDataData,
+        stream:
+            identical(stream, sdkOmittedValue) ? this.stream : stream as String,
+      );
 
-  factory GetSessionCommandLogsResponseWithObjectData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSessionCommandLogsResponseWithObjectData(
-    data: sdkRequired<GetSessionCommandLogsResponseWithObjectDataData>(
-      json['data'] != null
-        ? GetSessionCommandLogsResponseWithObjectDataData.fromJson(json['data'] as Map<String, dynamic>)
-        : null,
-      'data',
-    ),
-    stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
-  ), json);
+  factory GetSessionCommandLogsResponseWithObjectData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSessionCommandLogsResponseWithObjectData(
+            data: sdkRequired<GetSessionCommandLogsResponseWithObjectDataData>(
+              json['data'] != null
+                  ? GetSessionCommandLogsResponseWithObjectDataData.fromJson(
+                      json['data'] as Map<String, dynamic>)
+                  : null,
+              'data',
+            ),
+            stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data.toJson(),
-    'stream': stream,
-  };
+        'data': data.toJson(),
+        'stream': stream,
+      };
 }
 
 class GetSessionCommandLogsResponseWithStringData implements SdkJsonModel {
   final String data;
   final String stream;
 
-  const GetSessionCommandLogsResponseWithStringData({required this.data, required this.stream});
+  const GetSessionCommandLogsResponseWithStringData(
+      {required this.data, required this.stream});
 
-  GetSessionCommandLogsResponseWithStringData Function({String data, String stream}) get copyWith => _copyWith;
+  GetSessionCommandLogsResponseWithStringData Function(
+      {String data, String stream}) get copyWith => _copyWith;
 
   GetSessionCommandLogsResponseWithStringData _copyWith({
     Object? data = sdkOmittedValue,
     Object? stream = sdkOmittedValue,
-  }) => GetSessionCommandLogsResponseWithStringData(
-    data: identical(data, sdkOmittedValue) ? this.data : data as String,
-    stream: identical(stream, sdkOmittedValue) ? this.stream : stream as String,
-  );
+  }) =>
+      GetSessionCommandLogsResponseWithStringData(
+        data: identical(data, sdkOmittedValue) ? this.data : data as String,
+        stream:
+            identical(stream, sdkOmittedValue) ? this.stream : stream as String,
+      );
 
-  factory GetSessionCommandLogsResponseWithStringData.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetSessionCommandLogsResponseWithStringData(
-    data: sdkRequired<String>(json['data'] as String?, 'data'),
-    stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
-  ), json);
+  factory GetSessionCommandLogsResponseWithStringData.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetSessionCommandLogsResponseWithStringData(
+            data: sdkRequired<String>(json['data'] as String?, 'data'),
+            stream: sdkRequired<String>(json['stream'] as String?, 'stream'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'data': data,
-    'stream': stream,
-  };
+        'data': data,
+        'stream': stream,
+      };
 }
 
 sealed class GetSessionCommandLogsResponse extends SdkUnion {
@@ -120,49 +149,57 @@ sealed class GetSessionCommandLogsResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetSessionCommandLogsResponse>(json, [
         () => GetSessionCommandLogsResponseWithObjectDataModel(
-          GetSessionCommandLogsResponseWithObjectData.fromJson(json)
-        ),
+            GetSessionCommandLogsResponseWithObjectData.fromJson(json)),
         () => GetSessionCommandLogsResponseWithStringDataModel(
-          GetSessionCommandLogsResponseWithStringData.fromJson(json)
-        ),
+            GetSessionCommandLogsResponseWithStringData.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetSessionCommandLogsResponse");
+    throw FormatException(
+        "No variant matched for GetSessionCommandLogsResponse");
   }
 }
 
-final class GetSessionCommandLogsResponseWithObjectDataModel extends GetSessionCommandLogsResponse {
+final class GetSessionCommandLogsResponseWithObjectDataModel
+    extends GetSessionCommandLogsResponse {
   final GetSessionCommandLogsResponseWithObjectData value;
   const GetSessionCommandLogsResponseWithObjectDataModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetSessionCommandLogsResponseWithStringDataModel extends GetSessionCommandLogsResponse {
+final class GetSessionCommandLogsResponseWithStringDataModel
+    extends GetSessionCommandLogsResponse {
   final GetSessionCommandLogsResponseWithStringData value;
   const GetSessionCommandLogsResponseWithStringDataModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 /// If set to "true", the request will block until the command finishes execution. Useful for synchronously waiting for
 /// command completion.
 final class GetSessionCommandWait {
-
   final String value;
 
   const GetSessionCommandWait._(this.value);
 
-  factory GetSessionCommandWait.fromJson(String value) => GetSessionCommandWait._(value);
+  factory GetSessionCommandWait.fromJson(String value) =>
+      GetSessionCommandWait._(value);
 
   static const true_ = GetSessionCommandWait._('true');
   static const false_ = GetSessionCommandWait._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetSessionCommandWait && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetSessionCommandWait && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

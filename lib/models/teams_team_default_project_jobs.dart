@@ -7,14 +7,21 @@ part of 'teams.dart';
 class TeamDefaultProjectJobs implements SdkJsonModel {
   /// Default job configuration applied to new projects created in this team.
   final TeamDefaultProjectJobsFlagDefinitionsPresent? flagDefinitionsPresent;
+
   /// Default job configuration applied to new projects created in this team.
   final TeamDefaultProjectJobsLint? lint;
+
   /// Default job configuration applied to new projects created in this team.
   final TeamDefaultProjectJobsMfeConfigPresent? mfeConfigPresent;
+
   /// Default job configuration applied to new projects created in this team.
   final TeamDefaultProjectJobsTypecheck? typecheck;
 
-  const TeamDefaultProjectJobs({this.flagDefinitionsPresent, this.lint, this.mfeConfigPresent, this.typecheck});
+  const TeamDefaultProjectJobs(
+      {this.flagDefinitionsPresent,
+      this.lint,
+      this.mfeConfigPresent,
+      this.typecheck});
 
   TeamDefaultProjectJobs Function({
     TeamDefaultProjectJobsFlagDefinitionsPresent? flagDefinitionsPresent,
@@ -28,40 +35,60 @@ class TeamDefaultProjectJobs implements SdkJsonModel {
     Object? lint = sdkOmittedValue,
     Object? mfeConfigPresent = sdkOmittedValue,
     Object? typecheck = sdkOmittedValue,
-  }) => TeamDefaultProjectJobs(
-    flagDefinitionsPresent: identical(
-      flagDefinitionsPresent,
-      sdkOmittedValue,
-    ) ? this.flagDefinitionsPresent : flagDefinitionsPresent as TeamDefaultProjectJobsFlagDefinitionsPresent?,
-    lint: identical(lint, sdkOmittedValue) ? this.lint : lint as TeamDefaultProjectJobsLint?,
-    mfeConfigPresent: identical(
-      mfeConfigPresent,
-      sdkOmittedValue,
-    ) ? this.mfeConfigPresent : mfeConfigPresent as TeamDefaultProjectJobsMfeConfigPresent?,
-    typecheck: identical(typecheck, sdkOmittedValue) ? this.typecheck : typecheck as TeamDefaultProjectJobsTypecheck?,
-  );
+  }) =>
+      TeamDefaultProjectJobs(
+        flagDefinitionsPresent: identical(
+          flagDefinitionsPresent,
+          sdkOmittedValue,
+        )
+            ? this.flagDefinitionsPresent
+            : flagDefinitionsPresent
+                as TeamDefaultProjectJobsFlagDefinitionsPresent?,
+        lint: identical(lint, sdkOmittedValue)
+            ? this.lint
+            : lint as TeamDefaultProjectJobsLint?,
+        mfeConfigPresent: identical(
+          mfeConfigPresent,
+          sdkOmittedValue,
+        )
+            ? this.mfeConfigPresent
+            : mfeConfigPresent as TeamDefaultProjectJobsMfeConfigPresent?,
+        typecheck: identical(typecheck, sdkOmittedValue)
+            ? this.typecheck
+            : typecheck as TeamDefaultProjectJobsTypecheck?,
+      );
 
-  factory TeamDefaultProjectJobs.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamDefaultProjectJobs(
-    flagDefinitionsPresent: json['flag-definitions-present'] != null
-      ? TeamDefaultProjectJobsFlagDefinitionsPresent.fromJson(
-      json['flag-definitions-present'] as Map<String, dynamic>
-    ) : null,
-    lint: json['lint'] != null ? TeamDefaultProjectJobsLint.fromJson(json['lint'] as Map<String, dynamic>) : null,
-    mfeConfigPresent: json['mfe-config-present'] != null ? TeamDefaultProjectJobsMfeConfigPresent.fromJson(
-      json['mfe-config-present'] as Map<String, dynamic>
-    ) : null,
-    typecheck: json['typecheck'] != null ? TeamDefaultProjectJobsTypecheck.fromJson(
-      json['typecheck'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory TeamDefaultProjectJobs.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultProjectJobs(
+            flagDefinitionsPresent: json['flag-definitions-present'] != null
+                ? TeamDefaultProjectJobsFlagDefinitionsPresent.fromJson(
+                    json['flag-definitions-present'] as Map<String, dynamic>)
+                : null,
+            lint: json['lint'] != null
+                ? TeamDefaultProjectJobsLint.fromJson(
+                    json['lint'] as Map<String, dynamic>)
+                : null,
+            mfeConfigPresent: json['mfe-config-present'] != null
+                ? TeamDefaultProjectJobsMfeConfigPresent.fromJson(
+                    json['mfe-config-present'] as Map<String, dynamic>)
+                : null,
+            typecheck: json['typecheck'] != null
+                ? TeamDefaultProjectJobsTypecheck.fromJson(
+                    json['typecheck'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (flagDefinitionsPresent case final value?) 'flag-definitions-present': value.toJson(),
-    if (lint case final value?) 'lint': value.toJson(),
-    if (mfeConfigPresent case final value?) 'mfe-config-present': value.toJson(),
-    if (typecheck case final value?) 'typecheck': value.toJson(),
-  };
+        if (flagDefinitionsPresent case final value?)
+          'flag-definitions-present': value.toJson(),
+        if (lint case final value?) 'lint': value.toJson(),
+        if (mfeConfigPresent case final value?)
+          'mfe-config-present': value.toJson(),
+        if (typecheck case final value?) 'typecheck': value.toJson(),
+      };
 }
 
 /// Default roles for the team.
@@ -79,35 +106,50 @@ class TeamDefaultRoles implements SdkJsonModel {
   TeamDefaultRoles _copyWith({
     Object? teamPermissions = sdkOmittedValue,
     Object? teamRoles = sdkOmittedValue,
-  }) => TeamDefaultRoles(
-    teamPermissions: identical(
-      teamPermissions,
-      sdkOmittedValue,
-    ) ? this.teamPermissions : teamPermissions as List<TeamDefaultRolesTeamPermissionsItem>?,
-    teamRoles: identical(
-      teamRoles,
-      sdkOmittedValue,
-    ) ? this.teamRoles : teamRoles as List<TeamDefaultRolesTeamRolesItem>?,
-  );
+  }) =>
+      TeamDefaultRoles(
+        teamPermissions: identical(
+          teamPermissions,
+          sdkOmittedValue,
+        )
+            ? this.teamPermissions
+            : teamPermissions as List<TeamDefaultRolesTeamPermissionsItem>?,
+        teamRoles: identical(
+          teamRoles,
+          sdkOmittedValue,
+        )
+            ? this.teamRoles
+            : teamRoles as List<TeamDefaultRolesTeamRolesItem>?,
+      );
 
-  factory TeamDefaultRoles.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamDefaultRoles(
-    teamPermissions: (json['teamPermissions'] as List?)?.map(
-      (e) => TeamDefaultRolesTeamPermissionsItem.fromJson(e as String)
-    ).toList(),
-    teamRoles: (json['teamRoles'] as List?)?.map((e) => TeamDefaultRolesTeamRolesItem.fromJson(e as String)).toList(),
-  ), json);
+  factory TeamDefaultRoles.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDefaultRoles(
+            teamPermissions: (json['teamPermissions'] as List?)
+                ?.map((e) =>
+                    TeamDefaultRolesTeamPermissionsItem.fromJson(e as String))
+                .toList(),
+            teamRoles: (json['teamRoles'] as List?)
+                ?.map(
+                    (e) => TeamDefaultRolesTeamRolesItem.fromJson(e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (teamPermissions case final value?) 'teamPermissions': value.map((item) => item.toJson()).toList(),
-    if (teamRoles case final value?) 'teamRoles': value.map((item) => item.toJson()).toList(),
-  };
+        if (teamPermissions case final value?)
+          'teamPermissions': value.map((item) => item.toJson()).toList(),
+        if (teamRoles case final value?)
+          'teamRoles': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
 class TeamDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
   final TeamDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  final List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
+  final List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+      environments;
   final List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
 
   const TeamDeploymentPolicyDeploymentSourcesItem({
@@ -118,7 +160,8 @@ class TeamDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
 
   TeamDeploymentPolicyDeploymentSourcesItem Function({
     TeamDeploymentPolicyDeploymentSourcesItemEnabled enabled,
-    List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments,
+    List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>
+        environments,
     List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem> sources,
   }) get copyWith => _copyWith;
 
@@ -126,49 +169,70 @@ class TeamDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => TeamDeploymentPolicyDeploymentSourcesItem(
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as TeamDeploymentPolicyDeploymentSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem>,
-  );
+  }) =>
+      TeamDeploymentPolicyDeploymentSourcesItem(
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled as TeamDeploymentPolicyDeploymentSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments as List<
+                TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources
+                as List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem>,
+      );
 
-  factory TeamDeploymentPolicyDeploymentSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDeploymentPolicyDeploymentSourcesItem(
-    enabled: sdkRequired<TeamDeploymentPolicyDeploymentSourcesItemEnabled>(
-      json['enabled'] != null
-        ? TeamDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(json['enabled'] as bool)
-        : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map(
-        (e) => TeamDeploymentPolicyDeploymentSourcesItemSourcesItem.fromJson(e as String)
-      ).toList(),
-      'sources',
-    ),
-  ), json);
+  factory TeamDeploymentPolicyDeploymentSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDeploymentPolicyDeploymentSourcesItem(
+            enabled:
+                sdkRequired<TeamDeploymentPolicyDeploymentSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? TeamDeploymentPolicyDeploymentSourcesItemEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<
+                    TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      TeamDeploymentPolicyDeploymentSourcesItemSourcesItem
+                          .fromJson(e as String))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// `enabled: true` with empty `sources` is deny-all.
@@ -177,7 +241,10 @@ class TeamDeploymentPolicyGitSourcesItem implements SdkJsonModel {
   final List<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
   final List<TeamDeploymentPolicyGitSourcesItemSourcesItem> sources;
 
-  const TeamDeploymentPolicyGitSourcesItem({required this.enabled, required this.environments, required this.sources});
+  const TeamDeploymentPolicyGitSourcesItem(
+      {required this.enabled,
+      required this.environments,
+      required this.sources});
 
   TeamDeploymentPolicyGitSourcesItem Function({
     TeamDeploymentPolicyGitSourcesItemEnabled enabled,
@@ -189,42 +256,63 @@ class TeamDeploymentPolicyGitSourcesItem implements SdkJsonModel {
     Object? enabled = sdkOmittedValue,
     Object? environments = sdkOmittedValue,
     Object? sources = sdkOmittedValue,
-  }) => TeamDeploymentPolicyGitSourcesItem(
-    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as TeamDeploymentPolicyGitSourcesItemEnabled,
-    environments: identical(
-      environments,
-      sdkOmittedValue,
-    ) ? this.environments : environments as List<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem>,
-    sources: identical(
-      sources,
-      sdkOmittedValue,
-    ) ? this.sources : sources as List<TeamDeploymentPolicyGitSourcesItemSourcesItem>,
-  );
+  }) =>
+      TeamDeploymentPolicyGitSourcesItem(
+        enabled: identical(enabled, sdkOmittedValue)
+            ? this.enabled
+            : enabled as TeamDeploymentPolicyGitSourcesItemEnabled,
+        environments: identical(
+          environments,
+          sdkOmittedValue,
+        )
+            ? this.environments
+            : environments
+                as List<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem>,
+        sources: identical(
+          sources,
+          sdkOmittedValue,
+        )
+            ? this.sources
+            : sources as List<TeamDeploymentPolicyGitSourcesItemSourcesItem>,
+      );
 
-  factory TeamDeploymentPolicyGitSourcesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDeploymentPolicyGitSourcesItem(
-    enabled: sdkRequired<TeamDeploymentPolicyGitSourcesItemEnabled>(
-      json['enabled'] != null ? TeamDeploymentPolicyGitSourcesItemEnabled.fromJson(json['enabled'] as bool) : null,
-      'enabled',
-    ),
-    environments: sdkRequired<List<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
-      (json['environments'] as List?)?.map(
-        (e) => TeamDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(e)
-      ).toList(),
-      'environments',
-    ),
-    sources: sdkRequired<List<TeamDeploymentPolicyGitSourcesItemSourcesItem>>(
-      (json['sources'] as List?)?.map((e) => TeamDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e)).toList(),
-      'sources',
-    ),
-  ), json);
+  factory TeamDeploymentPolicyGitSourcesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDeploymentPolicyGitSourcesItem(
+            enabled: sdkRequired<TeamDeploymentPolicyGitSourcesItemEnabled>(
+              json['enabled'] != null
+                  ? TeamDeploymentPolicyGitSourcesItemEnabled.fromJson(
+                      json['enabled'] as bool)
+                  : null,
+              'enabled',
+            ),
+            environments: sdkRequired<
+                List<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem>>(
+              (json['environments'] as List?)
+                  ?.map((e) =>
+                      TeamDeploymentPolicyGitSourcesItemEnvironmentsItem
+                          .fromJson(e))
+                  .toList(),
+              'environments',
+            ),
+            sources: sdkRequired<
+                List<TeamDeploymentPolicyGitSourcesItemSourcesItem>>(
+              (json['sources'] as List?)
+                  ?.map((e) =>
+                      TeamDeploymentPolicyGitSourcesItemSourcesItem.fromJson(e))
+                  .toList(),
+              'sources',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'enabled': enabled.toJson(),
-    'environments': environments.map((item) => item.toJson()).toList(),
-    'sources': sources.map((item) => item.toJson()).toList(),
-  };
+        'enabled': enabled.toJson(),
+        'environments': environments.map((item) => item.toJson()).toList(),
+        'sources': sources.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Composable deployment-time policy for the team. Used as the default for every project on the team, with optional
@@ -243,42 +331,58 @@ class TeamDeploymentPolicy implements SdkJsonModel {
   TeamDeploymentPolicy _copyWith({
     Object? deploymentSources = sdkOmittedValue,
     Object? gitSources = sdkOmittedValue,
-  }) => TeamDeploymentPolicy(
-    deploymentSources: identical(
-      deploymentSources,
-      sdkOmittedValue,
-    ) ? this.deploymentSources : deploymentSources as List<TeamDeploymentPolicyDeploymentSourcesItem>?,
-    gitSources: identical(
-      gitSources,
-      sdkOmittedValue,
-    ) ? this.gitSources : gitSources as List<TeamDeploymentPolicyGitSourcesItem>?,
-  );
+  }) =>
+      TeamDeploymentPolicy(
+        deploymentSources: identical(
+          deploymentSources,
+          sdkOmittedValue,
+        )
+            ? this.deploymentSources
+            : deploymentSources
+                as List<TeamDeploymentPolicyDeploymentSourcesItem>?,
+        gitSources: identical(
+          gitSources,
+          sdkOmittedValue,
+        )
+            ? this.gitSources
+            : gitSources as List<TeamDeploymentPolicyGitSourcesItem>?,
+      );
 
-  factory TeamDeploymentPolicy.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamDeploymentPolicy(
-    deploymentSources: (json['deploymentSources'] as List?)?.map(
-      (e) => TeamDeploymentPolicyDeploymentSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    gitSources: (json['gitSources'] as List?)?.map(
-      (e) => TeamDeploymentPolicyGitSourcesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory TeamDeploymentPolicy.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamDeploymentPolicy(
+            deploymentSources: (json['deploymentSources'] as List?)
+                ?.map((e) => TeamDeploymentPolicyDeploymentSourcesItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            gitSources: (json['gitSources'] as List?)
+                ?.map((e) => TeamDeploymentPolicyGitSourcesItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deploymentSources case final value?) 'deploymentSources': value.map((item) => item.toJson()).toList(),
-    if (gitSources case final value?) 'gitSources': value.map((item) => item.toJson()).toList(),
-  };
+        if (deploymentSources case final value?)
+          'deploymentSources': value.map((item) => item.toJson()).toList(),
+        if (gitSources case final value?)
+          'gitSources': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Pro deployment-storage pricing rollout cohort and milestones. Absent when the team has not been placed in a rollout
 /// cohort yet.
 class TeamDeploymentStorageRollout implements SdkJsonModel {
   final TeamDeploymentStorageRolloutCohort cohort;
+
   /// When team-wide metering was recorded for this rollout.
   final double? meteredAt;
   final TeamDeploymentStorageRolloutMeterReason? meterReason;
+
   /// When the calendar retention-reduce migration applied 30d retention.
   final double? retentionAppliedAt;
+
   /// When the customer chose "keep my retention" before reduce day.
   final double? retentionOptOutAt;
 
@@ -304,45 +408,63 @@ class TeamDeploymentStorageRollout implements SdkJsonModel {
     Object? meterReason = sdkOmittedValue,
     Object? retentionAppliedAt = sdkOmittedValue,
     Object? retentionOptOutAt = sdkOmittedValue,
-  }) => TeamDeploymentStorageRollout(
-    cohort: identical(cohort, sdkOmittedValue) ? this.cohort : cohort as TeamDeploymentStorageRolloutCohort,
-    meteredAt: identical(meteredAt, sdkOmittedValue) ? this.meteredAt : meteredAt as double?,
-    meterReason: identical(
-      meterReason,
-      sdkOmittedValue,
-    ) ? this.meterReason : meterReason as TeamDeploymentStorageRolloutMeterReason?,
-    retentionAppliedAt: identical(
-      retentionAppliedAt,
-      sdkOmittedValue,
-    ) ? this.retentionAppliedAt : retentionAppliedAt as double?,
-    retentionOptOutAt: identical(
-      retentionOptOutAt,
-      sdkOmittedValue,
-    ) ? this.retentionOptOutAt : retentionOptOutAt as double?,
-  );
+  }) =>
+      TeamDeploymentStorageRollout(
+        cohort: identical(cohort, sdkOmittedValue)
+            ? this.cohort
+            : cohort as TeamDeploymentStorageRolloutCohort,
+        meteredAt: identical(meteredAt, sdkOmittedValue)
+            ? this.meteredAt
+            : meteredAt as double?,
+        meterReason: identical(
+          meterReason,
+          sdkOmittedValue,
+        )
+            ? this.meterReason
+            : meterReason as TeamDeploymentStorageRolloutMeterReason?,
+        retentionAppliedAt: identical(
+          retentionAppliedAt,
+          sdkOmittedValue,
+        )
+            ? this.retentionAppliedAt
+            : retentionAppliedAt as double?,
+        retentionOptOutAt: identical(
+          retentionOptOutAt,
+          sdkOmittedValue,
+        )
+            ? this.retentionOptOutAt
+            : retentionOptOutAt as double?,
+      );
 
   factory TeamDeploymentStorageRollout.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamDeploymentStorageRollout(
-    cohort: sdkRequired<TeamDeploymentStorageRolloutCohort>(
-      json['cohort'] != null ? TeamDeploymentStorageRolloutCohort.fromJson(json['cohort'] as String) : null,
-      'cohort',
-    ),
-    meteredAt: (json['meteredAt'] as num?)?.toDouble(),
-    meterReason: json['meterReason'] != null
-      ? TeamDeploymentStorageRolloutMeterReason.fromJson(json['meterReason'] as String)
-      : null,
-    retentionAppliedAt: (json['retentionAppliedAt'] as num?)?.toDouble(),
-    retentionOptOutAt: (json['retentionOptOutAt'] as num?)?.toDouble(),
-  ), json);
+      sdkKeepRawJson(
+          TeamDeploymentStorageRollout(
+            cohort: sdkRequired<TeamDeploymentStorageRolloutCohort>(
+              json['cohort'] != null
+                  ? TeamDeploymentStorageRolloutCohort.fromJson(
+                      json['cohort'] as String)
+                  : null,
+              'cohort',
+            ),
+            meteredAt: (json['meteredAt'] as num?)?.toDouble(),
+            meterReason: json['meterReason'] != null
+                ? TeamDeploymentStorageRolloutMeterReason.fromJson(
+                    json['meterReason'] as String)
+                : null,
+            retentionAppliedAt:
+                (json['retentionAppliedAt'] as num?)?.toDouble(),
+            retentionOptOutAt: (json['retentionOptOutAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cohort': cohort.toJson(),
-    if (meteredAt case final value?) 'meteredAt': value,
-    if (meterReason case final value?) 'meterReason': value.toJson(),
-    if (retentionAppliedAt case final value?) 'retentionAppliedAt': value,
-    if (retentionOptOutAt case final value?) 'retentionOptOutAt': value,
-  };
+        'cohort': cohort.toJson(),
+        if (meteredAt case final value?) 'meteredAt': value,
+        if (meterReason case final value?) 'meterReason': value.toJson(),
+        if (retentionAppliedAt case final value?) 'retentionAppliedAt': value,
+        if (retentionOptOutAt case final value?) 'retentionOptOutAt': value,
+      };
 }
 
 class TeamMembershipJoinedFrom implements SdkJsonModel {
@@ -398,54 +520,85 @@ class TeamMembershipJoinedFrom implements SdkJsonModel {
     Object? repoPath = sdkOmittedValue,
     Object? ssoConnectedAt = sdkOmittedValue,
     Object? ssoUserId = sdkOmittedValue,
-  }) => TeamMembershipJoinedFrom(
-    commitId: identical(commitId, sdkOmittedValue) ? this.commitId : commitId as String?,
-    dsyncConnectedAt: identical(
-      dsyncConnectedAt,
-      sdkOmittedValue,
-    ) ? this.dsyncConnectedAt : dsyncConnectedAt as double?,
-    dsyncUserId: identical(dsyncUserId, sdkOmittedValue) ? this.dsyncUserId : dsyncUserId as String?,
-    gitUserId: identical(gitUserId, sdkOmittedValue) ? this.gitUserId : gitUserId as TeamMembershipJoinedFromGitUserId?,
-    gitUserLogin: identical(gitUserLogin, sdkOmittedValue) ? this.gitUserLogin : gitUserLogin as String?,
-    idpUserId: identical(idpUserId, sdkOmittedValue) ? this.idpUserId : idpUserId as String?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as TeamMembershipJoinedFromOrigin,
-    repoId: identical(repoId, sdkOmittedValue) ? this.repoId : repoId as String?,
-    repoPath: identical(repoPath, sdkOmittedValue) ? this.repoPath : repoPath as String?,
-    ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue) ? this.ssoConnectedAt : ssoConnectedAt as double?,
-    ssoUserId: identical(ssoUserId, sdkOmittedValue) ? this.ssoUserId : ssoUserId as String?,
-  );
+  }) =>
+      TeamMembershipJoinedFrom(
+        commitId: identical(commitId, sdkOmittedValue)
+            ? this.commitId
+            : commitId as String?,
+        dsyncConnectedAt: identical(
+          dsyncConnectedAt,
+          sdkOmittedValue,
+        )
+            ? this.dsyncConnectedAt
+            : dsyncConnectedAt as double?,
+        dsyncUserId: identical(dsyncUserId, sdkOmittedValue)
+            ? this.dsyncUserId
+            : dsyncUserId as String?,
+        gitUserId: identical(gitUserId, sdkOmittedValue)
+            ? this.gitUserId
+            : gitUserId as TeamMembershipJoinedFromGitUserId?,
+        gitUserLogin: identical(gitUserLogin, sdkOmittedValue)
+            ? this.gitUserLogin
+            : gitUserLogin as String?,
+        idpUserId: identical(idpUserId, sdkOmittedValue)
+            ? this.idpUserId
+            : idpUserId as String?,
+        origin: identical(origin, sdkOmittedValue)
+            ? this.origin
+            : origin as TeamMembershipJoinedFromOrigin,
+        repoId: identical(repoId, sdkOmittedValue)
+            ? this.repoId
+            : repoId as String?,
+        repoPath: identical(repoPath, sdkOmittedValue)
+            ? this.repoPath
+            : repoPath as String?,
+        ssoConnectedAt: identical(ssoConnectedAt, sdkOmittedValue)
+            ? this.ssoConnectedAt
+            : ssoConnectedAt as double?,
+        ssoUserId: identical(ssoUserId, sdkOmittedValue)
+            ? this.ssoUserId
+            : ssoUserId as String?,
+      );
 
-  factory TeamMembershipJoinedFrom.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(TeamMembershipJoinedFrom(
-    commitId: json['commitId'] as String?,
-    dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
-    dsyncUserId: json['dsyncUserId'] as String?,
-    gitUserId: json['gitUserId'] != null ? TeamMembershipJoinedFromGitUserId.fromJson(json['gitUserId']) : null,
-    gitUserLogin: json['gitUserLogin'] as String?,
-    idpUserId: json['idpUserId'] as String?,
-    origin: sdkRequired<TeamMembershipJoinedFromOrigin>(
-      json['origin'] != null ? TeamMembershipJoinedFromOrigin.fromJson(json['origin'] as String) : null,
-      'origin',
-    ),
-    repoId: json['repoId'] as String?,
-    repoPath: json['repoPath'] as String?,
-    ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
-    ssoUserId: json['ssoUserId'] as String?,
-  ), json);
+  factory TeamMembershipJoinedFrom.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          TeamMembershipJoinedFrom(
+            commitId: json['commitId'] as String?,
+            dsyncConnectedAt: (json['dsyncConnectedAt'] as num?)?.toDouble(),
+            dsyncUserId: json['dsyncUserId'] as String?,
+            gitUserId: json['gitUserId'] != null
+                ? TeamMembershipJoinedFromGitUserId.fromJson(json['gitUserId'])
+                : null,
+            gitUserLogin: json['gitUserLogin'] as String?,
+            idpUserId: json['idpUserId'] as String?,
+            origin: sdkRequired<TeamMembershipJoinedFromOrigin>(
+              json['origin'] != null
+                  ? TeamMembershipJoinedFromOrigin.fromJson(
+                      json['origin'] as String)
+                  : null,
+              'origin',
+            ),
+            repoId: json['repoId'] as String?,
+            repoPath: json['repoPath'] as String?,
+            ssoConnectedAt: (json['ssoConnectedAt'] as num?)?.toDouble(),
+            ssoUserId: json['ssoUserId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (commitId case final value?) 'commitId': value,
-    if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
-    if (dsyncUserId case final value?) 'dsyncUserId': value,
-    if (gitUserId case final value?) 'gitUserId': value.toJson(),
-    if (gitUserLogin case final value?) 'gitUserLogin': value,
-    if (idpUserId case final value?) 'idpUserId': value,
-    'origin': origin.toJson(),
-    if (repoId case final value?) 'repoId': value,
-    if (repoPath case final value?) 'repoPath': value,
-    if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
-    if (ssoUserId case final value?) 'ssoUserId': value,
-  };
+        if (commitId case final value?) 'commitId': value,
+        if (dsyncConnectedAt case final value?) 'dsyncConnectedAt': value,
+        if (dsyncUserId case final value?) 'dsyncUserId': value,
+        if (gitUserId case final value?) 'gitUserId': value.toJson(),
+        if (gitUserLogin case final value?) 'gitUserLogin': value,
+        if (idpUserId case final value?) 'idpUserId': value,
+        'origin': origin.toJson(),
+        if (repoId case final value?) 'repoId': value,
+        if (repoPath case final value?) 'repoPath': value,
+        if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
+        if (ssoUserId case final value?) 'ssoUserId': value,
+      };
 }
 
 class TeamMembershipEntitlementsItem implements SdkJsonModel {
@@ -453,19 +606,27 @@ class TeamMembershipEntitlementsItem implements SdkJsonModel {
 
   const TeamMembershipEntitlementsItem({required this.entitlement});
 
-  TeamMembershipEntitlementsItem Function({String entitlement}) get copyWith => _copyWith;
+  TeamMembershipEntitlementsItem Function({String entitlement}) get copyWith =>
+      _copyWith;
 
-  TeamMembershipEntitlementsItem _copyWith({Object? entitlement = sdkOmittedValue}) => TeamMembershipEntitlementsItem(
-    entitlement: identical(entitlement, sdkOmittedValue) ? this.entitlement : entitlement as String,
-  );
+  TeamMembershipEntitlementsItem _copyWith(
+          {Object? entitlement = sdkOmittedValue}) =>
+      TeamMembershipEntitlementsItem(
+        entitlement: identical(entitlement, sdkOmittedValue)
+            ? this.entitlement
+            : entitlement as String,
+      );
 
   factory TeamMembershipEntitlementsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(TeamMembershipEntitlementsItem(
-    entitlement: sdkRequired<String>(json['entitlement'] as String?, 'entitlement'),
-  ), json);
+      sdkKeepRawJson(
+          TeamMembershipEntitlementsItem(
+            entitlement: sdkRequired<String>(
+                json['entitlement'] as String?, 'entitlement'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'entitlement': entitlement,
-  };
+        'entitlement': entitlement,
+      };
 }

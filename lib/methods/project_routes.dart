@@ -67,7 +67,8 @@ Future<StageRoutesResponse> stageRoutes(ClientConfig config,
             'routes': SdkUtils.optional(routes)
           },
           operationId: 'stageRoutes',
-          fromJsonRaw: (value) => StageRoutesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              StageRoutesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -96,7 +97,8 @@ Future<AddRouteResponse> addRoute(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'route': route, 'position': SdkUtils.optional(position)},
           operationId: 'addRoute',
-          fromJsonRaw: (value) => AddRouteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              AddRouteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -124,7 +126,8 @@ Future<DeleteRoutesResponse> deleteRoutes(ClientConfig config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'routeIds': routeIds},
           operationId: 'deleteRoutes',
-          fromJsonRaw: (value) => DeleteRoutesResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              DeleteRoutesResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -149,7 +152,8 @@ Future<EditRouteResponse> editRoute(ClientConfig config,
     EditRouteRequestBodyRoute? route,
     bool? restore,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<EditRouteResponse>('PATCH',
+  return (await sdkRequest<EditRouteResponse>(
+          'PATCH',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
               '/${SdkUtils.pathSegment('routeId', routeId)}',
           config: config,
@@ -159,7 +163,8 @@ Future<EditRouteResponse> editRoute(ClientConfig config,
             'restore': SdkUtils.optional(restore)
           },
           operationId: 'editRoute',
-          fromJsonRaw: (value) => EditRouteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              EditRouteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -182,7 +187,8 @@ Future<GenerateRouteResponse> generateRoute(ClientConfig config,
     RequestOptions? requestOptions}) async {
   validateLength('prompt', prompt, max: 2000);
 
-  return (await sdkRequest<GenerateRouteResponse>('POST',
+  return (await sdkRequest<GenerateRouteResponse>(
+          'POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
               '/generate',
           config: config,
@@ -192,7 +198,8 @@ Future<GenerateRouteResponse> generateRoute(ClientConfig config,
             'currentRoute': SdkUtils.optional(currentRoute)
           },
           operationId: 'generateRoute',
-          fromJsonRaw: (value) => GenerateRouteResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GenerateRouteResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -212,13 +219,15 @@ Future<GetRouteVersionsResponse> getRouteVersions(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetRouteVersionsResponse>('GET',
+  return (await sdkRequest<GetRouteVersionsResponse>(
+          'GET',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
               '/versions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRouteVersions',
-          fromJsonRaw: (value) => GetRouteVersionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetRouteVersionsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -240,14 +249,16 @@ Future<UpdateRouteVersionsResponse> updateRouteVersions(ClientConfig config,
     String? teamId,
     String? slug,
     RequestOptions? requestOptions}) async {
-  return (await sdkRequest<UpdateRouteVersionsResponse>('POST',
+  return (await sdkRequest<UpdateRouteVersionsResponse>(
+          'POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
               '/versions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'id': id, 'action': action},
           operationId: 'updateRouteVersions',
-          fromJsonRaw: (value) => UpdateRouteVersionsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => UpdateRouteVersionsResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

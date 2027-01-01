@@ -6,78 +6,107 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether or not this stage requires manual approval to proceed
 final class DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(this.value);
+  const DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval.fromJson(bool value) =>
-    DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(value);
+  factory DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(
+          value);
 
-  static const false_ = DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(false);
-  static const true_ = DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(
+          false);
+  static const true_ =
+      DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval && other.value == value;
+      other
+          is DeleteProjectAvatarResponseRollingReleaseStagesItemRequireApproval &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSandboxFailoverRegionsItem {
-
   final String value;
 
   const DeleteProjectAvatarResponseSandboxFailoverRegionsItem._(this.value);
 
-  factory DeleteProjectAvatarResponseSandboxFailoverRegionsItem.fromJson(String value) =>
-    DeleteProjectAvatarResponseSandboxFailoverRegionsItem._(value);
+  factory DeleteProjectAvatarResponseSandboxFailoverRegionsItem.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._(value);
 
-  static const arn1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('arn1');
-  static const bom1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('bom1');
-  static const cdg1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('cdg1');
-  static const cle1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('cle1');
-  static const cpt1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('cpt1');
-  static const dub1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('dub1');
-  static const fra1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('fra1');
-  static const gru1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('gru1');
-  static const hkg1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('hkg1');
-  static const hnd1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('hnd1');
-  static const iad1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('iad1');
-  static const icn1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('icn1');
-  static const kix1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('kix1');
-  static const lhr1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('lhr1');
-  static const pdx1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('pdx1');
-  static const sfo1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('sfo1');
-  static const sin1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('sin1');
-  static const syd1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('syd1');
-  static const yul1 = DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('yul1');
+  static const arn1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('arn1');
+  static const bom1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('bom1');
+  static const cdg1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('cdg1');
+  static const cle1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('cle1');
+  static const cpt1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('cpt1');
+  static const dub1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('dub1');
+  static const fra1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('fra1');
+  static const gru1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('gru1');
+  static const hkg1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('hkg1');
+  static const hnd1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('hnd1');
+  static const iad1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('iad1');
+  static const icn1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('icn1');
+  static const kix1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('kix1');
+  static const lhr1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('lhr1');
+  static const pdx1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('pdx1');
+  static const sfo1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('sfo1');
+  static const sin1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('sin1');
+  static const syd1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('syd1');
+  static const yul1 =
+      DeleteProjectAvatarResponseSandboxFailoverRegionsItem._('yul1');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSandboxFailoverRegionsItem && other.value == value;
+      other is DeleteProjectAvatarResponseSandboxFailoverRegionsItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSandboxRegion {
-
   final String value;
 
   const DeleteProjectAvatarResponseSandboxRegion._(this.value);
 
   factory DeleteProjectAvatarResponseSandboxRegion.fromJson(String value) =>
-    DeleteProjectAvatarResponseSandboxRegion._(value);
+      DeleteProjectAvatarResponseSandboxRegion._(value);
 
   static const arn1 = DeleteProjectAvatarResponseSandboxRegion._('arn1');
   static const bom1 = DeleteProjectAvatarResponseSandboxRegion._('bom1');
@@ -101,224 +130,267 @@ final class DeleteProjectAvatarResponseSandboxRegion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is DeleteProjectAvatarResponseSandboxRegion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseSandboxRegion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityAttackModeEnabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseSecurityAttackModeEnabled._(this.value);
 
-  factory DeleteProjectAvatarResponseSecurityAttackModeEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityAttackModeEnabled._(value);
+  factory DeleteProjectAvatarResponseSecurityAttackModeEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseSecurityAttackModeEnabled._(value);
 
-  static const false_ = DeleteProjectAvatarResponseSecurityAttackModeEnabled._(false);
-  static const true_ = DeleteProjectAvatarResponseSecurityAttackModeEnabled._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseSecurityAttackModeEnabled._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseSecurityAttackModeEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityAttackModeEnabled && other.value == value;
+      other is DeleteProjectAvatarResponseSecurityAttackModeEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityBotIdEnabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseSecurityBotIdEnabled._(this.value);
 
-  factory DeleteProjectAvatarResponseSecurityBotIdEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityBotIdEnabled._(value);
+  factory DeleteProjectAvatarResponseSecurityBotIdEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseSecurityBotIdEnabled._(value);
 
-  static const false_ = DeleteProjectAvatarResponseSecurityBotIdEnabled._(false);
+  static const false_ =
+      DeleteProjectAvatarResponseSecurityBotIdEnabled._(false);
   static const true_ = DeleteProjectAvatarResponseSecurityBotIdEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseSecurityBotIdEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseSecurityBotIdEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityFirewallEnabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseSecurityFirewallEnabled._(this.value);
 
-  factory DeleteProjectAvatarResponseSecurityFirewallEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityFirewallEnabled._(value);
+  factory DeleteProjectAvatarResponseSecurityFirewallEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseSecurityFirewallEnabled._(value);
 
-  static const false_ = DeleteProjectAvatarResponseSecurityFirewallEnabled._(false);
-  static const true_ = DeleteProjectAvatarResponseSecurityFirewallEnabled._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseSecurityFirewallEnabled._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseSecurityFirewallEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseSecurityFirewallEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseSecurityFirewallEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(this.value);
 
-  factory DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(value);
+  factory DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(value);
 
-  static const false_ = DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(false);
-  static const true_ = DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled && other.value == value;
+      other is DeleteProjectAvatarResponseSecurityFirewallSeawallEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityJa3Enabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseSecurityJa3Enabled._(this.value);
 
   factory DeleteProjectAvatarResponseSecurityJa3Enabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityJa3Enabled._(value);
+      DeleteProjectAvatarResponseSecurityJa3Enabled._(value);
 
   static const false_ = DeleteProjectAvatarResponseSecurityJa3Enabled._(false);
   static const true_ = DeleteProjectAvatarResponseSecurityJa3Enabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseSecurityJa3Enabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseSecurityJa3Enabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityJa4Enabled {
-
   final bool value;
 
   const DeleteProjectAvatarResponseSecurityJa4Enabled._(this.value);
 
   factory DeleteProjectAvatarResponseSecurityJa4Enabled.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityJa4Enabled._(value);
+      DeleteProjectAvatarResponseSecurityJa4Enabled._(value);
 
   static const false_ = DeleteProjectAvatarResponseSecurityJa4Enabled._(false);
   static const true_ = DeleteProjectAvatarResponseSecurityJa4Enabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is DeleteProjectAvatarResponseSecurityJa4Enabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is DeleteProjectAvatarResponseSecurityJa4Enabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction {
-
   final String value;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._(this.value);
+  const DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction.fromJson(String value) =>
-    DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._(value);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._(value);
 
-  static const challenge = DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._('challenge');
-  static const deny = DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._('deny');
-  static const log = DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._('log');
+  static const challenge =
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._(
+          'challenge');
+  static const deny =
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._('deny');
+  static const log =
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction && other.value == value;
+      other is DeleteProjectAvatarResponseSecurityManagedRulesAiBotsAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive {
-
   final bool value;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(this.value);
+  const DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive.fromJson(bool value) =>
-    DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(value);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive.fromJson(
+          bool value) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(value);
 
-  static const false_ = DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(false);
-  static const true_ = DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(true);
+  static const false_ =
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(false);
+  static const true_ =
+      DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive && other.value == value;
+      other is DeleteProjectAvatarResponseSecurityManagedRulesAiBotsActive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction {
-
   final String value;
 
-  const DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._(this.value);
+  const DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._(
+      this.value);
 
-  factory DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction.fromJson(String value) =>
-    DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._(value);
+  factory DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction.fromJson(
+          String value) =>
+      DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._(value);
 
-  static const challenge = DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._('challenge');
-  static const deny = DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._('deny');
-  static const log = DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._('log');
+  static const challenge =
+      DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._(
+          'challenge');
+  static const deny =
+      DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._('deny');
+  static const log =
+      DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction._('log');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction && other.value == value;
+      other is DeleteProjectAvatarResponseSecurityManagedRulesBotFilterAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

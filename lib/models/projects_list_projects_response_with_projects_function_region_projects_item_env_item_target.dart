@@ -3,37 +3,45 @@
 
 part of 'projects_list_projects_response.dart';
 
-sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget extends SdkUnion {
+sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget
+    extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget();
-  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget.fromJson(Object? json) {
+  factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget.fromJson(
+      Object? json) {
     if (json is List) {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetList(
-        json.map(
-          (item) => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetItem.fromJson(item as String)
-        ).toList()
-      );
+      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetList(json
+          .map((item) =>
+              ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPresetModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPreset.fromJson(json as String)
-      );
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget"
-    );
+        "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget");
   }
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetList
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget {
-  final List<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetItem> value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget {
+  final List<
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetItem>
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPresetModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPreset value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTarget {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPreset
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemTargetPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

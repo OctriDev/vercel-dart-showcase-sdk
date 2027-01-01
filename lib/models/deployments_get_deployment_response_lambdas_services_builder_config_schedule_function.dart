@@ -5,8 +5,11 @@ part of 'deployments_get_deployment_response.dart';
 
 /// Set when this build produces a function for schedule entrypoints.
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction
-  implements SdkJsonModel {
-  final List<GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem> entrypoints;
+    implements SdkJsonModel {
+  final List<
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>
+      entrypoints;
+
   /// Function output path every schedule in this build targets.
   final String outputPath;
 
@@ -15,74 +18,109 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigS
     required this.outputPath,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction Function({
-    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem> entrypoints,
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction
+      Function({
+    List<GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>
+        entrypoints,
     String outputPath,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction
+      _copyWith({
     Object? entrypoints = sdkOmittedValue,
     Object? outputPath = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction(
-    entrypoints: identical(
-      entrypoints,
-      sdkOmittedValue,
-    )
-      ? this.entrypoints
-      : entrypoints as List<GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>,
-    outputPath: identical(outputPath, sdkOmittedValue) ? this.outputPath : outputPath as String,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction(
+            entrypoints: identical(
+              entrypoints,
+              sdkOmittedValue,
+            )
+                ? this.entrypoints
+                : entrypoints as List<
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>,
+            outputPath: identical(outputPath, sdkOmittedValue)
+                ? this.outputPath
+                : outputPath as String,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction(
-    entrypoints: sdkRequired<List<GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>>(
-      (json['entrypoints'] as List?)?.map(
-        (e) => GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'entrypoints',
-    ),
-    outputPath: sdkRequired<String>(json['outputPath'] as String?, 'outputPath'),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction(
+            entrypoints: sdkRequired<
+                List<
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem>>(
+              (json['entrypoints'] as List?)
+                  ?.map((e) =>
+                      GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'entrypoints',
+            ),
+            outputPath: sdkRequired<String>(
+                json['outputPath'] as String?, 'outputPath'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'entrypoints': entrypoints.map((item) => item.toJson()).toList(),
-    'outputPath': outputPath,
-  };
+        'entrypoints': entrypoints.map((item) => item.toJson()).toList(),
+        'outputPath': outputPath,
+      };
 }
 
-class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig implements SdkJsonModel {
+class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig
+    implements SdkJsonModel {
   final String? buildCommand;
+
   /// Buildpack runtime slug (e.g. "ruby").
   final String? buildpack;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle? bundle;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle?
+      bundle;
   final String? bunVersion;
+
   /// Set when this build produces the named daemon.
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon? daemon;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug? debug;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon?
+      daemon;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug?
+      debug;
   final String? devCommand;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles? excludeFiles;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles?
+      excludeFiles;
   final String? framework;
-  final Map<String, GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue>? functions;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers? helpers;
+  final Map<String,
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue>?
+      functions;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers?
+      helpers;
   final Map<String, String>? import;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles? includeFiles;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles?
+      includeFiles;
   final String? installCommand;
   final String? ldsflags;
   final String? maxLambdaSize;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware? middleware;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher? middlewareMatcher;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware?
+      middleware;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?
+      middlewareMatcher;
+
   /// Enforced runtime for explicitly configured Routing Middleware.
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime? middlewareRuntime;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?
+      middlewareRuntime;
   final String? nodeVersion;
   final String? outputDirectory;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings? projectSettings;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings?
+      projectSettings;
   final String? rust;
+
   /// Set when this build produces a function for schedule entrypoints.
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction? scheduleFunction;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction?
+      scheduleFunction;
+
   /// Owning service name; scopes per-function config such as the v2beta consumer.
   final String? serviceName;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig? zeroConfig;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig?
+      zeroConfig;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig({
     this.buildCommand,
@@ -113,36 +151,52 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig 
     this.zeroConfig,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig
+      Function({
     String? buildCommand,
     String? buildpack,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle? bundle,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle?
+        bundle,
     String? bunVersion,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon? daemon,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug? debug,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon?
+        daemon,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug?
+        debug,
     String? devCommand,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles? excludeFiles,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles?
+        excludeFiles,
     String? framework,
-    Map<String, GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue>? functions,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers? helpers,
+    Map<String,
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue>?
+        functions,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers?
+        helpers,
     Map<String, String>? import,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles? includeFiles,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles?
+        includeFiles,
     String? installCommand,
     String? ldsflags,
     String? maxLambdaSize,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware? middleware,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher? middlewareMatcher,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime? middlewareRuntime,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware?
+        middleware,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?
+        middlewareMatcher,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?
+        middlewareRuntime,
     String? nodeVersion,
     String? outputDirectory,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings? projectSettings,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings?
+        projectSettings,
     String? rust,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction? scheduleFunction,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction?
+        scheduleFunction,
     String? serviceName,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig? zeroConfig,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig?
+        zeroConfig,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig
+      _copyWith({
     Object? buildCommand = sdkOmittedValue,
     Object? buildpack = sdkOmittedValue,
     Object? bundle = sdkOmittedValue,
@@ -169,266 +223,365 @@ class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig 
     Object? scheduleFunction = sdkOmittedValue,
     Object? serviceName = sdkOmittedValue,
     Object? zeroConfig = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig(
-    buildCommand: identical(buildCommand, sdkOmittedValue) ? this.buildCommand : buildCommand as String?,
-    buildpack: identical(buildpack, sdkOmittedValue) ? this.buildpack : buildpack as String?,
-    bundle: identical(
-      bundle,
-      sdkOmittedValue,
-    ) ? this.bundle : bundle as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle?,
-    bunVersion: identical(bunVersion, sdkOmittedValue) ? this.bunVersion : bunVersion as String?,
-    daemon: identical(
-      daemon,
-      sdkOmittedValue,
-    ) ? this.daemon : daemon as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon?,
-    debug: identical(
-      debug,
-      sdkOmittedValue,
-    ) ? this.debug : debug as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug?,
-    devCommand: identical(devCommand, sdkOmittedValue) ? this.devCommand : devCommand as String?,
-    excludeFiles: identical(
-      excludeFiles,
-      sdkOmittedValue,
-    )
-      ? this.excludeFiles
-      : excludeFiles as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles?,
-    framework: identical(framework, sdkOmittedValue) ? this.framework : framework as String?,
-    functions: identical(
-      functions,
-      sdkOmittedValue,
-    )
-      ? this.functions
-      : functions as Map<String, GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue>?,
-    helpers: identical(
-      helpers,
-      sdkOmittedValue,
-    ) ? this.helpers : helpers as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers?,
-    import: identical(import, sdkOmittedValue) ? this.import : import as Map<String, String>?,
-    includeFiles: identical(
-      includeFiles,
-      sdkOmittedValue,
-    )
-      ? this.includeFiles
-      : includeFiles as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles?,
-    installCommand: identical(installCommand, sdkOmittedValue) ? this.installCommand : installCommand as String?,
-    ldsflags: identical(ldsflags, sdkOmittedValue) ? this.ldsflags : ldsflags as String?,
-    maxLambdaSize: identical(maxLambdaSize, sdkOmittedValue) ? this.maxLambdaSize : maxLambdaSize as String?,
-    middleware: identical(
-      middleware,
-      sdkOmittedValue,
-    )
-      ? this.middleware
-      : middleware as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware?,
-    middlewareMatcher: identical(
-      middlewareMatcher,
-      sdkOmittedValue,
-    )
-      ? this.middlewareMatcher
-      : middlewareMatcher as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?,
-    middlewareRuntime: identical(
-      middlewareRuntime,
-      sdkOmittedValue,
-    )
-      ? this.middlewareRuntime
-      : middlewareRuntime as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?,
-    nodeVersion: identical(nodeVersion, sdkOmittedValue) ? this.nodeVersion : nodeVersion as String?,
-    outputDirectory: identical(outputDirectory, sdkOmittedValue) ? this.outputDirectory : outputDirectory as String?,
-    projectSettings: identical(
-      projectSettings,
-      sdkOmittedValue,
-    )
-      ? this.projectSettings
-      : projectSettings as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings?,
-    rust: identical(rust, sdkOmittedValue) ? this.rust : rust as String?,
-    scheduleFunction: identical(
-      scheduleFunction,
-      sdkOmittedValue,
-    )
-      ? this.scheduleFunction
-      : scheduleFunction as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction?,
-    serviceName: identical(serviceName, sdkOmittedValue) ? this.serviceName : serviceName as String?,
-    zeroConfig: identical(
-      zeroConfig,
-      sdkOmittedValue,
-    )
-      ? this.zeroConfig
-      : zeroConfig as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig?,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig(
+            buildCommand: identical(buildCommand, sdkOmittedValue)
+                ? this.buildCommand
+                : buildCommand as String?,
+            buildpack: identical(buildpack, sdkOmittedValue)
+                ? this.buildpack
+                : buildpack as String?,
+            bundle: identical(
+              bundle,
+              sdkOmittedValue,
+            )
+                ? this.bundle
+                : bundle
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle?,
+            bunVersion: identical(bunVersion, sdkOmittedValue)
+                ? this.bunVersion
+                : bunVersion as String?,
+            daemon: identical(
+              daemon,
+              sdkOmittedValue,
+            )
+                ? this.daemon
+                : daemon
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon?,
+            debug: identical(
+              debug,
+              sdkOmittedValue,
+            )
+                ? this.debug
+                : debug
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug?,
+            devCommand: identical(devCommand, sdkOmittedValue)
+                ? this.devCommand
+                : devCommand as String?,
+            excludeFiles: identical(
+              excludeFiles,
+              sdkOmittedValue,
+            )
+                ? this.excludeFiles
+                : excludeFiles
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles?,
+            framework: identical(framework, sdkOmittedValue)
+                ? this.framework
+                : framework as String?,
+            functions: identical(
+              functions,
+              sdkOmittedValue,
+            )
+                ? this.functions
+                : functions as Map<String,
+                    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue>?,
+            helpers: identical(
+              helpers,
+              sdkOmittedValue,
+            )
+                ? this.helpers
+                : helpers
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers?,
+            import: identical(import, sdkOmittedValue)
+                ? this.import
+                : import as Map<String, String>?,
+            includeFiles: identical(
+              includeFiles,
+              sdkOmittedValue,
+            )
+                ? this.includeFiles
+                : includeFiles
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles?,
+            installCommand: identical(installCommand, sdkOmittedValue)
+                ? this.installCommand
+                : installCommand as String?,
+            ldsflags: identical(ldsflags, sdkOmittedValue)
+                ? this.ldsflags
+                : ldsflags as String?,
+            maxLambdaSize: identical(maxLambdaSize, sdkOmittedValue)
+                ? this.maxLambdaSize
+                : maxLambdaSize as String?,
+            middleware: identical(
+              middleware,
+              sdkOmittedValue,
+            )
+                ? this.middleware
+                : middleware
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware?,
+            middlewareMatcher: identical(
+              middlewareMatcher,
+              sdkOmittedValue,
+            )
+                ? this.middlewareMatcher
+                : middlewareMatcher
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher?,
+            middlewareRuntime: identical(
+              middlewareRuntime,
+              sdkOmittedValue,
+            )
+                ? this.middlewareRuntime
+                : middlewareRuntime
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime?,
+            nodeVersion: identical(nodeVersion, sdkOmittedValue)
+                ? this.nodeVersion
+                : nodeVersion as String?,
+            outputDirectory: identical(outputDirectory, sdkOmittedValue)
+                ? this.outputDirectory
+                : outputDirectory as String?,
+            projectSettings: identical(
+              projectSettings,
+              sdkOmittedValue,
+            )
+                ? this.projectSettings
+                : projectSettings
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings?,
+            rust:
+                identical(rust, sdkOmittedValue) ? this.rust : rust as String?,
+            scheduleFunction: identical(
+              scheduleFunction,
+              sdkOmittedValue,
+            )
+                ? this.scheduleFunction
+                : scheduleFunction
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction?,
+            serviceName: identical(serviceName, sdkOmittedValue)
+                ? this.serviceName
+                : serviceName as String?,
+            zeroConfig: identical(
+              zeroConfig,
+              sdkOmittedValue,
+            )
+                ? this.zeroConfig
+                : zeroConfig
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig?,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig(
-    buildCommand: json['buildCommand'] as String?,
-    buildpack: json['buildpack'] as String?,
-    bundle: json['bundle'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle.fromJson(json['bundle'] as bool)
-      : null,
-    bunVersion: json['bunVersion'] as String?,
-    daemon: json['daemon'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon.fromJson(json['daemon'] as Map<String, dynamic>)
-      : null,
-    debug: json['debug'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug.fromJson(json['debug'] as bool)
-      : null,
-    devCommand: json['devCommand'] as String?,
-    excludeFiles: json['excludeFiles'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles.fromJson(json['excludeFiles'])
-      : null,
-    framework: json['framework'] as String?,
-    functions: json['functions'] == null ? null : Map<String, dynamic>.from(json['functions'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-    helpers: json['helpers'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers.fromJson(json['helpers'] as bool)
-      : null,
-    import: json['import'] == null ? null : Map<String, dynamic>.from(json['import'] as Map).map((key, value) => MapEntry(key, value as String)),
-    includeFiles: json['includeFiles'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles.fromJson(json['includeFiles'])
-      : null,
-    installCommand: json['installCommand'] as String?,
-    ldsflags: json['ldsflags'] as String?,
-    maxLambdaSize: json['maxLambdaSize'] as String?,
-    middleware: json['middleware'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware.fromJson(json['middleware'] as bool)
-      : null,
-    middlewareMatcher: json['middlewareMatcher'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher.fromJson(json['middlewareMatcher'])
-      : null,
-    middlewareRuntime: json['middlewareRuntime'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime.fromJson(json['middlewareRuntime'] as String)
-      : null,
-    nodeVersion: json['nodeVersion'] as String?,
-    outputDirectory: json['outputDirectory'] as String?,
-    projectSettings: json['projectSettings'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings.fromJson(
-      json['projectSettings'] as Map<String, dynamic>
-    ) : null,
-    rust: json['rust'] as String?,
-    scheduleFunction: json['scheduleFunction'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction.fromJson(
-      json['scheduleFunction'] as Map<String, dynamic>
-    ) : null,
-    serviceName: json['serviceName'] as String?,
-    zeroConfig: json['zeroConfig'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig.fromJson(json['zeroConfig'] as bool)
-      : null,
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig(
+            buildCommand: json['buildCommand'] as String?,
+            buildpack: json['buildpack'] as String?,
+            bundle: json['bundle'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigBundle
+                    .fromJson(json['bundle'] as bool)
+                : null,
+            bunVersion: json['bunVersion'] as String?,
+            daemon: json['daemon'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDaemon
+                    .fromJson(json['daemon'] as Map<String, dynamic>)
+                : null,
+            debug: json['debug'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigDebug
+                    .fromJson(json['debug'] as bool)
+                : null,
+            devCommand: json['devCommand'] as String?,
+            excludeFiles: json['excludeFiles'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigExcludeFiles
+                    .fromJson(json['excludeFiles'])
+                : null,
+            framework: json['framework'] as String?,
+            functions: json['functions'] == null
+                ? null
+                : Map<String, dynamic>.from(json['functions'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+            helpers: json['helpers'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigHelpers
+                    .fromJson(json['helpers'] as bool)
+                : null,
+            import: json['import'] == null
+                ? null
+                : Map<String, dynamic>.from(json['import'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+            includeFiles: json['includeFiles'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigIncludeFiles
+                    .fromJson(json['includeFiles'])
+                : null,
+            installCommand: json['installCommand'] as String?,
+            ldsflags: json['ldsflags'] as String?,
+            maxLambdaSize: json['maxLambdaSize'] as String?,
+            middleware: json['middleware'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddleware
+                    .fromJson(json['middleware'] as bool)
+                : null,
+            middlewareMatcher: json['middlewareMatcher'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher
+                    .fromJson(json['middlewareMatcher'])
+                : null,
+            middlewareRuntime: json['middlewareRuntime'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareRuntime
+                    .fromJson(json['middlewareRuntime'] as String)
+                : null,
+            nodeVersion: json['nodeVersion'] as String?,
+            outputDirectory: json['outputDirectory'] as String?,
+            projectSettings: json['projectSettings'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigProjectSettings
+                    .fromJson(json['projectSettings'] as Map<String, dynamic>)
+                : null,
+            rust: json['rust'] as String?,
+            scheduleFunction: json['scheduleFunction'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction
+                    .fromJson(json['scheduleFunction'] as Map<String, dynamic>)
+                : null,
+            serviceName: json['serviceName'] as String?,
+            zeroConfig: json['zeroConfig'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigZeroConfig
+                    .fromJson(json['zeroConfig'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (buildCommand case final value?) 'buildCommand': value,
-    if (buildpack case final value?) 'buildpack': value,
-    if (bundle case final value?) 'bundle': value.toJson(),
-    if (bunVersion case final value?) 'bunVersion': value,
-    if (daemon case final value?) 'daemon': value.toJson(),
-    if (debug case final value?) 'debug': value.toJson(),
-    if (devCommand case final value?) 'devCommand': value,
-    if (excludeFiles case final value?) 'excludeFiles': value.toJson(),
-    if (framework case final value?) 'framework': value,
-    if (functions case final value?) 'functions': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (helpers case final value?) 'helpers': value.toJson(),
-    if (import case final value?) 'import': value,
-    if (includeFiles case final value?) 'includeFiles': value.toJson(),
-    if (installCommand case final value?) 'installCommand': value,
-    if (ldsflags case final value?) 'ldsflags': value,
-    if (maxLambdaSize case final value?) 'maxLambdaSize': value,
-    if (middleware case final value?) 'middleware': value.toJson(),
-    if (middlewareMatcher case final value?) 'middlewareMatcher': value.toJson(),
-    if (middlewareRuntime case final value?) 'middlewareRuntime': value.toJson(),
-    if (nodeVersion case final value?) 'nodeVersion': value,
-    if (outputDirectory case final value?) 'outputDirectory': value,
-    if (projectSettings case final value?) 'projectSettings': value.toJson(),
-    if (rust case final value?) 'rust': value,
-    if (scheduleFunction case final value?) 'scheduleFunction': value.toJson(),
-    if (serviceName case final value?) 'serviceName': value,
-    if (zeroConfig case final value?) 'zeroConfig': value.toJson(),
-  };
+        if (buildCommand case final value?) 'buildCommand': value,
+        if (buildpack case final value?) 'buildpack': value,
+        if (bundle case final value?) 'bundle': value.toJson(),
+        if (bunVersion case final value?) 'bunVersion': value,
+        if (daemon case final value?) 'daemon': value.toJson(),
+        if (debug case final value?) 'debug': value.toJson(),
+        if (devCommand case final value?) 'devCommand': value,
+        if (excludeFiles case final value?) 'excludeFiles': value.toJson(),
+        if (framework case final value?) 'framework': value,
+        if (functions case final value?)
+          'functions': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (helpers case final value?) 'helpers': value.toJson(),
+        if (import case final value?) 'import': value,
+        if (includeFiles case final value?) 'includeFiles': value.toJson(),
+        if (installCommand case final value?) 'installCommand': value,
+        if (ldsflags case final value?) 'ldsflags': value,
+        if (maxLambdaSize case final value?) 'maxLambdaSize': value,
+        if (middleware case final value?) 'middleware': value.toJson(),
+        if (middlewareMatcher case final value?)
+          'middlewareMatcher': value.toJson(),
+        if (middlewareRuntime case final value?)
+          'middlewareRuntime': value.toJson(),
+        if (nodeVersion case final value?) 'nodeVersion': value,
+        if (outputDirectory case final value?) 'outputDirectory': value,
+        if (projectSettings case final value?)
+          'projectSettings': value.toJson(),
+        if (rust case final value?) 'rust': value,
+        if (scheduleFunction case final value?)
+          'scheduleFunction': value.toJson(),
+        if (serviceName case final value?) 'serviceName': value,
+        if (zeroConfig case final value?) 'zeroConfig': value.toJson(),
+      };
 }
 
-class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder implements SdkJsonModel {
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig? config;
+class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder
+    implements SdkJsonModel {
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig?
+      config;
   final String? src;
   final String use;
 
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder({this.config, this.src, required this.use});
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder(
+      {this.config, this.src, required this.use});
 
   GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder Function({
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig? config,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig?
+        config,
     String? src,
     String use,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder
+      _copyWith({
     Object? config = sdkOmittedValue,
     Object? src = sdkOmittedValue,
     Object? use = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder(
-    config: identical(
-      config,
-      sdkOmittedValue,
-    ) ? this.config : config as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig?,
-    src: identical(src, sdkOmittedValue) ? this.src : src as String?,
-    use: identical(use, sdkOmittedValue) ? this.use : use as String,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder(
+            config: identical(
+              config,
+              sdkOmittedValue,
+            )
+                ? this.config
+                : config
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig?,
+            src: identical(src, sdkOmittedValue) ? this.src : src as String?,
+            use: identical(use, sdkOmittedValue) ? this.use : use as String,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder(
-    config: json['config'] != null
-      ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig.fromJson(json['config'] as Map<String, dynamic>)
-      : null,
-    src: json['src'] as String?,
-    use: sdkRequired<String>(json['use'] as String?, 'use'),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilder(
+            config: json['config'] != null
+                ? GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfig
+                    .fromJson(json['config'] as Map<String, dynamic>)
+                : null,
+            src: json['src'] as String?,
+            use: sdkRequired<String>(json['use'] as String?, 'use'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (config case final value?) 'config': value.toJson(),
-    if (src case final value?) 'src': value,
-    'use': use,
-  };
+        if (config case final value?) 'config': value.toJson(),
+        if (src case final value?) 'src': value,
+        'use': use,
+      };
 }
 
-class GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue implements SdkJsonModel {
+class GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue
+    implements SdkJsonModel {
   final String service;
-  final GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType type;
+  final GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType
+      type;
 
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue({
     required this.service,
     required this.type,
   });
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue Function({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue
+      Function({
     String service,
-    GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType type,
+    GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType
+        type,
   }) get copyWith => _copyWith;
 
-  GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue _copyWith({
+  GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue
+      _copyWith({
     Object? service = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue(
-    service: identical(service, sdkOmittedValue) ? this.service : service as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType,
-  );
+  }) =>
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue(
+            service: identical(service, sdkOmittedValue)
+                ? this.service
+                : service as String,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType,
+          );
 
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue(
-    service: sdkRequired<String>(json['service'] as String?, 'service'),
-    type: sdkRequired<GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType>(
-      json['type'] != null
-        ? GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValue(
+            service: sdkRequired<String>(json['service'] as String?, 'service'),
+            type: sdkRequired<
+                GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType>(
+              json['type'] != null
+                  ? GetDeploymentResponseLambdasServicesItemExperimentalServicesEnvValueType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'service': service,
-    'type': type.toJson(),
-  };
+        'service': service,
+        'type': type.toJson(),
+      };
 }

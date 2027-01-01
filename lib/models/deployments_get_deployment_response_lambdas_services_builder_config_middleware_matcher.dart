@@ -4,33 +4,37 @@
 part of 'deployments_get_deployment_response.dart';
 
 sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher
-  extends SdkUnion {
+    extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher();
-  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher.fromJson(Object? json) {
+  factory GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherString(json);
+      return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherString(
+          json);
     }
     if (json is List) {
       return GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher"
-    );
+        "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher");
   }
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherString
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher {
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher {
   final String value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherList
-  extends GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher {
+    extends GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcher {
   final List<String> value;
-  const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherList(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigMiddlewareMatcherList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

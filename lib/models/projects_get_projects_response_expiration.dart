@@ -9,54 +9,74 @@ class GetProjectsResponseExpirationWithExpiresAt implements SdkJsonModel {
 
   const GetProjectsResponseExpirationWithExpiresAt({required this.expiresAt});
 
-  GetProjectsResponseExpirationWithExpiresAt Function({double expiresAt}) get copyWith => _copyWith;
+  GetProjectsResponseExpirationWithExpiresAt Function({double expiresAt})
+      get copyWith => _copyWith;
 
   GetProjectsResponseExpirationWithExpiresAt _copyWith(
-    {Object? expiresAt = sdkOmittedValue}
-  ) => GetProjectsResponseExpirationWithExpiresAt(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-  );
+          {Object? expiresAt = sdkOmittedValue}) =>
+      GetProjectsResponseExpirationWithExpiresAt(
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+      );
 
-  factory GetProjectsResponseExpirationWithExpiresAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseExpirationWithExpiresAt(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-  ), json);
+  factory GetProjectsResponseExpirationWithExpiresAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseExpirationWithExpiresAt(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-  };
+        'expiresAt': expiresAt,
+      };
 }
 
 class GetProjectsResponseExpirationWithLockedAt implements SdkJsonModel {
   /// Unix ms timestamp when the project was locked.
   final double lockedAt;
+
   /// userId of the actor that triggered the lock (system or admin).
   final String lockedBy;
 
-  const GetProjectsResponseExpirationWithLockedAt({required this.lockedAt, required this.lockedBy});
+  const GetProjectsResponseExpirationWithLockedAt(
+      {required this.lockedAt, required this.lockedBy});
 
-  GetProjectsResponseExpirationWithLockedAt Function({double lockedAt, String lockedBy}) get copyWith => _copyWith;
+  GetProjectsResponseExpirationWithLockedAt Function(
+      {double lockedAt, String lockedBy}) get copyWith => _copyWith;
 
   GetProjectsResponseExpirationWithLockedAt _copyWith({
     Object? lockedAt = sdkOmittedValue,
     Object? lockedBy = sdkOmittedValue,
-  }) => GetProjectsResponseExpirationWithLockedAt(
-    lockedAt: identical(lockedAt, sdkOmittedValue) ? this.lockedAt : lockedAt as double,
-    lockedBy: identical(lockedBy, sdkOmittedValue) ? this.lockedBy : lockedBy as String,
-  );
+  }) =>
+      GetProjectsResponseExpirationWithLockedAt(
+        lockedAt: identical(lockedAt, sdkOmittedValue)
+            ? this.lockedAt
+            : lockedAt as double,
+        lockedBy: identical(lockedBy, sdkOmittedValue)
+            ? this.lockedBy
+            : lockedBy as String,
+      );
 
-  factory GetProjectsResponseExpirationWithLockedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetProjectsResponseExpirationWithLockedAt(
-    lockedAt: sdkRequired<double>((json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
-    lockedBy: sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
-  ), json);
+  factory GetProjectsResponseExpirationWithLockedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetProjectsResponseExpirationWithLockedAt(
+            lockedAt: sdkRequired<double>(
+                (json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
+            lockedBy:
+                sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lockedAt': lockedAt,
-    'lockedBy': lockedBy,
-  };
+        'lockedAt': lockedAt,
+        'lockedBy': lockedBy,
+      };
 }
 
 sealed class GetProjectsResponseExpiration extends SdkUnion {
@@ -65,24 +85,31 @@ sealed class GetProjectsResponseExpiration extends SdkUnion {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<GetProjectsResponseExpiration>(json, [
         () => GetProjectsResponseExpirationWithExpiresAtModel(
-          GetProjectsResponseExpirationWithExpiresAt.fromJson(json)
-        ),
-        () => GetProjectsResponseExpirationWithLockedAtModel(GetProjectsResponseExpirationWithLockedAt.fromJson(json)),
+            GetProjectsResponseExpirationWithExpiresAt.fromJson(json)),
+        () => GetProjectsResponseExpirationWithLockedAtModel(
+            GetProjectsResponseExpirationWithLockedAt.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for GetProjectsResponseExpiration");
+    throw FormatException(
+        "No variant matched for GetProjectsResponseExpiration");
   }
 }
 
-final class GetProjectsResponseExpirationWithExpiresAtModel extends GetProjectsResponseExpiration {
+final class GetProjectsResponseExpirationWithExpiresAtModel
+    extends GetProjectsResponseExpiration {
   final GetProjectsResponseExpirationWithExpiresAt value;
   const GetProjectsResponseExpirationWithExpiresAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class GetProjectsResponseExpirationWithLockedAtModel extends GetProjectsResponseExpiration {
+final class GetProjectsResponseExpirationWithLockedAtModel
+    extends GetProjectsResponseExpiration {
   final GetProjectsResponseExpirationWithLockedAt value;
   const GetProjectsResponseExpirationWithLockedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

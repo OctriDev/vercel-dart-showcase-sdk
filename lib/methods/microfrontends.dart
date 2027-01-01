@@ -31,19 +31,21 @@ Future<Map<String, dynamic>> getMicrofrontendsGroups(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetMicrofrontendsInGroupResponse>
-    getMicrofrontendsInGroup(ClientConfig config,
-        {required String groupId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetMicrofrontendsInGroupResponse>('GET',
+Future<GetMicrofrontendsInGroupResponse> getMicrofrontendsInGroup(
+    ClientConfig config,
+    {required String groupId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetMicrofrontendsInGroupResponse>(
+          'GET',
           '/v1/microfrontends/groups'
               '/${SdkUtils.pathSegment('groupId', groupId)}/projects',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getMicrofrontendsInGroup',
-          fromJsonRaw: (value) => GetMicrofrontendsInGroupResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetMicrofrontendsInGroupResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -56,19 +58,21 @@ Future<GetMicrofrontendsInGroupResponse>
 /// [deploymentId] The unique deployment identifier
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-Future<GetMicrofrontendsConfigResponse>
-    getMicrofrontendsConfig(ClientConfig config,
-        {required String deploymentId,
-        String? teamId,
-        String? slug,
-        RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetMicrofrontendsConfigResponse>('GET',
+Future<GetMicrofrontendsConfigResponse> getMicrofrontendsConfig(
+    ClientConfig config,
+    {required String deploymentId,
+    String? teamId,
+    String? slug,
+    RequestOptions? requestOptions}) async {
+  return (await sdkRequest<GetMicrofrontendsConfigResponse>(
+          'GET',
           '/v1/microfrontends'
               '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getMicrofrontendsConfig',
-          fromJsonRaw: (value) => GetMicrofrontendsConfigResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) => GetMicrofrontendsConfigResponse.fromJson(
+              value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -87,14 +91,17 @@ Future<GetMicrofrontendsConfigForProjectResponse>
         String? teamId,
         String? slug,
         RequestOptions? requestOptions}) async {
-  return (await sdkRequest<GetMicrofrontendsConfigForProjectResponse>('GET',
+  return (await sdkRequest<GetMicrofrontendsConfigForProjectResponse>(
+          'GET',
           '/v1/microfrontends/projects'
               '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
               '/production-mfe-config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getMicrofrontendsConfigForProject',
-          fromJsonRaw: (value) => GetMicrofrontendsConfigForProjectResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetMicrofrontendsConfigForProjectResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
@@ -114,8 +121,11 @@ Future<GetMicrofrontendsConfigForProjectResponse>
 Future<CreateMicrofrontendsGroupWithApplicationsResponse>
     createMicrofrontendsGroupWithApplications(ClientConfig config,
         {required String groupName,
-        required CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp defaultApp,
-        required List<CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem> otherApplications,
+        required CreateMicrofrontendsGroupWithApplicationsRequestBodyDefaultApp
+            defaultApp,
+        required List<
+                CreateMicrofrontendsGroupWithApplicationsRequestBodyOtherApplicationsItem>
+            otherApplications,
         String? teamId,
         String? slug,
         RequestOptions? requestOptions}) async {
@@ -129,7 +139,9 @@ Future<CreateMicrofrontendsGroupWithApplicationsResponse>
             'otherApplications': otherApplications
           },
           operationId: 'createMicrofrontendsGroupWithApplications',
-          fromJsonRaw: (value) => CreateMicrofrontendsGroupWithApplicationsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              CreateMicrofrontendsGroupWithApplicationsResponse.fromJson(
+                  value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

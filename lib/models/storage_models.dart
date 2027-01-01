@@ -3,68 +3,85 @@
 
 part of 'storage.dart';
 
-sealed class CreateStorageStoresBlobResponseStoreProjectFilterGitProviders extends SdkUnion {
+sealed class CreateStorageStoresBlobResponseStoreProjectFilterGitProviders
+    extends SdkUnion {
   const CreateStorageStoresBlobResponseStoreProjectFilterGitProviders();
-  factory CreateStorageStoresBlobResponseStoreProjectFilterGitProviders.fromJson(Object? json) {
+  factory CreateStorageStoresBlobResponseStoreProjectFilterGitProviders.fromJson(
+      Object? json) {
     if (json is List) {
-      return CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersList(
-        json.map(
-          (item) => CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersItem.fromJson(item as String)
-        ).toList()
-      );
+      return CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersList(json
+          .map((item) =>
+              CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPresetModel(
-        CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPreset.fromJson(json as String)
-      );
+          CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for CreateStorageStoresBlobResponseStoreProjectFilterGitProviders");
+    throw FormatException(
+        "No variant matched for CreateStorageStoresBlobResponseStoreProjectFilterGitProviders");
   }
 }
 
 final class CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersList
-  extends CreateStorageStoresBlobResponseStoreProjectFilterGitProviders {
-  final List<CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersItem> value;
-  const CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends CreateStorageStoresBlobResponseStoreProjectFilterGitProviders {
+  final List<CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersItem>
+      value;
+  const CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPresetModel
-  extends CreateStorageStoresBlobResponseStoreProjectFilterGitProviders {
-  final CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPreset value;
-  const CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateStorageStoresBlobResponseStoreProjectFilterGitProviders {
+  final CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPreset
+      value;
+  const CreateStorageStoresBlobResponseStoreProjectFilterGitProvidersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
-sealed class GetStorageStoresByIdResponseStoreProjectFilterGitProviders extends SdkUnion {
+sealed class GetStorageStoresByIdResponseStoreProjectFilterGitProviders
+    extends SdkUnion {
   const GetStorageStoresByIdResponseStoreProjectFilterGitProviders();
-  factory GetStorageStoresByIdResponseStoreProjectFilterGitProviders.fromJson(Object? json) {
+  factory GetStorageStoresByIdResponseStoreProjectFilterGitProviders.fromJson(
+      Object? json) {
     if (json is List) {
-      return GetStorageStoresByIdResponseStoreProjectFilterGitProvidersList(
-        json.map(
-          (item) => GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem.fromJson(item as String)
-        ).toList()
-      );
+      return GetStorageStoresByIdResponseStoreProjectFilterGitProvidersList(json
+          .map((item) =>
+              GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem
+                  .fromJson(item as String))
+          .toList());
     }
     try {
       return GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPresetModel(
-        GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset.fromJson(json as String)
-      );
+          GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset
+              .fromJson(json as String));
     } catch (_) {}
-    throw FormatException("No variant matched for GetStorageStoresByIdResponseStoreProjectFilterGitProviders");
+    throw FormatException(
+        "No variant matched for GetStorageStoresByIdResponseStoreProjectFilterGitProviders");
   }
 }
 
 final class GetStorageStoresByIdResponseStoreProjectFilterGitProvidersList
-  extends GetStorageStoresByIdResponseStoreProjectFilterGitProviders {
-  final List<GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem> value;
-  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersList(this.value);
-  @override Object? toJson() => value.map((item) => item.toJson()).toList();
+    extends GetStorageStoresByIdResponseStoreProjectFilterGitProviders {
+  final List<GetStorageStoresByIdResponseStoreProjectFilterGitProvidersItem>
+      value;
+  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersList(
+      this.value);
+  @override
+  Object? toJson() => value.map((item) => item.toJson()).toList();
 }
 
 final class GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPresetModel
-  extends GetStorageStoresByIdResponseStoreProjectFilterGitProviders {
+    extends GetStorageStoresByIdResponseStoreProjectFilterGitProviders {
   final GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPreset value;
-  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  const GetStorageStoresByIdResponseStoreProjectFilterGitProvidersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

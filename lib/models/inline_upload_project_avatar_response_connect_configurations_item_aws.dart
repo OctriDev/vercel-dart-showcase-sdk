@@ -4,11 +4,13 @@
 part of 'inline.dart';
 
 // Inline operation models
-class UploadProjectAvatarResponseConnectConfigurationsItemAws implements SdkJsonModel {
+class UploadProjectAvatarResponseConnectConfigurationsItemAws
+    implements SdkJsonModel {
   final String? securityGroupId;
   final List<String> subnetIds;
 
-  const UploadProjectAvatarResponseConnectConfigurationsItemAws({this.securityGroupId, required this.subnetIds});
+  const UploadProjectAvatarResponseConnectConfigurationsItemAws(
+      {this.securityGroupId, required this.subnetIds});
 
   UploadProjectAvatarResponseConnectConfigurationsItemAws Function({
     String? securityGroupId,
@@ -18,27 +20,39 @@ class UploadProjectAvatarResponseConnectConfigurationsItemAws implements SdkJson
   UploadProjectAvatarResponseConnectConfigurationsItemAws _copyWith({
     Object? securityGroupId = sdkOmittedValue,
     Object? subnetIds = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseConnectConfigurationsItemAws(
-    securityGroupId: identical(securityGroupId, sdkOmittedValue) ? this.securityGroupId : securityGroupId as String?,
-    subnetIds: identical(subnetIds, sdkOmittedValue) ? this.subnetIds : subnetIds as List<String>,
-  );
+  }) =>
+      UploadProjectAvatarResponseConnectConfigurationsItemAws(
+        securityGroupId: identical(securityGroupId, sdkOmittedValue)
+            ? this.securityGroupId
+            : securityGroupId as String?,
+        subnetIds: identical(subnetIds, sdkOmittedValue)
+            ? this.subnetIds
+            : subnetIds as List<String>,
+      );
 
-  factory UploadProjectAvatarResponseConnectConfigurationsItemAws.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseConnectConfigurationsItemAws(
-    securityGroupId: json['securityGroupId'] as String?,
-    subnetIds: sdkRequired<List<String>>((json['subnetIds'] as List?)?.map((e) => e as String).toList(), 'subnetIds'),
-  ), json);
+  factory UploadProjectAvatarResponseConnectConfigurationsItemAws.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseConnectConfigurationsItemAws(
+            securityGroupId: json['securityGroupId'] as String?,
+            subnetIds: sdkRequired<List<String>>(
+                (json['subnetIds'] as List?)?.map((e) => e as String).toList(),
+                'subnetIds'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (securityGroupId case final value?) 'securityGroupId': value,
-    'subnetIds': subnetIds,
-  };
+        if (securityGroupId case final value?) 'securityGroupId': value,
+        'subnetIds': subnetIds,
+      };
 }
 
-class UploadProjectAvatarResponseConnectConfigurationsItem implements SdkJsonModel {
+class UploadProjectAvatarResponseConnectConfigurationsItem
+    implements SdkJsonModel {
   final UploadProjectAvatarResponseConnectConfigurationsItemAws? aws;
-  final UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled buildsEnabled;
+  final UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled
+      buildsEnabled;
   final String connectConfigurationId;
   final double createdAt;
   final String? dc;
@@ -59,7 +73,8 @@ class UploadProjectAvatarResponseConnectConfigurationsItem implements SdkJsonMod
 
   UploadProjectAvatarResponseConnectConfigurationsItem Function({
     UploadProjectAvatarResponseConnectConfigurationsItemAws? aws,
-    UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled buildsEnabled,
+    UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled
+        buildsEnabled,
     String connectConfigurationId,
     double createdAt,
     String? dc,
@@ -77,82 +92,120 @@ class UploadProjectAvatarResponseConnectConfigurationsItem implements SdkJsonMod
     Object? envId = sdkOmittedValue,
     Object? passive = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseConnectConfigurationsItem(
-    aws: identical(aws, sdkOmittedValue) ? this.aws : aws as UploadProjectAvatarResponseConnectConfigurationsItemAws?,
-    buildsEnabled: identical(
-      buildsEnabled,
-      sdkOmittedValue,
-    ) ? this.buildsEnabled : buildsEnabled as UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
-    envId: identical(
-      envId,
-      sdkOmittedValue,
-    ) ? this.envId : envId as UploadProjectAvatarResponseConnectConfigurationsItemEnvId,
-    passive: identical(
-      passive,
-      sdkOmittedValue,
-    ) ? this.passive : passive as UploadProjectAvatarResponseConnectConfigurationsItemPassive,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UploadProjectAvatarResponseConnectConfigurationsItem(
+        aws: identical(aws, sdkOmittedValue)
+            ? this.aws
+            : aws as UploadProjectAvatarResponseConnectConfigurationsItemAws?,
+        buildsEnabled: identical(
+          buildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.buildsEnabled
+            : buildsEnabled
+                as UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        dc: identical(dc, sdkOmittedValue) ? this.dc : dc as String?,
+        envId: identical(
+          envId,
+          sdkOmittedValue,
+        )
+            ? this.envId
+            : envId
+                as UploadProjectAvatarResponseConnectConfigurationsItemEnvId,
+        passive: identical(
+          passive,
+          sdkOmittedValue,
+        )
+            ? this.passive
+            : passive
+                as UploadProjectAvatarResponseConnectConfigurationsItemPassive,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UploadProjectAvatarResponseConnectConfigurationsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseConnectConfigurationsItem(
-    aws: json['aws'] != null
-      ? UploadProjectAvatarResponseConnectConfigurationsItemAws.fromJson(json['aws'] as Map<String, dynamic>)
-      : null,
-    buildsEnabled: sdkRequired<UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled>(
-      json['buildsEnabled'] != null
-        ? UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled.fromJson(json['buildsEnabled'] as bool)
-        : null,
-      'buildsEnabled',
-    ),
-    connectConfigurationId: sdkRequired<String>(json['connectConfigurationId'] as String?, 'connectConfigurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dc: json['dc'] as String?,
-    envId: sdkRequired<UploadProjectAvatarResponseConnectConfigurationsItemEnvId>(
-      json['envId'] != null
-        ? UploadProjectAvatarResponseConnectConfigurationsItemEnvId.fromJson(json['envId'] as String)
-        : null,
-      'envId',
-    ),
-    passive: sdkRequired<UploadProjectAvatarResponseConnectConfigurationsItemPassive>(
-      json['passive'] != null
-        ? UploadProjectAvatarResponseConnectConfigurationsItemPassive.fromJson(json['passive'] as bool)
-        : null,
-      'passive',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UploadProjectAvatarResponseConnectConfigurationsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseConnectConfigurationsItem(
+            aws: json['aws'] != null
+                ? UploadProjectAvatarResponseConnectConfigurationsItemAws
+                    .fromJson(json['aws'] as Map<String, dynamic>)
+                : null,
+            buildsEnabled: sdkRequired<
+                UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled>(
+              json['buildsEnabled'] != null
+                  ? UploadProjectAvatarResponseConnectConfigurationsItemBuildsEnabled
+                      .fromJson(json['buildsEnabled'] as bool)
+                  : null,
+              'buildsEnabled',
+            ),
+            connectConfigurationId: sdkRequired<String>(
+                json['connectConfigurationId'] as String?,
+                'connectConfigurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            dc: json['dc'] as String?,
+            envId: sdkRequired<
+                UploadProjectAvatarResponseConnectConfigurationsItemEnvId>(
+              json['envId'] != null
+                  ? UploadProjectAvatarResponseConnectConfigurationsItemEnvId
+                      .fromJson(json['envId'] as String)
+                  : null,
+              'envId',
+            ),
+            passive: sdkRequired<
+                UploadProjectAvatarResponseConnectConfigurationsItemPassive>(
+              json['passive'] != null
+                  ? UploadProjectAvatarResponseConnectConfigurationsItemPassive
+                      .fromJson(json['passive'] as bool)
+                  : null,
+              'passive',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (aws case final value?) 'aws': value.toJson(),
-    'buildsEnabled': buildsEnabled.toJson(),
-    'connectConfigurationId': connectConfigurationId,
-    'createdAt': createdAt,
-    if (dc case final value?) 'dc': value,
-    'envId': envId.toJson(),
-    'passive': passive.toJson(),
-    'updatedAt': updatedAt,
-  };
+        if (aws case final value?) 'aws': value.toJson(),
+        'buildsEnabled': buildsEnabled.toJson(),
+        'connectConfigurationId': connectConfigurationId,
+        'createdAt': createdAt,
+        if (dc case final value?) 'dc': value,
+        'envId': envId.toJson(),
+        'passive': passive.toJson(),
+        'updatedAt': updatedAt,
+      };
 }
 
 class UploadProjectAvatarResponseCronsDefinitionsItem implements SdkJsonModel {
   /// A human-readable description of what this cron job does.
   final String? description;
+
   /// The hostname that should be used.
   final String host;
+
   /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
-  final UploadProjectAvatarResponseCronsDefinitionsItemHostInferred? hostInferred;
+  final UploadProjectAvatarResponseCronsDefinitionsItemHostInferred?
+      hostInferred;
+
   /// The path that should be called for the cronjob.
   final String path;
+
   /// The cron expression.
   final String schedule;
+
   /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
   /// (vercel.json).
   final UploadProjectAvatarResponseCronsDefinitionsItemSource? source;
@@ -182,52 +235,71 @@ class UploadProjectAvatarResponseCronsDefinitionsItem implements SdkJsonModel {
     Object? path = sdkOmittedValue,
     Object? schedule = sdkOmittedValue,
     Object? source = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCronsDefinitionsItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    host: identical(host, sdkOmittedValue) ? this.host : host as String,
-    hostInferred: identical(
-      hostInferred,
-      sdkOmittedValue,
-    ) ? this.hostInferred : hostInferred as UploadProjectAvatarResponseCronsDefinitionsItemHostInferred?,
-    path: identical(path, sdkOmittedValue) ? this.path : path as String,
-    schedule: identical(schedule, sdkOmittedValue) ? this.schedule : schedule as String,
-    source: identical(
-      source,
-      sdkOmittedValue,
-    ) ? this.source : source as UploadProjectAvatarResponseCronsDefinitionsItemSource?,
-  );
+  }) =>
+      UploadProjectAvatarResponseCronsDefinitionsItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        host: identical(host, sdkOmittedValue) ? this.host : host as String,
+        hostInferred: identical(
+          hostInferred,
+          sdkOmittedValue,
+        )
+            ? this.hostInferred
+            : hostInferred
+                as UploadProjectAvatarResponseCronsDefinitionsItemHostInferred?,
+        path: identical(path, sdkOmittedValue) ? this.path : path as String,
+        schedule: identical(schedule, sdkOmittedValue)
+            ? this.schedule
+            : schedule as String,
+        source: identical(
+          source,
+          sdkOmittedValue,
+        )
+            ? this.source
+            : source as UploadProjectAvatarResponseCronsDefinitionsItemSource?,
+      );
 
-  factory UploadProjectAvatarResponseCronsDefinitionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCronsDefinitionsItem(
-    description: json['description'] as String?,
-    host: sdkRequired<String>(json['host'] as String?, 'host'),
-    hostInferred: json['hostInferred'] != null
-      ? UploadProjectAvatarResponseCronsDefinitionsItemHostInferred.fromJson(json['hostInferred'] as bool)
-      : null,
-    path: sdkRequired<String>(json['path'] as String?, 'path'),
-    schedule: sdkRequired<String>(json['schedule'] as String?, 'schedule'),
-    source: json['source'] != null
-      ? UploadProjectAvatarResponseCronsDefinitionsItemSource.fromJson(json['source'] as String)
-      : null,
-  ), json);
+  factory UploadProjectAvatarResponseCronsDefinitionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCronsDefinitionsItem(
+            description: json['description'] as String?,
+            host: sdkRequired<String>(json['host'] as String?, 'host'),
+            hostInferred: json['hostInferred'] != null
+                ? UploadProjectAvatarResponseCronsDefinitionsItemHostInferred
+                    .fromJson(json['hostInferred'] as bool)
+                : null,
+            path: sdkRequired<String>(json['path'] as String?, 'path'),
+            schedule:
+                sdkRequired<String>(json['schedule'] as String?, 'schedule'),
+            source: json['source'] != null
+                ? UploadProjectAvatarResponseCronsDefinitionsItemSource
+                    .fromJson(json['source'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    'host': host,
-    if (hostInferred case final value?) 'hostInferred': value.toJson(),
-    'path': path,
-    'schedule': schedule,
-    if (source case final value?) 'source': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        'host': host,
+        if (hostInferred case final value?) 'hostInferred': value.toJson(),
+        'path': path,
+        'schedule': schedule,
+        if (source case final value?) 'source': value.toJson(),
+      };
 }
 
 class UploadProjectAvatarResponseCrons implements SdkJsonModel {
   final List<UploadProjectAvatarResponseCronsDefinitionsItem> definitions;
+
   /// The ID of the Deployment from which the definitions originated.
   final String? deploymentId;
+
   /// The time the feature was disabled for this project.
   final double? disabledAt;
+
   /// The time the feature was enabled for this project. Note: It enables automatically with the first Deployment that
   /// outputs cronjobs.
   final double enabledAt;
@@ -255,49 +327,72 @@ class UploadProjectAvatarResponseCrons implements SdkJsonModel {
     Object? disabledAt = sdkOmittedValue,
     Object? enabledAt = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCrons(
-    definitions: identical(
-      definitions,
-      sdkOmittedValue,
-    ) ? this.definitions : definitions as List<UploadProjectAvatarResponseCronsDefinitionsItem>,
-    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      UploadProjectAvatarResponseCrons(
+        definitions: identical(
+          definitions,
+          sdkOmittedValue,
+        )
+            ? this.definitions
+            : definitions
+                as List<UploadProjectAvatarResponseCronsDefinitionsItem>,
+        deploymentId: identical(deploymentId, sdkOmittedValue)
+            ? this.deploymentId
+            : deploymentId as String?,
+        disabledAt: identical(disabledAt, sdkOmittedValue)
+            ? this.disabledAt
+            : disabledAt as double?,
+        enabledAt: identical(enabledAt, sdkOmittedValue)
+            ? this.enabledAt
+            : enabledAt as double,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory UploadProjectAvatarResponseCrons.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCrons(
-    definitions: sdkRequired<List<UploadProjectAvatarResponseCronsDefinitionsItem>>(
-      (json['definitions'] as List?)?.map(
-        (e) => UploadProjectAvatarResponseCronsDefinitionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'definitions',
-    ),
-    deploymentId: json['deploymentId'] as String?,
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: sdkRequired<double>((json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory UploadProjectAvatarResponseCrons.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCrons(
+            definitions: sdkRequired<
+                List<UploadProjectAvatarResponseCronsDefinitionsItem>>(
+              (json['definitions'] as List?)
+                  ?.map((e) =>
+                      UploadProjectAvatarResponseCronsDefinitionsItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'definitions',
+            ),
+            deploymentId: json['deploymentId'] as String?,
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: sdkRequired<double>(
+                (json['enabledAt'] as num?)?.toDouble(), 'enabledAt'),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'definitions': definitions.map((item) => item.toJson()).toList(),
-    'deploymentId': deploymentId,
-    'disabledAt': disabledAt,
-    'enabledAt': enabledAt,
-    'updatedAt': updatedAt,
-  };
+        'definitions': definitions.map((item) => item.toJson()).toList(),
+        'deploymentId': deploymentId,
+        'disabledAt': disabledAt,
+        'enabledAt': enabledAt,
+        'updatedAt': updatedAt,
+      };
 }
 
 /// Configuration for matching git branches to this environment
-class UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher implements SdkJsonModel {
+class UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher
+    implements SdkJsonModel {
   /// The pattern to match against branch names
   final String pattern;
+
   /// The type of matching to perform
   final UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType type;
 
-  const UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher({required this.pattern, required this.type});
+  const UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
+      {required this.pattern, required this.type});
 
   UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher Function({
     String pattern,
@@ -307,37 +402,49 @@ class UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher implements 
   UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher _copyWith({
     Object? pattern = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType,
-  );
+  }) =>
+      UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
+        pattern: identical(pattern, sdkOmittedValue)
+            ? this.pattern
+            : pattern as String,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type
+                as UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType,
+      );
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
-    pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
-    type: sdkRequired<UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType>(
-      json['type'] != null
-        ? UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcher(
+            pattern: sdkRequired<String>(json['pattern'] as String?, 'pattern'),
+            type: sdkRequired<
+                UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType>(
+              json['type'] != null
+                  ? UploadProjectAvatarResponseCustomEnvironmentsItemBranchMatcherType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pattern': pattern,
-    'type': type.toJson(),
-  };
+        'pattern': pattern,
+        'type': type.toJson(),
+      };
 }
 
 /// A list of verification challenges, one of which must be completed to verify the domain for use on the project. After
 /// the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
 /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
 /// `verification.value`.
-class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem implements SdkJsonModel {
+class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+    implements SdkJsonModel {
   final String domain;
   final String reason;
   final String type;
@@ -350,44 +457,57 @@ class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationIt
     required this.value,
   });
 
-  UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem Function({
+  UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+      Function({
     String domain,
     String reason,
     String type,
     String value,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem _copyWith({
+  UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+      _copyWith({
     Object? domain = sdkOmittedValue,
     Object? reason = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: identical(domain, sdkOmittedValue) ? this.domain : domain as String,
-    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+          UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: identical(domain, sdkOmittedValue)
+                ? this.domain
+                : domain as String,
+            reason: identical(reason, sdkOmittedValue)
+                ? this.reason
+                : reason as String,
+            type: identical(type, sdkOmittedValue) ? this.type : type as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String,
+          );
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
-    domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
-    reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem(
+            domain: sdkRequired<String>(json['domain'] as String?, 'domain'),
+            reason: sdkRequired<String>(json['reason'] as String?, 'reason'),
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'domain': domain,
-    'reason': reason,
-    'type': type,
-    'value': value,
-  };
+        'domain': domain,
+        'reason': reason,
+        'type': type,
+        'value': value,
+      };
 }
 
 /// List of domains associated with this environment
-class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements SdkJsonModel {
+class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem
+    implements SdkJsonModel {
   final String apexName;
   final double? createdAt;
   final String? customEnvironmentId;
@@ -395,16 +515,22 @@ class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements Sd
   final String name;
   final String projectId;
   final String? redirect;
-  final UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode;
+  final UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+      redirectStatusCode;
   final double? updatedAt;
+
   /// A list of verification challenges, one of which must be completed to verify the domain for use on the project.
   /// After the challenge is complete `POST /projects/:idOrName/domains/:domain/verify` to verify the domain. Possible
   /// challenges: - If `verification.type = TXT` the `verification.domain` will be checked for a TXT record matching
   /// `verification.value`.
-  final List<UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>? verification;
+  final List<
+          UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?
+      verification;
+
   /// `true` if the domain is verified for use with the project. If `false` it will not be used as an alias on this
   /// project until the challenge in `verification` is completed.
-  final UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified verified;
+  final UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified
+      verified;
 
   const UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem({
     required this.apexName,
@@ -428,10 +554,13 @@ class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements Sd
     String name,
     String projectId,
     String? redirect,
-    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode? redirectStatusCode,
+    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?
+        redirectStatusCode,
     double? updatedAt,
-    List<UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>? verification,
-    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified verified,
+    List<UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?
+        verification,
+    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified
+        verified,
   }) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem _copyWith({
@@ -446,73 +575,104 @@ class UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem implements Sd
     Object? updatedAt = sdkOmittedValue,
     Object? verification = sdkOmittedValue,
     Object? verified = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
-    apexName: identical(apexName, sdkOmittedValue) ? this.apexName : apexName as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double?,
-    customEnvironmentId: identical(
-      customEnvironmentId,
-      sdkOmittedValue,
-    ) ? this.customEnvironmentId : customEnvironmentId as String?,
-    gitBranch: identical(gitBranch, sdkOmittedValue) ? this.gitBranch : gitBranch as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as String?,
-    redirectStatusCode: identical(
-      redirectStatusCode,
-      sdkOmittedValue,
-    )
-      ? this.redirectStatusCode
-      : redirectStatusCode as UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double?,
-    verification: identical(
-      verification,
-      sdkOmittedValue,
-    )
-      ? this.verification
-      : verification as List<UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?,
-    verified: identical(
-      verified,
-      sdkOmittedValue,
-    ) ? this.verified : verified as UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified,
-  );
+  }) =>
+      UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
+        apexName: identical(apexName, sdkOmittedValue)
+            ? this.apexName
+            : apexName as String,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double?,
+        customEnvironmentId: identical(
+          customEnvironmentId,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironmentId
+            : customEnvironmentId as String?,
+        gitBranch: identical(gitBranch, sdkOmittedValue)
+            ? this.gitBranch
+            : gitBranch as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as String?,
+        redirectStatusCode: identical(
+          redirectStatusCode,
+          sdkOmittedValue,
+        )
+            ? this.redirectStatusCode
+            : redirectStatusCode
+                as UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode?,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double?,
+        verification: identical(
+          verification,
+          sdkOmittedValue,
+        )
+            ? this.verification
+            : verification as List<
+                UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem>?,
+        verified: identical(
+          verified,
+          sdkOmittedValue,
+        )
+            ? this.verified
+            : verified
+                as UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified,
+      );
 
-  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
-    apexName: sdkRequired<String>(json['apexName'] as String?, 'apexName'),
-    createdAt: (json['createdAt'] as num?)?.toDouble(),
-    customEnvironmentId: json['customEnvironmentId'] as String?,
-    gitBranch: json['gitBranch'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    redirect: json['redirect'] as String?,
-    redirectStatusCode: json['redirectStatusCode'] != null
-      ? UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode.fromJson(
-      (json['redirectStatusCode'] as num).toDouble()
-    ) : null,
-    updatedAt: (json['updatedAt'] as num?)?.toDouble(),
-    verification: (json['verification'] as List?)?.map(
-      (e) => UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    verified: sdkRequired<UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified>(
-      json['verified'] != null
-        ? UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified.fromJson(json['verified'] as bool)
-        : null,
-      'verified',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItem(
+            apexName:
+                sdkRequired<String>(json['apexName'] as String?, 'apexName'),
+            createdAt: (json['createdAt'] as num?)?.toDouble(),
+            customEnvironmentId: json['customEnvironmentId'] as String?,
+            gitBranch: json['gitBranch'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            redirect: json['redirect'] as String?,
+            redirectStatusCode: json['redirectStatusCode'] != null
+                ? UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemRedirectStatusCode
+                    .fromJson((json['redirectStatusCode'] as num).toDouble())
+                : null,
+            updatedAt: (json['updatedAt'] as num?)?.toDouble(),
+            verification: (json['verification'] as List?)
+                ?.map((e) =>
+                    UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerificationItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            verified: sdkRequired<
+                UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified>(
+              json['verified'] != null
+                  ? UploadProjectAvatarResponseCustomEnvironmentsItemDomainsItemVerified
+                      .fromJson(json['verified'] as bool)
+                  : null,
+              'verified',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'apexName': apexName,
-    if (createdAt case final value?) 'createdAt': value,
-    if (customEnvironmentId case final value?) 'customEnvironmentId': value,
-    if (gitBranch case final value?) 'gitBranch': value,
-    'name': name,
-    'projectId': projectId,
-    if (redirect case final value?) 'redirect': value,
-    if (redirectStatusCode case final value?) 'redirectStatusCode': value.toJson(),
-    if (updatedAt case final value?) 'updatedAt': value,
-    if (verification case final value?) 'verification': value.map((item) => item.toJson()).toList(),
-    'verified': verified.toJson(),
-  };
+        'apexName': apexName,
+        if (createdAt case final value?) 'createdAt': value,
+        if (customEnvironmentId case final value?) 'customEnvironmentId': value,
+        if (gitBranch case final value?) 'gitBranch': value,
+        'name': name,
+        'projectId': projectId,
+        if (redirect case final value?) 'redirect': value,
+        if (redirectStatusCode case final value?)
+          'redirectStatusCode': value.toJson(),
+        if (updatedAt case final value?) 'updatedAt': value,
+        if (verification case final value?)
+          'verification': value.map((item) => item.toJson()).toList(),
+        'verified': verified.toJson(),
+      };
 }

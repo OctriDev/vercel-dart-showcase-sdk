@@ -8,18 +8,22 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnecti
   flagsConnectionString;
 
   static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'flags-connection-string': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType.flagsConnectionString;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType: $value'
-      );
+      case 'flags-connection-string':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType.flagsConnectionString: return 'flags-connection-string';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnectionStringType
+            .flagsConnectionString:
+        return 'flags-connection-string';
     }
   }
 
@@ -30,18 +34,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintFlagsConnecti
 enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType {
   redisRestApiToken;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-token': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType.redisRestApiToken;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType: $value'
-      );
+      case 'redis-rest-api-token':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType.redisRestApiToken: return 'redis-rest-api-token';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiTokenType
+            .redisRestApiToken:
+        return 'redis-rest-api-token';
     }
   }
 
@@ -53,18 +62,22 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiR
   redisRestApiReadOnlyToken;
 
   static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'redis-rest-api-read-only-token': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType: $value'
-      );
+      case 'redis-rest-api-read-only-token':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType.redisRestApiReadOnlyToken: return 'redis-rest-api-read-only-token';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenType
+            .redisRestApiReadOnlyToken:
+        return 'redis-rest-api-read-only-token';
     }
   }
 
@@ -75,18 +88,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintRedisRestApiR
 enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType {
   blobReadWriteToken;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-read-write-token': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType: $value'
-      );
+      case 'blob-read-write-token':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType.blobReadWriteToken: return 'blob-read-write-token';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWriteTokenType
+            .blobReadWriteToken:
+        return 'blob-read-write-token';
     }
   }
 
@@ -97,18 +115,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobReadWrite
 enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType {
   blobStoreId;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-store-id': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType.blobStoreId;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType: $value'
-      );
+      case 'blob-store-id':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType
+            .blobStoreId;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType.blobStoreId: return 'blob-store-id';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdType
+            .blobStoreId:
+        return 'blob-store-id';
     }
   }
 
@@ -119,18 +142,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobStoreIdTy
 enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType {
   blobWebhookPublicKey;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType
+      fromJson(String value) {
     switch (value) {
-      case 'blob-webhook-public-key': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType: $value'
-      );
+      case 'blob-webhook-public-key':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType.blobWebhookPublicKey: return 'blob-webhook-public-key';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPublicKeyType
+            .blobWebhookPublicKey:
+        return 'blob-webhook-public-key';
     }
   }
 
@@ -141,18 +169,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintBlobWebhookPu
 enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType {
   postgresUrl;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType.postgresUrl;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType: $value'
-      );
+      case 'postgres-url':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType
+            .postgresUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType.postgresUrl: return 'postgres-url';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlType
+            .postgresUrl:
+        return 'postgres-url';
     }
   }
 
@@ -164,18 +197,22 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNo
   postgresUrlNonPooling;
 
   static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType
-    fromJson(String value) {
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-url-non-pooling': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType: $value'
-      );
+      case 'postgres-url-non-pooling':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType.postgresUrlNonPooling: return 'postgres-url-non-pooling';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNonPoolingType
+            .postgresUrlNonPooling:
+        return 'postgres-url-non-pooling';
     }
   }
 
@@ -186,18 +223,23 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresUrlNo
 enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType {
   postgresPrismaUrl;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType
+      fromJson(String value) {
     switch (value) {
-      case 'postgres-prisma-url': return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType: $value'
-      );
+      case 'postgres-prisma-url':
+        return GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType.postgresPrismaUrl: return 'postgres-prisma-url';
+      case GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrismaUrlType
+            .postgresPrismaUrl:
+        return 'postgres-prisma-url';
     }
   }
 
@@ -206,118 +248,154 @@ enum GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHintPostgresPrism
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(value);
 
-  static const development = GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._('development');
-  static const preview = GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._('preview');
-  static const production = GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._('production');
+  static const development =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(
+          'development');
+  static const preview =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(
+          'preview');
+  static const production =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem && other.value == value;
+      other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(value);
 
-  static const development = GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._('development');
-  static const preview = GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._('preview');
-  static const production = GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._('production');
+  static const development =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(
+          'development');
+  static const preview =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(
+          'preview');
+  static const production =
+      GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemEnvItemTargetPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction
+          ._(value);
 
-  static const blockLegalCwc = GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction._('block_legal_cwc');
+  static const blockLegalCwc =
+      GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction
+          ._('block_legal_cwc');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasMitigateAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey {
-
   final String value;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey._(this.value);
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey._(
+      this.value);
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey.fromJson(String value) =>
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey._(value);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey.fromJson(
+          String value) =>
+      GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+          ._(value);
 
-  static const xVercelIpCountry = GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey._('x-vercel-ip-country');
+  static const xVercelIpCountry =
+      GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+          ._('x-vercel-ip-country');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
-      && other.value == value;
+      other
+          is GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType {
   header;
 
-  static GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType fromJson(String value) {
+  static GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+      fromJson(String value) {
     switch (value) {
-      case 'header': return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType.header;
-      default: throw ArgumentError(
-        'Unknown GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType: $value'
-      );
+      case 'header':
+        return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+            .header;
+      default:
+        throw ArgumentError(
+            'Unknown GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType.header: return 'header';
+      case GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+            .header:
+        return 'header';
     }
   }
 

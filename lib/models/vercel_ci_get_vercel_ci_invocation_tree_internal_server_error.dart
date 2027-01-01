@@ -3,33 +3,42 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-class GetVercelCiInvocationTreeInternalServerErrorError implements SdkJsonModel {
+class GetVercelCiInvocationTreeInternalServerErrorError
+    implements SdkJsonModel {
   final String code;
   final String message;
 
-  const GetVercelCiInvocationTreeInternalServerErrorError({required this.code, required this.message});
+  const GetVercelCiInvocationTreeInternalServerErrorError(
+      {required this.code, required this.message});
 
-  GetVercelCiInvocationTreeInternalServerErrorError Function({String code, String message}) get copyWith => _copyWith;
+  GetVercelCiInvocationTreeInternalServerErrorError Function(
+      {String code, String message}) get copyWith => _copyWith;
 
   GetVercelCiInvocationTreeInternalServerErrorError _copyWith({
     Object? code = sdkOmittedValue,
     Object? message = sdkOmittedValue,
-  }) => GetVercelCiInvocationTreeInternalServerErrorError(
-    code: identical(code, sdkOmittedValue) ? this.code : code as String,
-    message: identical(message, sdkOmittedValue) ? this.message : message as String,
-  );
+  }) =>
+      GetVercelCiInvocationTreeInternalServerErrorError(
+        code: identical(code, sdkOmittedValue) ? this.code : code as String,
+        message: identical(message, sdkOmittedValue)
+            ? this.message
+            : message as String,
+      );
 
-  factory GetVercelCiInvocationTreeInternalServerErrorError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationTreeInternalServerErrorError(
-    code: sdkRequired<String>(json['code'] as String?, 'code'),
-    message: sdkRequired<String>(json['message'] as String?, 'message'),
-  ), json);
+  factory GetVercelCiInvocationTreeInternalServerErrorError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationTreeInternalServerErrorError(
+            code: sdkRequired<String>(json['code'] as String?, 'code'),
+            message: sdkRequired<String>(json['message'] as String?, 'message'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'code': code,
-    'message': message,
-  };
+        'code': code,
+        'message': message,
+      };
 }
 
 class GetVercelCiInvocationTreeInternalServerError implements SdkJsonModel {
@@ -37,28 +46,35 @@ class GetVercelCiInvocationTreeInternalServerError implements SdkJsonModel {
 
   const GetVercelCiInvocationTreeInternalServerError({required this.error});
 
-  GetVercelCiInvocationTreeInternalServerError Function({
-    GetVercelCiInvocationTreeInternalServerErrorError error
-  }) get copyWith => _copyWith;
+  GetVercelCiInvocationTreeInternalServerError Function(
+          {GetVercelCiInvocationTreeInternalServerErrorError error})
+      get copyWith => _copyWith;
 
   GetVercelCiInvocationTreeInternalServerError _copyWith(
-    {Object? error = sdkOmittedValue}
-  ) => GetVercelCiInvocationTreeInternalServerError(
-    error: identical(error, sdkOmittedValue) ? this.error : error as GetVercelCiInvocationTreeInternalServerErrorError,
-  );
+          {Object? error = sdkOmittedValue}) =>
+      GetVercelCiInvocationTreeInternalServerError(
+        error: identical(error, sdkOmittedValue)
+            ? this.error
+            : error as GetVercelCiInvocationTreeInternalServerErrorError,
+      );
 
-  factory GetVercelCiInvocationTreeInternalServerError.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetVercelCiInvocationTreeInternalServerError(
-    error: sdkRequired<GetVercelCiInvocationTreeInternalServerErrorError>(
-      json['error'] != null
-        ? GetVercelCiInvocationTreeInternalServerErrorError.fromJson(json['error'] as Map<String, dynamic>)
-        : null,
-      'error',
-    ),
-  ), json);
+  factory GetVercelCiInvocationTreeInternalServerError.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetVercelCiInvocationTreeInternalServerError(
+            error:
+                sdkRequired<GetVercelCiInvocationTreeInternalServerErrorError>(
+              json['error'] != null
+                  ? GetVercelCiInvocationTreeInternalServerErrorError.fromJson(
+                      json['error'] as Map<String, dynamic>)
+                  : null,
+              'error',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'error': error.toJson(),
-  };
+        'error': error.toJson(),
+      };
 }

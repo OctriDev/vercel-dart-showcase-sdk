@@ -9,7 +9,8 @@ class UpdateProjectRequestBodyPassport implements SdkJsonModel {
   final String connectorId;
   final UpdateProjectRequestBodyPassportDeploymentType? deploymentType;
 
-  const UpdateProjectRequestBodyPassport({required this.connectorId, this.deploymentType});
+  const UpdateProjectRequestBodyPassport(
+      {required this.connectorId, this.deploymentType});
 
   UpdateProjectRequestBodyPassport Function({
     String connectorId,
@@ -19,35 +20,47 @@ class UpdateProjectRequestBodyPassport implements SdkJsonModel {
   UpdateProjectRequestBodyPassport _copyWith({
     Object? connectorId = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyPassport(
-    connectorId: identical(connectorId, sdkOmittedValue) ? this.connectorId : connectorId as String,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UpdateProjectRequestBodyPassportDeploymentType?,
-  );
+  }) =>
+      UpdateProjectRequestBodyPassport(
+        connectorId: identical(connectorId, sdkOmittedValue)
+            ? this.connectorId
+            : connectorId as String,
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType as UpdateProjectRequestBodyPassportDeploymentType?,
+      );
 
-  factory UpdateProjectRequestBodyPassport.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyPassport(
-    connectorId: sdkRequired<String>(json['connectorId'] as String?, 'connectorId'),
-    deploymentType: json['deploymentType'] != null
-      ? UpdateProjectRequestBodyPassportDeploymentType.fromJson(json['deploymentType'] as String)
-      : null,
-  ), json);
+  factory UpdateProjectRequestBodyPassport.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyPassport(
+            connectorId: sdkRequired<String>(
+                json['connectorId'] as String?, 'connectorId'),
+            deploymentType: json['deploymentType'] != null
+                ? UpdateProjectRequestBodyPassportDeploymentType.fromJson(
+                    json['deploymentType'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'connectorId': connectorId,
-    if (deploymentType case final value?) 'deploymentType': value.toJson(),
-  };
+        'connectorId': connectorId,
+        if (deploymentType case final value?) 'deploymentType': value.toJson(),
+      };
 }
 
 /// Specifies the default region and failover regions for sandboxes created in the project
 class UpdateProjectRequestBodySandbox implements SdkJsonModel {
   /// The Vercel region sandboxes in this project are created in by default.
   final UpdateProjectRequestBodySandboxRegion? region;
+
   /// The regions sandboxes in this project fall back to when they cannot be created in `region`.
-  final List<UpdateProjectRequestBodySandboxFailoverRegionsItem>? failoverRegions;
+  final List<UpdateProjectRequestBodySandboxFailoverRegionsItem>?
+      failoverRegions;
 
   const UpdateProjectRequestBodySandbox({this.region, this.failoverRegions});
 
@@ -59,27 +72,41 @@ class UpdateProjectRequestBodySandbox implements SdkJsonModel {
   UpdateProjectRequestBodySandbox _copyWith({
     Object? region = sdkOmittedValue,
     Object? failoverRegions = sdkOmittedValue,
-  }) => UpdateProjectRequestBodySandbox(
-    region: identical(region, sdkOmittedValue) ? this.region : region as UpdateProjectRequestBodySandboxRegion?,
-    failoverRegions: identical(
-      failoverRegions,
-      sdkOmittedValue,
-    ) ? this.failoverRegions : failoverRegions as List<UpdateProjectRequestBodySandboxFailoverRegionsItem>?,
-  );
+  }) =>
+      UpdateProjectRequestBodySandbox(
+        region: identical(region, sdkOmittedValue)
+            ? this.region
+            : region as UpdateProjectRequestBodySandboxRegion?,
+        failoverRegions: identical(
+          failoverRegions,
+          sdkOmittedValue,
+        )
+            ? this.failoverRegions
+            : failoverRegions
+                as List<UpdateProjectRequestBodySandboxFailoverRegionsItem>?,
+      );
 
   factory UpdateProjectRequestBodySandbox.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodySandbox(
-    region: json['region'] != null ? UpdateProjectRequestBodySandboxRegion.fromJson(json['region'] as String) : null,
-    failoverRegions: (json['failoverRegions'] as List?)?.map(
-      (e) => UpdateProjectRequestBodySandboxFailoverRegionsItem.fromJson(e as String)
-    ).toList(),
-  ), json);
+      sdkKeepRawJson(
+          UpdateProjectRequestBodySandbox(
+            region: json['region'] != null
+                ? UpdateProjectRequestBodySandboxRegion.fromJson(
+                    json['region'] as String)
+                : null,
+            failoverRegions: (json['failoverRegions'] as List?)
+                ?.map((e) =>
+                    UpdateProjectRequestBodySandboxFailoverRegionsItem.fromJson(
+                        e as String))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (region case final value?) 'region': value.toJson(),
-    if (failoverRegions case final value?) 'failoverRegions': value.map((item) => item.toJson()).toList(),
-  };
+        if (region case final value?) 'region': value.toJson(),
+        if (failoverRegions case final value?)
+          'failoverRegions': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// Ensures visitors to your Preview Deployments are logged into Vercel and have a minimum of Viewer access on your team
@@ -89,64 +116,79 @@ class UpdateProjectRequestBodySsoProtection implements SdkJsonModel {
 
   const UpdateProjectRequestBodySsoProtection({required this.deploymentType});
 
-  UpdateProjectRequestBodySsoProtection Function({
-    UpdateProjectRequestBodySsoProtectionDeploymentType deploymentType
-  }) get copyWith => _copyWith;
+  UpdateProjectRequestBodySsoProtection Function(
+          {UpdateProjectRequestBodySsoProtectionDeploymentType deploymentType})
+      get copyWith => _copyWith;
 
-  UpdateProjectRequestBodySsoProtection _copyWith({
-    Object? deploymentType = sdkOmittedValue
-  }) => UpdateProjectRequestBodySsoProtection(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UpdateProjectRequestBodySsoProtectionDeploymentType,
-  );
+  UpdateProjectRequestBodySsoProtection _copyWith(
+          {Object? deploymentType = sdkOmittedValue}) =>
+      UpdateProjectRequestBodySsoProtection(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateProjectRequestBodySsoProtectionDeploymentType,
+      );
 
-  factory UpdateProjectRequestBodySsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodySsoProtection(
-    deploymentType: sdkRequired<UpdateProjectRequestBodySsoProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? UpdateProjectRequestBodySsoProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory UpdateProjectRequestBodySsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodySsoProtection(
+            deploymentType: sdkRequired<
+                UpdateProjectRequestBodySsoProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? UpdateProjectRequestBodySsoProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-  };
+        'deploymentType': deploymentType.toJson(),
+      };
 }
 
 class UpdateProjectRequestBodyTrustedIpsAddressesItem implements SdkJsonModel {
   /// The IP addresses that are allowlisted. Supports IPv4 addresses and CIDR notations. IPv6 is not supported
   final String value;
+
   /// An optional note explaining what the IP address or subnet is used for
   final String? note;
 
-  const UpdateProjectRequestBodyTrustedIpsAddressesItem({required this.value, this.note});
+  const UpdateProjectRequestBodyTrustedIpsAddressesItem(
+      {required this.value, this.note});
 
-  UpdateProjectRequestBodyTrustedIpsAddressesItem Function({String value, String? note}) get copyWith => _copyWith;
+  UpdateProjectRequestBodyTrustedIpsAddressesItem Function(
+      {String value, String? note}) get copyWith => _copyWith;
 
   UpdateProjectRequestBodyTrustedIpsAddressesItem _copyWith({
     Object? value = sdkOmittedValue,
     Object? note = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedIpsAddressesItem(
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedIpsAddressesItem(
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+      );
 
-  factory UpdateProjectRequestBodyTrustedIpsAddressesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedIpsAddressesItem(
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-    note: json['note'] as String?,
-  ), json);
+  factory UpdateProjectRequestBodyTrustedIpsAddressesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedIpsAddressesItem(
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+            note: json['note'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'value': value,
-    if (note case final value?) 'note': value,
-  };
+        'value': value,
+        if (note case final value?) 'note': value,
+      };
 }
 
 /// Restricts access to deployments based on the incoming request IP address
@@ -155,7 +197,8 @@ class UpdateProjectRequestBodyTrustedIps implements SdkJsonModel {
   final UpdateProjectRequestBodyTrustedIpsDeploymentType deploymentType;
   final List<UpdateProjectRequestBodyTrustedIpsAddressesItem> addresses;
 
-  const UpdateProjectRequestBodyTrustedIps({required this.deploymentType, required this.addresses});
+  const UpdateProjectRequestBodyTrustedIps(
+      {required this.deploymentType, required this.addresses});
 
   UpdateProjectRequestBodyTrustedIps Function({
     UpdateProjectRequestBodyTrustedIpsDeploymentType deploymentType,
@@ -165,127 +208,178 @@ class UpdateProjectRequestBodyTrustedIps implements SdkJsonModel {
   UpdateProjectRequestBodyTrustedIps _copyWith({
     Object? deploymentType = sdkOmittedValue,
     Object? addresses = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedIps(
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    ) ? this.deploymentType : deploymentType as UpdateProjectRequestBodyTrustedIpsDeploymentType,
-    addresses: identical(
-      addresses,
-      sdkOmittedValue,
-    ) ? this.addresses : addresses as List<UpdateProjectRequestBodyTrustedIpsAddressesItem>,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedIps(
+        deploymentType: identical(
+          deploymentType,
+          sdkOmittedValue,
+        )
+            ? this.deploymentType
+            : deploymentType
+                as UpdateProjectRequestBodyTrustedIpsDeploymentType,
+        addresses: identical(
+          addresses,
+          sdkOmittedValue,
+        )
+            ? this.addresses
+            : addresses
+                as List<UpdateProjectRequestBodyTrustedIpsAddressesItem>,
+      );
 
-  factory UpdateProjectRequestBodyTrustedIps.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedIps(
-    deploymentType: sdkRequired<UpdateProjectRequestBodyTrustedIpsDeploymentType>(
-      json['deploymentType'] != null
-        ? UpdateProjectRequestBodyTrustedIpsDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-    addresses: sdkRequired<List<UpdateProjectRequestBodyTrustedIpsAddressesItem>>(
-      (json['addresses'] as List?)?.map(
-        (e) => UpdateProjectRequestBodyTrustedIpsAddressesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'addresses',
-    ),
-  ), json);
+  factory UpdateProjectRequestBodyTrustedIps.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedIps(
+            deploymentType:
+                sdkRequired<UpdateProjectRequestBodyTrustedIpsDeploymentType>(
+              json['deploymentType'] != null
+                  ? UpdateProjectRequestBodyTrustedIpsDeploymentType.fromJson(
+                      json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+            addresses: sdkRequired<
+                List<UpdateProjectRequestBodyTrustedIpsAddressesItem>>(
+              (json['addresses'] as List?)
+                  ?.map((e) =>
+                      UpdateProjectRequestBodyTrustedIpsAddressesItem.fromJson(
+                          e as Map<String, dynamic>))
+                  .toList(),
+              'addresses',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'deploymentType': deploymentType.toJson(),
-    'addresses': addresses.map((item) => item.toJson()).toList(),
-  };
+        'deploymentType': deploymentType.toJson(),
+        'addresses': addresses.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// A set of environments, expressed as explicit slugs, a named preset, or both. At least one of `slugs` or `preset`
 /// must be set.
-class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo implements SdkJsonModel {
+class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo
+    implements SdkJsonModel {
   final List<String>? slugs;
-  final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset? preset;
+  final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset?
+      preset;
 
-  const UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo({this.slugs, this.preset});
+  const UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo(
+      {this.slugs, this.preset});
 
-  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo Function({
+  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo
+      Function({
     List<String>? slugs,
-    UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset? preset,
+    UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset?
+        preset,
   }) get copyWith => _copyWith;
 
-  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo _copyWith({
+  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo
+      _copyWith({
     Object? slugs = sdkOmittedValue,
     Object? preset = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo(
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset?,
-  );
+  }) =>
+          UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo(
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset?,
+          );
 
-  factory UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo(
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-    preset: json['preset'] != null
-      ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset.fromJson(json['preset'] as String)
-      : null,
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo(
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+            preset: json['preset'] != null
+                ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemToPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (slugs case final value?) 'slugs': value,
-    if (preset case final value?) 'preset': value.toJson(),
-  };
+        if (slugs case final value?) 'slugs': value,
+        if (preset case final value?) 'preset': value.toJson(),
+      };
 }
 
 /// A set of environments, expressed as explicit slugs, a named preset, or both. At least one of `slugs` or `preset`
 /// must be set.
-class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom implements SdkJsonModel {
+class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom
+    implements SdkJsonModel {
   final List<String>? slugs;
-  final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset? preset;
+  final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset?
+      preset;
 
-  const UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom({this.slugs, this.preset});
+  const UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom(
+      {this.slugs, this.preset});
 
-  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom Function({
+  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom
+      Function({
     List<String>? slugs,
-    UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset? preset,
+    UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset?
+        preset,
   }) get copyWith => _copyWith;
 
-  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom _copyWith({
+  UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom
+      _copyWith({
     Object? slugs = sdkOmittedValue,
     Object? preset = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom(
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset?,
-  );
+  }) =>
+          UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom(
+            slugs: identical(slugs, sdkOmittedValue)
+                ? this.slugs
+                : slugs as List<String>?,
+            preset: identical(
+              preset,
+              sdkOmittedValue,
+            )
+                ? this.preset
+                : preset
+                    as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset?,
+          );
 
-  factory UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom(
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-    preset: json['preset'] != null
-      ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset.fromJson(json['preset'] as String)
-      : null,
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom(
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+            preset: json['preset'] != null
+                ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFromPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (slugs case final value?) 'slugs': value,
-    if (preset case final value?) 'preset': value.toJson(),
-  };
+        if (slugs case final value?) 'slugs': value,
+        if (preset case final value?) 'preset': value.toJson(),
+      };
 }
 
-class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem implements SdkJsonModel {
+class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem
+    implements SdkJsonModel {
   /// A set of environments, expressed as explicit slugs, a named preset, or both. At least one of `slugs` or `preset`
   /// must be set.
   final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo to;
+
   /// A set of environments, expressed as explicit slugs, a named preset, or both. At least one of `slugs` or `preset`
   /// must be set.
-  final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom from;
+  final UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom
+      from;
 
-  const UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem({required this.to, required this.from});
+  const UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem(
+      {required this.to, required this.from});
 
   UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem Function({
     UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo to,
@@ -295,115 +389,160 @@ class UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem impleme
   UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem _copyWith({
     Object? to = sdkOmittedValue,
     Object? from = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem(
-    to: identical(
-      to,
-      sdkOmittedValue,
-    ) ? this.to : to as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo,
-    from: identical(
-      from,
-      sdkOmittedValue,
-    ) ? this.from : from as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem(
+        to: identical(
+          to,
+          sdkOmittedValue,
+        )
+            ? this.to
+            : to
+                as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo,
+        from: identical(
+          from,
+          sdkOmittedValue,
+        )
+            ? this.from
+            : from
+                as UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom,
+      );
 
-  factory UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem(
-    to: sdkRequired<UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo>(
-      json['to'] != null
-        ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(json['to'] as Map<String, dynamic>)
-        : null,
-      'to',
-    ),
-    from: sdkRequired<UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom>(
-      json['from'] != null
-        ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(json['from'] as Map<String, dynamic>)
-        : null,
-      'from',
-    ),
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem(
+            to: sdkRequired<
+                UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo>(
+              json['to'] != null
+                  ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemTo
+                      .fromJson(json['to'] as Map<String, dynamic>)
+                  : null,
+              'to',
+            ),
+            from: sdkRequired<
+                UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom>(
+              json['from'] != null
+                  ? UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItemFrom
+                      .fromJson(json['from'] as Map<String, dynamic>)
+                  : null,
+              'from',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'to': to.toJson(),
-    'from': from.toJson(),
-  };
+        'to': to.toJson(),
+        'from': from.toJson(),
+      };
 }
 
-class UpdateProjectRequestBodyTrustedSourcesProjectsValue implements SdkJsonModel {
+class UpdateProjectRequestBodyTrustedSourcesProjectsValue
+    implements SdkJsonModel {
   /// The label or description of the trusted source
   final String? label;
+
   /// Optional overrides for the default same-env-by-slug matching. An empty array denies all access and is only allowed
   /// for the current project.
-  final List<UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem>? customAllow;
+  final List<
+          UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem>?
+      customAllow;
 
-  const UpdateProjectRequestBodyTrustedSourcesProjectsValue({this.label, this.customAllow});
+  const UpdateProjectRequestBodyTrustedSourcesProjectsValue(
+      {this.label, this.customAllow});
 
   UpdateProjectRequestBodyTrustedSourcesProjectsValue Function({
     String? label,
-    List<UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem>? customAllow,
+    List<UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem>?
+        customAllow,
   }) get copyWith => _copyWith;
 
   UpdateProjectRequestBodyTrustedSourcesProjectsValue _copyWith({
     Object? label = sdkOmittedValue,
     Object? customAllow = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSourcesProjectsValue(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String?,
-    customAllow: identical(
-      customAllow,
-      sdkOmittedValue,
-    ) ? this.customAllow : customAllow as List<UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem>?,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedSourcesProjectsValue(
+        label:
+            identical(label, sdkOmittedValue) ? this.label : label as String?,
+        customAllow: identical(
+          customAllow,
+          sdkOmittedValue,
+        )
+            ? this.customAllow
+            : customAllow as List<
+                UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem>?,
+      );
 
-  factory UpdateProjectRequestBodyTrustedSourcesProjectsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSourcesProjectsValue(
-    label: json['label'] as String?,
-    customAllow: (json['customAllow'] as List?)?.map(
-      (e) => UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSourcesProjectsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSourcesProjectsValue(
+            label: json['label'] as String?,
+            customAllow: (json['customAllow'] as List?)
+                ?.map((e) =>
+                    UpdateProjectRequestBodyTrustedSourcesProjectsValueCustomAllowItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (label case final value?) 'label': value,
-    if (customAllow case final value?) 'customAllow': value.map((item) => item.toJson()).toList(),
-  };
+        if (label case final value?) 'label': value,
+        if (customAllow case final value?)
+          'customAllow': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 /// A set of environments, expressed as explicit slugs, a named preset, or both. At least one of `slugs` or `preset`
 /// must be set.
-class UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo implements SdkJsonModel {
+class UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo
+    implements SdkJsonModel {
   final List<String>? slugs;
-  final UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset? preset;
+  final UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset?
+      preset;
 
-  const UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo({this.slugs, this.preset});
+  const UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo(
+      {this.slugs, this.preset});
 
   UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo Function({
     List<String>? slugs,
-    UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset? preset,
+    UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset?
+        preset,
   }) get copyWith => _copyWith;
 
   UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo _copyWith({
     Object? slugs = sdkOmittedValue,
     Object? preset = sdkOmittedValue,
-  }) => UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo(
-    slugs: identical(slugs, sdkOmittedValue) ? this.slugs : slugs as List<String>?,
-    preset: identical(
-      preset,
-      sdkOmittedValue,
-    ) ? this.preset : preset as UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset?,
-  );
+  }) =>
+      UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo(
+        slugs: identical(slugs, sdkOmittedValue)
+            ? this.slugs
+            : slugs as List<String>?,
+        preset: identical(
+          preset,
+          sdkOmittedValue,
+        )
+            ? this.preset
+            : preset
+                as UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset?,
+      );
 
-  factory UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo(
-    slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
-    preset: json['preset'] != null
-      ? UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset.fromJson(json['preset'] as String)
-      : null,
-  ), json);
+  factory UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemTo(
+            slugs: (json['slugs'] as List?)?.map((e) => e as String).toList(),
+            preset: json['preset'] != null
+                ? UpdateProjectRequestBodyTrustedSourcesOidcProvidersValueItemToPreset
+                    .fromJson(json['preset'] as String)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (slugs case final value?) 'slugs': value,
-    if (preset case final value?) 'preset': value.toJson(),
-  };
+        if (slugs case final value?) 'slugs': value,
+        if (preset case final value?) 'preset': value.toJson(),
+      };
 }

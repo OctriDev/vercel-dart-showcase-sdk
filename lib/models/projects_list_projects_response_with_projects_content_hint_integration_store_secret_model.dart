@@ -4,22 +4,31 @@
 part of 'projects_list_projects_response.dart';
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintPostgresUrlNoSslModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintPostgresUrlNoSsl value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintPostgresUrlNoSsl
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintIntegrationStoreSecretModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintIntegrationStoreSecret value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintIntegrationStoreSecret
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintFlagsConnectionStringModel
-  extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint {
-  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintFlagsConnectionString value;
-  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHint {
+  final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintFlagsConnectionString
+      value;
+  const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemEnvItemContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

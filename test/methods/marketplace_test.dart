@@ -2,8 +2,10 @@
 // This file is machine-generated from your OpenAPI spec.
 
 import 'package:octridev_vercel/octridev_vercel.dart';
-import 'package:octridev_vercel/methods/marketplace.dart' as marketplace_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:octridev_vercel/methods/marketplace.dart'
+    as marketplace_methods;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -13,28 +15,34 @@ void main() {
       await marketplace_methods.createEvent(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
-        event: CreateEventRequestEvent.fromJson({'type': 'installation.updated', 'billingPlanId': 'billingPlan-1'}),
+        event: CreateEventRequestEvent.fromJson(
+            {'type': 'installation.updated', 'billingPlanId': 'billingPlan-1'}),
       );
     });
 
-    test('createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems', () async {
+    test(
+        'createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems',
+        () async {
       final example = MethodExample(
-        'createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems'
-      );
-      await marketplace_methods.createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(
+          'createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems');
+      await marketplace_methods
+          .createInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItems(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
-        items: (example.argument('items') as List).map(
-          (element) => CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        items: (example.argument('items') as List)
+            .map((element) =>
+                CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsRequestBodyItemsItem
+                    .fromJson((element as Map).cast<String, dynamic>()))
+            .toList(),
       );
     });
 
-    test('deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId', () async {
-      await marketplace_methods.deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
+    test(
+        'deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId',
+        () async {
+      await marketplace_methods
+          .deleteInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
@@ -51,7 +59,8 @@ void main() {
     });
 
     test('finalizeInstallation', () async {
-      await marketplace_methods.finalizeInstallation(config, integrationConfigurationId: 'integrationConfiguration-1');
+      await marketplace_methods.finalizeInstallation(config,
+          integrationConfigurationId: 'integrationConfiguration-1');
     });
 
     test('getAccountInfo', () async {
@@ -63,11 +72,13 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig', () async {
+    test(
+        'getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
+        () async {
       final example = MethodExample(
-        'getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig'
-      );
-      final actual = await marketplace_methods.getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+          'getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig');
+      final actual = await marketplace_methods
+          .getInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
@@ -114,8 +125,11 @@ void main() {
       example.expectAnswer(actual);
     });
 
-    test('headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig', () async {
-      await marketplace_methods.headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+    test(
+        'headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
+        () async {
+      await marketplace_methods
+          .headInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
@@ -134,27 +148,27 @@ void main() {
         ownership: ImportResourceRequestBodyOwnership.fromJson('owned'),
         metadata: {},
         billingPlan: ImportResourceRequestBodyBillingPlan.fromJson(
-          (example.argument('billingPlan') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('billingPlan') as Map).cast<String, dynamic>()),
         notification: ImportResourceRequestBodyNotification.fromJson(
-          (example.argument('notification') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('notification') as Map).cast<String, dynamic>()),
         extras: {},
-        secrets: (example.argument('secrets') as List).map(
-          (element) => ImportResourceRequestBodySecretsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        secrets: (example.argument('secrets') as List)
+            .map((element) => ImportResourceRequestBodySecretsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         customClaims: ImportResourceRequestBodyCustomClaims.fromJson(
-          (example.argument('customClaims') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('customClaims') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
 
-    test('replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig', () async {
+    test(
+        'replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig',
+        () async {
       final example = MethodExample(
-        'replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig'
-      );
-      final actual = await marketplace_methods.replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
+          'replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig');
+      final actual = await marketplace_methods
+          .replaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfig(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
@@ -197,10 +211,12 @@ void main() {
           'start': '2024-01-01T00:00:00Z',
           'end': '2024-01-01T00:00:00Z',
         }),
-        billing: SubmitBillingDataBodyBilling.fromJson(example.argument('billing')),
-        usage: (example.argument('usage') as List).map(
-          (element) => SubmitBillingDataRequestBodyUsageItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        billing:
+            SubmitBillingDataBodyBilling.fromJson(example.argument('billing')),
+        usage: (example.argument('usage') as List)
+            .map((element) => SubmitBillingDataRequestBodyUsageItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
       );
     });
 
@@ -214,16 +230,19 @@ void main() {
           'start': '2024-01-01T00:00:00Z',
           'end': '2024-01-01T00:00:00Z',
         }),
-        items: (example.argument('items') as List).map(
-          (element) => SubmitInvoiceRequestBodyItemsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        items: (example.argument('items') as List)
+            .map((element) => SubmitInvoiceRequestBodyItemsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         externalId: 'external-1',
         memo: 'memo',
-        discounts: (example.argument('discounts') as List).map(
-          (element) => SubmitInvoiceRequestBodyDiscountsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        discounts: (example.argument('discounts') as List)
+            .map((element) => SubmitInvoiceRequestBodyDiscountsItem.fromJson(
+                (element as Map).cast<String, dynamic>()))
+            .toList(),
         final_: false,
-        test: SubmitInvoiceRequestBodyTest.fromJson({'validate': false, 'result': 'paid'}),
+        test: SubmitInvoiceRequestBodyTest.fromJson(
+            {'validate': false, 'result': 'paid'}),
       );
       example.expectAnswer(actual);
     });
@@ -234,11 +253,11 @@ void main() {
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         timestamp: '2024-01-01T00:00:00Z',
-        balances: (example.argument('balances') as List).map(
-          (element) => SubmitPrepaymentBalancesRequestBodyBalancesItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        balances: (example.argument('balances') as List)
+            .map((element) =>
+                SubmitPrepaymentBalancesRequestBodyBalancesItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
       );
     });
 
@@ -250,19 +269,19 @@ void main() {
         status: UpdateInstallationRequestBodyStatus.fromJson('ready'),
         externalId: 'external-1',
         billingPlan: UpdateInstallationRequestBodyBillingPlan.fromJson(
-          (example.argument('billingPlan') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('billingPlan') as Map).cast<String, dynamic>()),
         notification: UpdateInstallationRequestNotification.fromJson(
-          (example.argument('notification') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('notification') as Map).cast<String, dynamic>()),
       );
     });
 
-    test('updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId', () async {
+    test(
+        'updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId',
+        () async {
       final example = MethodExample(
-        'updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId'
-      );
-      await marketplace_methods.updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
+          'updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId');
+      await marketplace_methods
+          .updateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemId(
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
@@ -270,7 +289,9 @@ void main() {
         slug: 'slug',
         origin: 'origin',
         name: 'Example Name',
-        category: UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory.fromJson(example.argument('category') as String),
+        category:
+            UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdRequestBodyCategory
+                .fromJson(example.argument('category') as String),
         description: 'example text',
         isArchived: false,
         createdAt: 1,
@@ -300,16 +321,14 @@ void main() {
         status: UpdateResourceRequestBodyStatus.fromJson('ready'),
         metadata: {},
         billingPlan: UpdateResourceRequestBodyBillingPlan.fromJson(
-          (example.argument('billingPlan') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('billingPlan') as Map).cast<String, dynamic>()),
         notification: UpdateResourceRequestNotification.fromJson(
-          (example.argument('notification') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('notification') as Map).cast<String, dynamic>()),
         extras: {},
-        secrets: UpdateResourceBodySecrets.fromJson(example.argument('secrets')),
+        secrets:
+            UpdateResourceBodySecrets.fromJson(example.argument('secrets')),
         customClaims: UpdateResourceRequestBodyCustomClaims.fromJson(
-          (example.argument('customClaims') as Map).cast<String, dynamic>()
-        ),
+            (example.argument('customClaims') as Map).cast<String, dynamic>()),
       );
       example.expectAnswer(actual);
     });
@@ -321,9 +340,11 @@ void main() {
         integrationConfigurationId: 'integrationConfiguration-1',
         integrationProductIdOrSlug: 'integrationProductIdOrSlug',
         resourceId: 'resource-1',
-        secrets: (example.argument('secrets') as List).map(
-          (element) => UpdateResourceSecretsRequestBodySecretsItem.fromJson((element as Map).cast<String, dynamic>())
-        ).toList(),
+        secrets: (example.argument('secrets') as List)
+            .map((element) =>
+                UpdateResourceSecretsRequestBodySecretsItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         partial: false,
       );
     });
@@ -334,11 +355,11 @@ void main() {
         config,
         integrationConfigurationId: 'integrationConfiguration-1',
         resourceId: 'resource-1',
-        secrets: (example.argument('secrets') as List).map(
-          (element) => UpdateResourceSecretsByIdRequestBodySecretsItem.fromJson(
-            (element as Map).cast<String, dynamic>()
-          )
-        ).toList(),
+        secrets: (example.argument('secrets') as List)
+            .map((element) =>
+                UpdateResourceSecretsByIdRequestBodySecretsItem.fromJson(
+                    (element as Map).cast<String, dynamic>()))
+            .toList(),
         partial: false,
       );
     });

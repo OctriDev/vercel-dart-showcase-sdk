@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class DnsNamespace {
   final ClientConfig _config;
   DnsNamespace(ClientConfig config) : _config = config;
+
   /// Lists DNS records created for a domain. Use `limit` to control the number of records returned and `since` or
   /// `until` to filter by JavaScript timestamps. The default limit is 20 records.
   ///
@@ -105,5 +106,4 @@ class DnsNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

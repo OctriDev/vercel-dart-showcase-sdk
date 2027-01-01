@@ -7,10 +7,12 @@ part of 'connect.dart';
 class ConnectConnectorProjectConnectionList implements SdkJsonModel {
   /// Cursor for the next page.
   final ConnectPagination pagination;
+
   /// Project connections in this page.
   final List<ConnectProjectConnection> projects;
 
-  const ConnectConnectorProjectConnectionList({required this.pagination, required this.projects});
+  const ConnectConnectorProjectConnectionList(
+      {required this.pagination, required this.projects});
 
   ConnectConnectorProjectConnectionList Function({
     ConnectPagination pagination,
@@ -20,26 +22,40 @@ class ConnectConnectorProjectConnectionList implements SdkJsonModel {
   ConnectConnectorProjectConnectionList _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
-  }) => ConnectConnectorProjectConnectionList(
-    pagination: identical(pagination, sdkOmittedValue) ? this.pagination : pagination as ConnectPagination,
-    projects: identical(projects, sdkOmittedValue) ? this.projects : projects as List<ConnectProjectConnection>,
-  );
+  }) =>
+      ConnectConnectorProjectConnectionList(
+        pagination: identical(pagination, sdkOmittedValue)
+            ? this.pagination
+            : pagination as ConnectPagination,
+        projects: identical(projects, sdkOmittedValue)
+            ? this.projects
+            : projects as List<ConnectProjectConnection>,
+      );
 
-  factory ConnectConnectorProjectConnectionList.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectConnectorProjectConnectionList(
-    pagination: sdkRequired<ConnectPagination>(
-      json['pagination'] != null ? ConnectPagination.fromJson(json['pagination'] as Map<String, dynamic>) : null,
-      'pagination',
-    ),
-    projects: sdkRequired<List<ConnectProjectConnection>>(
-      (json['projects'] as List?)?.map((e) => ConnectProjectConnection.fromJson(e as Map<String, dynamic>)).toList(),
-      'projects',
-    ),
-  ), json);
+  factory ConnectConnectorProjectConnectionList.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectConnectorProjectConnectionList(
+            pagination: sdkRequired<ConnectPagination>(
+              json['pagination'] != null
+                  ? ConnectPagination.fromJson(
+                      json['pagination'] as Map<String, dynamic>)
+                  : null,
+              'pagination',
+            ),
+            projects: sdkRequired<List<ConnectProjectConnection>>(
+              (json['projects'] as List?)
+                  ?.map((e) => ConnectProjectConnection.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'projects',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'projects': projects.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'projects': projects.map((item) => item.toJson()).toList(),
+      };
 }

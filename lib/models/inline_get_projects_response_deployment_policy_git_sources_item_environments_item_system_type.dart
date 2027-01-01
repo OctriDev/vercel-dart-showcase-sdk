@@ -7,18 +7,23 @@ part of 'inline.dart';
 enum GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType {
   system;
 
-  static GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType fromJson(String value) {
+  static GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+      fromJson(String value) {
     switch (value) {
-      case 'system': return GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system;
-      default: throw ArgumentError(
-        'Unknown GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value'
-      );
+      case 'system':
+        return GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType.system: return 'system';
+      case GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
+            .system:
+        return 'system';
     }
   }
 
@@ -29,18 +34,23 @@ enum GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType
 enum GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType {
   custom;
 
-  static GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType fromJson(String value) {
+  static GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+      fromJson(String value) {
     switch (value) {
-      case 'custom': return GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom;
-      default: throw ArgumentError(
-        'Unknown GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value'
-      );
+      case 'custom':
+        return GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType.custom: return 'custom';
+      case GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
+            .custom:
+        return 'custom';
     }
   }
 
@@ -49,136 +59,180 @@ enum GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType
 }
 
 final class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider {
-
   final String value;
 
-  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(this.value);
+  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(
+      this.value);
 
-  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(String value) =>
-    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._(value);
+  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider.fromJson(
+          String value) =>
+      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._(value);
 
-  static const bitbucket = GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('bitbucket');
-  static const github = GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider._('github');
+  static const bitbucket =
+      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('bitbucket');
+  static const github =
+      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
+          ._('github');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider && other.value == value;
+      other
+          is GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider {
-
   final String value;
 
-  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(this.value);
+  const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(
+      this.value);
 
-  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(String value) =>
-    GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._(value);
+  factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider.fromJson(
+          String value) =>
+      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._(value);
 
-  static const gitlab = GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider._('gitlab');
+  static const gitlab =
+      GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider
+          ._('gitlab');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider && other.value == value;
+      other
+          is GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseDismissedToastsItemValuePreset {
-
   final bool value;
 
   const GetProjectsResponseDismissedToastsItemValuePreset._(this.value);
 
-  factory GetProjectsResponseDismissedToastsItemValuePreset.fromJson(bool value) =>
-    GetProjectsResponseDismissedToastsItemValuePreset._(value);
+  factory GetProjectsResponseDismissedToastsItemValuePreset.fromJson(
+          bool value) =>
+      GetProjectsResponseDismissedToastsItemValuePreset._(value);
 
-  static const false_ = GetProjectsResponseDismissedToastsItemValuePreset._(false);
-  static const true_ = GetProjectsResponseDismissedToastsItemValuePreset._(true);
+  static const false_ =
+      GetProjectsResponseDismissedToastsItemValuePreset._(false);
+  static const true_ =
+      GetProjectsResponseDismissedToastsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetProjectsResponseDismissedToastsItemValuePreset && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetProjectsResponseDismissedToastsItemValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset {
-
   final bool value;
 
-  const GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(this.value);
+  const GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+      this.value);
 
-  factory GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(bool value) =>
-    GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(value);
+  factory GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset.fromJson(
+          bool value) =>
+      GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+          value);
 
-  static const false_ = GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(false);
-  static const true_ = GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(true);
+  static const false_ =
+      GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+          false);
+  static const true_ =
+      GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset && other.value == value;
+      other
+          is GetProjectsResponseDismissedToastsItemValueObjectCurrentValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset {
-
   final bool value;
 
-  const GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(this.value);
+  const GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+      this.value);
 
-  factory GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(bool value) =>
-    GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(value);
+  factory GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset.fromJson(
+          bool value) =>
+      GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+          value);
 
-  static const false_ = GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(false);
-  static const true_ = GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(true);
+  static const false_ =
+      GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+          false);
+  static const true_ =
+      GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset && other.value == value;
+      other
+          is GetProjectsResponseDismissedToastsItemValueObjectPreviousValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetProjectsResponseEnvItemContentHintRedisUrlType {
   redisUrl;
 
-  static GetProjectsResponseEnvItemContentHintRedisUrlType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintRedisUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-url': return GetProjectsResponseEnvItemContentHintRedisUrlType.redisUrl;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintRedisUrlType: $value');
+      case 'redis-url':
+        return GetProjectsResponseEnvItemContentHintRedisUrlType.redisUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintRedisUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintRedisUrlType.redisUrl: return 'redis-url';
+      case GetProjectsResponseEnvItemContentHintRedisUrlType.redisUrl:
+        return 'redis-url';
     }
   }
 
@@ -189,16 +243,23 @@ enum GetProjectsResponseEnvItemContentHintRedisUrlType {
 enum GetProjectsResponseEnvItemContentHintRedisRestApiUrlType {
   redisRestApiUrl;
 
-  static GetProjectsResponseEnvItemContentHintRedisRestApiUrlType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintRedisRestApiUrlType fromJson(
+      String value) {
     switch (value) {
-      case 'redis-rest-api-url': return GetProjectsResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintRedisRestApiUrlType: $value');
+      case 'redis-rest-api-url':
+        return GetProjectsResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintRedisRestApiUrlType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintRedisRestApiUrlType.redisRestApiUrl: return 'redis-rest-api-url';
+      case GetProjectsResponseEnvItemContentHintRedisRestApiUrlType
+            .redisRestApiUrl:
+        return 'redis-rest-api-url';
     }
   }
 
@@ -209,16 +270,22 @@ enum GetProjectsResponseEnvItemContentHintRedisRestApiUrlType {
 enum GetProjectsResponseEnvItemContentHintPostgresUserType {
   postgresUser;
 
-  static GetProjectsResponseEnvItemContentHintPostgresUserType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintPostgresUserType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-user': return GetProjectsResponseEnvItemContentHintPostgresUserType.postgresUser;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintPostgresUserType: $value');
+      case 'postgres-user':
+        return GetProjectsResponseEnvItemContentHintPostgresUserType
+            .postgresUser;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintPostgresUserType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintPostgresUserType.postgresUser: return 'postgres-user';
+      case GetProjectsResponseEnvItemContentHintPostgresUserType.postgresUser:
+        return 'postgres-user';
     }
   }
 
@@ -229,16 +296,22 @@ enum GetProjectsResponseEnvItemContentHintPostgresUserType {
 enum GetProjectsResponseEnvItemContentHintPostgresHostType {
   postgresHost;
 
-  static GetProjectsResponseEnvItemContentHintPostgresHostType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintPostgresHostType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-host': return GetProjectsResponseEnvItemContentHintPostgresHostType.postgresHost;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintPostgresHostType: $value');
+      case 'postgres-host':
+        return GetProjectsResponseEnvItemContentHintPostgresHostType
+            .postgresHost;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintPostgresHostType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintPostgresHostType.postgresHost: return 'postgres-host';
+      case GetProjectsResponseEnvItemContentHintPostgresHostType.postgresHost:
+        return 'postgres-host';
     }
   }
 
@@ -249,16 +322,23 @@ enum GetProjectsResponseEnvItemContentHintPostgresHostType {
 enum GetProjectsResponseEnvItemContentHintPostgresPasswordType {
   postgresPassword;
 
-  static GetProjectsResponseEnvItemContentHintPostgresPasswordType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintPostgresPasswordType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-password': return GetProjectsResponseEnvItemContentHintPostgresPasswordType.postgresPassword;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintPostgresPasswordType: $value');
+      case 'postgres-password':
+        return GetProjectsResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintPostgresPasswordType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintPostgresPasswordType.postgresPassword: return 'postgres-password';
+      case GetProjectsResponseEnvItemContentHintPostgresPasswordType
+            .postgresPassword:
+        return 'postgres-password';
     }
   }
 
@@ -269,16 +349,23 @@ enum GetProjectsResponseEnvItemContentHintPostgresPasswordType {
 enum GetProjectsResponseEnvItemContentHintPostgresDatabaseType {
   postgresDatabase;
 
-  static GetProjectsResponseEnvItemContentHintPostgresDatabaseType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintPostgresDatabaseType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-database': return GetProjectsResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintPostgresDatabaseType: $value');
+      case 'postgres-database':
+        return GetProjectsResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintPostgresDatabaseType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintPostgresDatabaseType.postgresDatabase: return 'postgres-database';
+      case GetProjectsResponseEnvItemContentHintPostgresDatabaseType
+            .postgresDatabase:
+        return 'postgres-database';
     }
   }
 
@@ -289,16 +376,23 @@ enum GetProjectsResponseEnvItemContentHintPostgresDatabaseType {
 enum GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType {
   postgresUrlNoSsl;
 
-  static GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType fromJson(String value) {
+  static GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType fromJson(
+      String value) {
     switch (value) {
-      case 'postgres-url-no-ssl': return GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl;
-      default: throw ArgumentError('Unknown GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType: $value');
+      case 'postgres-url-no-ssl':
+        return GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl;
+      default:
+        throw ArgumentError(
+            'Unknown GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType.postgresUrlNoSsl: return 'postgres-url-no-ssl';
+      case GetProjectsResponseEnvItemContentHintPostgresUrlNoSslType
+            .postgresUrlNoSsl:
+        return 'postgres-url-no-ssl';
     }
   }
 

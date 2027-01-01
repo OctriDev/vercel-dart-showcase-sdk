@@ -74,7 +74,8 @@ Future<GetDrainsResponse> getDrains(ClientConfig config,
             'slug': slug
           },
           operationId: 'getDrains',
-          fromJsonRaw: (value) => GetDrainsResponse.fromJson(value as Map<String, dynamic>),
+          fromJsonRaw: (value) =>
+              GetDrainsResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }

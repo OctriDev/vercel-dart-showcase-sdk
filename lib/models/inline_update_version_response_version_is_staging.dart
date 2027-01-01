@@ -6,214 +6,248 @@ part of 'inline.dart';
 // Inline operation models
 /// Whether this version has not been promoted to production yet and is not serving end users.
 final class UpdateVersionResponseVersionIsStaging {
-
   final bool value;
 
   const UpdateVersionResponseVersionIsStaging._(this.value);
 
-  factory UpdateVersionResponseVersionIsStaging.fromJson(bool value) => UpdateVersionResponseVersionIsStaging._(value);
+  factory UpdateVersionResponseVersionIsStaging.fromJson(bool value) =>
+      UpdateVersionResponseVersionIsStaging._(value);
 
   static const false_ = UpdateVersionResponseVersionIsStaging._(false);
   static const true_ = UpdateVersionResponseVersionIsStaging._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UpdateVersionResponseVersionIsStaging && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UpdateVersionResponseVersionIsStaging && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemBlocking {
-
   final bool value;
 
   const ListChecksResponseChecksItemBlocking._(this.value);
 
-  factory ListChecksResponseChecksItemBlocking.fromJson(bool value) => ListChecksResponseChecksItemBlocking._(value);
+  factory ListChecksResponseChecksItemBlocking.fromJson(bool value) =>
+      ListChecksResponseChecksItemBlocking._(value);
 
   static const false_ = ListChecksResponseChecksItemBlocking._(false);
   static const true_ = ListChecksResponseChecksItemBlocking._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListChecksResponseChecksItemBlocking && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemBlocking && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemConclusion {
-
   final String value;
 
   const ListChecksResponseChecksItemConclusion._(this.value);
 
   factory ListChecksResponseChecksItemConclusion.fromJson(String value) =>
-    ListChecksResponseChecksItemConclusion._(value);
+      ListChecksResponseChecksItemConclusion._(value);
 
   static const canceled = ListChecksResponseChecksItemConclusion._('canceled');
   static const failed = ListChecksResponseChecksItemConclusion._('failed');
   static const neutral = ListChecksResponseChecksItemConclusion._('neutral');
   static const skipped = ListChecksResponseChecksItemConclusion._('skipped');
   static const stale = ListChecksResponseChecksItemConclusion._('stale');
-  static const succeeded = ListChecksResponseChecksItemConclusion._('succeeded');
+  static const succeeded =
+      ListChecksResponseChecksItemConclusion._('succeeded');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListChecksResponseChecksItemConclusion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemConclusion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemOutputMetricsCLSSource {
-
   final String value;
 
   const ListChecksResponseChecksItemOutputMetricsCLSSource._(this.value);
 
-  factory ListChecksResponseChecksItemOutputMetricsCLSSource.fromJson(String value) =>
-    ListChecksResponseChecksItemOutputMetricsCLSSource._(value);
+  factory ListChecksResponseChecksItemOutputMetricsCLSSource.fromJson(
+          String value) =>
+      ListChecksResponseChecksItemOutputMetricsCLSSource._(value);
 
-  static const webVitals = ListChecksResponseChecksItemOutputMetricsCLSSource._('web-vitals');
+  static const webVitals =
+      ListChecksResponseChecksItemOutputMetricsCLSSource._('web-vitals');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListChecksResponseChecksItemOutputMetricsCLSSource && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemOutputMetricsCLSSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemOutputMetricsFCPSource {
-
   final String value;
 
   const ListChecksResponseChecksItemOutputMetricsFCPSource._(this.value);
 
-  factory ListChecksResponseChecksItemOutputMetricsFCPSource.fromJson(String value) =>
-    ListChecksResponseChecksItemOutputMetricsFCPSource._(value);
+  factory ListChecksResponseChecksItemOutputMetricsFCPSource.fromJson(
+          String value) =>
+      ListChecksResponseChecksItemOutputMetricsFCPSource._(value);
 
-  static const webVitals = ListChecksResponseChecksItemOutputMetricsFCPSource._('web-vitals');
+  static const webVitals =
+      ListChecksResponseChecksItemOutputMetricsFCPSource._('web-vitals');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListChecksResponseChecksItemOutputMetricsFCPSource && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemOutputMetricsFCPSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemOutputMetricsLCPSource {
-
   final String value;
 
   const ListChecksResponseChecksItemOutputMetricsLCPSource._(this.value);
 
-  factory ListChecksResponseChecksItemOutputMetricsLCPSource.fromJson(String value) =>
-    ListChecksResponseChecksItemOutputMetricsLCPSource._(value);
+  factory ListChecksResponseChecksItemOutputMetricsLCPSource.fromJson(
+          String value) =>
+      ListChecksResponseChecksItemOutputMetricsLCPSource._(value);
 
-  static const webVitals = ListChecksResponseChecksItemOutputMetricsLCPSource._('web-vitals');
+  static const webVitals =
+      ListChecksResponseChecksItemOutputMetricsLCPSource._('web-vitals');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListChecksResponseChecksItemOutputMetricsLCPSource && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemOutputMetricsLCPSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemOutputMetricsTBTSource {
-
   final String value;
 
   const ListChecksResponseChecksItemOutputMetricsTBTSource._(this.value);
 
-  factory ListChecksResponseChecksItemOutputMetricsTBTSource.fromJson(String value) =>
-    ListChecksResponseChecksItemOutputMetricsTBTSource._(value);
+  factory ListChecksResponseChecksItemOutputMetricsTBTSource.fromJson(
+          String value) =>
+      ListChecksResponseChecksItemOutputMetricsTBTSource._(value);
 
-  static const webVitals = ListChecksResponseChecksItemOutputMetricsTBTSource._('web-vitals');
+  static const webVitals =
+      ListChecksResponseChecksItemOutputMetricsTBTSource._('web-vitals');
 
   String toJson() => value;
-
-  @override String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListChecksResponseChecksItemOutputMetricsTBTSource && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource {
-
-  final String value;
-
-  const ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource._(this.value);
-
-  factory ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource.fromJson(String value) =>
-    ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource._(value);
-
-  static const webVitals = ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource._('web-vitals');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource && other.value == value;
+      other is ListChecksResponseChecksItemOutputMetricsTBTSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource {
+  final String value;
+
+  const ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource._(
+      this.value);
+
+  factory ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource.fromJson(
+          String value) =>
+      ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource._(
+          value);
+
+  static const webVitals =
+      ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource._(
+          'web-vitals');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is ListChecksResponseChecksItemOutputMetricsVirtualExperienceScoreSource &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemRerequestable {
-
   final bool value;
 
   const ListChecksResponseChecksItemRerequestable._(this.value);
 
   factory ListChecksResponseChecksItemRerequestable.fromJson(bool value) =>
-    ListChecksResponseChecksItemRerequestable._(value);
+      ListChecksResponseChecksItemRerequestable._(value);
 
   static const false_ = ListChecksResponseChecksItemRerequestable._(false);
   static const true_ = ListChecksResponseChecksItemRerequestable._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is ListChecksResponseChecksItemRerequestable && other.value == value;
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemRerequestable &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class ListChecksResponseChecksItemStatus {
-
   final String value;
 
   const ListChecksResponseChecksItemStatus._(this.value);
 
-  factory ListChecksResponseChecksItemStatus.fromJson(String value) => ListChecksResponseChecksItemStatus._(value);
+  factory ListChecksResponseChecksItemStatus.fromJson(String value) =>
+      ListChecksResponseChecksItemStatus._(value);
 
   static const completed = ListChecksResponseChecksItemStatus._('completed');
   static const registered = ListChecksResponseChecksItemStatus._('registered');
@@ -221,42 +255,48 @@ final class ListChecksResponseChecksItemStatus {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListChecksResponseChecksItemStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListChecksResponseChecksItemStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateCheckResponseBlocking {
-
   final bool value;
 
   const CreateCheckResponseBlocking._(this.value);
 
-  factory CreateCheckResponseBlocking.fromJson(bool value) => CreateCheckResponseBlocking._(value);
+  factory CreateCheckResponseBlocking.fromJson(bool value) =>
+      CreateCheckResponseBlocking._(value);
 
   static const false_ = CreateCheckResponseBlocking._(false);
   static const true_ = CreateCheckResponseBlocking._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateCheckResponseBlocking && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateCheckResponseBlocking && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateCheckResponseConclusion {
-
   final String value;
 
   const CreateCheckResponseConclusion._(this.value);
 
-  factory CreateCheckResponseConclusion.fromJson(String value) => CreateCheckResponseConclusion._(value);
+  factory CreateCheckResponseConclusion.fromJson(String value) =>
+      CreateCheckResponseConclusion._(value);
 
   static const canceled = CreateCheckResponseConclusion._('canceled');
   static const failed = CreateCheckResponseConclusion._('failed');
@@ -267,32 +307,38 @@ final class CreateCheckResponseConclusion {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is CreateCheckResponseConclusion && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is CreateCheckResponseConclusion && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateCheckResponseOutputMetricsCLSSource {
-
   final String value;
 
   const CreateCheckResponseOutputMetricsCLSSource._(this.value);
 
   factory CreateCheckResponseOutputMetricsCLSSource.fromJson(String value) =>
-    CreateCheckResponseOutputMetricsCLSSource._(value);
+      CreateCheckResponseOutputMetricsCLSSource._(value);
 
-  static const webVitals = CreateCheckResponseOutputMetricsCLSSource._('web-vitals');
+  static const webVitals =
+      CreateCheckResponseOutputMetricsCLSSource._('web-vitals');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is CreateCheckResponseOutputMetricsCLSSource && other.value == value;
+  bool operator ==(Object other) =>
+      other is CreateCheckResponseOutputMetricsCLSSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

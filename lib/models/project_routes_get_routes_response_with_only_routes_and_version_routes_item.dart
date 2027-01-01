@@ -4,26 +4,36 @@
 part of 'project_routes_get_routes_response.dart';
 
 /// A routing rule with metadata for project-level routing.
-class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem implements SdkJsonModel {
+class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem
+    implements SdkJsonModel {
   /// Optional description of what the routing rule does.
   final String? description;
+
   /// Whether the routing rule is enabled. Defaults to true.
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemEnabled? enabled;
+
   /// Unique identifier for the routing rule.
   final String id;
+
   /// Human-readable name for the routing rule.
   final String name;
+
   /// Original destination provided by user.
   final String? rawDest;
+
   /// Original source pattern provided by user (path-to-regexp or regex). Used to display the user's input in API
   /// responses.
   final String? rawSrc;
+
   /// The route definition from @vercel/routing-utils.
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute route;
+
   /// Computed route type based on the route configuration. Only present in API responses, not stored in S3.
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteType? routeType;
+
   /// The syntax type of the source pattern. Determines how the pattern is compiled to regex.
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemSrcSyntax? srcSyntax;
+
   /// Whether this route is new and not yet published to production. Set to true only when a route is first created via
   /// add-route. Cleared (set to false) when a version is promoted to production.
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemStaged? staged;
@@ -65,82 +75,114 @@ class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem implements SdkJsonMode
     Object? routeType = sdkOmittedValue,
     Object? srcSyntax = sdkOmittedValue,
     Object? staged = sdkOmittedValue,
-  }) => GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    enabled: identical(
-      enabled,
-      sdkOmittedValue,
-    ) ? this.enabled : enabled as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemEnabled?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    rawDest: identical(rawDest, sdkOmittedValue) ? this.rawDest : rawDest as String?,
-    rawSrc: identical(rawSrc, sdkOmittedValue) ? this.rawSrc : rawSrc as String?,
-    route: identical(
-      route,
-      sdkOmittedValue,
-    ) ? this.route : route as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute,
-    routeType: identical(
-      routeType,
-      sdkOmittedValue,
-    ) ? this.routeType : routeType as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteType?,
-    srcSyntax: identical(
-      srcSyntax,
-      sdkOmittedValue,
-    ) ? this.srcSyntax : srcSyntax as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemSrcSyntax?,
-    staged: identical(
-      staged,
-      sdkOmittedValue,
-    ) ? this.staged : staged as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemStaged?,
-  );
+  }) =>
+      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem(
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        enabled: identical(
+          enabled,
+          sdkOmittedValue,
+        )
+            ? this.enabled
+            : enabled
+                as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemEnabled?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        rawDest: identical(rawDest, sdkOmittedValue)
+            ? this.rawDest
+            : rawDest as String?,
+        rawSrc: identical(rawSrc, sdkOmittedValue)
+            ? this.rawSrc
+            : rawSrc as String?,
+        route: identical(
+          route,
+          sdkOmittedValue,
+        )
+            ? this.route
+            : route as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute,
+        routeType: identical(
+          routeType,
+          sdkOmittedValue,
+        )
+            ? this.routeType
+            : routeType
+                as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteType?,
+        srcSyntax: identical(
+          srcSyntax,
+          sdkOmittedValue,
+        )
+            ? this.srcSyntax
+            : srcSyntax
+                as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemSrcSyntax?,
+        staged: identical(
+          staged,
+          sdkOmittedValue,
+        )
+            ? this.staged
+            : staged
+                as GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemStaged?,
+      );
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem(
-    description: json['description'] as String?,
-    enabled: json['enabled'] != null
-      ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemEnabled.fromJson(json['enabled'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    rawDest: json['rawDest'] as String?,
-    rawSrc: json['rawSrc'] as String?,
-    route: sdkRequired<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute>(
-      json['route'] != null
-        ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute.fromJson(json['route'] as Map<String, dynamic>)
-        : null,
-      'route',
-    ),
-    routeType: json['routeType'] != null
-      ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteType.fromJson(json['routeType'] as String)
-      : null,
-    srcSyntax: json['srcSyntax'] != null
-      ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemSrcSyntax.fromJson(json['srcSyntax'] as String)
-      : null,
-    staged: json['staged'] != null
-      ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemStaged.fromJson(json['staged'] as bool)
-      : null,
-  ), json);
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem(
+            description: json['description'] as String?,
+            enabled: json['enabled'] != null
+                ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemEnabled
+                    .fromJson(json['enabled'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            rawDest: json['rawDest'] as String?,
+            rawSrc: json['rawSrc'] as String?,
+            route: sdkRequired<
+                GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute>(
+              json['route'] != null
+                  ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRoute
+                      .fromJson(json['route'] as Map<String, dynamic>)
+                  : null,
+              'route',
+            ),
+            routeType: json['routeType'] != null
+                ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteType
+                    .fromJson(json['routeType'] as String)
+                : null,
+            srcSyntax: json['srcSyntax'] != null
+                ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemSrcSyntax
+                    .fromJson(json['srcSyntax'] as String)
+                : null,
+            staged: json['staged'] != null
+                ? GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemStaged
+                    .fromJson(json['staged'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (enabled case final value?) 'enabled': value.toJson(),
-    'id': id,
-    'name': name,
-    if (rawDest case final value?) 'rawDest': value,
-    if (rawSrc case final value?) 'rawSrc': value,
-    'route': route.toJson(),
-    if (routeType case final value?) 'routeType': value.toJson(),
-    if (srcSyntax case final value?) 'srcSyntax': value.toJson(),
-    if (staged case final value?) 'staged': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        if (enabled case final value?) 'enabled': value.toJson(),
+        'id': id,
+        'name': name,
+        if (rawDest case final value?) 'rawDest': value,
+        if (rawSrc case final value?) 'rawSrc': value,
+        'route': route.toJson(),
+        if (routeType case final value?) 'routeType': value.toJson(),
+        if (srcSyntax case final value?) 'srcSyntax': value.toJson(),
+        if (staged case final value?) 'staged': value.toJson(),
+      };
 }
 
 class GetRoutesResponseWithOnlyRoutesAndVersion implements SdkJsonModel {
   final List<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem> routes;
+
   /// A version of routing rules stored in S3.
   final GetRoutesResponseWithOnlyRoutesAndVersionVersion version;
 
-  const GetRoutesResponseWithOnlyRoutesAndVersion({required this.routes, required this.version});
+  const GetRoutesResponseWithOnlyRoutesAndVersion(
+      {required this.routes, required this.version});
 
   GetRoutesResponseWithOnlyRoutesAndVersion Function({
     List<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem> routes,
@@ -150,85 +192,117 @@ class GetRoutesResponseWithOnlyRoutesAndVersion implements SdkJsonModel {
   GetRoutesResponseWithOnlyRoutesAndVersion _copyWith({
     Object? routes = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => GetRoutesResponseWithOnlyRoutesAndVersion(
-    routes: identical(
-      routes,
-      sdkOmittedValue,
-    ) ? this.routes : routes as List<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem>,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as GetRoutesResponseWithOnlyRoutesAndVersionVersion,
-  );
+  }) =>
+      GetRoutesResponseWithOnlyRoutesAndVersion(
+        routes: identical(
+          routes,
+          sdkOmittedValue,
+        )
+            ? this.routes
+            : routes
+                as List<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem>,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version as GetRoutesResponseWithOnlyRoutesAndVersionVersion,
+      );
 
-  factory GetRoutesResponseWithOnlyRoutesAndVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithOnlyRoutesAndVersion(
-    routes: sdkRequired<List<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem>>(
-      (json['routes'] as List?)?.map(
-        (e) => GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'routes',
-    ),
-    version: sdkRequired<GetRoutesResponseWithOnlyRoutesAndVersionVersion>(
-      json['version'] != null
-        ? GetRoutesResponseWithOnlyRoutesAndVersionVersion.fromJson(json['version'] as Map<String, dynamic>)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory GetRoutesResponseWithOnlyRoutesAndVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithOnlyRoutesAndVersion(
+            routes: sdkRequired<
+                List<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem>>(
+              (json['routes'] as List?)
+                  ?.map((e) =>
+                      GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'routes',
+            ),
+            version:
+                sdkRequired<GetRoutesResponseWithOnlyRoutesAndVersionVersion>(
+              json['version'] != null
+                  ? GetRoutesResponseWithOnlyRoutesAndVersionVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'routes': routes.map((item) => item.toJson()).toList(),
-    'version': version.toJson(),
-  };
+        'routes': routes.map((item) => item.toJson()).toList(),
+        'version': version.toJson(),
+      };
 }
 
 class GetRoutesResponseWithLimitLimit implements SdkJsonModel {
   final double currentRoutes;
   final double maxRoutes;
 
-  const GetRoutesResponseWithLimitLimit({required this.currentRoutes, required this.maxRoutes});
+  const GetRoutesResponseWithLimitLimit(
+      {required this.currentRoutes, required this.maxRoutes});
 
-  GetRoutesResponseWithLimitLimit Function({double currentRoutes, double maxRoutes}) get copyWith => _copyWith;
+  GetRoutesResponseWithLimitLimit Function(
+      {double currentRoutes, double maxRoutes}) get copyWith => _copyWith;
 
   GetRoutesResponseWithLimitLimit _copyWith({
     Object? currentRoutes = sdkOmittedValue,
     Object? maxRoutes = sdkOmittedValue,
-  }) => GetRoutesResponseWithLimitLimit(
-    currentRoutes: identical(currentRoutes, sdkOmittedValue) ? this.currentRoutes : currentRoutes as double,
-    maxRoutes: identical(maxRoutes, sdkOmittedValue) ? this.maxRoutes : maxRoutes as double,
-  );
+  }) =>
+      GetRoutesResponseWithLimitLimit(
+        currentRoutes: identical(currentRoutes, sdkOmittedValue)
+            ? this.currentRoutes
+            : currentRoutes as double,
+        maxRoutes: identical(maxRoutes, sdkOmittedValue)
+            ? this.maxRoutes
+            : maxRoutes as double,
+      );
 
   factory GetRoutesResponseWithLimitLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitLimit(
-    currentRoutes: sdkRequired<double>((json['currentRoutes'] as num?)?.toDouble(), 'currentRoutes'),
-    maxRoutes: sdkRequired<double>((json['maxRoutes'] as num?)?.toDouble(), 'maxRoutes'),
-  ), json);
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitLimit(
+            currentRoutes: sdkRequired<double>(
+                (json['currentRoutes'] as num?)?.toDouble(), 'currentRoutes'),
+            maxRoutes: sdkRequired<double>(
+                (json['maxRoutes'] as num?)?.toDouble(), 'maxRoutes'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'currentRoutes': currentRoutes,
-    'maxRoutes': maxRoutes,
-  };
+        'currentRoutes': currentRoutes,
+        'maxRoutes': maxRoutes,
+      };
 }
 
 /// A version of routing rules stored in S3.
 class GetRoutesResponseWithLimitVersion implements SdkJsonModel {
   /// The staging alias for previewing this version.
   final String? alias;
+
   /// The user who created this version.
   final String createdBy;
+
   /// Unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final GetRoutesResponseWithLimitVersionIsLive? isLive;
+
   /// Whether this version is staged and not yet promoted to production.
   final GetRoutesResponseWithLimitVersionIsStaging? isStaging;
+
   /// Timestamp of when this version was last modified.
   final double lastModified;
+
   /// The number of routing rules in this version.
   final double? ruleCount;
+
   /// The S3 key where the routing rules are stored.
   final String s3Key;
 
@@ -263,52 +337,74 @@ class GetRoutesResponseWithLimitVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? ruleCount = sdkOmittedValue,
     Object? s3Key = sdkOmittedValue,
-  }) => GetRoutesResponseWithLimitVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(isLive, sdkOmittedValue) ? this.isLive : isLive as GetRoutesResponseWithLimitVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as GetRoutesResponseWithLimitVersionIsStaging?,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    ruleCount: identical(ruleCount, sdkOmittedValue) ? this.ruleCount : ruleCount as double?,
-    s3Key: identical(s3Key, sdkOmittedValue) ? this.s3Key : s3Key as String,
-  );
+  }) =>
+      GetRoutesResponseWithLimitVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(isLive, sdkOmittedValue)
+            ? this.isLive
+            : isLive as GetRoutesResponseWithLimitVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as GetRoutesResponseWithLimitVersionIsStaging?,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        ruleCount: identical(ruleCount, sdkOmittedValue)
+            ? this.ruleCount
+            : ruleCount as double?,
+        s3Key: identical(s3Key, sdkOmittedValue) ? this.s3Key : s3Key as String,
+      );
 
-  factory GetRoutesResponseWithLimitVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null ? GetRoutesResponseWithLimitVersionIsLive.fromJson(json['isLive'] as bool) : null,
-    isStaging: json['isStaging'] != null
-      ? GetRoutesResponseWithLimitVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    ruleCount: (json['ruleCount'] as num?)?.toDouble(),
-    s3Key: sdkRequired<String>(json['s3Key'] as String?, 's3Key'),
-  ), json);
+  factory GetRoutesResponseWithLimitVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? GetRoutesResponseWithLimitVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? GetRoutesResponseWithLimitVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            ruleCount: (json['ruleCount'] as num?)?.toDouble(),
+            s3Key: sdkRequired<String>(json['s3Key'] as String?, 's3Key'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'lastModified': lastModified,
-    if (ruleCount case final value?) 'ruleCount': value,
-    's3Key': s3Key,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'lastModified': lastModified,
+        if (ruleCount case final value?) 'ruleCount': value,
+        's3Key': s3Key,
+      };
 }
 
 class GetRoutesResponseWithLimitRoutesItemRouteLocale implements SdkJsonModel {
   final String? cookie;
   final Map<String, String>? redirect;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteLocale({this.cookie, this.redirect});
+  const GetRoutesResponseWithLimitRoutesItemRouteLocale(
+      {this.cookie, this.redirect});
 
   GetRoutesResponseWithLimitRoutesItemRouteLocale Function({
     String? cookie,
@@ -318,56 +414,74 @@ class GetRoutesResponseWithLimitRoutesItemRouteLocale implements SdkJsonModel {
   GetRoutesResponseWithLimitRoutesItemRouteLocale _copyWith({
     Object? cookie = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => GetRoutesResponseWithLimitRoutesItemRouteLocale(
-    cookie: identical(cookie, sdkOmittedValue) ? this.cookie : cookie as String?,
-    redirect: identical(redirect, sdkOmittedValue) ? this.redirect : redirect as Map<String, String>?,
-  );
+  }) =>
+      GetRoutesResponseWithLimitRoutesItemRouteLocale(
+        cookie: identical(cookie, sdkOmittedValue)
+            ? this.cookie
+            : cookie as String?,
+        redirect: identical(redirect, sdkOmittedValue)
+            ? this.redirect
+            : redirect as Map<String, String>?,
+      );
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteLocale.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitRoutesItemRouteLocale(
-    cookie: json['cookie'] as String?,
-    redirect: json['redirect'] == null ? null : Map<String, dynamic>.from(json['redirect'] as Map).map(
-      (key, value) => MapEntry(key, value as String)
-    ),
-  ), json);
+  factory GetRoutesResponseWithLimitRoutesItemRouteLocale.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitRoutesItemRouteLocale(
+            cookie: json['cookie'] as String?,
+            redirect: json['redirect'] == null
+                ? null
+                : Map<String, dynamic>.from(json['redirect'] as Map)
+                    .map((key, value) => MapEntry(key, value as String)),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cookie case final value?) 'cookie': value,
-    if (redirect case final value?) 'redirect': value,
-  };
+        if (cookie case final value?) 'cookie': value,
+        if (redirect case final value?) 'redirect': value,
+      };
 }
 
-class GetRoutesResponseWithLimitRoutesItemRouteMitigate implements SdkJsonModel {
+class GetRoutesResponseWithLimitRoutesItemRouteMitigate
+    implements SdkJsonModel {
   final GetRoutesResponseWithLimitRoutesItemRouteMitigateAction action;
 
-  const GetRoutesResponseWithLimitRoutesItemRouteMitigate({required this.action});
+  const GetRoutesResponseWithLimitRoutesItemRouteMitigate(
+      {required this.action});
 
-  GetRoutesResponseWithLimitRoutesItemRouteMitigate Function({
-    GetRoutesResponseWithLimitRoutesItemRouteMitigateAction action
-  }) get copyWith => _copyWith;
+  GetRoutesResponseWithLimitRoutesItemRouteMitigate Function(
+          {GetRoutesResponseWithLimitRoutesItemRouteMitigateAction action})
+      get copyWith => _copyWith;
 
   GetRoutesResponseWithLimitRoutesItemRouteMitigate _copyWith(
-    {Object? action = sdkOmittedValue}
-  ) => GetRoutesResponseWithLimitRoutesItemRouteMitigate(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    ) ? this.action : action as GetRoutesResponseWithLimitRoutesItemRouteMitigateAction,
-  );
+          {Object? action = sdkOmittedValue}) =>
+      GetRoutesResponseWithLimitRoutesItemRouteMitigate(
+        action: identical(
+          action,
+          sdkOmittedValue,
+        )
+            ? this.action
+            : action as GetRoutesResponseWithLimitRoutesItemRouteMitigateAction,
+      );
 
-  factory GetRoutesResponseWithLimitRoutesItemRouteMitigate.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetRoutesResponseWithLimitRoutesItemRouteMitigate(
-    action: sdkRequired<GetRoutesResponseWithLimitRoutesItemRouteMitigateAction>(
-      json['action'] != null
-        ? GetRoutesResponseWithLimitRoutesItemRouteMitigateAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-  ), json);
+  factory GetRoutesResponseWithLimitRoutesItemRouteMitigate.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetRoutesResponseWithLimitRoutesItemRouteMitigate(
+            action: sdkRequired<
+                GetRoutesResponseWithLimitRoutesItemRouteMitigateAction>(
+              json['action'] != null
+                  ? GetRoutesResponseWithLimitRoutesItemRouteMitigateAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-  };
+        'action': action.toJson(),
+      };
 }

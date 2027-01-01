@@ -7,16 +7,21 @@ part of 'connect.dart';
 class ConnectUpdateConnectorRequestRequest implements SdkJsonModel {
   /// Whether the triggers are enabled for this connector.
   final bool? triggers;
+
   /// Plaintext verification inputs, validated by the trigger driver and encrypted into stored triggerData. An empty
   /// object makes no changes.
   final Map<String, Object?>? triggerVerificationInput;
+
   /// Additional registration inputs, validated by the trigger driver. Requires triggers: true. Shared verification
   /// credentials are read from triggerData.
   final Map<String, Object?>? triggerRegistrationInput;
+
   /// Default trigger events for this connector.
   final List<String>? events;
+
   /// Provider configuration fields to update.
   final ConnectConnectorUpdateDataRequest? data;
+
   /// SHA-1 digest of a PNG or JPEG icon that is at least 640 by 640 pixels. This field does not accept a URL or image
   /// bytes.
   /// First compute the digest and upload the raw image with [POST
@@ -51,9 +56,11 @@ class ConnectUpdateConnectorRequestRequest implements SdkJsonModel {
   final String? icon;
   final String? backgroundColor;
   final String? accentColor;
+
   /// Full team-scoped UID, such as `slack/my-bot`. It cannot contain whitespace, `%`, `#`, control characters, or
   /// Vercel-owned namespaces. Changing it breaks callers that use the old UID. The stable connector ID does not change.
   final String? uid;
+
   /// Display name for the connector. It is trimmed and cannot be empty or contain control characters.
   final String? name;
 
@@ -94,54 +101,80 @@ class ConnectUpdateConnectorRequestRequest implements SdkJsonModel {
     Object? accentColor = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => ConnectUpdateConnectorRequestRequest(
-    triggers: identical(triggers, sdkOmittedValue) ? this.triggers : triggers as bool?,
-    triggerVerificationInput: identical(
-      triggerVerificationInput,
-      sdkOmittedValue,
-    ) ? this.triggerVerificationInput : triggerVerificationInput as Map<String, Object?>?,
-    triggerRegistrationInput: identical(
-      triggerRegistrationInput,
-      sdkOmittedValue,
-    ) ? this.triggerRegistrationInput : triggerRegistrationInput as Map<String, Object?>?,
-    events: identical(events, sdkOmittedValue) ? this.events : events as List<String>?,
-    data: identical(data, sdkOmittedValue) ? this.data : data as ConnectConnectorUpdateDataRequest?,
-    icon: identical(icon, sdkOmittedValue) ? this.icon : icon as String?,
-    backgroundColor: identical(backgroundColor, sdkOmittedValue) ? this.backgroundColor : backgroundColor as String?,
-    accentColor: identical(accentColor, sdkOmittedValue) ? this.accentColor : accentColor as String?,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-  );
+  }) =>
+      ConnectUpdateConnectorRequestRequest(
+        triggers: identical(triggers, sdkOmittedValue)
+            ? this.triggers
+            : triggers as bool?,
+        triggerVerificationInput: identical(
+          triggerVerificationInput,
+          sdkOmittedValue,
+        )
+            ? this.triggerVerificationInput
+            : triggerVerificationInput as Map<String, Object?>?,
+        triggerRegistrationInput: identical(
+          triggerRegistrationInput,
+          sdkOmittedValue,
+        )
+            ? this.triggerRegistrationInput
+            : triggerRegistrationInput as Map<String, Object?>?,
+        events: identical(events, sdkOmittedValue)
+            ? this.events
+            : events as List<String>?,
+        data: identical(data, sdkOmittedValue)
+            ? this.data
+            : data as ConnectConnectorUpdateDataRequest?,
+        icon: identical(icon, sdkOmittedValue) ? this.icon : icon as String?,
+        backgroundColor: identical(backgroundColor, sdkOmittedValue)
+            ? this.backgroundColor
+            : backgroundColor as String?,
+        accentColor: identical(accentColor, sdkOmittedValue)
+            ? this.accentColor
+            : accentColor as String?,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+      );
 
-  factory ConnectUpdateConnectorRequestRequest.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ConnectUpdateConnectorRequestRequest(
-    triggers: json['triggers'] as bool?,
-    triggerVerificationInput: json['triggerVerificationInput'] == null
-      ? null
-      : Map<String, dynamic>.from(json['triggerVerificationInput'] as Map).map((key, value) => MapEntry(key, value)),
-    triggerRegistrationInput: json['triggerRegistrationInput'] == null
-      ? null
-      : Map<String, dynamic>.from(json['triggerRegistrationInput'] as Map).map((key, value) => MapEntry(key, value)),
-    events: (json['events'] as List?)?.map((e) => e as String).toList(),
-    data: json['data'] != null ? ConnectConnectorUpdateDataRequest.fromJson(json['data']) : null,
-    icon: json['icon'] as String?,
-    backgroundColor: json['backgroundColor'] as String?,
-    accentColor: json['accentColor'] as String?,
-    uid: json['uid'] as String?,
-    name: json['name'] as String?,
-  ), json);
+  factory ConnectUpdateConnectorRequestRequest.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ConnectUpdateConnectorRequestRequest(
+            triggers: json['triggers'] as bool?,
+            triggerVerificationInput: json['triggerVerificationInput'] == null
+                ? null
+                : Map<String, dynamic>.from(
+                        json['triggerVerificationInput'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            triggerRegistrationInput: json['triggerRegistrationInput'] == null
+                ? null
+                : Map<String, dynamic>.from(
+                        json['triggerRegistrationInput'] as Map)
+                    .map((key, value) => MapEntry(key, value)),
+            events: (json['events'] as List?)?.map((e) => e as String).toList(),
+            data: json['data'] != null
+                ? ConnectConnectorUpdateDataRequest.fromJson(json['data'])
+                : null,
+            icon: json['icon'] as String?,
+            backgroundColor: json['backgroundColor'] as String?,
+            accentColor: json['accentColor'] as String?,
+            uid: json['uid'] as String?,
+            name: json['name'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (triggers case final value?) 'triggers': value,
-    if (triggerVerificationInput case final value?) 'triggerVerificationInput': value,
-    if (triggerRegistrationInput case final value?) 'triggerRegistrationInput': value,
-    if (events case final value?) 'events': value,
-    if (data case final value?) 'data': value.toJson(),
-    if (icon case final value?) 'icon': value,
-    if (backgroundColor case final value?) 'backgroundColor': value,
-    if (accentColor case final value?) 'accentColor': value,
-    if (uid case final value?) 'uid': value,
-    if (name case final value?) 'name': value,
-  };
+        if (triggers case final value?) 'triggers': value,
+        if (triggerVerificationInput case final value?)
+          'triggerVerificationInput': value,
+        if (triggerRegistrationInput case final value?)
+          'triggerRegistrationInput': value,
+        if (events case final value?) 'events': value,
+        if (data case final value?) 'data': value.toJson(),
+        if (icon case final value?) 'icon': value,
+        if (backgroundColor case final value?) 'backgroundColor': value,
+        if (accentColor case final value?) 'accentColor': value,
+        if (uid case final value?) 'uid': value,
+        if (name case final value?) 'name': value,
+      };
 }

@@ -5,124 +5,147 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UpdateMicrofrontendsResponseAliasItemRedirectStatusCode {
-
   final double value;
 
   const UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(this.value);
 
-  factory UpdateMicrofrontendsResponseAliasItemRedirectStatusCode.fromJson(double value) =>
-    UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(value);
+  factory UpdateMicrofrontendsResponseAliasItemRedirectStatusCode.fromJson(
+          double value) =>
+      UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(value);
 
-  static const v301 = UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(301);
-  static const v302 = UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(302);
-  static const v307 = UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(307);
-  static const v308 = UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(308);
+  static const v301 =
+      UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(301);
+  static const v302 =
+      UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(302);
+  static const v307 =
+      UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(307);
+  static const v308 =
+      UpdateMicrofrontendsResponseAliasItemRedirectStatusCode._(308);
 
   double toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseAliasItemRedirectStatusCode && other.value == value;
+      other is UpdateMicrofrontendsResponseAliasItemRedirectStatusCode &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseAliasItemTarget {
-
   final String value;
 
   const UpdateMicrofrontendsResponseAliasItemTarget._(this.value);
 
   factory UpdateMicrofrontendsResponseAliasItemTarget.fromJson(String value) =>
-    UpdateMicrofrontendsResponseAliasItemTarget._(value);
+      UpdateMicrofrontendsResponseAliasItemTarget._(value);
 
-  static const preview = UpdateMicrofrontendsResponseAliasItemTarget._('PREVIEW');
-  static const production = UpdateMicrofrontendsResponseAliasItemTarget._('PRODUCTION');
-  static const staging = UpdateMicrofrontendsResponseAliasItemTarget._('STAGING');
+  static const preview =
+      UpdateMicrofrontendsResponseAliasItemTarget._('PREVIEW');
+  static const production =
+      UpdateMicrofrontendsResponseAliasItemTarget._('PRODUCTION');
+  static const staging =
+      UpdateMicrofrontendsResponseAliasItemTarget._('STAGING');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseAliasItemTarget && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseAliasItemTarget &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseAppliedCve55182Migration {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseAppliedCve55182Migration._(this.value);
 
-  factory UpdateMicrofrontendsResponseAppliedCve55182Migration.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseAppliedCve55182Migration._(value);
+  factory UpdateMicrofrontendsResponseAppliedCve55182Migration.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseAppliedCve55182Migration._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseAppliedCve55182Migration._(false);
-  static const true_ = UpdateMicrofrontendsResponseAppliedCve55182Migration._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseAppliedCve55182Migration._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseAppliedCve55182Migration._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseAppliedCve55182Migration && other.value == value;
+      other is UpdateMicrofrontendsResponseAppliedCve55182Migration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseAutoAssignCustomDomains {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseAutoAssignCustomDomains._(this.value);
 
-  factory UpdateMicrofrontendsResponseAutoAssignCustomDomains.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseAutoAssignCustomDomains._(value);
+  factory UpdateMicrofrontendsResponseAutoAssignCustomDomains.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseAutoAssignCustomDomains._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseAutoAssignCustomDomains._(false);
-  static const true_ = UpdateMicrofrontendsResponseAutoAssignCustomDomains._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseAutoAssignCustomDomains._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseAutoAssignCustomDomains._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseAutoAssignCustomDomains && other.value == value;
+      other is UpdateMicrofrontendsResponseAutoAssignCustomDomains &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseAutoExposeSystemEnvs {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseAutoExposeSystemEnvs._(this.value);
 
-  factory UpdateMicrofrontendsResponseAutoExposeSystemEnvs.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseAutoExposeSystemEnvs._(value);
+  factory UpdateMicrofrontendsResponseAutoExposeSystemEnvs.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseAutoExposeSystemEnvs._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseAutoExposeSystemEnvs._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseAutoExposeSystemEnvs._(false);
   static const true_ = UpdateMicrofrontendsResponseAutoExposeSystemEnvs._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseAutoExposeSystemEnvs && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseAutoExposeSystemEnvs &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Marks the team-level, Vercel-managed default blob project (`vercel-blob-default-project`) that orphan blob stores
@@ -130,195 +153,240 @@ final class UpdateMicrofrontendsResponseAutoExposeSystemEnvs {
 /// creation — guards rely on it to protect the connected stores from being lost when the project is deleted or
 /// transferred.
 final class UpdateMicrofrontendsResponseBlobsIsDefaultApp {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseBlobsIsDefaultApp._(this.value);
 
   factory UpdateMicrofrontendsResponseBlobsIsDefaultApp.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseBlobsIsDefaultApp._(value);
+      UpdateMicrofrontendsResponseBlobsIsDefaultApp._(value);
 
   static const false_ = UpdateMicrofrontendsResponseBlobsIsDefaultApp._(false);
   static const true_ = UpdateMicrofrontendsResponseBlobsIsDefaultApp._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseBlobsIsDefaultApp && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseBlobsIsDefaultApp &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseConnectBuildsEnabled {
-
   final bool value;
 
   const UpdateMicrofrontendsResponseConnectBuildsEnabled._(this.value);
 
-  factory UpdateMicrofrontendsResponseConnectBuildsEnabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseConnectBuildsEnabled._(value);
+  factory UpdateMicrofrontendsResponseConnectBuildsEnabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseConnectBuildsEnabled._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseConnectBuildsEnabled._(false);
+  static const false_ =
+      UpdateMicrofrontendsResponseConnectBuildsEnabled._(false);
   static const true_ = UpdateMicrofrontendsResponseConnectBuildsEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UpdateMicrofrontendsResponseConnectBuildsEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is UpdateMicrofrontendsResponseConnectBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(this.value);
+  const UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(value);
+  factory UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(
+          value);
 
-  static const false_ = UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(false);
-  static const true_ = UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(
+          false);
+  static const true_ =
+      UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseConnectConfigurationsItemBuildsEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._(this.value);
+  const UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId.fromJson(String value) =>
-    UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._(value);
+  factory UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._(value);
 
-  static const preview = UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._('preview');
-  static const production = UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._('production');
+  static const preview =
+      UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._('preview');
+  static const production =
+      UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId._(
+          'production');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId && other.value == value;
+      other is UpdateMicrofrontendsResponseConnectConfigurationsItemEnvId &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UpdateMicrofrontendsResponseConnectConfigurationsItemPassive {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(this.value);
+  const UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseConnectConfigurationsItemPassive.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(value);
+  factory UpdateMicrofrontendsResponseConnectConfigurationsItemPassive.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(false);
-  static const true_ = UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseConnectConfigurationsItemPassive._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseConnectConfigurationsItemPassive && other.value == value;
+      other is UpdateMicrofrontendsResponseConnectConfigurationsItemPassive &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the host was inferred from the production deployment URL rather than explicitly provided.
 final class UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred {
-
   final bool value;
 
-  const UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(this.value);
+  const UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred.fromJson(bool value) =>
-    UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(value);
+  factory UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred.fromJson(
+          bool value) =>
+      UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(value);
 
-  static const false_ = UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(false);
-  static const true_ = UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(true);
+  static const false_ =
+      UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(false);
+  static const true_ =
+      UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred && other.value == value;
+      other is UpdateMicrofrontendsResponseCronsDefinitionsItemHostInferred &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The origin of this definition. 'api' means created via the API. Undefined means it originated from a deployment
 /// (vercel.json).
 final class UpdateMicrofrontendsResponseCronsDefinitionsItemSource {
-
   final String value;
 
   const UpdateMicrofrontendsResponseCronsDefinitionsItemSource._(this.value);
 
-  factory UpdateMicrofrontendsResponseCronsDefinitionsItemSource.fromJson(String value) =>
-    UpdateMicrofrontendsResponseCronsDefinitionsItemSource._(value);
+  factory UpdateMicrofrontendsResponseCronsDefinitionsItemSource.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseCronsDefinitionsItemSource._(value);
 
-  static const api = UpdateMicrofrontendsResponseCronsDefinitionsItemSource._('api');
+  static const api =
+      UpdateMicrofrontendsResponseCronsDefinitionsItemSource._('api');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseCronsDefinitionsItemSource && other.value == value;
+      other is UpdateMicrofrontendsResponseCronsDefinitionsItemSource &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// The type of matching to perform
 final class UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType {
-
   final String value;
 
-  const UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(this.value);
+  const UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(
+      this.value);
 
-  factory UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType.fromJson(String value) =>
-    UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(value);
+  factory UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType.fromJson(
+          String value) =>
+      UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(
+          value);
 
-  static const endswith = UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._('endsWith');
-  static const equals = UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._('equals');
-  static const startswith = UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._('startsWith');
+  static const endswith =
+      UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(
+          'endsWith');
+  static const equals =
+      UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(
+          'equals');
+  static const startswith =
+      UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType._(
+          'startsWith');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType && other.value == value;
+      other
+          is UpdateMicrofrontendsResponseCustomEnvironmentsItemBranchMatcherType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

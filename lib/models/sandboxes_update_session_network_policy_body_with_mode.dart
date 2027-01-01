@@ -9,18 +9,23 @@ class UpdateSessionNetworkPolicyBodyWithMode implements SdkJsonModel {
   /// The network access policy mode. Use \"allow-all\" to permit all outbound traffic. Use \"deny-all\" to block all
   /// outbound traffic. Use \"custom\" to specify explicit allow/deny rules.
   final UpdateSessionNetworkPolicyBodyWithModeMode mode;
+
   /// List of domain names the sandbox is allowed to connect to. Only applies when mode is \"custom\". Supports wildcard
   /// patterns (e.g., \"*.example.com\" matches all subdomains).
   final List<String>? allowedDomains;
+
   /// List of IP address ranges (in CIDR notation) the sandbox is allowed to connect to. Traffic to these addresses
   /// bypasses domain-based restrictions.
   final List<String>? allowedCidrs;
+
   /// List of IP address ranges (in CIDR notation) the sandbox is blocked from connecting to. These rules take
   /// precedence over all allowed rules.
   final List<String>? deniedCidrs;
+
   /// HTTP header injection rules for outgoing requests matching specific domains. Traffic to matching domains will be
   /// intercepted instead of proxied through encrypted connections.
-  final List<UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem>? injectionRules;
+  final List<UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem>?
+      injectionRules;
 
   const UpdateSessionNetworkPolicyBodyWithMode({
     required this.mode,
@@ -35,7 +40,8 @@ class UpdateSessionNetworkPolicyBodyWithMode implements SdkJsonModel {
     List<String>? allowedDomains,
     List<String>? allowedCidrs,
     List<String>? deniedCidrs,
-    List<UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem>? injectionRules,
+    List<UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem>?
+        injectionRules,
   }) get copyWith => _copyWith;
 
   UpdateSessionNetworkPolicyBodyWithMode _copyWith({
@@ -44,39 +50,66 @@ class UpdateSessionNetworkPolicyBodyWithMode implements SdkJsonModel {
     Object? allowedCidrs = sdkOmittedValue,
     Object? deniedCidrs = sdkOmittedValue,
     Object? injectionRules = sdkOmittedValue,
-  }) => UpdateSessionNetworkPolicyBodyWithMode(
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as UpdateSessionNetworkPolicyBodyWithModeMode,
-    allowedDomains: identical(allowedDomains, sdkOmittedValue) ? this.allowedDomains : allowedDomains as List<String>?,
-    allowedCidrs: identical(allowedCidrs, sdkOmittedValue) ? this.allowedCidrs : allowedCidrs as List<String>?,
-    deniedCidrs: identical(deniedCidrs, sdkOmittedValue) ? this.deniedCidrs : deniedCidrs as List<String>?,
-    injectionRules: identical(
-      injectionRules,
-      sdkOmittedValue,
-    ) ? this.injectionRules : injectionRules as List<UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem>?,
-  );
+  }) =>
+      UpdateSessionNetworkPolicyBodyWithMode(
+        mode: identical(mode, sdkOmittedValue)
+            ? this.mode
+            : mode as UpdateSessionNetworkPolicyBodyWithModeMode,
+        allowedDomains: identical(allowedDomains, sdkOmittedValue)
+            ? this.allowedDomains
+            : allowedDomains as List<String>?,
+        allowedCidrs: identical(allowedCidrs, sdkOmittedValue)
+            ? this.allowedCidrs
+            : allowedCidrs as List<String>?,
+        deniedCidrs: identical(deniedCidrs, sdkOmittedValue)
+            ? this.deniedCidrs
+            : deniedCidrs as List<String>?,
+        injectionRules: identical(
+          injectionRules,
+          sdkOmittedValue,
+        )
+            ? this.injectionRules
+            : injectionRules as List<
+                UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem>?,
+      );
 
-  factory UpdateSessionNetworkPolicyBodyWithMode.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSessionNetworkPolicyBodyWithMode(
-    mode: sdkRequired<UpdateSessionNetworkPolicyBodyWithModeMode>(
-      json['mode'] != null ? UpdateSessionNetworkPolicyBodyWithModeMode.fromJson(json['mode'] as String) : null,
-      'mode',
-    ),
-    allowedDomains: (json['allowedDomains'] as List?)?.map((e) => e as String).toList(),
-    allowedCidrs: (json['allowedCIDRs'] as List?)?.map((e) => e as String).toList(),
-    deniedCidrs: (json['deniedCIDRs'] as List?)?.map((e) => e as String).toList(),
-    injectionRules: (json['injectionRules'] as List?)?.map(
-      (e) => UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-  ), json);
+  factory UpdateSessionNetworkPolicyBodyWithMode.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSessionNetworkPolicyBodyWithMode(
+            mode: sdkRequired<UpdateSessionNetworkPolicyBodyWithModeMode>(
+              json['mode'] != null
+                  ? UpdateSessionNetworkPolicyBodyWithModeMode.fromJson(
+                      json['mode'] as String)
+                  : null,
+              'mode',
+            ),
+            allowedDomains: (json['allowedDomains'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            allowedCidrs: (json['allowedCIDRs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            deniedCidrs: (json['deniedCIDRs'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            injectionRules: (json['injectionRules'] as List?)
+                ?.map((e) =>
+                    UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'mode': mode.toJson(),
-    if (allowedDomains case final value?) 'allowedDomains': value,
-    if (allowedCidrs case final value?) 'allowedCIDRs': value,
-    if (deniedCidrs case final value?) 'deniedCIDRs': value,
-    if (injectionRules case final value?) 'injectionRules': value.map((item) => item.toJson()).toList(),
-  };
+        'mode': mode.toJson(),
+        if (allowedDomains case final value?) 'allowedDomains': value,
+        if (allowedCidrs case final value?) 'allowedCIDRs': value,
+        if (deniedCidrs case final value?) 'deniedCIDRs': value,
+        if (injectionRules case final value?)
+          'injectionRules': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class UpdateSessionNetworkPolicyBodyWithAllowSubnets implements SdkJsonModel {
@@ -93,22 +126,30 @@ class UpdateSessionNetworkPolicyBodyWithAllowSubnets implements SdkJsonModel {
   UpdateSessionNetworkPolicyBodyWithAllowSubnets _copyWith({
     Object? allow = sdkOmittedValue,
     Object? deny = sdkOmittedValue,
-  }) => UpdateSessionNetworkPolicyBodyWithAllowSubnets(
-    allow: identical(allow, sdkOmittedValue) ? this.allow : allow as List<String>?,
-    deny: identical(deny, sdkOmittedValue) ? this.deny : deny as List<String>?,
-  );
+  }) =>
+      UpdateSessionNetworkPolicyBodyWithAllowSubnets(
+        allow: identical(allow, sdkOmittedValue)
+            ? this.allow
+            : allow as List<String>?,
+        deny: identical(deny, sdkOmittedValue)
+            ? this.deny
+            : deny as List<String>?,
+      );
 
-  factory UpdateSessionNetworkPolicyBodyWithAllowSubnets.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSessionNetworkPolicyBodyWithAllowSubnets(
-    allow: (json['allow'] as List?)?.map((e) => e as String).toList(),
-    deny: (json['deny'] as List?)?.map((e) => e as String).toList(),
-  ), json);
+  factory UpdateSessionNetworkPolicyBodyWithAllowSubnets.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSessionNetworkPolicyBodyWithAllowSubnets(
+            allow: (json['allow'] as List?)?.map((e) => e as String).toList(),
+            deny: (json['deny'] as List?)?.map((e) => e as String).toList(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allow case final value?) 'allow': value,
-    if (deny case final value?) 'deny': value,
-  };
+        if (allow case final value?) 'allow': value,
+        if (deny case final value?) 'deny': value,
+      };
 }
 
 class UpdateSessionNetworkPolicyBodyWithAllow implements SdkJsonModel {
@@ -125,27 +166,39 @@ class UpdateSessionNetworkPolicyBodyWithAllow implements SdkJsonModel {
   UpdateSessionNetworkPolicyBodyWithAllow _copyWith({
     Object? allow = sdkOmittedValue,
     Object? subnets = sdkOmittedValue,
-  }) => UpdateSessionNetworkPolicyBodyWithAllow(
-    allow: identical(allow, sdkOmittedValue) ? this.allow : allow as UpdateSessionNetworkPolicyBodyWithAllowAllow?,
-    subnets: identical(
-      subnets,
-      sdkOmittedValue,
-    ) ? this.subnets : subnets as UpdateSessionNetworkPolicyBodyWithAllowSubnets?,
-  );
+  }) =>
+      UpdateSessionNetworkPolicyBodyWithAllow(
+        allow: identical(allow, sdkOmittedValue)
+            ? this.allow
+            : allow as UpdateSessionNetworkPolicyBodyWithAllowAllow?,
+        subnets: identical(
+          subnets,
+          sdkOmittedValue,
+        )
+            ? this.subnets
+            : subnets as UpdateSessionNetworkPolicyBodyWithAllowSubnets?,
+      );
 
-  factory UpdateSessionNetworkPolicyBodyWithAllow.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UpdateSessionNetworkPolicyBodyWithAllow(
-    allow: json['allow'] != null ? UpdateSessionNetworkPolicyBodyWithAllowAllow.fromJson(json['allow']) : null,
-    subnets: json['subnets'] != null
-      ? UpdateSessionNetworkPolicyBodyWithAllowSubnets.fromJson(json['subnets'] as Map<String, dynamic>)
-      : null,
-  ), json);
+  factory UpdateSessionNetworkPolicyBodyWithAllow.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UpdateSessionNetworkPolicyBodyWithAllow(
+            allow: json['allow'] != null
+                ? UpdateSessionNetworkPolicyBodyWithAllowAllow.fromJson(
+                    json['allow'])
+                : null,
+            subnets: json['subnets'] != null
+                ? UpdateSessionNetworkPolicyBodyWithAllowSubnets.fromJson(
+                    json['subnets'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (allow case final value?) 'allow': value.toJson(),
-    if (subnets case final value?) 'subnets': value.toJson(),
-  };
+        if (allow case final value?) 'allow': value.toJson(),
+        if (subnets case final value?) 'subnets': value.toJson(),
+      };
 }
 
 sealed class UpdateSessionNetworkPolicyBody extends SdkUnion {
@@ -153,23 +206,32 @@ sealed class UpdateSessionNetworkPolicyBody extends SdkUnion {
   factory UpdateSessionNetworkPolicyBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<UpdateSessionNetworkPolicyBody>(json, [
-        () => UpdateSessionNetworkPolicyBodyWithModeModel(UpdateSessionNetworkPolicyBodyWithMode.fromJson(json)),
-        () => UpdateSessionNetworkPolicyBodyWithAllowModel(UpdateSessionNetworkPolicyBodyWithAllow.fromJson(json)),
+        () => UpdateSessionNetworkPolicyBodyWithModeModel(
+            UpdateSessionNetworkPolicyBodyWithMode.fromJson(json)),
+        () => UpdateSessionNetworkPolicyBodyWithAllowModel(
+            UpdateSessionNetworkPolicyBodyWithAllow.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UpdateSessionNetworkPolicyBody");
+    throw FormatException(
+        "No variant matched for UpdateSessionNetworkPolicyBody");
   }
 }
 
-final class UpdateSessionNetworkPolicyBodyWithModeModel extends UpdateSessionNetworkPolicyBody {
+final class UpdateSessionNetworkPolicyBodyWithModeModel
+    extends UpdateSessionNetworkPolicyBody {
   final UpdateSessionNetworkPolicyBodyWithMode value;
   const UpdateSessionNetworkPolicyBodyWithModeModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UpdateSessionNetworkPolicyBodyWithAllowModel extends UpdateSessionNetworkPolicyBody {
+final class UpdateSessionNetworkPolicyBodyWithAllowModel
+    extends UpdateSessionNetworkPolicyBody {
   final UpdateSessionNetworkPolicyBodyWithAllow value;
   const UpdateSessionNetworkPolicyBodyWithAllowModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

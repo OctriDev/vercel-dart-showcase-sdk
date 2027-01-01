@@ -4,12 +4,17 @@
 part of 'projects_list_projects_response.dart';
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots aiBots;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter botFilter;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp owasp;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources trafficSources;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset vercelRuleset;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots
+      aiBots;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter
+      botFilter;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp
+      owasp;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources
+      trafficSources;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset
+      vercelRuleset;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules({
     required this.aiBots,
@@ -19,103 +24,127 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecur
     required this.vercelRuleset,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots aiBots,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter botFilter,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp owasp,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources trafficSources,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset vercelRuleset,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots
+        aiBots,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter
+        botFilter,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp
+        owasp,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources
+        trafficSources,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset
+        vercelRuleset,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules
+      _copyWith({
     Object? aiBots = sdkOmittedValue,
     Object? botFilter = sdkOmittedValue,
     Object? owasp = sdkOmittedValue,
     Object? trafficSources = sdkOmittedValue,
     Object? vercelRuleset = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules(
-    aiBots: identical(
-      aiBots,
-      sdkOmittedValue,
-    )
-      ? this.aiBots
-      : aiBots as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots,
-    botFilter: identical(
-      botFilter,
-      sdkOmittedValue,
-    )
-      ? this.botFilter
-      : botFilter as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter,
-    owasp: identical(
-      owasp,
-      sdkOmittedValue,
-    )
-      ? this.owasp
-      : owasp as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp,
-    trafficSources: identical(
-      trafficSources,
-      sdkOmittedValue,
-    )
-      ? this.trafficSources
-      : trafficSources as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources,
-    vercelRuleset: identical(
-      vercelRuleset,
-      sdkOmittedValue,
-    )
-      ? this.vercelRuleset
-      : vercelRuleset as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules(
+            aiBots: identical(
+              aiBots,
+              sdkOmittedValue,
+            )
+                ? this.aiBots
+                : aiBots
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots,
+            botFilter: identical(
+              botFilter,
+              sdkOmittedValue,
+            )
+                ? this.botFilter
+                : botFilter
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter,
+            owasp: identical(
+              owasp,
+              sdkOmittedValue,
+            )
+                ? this.owasp
+                : owasp
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp,
+            trafficSources: identical(
+              trafficSources,
+              sdkOmittedValue,
+            )
+                ? this.trafficSources
+                : trafficSources
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources,
+            vercelRuleset: identical(
+              vercelRuleset,
+              sdkOmittedValue,
+            )
+                ? this.vercelRuleset
+                : vercelRuleset
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules(
-    aiBots: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots>(
-      json['ai_bots'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots.fromJson(json['ai_bots'] as Map<String, dynamic>)
-        : null,
-      'ai_bots',
-    ),
-    botFilter: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter>(
-      json['bot_filter'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter.fromJson(
-        json['bot_filter'] as Map<String, dynamic>
-      ) : null,
-      'bot_filter',
-    ),
-    owasp: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp>(
-      json['owasp'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp.fromJson(json['owasp'] as Map<String, dynamic>)
-        : null,
-      'owasp',
-    ),
-    trafficSources: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources>(
-      json['traffic_sources'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources.fromJson(
-        json['traffic_sources'] as Map<String, dynamic>
-      ) : null,
-      'traffic_sources',
-    ),
-    vercelRuleset: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset>(
-      json['vercel_ruleset'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset.fromJson(
-        json['vercel_ruleset'] as Map<String, dynamic>
-      ) : null,
-      'vercel_ruleset',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules(
+            aiBots: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots>(
+              json['ai_bots'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesAiBots
+                      .fromJson(json['ai_bots'] as Map<String, dynamic>)
+                  : null,
+              'ai_bots',
+            ),
+            botFilter: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter>(
+              json['bot_filter'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesBotFilter
+                      .fromJson(json['bot_filter'] as Map<String, dynamic>)
+                  : null,
+              'bot_filter',
+            ),
+            owasp: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp>(
+              json['owasp'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesOwasp
+                      .fromJson(json['owasp'] as Map<String, dynamic>)
+                  : null,
+              'owasp',
+            ),
+            trafficSources: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources>(
+              json['traffic_sources'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesTrafficSources
+                      .fromJson(json['traffic_sources'] as Map<String, dynamic>)
+                  : null,
+              'traffic_sources',
+            ),
+            vercelRuleset: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset>(
+              json['vercel_ruleset'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRulesVercelRuleset
+                      .fromJson(json['vercel_ruleset'] as Map<String, dynamic>)
+                  : null,
+              'vercel_ruleset',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'ai_bots': aiBots.toJson(),
-    'bot_filter': botFilter.toJson(),
-    'owasp': owasp.toJson(),
-    'traffic_sources': trafficSources.toJson(),
-    'vercel_ruleset': vercelRuleset.toJson(),
-  };
+        'ai_bots': aiBots.toJson(),
+        'bot_filter': botFilter.toJson(),
+        'owasp': owasp.toJson(),
+        'traffic_sources': trafficSources.toJson(),
+        'vercel_ruleset': vercelRuleset.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo algo;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo
+      algo;
   final List<String> keys;
   final double limit;
   final double window;
@@ -127,106 +156,145 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecur
     required this.window,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo algo,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo
+        algo,
     List<String> keys,
     double limit,
     double window,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit
+      _copyWith({
     Object? algo = sdkOmittedValue,
     Object? keys = sdkOmittedValue,
     Object? limit = sdkOmittedValue,
     Object? window = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit(
-    algo: identical(
-      algo,
-      sdkOmittedValue,
-    )
-      ? this.algo
-      : algo as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo,
-    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
-    limit: identical(limit, sdkOmittedValue) ? this.limit : limit as double,
-    window: identical(window, sdkOmittedValue) ? this.window : window as double,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit(
+            algo: identical(
+              algo,
+              sdkOmittedValue,
+            )
+                ? this.algo
+                : algo
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo,
+            keys: identical(keys, sdkOmittedValue)
+                ? this.keys
+                : keys as List<String>,
+            limit: identical(limit, sdkOmittedValue)
+                ? this.limit
+                : limit as double,
+            window: identical(window, sdkOmittedValue)
+                ? this.window
+                : window as double,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit(
-    algo: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo>(
-      json['algo'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo.fromJson(json['algo'] as String)
-        : null,
-      'algo',
-    ),
-    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
-    limit: sdkRequired<double>((json['limit'] as num?)?.toDouble(), 'limit'),
-    window: sdkRequired<double>((json['window'] as num?)?.toDouble(), 'window'),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit(
+            algo: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo>(
+              json['algo'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimitAlgo
+                      .fromJson(json['algo'] as String)
+                  : null,
+              'algo',
+            ),
+            keys: sdkRequired<List<String>>(
+                (json['keys'] as List?)?.map((e) => e as String).toList(),
+                'keys'),
+            limit: sdkRequired<double>(
+                (json['limit'] as num?)?.toDouble(), 'limit'),
+            window: sdkRequired<double>(
+                (json['window'] as num?)?.toDouble(), 'window'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algo': algo.toJson(),
-    'keys': keys,
-    'limit': limit,
-    'window': window,
-  };
+        'algo': algo.toJson(),
+        'keys': keys,
+        'limit': limit,
+        'window': window,
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String location;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent permanent;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent
+      permanent;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect({
     required this.location,
     required this.permanent,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect
+      Function({
     String location,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent permanent,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent
+        permanent,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect
+      _copyWith({
     Object? location = sdkOmittedValue,
     Object? permanent = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect(
-    location: identical(location, sdkOmittedValue) ? this.location : location as String,
-    permanent: identical(
-      permanent,
-      sdkOmittedValue,
-    )
-      ? this.permanent
-      : permanent as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect(
+            location: identical(location, sdkOmittedValue)
+                ? this.location
+                : location as String,
+            permanent: identical(
+              permanent,
+              sdkOmittedValue,
+            )
+                ? this.permanent
+                : permanent
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect(
-    location: sdkRequired<String>(json['location'] as String?, 'location'),
-    permanent: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent>(
-      json['permanent'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent.fromJson(json['permanent'] as bool)
-        : null,
-      'permanent',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect(
+            location:
+                sdkRequired<String>(json['location'] as String?, 'location'),
+            permanent: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent>(
+              json['permanent'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirectPermanent
+                      .fromJson(json['permanent'] as bool)
+                  : null,
+              'permanent',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'location': location,
-    'permanent': permanent.toJson(),
-  };
+        'location': location,
+        'permanent': permanent.toJson(),
+      };
 }
 
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue
-  implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction action;
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction
+      action;
   final String? actionDuration;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem? bypassSystem;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders? logHeaders;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit? rateLimit;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect? redirect;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem?
+      bypassSystem;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders?
+      logHeaders;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit?
+      rateLimit;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect?
+      redirect;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue({
     required this.action,
@@ -237,110 +305,145 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecur
     this.redirect,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction action,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction
+        action,
     String? actionDuration,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem? bypassSystem,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders? logHeaders,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit? rateLimit,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect? redirect,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem?
+        bypassSystem,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders?
+        logHeaders,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit?
+        rateLimit,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect?
+        redirect,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue
+      _copyWith({
     Object? action = sdkOmittedValue,
     Object? actionDuration = sdkOmittedValue,
     Object? bypassSystem = sdkOmittedValue,
     Object? logHeaders = sdkOmittedValue,
     Object? rateLimit = sdkOmittedValue,
     Object? redirect = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue(
-    action: identical(
-      action,
-      sdkOmittedValue,
-    )
-      ? this.action
-      : action as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction,
-    actionDuration: identical(actionDuration, sdkOmittedValue) ? this.actionDuration : actionDuration as String?,
-    bypassSystem: identical(
-      bypassSystem,
-      sdkOmittedValue,
-    )
-      ? this.bypassSystem
-      : bypassSystem as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders?,
-    rateLimit: identical(
-      rateLimit,
-      sdkOmittedValue,
-    )
-      ? this.rateLimit
-      : rateLimit as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit?,
-    redirect: identical(
-      redirect,
-      sdkOmittedValue,
-    )
-      ? this.redirect
-      : redirect as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue(
+            action: identical(
+              action,
+              sdkOmittedValue,
+            )
+                ? this.action
+                : action
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction,
+            actionDuration: identical(actionDuration, sdkOmittedValue)
+                ? this.actionDuration
+                : actionDuration as String?,
+            bypassSystem: identical(
+              bypassSystem,
+              sdkOmittedValue,
+            )
+                ? this.bypassSystem
+                : bypassSystem
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders?,
+            rateLimit: identical(
+              rateLimit,
+              sdkOmittedValue,
+            )
+                ? this.rateLimit
+                : rateLimit
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit?,
+            redirect: identical(
+              redirect,
+              sdkOmittedValue,
+            )
+                ? this.redirect
+                : redirect
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue(
-    action: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction>(
-      json['action'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction.fromJson(json['action'] as String)
-        : null,
-      'action',
-    ),
-    actionDuration: json['actionDuration'] as String?,
-    bypassSystem: json['bypassSystem'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem.fromJson(json['bypassSystem'] as bool)
-      : null,
-    logHeaders: json['logHeaders'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders.fromJson(json['logHeaders'])
-      : null,
-    rateLimit: json['rateLimit'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit.fromJson(
-      json['rateLimit'] as Map<String, dynamic>
-    ) : null,
-    redirect: json['redirect'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect.fromJson(
-      json['redirect'] as Map<String, dynamic>
-    ) : null,
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue(
+            action: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction>(
+              json['action'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueAction
+                      .fromJson(json['action'] as String)
+                  : null,
+              'action',
+            ),
+            actionDuration: json['actionDuration'] as String?,
+            bypassSystem: json['bypassSystem'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueBypassSystem
+                    .fromJson(json['bypassSystem'] as bool)
+                : null,
+            logHeaders: json['logHeaders'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueLogHeaders
+                    .fromJson(json['logHeaders'])
+                : null,
+            rateLimit: json['rateLimit'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRateLimit
+                    .fromJson(json['rateLimit'] as Map<String, dynamic>)
+                : null,
+            redirect: json['redirect'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValueRedirect
+                    .fromJson(json['redirect'] as Map<String, dynamic>)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'action': action.toJson(),
-    if (actionDuration case final value?) 'actionDuration': value,
-    if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
-    if (logHeaders case final value?) 'logHeaders': value.toJson(),
-    if (rateLimit case final value?) 'rateLimit': value.toJson(),
-    if (redirect case final value?) 'redirect': value.toJson(),
-  };
+        'action': action.toJson(),
+        if (actionDuration case final value?) 'actionDuration': value,
+        if (bypassSystem case final value?) 'bypassSystem': value.toJson(),
+        if (logHeaders case final value?) 'logHeaders': value.toJson(),
+        if (rateLimit case final value?) 'rateLimit': value.toJson(),
+        if (redirect case final value?) 'redirect': value.toJson(),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity
+    implements SdkJsonModel {
   final double? attackModeActiveUntil;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled? attackModeEnabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled?
+      attackModeEnabled;
   final double? attackModeUpdatedAt;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled? botIdEnabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled?
+      botIdEnabled;
   final List<String>? firewallBypassIps;
   final double? firewallConfigVersion;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled? firewallEnabled;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled? firewallSeawallEnabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled?
+      firewallEnabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled?
+      firewallSeawallEnabled;
   final double? firewallUpdatedAt;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled? ja3Enabled;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled? ja4Enabled;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders? logHeaders;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules? managedRules;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled?
+      ja3Enabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled?
+      ja4Enabled;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders?
+      logHeaders;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules?
+      managedRules;
+
   /// Whether Page Integrity is enabled for this project. Used by the metadata service to gate DynamoDB lookups against
   /// the page-integrity-inventory table.
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled? pageIntegrityEnabled;
-  final Map<String, ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue>? rulesets;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled?
+      pageIntegrityEnabled;
+  final Map<String,
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue>?
+      rulesets;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity({
     this.attackModeActiveUntil,
@@ -360,25 +463,38 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecur
     this.rulesets,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity
+      Function({
     double? attackModeActiveUntil,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled? attackModeEnabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled?
+        attackModeEnabled,
     double? attackModeUpdatedAt,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled? botIdEnabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled?
+        botIdEnabled,
     List<String>? firewallBypassIps,
     double? firewallConfigVersion,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled? firewallEnabled,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled? firewallSeawallEnabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled?
+        firewallEnabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled?
+        firewallSeawallEnabled,
     double? firewallUpdatedAt,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled? ja3Enabled,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled? ja4Enabled,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders? logHeaders,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules? managedRules,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled? pageIntegrityEnabled,
-    Map<String, ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue>? rulesets,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled?
+        ja3Enabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled?
+        ja4Enabled,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders?
+        logHeaders,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules?
+        managedRules,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled?
+        pageIntegrityEnabled,
+    Map<String,
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue>?
+        rulesets,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity
+      _copyWith({
     Object? attackModeActiveUntil = sdkOmittedValue,
     Object? attackModeEnabled = sdkOmittedValue,
     Object? attackModeUpdatedAt = sdkOmittedValue,
@@ -394,161 +510,210 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecur
     Object? managedRules = sdkOmittedValue,
     Object? pageIntegrityEnabled = sdkOmittedValue,
     Object? rulesets = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity(
-    attackModeActiveUntil: identical(
-      attackModeActiveUntil,
-      sdkOmittedValue,
-    ) ? this.attackModeActiveUntil : attackModeActiveUntil as double?,
-    attackModeEnabled: identical(
-      attackModeEnabled,
-      sdkOmittedValue,
-    )
-      ? this.attackModeEnabled
-      : attackModeEnabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled?,
-    attackModeUpdatedAt: identical(
-      attackModeUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.attackModeUpdatedAt : attackModeUpdatedAt as double?,
-    botIdEnabled: identical(
-      botIdEnabled,
-      sdkOmittedValue,
-    )
-      ? this.botIdEnabled
-      : botIdEnabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled?,
-    firewallBypassIps: identical(
-      firewallBypassIps,
-      sdkOmittedValue,
-    ) ? this.firewallBypassIps : firewallBypassIps as List<String>?,
-    firewallConfigVersion: identical(
-      firewallConfigVersion,
-      sdkOmittedValue,
-    ) ? this.firewallConfigVersion : firewallConfigVersion as double?,
-    firewallEnabled: identical(
-      firewallEnabled,
-      sdkOmittedValue,
-    )
-      ? this.firewallEnabled
-      : firewallEnabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled?,
-    firewallSeawallEnabled: identical(
-      firewallSeawallEnabled,
-      sdkOmittedValue,
-    )
-      ? this.firewallSeawallEnabled
-      : firewallSeawallEnabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled?,
-    firewallUpdatedAt: identical(
-      firewallUpdatedAt,
-      sdkOmittedValue,
-    ) ? this.firewallUpdatedAt : firewallUpdatedAt as double?,
-    ja3Enabled: identical(
-      ja3Enabled,
-      sdkOmittedValue,
-    )
-      ? this.ja3Enabled
-      : ja3Enabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled?,
-    ja4Enabled: identical(
-      ja4Enabled,
-      sdkOmittedValue,
-    )
-      ? this.ja4Enabled
-      : ja4Enabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled?,
-    logHeaders: identical(
-      logHeaders,
-      sdkOmittedValue,
-    )
-      ? this.logHeaders
-      : logHeaders as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders?,
-    managedRules: identical(
-      managedRules,
-      sdkOmittedValue,
-    )
-      ? this.managedRules
-      : managedRules as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules?,
-    pageIntegrityEnabled: identical(
-      pageIntegrityEnabled,
-      sdkOmittedValue,
-    )
-      ? this.pageIntegrityEnabled
-      : pageIntegrityEnabled as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled?,
-    rulesets: identical(
-      rulesets,
-      sdkOmittedValue,
-    )
-      ? this.rulesets
-      : rulesets as Map<String, ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue>?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity(
+            attackModeActiveUntil: identical(
+              attackModeActiveUntil,
+              sdkOmittedValue,
+            )
+                ? this.attackModeActiveUntil
+                : attackModeActiveUntil as double?,
+            attackModeEnabled: identical(
+              attackModeEnabled,
+              sdkOmittedValue,
+            )
+                ? this.attackModeEnabled
+                : attackModeEnabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled?,
+            attackModeUpdatedAt: identical(
+              attackModeUpdatedAt,
+              sdkOmittedValue,
+            )
+                ? this.attackModeUpdatedAt
+                : attackModeUpdatedAt as double?,
+            botIdEnabled: identical(
+              botIdEnabled,
+              sdkOmittedValue,
+            )
+                ? this.botIdEnabled
+                : botIdEnabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled?,
+            firewallBypassIps: identical(
+              firewallBypassIps,
+              sdkOmittedValue,
+            )
+                ? this.firewallBypassIps
+                : firewallBypassIps as List<String>?,
+            firewallConfigVersion: identical(
+              firewallConfigVersion,
+              sdkOmittedValue,
+            )
+                ? this.firewallConfigVersion
+                : firewallConfigVersion as double?,
+            firewallEnabled: identical(
+              firewallEnabled,
+              sdkOmittedValue,
+            )
+                ? this.firewallEnabled
+                : firewallEnabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled?,
+            firewallSeawallEnabled: identical(
+              firewallSeawallEnabled,
+              sdkOmittedValue,
+            )
+                ? this.firewallSeawallEnabled
+                : firewallSeawallEnabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled?,
+            firewallUpdatedAt: identical(
+              firewallUpdatedAt,
+              sdkOmittedValue,
+            )
+                ? this.firewallUpdatedAt
+                : firewallUpdatedAt as double?,
+            ja3Enabled: identical(
+              ja3Enabled,
+              sdkOmittedValue,
+            )
+                ? this.ja3Enabled
+                : ja3Enabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled?,
+            ja4Enabled: identical(
+              ja4Enabled,
+              sdkOmittedValue,
+            )
+                ? this.ja4Enabled
+                : ja4Enabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled?,
+            logHeaders: identical(
+              logHeaders,
+              sdkOmittedValue,
+            )
+                ? this.logHeaders
+                : logHeaders
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders?,
+            managedRules: identical(
+              managedRules,
+              sdkOmittedValue,
+            )
+                ? this.managedRules
+                : managedRules
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules?,
+            pageIntegrityEnabled: identical(
+              pageIntegrityEnabled,
+              sdkOmittedValue,
+            )
+                ? this.pageIntegrityEnabled
+                : pageIntegrityEnabled
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled?,
+            rulesets: identical(
+              rulesets,
+              sdkOmittedValue,
+            )
+                ? this.rulesets
+                : rulesets as Map<String,
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue>?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity(
-    attackModeActiveUntil: (json['attackModeActiveUntil'] as num?)?.toDouble(),
-    attackModeEnabled: json['attackModeEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled.fromJson(json['attackModeEnabled'] as bool)
-      : null,
-    attackModeUpdatedAt: (json['attackModeUpdatedAt'] as num?)?.toDouble(),
-    botIdEnabled: json['botIdEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled.fromJson(json['botIdEnabled'] as bool)
-      : null,
-    firewallBypassIps: (json['firewallBypassIps'] as List?)?.map((e) => e as String).toList(),
-    firewallConfigVersion: (json['firewallConfigVersion'] as num?)?.toDouble(),
-    firewallEnabled: json['firewallEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled.fromJson(json['firewallEnabled'] as bool)
-      : null,
-    firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled.fromJson(json['firewallSeawallEnabled'] as bool)
-      : null,
-    firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
-    ja3Enabled: json['ja3Enabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled.fromJson(json['ja3Enabled'] as bool)
-      : null,
-    ja4Enabled: json['ja4Enabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled.fromJson(json['ja4Enabled'] as bool)
-      : null,
-    logHeaders: json['log_headers'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders.fromJson(json['log_headers'])
-      : null,
-    managedRules: json['managedRules'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules.fromJson(
-      json['managedRules'] as Map<String, dynamic>
-    ) : null,
-    pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled.fromJson(json['pageIntegrityEnabled'] as bool)
-      : null,
-    rulesets: json['rulesets'] == null ? null : Map<String, dynamic>.from(json['rulesets'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue.fromJson(value as Map<String, dynamic>),
-      )
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurity(
+            attackModeActiveUntil:
+                (json['attackModeActiveUntil'] as num?)?.toDouble(),
+            attackModeEnabled: json['attackModeEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityAttackModeEnabled
+                    .fromJson(json['attackModeEnabled'] as bool)
+                : null,
+            attackModeUpdatedAt:
+                (json['attackModeUpdatedAt'] as num?)?.toDouble(),
+            botIdEnabled: json['botIdEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityBotIdEnabled
+                    .fromJson(json['botIdEnabled'] as bool)
+                : null,
+            firewallBypassIps: (json['firewallBypassIps'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            firewallConfigVersion:
+                (json['firewallConfigVersion'] as num?)?.toDouble(),
+            firewallEnabled: json['firewallEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallEnabled
+                    .fromJson(json['firewallEnabled'] as bool)
+                : null,
+            firewallSeawallEnabled: json['firewallSeawallEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityFirewallSeawallEnabled
+                    .fromJson(json['firewallSeawallEnabled'] as bool)
+                : null,
+            firewallUpdatedAt: (json['firewallUpdatedAt'] as num?)?.toDouble(),
+            ja3Enabled: json['ja3Enabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa3Enabled
+                    .fromJson(json['ja3Enabled'] as bool)
+                : null,
+            ja4Enabled: json['ja4Enabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityJa4Enabled
+                    .fromJson(json['ja4Enabled'] as bool)
+                : null,
+            logHeaders: json['log_headers'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityLogHeaders
+                    .fromJson(json['log_headers'])
+                : null,
+            managedRules: json['managedRules'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityManagedRules
+                    .fromJson(json['managedRules'] as Map<String, dynamic>)
+                : null,
+            pageIntegrityEnabled: json['pageIntegrityEnabled'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityPageIntegrityEnabled
+                    .fromJson(json['pageIntegrityEnabled'] as bool)
+                : null,
+            rulesets: json['rulesets'] == null
+                ? null
+                : Map<String, dynamic>.from(json['rulesets'] as Map)
+                    .map((key, value) => MapEntry(
+                          key,
+                          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSecurityRulesetsValue
+                              .fromJson(value as Map<String, dynamic>),
+                        )),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (attackModeActiveUntil case final value?) 'attackModeActiveUntil': value,
-    if (attackModeEnabled case final value?) 'attackModeEnabled': value.toJson(),
-    if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
-    if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
-    if (firewallBypassIps case final value?) 'firewallBypassIps': value,
-    if (firewallConfigVersion case final value?) 'firewallConfigVersion': value,
-    if (firewallEnabled case final value?) 'firewallEnabled': value.toJson(),
-    if (firewallSeawallEnabled case final value?) 'firewallSeawallEnabled': value.toJson(),
-    if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
-    if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
-    if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
-    if (logHeaders case final value?) 'log_headers': value.toJson(),
-    if (managedRules case final value?) 'managedRules': value.toJson(),
-    if (pageIntegrityEnabled case final value?) 'pageIntegrityEnabled': value.toJson(),
-    if (rulesets case final value?) 'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
-  };
+        if (attackModeActiveUntil case final value?)
+          'attackModeActiveUntil': value,
+        if (attackModeEnabled case final value?)
+          'attackModeEnabled': value.toJson(),
+        if (attackModeUpdatedAt case final value?) 'attackModeUpdatedAt': value,
+        if (botIdEnabled case final value?) 'botIdEnabled': value.toJson(),
+        if (firewallBypassIps case final value?) 'firewallBypassIps': value,
+        if (firewallConfigVersion case final value?)
+          'firewallConfigVersion': value,
+        if (firewallEnabled case final value?)
+          'firewallEnabled': value.toJson(),
+        if (firewallSeawallEnabled case final value?)
+          'firewallSeawallEnabled': value.toJson(),
+        if (firewallUpdatedAt case final value?) 'firewallUpdatedAt': value,
+        if (ja3Enabled case final value?) 'ja3Enabled': value.toJson(),
+        if (ja4Enabled case final value?) 'ja4Enabled': value.toJson(),
+        if (logHeaders case final value?) 'log_headers': value.toJson(),
+        if (managedRules case final value?) 'managedRules': value.toJson(),
+        if (pageIntegrityEnabled case final value?)
+          'pageIntegrityEnabled': value.toJson(),
+        if (rulesets case final value?)
+          'rulesets': value.map((key, value) => MapEntry(key, value.toJson())),
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights implements SdkJsonModel {
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights
+    implements SdkJsonModel {
   final double? canceledAt;
+
   /// When the first free (not Speed Insights Plus) production data point was observed, in ms. Set once by
   /// subscriber-analytics-events; projects that already had data before this field shipped get it backfilled on their
   /// next batch, so it reads "first free data point observed", not necessarily "first ever".
   final double? dataReceivedAt;
   final double? disabledAt;
   final double? enabledAt;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData? hasData;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData?
+      hasData;
   final String id;
   final double? paidAt;
 
@@ -562,17 +727,20 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeed
     this.paidAt,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights Function({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights
+      Function({
     double? canceledAt,
     double? dataReceivedAt,
     double? disabledAt,
     double? enabledAt,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData? hasData,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData?
+        hasData,
     String id,
     double? paidAt,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights
+      _copyWith({
     Object? canceledAt = sdkOmittedValue,
     Object? dataReceivedAt = sdkOmittedValue,
     Object? disabledAt = sdkOmittedValue,
@@ -580,50 +748,70 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeed
     Object? hasData = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? paidAt = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights(
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    dataReceivedAt: identical(dataReceivedAt, sdkOmittedValue) ? this.dataReceivedAt : dataReceivedAt as double?,
-    disabledAt: identical(disabledAt, sdkOmittedValue) ? this.disabledAt : disabledAt as double?,
-    enabledAt: identical(enabledAt, sdkOmittedValue) ? this.enabledAt : enabledAt as double?,
-    hasData: identical(
-      hasData,
-      sdkOmittedValue,
-    )
-      ? this.hasData
-      : hasData as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    paidAt: identical(paidAt, sdkOmittedValue) ? this.paidAt : paidAt as double?,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights(
+            canceledAt: identical(canceledAt, sdkOmittedValue)
+                ? this.canceledAt
+                : canceledAt as double?,
+            dataReceivedAt: identical(dataReceivedAt, sdkOmittedValue)
+                ? this.dataReceivedAt
+                : dataReceivedAt as double?,
+            disabledAt: identical(disabledAt, sdkOmittedValue)
+                ? this.disabledAt
+                : disabledAt as double?,
+            enabledAt: identical(enabledAt, sdkOmittedValue)
+                ? this.enabledAt
+                : enabledAt as double?,
+            hasData: identical(
+              hasData,
+              sdkOmittedValue,
+            )
+                ? this.hasData
+                : hasData
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData?,
+            id: identical(id, sdkOmittedValue) ? this.id : id as String,
+            paidAt: identical(paidAt, sdkOmittedValue)
+                ? this.paidAt
+                : paidAt as double?,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights(
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    dataReceivedAt: (json['dataReceivedAt'] as num?)?.toDouble(),
-    disabledAt: (json['disabledAt'] as num?)?.toDouble(),
-    enabledAt: (json['enabledAt'] as num?)?.toDouble(),
-    hasData: json['hasData'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData.fromJson(json['hasData'] as bool)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    paidAt: (json['paidAt'] as num?)?.toDouble(),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsights(
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            dataReceivedAt: (json['dataReceivedAt'] as num?)?.toDouble(),
+            disabledAt: (json['disabledAt'] as num?)?.toDouble(),
+            enabledAt: (json['enabledAt'] as num?)?.toDouble(),
+            hasData: json['hasData'] != null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSpeedInsightsHasData
+                    .fromJson(json['hasData'] as bool)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            paidAt: (json['paidAt'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (dataReceivedAt case final value?) 'dataReceivedAt': value,
-    if (disabledAt case final value?) 'disabledAt': value,
-    if (enabledAt case final value?) 'enabledAt': value,
-    if (hasData case final value?) 'hasData': value.toJson(),
-    'id': id,
-    if (paidAt case final value?) 'paidAt': value,
-  };
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (dataReceivedAt case final value?) 'dataReceivedAt': value,
+        if (disabledAt case final value?) 'disabledAt': value,
+        if (enabledAt case final value?) 'enabledAt': value,
+        if (hasData case final value?) 'hasData': value.toJson(),
+        'id': id,
+        if (paidAt case final value?) 'paidAt': value,
+      };
 }
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom;
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType deploymentType;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?
+      april2026SecurityIncidentMigrationAppliedFrom;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom?
+      cve55182MigrationAppliedFrom;
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType
+      deploymentType;
 
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection({
     this.april2026SecurityIncidentMigrationAppliedFrom,
@@ -631,63 +819,81 @@ class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoPr
     required this.deploymentType,
   });
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom,
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType deploymentType,
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection
+      Function({
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?
+        april2026SecurityIncidentMigrationAppliedFrom,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom?
+        cve55182MigrationAppliedFrom,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType
+        deploymentType,
   }) get copyWith => _copyWith;
 
-  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection _copyWith({
+  ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection
+      _copyWith({
     Object? april2026SecurityIncidentMigrationAppliedFrom = sdkOmittedValue,
     Object? cve55182MigrationAppliedFrom = sdkOmittedValue,
     Object? deploymentType = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection(
-    april2026SecurityIncidentMigrationAppliedFrom: identical(
-      april2026SecurityIncidentMigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.april2026SecurityIncidentMigrationAppliedFrom
-      : april2026SecurityIncidentMigrationAppliedFrom as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?,
-    cve55182MigrationAppliedFrom: identical(
-      cve55182MigrationAppliedFrom,
-      sdkOmittedValue,
-    )
-      ? this.cve55182MigrationAppliedFrom
-      : cve55182MigrationAppliedFrom as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom?,
-    deploymentType: identical(
-      deploymentType,
-      sdkOmittedValue,
-    )
-      ? this.deploymentType
-      : deploymentType as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType,
-  );
+  }) =>
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection(
+            april2026SecurityIncidentMigrationAppliedFrom: identical(
+              april2026SecurityIncidentMigrationAppliedFrom,
+              sdkOmittedValue,
+            )
+                ? this.april2026SecurityIncidentMigrationAppliedFrom
+                : april2026SecurityIncidentMigrationAppliedFrom
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom?,
+            cve55182MigrationAppliedFrom: identical(
+              cve55182MigrationAppliedFrom,
+              sdkOmittedValue,
+            )
+                ? this.cve55182MigrationAppliedFrom
+                : cve55182MigrationAppliedFrom
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom?,
+            deploymentType: identical(
+              deploymentType,
+              sdkOmittedValue,
+            )
+                ? this.deploymentType
+                : deploymentType
+                    as ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType,
+          );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection(
-    april2026SecurityIncidentMigrationAppliedFrom: json[
-      'april2026SecurityIncidentMigrationAppliedFrom'
-    ] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom.fromJson(
-      json['april2026SecurityIncidentMigrationAppliedFrom'] as String
-    ) : null,
-    cve55182MigrationAppliedFrom: json['cve55182MigrationAppliedFrom'] != null
-      ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom.fromJson(
-      json['cve55182MigrationAppliedFrom'] as String
-    ) : null,
-    deploymentType: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType>(
-      json['deploymentType'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType.fromJson(json['deploymentType'] as String)
-        : null,
-      'deploymentType',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtection(
+            april2026SecurityIncidentMigrationAppliedFrom: json[
+                        'april2026SecurityIncidentMigrationAppliedFrom'] !=
+                    null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom
+                    .fromJson(
+                        json['april2026SecurityIncidentMigrationAppliedFrom']
+                            as String)
+                : null,
+            cve55182MigrationAppliedFrom: json[
+                        'cve55182MigrationAppliedFrom'] !=
+                    null
+                ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionCve55182MigrationAppliedFrom
+                    .fromJson(json['cve55182MigrationAppliedFrom'] as String)
+                : null,
+            deploymentType: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType>(
+              json['deploymentType'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemSsoProtectionDeploymentType
+                      .fromJson(json['deploymentType'] as String)
+                  : null,
+              'deploymentType',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (
-      april2026SecurityIncidentMigrationAppliedFrom case final value?
-    ) 'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
-    if (cve55182MigrationAppliedFrom case final value?) 'cve55182MigrationAppliedFrom': value.toJson(),
-    'deploymentType': deploymentType.toJson(),
-  };
+        if (april2026SecurityIncidentMigrationAppliedFrom case final value?)
+          'april2026SecurityIncidentMigrationAppliedFrom': value.toJson(),
+        if (cve55182MigrationAppliedFrom case final value?)
+          'cve55182MigrationAppliedFrom': value.toJson(),
+        'deploymentType': deploymentType.toJson(),
+      };
 }

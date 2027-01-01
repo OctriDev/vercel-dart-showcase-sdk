@@ -7,16 +7,23 @@ part of 'inline.dart';
 enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind {
   job;
 
-  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind fromJson(String value) {
+  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind
+      fromJson(String value) {
     switch (value) {
-      case 'job': return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind.job;
-      default: throw ArgumentError('Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind: $value');
+      case 'job':
+        return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind
+            .job;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind.job: return 'job';
+      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind
+            .job:
+        return 'job';
     }
   }
 
@@ -25,67 +32,88 @@ enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionJobKind {
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch {
-
   final bool value;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(this.value);
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch.fromJson(bool value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch.fromJson(
+          bool value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+          ._(value);
 
-  static const false_ = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(false);
-  static const true_ = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch._(true);
+  static const false_ =
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+          ._(false);
+  static const true_ =
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch && other.value == value;
+      other
+          is GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoFailIfNoMatch &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob._(this.value);
+  const GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob._(value);
+  factory GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob._(
+          value);
 
-  static const turborepo = GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob._('Turborepo');
+  static const turborepo =
+      GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob._(
+          'Turborepo');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob && other.value == value;
+      other
+          is GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoJob &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind {
   turborepo;
 
-  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind fromJson(String value) {
+  static GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind
+      fromJson(String value) {
     switch (value) {
-      case 'turborepo': return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind.turborepo;
-      default: throw ArgumentError(
-        'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind: $value'
-      );
+      case 'turborepo':
+        return GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind
+            .turborepo;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind.turborepo: return 'turborepo';
+      case GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind
+            .turborepo:
+        return 'turborepo';
     }
   }
 
@@ -96,16 +124,22 @@ enum GetDeploymentCheckRunResponseWithCheckIdSourceApiSelectionTurborepoKind {
 enum GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin {
   config;
 
-  static GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin fromJson(String value) {
+  static GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin fromJson(
+      String value) {
     switch (value) {
-      case 'config': return GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin.config;
-      default: throw ArgumentError('Unknown GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin: $value');
+      case 'config':
+        return GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin
+            .config;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin.config: return 'config';
+      case GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin.config:
+        return 'config';
     }
   }
 
@@ -114,41 +148,53 @@ enum GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigOrigin {
 }
 
 final class GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind._(this.value);
+  const GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind._(value);
+  factory GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind._(value);
 
-  static const vercelCi = GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind._('vercel-ci');
+  static const vercelCi =
+      GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind._(
+          'vercel-ci');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind && other.value == value;
+      other is GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin {
   platform;
 
-  static GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin fromJson(String value) {
+  static GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin
+      fromJson(String value) {
     switch (value) {
-      case 'platform': return GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin.platform;
-      default: throw ArgumentError('Unknown GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin: $value');
+      case 'platform':
+        return GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin
+            .platform;
+      default:
+        throw ArgumentError(
+            'Unknown GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin.platform: return 'platform';
+      case GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin
+            .platform:
+        return 'platform';
     }
   }
 
@@ -157,134 +203,171 @@ enum GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformOrigin {
 }
 
 final class GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind {
-
   final String value;
 
-  const GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind._(this.value);
+  const GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind._(
+      this.value);
 
-  factory GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind.fromJson(String value) =>
-    GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind._(value);
+  factory GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind.fromJson(
+          String value) =>
+      GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind._(value);
 
-  static const vercelCiSentinel = GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind._('vercel-ci-sentinel');
+  static const vercelCiSentinel =
+      GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind._(
+          'vercel-ci-sentinel');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind && other.value == value;
+      other
+          is GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformSubKind &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache {
-
   final String value;
 
-  const GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._(this.value);
+  const GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._(
+      this.value);
 
-  factory GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache.fromJson(String value) =>
-    GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._(value);
+  factory GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache.fromJson(
+          String value) =>
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._(value);
 
-  static const bypass = GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('BYPASS');
-  static const hit = GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('HIT');
-  static const miss = GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('MISS');
-  static const prerender = GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('PRERENDER');
-  static const revalidated = GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('REVALIDATED');
-  static const stale = GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('STALE');
+  static const bypass =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('BYPASS');
+  static const hit =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('HIT');
+  static const miss =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('MISS');
+  static const prerender =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._(
+          'PRERENDER');
+  static const revalidated =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._(
+          'REVALIDATED');
+  static const stale =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache._('STALE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache && other.value == value;
+      other is GetDeploymentEventsResponseWithPayloadPayloadProxyVercelCache &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction {
-
   final String value;
 
-  const GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._(this.value);
+  const GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._(
+      this.value);
 
-  factory GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction.fromJson(String value) =>
-    GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._(value);
+  factory GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction.fromJson(
+          String value) =>
+      GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._(value);
 
-  static const bypass = GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('bypass');
-  static const challenge = GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('challenge');
-  static const deny = GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('deny');
-  static const log = GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('log');
-  static const rateLimit = GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('rate_limit');
+  static const bypass =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('bypass');
+  static const challenge =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._(
+          'challenge');
+  static const deny =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('deny');
+  static const log =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._('log');
+  static const rateLimit =
+      GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction._(
+          'rate_limit');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction && other.value == value;
+      other is GetDeploymentEventsResponseWithPayloadPayloadProxyWafAction &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentEventsResponseWithPayloadType {
-
   final String value;
 
   const GetDeploymentEventsResponseWithPayloadType._(this.value);
 
   factory GetDeploymentEventsResponseWithPayloadType.fromJson(String value) =>
-    GetDeploymentEventsResponseWithPayloadType._(value);
+      GetDeploymentEventsResponseWithPayloadType._(value);
 
-  static const command = GetDeploymentEventsResponseWithPayloadType._('command');
-  static const delimiter = GetDeploymentEventsResponseWithPayloadType._('delimiter');
-  static const deploymentState = GetDeploymentEventsResponseWithPayloadType._('deployment-state');
-  static const edgeFunctionInvocation = GetDeploymentEventsResponseWithPayloadType._('edge-function-invocation');
+  static const command =
+      GetDeploymentEventsResponseWithPayloadType._('command');
+  static const delimiter =
+      GetDeploymentEventsResponseWithPayloadType._('delimiter');
+  static const deploymentState =
+      GetDeploymentEventsResponseWithPayloadType._('deployment-state');
+  static const edgeFunctionInvocation =
+      GetDeploymentEventsResponseWithPayloadType._('edge-function-invocation');
   static const exit = GetDeploymentEventsResponseWithPayloadType._('exit');
   static const fatal = GetDeploymentEventsResponseWithPayloadType._('fatal');
   static const metric = GetDeploymentEventsResponseWithPayloadType._('metric');
-  static const middleware = GetDeploymentEventsResponseWithPayloadType._('middleware');
-  static const middlewareInvocation = GetDeploymentEventsResponseWithPayloadType._('middleware-invocation');
+  static const middleware =
+      GetDeploymentEventsResponseWithPayloadType._('middleware');
+  static const middlewareInvocation =
+      GetDeploymentEventsResponseWithPayloadType._('middleware-invocation');
   static const report = GetDeploymentEventsResponseWithPayloadType._('report');
   static const stderr = GetDeploymentEventsResponseWithPayloadType._('stderr');
   static const stdout = GetDeploymentEventsResponseWithPayloadType._('stdout');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is GetDeploymentEventsResponseWithPayloadType && other.value == value;
+  bool operator ==(Object other) =>
+      other is GetDeploymentEventsResponseWithPayloadType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class GetDeploymentEventsResponseWithIdLevel {
-
   final String value;
 
   const GetDeploymentEventsResponseWithIdLevel._(this.value);
 
   factory GetDeploymentEventsResponseWithIdLevel.fromJson(String value) =>
-    GetDeploymentEventsResponseWithIdLevel._(value);
+      GetDeploymentEventsResponseWithIdLevel._(value);
 
   static const error = GetDeploymentEventsResponseWithIdLevel._('error');
   static const warning = GetDeploymentEventsResponseWithIdLevel._('warning');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is GetDeploymentEventsResponseWithIdLevel && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is GetDeploymentEventsResponseWithIdLevel && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

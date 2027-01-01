@@ -6,290 +6,372 @@ part of 'inline.dart';
 // Inline operation models
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
 final class AuthUserResourceConfigBuildEntitlementsEnhancedBuilds {
-
   final bool value;
 
   const AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(this.value);
 
-  factory AuthUserResourceConfigBuildEntitlementsEnhancedBuilds.fromJson(bool value) =>
-    AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(value);
+  factory AuthUserResourceConfigBuildEntitlementsEnhancedBuilds.fromJson(
+          bool value) =>
+      AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(value);
 
-  static const false_ = AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(false);
-  static const true_ = AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(true);
+  static const false_ =
+      AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(false);
+  static const true_ =
+      AuthUserResourceConfigBuildEntitlementsEnhancedBuilds._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is AuthUserResourceConfigBuildEntitlementsEnhancedBuilds && other.value == value;
+      other is AuthUserResourceConfigBuildEntitlementsEnhancedBuilds &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
 final class AuthUserResourceConfigBuildQueueConfiguration {
-
   final String value;
 
   const AuthUserResourceConfigBuildQueueConfiguration._(this.value);
 
-  factory AuthUserResourceConfigBuildQueueConfiguration.fromJson(String value) =>
-    AuthUserResourceConfigBuildQueueConfiguration._(value);
+  factory AuthUserResourceConfigBuildQueueConfiguration.fromJson(
+          String value) =>
+      AuthUserResourceConfigBuildQueueConfiguration._(value);
 
-  static const skipNamespaceQueue = AuthUserResourceConfigBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
-  static const waitForNamespaceQueue = AuthUserResourceConfigBuildQueueConfiguration._('WAIT_FOR_NAMESPACE_QUEUE');
+  static const skipNamespaceQueue =
+      AuthUserResourceConfigBuildQueueConfiguration._('SKIP_NAMESPACE_QUEUE');
+  static const waitForNamespaceQueue =
+      AuthUserResourceConfigBuildQueueConfiguration._(
+          'WAIT_FOR_NAMESPACE_QUEUE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AuthUserResourceConfigBuildQueueConfiguration && other.value == value;
+  bool operator ==(Object other) =>
+      other is AuthUserResourceConfigBuildQueueConfiguration &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
 final class AuthUserResourceConfigElasticConcurrencyEnabled {
-
   final bool value;
 
   const AuthUserResourceConfigElasticConcurrencyEnabled._(this.value);
 
-  factory AuthUserResourceConfigElasticConcurrencyEnabled.fromJson(bool value) =>
-    AuthUserResourceConfigElasticConcurrencyEnabled._(value);
+  factory AuthUserResourceConfigElasticConcurrencyEnabled.fromJson(
+          bool value) =>
+      AuthUserResourceConfigElasticConcurrencyEnabled._(value);
 
-  static const false_ = AuthUserResourceConfigElasticConcurrencyEnabled._(false);
+  static const false_ =
+      AuthUserResourceConfigElasticConcurrencyEnabled._(false);
   static const true_ = AuthUserResourceConfigElasticConcurrencyEnabled._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AuthUserResourceConfigElasticConcurrencyEnabled && other.value == value;
+  bool operator ==(Object other) =>
+      other is AuthUserResourceConfigElasticConcurrencyEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
 final class AuthUserResourceConfigFlagsExplorerUnlimitedOverrides {
-
   final bool value;
 
   const AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(this.value);
 
-  factory AuthUserResourceConfigFlagsExplorerUnlimitedOverrides.fromJson(bool value) =>
-    AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(value);
+  factory AuthUserResourceConfigFlagsExplorerUnlimitedOverrides.fromJson(
+          bool value) =>
+      AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(value);
 
-  static const false_ = AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(false);
-  static const true_ = AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(true);
+  static const false_ =
+      AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(false);
+  static const true_ =
+      AuthUserResourceConfigFlagsExplorerUnlimitedOverrides._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is AuthUserResourceConfigFlagsExplorerUnlimitedOverrides && other.value == value;
+      other is AuthUserResourceConfigFlagsExplorerUnlimitedOverrides &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Enterprise Managed User joined the current team through the Update Account flow and should see its
 /// welcome experience.
 final class AuthUserShouldShowEnterpriseManagedWelcome {
-
   final bool value;
 
   const AuthUserShouldShowEnterpriseManagedWelcome._(this.value);
 
   factory AuthUserShouldShowEnterpriseManagedWelcome.fromJson(bool value) =>
-    AuthUserShouldShowEnterpriseManagedWelcome._(value);
+      AuthUserShouldShowEnterpriseManagedWelcome._(value);
 
   static const false_ = AuthUserShouldShowEnterpriseManagedWelcome._(false);
   static const true_ = AuthUserShouldShowEnterpriseManagedWelcome._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AuthUserShouldShowEnterpriseManagedWelcome && other.value == value;
+  bool operator ==(Object other) =>
+      other is AuthUserShouldShowEnterpriseManagedWelcome &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AuthUserSoftBlockBlockedDueToOverageType {
-
   final String value;
 
   const AuthUserSoftBlockBlockedDueToOverageType._(this.value);
 
   factory AuthUserSoftBlockBlockedDueToOverageType.fromJson(String value) =>
-    AuthUserSoftBlockBlockedDueToOverageType._(value);
+      AuthUserSoftBlockBlockedDueToOverageType._(value);
 
-  static const analyticsusage = AuthUserSoftBlockBlockedDueToOverageType._('analyticsUsage');
-  static const artifacts = AuthUserSoftBlockBlockedDueToOverageType._('artifacts');
-  static const bandwidth = AuthUserSoftBlockBlockedDueToOverageType._('bandwidth');
-  static const blobdatatransfer = AuthUserSoftBlockBlockedDueToOverageType._('blobDataTransfer');
-  static const blobtotaladvancedrequests = AuthUserSoftBlockBlockedDueToOverageType._('blobTotalAdvancedRequests');
-  static const blobtotalavgsizeinbytes = AuthUserSoftBlockBlockedDueToOverageType._('blobTotalAvgSizeInBytes');
+  static const analyticsusage =
+      AuthUserSoftBlockBlockedDueToOverageType._('analyticsUsage');
+  static const artifacts =
+      AuthUserSoftBlockBlockedDueToOverageType._('artifacts');
+  static const bandwidth =
+      AuthUserSoftBlockBlockedDueToOverageType._('bandwidth');
+  static const blobdatatransfer =
+      AuthUserSoftBlockBlockedDueToOverageType._('blobDataTransfer');
+  static const blobtotaladvancedrequests =
+      AuthUserSoftBlockBlockedDueToOverageType._('blobTotalAdvancedRequests');
+  static const blobtotalavgsizeinbytes =
+      AuthUserSoftBlockBlockedDueToOverageType._('blobTotalAvgSizeInBytes');
   static const blobtotalgetresponseobjectsizeinbytes =
-    AuthUserSoftBlockBlockedDueToOverageType._('blobTotalGetResponseObjectSizeInBytes');
-  static const blobtotalsimplerequests = AuthUserSoftBlockBlockedDueToOverageType._('blobTotalSimpleRequests');
-  static const connectdatatransfer = AuthUserSoftBlockBlockedDueToOverageType._('connectDataTransfer');
-  static const datacacheread = AuthUserSoftBlockBlockedDueToOverageType._('dataCacheRead');
-  static const datacachewrite = AuthUserSoftBlockBlockedDueToOverageType._('dataCacheWrite');
-  static const edgeconfigread = AuthUserSoftBlockBlockedDueToOverageType._('edgeConfigRead');
-  static const edgeconfigwrite = AuthUserSoftBlockBlockedDueToOverageType._('edgeConfigWrite');
-  static const edgefunctionexecutionunits = AuthUserSoftBlockBlockedDueToOverageType._('edgeFunctionExecutionUnits');
-  static const edgemiddlewareinvocations = AuthUserSoftBlockBlockedDueToOverageType._('edgeMiddlewareInvocations');
-  static const edgerequest = AuthUserSoftBlockBlockedDueToOverageType._('edgeRequest');
+      AuthUserSoftBlockBlockedDueToOverageType._(
+          'blobTotalGetResponseObjectSizeInBytes');
+  static const blobtotalsimplerequests =
+      AuthUserSoftBlockBlockedDueToOverageType._('blobTotalSimpleRequests');
+  static const connectdatatransfer =
+      AuthUserSoftBlockBlockedDueToOverageType._('connectDataTransfer');
+  static const datacacheread =
+      AuthUserSoftBlockBlockedDueToOverageType._('dataCacheRead');
+  static const datacachewrite =
+      AuthUserSoftBlockBlockedDueToOverageType._('dataCacheWrite');
+  static const edgeconfigread =
+      AuthUserSoftBlockBlockedDueToOverageType._('edgeConfigRead');
+  static const edgeconfigwrite =
+      AuthUserSoftBlockBlockedDueToOverageType._('edgeConfigWrite');
+  static const edgefunctionexecutionunits =
+      AuthUserSoftBlockBlockedDueToOverageType._('edgeFunctionExecutionUnits');
+  static const edgemiddlewareinvocations =
+      AuthUserSoftBlockBlockedDueToOverageType._('edgeMiddlewareInvocations');
+  static const edgerequest =
+      AuthUserSoftBlockBlockedDueToOverageType._('edgeRequest');
   static const edgerequestadditionalcpuduration =
-    AuthUserSoftBlockBlockedDueToOverageType._('edgeRequestAdditionalCpuDuration');
+      AuthUserSoftBlockBlockedDueToOverageType._(
+          'edgeRequestAdditionalCpuDuration');
   static const elasticconcurrencybuildslots =
-    AuthUserSoftBlockBlockedDueToOverageType._('elasticConcurrencyBuildSlots');
-  static const fastdatatransfer = AuthUserSoftBlockBlockedDueToOverageType._('fastDataTransfer');
-  static const fastorigintransfer = AuthUserSoftBlockBlockedDueToOverageType._('fastOriginTransfer');
-  static const fluidcpuduration = AuthUserSoftBlockBlockedDueToOverageType._('fluidCpuDuration');
-  static const fluidduration = AuthUserSoftBlockBlockedDueToOverageType._('fluidDuration');
-  static const functionduration = AuthUserSoftBlockBlockedDueToOverageType._('functionDuration');
-  static const functioninvocation = AuthUserSoftBlockBlockedDueToOverageType._('functionInvocation');
-  static const imageoptimizationcacheread = AuthUserSoftBlockBlockedDueToOverageType._('imageOptimizationCacheRead');
-  static const imageoptimizationcachewrite = AuthUserSoftBlockBlockedDueToOverageType._('imageOptimizationCacheWrite');
+      AuthUserSoftBlockBlockedDueToOverageType._(
+          'elasticConcurrencyBuildSlots');
+  static const fastdatatransfer =
+      AuthUserSoftBlockBlockedDueToOverageType._('fastDataTransfer');
+  static const fastorigintransfer =
+      AuthUserSoftBlockBlockedDueToOverageType._('fastOriginTransfer');
+  static const fluidcpuduration =
+      AuthUserSoftBlockBlockedDueToOverageType._('fluidCpuDuration');
+  static const fluidduration =
+      AuthUserSoftBlockBlockedDueToOverageType._('fluidDuration');
+  static const functionduration =
+      AuthUserSoftBlockBlockedDueToOverageType._('functionDuration');
+  static const functioninvocation =
+      AuthUserSoftBlockBlockedDueToOverageType._('functionInvocation');
+  static const imageoptimizationcacheread =
+      AuthUserSoftBlockBlockedDueToOverageType._('imageOptimizationCacheRead');
+  static const imageoptimizationcachewrite =
+      AuthUserSoftBlockBlockedDueToOverageType._('imageOptimizationCacheWrite');
   static const imageoptimizationtransformation =
-    AuthUserSoftBlockBlockedDueToOverageType._('imageOptimizationTransformation');
-  static const logdrainsvolume = AuthUserSoftBlockBlockedDueToOverageType._('logDrainsVolume');
-  static const monitoringmetric = AuthUserSoftBlockBlockedDueToOverageType._('monitoringMetric');
-  static const observabilityevent = AuthUserSoftBlockBlockedDueToOverageType._('observabilityEvent');
-  static const ondemandconcurrencyminutes = AuthUserSoftBlockBlockedDueToOverageType._('onDemandConcurrencyMinutes');
-  static const runtimecacheread = AuthUserSoftBlockBlockedDueToOverageType._('runtimeCacheRead');
-  static const runtimecachewrite = AuthUserSoftBlockBlockedDueToOverageType._('runtimeCacheWrite');
-  static const serverlessfunctionexecution = AuthUserSoftBlockBlockedDueToOverageType._('serverlessFunctionExecution');
-  static const sourceimages = AuthUserSoftBlockBlockedDueToOverageType._('sourceImages');
-  static const wafowaspexcessbytes = AuthUserSoftBlockBlockedDueToOverageType._('wafOwaspExcessBytes');
-  static const wafowasprequests = AuthUserSoftBlockBlockedDueToOverageType._('wafOwaspRequests');
-  static const wafratelimitrequest = AuthUserSoftBlockBlockedDueToOverageType._('wafRateLimitRequest');
-  static const webanalyticsevent = AuthUserSoftBlockBlockedDueToOverageType._('webAnalyticsEvent');
+      AuthUserSoftBlockBlockedDueToOverageType._(
+          'imageOptimizationTransformation');
+  static const logdrainsvolume =
+      AuthUserSoftBlockBlockedDueToOverageType._('logDrainsVolume');
+  static const monitoringmetric =
+      AuthUserSoftBlockBlockedDueToOverageType._('monitoringMetric');
+  static const observabilityevent =
+      AuthUserSoftBlockBlockedDueToOverageType._('observabilityEvent');
+  static const ondemandconcurrencyminutes =
+      AuthUserSoftBlockBlockedDueToOverageType._('onDemandConcurrencyMinutes');
+  static const runtimecacheread =
+      AuthUserSoftBlockBlockedDueToOverageType._('runtimeCacheRead');
+  static const runtimecachewrite =
+      AuthUserSoftBlockBlockedDueToOverageType._('runtimeCacheWrite');
+  static const serverlessfunctionexecution =
+      AuthUserSoftBlockBlockedDueToOverageType._('serverlessFunctionExecution');
+  static const sourceimages =
+      AuthUserSoftBlockBlockedDueToOverageType._('sourceImages');
+  static const wafowaspexcessbytes =
+      AuthUserSoftBlockBlockedDueToOverageType._('wafOwaspExcessBytes');
+  static const wafowasprequests =
+      AuthUserSoftBlockBlockedDueToOverageType._('wafOwaspRequests');
+  static const wafratelimitrequest =
+      AuthUserSoftBlockBlockedDueToOverageType._('wafRateLimitRequest');
+  static const webanalyticsevent =
+      AuthUserSoftBlockBlockedDueToOverageType._('webAnalyticsEvent');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthUserSoftBlockBlockedDueToOverageType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthUserSoftBlockBlockedDueToOverageType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class AuthUserSoftBlockReason {
-
   final String value;
 
   const AuthUserSoftBlockReason._(this.value);
 
-  factory AuthUserSoftBlockReason.fromJson(String value) => AuthUserSoftBlockReason._(value);
+  factory AuthUserSoftBlockReason.fromJson(String value) =>
+      AuthUserSoftBlockReason._(value);
 
-  static const blockedForPlatformAbuse = AuthUserSoftBlockReason._('BLOCKED_FOR_PLATFORM_ABUSE');
-  static const domainOwnerDeletionRequest = AuthUserSoftBlockReason._('DOMAIN_OWNER_DELETION_REQUEST');
-  static const enterpriseTrialEnded = AuthUserSoftBlockReason._('ENTERPRISE_TRIAL_ENDED');
-  static const enterpriseUnpaidInvoice = AuthUserSoftBlockReason._('ENTERPRISE_UNPAID_INVOICE');
-  static const exposureCapExceeded = AuthUserSoftBlockReason._('EXPOSURE_CAP_EXCEEDED');
-  static const fairUseLimitsExceeded = AuthUserSoftBlockReason._('FAIR_USE_LIMITS_EXCEEDED');
-  static const subscriptionCanceled = AuthUserSoftBlockReason._('SUBSCRIPTION_CANCELED');
-  static const subscriptionExpired = AuthUserSoftBlockReason._('SUBSCRIPTION_EXPIRED');
+  static const blockedForPlatformAbuse =
+      AuthUserSoftBlockReason._('BLOCKED_FOR_PLATFORM_ABUSE');
+  static const domainOwnerDeletionRequest =
+      AuthUserSoftBlockReason._('DOMAIN_OWNER_DELETION_REQUEST');
+  static const enterpriseTrialEnded =
+      AuthUserSoftBlockReason._('ENTERPRISE_TRIAL_ENDED');
+  static const enterpriseUnpaidInvoice =
+      AuthUserSoftBlockReason._('ENTERPRISE_UNPAID_INVOICE');
+  static const exposureCapExceeded =
+      AuthUserSoftBlockReason._('EXPOSURE_CAP_EXCEEDED');
+  static const fairUseLimitsExceeded =
+      AuthUserSoftBlockReason._('FAIR_USE_LIMITS_EXCEEDED');
+  static const subscriptionCanceled =
+      AuthUserSoftBlockReason._('SUBSCRIPTION_CANCELED');
+  static const subscriptionExpired =
+      AuthUserSoftBlockReason._('SUBSCRIPTION_EXPIRED');
   static const unpaidInvoice = AuthUserSoftBlockReason._('UNPAID_INVOICE');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthUserSoftBlockReason && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthUserSoftBlockReason && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Indicates whether the user is managed by an enterprise.
 final class AuthUserLimitedIsEnterpriseManaged {
-
   final bool value;
 
   const AuthUserLimitedIsEnterpriseManaged._(this.value);
 
-  factory AuthUserLimitedIsEnterpriseManaged.fromJson(bool value) => AuthUserLimitedIsEnterpriseManaged._(value);
+  factory AuthUserLimitedIsEnterpriseManaged.fromJson(bool value) =>
+      AuthUserLimitedIsEnterpriseManaged._(value);
 
   static const false_ = AuthUserLimitedIsEnterpriseManaged._(false);
   static const true_ = AuthUserLimitedIsEnterpriseManaged._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthUserLimitedIsEnterpriseManaged && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthUserLimitedIsEnterpriseManaged && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Property indicating that this User data contains only limited information, due to the authentication token missing
 /// privileges to read the full User data. Re-login with email, GitHub, GitLab or Bitbucket in order to upgrade the
 /// authentication token with the necessary privileges.
 final class AuthUserLimitedLimited {
-
   final bool value;
 
   const AuthUserLimitedLimited._(this.value);
 
-  factory AuthUserLimitedLimited.fromJson(bool value) => AuthUserLimitedLimited._(value);
+  factory AuthUserLimitedLimited.fromJson(bool value) =>
+      AuthUserLimitedLimited._(value);
 
   static const true_ = AuthUserLimitedLimited._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is AuthUserLimitedLimited && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is AuthUserLimitedLimited && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// Whether the Enterprise Managed User joined the current team through the Update Account flow and should see its
 /// welcome experience.
 final class AuthUserLimitedShouldShowEnterpriseManagedWelcome {
-
   final bool value;
 
   const AuthUserLimitedShouldShowEnterpriseManagedWelcome._(this.value);
 
-  factory AuthUserLimitedShouldShowEnterpriseManagedWelcome.fromJson(bool value) =>
-    AuthUserLimitedShouldShowEnterpriseManagedWelcome._(value);
+  factory AuthUserLimitedShouldShowEnterpriseManagedWelcome.fromJson(
+          bool value) =>
+      AuthUserLimitedShouldShowEnterpriseManagedWelcome._(value);
 
-  static const false_ = AuthUserLimitedShouldShowEnterpriseManagedWelcome._(false);
-  static const true_ = AuthUserLimitedShouldShowEnterpriseManagedWelcome._(true);
+  static const false_ =
+      AuthUserLimitedShouldShowEnterpriseManagedWelcome._(false);
+  static const true_ =
+      AuthUserLimitedShouldShowEnterpriseManagedWelcome._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is AuthUserLimitedShouldShowEnterpriseManagedWelcome && other.value == value;
+  bool operator ==(Object other) =>
+      other is AuthUserLimitedShouldShowEnterpriseManagedWelcome &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class BadRequestCode {
-
   final String value;
 
   const BadRequestCode._(this.value);
@@ -300,10 +382,13 @@ final class BadRequestCode {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is BadRequestCode && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is BadRequestCode && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

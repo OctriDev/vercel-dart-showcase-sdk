@@ -3,35 +3,40 @@
 
 part of 'projects_list_projects_response.dart';
 
-sealed class ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders extends SdkUnion {
+sealed class ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders
+    extends SdkUnion {
   const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders();
-  factory ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders.fromJson(Object? json) {
+  factory ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders.fromJson(
+      Object? json) {
     if (json is List) {
       return ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
     try {
       return ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPresetModel(
-        ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset.fromJson(json as String)
-      );
+          ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders"
-    );
+        "No variant matched for ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders");
   }
 }
 
 final class ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersList
-  extends ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders {
+    extends ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders {
   final List<String> value;
-  const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersList(this.value);
-  @override Object? toJson() => value;
+  const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPresetModel
-  extends ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders {
-  final ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset value;
-  const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeaders {
+  final ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPreset
+      value;
+  const ListProjectsResponseItemSecurityFirewallRoutesItemMitigateLogHeadersPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

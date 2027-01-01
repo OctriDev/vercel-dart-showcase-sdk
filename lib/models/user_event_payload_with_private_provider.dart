@@ -9,40 +9,50 @@ class UserEventPayloadWithPrivateProvider implements SdkJsonModel {
 
   const UserEventPayloadWithPrivateProvider({required this.privateProvider});
 
-  UserEventPayloadWithPrivateProvider Function({
-    UserEventPayloadWithPrivateProviderPrivateProvider privateProvider
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithPrivateProvider Function(
+          {UserEventPayloadWithPrivateProviderPrivateProvider privateProvider})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithPrivateProvider _copyWith({
-    Object? privateProvider = sdkOmittedValue
-  }) => UserEventPayloadWithPrivateProvider(
-    privateProvider: identical(
-      privateProvider,
-      sdkOmittedValue,
-    ) ? this.privateProvider : privateProvider as UserEventPayloadWithPrivateProviderPrivateProvider,
-  );
+  UserEventPayloadWithPrivateProvider _copyWith(
+          {Object? privateProvider = sdkOmittedValue}) =>
+      UserEventPayloadWithPrivateProvider(
+        privateProvider: identical(
+          privateProvider,
+          sdkOmittedValue,
+        )
+            ? this.privateProvider
+            : privateProvider
+                as UserEventPayloadWithPrivateProviderPrivateProvider,
+      );
 
-  factory UserEventPayloadWithPrivateProvider.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPrivateProvider(
-    privateProvider: sdkRequired<UserEventPayloadWithPrivateProviderPrivateProvider>(
-      json['privateProvider'] != null ? UserEventPayloadWithPrivateProviderPrivateProvider.fromJson(
-        json['privateProvider'] as Map<String, dynamic>
-      ) : null,
-      'privateProvider',
-    ),
-  ), json);
+  factory UserEventPayloadWithPrivateProvider.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithPrivateProvider(
+            privateProvider:
+                sdkRequired<UserEventPayloadWithPrivateProviderPrivateProvider>(
+              json['privateProvider'] != null
+                  ? UserEventPayloadWithPrivateProviderPrivateProvider.fromJson(
+                      json['privateProvider'] as Map<String, dynamic>)
+                  : null,
+              'privateProvider',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'privateProvider': privateProvider.toJson(),
-  };
+        'privateProvider': privateProvider.toJson(),
+      };
 }
 
-class UserEventPayloadWithModerationPolicyCountPiiRedaction implements SdkJsonModel {
+class UserEventPayloadWithModerationPolicyCountPiiRedaction
+    implements SdkJsonModel {
   final UserEventPayloadWithModerationPolicyCountPiiRedactionFrom from;
   final UserEventPayloadWithModerationPolicyCountPiiRedactionTo to;
 
-  const UserEventPayloadWithModerationPolicyCountPiiRedaction({required this.from, required this.to});
+  const UserEventPayloadWithModerationPolicyCountPiiRedaction(
+      {required this.from, required this.to});
 
   UserEventPayloadWithModerationPolicyCountPiiRedaction Function({
     UserEventPayloadWithModerationPolicyCountPiiRedactionFrom from,
@@ -52,33 +62,47 @@ class UserEventPayloadWithModerationPolicyCountPiiRedaction implements SdkJsonMo
   UserEventPayloadWithModerationPolicyCountPiiRedaction _copyWith({
     Object? from = sdkOmittedValue,
     Object? to = sdkOmittedValue,
-  }) => UserEventPayloadWithModerationPolicyCountPiiRedaction(
-    from: identical(
-      from,
-      sdkOmittedValue,
-    ) ? this.from : from as UserEventPayloadWithModerationPolicyCountPiiRedactionFrom,
-    to: identical(to, sdkOmittedValue) ? this.to : to as UserEventPayloadWithModerationPolicyCountPiiRedactionTo,
-  );
+  }) =>
+      UserEventPayloadWithModerationPolicyCountPiiRedaction(
+        from: identical(
+          from,
+          sdkOmittedValue,
+        )
+            ? this.from
+            : from as UserEventPayloadWithModerationPolicyCountPiiRedactionFrom,
+        to: identical(to, sdkOmittedValue)
+            ? this.to
+            : to as UserEventPayloadWithModerationPolicyCountPiiRedactionTo,
+      );
 
-  factory UserEventPayloadWithModerationPolicyCountPiiRedaction.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithModerationPolicyCountPiiRedaction(
-    from: sdkRequired<UserEventPayloadWithModerationPolicyCountPiiRedactionFrom>(
-      json['from'] != null
-        ? UserEventPayloadWithModerationPolicyCountPiiRedactionFrom.fromJson(json['from'] as bool)
-        : null,
-      'from',
-    ),
-    to: sdkRequired<UserEventPayloadWithModerationPolicyCountPiiRedactionTo>(
-      json['to'] != null ? UserEventPayloadWithModerationPolicyCountPiiRedactionTo.fromJson(json['to'] as bool) : null,
-      'to',
-    ),
-  ), json);
+  factory UserEventPayloadWithModerationPolicyCountPiiRedaction.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithModerationPolicyCountPiiRedaction(
+            from: sdkRequired<
+                UserEventPayloadWithModerationPolicyCountPiiRedactionFrom>(
+              json['from'] != null
+                  ? UserEventPayloadWithModerationPolicyCountPiiRedactionFrom
+                      .fromJson(json['from'] as bool)
+                  : null,
+              'from',
+            ),
+            to: sdkRequired<
+                UserEventPayloadWithModerationPolicyCountPiiRedactionTo>(
+              json['to'] != null
+                  ? UserEventPayloadWithModerationPolicyCountPiiRedactionTo
+                      .fromJson(json['to'] as bool)
+                  : null,
+              'to',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'from': from.toJson(),
-    'to': to.toJson(),
-  };
+        'from': from.toJson(),
+        'to': to.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -111,60 +135,83 @@ class UserEventPayloadWithModerationPolicyCount implements SdkJsonModel {
     Object? policiesAdded = sdkOmittedValue,
     Object? policiesModified = sdkOmittedValue,
     Object? policiesRemoved = sdkOmittedValue,
-  }) => UserEventPayloadWithModerationPolicyCount(
-    moderationPolicyCount: identical(
-      moderationPolicyCount,
-      sdkOmittedValue,
-    ) ? this.moderationPolicyCount : moderationPolicyCount as double,
-    piiRedaction: identical(
-      piiRedaction,
-      sdkOmittedValue,
-    ) ? this.piiRedaction : piiRedaction as UserEventPayloadWithModerationPolicyCountPiiRedaction,
-    policiesAdded: identical(policiesAdded, sdkOmittedValue) ? this.policiesAdded : policiesAdded as List<String>,
-    policiesModified: identical(
-      policiesModified,
-      sdkOmittedValue,
-    ) ? this.policiesModified : policiesModified as List<String>,
-    policiesRemoved: identical(
-      policiesRemoved,
-      sdkOmittedValue,
-    ) ? this.policiesRemoved : policiesRemoved as List<String>,
-  );
+  }) =>
+      UserEventPayloadWithModerationPolicyCount(
+        moderationPolicyCount: identical(
+          moderationPolicyCount,
+          sdkOmittedValue,
+        )
+            ? this.moderationPolicyCount
+            : moderationPolicyCount as double,
+        piiRedaction: identical(
+          piiRedaction,
+          sdkOmittedValue,
+        )
+            ? this.piiRedaction
+            : piiRedaction
+                as UserEventPayloadWithModerationPolicyCountPiiRedaction,
+        policiesAdded: identical(policiesAdded, sdkOmittedValue)
+            ? this.policiesAdded
+            : policiesAdded as List<String>,
+        policiesModified: identical(
+          policiesModified,
+          sdkOmittedValue,
+        )
+            ? this.policiesModified
+            : policiesModified as List<String>,
+        policiesRemoved: identical(
+          policiesRemoved,
+          sdkOmittedValue,
+        )
+            ? this.policiesRemoved
+            : policiesRemoved as List<String>,
+      );
 
-  factory UserEventPayloadWithModerationPolicyCount.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithModerationPolicyCount(
-    moderationPolicyCount: sdkRequired<double>(
-      (json['moderationPolicyCount'] as num?)?.toDouble(),
-      'moderationPolicyCount',
-    ),
-    piiRedaction: sdkRequired<UserEventPayloadWithModerationPolicyCountPiiRedaction>(
-      json['piiRedaction'] != null ? UserEventPayloadWithModerationPolicyCountPiiRedaction.fromJson(
-        json['piiRedaction'] as Map<String, dynamic>
-      ) : null,
-      'piiRedaction',
-    ),
-    policiesAdded: sdkRequired<List<String>>(
-      (json['policiesAdded'] as List?)?.map((e) => e as String).toList(),
-      'policiesAdded',
-    ),
-    policiesModified: sdkRequired<List<String>>(
-      (json['policiesModified'] as List?)?.map((e) => e as String).toList(),
-      'policiesModified',
-    ),
-    policiesRemoved: sdkRequired<List<String>>(
-      (json['policiesRemoved'] as List?)?.map((e) => e as String).toList(),
-      'policiesRemoved',
-    ),
-  ), json);
+  factory UserEventPayloadWithModerationPolicyCount.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithModerationPolicyCount(
+            moderationPolicyCount: sdkRequired<double>(
+              (json['moderationPolicyCount'] as num?)?.toDouble(),
+              'moderationPolicyCount',
+            ),
+            piiRedaction: sdkRequired<
+                UserEventPayloadWithModerationPolicyCountPiiRedaction>(
+              json['piiRedaction'] != null
+                  ? UserEventPayloadWithModerationPolicyCountPiiRedaction
+                      .fromJson(json['piiRedaction'] as Map<String, dynamic>)
+                  : null,
+              'piiRedaction',
+            ),
+            policiesAdded: sdkRequired<List<String>>(
+              (json['policiesAdded'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'policiesAdded',
+            ),
+            policiesModified: sdkRequired<List<String>>(
+              (json['policiesModified'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'policiesModified',
+            ),
+            policiesRemoved: sdkRequired<List<String>>(
+              (json['policiesRemoved'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'policiesRemoved',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'moderationPolicyCount': moderationPolicyCount,
-    'piiRedaction': piiRedaction.toJson(),
-    'policiesAdded': policiesAdded,
-    'policiesModified': policiesModified,
-    'policiesRemoved': policiesRemoved,
-  };
+        'moderationPolicyCount': moderationPolicyCount,
+        'piiRedaction': piiRedaction.toJson(),
+        'policiesAdded': policiesAdded,
+        'policiesModified': policiesModified,
+        'policiesRemoved': policiesRemoved,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -173,20 +220,29 @@ class UserEventPayloadWithRegions implements SdkJsonModel {
 
   const UserEventPayloadWithRegions({required this.regions});
 
-  UserEventPayloadWithRegions Function({List<String> regions}) get copyWith => _copyWith;
+  UserEventPayloadWithRegions Function({List<String> regions}) get copyWith =>
+      _copyWith;
 
-  UserEventPayloadWithRegions _copyWith({Object? regions = sdkOmittedValue}) => UserEventPayloadWithRegions(
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>,
-  );
+  UserEventPayloadWithRegions _copyWith({Object? regions = sdkOmittedValue}) =>
+      UserEventPayloadWithRegions(
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>,
+      );
 
-  factory UserEventPayloadWithRegions.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithRegions(
-    regions: sdkRequired<List<String>>((json['regions'] as List?)?.map((e) => e as String).toList(), 'regions'),
-  ), json);
+  factory UserEventPayloadWithRegions.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRegions(
+            regions: sdkRequired<List<String>>(
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+                'regions'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'regions': regions,
-  };
+        'regions': regions,
+      };
 }
 
 class UserEventPayloadWithRetentionRetention implements SdkJsonModel {
@@ -214,44 +270,60 @@ class UserEventPayloadWithRetentionRetention implements SdkJsonModel {
     Object? ceilingMode = sdkOmittedValue,
     Object? defaultDays = sdkOmittedValue,
     Object? defaultMode = sdkOmittedValue,
-  }) => UserEventPayloadWithRetentionRetention(
-    ceilingDays: identical(ceilingDays, sdkOmittedValue) ? this.ceilingDays : ceilingDays as double?,
-    ceilingMode: identical(
-      ceilingMode,
-      sdkOmittedValue,
-    ) ? this.ceilingMode : ceilingMode as UserEventPayloadWithRetentionRetentionCeilingMode,
-    defaultDays: identical(defaultDays, sdkOmittedValue) ? this.defaultDays : defaultDays as double?,
-    defaultMode: identical(
-      defaultMode,
-      sdkOmittedValue,
-    ) ? this.defaultMode : defaultMode as UserEventPayloadWithRetentionRetentionDefaultMode,
-  );
+  }) =>
+      UserEventPayloadWithRetentionRetention(
+        ceilingDays: identical(ceilingDays, sdkOmittedValue)
+            ? this.ceilingDays
+            : ceilingDays as double?,
+        ceilingMode: identical(
+          ceilingMode,
+          sdkOmittedValue,
+        )
+            ? this.ceilingMode
+            : ceilingMode as UserEventPayloadWithRetentionRetentionCeilingMode,
+        defaultDays: identical(defaultDays, sdkOmittedValue)
+            ? this.defaultDays
+            : defaultDays as double?,
+        defaultMode: identical(
+          defaultMode,
+          sdkOmittedValue,
+        )
+            ? this.defaultMode
+            : defaultMode as UserEventPayloadWithRetentionRetentionDefaultMode,
+      );
 
-  factory UserEventPayloadWithRetentionRetention.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRetentionRetention(
-    ceilingDays: (json['ceilingDays'] as num?)?.toDouble(),
-    ceilingMode: sdkRequired<UserEventPayloadWithRetentionRetentionCeilingMode>(
-      json['ceilingMode'] != null
-        ? UserEventPayloadWithRetentionRetentionCeilingMode.fromJson(json['ceilingMode'] as String)
-        : null,
-      'ceilingMode',
-    ),
-    defaultDays: (json['defaultDays'] as num?)?.toDouble(),
-    defaultMode: sdkRequired<UserEventPayloadWithRetentionRetentionDefaultMode>(
-      json['defaultMode'] != null
-        ? UserEventPayloadWithRetentionRetentionDefaultMode.fromJson(json['defaultMode'] as String)
-        : null,
-      'defaultMode',
-    ),
-  ), json);
+  factory UserEventPayloadWithRetentionRetention.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRetentionRetention(
+            ceilingDays: (json['ceilingDays'] as num?)?.toDouble(),
+            ceilingMode:
+                sdkRequired<UserEventPayloadWithRetentionRetentionCeilingMode>(
+              json['ceilingMode'] != null
+                  ? UserEventPayloadWithRetentionRetentionCeilingMode.fromJson(
+                      json['ceilingMode'] as String)
+                  : null,
+              'ceilingMode',
+            ),
+            defaultDays: (json['defaultDays'] as num?)?.toDouble(),
+            defaultMode:
+                sdkRequired<UserEventPayloadWithRetentionRetentionDefaultMode>(
+              json['defaultMode'] != null
+                  ? UserEventPayloadWithRetentionRetentionDefaultMode.fromJson(
+                      json['defaultMode'] as String)
+                  : null,
+              'defaultMode',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ceilingDays case final value?) 'ceilingDays': value,
-    'ceilingMode': ceilingMode.toJson(),
-    if (defaultDays case final value?) 'defaultDays': value,
-    'defaultMode': defaultMode.toJson(),
-  };
+        if (ceilingDays case final value?) 'ceilingDays': value,
+        'ceilingMode': ceilingMode.toJson(),
+        if (defaultDays case final value?) 'defaultDays': value,
+        'defaultMode': defaultMode.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
@@ -260,29 +332,38 @@ class UserEventPayloadWithRetention implements SdkJsonModel {
 
   const UserEventPayloadWithRetention({required this.retention});
 
-  UserEventPayloadWithRetention Function({UserEventPayloadWithRetentionRetention retention}) get copyWith => _copyWith;
+  UserEventPayloadWithRetention Function(
+          {UserEventPayloadWithRetentionRetention retention})
+      get copyWith => _copyWith;
 
-  UserEventPayloadWithRetention _copyWith({Object? retention = sdkOmittedValue}) => UserEventPayloadWithRetention(
-    retention: identical(
-      retention,
-      sdkOmittedValue,
-    ) ? this.retention : retention as UserEventPayloadWithRetentionRetention,
-  );
+  UserEventPayloadWithRetention _copyWith(
+          {Object? retention = sdkOmittedValue}) =>
+      UserEventPayloadWithRetention(
+        retention: identical(
+          retention,
+          sdkOmittedValue,
+        )
+            ? this.retention
+            : retention as UserEventPayloadWithRetentionRetention,
+      );
 
   factory UserEventPayloadWithRetention.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRetention(
-    retention: sdkRequired<UserEventPayloadWithRetentionRetention>(
-      json['retention'] != null ? UserEventPayloadWithRetentionRetention.fromJson(
-        json['retention'] as Map<String, dynamic>
-      ) : null,
-      'retention',
-    ),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithRetention(
+            retention: sdkRequired<UserEventPayloadWithRetentionRetention>(
+              json['retention'] != null
+                  ? UserEventPayloadWithRetentionRetention.fromJson(
+                      json['retention'] as Map<String, dynamic>)
+                  : null,
+              'retention',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'retention': retention.toJson(),
-  };
+        'retention': retention.toJson(),
+      };
 }
 
 class UserEventPayloadWithRuleRewriteModelRule implements SdkJsonModel {
@@ -291,7 +372,8 @@ class UserEventPayloadWithRuleRewriteModelRule implements SdkJsonModel {
   final String? rewriteModel;
   final String type;
 
-  const UserEventPayloadWithRuleRewriteModelRule({required this.id, this.model, this.rewriteModel, required this.type});
+  const UserEventPayloadWithRuleRewriteModelRule(
+      {required this.id, this.model, this.rewriteModel, required this.type});
 
   UserEventPayloadWithRuleRewriteModelRule Function({
     String id,
@@ -305,28 +387,35 @@ class UserEventPayloadWithRuleRewriteModelRule implements SdkJsonModel {
     Object? model = sdkOmittedValue,
     Object? rewriteModel = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithRuleRewriteModelRule(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    model: identical(model, sdkOmittedValue) ? this.model : model as String?,
-    rewriteModel: identical(rewriteModel, sdkOmittedValue) ? this.rewriteModel : rewriteModel as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      UserEventPayloadWithRuleRewriteModelRule(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        model:
+            identical(model, sdkOmittedValue) ? this.model : model as String?,
+        rewriteModel: identical(rewriteModel, sdkOmittedValue)
+            ? this.rewriteModel
+            : rewriteModel as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory UserEventPayloadWithRuleRewriteModelRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRuleRewriteModelRule(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    model: json['model'] as String?,
-    rewriteModel: json['rewriteModel'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory UserEventPayloadWithRuleRewriteModelRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRuleRewriteModelRule(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            model: json['model'] as String?,
+            rewriteModel: json['rewriteModel'] as String?,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (model case final value?) 'model': value,
-    if (rewriteModel case final value?) 'rewriteModel': value,
-    'type': type,
-  };
+        'id': id,
+        if (model case final value?) 'model': value,
+        if (rewriteModel case final value?) 'rewriteModel': value,
+        'type': type,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -335,38 +424,46 @@ class UserEventPayloadWithRuleRewriteModel implements SdkJsonModel {
 
   const UserEventPayloadWithRuleRewriteModel({required this.rule});
 
-  UserEventPayloadWithRuleRewriteModel Function({
-    UserEventPayloadWithRuleRewriteModelRule rule
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithRuleRewriteModel Function(
+          {UserEventPayloadWithRuleRewriteModelRule rule})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithRuleRewriteModel _copyWith(
-    {Object? rule = sdkOmittedValue}
-  ) => UserEventPayloadWithRuleRewriteModel(
-    rule: identical(rule, sdkOmittedValue) ? this.rule : rule as UserEventPayloadWithRuleRewriteModelRule,
-  );
+          {Object? rule = sdkOmittedValue}) =>
+      UserEventPayloadWithRuleRewriteModel(
+        rule: identical(rule, sdkOmittedValue)
+            ? this.rule
+            : rule as UserEventPayloadWithRuleRewriteModelRule,
+      );
 
-  factory UserEventPayloadWithRuleRewriteModel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithRuleRewriteModel(
-    rule: sdkRequired<UserEventPayloadWithRuleRewriteModelRule>(
-      json['rule'] != null
-        ? UserEventPayloadWithRuleRewriteModelRule.fromJson(json['rule'] as Map<String, dynamic>)
-        : null,
-      'rule',
-    ),
-  ), json);
+  factory UserEventPayloadWithRuleRewriteModel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithRuleRewriteModel(
+            rule: sdkRequired<UserEventPayloadWithRuleRewriteModelRule>(
+              json['rule'] != null
+                  ? UserEventPayloadWithRuleRewriteModelRule.fromJson(
+                      json['rule'] as Map<String, dynamic>)
+                  : null,
+              'rule',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'rule': rule.toJson(),
-  };
+        'rule': rule.toJson(),
+      };
 }
 
-class UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule implements SdkJsonModel {
+class UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule
+    implements SdkJsonModel {
   final String id;
   final String? model;
   final String type;
 
-  const UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule({required this.id, this.model, required this.type});
+  const UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule(
+      {required this.id, this.model, required this.type});
 
   UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule Function({
     String id,
@@ -378,58 +475,72 @@ class UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule implements SdkJson
     Object? id = sdkOmittedValue,
     Object? model = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    model: identical(model, sdkOmittedValue) ? this.model : model as String?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as String,
-  );
+  }) =>
+      UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        model:
+            identical(model, sdkOmittedValue) ? this.model : model as String?,
+        type: identical(type, sdkOmittedValue) ? this.type : type as String,
+      );
 
-  factory UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    model: json['model'] as String?,
-    type: sdkRequired<String>(json['type'] as String?, 'type'),
-  ), json);
+  factory UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            model: json['model'] as String?,
+            type: sdkRequired<String>(json['type'] as String?, 'type'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    if (model case final value?) 'model': value,
-    'type': type,
-  };
+        'id': id,
+        if (model case final value?) 'model': value,
+        'type': type,
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel implements SdkJsonModel {
+class UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel
+    implements SdkJsonModel {
   final UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule rule;
 
-  const UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel({required this.rule});
+  const UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel(
+      {required this.rule});
 
-  UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel Function({
-    UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule rule
-  }) get copyWith => _copyWith;
+  UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel Function(
+          {UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule rule})
+      get copyWith => _copyWith;
 
   UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel _copyWith(
-    {Object? rule = sdkOmittedValue}
-  ) => UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel(
-    rule: identical(
-      rule,
-      sdkOmittedValue,
-    ) ? this.rule : rule as UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule,
-  );
+          {Object? rule = sdkOmittedValue}) =>
+      UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel(
+        rule: identical(
+          rule,
+          sdkOmittedValue,
+        )
+            ? this.rule
+            : rule as UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule,
+      );
 
-  factory UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel(
-    rule: sdkRequired<UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule>(
-      json['rule'] != null
-        ? UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule.fromJson(json['rule'] as Map<String, dynamic>)
-        : null,
-      'rule',
-    ),
-  ), json);
+  factory UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOnlyRuleWithoutRuleRewriteModel(
+            rule: sdkRequired<
+                UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule>(
+              json['rule'] != null
+                  ? UserEventPayloadWithOnlyRuleWithoutRuleRewriteModelRule
+                      .fromJson(json['rule'] as Map<String, dynamic>)
+                  : null,
+              'rule',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'rule': rule.toJson(),
-  };
+        'rule': rule.toJson(),
+      };
 }

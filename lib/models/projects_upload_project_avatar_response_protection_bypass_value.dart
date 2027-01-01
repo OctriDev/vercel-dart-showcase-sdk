@@ -3,12 +3,14 @@
 
 part of 'projects_upload.dart';
 
-class UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
+class UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+    implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
   final String createdBy;
   final String integrationId;
-  final UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope scope;
+  final UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+      scope;
 
   const UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass({
     required this.configurationId,
@@ -18,66 +20,95 @@ class UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypas
     required this.scope,
   });
 
-  UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass Function({
+  UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+      Function({
     String configurationId,
     double createdAt,
     String createdBy,
     String integrationId,
-    UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope scope,
+    UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+        scope,
   }) get copyWith => _copyWith;
 
-  UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass _copyWith({
+  UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+      _copyWith({
     Object? configurationId = sdkOmittedValue,
     Object? createdAt = sdkOmittedValue,
     Object? createdBy = sdkOmittedValue,
     Object? integrationId = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope,
-  );
+  }) =>
+          UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: identical(configurationId, sdkOmittedValue)
+                ? this.configurationId
+                : configurationId as String,
+            createdAt: identical(createdAt, sdkOmittedValue)
+                ? this.createdAt
+                : createdAt as double,
+            createdBy: identical(createdBy, sdkOmittedValue)
+                ? this.createdBy
+                : createdBy as String,
+            integrationId: identical(integrationId, sdkOmittedValue)
+                ? this.integrationId
+                : integrationId as String,
+            scope: identical(
+              scope,
+              sdkOmittedValue,
+            )
+                ? this.scope
+                : scope
+                    as UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope,
+          );
 
-  factory UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    scope: sdkRequired<UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope>(
-      json['scope'] != null
-        ? UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            scope: sdkRequired<
+                UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope>(
+              json['scope'] != null
+                  ? UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    'integrationId': integrationId,
-    'scope': scope.toJson(),
-  };
+        'configurationId': configurationId,
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        'integrationId': integrationId,
+        'scope': scope.toJson(),
+      };
 }
 
-class UploadProjectAvatarResponseProtectionBypassValueAutomationBypass implements SdkJsonModel {
+class UploadProjectAvatarResponseProtectionBypassValueAutomationBypass
+    implements SdkJsonModel {
   final double createdAt;
   final String createdBy;
+
   /// When there was only one bypass, it was automatically set as an env var on deployments. With multiple bypasses,
   /// there is always one bypass that is selected as the default, and gets set as an env var on deployments. As this is
   /// a new field, undefined means that the bypass is the env var. If there are any automation bypasses, exactly one
   /// must be the env var.
-  final UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar;
+  final UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?
+      isEnvVar;
+
   /// Optional note about the bypass to be displayed in the UI
   final String? note;
-  final UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope scope;
+  final UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+      scope;
 
   const UploadProjectAvatarResponseProtectionBypassValueAutomationBypass({
     required this.createdAt,
@@ -90,7 +121,8 @@ class UploadProjectAvatarResponseProtectionBypassValueAutomationBypass implement
   UploadProjectAvatarResponseProtectionBypassValueAutomationBypass Function({
     double createdAt,
     String createdBy,
-    UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar? isEnvVar,
+    UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?
+        isEnvVar,
     String? note,
     UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope scope,
   }) get copyWith => _copyWith;
@@ -101,74 +133,103 @@ class UploadProjectAvatarResponseProtectionBypassValueAutomationBypass implement
     Object? isEnvVar = sdkOmittedValue,
     Object? note = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseProtectionBypassValueAutomationBypass(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    isEnvVar: identical(
-      isEnvVar,
-      sdkOmittedValue,
-    ) ? this.isEnvVar : isEnvVar as UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?,
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope,
-  );
+  }) =>
+      UploadProjectAvatarResponseProtectionBypassValueAutomationBypass(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        isEnvVar: identical(
+          isEnvVar,
+          sdkOmittedValue,
+        )
+            ? this.isEnvVar
+            : isEnvVar
+                as UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar?,
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope,
+      );
 
-  factory UploadProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseProtectionBypassValueAutomationBypass(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    isEnvVar: json['isEnvVar'] != null
-      ? UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar.fromJson(json['isEnvVar'] as bool)
-      : null,
-    note: json['note'] as String?,
-    scope: sdkRequired<UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope>(
-      json['scope'] != null
-        ? UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-  ), json);
+  factory UploadProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseProtectionBypassValueAutomationBypass(
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            isEnvVar: json['isEnvVar'] != null
+                ? UploadProjectAvatarResponseProtectionBypassValueAutomationBypassIsEnvVar
+                    .fromJson(json['isEnvVar'] as bool)
+                : null,
+            note: json['note'] as String?,
+            scope: sdkRequired<
+                UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope>(
+              json['scope'] != null
+                  ? UploadProjectAvatarResponseProtectionBypassValueAutomationBypassScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    'createdBy': createdBy,
-    if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
-    if (note case final value?) 'note': value,
-    'scope': scope.toJson(),
-  };
+        'createdAt': createdAt,
+        'createdBy': createdBy,
+        if (isEnvVar case final value?) 'isEnvVar': value.toJson(),
+        if (note case final value?) 'note': value,
+        'scope': scope.toJson(),
+      };
 }
 
 sealed class UploadProjectAvatarResponseProtectionBypassValue extends SdkUnion {
   const UploadProjectAvatarResponseProtectionBypassValue();
-  factory UploadProjectAvatarResponseProtectionBypassValue.fromJson(Object? json) {
+  factory UploadProjectAvatarResponseProtectionBypassValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseProtectionBypassValue>(json, [
+      final closest =
+          sdkClosestMember<UploadProjectAvatarResponseProtectionBypassValue>(
+              json, [
         () => UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
-          UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
-        ),
+            UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+                .fromJson(json)),
         () => UploadProjectAvatarResponseProtectionBypassValueAutomation(
-          UploadProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json)
-        ),
+            UploadProjectAvatarResponseProtectionBypassValueAutomationBypass
+                .fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UploadProjectAvatarResponseProtectionBypassValue");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseProtectionBypassValue");
   }
 }
 
 final class UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation
-  extends UploadProjectAvatarResponseProtectionBypassValue {
-  final UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass value;
-  const UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+    extends UploadProjectAvatarResponseProtectionBypassValue {
+  final UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass
+      value;
+  const UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadProjectAvatarResponseProtectionBypassValueAutomation
-  extends UploadProjectAvatarResponseProtectionBypassValue {
+    extends UploadProjectAvatarResponseProtectionBypassValue {
   final UploadProjectAvatarResponseProtectionBypassValueAutomationBypass value;
   const UploadProjectAvatarResponseProtectionBypassValueAutomation(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

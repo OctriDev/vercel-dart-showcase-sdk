@@ -3,29 +3,38 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-sealed class GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId extends SdkUnion {
+sealed class GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId
+    extends SdkUnion {
   const GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId();
-  factory GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId.fromJson(Object? json) {
-    if (json is String) { return GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdString(json); }
+  factory GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId.fromJson(
+      Object? json) {
+    if (json is String) {
+      return GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdString(
+          json);
+    }
     if (json is num) {
-      return GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdDouble(json.toDouble());
+      return GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId"
-    );
+        "No variant matched for GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId");
   }
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdString
-  extends GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId {
+    extends GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId {
   final String value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdString(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdDouble
-  extends GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId {
+    extends GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoId {
   final double value;
-  const GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdDouble(this.value);
-  @override Object? toJson() => value;
+  const GetDeploymentResponseLambdasWithoutBuildGitSourceGithubCustomHostRepoIdDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

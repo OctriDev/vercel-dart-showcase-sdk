@@ -4,68 +4,94 @@
 part of 'inline.dart';
 
 // Inline operation models
-class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments implements SdkJsonModel {
-  final List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem> actions;
-  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired required_;
+class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments
+    implements SdkJsonModel {
+  final List<
+          CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem>
+      actions;
+  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired
+      required_;
 
   const CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments({
     required this.actions,
     required this.required_,
   });
 
-  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments Function({
-    List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem> actions,
-    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired required_,
+  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments
+      Function({
+    List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem>
+        actions,
+    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired
+        required_,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments _copyWith({
+  CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments
+      _copyWith({
     Object? actions = sdkOmittedValue,
     Object? required_ = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments(
-    actions: identical(
-      actions,
-      sdkOmittedValue,
-    )
-      ? this.actions
-      : actions as List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem>,
-    required_: identical(
-      required_,
-      sdkOmittedValue,
-    ) ? this.required_ : required_ as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments(
+            actions: identical(
+              actions,
+              sdkOmittedValue,
+            )
+                ? this.actions
+                : actions as List<
+                    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem>,
+            required_: identical(
+              required_,
+              sdkOmittedValue,
+            )
+                ? this.required_
+                : required_
+                    as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments(
-    actions: sdkRequired<List<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem>>(
-      (json['actions'] as List?)?.map(
-        (e) => CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'actions',
-    ),
-    required_: sdkRequired<CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired>(
-      json['required'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired.fromJson(json['required'] as bool)
-        : null,
-      'required',
-    ),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments(
+            actions: sdkRequired<
+                List<
+                    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem>>(
+              (json['actions'] as List?)
+                  ?.map((e) =>
+                      CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsActionsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'actions',
+            ),
+            required_: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired>(
+              json['required'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeploymentsRequired
+                      .fromJson(json['required'] as bool)
+                  : null,
+              'required',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'actions': actions.map((item) => item.toJson()).toList(),
-    'required': required_.toJson(),
-  };
+        'actions': actions.map((item) => item.toJson()).toList(),
+        'required': required_.toJson(),
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem implements SdkJsonModel {
-  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments? deployments;
+class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem
+    implements SdkJsonModel {
+  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments?
+      deployments;
   final List<String> environments;
   final List<String> environmentVariables;
   final String? envVarPrefix;
-  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework? framework;
+  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework?
+      framework;
   final String id;
   final String? latestDeployment;
-  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive? makeEnvVarsSensitive;
+  final CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?
+      makeEnvVarsSensitive;
   final String name;
   final String projectId;
 
@@ -83,14 +109,17 @@ class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem implements S
   });
 
   CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem Function({
-    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments? deployments,
+    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments?
+        deployments,
     List<String> environments,
     List<String> environmentVariables,
     String? envVarPrefix,
-    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework? framework,
+    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework?
+        framework,
     String id,
     String? latestDeployment,
-    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive? makeEnvVarsSensitive,
+    CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?
+        makeEnvVarsSensitive,
     String name,
     String projectId,
   }) get copyWith => _copyWith;
@@ -106,83 +135,112 @@ class CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem implements S
     Object? makeEnvVarsSensitive = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem(
-    deployments: identical(
-      deployments,
-      sdkOmittedValue,
-    ) ? this.deployments : deployments as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments?,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>,
-    environmentVariables: identical(
-      environmentVariables,
-      sdkOmittedValue,
-    ) ? this.environmentVariables : environmentVariables as List<String>,
-    envVarPrefix: identical(envVarPrefix, sdkOmittedValue) ? this.envVarPrefix : envVarPrefix as String?,
-    framework: identical(
-      framework,
-      sdkOmittedValue,
-    ) ? this.framework : framework as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    latestDeployment: identical(
-      latestDeployment,
-      sdkOmittedValue,
-    ) ? this.latestDeployment : latestDeployment as String?,
-    makeEnvVarsSensitive: identical(
-      makeEnvVarsSensitive,
-      sdkOmittedValue,
-    )
-      ? this.makeEnvVarsSensitive
-      : makeEnvVarsSensitive as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem(
+        deployments: identical(
+          deployments,
+          sdkOmittedValue,
+        )
+            ? this.deployments
+            : deployments
+                as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments?,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>,
+        environmentVariables: identical(
+          environmentVariables,
+          sdkOmittedValue,
+        )
+            ? this.environmentVariables
+            : environmentVariables as List<String>,
+        envVarPrefix: identical(envVarPrefix, sdkOmittedValue)
+            ? this.envVarPrefix
+            : envVarPrefix as String?,
+        framework: identical(
+          framework,
+          sdkOmittedValue,
+        )
+            ? this.framework
+            : framework
+                as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        latestDeployment: identical(
+          latestDeployment,
+          sdkOmittedValue,
+        )
+            ? this.latestDeployment
+            : latestDeployment as String?,
+        makeEnvVarsSensitive: identical(
+          makeEnvVarsSensitive,
+          sdkOmittedValue,
+        )
+            ? this.makeEnvVarsSensitive
+            : makeEnvVarsSensitive
+                as CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem(
-    deployments: json['deployments'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments.fromJson(
-      json['deployments'] as Map<String, dynamic>
-    ) : null,
-    environments: sdkRequired<List<String>>(
-      (json['environments'] as List?)?.map((e) => e as String).toList(),
-      'environments',
-    ),
-    environmentVariables: sdkRequired<List<String>>(
-      (json['environmentVariables'] as List?)?.map((e) => e as String).toList(),
-      'environmentVariables',
-    ),
-    envVarPrefix: json['envVarPrefix'] as String?,
-    framework: json['framework'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework.fromJson(json['framework'] as String)
-      : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    latestDeployment: json['latestDeployment'] as String?,
-    makeEnvVarsSensitive: json['makeEnvVarsSensitive'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive.fromJson(json['makeEnvVarsSensitive'] as bool)
-      : null,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProjectsMetadataItem(
+            deployments: json['deployments'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemDeployments
+                    .fromJson(json['deployments'] as Map<String, dynamic>)
+                : null,
+            environments: sdkRequired<List<String>>(
+              (json['environments'] as List?)?.map((e) => e as String).toList(),
+              'environments',
+            ),
+            environmentVariables: sdkRequired<List<String>>(
+              (json['environmentVariables'] as List?)
+                  ?.map((e) => e as String)
+                  .toList(),
+              'environmentVariables',
+            ),
+            envVarPrefix: json['envVarPrefix'] as String?,
+            framework: json['framework'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemFramework
+                    .fromJson(json['framework'] as String)
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            latestDeployment: json['latestDeployment'] as String?,
+            makeEnvVarsSensitive: json['makeEnvVarsSensitive'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProjectsMetadataItemMakeEnvVarsSensitive
+                    .fromJson(json['makeEnvVarsSensitive'] as bool)
+                : null,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (deployments case final value?) 'deployments': value.toJson(),
-    'environments': environments,
-    'environmentVariables': environmentVariables,
-    'envVarPrefix': envVarPrefix,
-    if (framework case final value?) 'framework': value.toJson(),
-    'id': id,
-    if (latestDeployment case final value?) 'latestDeployment': value,
-    if (makeEnvVarsSensitive case final value?) 'makeEnvVarsSensitive': value.toJson(),
-    'name': name,
-    'projectId': projectId,
-  };
+        if (deployments case final value?) 'deployments': value.toJson(),
+        'environments': environments,
+        'environmentVariables': environmentVariables,
+        'envVarPrefix': envVarPrefix,
+        if (framework case final value?) 'framework': value.toJson(),
+        'id': id,
+        if (latestDeployment case final value?) 'latestDeployment': value,
+        if (makeEnvVarsSensitive case final value?)
+          'makeEnvVarsSensitive': value.toJson(),
+        'name': name,
+        'projectId': projectId,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem
+    implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem({required this.label, this.value});
+  const CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem(
+      {required this.label, this.value});
 
   CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem Function({
     String label,
@@ -192,61 +250,80 @@ class CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem implements
   CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem(
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        value:
+            identical(value, sdkOmittedValue) ? this.value : value as String?,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem
+    implements SdkJsonModel {
   final String label;
   final String? value;
 
-  const CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem({required this.label, this.value});
+  const CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem(
+      {required this.label, this.value});
 
-  CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem Function({
+  CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem
+      Function({
     String label,
     String? value,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem _copyWith({
+  CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem
+      _copyWith({
     Object? label = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem(
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String?,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem(
+            label: identical(label, sdkOmittedValue)
+                ? this.label
+                : label as String,
+            value: identical(value, sdkOmittedValue)
+                ? this.value
+                : value as String?,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem(
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    value: json['value'] as String?,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem(
+            label: sdkRequired<String>(json['label'] as String?, 'label'),
+            value: json['value'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'label': label,
-    if (value case final value?) 'value': value,
-  };
+        'label': label,
+        if (value case final value?) 'value': value,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem
+    implements SdkJsonModel {
   final String amount;
   final String line;
 
-  const CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem({required this.amount, required this.line});
+  const CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem(
+      {required this.amount, required this.line});
 
   CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem Function({
     String amount,
@@ -256,40 +333,51 @@ class CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem implements S
   CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem _copyWith({
     Object? amount = sdkOmittedValue,
     Object? line = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem(
-    amount: identical(amount, sdkOmittedValue) ? this.amount : amount as String,
-    line: identical(line, sdkOmittedValue) ? this.line : line as String,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem(
+        amount:
+            identical(amount, sdkOmittedValue) ? this.amount : amount as String,
+        line: identical(line, sdkOmittedValue) ? this.line : line as String,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem(
-    amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
-    line: sdkRequired<String>(json['line'] as String?, 'line'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem(
+            amount: sdkRequired<String>(json['amount'] as String?, 'amount'),
+            line: sdkRequired<String>(json['line'] as String?, 'line'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'amount': amount,
-    'line': line,
-  };
+        'amount': amount,
+        'line': line,
+      };
 }
 
-class CreateIntegrationStoreDirectResponseStoreBillingPlan implements SdkJsonModel {
+class CreateIntegrationStoreDirectResponseStoreBillingPlan
+    implements SdkJsonModel {
   final String? cost;
   final String description;
-  final List<CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem>? details;
+  final List<CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem>?
+      details;
   final CreateIntegrationStoreDirectResponseStoreBillingPlanDisabled? disabled;
   final String? effectiveDate;
-  final List<CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem>? highlightedDetails;
+  final List<
+          CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem>?
+      highlightedDetails;
   final String id;
   final String? initialCharge;
   final String? maximumAmount;
   final String? maximumAmountAutoPurchasePerPeriod;
   final String? minimumAmount;
   final String name;
-  final CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired paymentMethodRequired;
+  final CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired
+      paymentMethodRequired;
   final double? preauthorizationAmount;
-  final List<CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem>? quote;
+  final List<CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem>?
+      quote;
   final CreateIntegrationStoreDirectResponseStoreBillingPlanScope scope;
   final CreateIntegrationStoreDirectResponseStoreBillingPlanType type;
 
@@ -316,17 +404,20 @@ class CreateIntegrationStoreDirectResponseStoreBillingPlan implements SdkJsonMod
   CreateIntegrationStoreDirectResponseStoreBillingPlan Function({
     String? cost,
     String description,
-    List<CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem>? details,
+    List<CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem>?
+        details,
     CreateIntegrationStoreDirectResponseStoreBillingPlanDisabled? disabled,
     String? effectiveDate,
-    List<CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem>? highlightedDetails,
+    List<CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem>?
+        highlightedDetails,
     String id,
     String? initialCharge,
     String? maximumAmount,
     String? maximumAmountAutoPurchasePerPeriod,
     String? minimumAmount,
     String name,
-    CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired paymentMethodRequired,
+    CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired
+        paymentMethodRequired,
     double? preauthorizationAmount,
     List<CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem>? quote,
     CreateIntegrationStoreDirectResponseStoreBillingPlanScope scope,
@@ -351,119 +442,174 @@ class CreateIntegrationStoreDirectResponseStoreBillingPlan implements SdkJsonMod
     Object? quote = sdkOmittedValue,
     Object? scope = sdkOmittedValue,
     Object? type = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreBillingPlan(
-    cost: identical(cost, sdkOmittedValue) ? this.cost : cost as String?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String,
-    details: identical(
-      details,
-      sdkOmittedValue,
-    ) ? this.details : details as List<CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem>?,
-    disabled: identical(
-      disabled,
-      sdkOmittedValue,
-    ) ? this.disabled : disabled as CreateIntegrationStoreDirectResponseStoreBillingPlanDisabled?,
-    effectiveDate: identical(effectiveDate, sdkOmittedValue) ? this.effectiveDate : effectiveDate as String?,
-    highlightedDetails: identical(
-      highlightedDetails,
-      sdkOmittedValue,
-    )
-      ? this.highlightedDetails
-      : highlightedDetails as List<CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem>?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    initialCharge: identical(initialCharge, sdkOmittedValue) ? this.initialCharge : initialCharge as String?,
-    maximumAmount: identical(maximumAmount, sdkOmittedValue) ? this.maximumAmount : maximumAmount as String?,
-    maximumAmountAutoPurchasePerPeriod: identical(
-      maximumAmountAutoPurchasePerPeriod,
-      sdkOmittedValue,
-    ) ? this.maximumAmountAutoPurchasePerPeriod : maximumAmountAutoPurchasePerPeriod as String?,
-    minimumAmount: identical(minimumAmount, sdkOmittedValue) ? this.minimumAmount : minimumAmount as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    paymentMethodRequired: identical(
-      paymentMethodRequired,
-      sdkOmittedValue,
-    )
-      ? this.paymentMethodRequired
-      : paymentMethodRequired as CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired,
-    preauthorizationAmount: identical(
-      preauthorizationAmount,
-      sdkOmittedValue,
-    ) ? this.preauthorizationAmount : preauthorizationAmount as double?,
-    quote: identical(
-      quote,
-      sdkOmittedValue,
-    ) ? this.quote : quote as List<CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem>?,
-    scope: identical(
-      scope,
-      sdkOmittedValue,
-    ) ? this.scope : scope as CreateIntegrationStoreDirectResponseStoreBillingPlanScope,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as CreateIntegrationStoreDirectResponseStoreBillingPlanType,
-  );
+  }) =>
+      CreateIntegrationStoreDirectResponseStoreBillingPlan(
+        cost: identical(cost, sdkOmittedValue) ? this.cost : cost as String?,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String,
+        details: identical(
+          details,
+          sdkOmittedValue,
+        )
+            ? this.details
+            : details as List<
+                CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem>?,
+        disabled: identical(
+          disabled,
+          sdkOmittedValue,
+        )
+            ? this.disabled
+            : disabled
+                as CreateIntegrationStoreDirectResponseStoreBillingPlanDisabled?,
+        effectiveDate: identical(effectiveDate, sdkOmittedValue)
+            ? this.effectiveDate
+            : effectiveDate as String?,
+        highlightedDetails: identical(
+          highlightedDetails,
+          sdkOmittedValue,
+        )
+            ? this.highlightedDetails
+            : highlightedDetails as List<
+                CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem>?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        initialCharge: identical(initialCharge, sdkOmittedValue)
+            ? this.initialCharge
+            : initialCharge as String?,
+        maximumAmount: identical(maximumAmount, sdkOmittedValue)
+            ? this.maximumAmount
+            : maximumAmount as String?,
+        maximumAmountAutoPurchasePerPeriod: identical(
+          maximumAmountAutoPurchasePerPeriod,
+          sdkOmittedValue,
+        )
+            ? this.maximumAmountAutoPurchasePerPeriod
+            : maximumAmountAutoPurchasePerPeriod as String?,
+        minimumAmount: identical(minimumAmount, sdkOmittedValue)
+            ? this.minimumAmount
+            : minimumAmount as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        paymentMethodRequired: identical(
+          paymentMethodRequired,
+          sdkOmittedValue,
+        )
+            ? this.paymentMethodRequired
+            : paymentMethodRequired
+                as CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired,
+        preauthorizationAmount: identical(
+          preauthorizationAmount,
+          sdkOmittedValue,
+        )
+            ? this.preauthorizationAmount
+            : preauthorizationAmount as double?,
+        quote: identical(
+          quote,
+          sdkOmittedValue,
+        )
+            ? this.quote
+            : quote as List<
+                CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem>?,
+        scope: identical(
+          scope,
+          sdkOmittedValue,
+        )
+            ? this.scope
+            : scope
+                as CreateIntegrationStoreDirectResponseStoreBillingPlanScope,
+        type: identical(
+          type,
+          sdkOmittedValue,
+        )
+            ? this.type
+            : type as CreateIntegrationStoreDirectResponseStoreBillingPlanType,
+      );
 
-  factory CreateIntegrationStoreDirectResponseStoreBillingPlan.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreBillingPlan(
-    cost: json['cost'] as String?,
-    description: sdkRequired<String>(json['description'] as String?, 'description'),
-    details: (json['details'] as List?)?.map(
-      (e) => CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    disabled: json['disabled'] != null
-      ? CreateIntegrationStoreDirectResponseStoreBillingPlanDisabled.fromJson(json['disabled'] as bool)
-      : null,
-    effectiveDate: json['effectiveDate'] as String?,
-    highlightedDetails: (json['highlightedDetails'] as List?)?.map(
-      (e) => CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    initialCharge: json['initialCharge'] as String?,
-    maximumAmount: json['maximumAmount'] as String?,
-    maximumAmountAutoPurchasePerPeriod: json['maximumAmountAutoPurchasePerPeriod'] as String?,
-    minimumAmount: json['minimumAmount'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    paymentMethodRequired: sdkRequired<CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired>(
-      json['paymentMethodRequired'] != null
-        ? CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired.fromJson(json['paymentMethodRequired'] as bool)
-        : null,
-      'paymentMethodRequired',
-    ),
-    preauthorizationAmount: (json['preauthorizationAmount'] as num?)?.toDouble(),
-    quote: (json['quote'] as List?)?.map(
-      (e) => CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    scope: sdkRequired<CreateIntegrationStoreDirectResponseStoreBillingPlanScope>(
-      json['scope'] != null
-        ? CreateIntegrationStoreDirectResponseStoreBillingPlanScope.fromJson(json['scope'] as String)
-        : null,
-      'scope',
-    ),
-    type: sdkRequired<CreateIntegrationStoreDirectResponseStoreBillingPlanType>(
-      json['type'] != null
-        ? CreateIntegrationStoreDirectResponseStoreBillingPlanType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreBillingPlan.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreBillingPlan(
+            cost: json['cost'] as String?,
+            description: sdkRequired<String>(
+                json['description'] as String?, 'description'),
+            details: (json['details'] as List?)
+                ?.map((e) =>
+                    CreateIntegrationStoreDirectResponseStoreBillingPlanDetailsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            disabled: json['disabled'] != null
+                ? CreateIntegrationStoreDirectResponseStoreBillingPlanDisabled
+                    .fromJson(json['disabled'] as bool)
+                : null,
+            effectiveDate: json['effectiveDate'] as String?,
+            highlightedDetails: (json['highlightedDetails'] as List?)
+                ?.map((e) =>
+                    CreateIntegrationStoreDirectResponseStoreBillingPlanHighlightedDetailsItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            initialCharge: json['initialCharge'] as String?,
+            maximumAmount: json['maximumAmount'] as String?,
+            maximumAmountAutoPurchasePerPeriod:
+                json['maximumAmountAutoPurchasePerPeriod'] as String?,
+            minimumAmount: json['minimumAmount'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            paymentMethodRequired: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired>(
+              json['paymentMethodRequired'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreBillingPlanPaymentMethodRequired
+                      .fromJson(json['paymentMethodRequired'] as bool)
+                  : null,
+              'paymentMethodRequired',
+            ),
+            preauthorizationAmount:
+                (json['preauthorizationAmount'] as num?)?.toDouble(),
+            quote: (json['quote'] as List?)
+                ?.map((e) =>
+                    CreateIntegrationStoreDirectResponseStoreBillingPlanQuoteItem
+                        .fromJson(e as Map<String, dynamic>))
+                .toList(),
+            scope: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreBillingPlanScope>(
+              json['scope'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreBillingPlanScope
+                      .fromJson(json['scope'] as String)
+                  : null,
+              'scope',
+            ),
+            type: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreBillingPlanType>(
+              json['type'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreBillingPlanType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (cost case final value?) 'cost': value,
-    'description': description,
-    if (details case final value?) 'details': value.map((item) => item.toJson()).toList(),
-    if (disabled case final value?) 'disabled': value.toJson(),
-    if (effectiveDate case final value?) 'effectiveDate': value,
-    if (highlightedDetails case final value?) 'highlightedDetails': value.map((item) => item.toJson()).toList(),
-    'id': id,
-    if (initialCharge case final value?) 'initialCharge': value,
-    if (maximumAmount case final value?) 'maximumAmount': value,
-    if (maximumAmountAutoPurchasePerPeriod case final value?) 'maximumAmountAutoPurchasePerPeriod': value,
-    if (minimumAmount case final value?) 'minimumAmount': value,
-    'name': name,
-    'paymentMethodRequired': paymentMethodRequired.toJson(),
-    if (preauthorizationAmount case final value?) 'preauthorizationAmount': value,
-    if (quote case final value?) 'quote': value.map((item) => item.toJson()).toList(),
-    'scope': scope.toJson(),
-    'type': type.toJson(),
-  };
+        if (cost case final value?) 'cost': value,
+        'description': description,
+        if (details case final value?)
+          'details': value.map((item) => item.toJson()).toList(),
+        if (disabled case final value?) 'disabled': value.toJson(),
+        if (effectiveDate case final value?) 'effectiveDate': value,
+        if (highlightedDetails case final value?)
+          'highlightedDetails': value.map((item) => item.toJson()).toList(),
+        'id': id,
+        if (initialCharge case final value?) 'initialCharge': value,
+        if (maximumAmount case final value?) 'maximumAmount': value,
+        if (maximumAmountAutoPurchasePerPeriod case final value?)
+          'maximumAmountAutoPurchasePerPeriod': value,
+        if (minimumAmount case final value?) 'minimumAmount': value,
+        'name': name,
+        'paymentMethodRequired': paymentMethodRequired.toJson(),
+        if (preauthorizationAmount case final value?)
+          'preauthorizationAmount': value,
+        if (quote case final value?)
+          'quote': value.map((item) => item.toJson()).toList(),
+        'scope': scope.toJson(),
+        'type': type.toJson(),
+      };
 }

@@ -45,54 +45,80 @@ class UserEventPayloadGetKeyData implements SdkJsonModel {
     Object? resourceId = sdkOmittedValue,
     Object? key = sdkOmittedValue,
     Object? requestKind = sdkOmittedValue,
-  }) => UserEventPayloadGetKeyData(
-    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationProductSlug: identical(
-      integrationProductSlug,
-      sdkOmittedValue,
-    ) ? this.integrationProductSlug : integrationProductSlug as String,
-    integrationSlug: identical(integrationSlug, sdkOmittedValue) ? this.integrationSlug : integrationSlug as String,
-    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    requestKind: identical(
-      requestKind,
-      sdkOmittedValue,
-    ) ? this.requestKind : requestKind as UserEventPayloadGetKeyDataRequestKind,
-  );
+  }) =>
+      UserEventPayloadGetKeyData(
+        configurationId: identical(configurationId, sdkOmittedValue)
+            ? this.configurationId
+            : configurationId as String,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationProductSlug: identical(
+          integrationProductSlug,
+          sdkOmittedValue,
+        )
+            ? this.integrationProductSlug
+            : integrationProductSlug as String,
+        integrationSlug: identical(integrationSlug, sdkOmittedValue)
+            ? this.integrationSlug
+            : integrationSlug as String,
+        resourceId: identical(resourceId, sdkOmittedValue)
+            ? this.resourceId
+            : resourceId as String,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        requestKind: identical(
+          requestKind,
+          sdkOmittedValue,
+        )
+            ? this.requestKind
+            : requestKind as UserEventPayloadGetKeyDataRequestKind,
+      );
 
-  factory UserEventPayloadGetKeyData.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadGetKeyData(
-    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
-    errorCode: json['errorCode'] as String?,
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationProductSlug: sdkRequired<String>(json['integrationProductSlug'] as String?, 'integrationProductSlug'),
-    integrationSlug: sdkRequired<String>(json['integrationSlug'] as String?, 'integrationSlug'),
-    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    requestKind: sdkRequired<UserEventPayloadGetKeyDataRequestKind>(
-      json['requestKind'] != null
-        ? UserEventPayloadGetKeyDataRequestKind.fromJson(json['requestKind'] as String)
-        : null,
-      'requestKind',
-    ),
-  ), json);
+  factory UserEventPayloadGetKeyData.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadGetKeyData(
+            configurationId: sdkRequired<String>(
+                json['configurationId'] as String?, 'configurationId'),
+            errorCode: json['errorCode'] as String?,
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationProductSlug: sdkRequired<String>(
+                json['integrationProductSlug'] as String?,
+                'integrationProductSlug'),
+            integrationSlug: sdkRequired<String>(
+                json['integrationSlug'] as String?, 'integrationSlug'),
+            resourceId: sdkRequired<String>(
+                json['resourceId'] as String?, 'resourceId'),
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            requestKind: sdkRequired<UserEventPayloadGetKeyDataRequestKind>(
+              json['requestKind'] != null
+                  ? UserEventPayloadGetKeyDataRequestKind.fromJson(
+                      json['requestKind'] as String)
+                  : null,
+              'requestKind',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'configurationId': configurationId,
-    if (errorCode case final value?) 'errorCode': value,
-    'integrationId': integrationId,
-    'integrationProductSlug': integrationProductSlug,
-    'integrationSlug': integrationSlug,
-    'resourceId': resourceId,
-    'key': key,
-    'requestKind': requestKind.toJson(),
-  };
+        'configurationId': configurationId,
+        if (errorCode case final value?) 'errorCode': value,
+        'integrationId': integrationId,
+        'integrationProductSlug': integrationProductSlug,
+        'integrationSlug': integrationSlug,
+        'resourceId': resourceId,
+        'key': key,
+        'requestKind': requestKind.toJson(),
+      };
 }
 
 /// The payload of the event, if requested.
-class UserEventPayloadWithIntegrationNameWithoutConfigurationId implements SdkJsonModel {
+class UserEventPayloadWithIntegrationNameWithoutConfigurationId
+    implements SdkJsonModel {
   final String integrationId;
   final String integrationName;
   final String integrationSlug;
@@ -113,25 +139,38 @@ class UserEventPayloadWithIntegrationNameWithoutConfigurationId implements SdkJs
     Object? integrationId = sdkOmittedValue,
     Object? integrationName = sdkOmittedValue,
     Object? integrationSlug = sdkOmittedValue,
-  }) => UserEventPayloadWithIntegrationNameWithoutConfigurationId(
-    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
-    integrationName: identical(integrationName, sdkOmittedValue) ? this.integrationName : integrationName as String,
-    integrationSlug: identical(integrationSlug, sdkOmittedValue) ? this.integrationSlug : integrationSlug as String,
-  );
+  }) =>
+      UserEventPayloadWithIntegrationNameWithoutConfigurationId(
+        integrationId: identical(integrationId, sdkOmittedValue)
+            ? this.integrationId
+            : integrationId as String,
+        integrationName: identical(integrationName, sdkOmittedValue)
+            ? this.integrationName
+            : integrationName as String,
+        integrationSlug: identical(integrationSlug, sdkOmittedValue)
+            ? this.integrationSlug
+            : integrationSlug as String,
+      );
 
-  factory UserEventPayloadWithIntegrationNameWithoutConfigurationId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithIntegrationNameWithoutConfigurationId(
-    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
-    integrationName: sdkRequired<String>(json['integrationName'] as String?, 'integrationName'),
-    integrationSlug: sdkRequired<String>(json['integrationSlug'] as String?, 'integrationSlug'),
-  ), json);
+  factory UserEventPayloadWithIntegrationNameWithoutConfigurationId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithIntegrationNameWithoutConfigurationId(
+            integrationId: sdkRequired<String>(
+                json['integrationId'] as String?, 'integrationId'),
+            integrationName: sdkRequired<String>(
+                json['integrationName'] as String?, 'integrationName'),
+            integrationSlug: sdkRequired<String>(
+                json['integrationSlug'] as String?, 'integrationSlug'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'integrationId': integrationId,
-    'integrationName': integrationName,
-    'integrationSlug': integrationSlug,
-  };
+        'integrationId': integrationId,
+        'integrationName': integrationName,
+        'integrationSlug': integrationSlug,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -164,31 +203,46 @@ class UserEventPayloadWithAlgorithm implements SdkJsonModel {
     Object? issuerName = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
     Object? origin = sdkOmittedValue,
-  }) => UserEventPayloadWithAlgorithm(
-    algorithm: identical(algorithm, sdkOmittedValue) ? this.algorithm : algorithm as String,
-    issuerId: identical(issuerId, sdkOmittedValue) ? this.issuerId : issuerId as String,
-    issuerName: identical(issuerName, sdkOmittedValue) ? this.issuerName : issuerName as String,
-    managedBy: identical(managedBy, sdkOmittedValue) ? this.managedBy : managedBy as String?,
-    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String,
-  );
+  }) =>
+      UserEventPayloadWithAlgorithm(
+        algorithm: identical(algorithm, sdkOmittedValue)
+            ? this.algorithm
+            : algorithm as String,
+        issuerId: identical(issuerId, sdkOmittedValue)
+            ? this.issuerId
+            : issuerId as String,
+        issuerName: identical(issuerName, sdkOmittedValue)
+            ? this.issuerName
+            : issuerName as String,
+        managedBy: identical(managedBy, sdkOmittedValue)
+            ? this.managedBy
+            : managedBy as String?,
+        origin:
+            identical(origin, sdkOmittedValue) ? this.origin : origin as String,
+      );
 
   factory UserEventPayloadWithAlgorithm.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithAlgorithm(
-    algorithm: sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
-    issuerId: sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
-    issuerName: sdkRequired<String>(json['issuerName'] as String?, 'issuerName'),
-    managedBy: json['managedBy'] as String?,
-    origin: sdkRequired<String>(json['origin'] as String?, 'origin'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithAlgorithm(
+            algorithm:
+                sdkRequired<String>(json['algorithm'] as String?, 'algorithm'),
+            issuerId:
+                sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
+            issuerName: sdkRequired<String>(
+                json['issuerName'] as String?, 'issuerName'),
+            managedBy: json['managedBy'] as String?,
+            origin: sdkRequired<String>(json['origin'] as String?, 'origin'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'algorithm': algorithm,
-    'issuerId': issuerId,
-    'issuerName': issuerName,
-    if (managedBy case final value?) 'managedBy': value,
-    'origin': origin,
-  };
+        'algorithm': algorithm,
+        'issuerId': issuerId,
+        'issuerName': issuerName,
+        if (managedBy case final value?) 'managedBy': value,
+        'origin': origin,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -213,25 +267,37 @@ class UserEventPayloadWithManagedByWithoutAlgorithm implements SdkJsonModel {
     Object? issuerId = sdkOmittedValue,
     Object? issuerName = sdkOmittedValue,
     Object? managedBy = sdkOmittedValue,
-  }) => UserEventPayloadWithManagedByWithoutAlgorithm(
-    issuerId: identical(issuerId, sdkOmittedValue) ? this.issuerId : issuerId as String,
-    issuerName: identical(issuerName, sdkOmittedValue) ? this.issuerName : issuerName as String,
-    managedBy: identical(managedBy, sdkOmittedValue) ? this.managedBy : managedBy as String?,
-  );
+  }) =>
+      UserEventPayloadWithManagedByWithoutAlgorithm(
+        issuerId: identical(issuerId, sdkOmittedValue)
+            ? this.issuerId
+            : issuerId as String,
+        issuerName: identical(issuerName, sdkOmittedValue)
+            ? this.issuerName
+            : issuerName as String,
+        managedBy: identical(managedBy, sdkOmittedValue)
+            ? this.managedBy
+            : managedBy as String?,
+      );
 
-  factory UserEventPayloadWithManagedByWithoutAlgorithm.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithManagedByWithoutAlgorithm(
-    issuerId: sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
-    issuerName: sdkRequired<String>(json['issuerName'] as String?, 'issuerName'),
-    managedBy: json['managedBy'] as String?,
-  ), json);
+  factory UserEventPayloadWithManagedByWithoutAlgorithm.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithManagedByWithoutAlgorithm(
+            issuerId:
+                sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
+            issuerName: sdkRequired<String>(
+                json['issuerName'] as String?, 'issuerName'),
+            managedBy: json['managedBy'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'issuerId': issuerId,
-    'issuerName': issuerName,
-    if (managedBy case final value?) 'managedBy': value,
-  };
+        'issuerId': issuerId,
+        'issuerName': issuerName,
+        if (managedBy case final value?) 'managedBy': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -240,7 +306,8 @@ class UserEventPayloadWithOptionalKeyId implements SdkJsonModel {
   final String issuerName;
   final String? keyId;
 
-  const UserEventPayloadWithOptionalKeyId({required this.issuerId, required this.issuerName, this.keyId});
+  const UserEventPayloadWithOptionalKeyId(
+      {required this.issuerId, required this.issuerName, this.keyId});
 
   UserEventPayloadWithOptionalKeyId Function({
     String issuerId,
@@ -252,25 +319,36 @@ class UserEventPayloadWithOptionalKeyId implements SdkJsonModel {
     Object? issuerId = sdkOmittedValue,
     Object? issuerName = sdkOmittedValue,
     Object? keyId = sdkOmittedValue,
-  }) => UserEventPayloadWithOptionalKeyId(
-    issuerId: identical(issuerId, sdkOmittedValue) ? this.issuerId : issuerId as String,
-    issuerName: identical(issuerName, sdkOmittedValue) ? this.issuerName : issuerName as String,
-    keyId: identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String?,
-  );
+  }) =>
+      UserEventPayloadWithOptionalKeyId(
+        issuerId: identical(issuerId, sdkOmittedValue)
+            ? this.issuerId
+            : issuerId as String,
+        issuerName: identical(issuerName, sdkOmittedValue)
+            ? this.issuerName
+            : issuerName as String,
+        keyId:
+            identical(keyId, sdkOmittedValue) ? this.keyId : keyId as String?,
+      );
 
-  factory UserEventPayloadWithOptionalKeyId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithOptionalKeyId(
-    issuerId: sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
-    issuerName: sdkRequired<String>(json['issuerName'] as String?, 'issuerName'),
-    keyId: json['keyId'] as String?,
-  ), json);
+  factory UserEventPayloadWithOptionalKeyId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithOptionalKeyId(
+            issuerId:
+                sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
+            issuerName: sdkRequired<String>(
+                json['issuerName'] as String?, 'issuerName'),
+            keyId: json['keyId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'issuerId': issuerId,
-    'issuerName': issuerName,
-    if (keyId case final value?) 'keyId': value,
-  };
+        'issuerId': issuerId,
+        'issuerName': issuerName,
+        if (keyId case final value?) 'keyId': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -307,34 +385,52 @@ class UserEventPayloadWithClientIdAndIssuerId implements SdkJsonModel {
     Object? issuerName = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? projectId = sdkOmittedValue,
-  }) => UserEventPayloadWithClientIdAndIssuerId(
-    clientId: identical(clientId, sdkOmittedValue) ? this.clientId : clientId as String?,
-    environments: identical(environments, sdkOmittedValue) ? this.environments : environments as List<String>?,
-    issuerId: identical(issuerId, sdkOmittedValue) ? this.issuerId : issuerId as String,
-    issuerName: identical(issuerName, sdkOmittedValue) ? this.issuerName : issuerName as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
-  );
+  }) =>
+      UserEventPayloadWithClientIdAndIssuerId(
+        clientId: identical(clientId, sdkOmittedValue)
+            ? this.clientId
+            : clientId as String?,
+        environments: identical(environments, sdkOmittedValue)
+            ? this.environments
+            : environments as List<String>?,
+        issuerId: identical(issuerId, sdkOmittedValue)
+            ? this.issuerId
+            : issuerId as String,
+        issuerName: identical(issuerName, sdkOmittedValue)
+            ? this.issuerName
+            : issuerName as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String?,
+      );
 
-  factory UserEventPayloadWithClientIdAndIssuerId.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithClientIdAndIssuerId(
-    clientId: json['clientId'] as String?,
-    environments: (json['environments'] as List?)?.map((e) => e as String).toList(),
-    issuerId: sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
-    issuerName: sdkRequired<String>(json['issuerName'] as String?, 'issuerName'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    projectId: json['projectId'] as String?,
-  ), json);
+  factory UserEventPayloadWithClientIdAndIssuerId.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithClientIdAndIssuerId(
+            clientId: json['clientId'] as String?,
+            environments: (json['environments'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            issuerId:
+                sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
+            issuerName: sdkRequired<String>(
+                json['issuerName'] as String?, 'issuerName'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            projectId: json['projectId'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (clientId case final value?) 'clientId': value,
-    if (environments case final value?) 'environments': value,
-    'issuerId': issuerId,
-    'issuerName': issuerName,
-    'kind': kind,
-    if (projectId case final value?) 'projectId': value,
-  };
+        if (clientId case final value?) 'clientId': value,
+        if (environments case final value?) 'environments': value,
+        'issuerId': issuerId,
+        'issuerName': issuerName,
+        'kind': kind,
+        if (projectId case final value?) 'projectId': value,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -363,28 +459,40 @@ class UserEventPayloadWithPolicyKey implements SdkJsonModel {
     Object? issuerName = sdkOmittedValue,
     Object? kind = sdkOmittedValue,
     Object? policyKey = sdkOmittedValue,
-  }) => UserEventPayloadWithPolicyKey(
-    issuerId: identical(issuerId, sdkOmittedValue) ? this.issuerId : issuerId as String,
-    issuerName: identical(issuerName, sdkOmittedValue) ? this.issuerName : issuerName as String,
-    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
-    policyKey: identical(policyKey, sdkOmittedValue) ? this.policyKey : policyKey as String,
-  );
+  }) =>
+      UserEventPayloadWithPolicyKey(
+        issuerId: identical(issuerId, sdkOmittedValue)
+            ? this.issuerId
+            : issuerId as String,
+        issuerName: identical(issuerName, sdkOmittedValue)
+            ? this.issuerName
+            : issuerName as String,
+        kind: identical(kind, sdkOmittedValue) ? this.kind : kind as String,
+        policyKey: identical(policyKey, sdkOmittedValue)
+            ? this.policyKey
+            : policyKey as String,
+      );
 
   factory UserEventPayloadWithPolicyKey.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithPolicyKey(
-    issuerId: sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
-    issuerName: sdkRequired<String>(json['issuerName'] as String?, 'issuerName'),
-    kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
-    policyKey: sdkRequired<String>(json['policyKey'] as String?, 'policyKey'),
-  ), json);
+      sdkKeepRawJson(
+          UserEventPayloadWithPolicyKey(
+            issuerId:
+                sdkRequired<String>(json['issuerId'] as String?, 'issuerId'),
+            issuerName: sdkRequired<String>(
+                json['issuerName'] as String?, 'issuerName'),
+            kind: sdkRequired<String>(json['kind'] as String?, 'kind'),
+            policyKey:
+                sdkRequired<String>(json['policyKey'] as String?, 'policyKey'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'issuerId': issuerId,
-    'issuerName': issuerName,
-    'kind': kind,
-    'policyKey': policyKey,
-  };
+        'issuerId': issuerId,
+        'issuerName': issuerName,
+        'kind': kind,
+        'policyKey': policyKey,
+      };
 }
 
 /// The payload of the event, if requested.
@@ -392,7 +500,8 @@ class UserEventPayloadWithNullableLogDrainUrl implements SdkJsonModel {
   final String? integrationName;
   final String? logDrainUrl;
 
-  const UserEventPayloadWithNullableLogDrainUrl({this.integrationName, required this.logDrainUrl});
+  const UserEventPayloadWithNullableLogDrainUrl(
+      {this.integrationName, required this.logDrainUrl});
 
   UserEventPayloadWithNullableLogDrainUrl Function({
     String? integrationName,
@@ -402,20 +511,28 @@ class UserEventPayloadWithNullableLogDrainUrl implements SdkJsonModel {
   UserEventPayloadWithNullableLogDrainUrl _copyWith({
     Object? integrationName = sdkOmittedValue,
     Object? logDrainUrl = sdkOmittedValue,
-  }) => UserEventPayloadWithNullableLogDrainUrl(
-    integrationName: identical(integrationName, sdkOmittedValue) ? this.integrationName : integrationName as String?,
-    logDrainUrl: identical(logDrainUrl, sdkOmittedValue) ? this.logDrainUrl : logDrainUrl as String?,
-  );
+  }) =>
+      UserEventPayloadWithNullableLogDrainUrl(
+        integrationName: identical(integrationName, sdkOmittedValue)
+            ? this.integrationName
+            : integrationName as String?,
+        logDrainUrl: identical(logDrainUrl, sdkOmittedValue)
+            ? this.logDrainUrl
+            : logDrainUrl as String?,
+      );
 
-  factory UserEventPayloadWithNullableLogDrainUrl.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UserEventPayloadWithNullableLogDrainUrl(
-    integrationName: json['integrationName'] as String?,
-    logDrainUrl: json['logDrainUrl'] as String?,
-  ), json);
+  factory UserEventPayloadWithNullableLogDrainUrl.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UserEventPayloadWithNullableLogDrainUrl(
+            integrationName: json['integrationName'] as String?,
+            logDrainUrl: json['logDrainUrl'] as String?,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (integrationName case final value?) 'integrationName': value,
-    'logDrainUrl': logDrainUrl,
-  };
+        if (integrationName case final value?) 'integrationName': value,
+        'logDrainUrl': logDrainUrl,
+      };
 }

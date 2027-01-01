@@ -5,298 +5,363 @@ part of 'inline.dart';
 
 // Inline operation models
 final class UserEventPayloadWithTotpVerifiedTotpVerified {
-
   final bool value;
 
   const UserEventPayloadWithTotpVerifiedTotpVerified._(this.value);
 
   factory UserEventPayloadWithTotpVerifiedTotpVerified.fromJson(bool value) =>
-    UserEventPayloadWithTotpVerifiedTotpVerified._(value);
+      UserEventPayloadWithTotpVerifiedTotpVerified._(value);
 
   static const false_ = UserEventPayloadWithTotpVerifiedTotpVerified._(false);
   static const true_ = UserEventPayloadWithTotpVerifiedTotpVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadWithTotpVerifiedTotpVerified && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadWithTotpVerifiedTotpVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(this.value);
+  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(value);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(
+          value);
 
-  static const false_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(false);
-  static const true_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(
+          false);
+  static const true_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled && other.value == value;
+      other
+          is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified {
-
   final bool value;
 
-  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified._(this.value);
+  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified._(
+      this.value);
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified.fromJson(bool value) =>
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified._(value);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified._(false);
-  static const true_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified._(true);
+  static const false_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified && other.value == value;
+      other
+          is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled {
-
   final bool value;
 
-  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled._(this.value);
+  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled._(
+      this.value);
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled.fromJson(bool value) =>
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled._(value);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled._(false);
-  static const true_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled._(true);
+  static const false_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled && other.value == value;
+      other
+          is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified {
-
   final bool value;
 
-  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified._(this.value);
+  const UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified._(
+      this.value);
 
-  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified.fromJson(bool value) =>
-    UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified._(value);
+  factory UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified.fromJson(
+          bool value) =>
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified
+          ._(value);
 
-  static const false_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified._(false);
-  static const true_ = UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified._(true);
+  static const false_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified
+          ._(false);
+  static const true_ =
+      UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified
+          ._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified && other.value == value;
+      other
+          is UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleDecisionAuthoritative {
-
   final bool value;
 
   const UserEventPayloadGoogleDecisionAuthoritative._(this.value);
 
   factory UserEventPayloadGoogleDecisionAuthoritative.fromJson(bool value) =>
-    UserEventPayloadGoogleDecisionAuthoritative._(value);
+      UserEventPayloadGoogleDecisionAuthoritative._(value);
 
   static const false_ = UserEventPayloadGoogleDecisionAuthoritative._(false);
   static const true_ = UserEventPayloadGoogleDecisionAuthoritative._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadGoogleDecisionAuthoritative && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleDecisionAuthoritative &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleDecisionBasis {
-
   final String value;
 
   const UserEventPayloadGoogleDecisionBasis._(this.value);
 
-  factory UserEventPayloadGoogleDecisionBasis.fromJson(String value) => UserEventPayloadGoogleDecisionBasis._(value);
+  factory UserEventPayloadGoogleDecisionBasis.fromJson(String value) =>
+      UserEventPayloadGoogleDecisionBasis._(value);
 
   static const gmail = UserEventPayloadGoogleDecisionBasis._('gmail');
   static const none = UserEventPayloadGoogleDecisionBasis._('none');
-  static const workspaceMx = UserEventPayloadGoogleDecisionBasis._('workspace-mx');
+  static const workspaceMx =
+      UserEventPayloadGoogleDecisionBasis._('workspace-mx');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadGoogleDecisionBasis && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleDecisionBasis && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleDecisionEmailVerified {
-
   final bool value;
 
   const UserEventPayloadGoogleDecisionEmailVerified._(this.value);
 
   factory UserEventPayloadGoogleDecisionEmailVerified.fromJson(bool value) =>
-    UserEventPayloadGoogleDecisionEmailVerified._(value);
+      UserEventPayloadGoogleDecisionEmailVerified._(value);
 
   static const false_ = UserEventPayloadGoogleDecisionEmailVerified._(false);
   static const true_ = UserEventPayloadGoogleDecisionEmailVerified._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadGoogleDecisionEmailVerified && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleDecisionEmailVerified &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleDecisionHostedDomainMatch {
-
   final bool value;
 
   const UserEventPayloadGoogleDecisionHostedDomainMatch._(this.value);
 
-  factory UserEventPayloadGoogleDecisionHostedDomainMatch.fromJson(bool value) =>
-    UserEventPayloadGoogleDecisionHostedDomainMatch._(value);
+  factory UserEventPayloadGoogleDecisionHostedDomainMatch.fromJson(
+          bool value) =>
+      UserEventPayloadGoogleDecisionHostedDomainMatch._(value);
 
-  static const false_ = UserEventPayloadGoogleDecisionHostedDomainMatch._(false);
+  static const false_ =
+      UserEventPayloadGoogleDecisionHostedDomainMatch._(false);
   static const true_ = UserEventPayloadGoogleDecisionHostedDomainMatch._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadGoogleDecisionHostedDomainMatch && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleDecisionHostedDomainMatch &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleDecisionMxOutcome {
-
   final String value;
 
   const UserEventPayloadGoogleDecisionMxOutcome._(this.value);
 
   factory UserEventPayloadGoogleDecisionMxOutcome.fromJson(String value) =>
-    UserEventPayloadGoogleDecisionMxOutcome._(value);
+      UserEventPayloadGoogleDecisionMxOutcome._(value);
 
   static const google = UserEventPayloadGoogleDecisionMxOutcome._('google');
-  static const lookupError = UserEventPayloadGoogleDecisionMxOutcome._('lookup-error');
-  static const nonGoogle = UserEventPayloadGoogleDecisionMxOutcome._('non-google');
-  static const notChecked = UserEventPayloadGoogleDecisionMxOutcome._('not-checked');
+  static const lookupError =
+      UserEventPayloadGoogleDecisionMxOutcome._('lookup-error');
+  static const nonGoogle =
+      UserEventPayloadGoogleDecisionMxOutcome._('non-google');
+  static const notChecked =
+      UserEventPayloadGoogleDecisionMxOutcome._('not-checked');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadGoogleDecisionMxOutcome && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleDecisionMxOutcome && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleOutcome {
-
   final String value;
 
   const UserEventPayloadGoogleOutcome._(this.value);
 
-  factory UserEventPayloadGoogleOutcome.fromJson(String value) => UserEventPayloadGoogleOutcome._(value);
+  factory UserEventPayloadGoogleOutcome.fromJson(String value) =>
+      UserEventPayloadGoogleOutcome._(value);
 
-  static const accountMatched = UserEventPayloadGoogleOutcome._('account-matched');
-  static const linkingRequired = UserEventPayloadGoogleOutcome._('linking-required');
+  static const accountMatched =
+      UserEventPayloadGoogleOutcome._('account-matched');
+  static const linkingRequired =
+      UserEventPayloadGoogleOutcome._('linking-required');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadGoogleOutcome && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleOutcome && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadGoogleProvider {
-
   final String value;
 
   const UserEventPayloadGoogleProvider._(this.value);
 
-  factory UserEventPayloadGoogleProvider.fromJson(String value) => UserEventPayloadGoogleProvider._(value);
+  factory UserEventPayloadGoogleProvider.fromJson(String value) =>
+      UserEventPayloadGoogleProvider._(value);
 
   static const google = UserEventPayloadGoogleProvider._('google');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is UserEventPayloadGoogleProvider && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is UserEventPayloadGoogleProvider && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class UserEventPayloadAdminWithPrevEmailActorType {
-
   final String value;
 
   const UserEventPayloadAdminWithPrevEmailActorType._(this.value);
 
   factory UserEventPayloadAdminWithPrevEmailActorType.fromJson(String value) =>
-    UserEventPayloadAdminWithPrevEmailActorType._(value);
+      UserEventPayloadAdminWithPrevEmailActorType._(value);
 
   static const admin = UserEventPayloadAdminWithPrevEmailActorType._('admin');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is UserEventPayloadAdminWithPrevEmailActorType && other.value == value;
+  bool operator ==(Object other) =>
+      other is UserEventPayloadAdminWithPrevEmailActorType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

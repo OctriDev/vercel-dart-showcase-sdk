@@ -3,68 +3,96 @@
 
 part of 'projects_list_projects_response.dart';
 
-class ListProjectsResponseWithProjectsItemDefaultResourceConfig implements SdkJsonModel {
-  final ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination pagination;
-  final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem> projects;
+class ListProjectsResponseWithProjectsItemDefaultResourceConfig
+    implements SdkJsonModel {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination
+      pagination;
+  final List<
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem>
+      projects;
 
-  const ListProjectsResponseWithProjectsItemDefaultResourceConfig({required this.pagination, required this.projects});
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfig(
+      {required this.pagination, required this.projects});
 
   ListProjectsResponseWithProjectsItemDefaultResourceConfig Function({
-    ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination pagination,
-    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem> projects,
+    ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination
+        pagination,
+    List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem>
+        projects,
   }) get copyWith => _copyWith;
 
   ListProjectsResponseWithProjectsItemDefaultResourceConfig _copyWith({
     Object? pagination = sdkOmittedValue,
     Object? projects = sdkOmittedValue,
-  }) => ListProjectsResponseWithProjectsItemDefaultResourceConfig(
-    pagination: identical(
-      pagination,
-      sdkOmittedValue,
-    ) ? this.pagination : pagination as ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination,
-    projects: identical(
-      projects,
-      sdkOmittedValue,
-    ) ? this.projects : projects as List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem>,
-  );
+  }) =>
+      ListProjectsResponseWithProjectsItemDefaultResourceConfig(
+        pagination: identical(
+          pagination,
+          sdkOmittedValue,
+        )
+            ? this.pagination
+            : pagination
+                as ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination,
+        projects: identical(
+          projects,
+          sdkOmittedValue,
+        )
+            ? this.projects
+            : projects as List<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem>,
+      );
 
-  factory ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(ListProjectsResponseWithProjectsItemDefaultResourceConfig(
-    pagination: sdkRequired<ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination>(
-      json['pagination'] != null
-        ? ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination.fromJson(json['pagination'])
-        : null,
-      'pagination',
-    ),
-    projects: sdkRequired<List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem>>(
-      (json['projects'] as List?)?.map(
-        (e) => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'projects',
-    ),
-  ), json);
+  factory ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfig(
+            pagination: sdkRequired<
+                ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination>(
+              json['pagination'] != null
+                  ? ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination
+                      .fromJson(json['pagination'])
+                  : null,
+              'pagination',
+            ),
+            projects: sdkRequired<
+                List<
+                    ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem>>(
+              (json['projects'] as List?)
+                  ?.map((e) =>
+                      ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem
+                          .fromJson(e as Map<String, dynamic>))
+                  .toList(),
+              'projects',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'pagination': pagination.toJson(),
-    'projects': projects.map((item) => item.toJson()).toList(),
-  };
+        'pagination': pagination.toJson(),
+        'projects': projects.map((item) => item.toJson()).toList(),
+      };
 }
 
 sealed class ListProjectsResponse extends SdkUnion {
   const ListProjectsResponse();
   factory ListProjectsResponse.fromJson(Object? json) {
-    if (json is List) { return ListProjectsResponseList(json.map((item) => item as Map<String, dynamic>).toList()); }
+    if (json is List) {
+      return ListProjectsResponseList(
+          json.map((item) => item as Map<String, dynamic>).toList());
+    }
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<ListProjectsResponse>(json, [
         () => ListProjectsResponseWithItemServerlessFunctionRegion(
-          ListProjectsResponseWithProjectsItemServerlessFunctionRegion.fromJson(json)
-        ),
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegion
+                .fromJson(json)),
         () => ListProjectsResponseWithItemDefaultResourceConfig(
-          ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(json)
-        ),
+            ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(
+                json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for ListProjectsResponse");
   }
@@ -73,17 +101,22 @@ sealed class ListProjectsResponse extends SdkUnion {
 final class ListProjectsResponseList extends ListProjectsResponse {
   final List<Map<String, dynamic>> value;
   const ListProjectsResponseList(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
-final class ListProjectsResponseWithItemServerlessFunctionRegion extends ListProjectsResponse {
+final class ListProjectsResponseWithItemServerlessFunctionRegion
+    extends ListProjectsResponse {
   final ListProjectsResponseWithProjectsItemServerlessFunctionRegion value;
   const ListProjectsResponseWithItemServerlessFunctionRegion(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class ListProjectsResponseWithItemDefaultResourceConfig extends ListProjectsResponse {
+final class ListProjectsResponseWithItemDefaultResourceConfig
+    extends ListProjectsResponse {
   final ListProjectsResponseWithProjectsItemDefaultResourceConfig value;
   const ListProjectsResponseWithItemDefaultResourceConfig(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

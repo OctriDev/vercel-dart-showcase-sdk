@@ -9,27 +9,32 @@ class SegmentDataExcludeValueValueItem implements SdkJsonModel {
 
   const SegmentDataExcludeValueValueItem({this.note, required this.value});
 
-  SegmentDataExcludeValueValueItem Function({String? note, String value}) get copyWith => _copyWith;
+  SegmentDataExcludeValueValueItem Function({String? note, String value})
+      get copyWith => _copyWith;
 
   SegmentDataExcludeValueValueItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => SegmentDataExcludeValueValueItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      SegmentDataExcludeValueValueItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory SegmentDataExcludeValueValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataExcludeValueValueItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory SegmentDataExcludeValueValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataExcludeValueValueItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
 class SegmentDataIncludeValueValueItem implements SdkJsonModel {
@@ -38,27 +43,32 @@ class SegmentDataIncludeValueValueItem implements SdkJsonModel {
 
   const SegmentDataIncludeValueValueItem({this.note, required this.value});
 
-  SegmentDataIncludeValueValueItem Function({String? note, String value}) get copyWith => _copyWith;
+  SegmentDataIncludeValueValueItem Function({String? note, String value})
+      get copyWith => _copyWith;
 
   SegmentDataIncludeValueValueItem _copyWith({
     Object? note = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => SegmentDataIncludeValueValueItem(
-    note: identical(note, sdkOmittedValue) ? this.note : note as String?,
-    value: identical(value, sdkOmittedValue) ? this.value : value as String,
-  );
+  }) =>
+      SegmentDataIncludeValueValueItem(
+        note: identical(note, sdkOmittedValue) ? this.note : note as String?,
+        value: identical(value, sdkOmittedValue) ? this.value : value as String,
+      );
 
-  factory SegmentDataIncludeValueValueItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataIncludeValueValueItem(
-    note: json['note'] as String?,
-    value: sdkRequired<String>(json['value'] as String?, 'value'),
-  ), json);
+  factory SegmentDataIncludeValueValueItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataIncludeValueValueItem(
+            note: json['note'] as String?,
+            value: sdkRequired<String>(json['value'] as String?, 'value'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (note case final value?) 'note': value,
-    'value': value,
-  };
+        if (note case final value?) 'note': value,
+        'value': value,
+      };
 }
 
 class SegmentDataRulesItemConditionsItemCmpOptions implements SdkJsonModel {
@@ -66,30 +76,37 @@ class SegmentDataRulesItemConditionsItemCmpOptions implements SdkJsonModel {
 
   const SegmentDataRulesItemConditionsItemCmpOptions({this.ignoreCase});
 
-  SegmentDataRulesItemConditionsItemCmpOptions Function({
-    SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase? ignoreCase
-  }) get copyWith => _copyWith;
+  SegmentDataRulesItemConditionsItemCmpOptions Function(
+          {SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase? ignoreCase})
+      get copyWith => _copyWith;
 
   SegmentDataRulesItemConditionsItemCmpOptions _copyWith(
-    {Object? ignoreCase = sdkOmittedValue}
-  ) => SegmentDataRulesItemConditionsItemCmpOptions(
-    ignoreCase: identical(
-      ignoreCase,
-      sdkOmittedValue,
-    ) ? this.ignoreCase : ignoreCase as SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase?,
-  );
+          {Object? ignoreCase = sdkOmittedValue}) =>
+      SegmentDataRulesItemConditionsItemCmpOptions(
+        ignoreCase: identical(
+          ignoreCase,
+          sdkOmittedValue,
+        )
+            ? this.ignoreCase
+            : ignoreCase
+                as SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase?,
+      );
 
-  factory SegmentDataRulesItemConditionsItemCmpOptions.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItemCmpOptions(
-    ignoreCase: json['ignoreCase'] != null
-      ? SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase.fromJson(json['ignoreCase'] as bool)
-      : null,
-  ), json);
+  factory SegmentDataRulesItemConditionsItemCmpOptions.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItemCmpOptions(
+            ignoreCase: json['ignoreCase'] != null
+                ? SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase
+                    .fromJson(json['ignoreCase'] as bool)
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (ignoreCase case final value?) 'ignoreCase': value.toJson(),
-  };
+        if (ignoreCase case final value?) 'ignoreCase': value.toJson(),
+      };
 }
 
 class SegmentDataRulesItemConditionsItem implements SdkJsonModel {
@@ -98,7 +115,8 @@ class SegmentDataRulesItemConditionsItem implements SdkJsonModel {
   final SegmentDataRulesItemConditionsItemLhs lhs;
   final SegmentDataRulesItemConditionsItemRhs? rhs;
 
-  const SegmentDataRulesItemConditionsItem({required this.cmp, this.cmpOptions, required this.lhs, this.rhs});
+  const SegmentDataRulesItemConditionsItem(
+      {required this.cmp, this.cmpOptions, required this.lhs, this.rhs});
 
   SegmentDataRulesItemConditionsItem Function({
     SegmentDataRulesItemConditionsItemCmp cmp,
@@ -112,39 +130,59 @@ class SegmentDataRulesItemConditionsItem implements SdkJsonModel {
     Object? cmpOptions = sdkOmittedValue,
     Object? lhs = sdkOmittedValue,
     Object? rhs = sdkOmittedValue,
-  }) => SegmentDataRulesItemConditionsItem(
-    cmp: identical(cmp, sdkOmittedValue) ? this.cmp : cmp as SegmentDataRulesItemConditionsItemCmp,
-    cmpOptions: identical(
-      cmpOptions,
-      sdkOmittedValue,
-    ) ? this.cmpOptions : cmpOptions as SegmentDataRulesItemConditionsItemCmpOptions?,
-    lhs: identical(lhs, sdkOmittedValue) ? this.lhs : lhs as SegmentDataRulesItemConditionsItemLhs,
-    rhs: identical(rhs, sdkOmittedValue) ? this.rhs : rhs as SegmentDataRulesItemConditionsItemRhs?,
-  );
+  }) =>
+      SegmentDataRulesItemConditionsItem(
+        cmp: identical(cmp, sdkOmittedValue)
+            ? this.cmp
+            : cmp as SegmentDataRulesItemConditionsItemCmp,
+        cmpOptions: identical(
+          cmpOptions,
+          sdkOmittedValue,
+        )
+            ? this.cmpOptions
+            : cmpOptions as SegmentDataRulesItemConditionsItemCmpOptions?,
+        lhs: identical(lhs, sdkOmittedValue)
+            ? this.lhs
+            : lhs as SegmentDataRulesItemConditionsItemLhs,
+        rhs: identical(rhs, sdkOmittedValue)
+            ? this.rhs
+            : rhs as SegmentDataRulesItemConditionsItemRhs?,
+      );
 
-  factory SegmentDataRulesItemConditionsItem.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(SegmentDataRulesItemConditionsItem(
-    cmp: sdkRequired<SegmentDataRulesItemConditionsItemCmp>(
-      json['cmp'] != null ? SegmentDataRulesItemConditionsItemCmp.fromJson(json['cmp'] as String) : null,
-      'cmp',
-    ),
-    cmpOptions: json['cmpOptions'] != null ? SegmentDataRulesItemConditionsItemCmpOptions.fromJson(
-      json['cmpOptions'] as Map<String, dynamic>
-    ) : null,
-    lhs: sdkRequired<SegmentDataRulesItemConditionsItemLhs>(
-      json['lhs'] != null ? SegmentDataRulesItemConditionsItemLhs.fromJson(json['lhs']) : null,
-      'lhs',
-    ),
-    rhs: json['rhs'] != null ? SegmentDataRulesItemConditionsItemRhs.fromJson(json['rhs']) : null,
-  ), json);
+  factory SegmentDataRulesItemConditionsItem.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItemConditionsItem(
+            cmp: sdkRequired<SegmentDataRulesItemConditionsItemCmp>(
+              json['cmp'] != null
+                  ? SegmentDataRulesItemConditionsItemCmp.fromJson(
+                      json['cmp'] as String)
+                  : null,
+              'cmp',
+            ),
+            cmpOptions: json['cmpOptions'] != null
+                ? SegmentDataRulesItemConditionsItemCmpOptions.fromJson(
+                    json['cmpOptions'] as Map<String, dynamic>)
+                : null,
+            lhs: sdkRequired<SegmentDataRulesItemConditionsItemLhs>(
+              json['lhs'] != null
+                  ? SegmentDataRulesItemConditionsItemLhs.fromJson(json['lhs'])
+                  : null,
+              'lhs',
+            ),
+            rhs: json['rhs'] != null
+                ? SegmentDataRulesItemConditionsItemRhs.fromJson(json['rhs'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'cmp': cmp.toJson(),
-    if (cmpOptions case final value?) 'cmpOptions': value.toJson(),
-    'lhs': lhs.toJson(),
-    if (rhs case final value?) 'rhs': value.toJson(),
-  };
+        'cmp': cmp.toJson(),
+        if (cmpOptions case final value?) 'cmpOptions': value.toJson(),
+        'lhs': lhs.toJson(),
+        if (rhs case final value?) 'rhs': value.toJson(),
+      };
 }
 
 class SegmentDataRulesItem implements SdkJsonModel {
@@ -152,7 +190,8 @@ class SegmentDataRulesItem implements SdkJsonModel {
   final String id;
   final SegmentDataRulesItemOutcome outcome;
 
-  const SegmentDataRulesItem({required this.conditions, required this.id, required this.outcome});
+  const SegmentDataRulesItem(
+      {required this.conditions, required this.id, required this.outcome});
 
   SegmentDataRulesItem Function({
     List<SegmentDataRulesItemConditionsItem> conditions,
@@ -164,40 +203,53 @@ class SegmentDataRulesItem implements SdkJsonModel {
     Object? conditions = sdkOmittedValue,
     Object? id = sdkOmittedValue,
     Object? outcome = sdkOmittedValue,
-  }) => SegmentDataRulesItem(
-    conditions: identical(
-      conditions,
-      sdkOmittedValue,
-    ) ? this.conditions : conditions as List<SegmentDataRulesItemConditionsItem>,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    outcome: identical(outcome, sdkOmittedValue) ? this.outcome : outcome as SegmentDataRulesItemOutcome,
-  );
+  }) =>
+      SegmentDataRulesItem(
+        conditions: identical(
+          conditions,
+          sdkOmittedValue,
+        )
+            ? this.conditions
+            : conditions as List<SegmentDataRulesItemConditionsItem>,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        outcome: identical(outcome, sdkOmittedValue)
+            ? this.outcome
+            : outcome as SegmentDataRulesItemOutcome,
+      );
 
-  factory SegmentDataRulesItem.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SegmentDataRulesItem(
-    conditions: sdkRequired<List<SegmentDataRulesItemConditionsItem>>(
-      (json['conditions'] as List?)?.map(
-        (e) => SegmentDataRulesItemConditionsItem.fromJson(e as Map<String, dynamic>)
-      ).toList(),
-      'conditions',
-    ),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    outcome: sdkRequired<SegmentDataRulesItemOutcome>(
-      json['outcome'] != null ? SegmentDataRulesItemOutcome.fromJson(json['outcome']) : null,
-      'outcome',
-    ),
-  ), json);
+  factory SegmentDataRulesItem.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentDataRulesItem(
+            conditions: sdkRequired<List<SegmentDataRulesItemConditionsItem>>(
+              (json['conditions'] as List?)
+                  ?.map((e) => SegmentDataRulesItemConditionsItem.fromJson(
+                      e as Map<String, dynamic>))
+                  .toList(),
+              'conditions',
+            ),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            outcome: sdkRequired<SegmentDataRulesItemOutcome>(
+              json['outcome'] != null
+                  ? SegmentDataRulesItemOutcome.fromJson(json['outcome'])
+                  : null,
+              'outcome',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'conditions': conditions.map((item) => item.toJson()).toList(),
-    'id': id,
-    'outcome': outcome.toJson(),
-  };
+        'conditions': conditions.map((item) => item.toJson()).toList(),
+        'id': id,
+        'outcome': outcome.toJson(),
+      };
 }
 
 class SegmentData implements SdkJsonModel {
-  final Map<String, Map<String, List<SegmentDataExcludeValueValueItem>>>? exclude;
-  final Map<String, Map<String, List<SegmentDataIncludeValueValueItem>>>? include;
+  final Map<String, Map<String, List<SegmentDataExcludeValueValueItem>>>?
+      exclude;
+  final Map<String, Map<String, List<SegmentDataIncludeValueValueItem>>>?
+      include;
   final List<SegmentDataRulesItem>? rules;
 
   const SegmentData({this.exclude, this.include, this.rules});
@@ -212,64 +264,85 @@ class SegmentData implements SdkJsonModel {
     Object? exclude = sdkOmittedValue,
     Object? include = sdkOmittedValue,
     Object? rules = sdkOmittedValue,
-  }) => SegmentData(
-    exclude: identical(
-      exclude,
-      sdkOmittedValue,
-    ) ? this.exclude : exclude as Map<String, Map<String, List<SegmentDataExcludeValueValueItem>>>?,
-    include: identical(
-      include,
-      sdkOmittedValue,
-    ) ? this.include : include as Map<String, Map<String, List<SegmentDataIncludeValueValueItem>>>?,
-    rules: identical(rules, sdkOmittedValue) ? this.rules : rules as List<SegmentDataRulesItem>?,
-  );
+  }) =>
+      SegmentData(
+        exclude: identical(
+          exclude,
+          sdkOmittedValue,
+        )
+            ? this.exclude
+            : exclude as Map<String,
+                Map<String, List<SegmentDataExcludeValueValueItem>>>?,
+        include: identical(
+          include,
+          sdkOmittedValue,
+        )
+            ? this.include
+            : include as Map<String,
+                Map<String, List<SegmentDataIncludeValueValueItem>>>?,
+        rules: identical(rules, sdkOmittedValue)
+            ? this.rules
+            : rules as List<SegmentDataRulesItem>?,
+      );
 
-  factory SegmentData.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SegmentData(
-    exclude: json['exclude'] == null ? null : Map<String, dynamic>.from(json['exclude'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        Map<String, dynamic>.from(value as Map).map(
-          (key, value) => MapEntry(
-            key,
-            (value as List).map(
-              (item) => SegmentDataExcludeValueValueItem.fromJson(item as Map<String, dynamic>)
-            ).toList(),
-          )
-        ),
-      )
-    ),
-    include: json['include'] == null ? null : Map<String, dynamic>.from(json['include'] as Map).map(
-      (key, value) => MapEntry(
-        key,
-        Map<String, dynamic>.from(value as Map).map(
-          (key, value) => MapEntry(
-            key,
-            (value as List).map(
-              (item) => SegmentDataIncludeValueValueItem.fromJson(item as Map<String, dynamic>)
-            ).toList(),
-          )
-        ),
-      )
-    ),
-    rules: (json['rules'] as List?)?.map((e) => SegmentDataRulesItem.fromJson(e as Map<String, dynamic>)).toList(),
-  ), json);
+  factory SegmentData.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      SegmentData(
+        exclude: json['exclude'] == null
+            ? null
+            : Map<String, dynamic>.from(json['exclude'] as Map)
+                .map((key, value) => MapEntry(
+                      key,
+                      Map<String, dynamic>.from(value as Map)
+                          .map((key, value) => MapEntry(
+                                key,
+                                (value as List)
+                                    .map((item) =>
+                                        SegmentDataExcludeValueValueItem
+                                            .fromJson(
+                                                item as Map<String, dynamic>))
+                                    .toList(),
+                              )),
+                    )),
+        include: json['include'] == null
+            ? null
+            : Map<String, dynamic>.from(json['include'] as Map)
+                .map((key, value) => MapEntry(
+                      key,
+                      Map<String, dynamic>.from(value as Map)
+                          .map((key, value) => MapEntry(
+                                key,
+                                (value as List)
+                                    .map((item) =>
+                                        SegmentDataIncludeValueValueItem
+                                            .fromJson(
+                                                item as Map<String, dynamic>))
+                                    .toList(),
+                              )),
+                    )),
+        rules: (json['rules'] as List?)
+            ?.map(
+                (e) => SegmentDataRulesItem.fromJson(e as Map<String, dynamic>))
+            .toList(),
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (exclude case final value?) 'exclude': value.map(
-      (key, value) => MapEntry(
-        key,
-        value.map((key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())),
-      )
-    ),
-    if (include case final value?) 'include': value.map(
-      (key, value) => MapEntry(
-        key,
-        value.map((key, value) => MapEntry(key, value.map((item) => item.toJson()).toList())),
-      )
-    ),
-    if (rules case final value?) 'rules': value.map((item) => item.toJson()).toList(),
-  };
+        if (exclude case final value?)
+          'exclude': value.map((key, value) => MapEntry(
+                key,
+                value.map((key, value) =>
+                    MapEntry(key, value.map((item) => item.toJson()).toList())),
+              )),
+        if (include case final value?)
+          'include': value.map((key, value) => MapEntry(
+                key,
+                value.map((key, value) =>
+                    MapEntry(key, value.map((item) => item.toJson()).toList())),
+              )),
+        if (rules case final value?)
+          'rules': value.map((item) => item.toJson()).toList(),
+      };
 }
 
 class SegmentMetadataCreator implements SdkJsonModel {
@@ -278,26 +351,31 @@ class SegmentMetadataCreator implements SdkJsonModel {
 
   const SegmentMetadataCreator({required this.id, required this.name});
 
-  SegmentMetadataCreator Function({String id, String name}) get copyWith => _copyWith;
+  SegmentMetadataCreator Function({String id, String name}) get copyWith =>
+      _copyWith;
 
   SegmentMetadataCreator _copyWith({
     Object? id = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-  }) => SegmentMetadataCreator(
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-  );
+  }) =>
+      SegmentMetadataCreator(
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+      );
 
-  factory SegmentMetadataCreator.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SegmentMetadataCreator(
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-  ), json);
+  factory SegmentMetadataCreator.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          SegmentMetadataCreator(
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'id': id,
-    'name': name,
-  };
+        'id': id,
+        'name': name,
+      };
 }
 
 class SegmentMetadata implements SdkJsonModel {
@@ -305,20 +383,29 @@ class SegmentMetadata implements SdkJsonModel {
 
   const SegmentMetadata({this.creator});
 
-  SegmentMetadata Function({SegmentMetadataCreator? creator}) get copyWith => _copyWith;
+  SegmentMetadata Function({SegmentMetadataCreator? creator}) get copyWith =>
+      _copyWith;
 
-  SegmentMetadata _copyWith({Object? creator = sdkOmittedValue}) => SegmentMetadata(
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as SegmentMetadataCreator?,
-  );
+  SegmentMetadata _copyWith({Object? creator = sdkOmittedValue}) =>
+      SegmentMetadata(
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as SegmentMetadataCreator?,
+      );
 
-  factory SegmentMetadata.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(SegmentMetadata(
-    creator: json['creator'] != null ? SegmentMetadataCreator.fromJson(json['creator'] as Map<String, dynamic>) : null,
-  ), json);
+  factory SegmentMetadata.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      SegmentMetadata(
+        creator: json['creator'] != null
+            ? SegmentMetadataCreator.fromJson(
+                json['creator'] as Map<String, dynamic>)
+            : null,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (creator case final value?) 'creator': value.toJson(),
-  };
+        if (creator case final value?) 'creator': value.toJson(),
+      };
 }
 
 class Segment implements SdkJsonModel {
@@ -386,61 +473,94 @@ class Segment implements SdkJsonModel {
     Object? usedByFlags = sdkOmittedValue,
     Object? usedBySegments = sdkOmittedValue,
     Object? metadata = sdkOmittedValue,
-  }) => Segment(
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
-    data: identical(data, sdkOmittedValue) ? this.data : data as SegmentData,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    hint: identical(hint, sdkOmittedValue) ? this.hint : hint as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    label: identical(label, sdkOmittedValue) ? this.label : label as String,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
-    typeName: identical(typeName, sdkOmittedValue) ? this.typeName : typeName as SegmentTypeName,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-    usedByFlags: identical(usedByFlags, sdkOmittedValue) ? this.usedByFlags : usedByFlags as List<String>?,
-    usedBySegments: identical(usedBySegments, sdkOmittedValue) ? this.usedBySegments : usedBySegments as List<String>?,
-    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as SegmentMetadata?,
-  );
+  }) =>
+      Segment(
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String?,
+        data:
+            identical(data, sdkOmittedValue) ? this.data : data as SegmentData,
+        description: identical(description, sdkOmittedValue)
+            ? this.description
+            : description as String?,
+        hint: identical(hint, sdkOmittedValue) ? this.hint : hint as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        label: identical(label, sdkOmittedValue) ? this.label : label as String,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+        typeName: identical(typeName, sdkOmittedValue)
+            ? this.typeName
+            : typeName as SegmentTypeName,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+        usedByFlags: identical(usedByFlags, sdkOmittedValue)
+            ? this.usedByFlags
+            : usedByFlags as List<String>?,
+        usedBySegments: identical(usedBySegments, sdkOmittedValue)
+            ? this.usedBySegments
+            : usedBySegments as List<String>?,
+        metadata: identical(metadata, sdkOmittedValue)
+            ? this.metadata
+            : metadata as SegmentMetadata?,
+      );
 
-  factory Segment.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Segment(
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdBy: json['createdBy'] as String?,
-    data: sdkRequired<SegmentData>(
-      json['data'] != null ? SegmentData.fromJson(json['data'] as Map<String, dynamic>) : null,
-      'data',
-    ),
-    description: json['description'] as String?,
-    hint: sdkRequired<String>(json['hint'] as String?, 'hint'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    label: sdkRequired<String>(json['label'] as String?, 'label'),
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
-    typeName: sdkRequired<SegmentTypeName>(
-      json['typeName'] != null ? SegmentTypeName.fromJson(json['typeName'] as String) : null,
-      'typeName',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-    usedByFlags: (json['usedByFlags'] as List?)?.map((e) => e as String).toList(),
-    usedBySegments: (json['usedBySegments'] as List?)?.map((e) => e as String).toList(),
-    metadata: json['metadata'] != null ? SegmentMetadata.fromJson(json['metadata'] as Map<String, dynamic>) : null,
-  ), json);
+  factory Segment.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      Segment(
+        createdAt: sdkRequired<double>(
+            (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+        createdBy: json['createdBy'] as String?,
+        data: sdkRequired<SegmentData>(
+          json['data'] != null
+              ? SegmentData.fromJson(json['data'] as Map<String, dynamic>)
+              : null,
+          'data',
+        ),
+        description: json['description'] as String?,
+        hint: sdkRequired<String>(json['hint'] as String?, 'hint'),
+        id: sdkRequired<String>(json['id'] as String?, 'id'),
+        label: sdkRequired<String>(json['label'] as String?, 'label'),
+        projectId:
+            sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+        slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+        typeName: sdkRequired<SegmentTypeName>(
+          json['typeName'] != null
+              ? SegmentTypeName.fromJson(json['typeName'] as String)
+              : null,
+          'typeName',
+        ),
+        updatedAt: sdkRequired<double>(
+            (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+        usedByFlags:
+            (json['usedByFlags'] as List?)?.map((e) => e as String).toList(),
+        usedBySegments:
+            (json['usedBySegments'] as List?)?.map((e) => e as String).toList(),
+        metadata: json['metadata'] != null
+            ? SegmentMetadata.fromJson(json['metadata'] as Map<String, dynamic>)
+            : null,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'createdAt': createdAt,
-    if (createdBy case final value?) 'createdBy': value,
-    'data': data.toJson(),
-    if (description case final value?) 'description': value,
-    'hint': hint,
-    'id': id,
-    'label': label,
-    'projectId': projectId,
-    'slug': slug,
-    'typeName': typeName.toJson(),
-    'updatedAt': updatedAt,
-    if (usedByFlags case final value?) 'usedByFlags': value,
-    if (usedBySegments case final value?) 'usedBySegments': value,
-    if (metadata case final value?) 'metadata': value.toJson(),
-  };
+        'createdAt': createdAt,
+        if (createdBy case final value?) 'createdBy': value,
+        'data': data.toJson(),
+        if (description case final value?) 'description': value,
+        'hint': hint,
+        'id': id,
+        'label': label,
+        'projectId': projectId,
+        'slug': slug,
+        'typeName': typeName.toJson(),
+        'updatedAt': updatedAt,
+        if (usedByFlags case final value?) 'usedByFlags': value,
+        if (usedBySegments case final value?) 'usedBySegments': value,
+        if (metadata case final value?) 'metadata': value.toJson(),
+      };
 }

@@ -3,36 +3,44 @@
 
 part of 'microfrontends.dart';
 
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+    implements SdkJsonModel {
   final String eq;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue({required this.eq});
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
+      {required this.eq});
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue Function(
-    {String eq}
-  ) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey key;
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType type;
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue value;
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+      key;
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+      type;
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+      value;
 
   const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader({
     required this.key,
@@ -40,170 +48,228 @@ class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasIt
     required this.value,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader Function({
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey key,
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType type,
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue value,
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+        key,
+    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+        type,
+    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+        value,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader
+      _copyWith({
     Object? key = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader(
-    key: identical(
-      key,
-      sdkOmittedValue,
-    ) ? this.key : key as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader(
+            key: identical(
+              key,
+              sdkOmittedValue,
+            )
+                ? this.key
+                : key
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader(
-    key: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey>(
-      json['key'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey.fromJson(json['key'] as String)
-        : null,
-      'key',
-    ),
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue>(
-      json['value'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader(
+            key: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey>(
+              json['key'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderKey
+                      .fromJson(json['key'] as String)
+                  : null,
+              'key',
+            ),
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue>(
+              json['value'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'key': key.toJson(),
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'key': key.toJson(),
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue implements SdkJsonModel {
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue
+    implements SdkJsonModel {
   final String eq;
 
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue({required this.eq});
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue(
+      {required this.eq});
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue Function(
-    {String eq}
-  ) get copyWith => _copyWith;
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue
+      Function({String eq}) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue _copyWith(
-    {Object? eq = sdkOmittedValue}
-  ) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue(
-    eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
-  );
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue
+      _copyWith({Object? eq = sdkOmittedValue}) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue(
+            eq: identical(eq, sdkOmittedValue) ? this.eq : eq as String,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue(
-    eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue(
+            eq: sdkRequired<String>(json['eq'] as String?, 'eq'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'eq': eq,
-  };
+        'eq': eq,
+      };
 }
 
-class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost implements SdkJsonModel {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType type;
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue value;
+class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost
+    implements SdkJsonModel {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType
+      type;
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue
+      value;
 
   const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost({
     required this.type,
     required this.value,
   });
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost Function({
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType type,
-    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue value,
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost
+      Function({
+    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType
+        type,
+    GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue
+        value,
   }) get copyWith => _copyWith;
 
-  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost _copyWith({
+  GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost
+      _copyWith({
     Object? type = sdkOmittedValue,
     Object? value = sdkOmittedValue,
-  }) => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost(
-    type: identical(
-      type,
-      sdkOmittedValue,
-    ) ? this.type : type as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType,
-    value: identical(
-      value,
-      sdkOmittedValue,
-    ) ? this.value : value as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue,
-  );
+  }) =>
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost(
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType,
+            value: identical(
+              value,
+              sdkOmittedValue,
+            )
+                ? this.value
+                : value
+                    as GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue,
+          );
 
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost(
-    type: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType>(
-      json['type'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    value: sdkRequired<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue>(
-      json['value'] != null
-        ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue.fromJson(json['value'] as Map<String, dynamic>)
-        : null,
-      'value',
-    ),
-  ), json);
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost(
+            type: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType>(
+              json['type'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            value: sdkRequired<
+                GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue>(
+              json['value'] != null
+                  ? GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostValue
+                      .fromJson(json['value'] as Map<String, dynamic>)
+                  : null,
+              'value',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'type': type.toJson(),
-    'value': value.toJson(),
-  };
+        'type': type.toJson(),
+        'value': value.toJson(),
+      };
 }
 
-sealed class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem extends SdkUnion {
+sealed class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem
+    extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem();
-  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
+  factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>(
-        json,
-        [
-          () => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
-            GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(json)
-          ),
-          () => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostModel(
-            GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem>(
+          json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
+            GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader
+                .fromJson(json)),
+        () => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostModel(
+            GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem"
-    );
+        "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem");
   }
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader value;
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeader
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostModel
-  extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem {
-  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost value;
-  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItem {
+  final GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHost
+      value;
+  const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasHasItemHostModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

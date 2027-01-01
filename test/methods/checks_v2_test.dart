@@ -3,7 +3,8 @@
 
 import 'package:octridev_vercel/octridev_vercel.dart';
 import 'package:octridev_vercel/methods/checks_v2.dart' as checks_v2_methods;
-import 'package:test/test.dart' hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
+import 'package:test/test.dart'
+    hide Description, Matcher, OnPlatform, Retry, Skip, Tags, TestOn, Timeout;
 
 import '../method_example.dart';
 
@@ -27,13 +28,16 @@ void main() {
         config,
         projectIdOrName: 'Example Name',
         name: 'Example Name',
-        requires: CreateProjectCheckRequestBodyRequires.fromJson('deployment-url'),
+        requires:
+            CreateProjectCheckRequestBodyRequires.fromJson('deployment-url'),
         teamId: 'team_1a2b3c4d5e6f7g8h9i0j1k2l',
         slug: 'my-team-url-slug',
         isRerequestable: false,
         targets: ['targets'],
-        blocks: CreateProjectCheckRequestBodyBlocks.fromJson('deployment-alias'),
-        source: CreateProjectCheckRequestSource.fromJson((example.argument('source') as Map).cast<String, dynamic>()),
+        blocks:
+            CreateProjectCheckRequestBodyBlocks.fromJson('deployment-alias'),
+        source: CreateProjectCheckRequestSource.fromJson(
+            (example.argument('source') as Map).cast<String, dynamic>()),
         timeout: 300,
       );
       example.expectAnswer(actual);
@@ -123,7 +127,8 @@ void main() {
         status: UpdateDeploymentCheckRunRequestBodyStatus.fromJson('queued'),
         output: {},
         completedAt: 1,
-        conclusion: UpdateDeploymentCheckRunRequestBodyConclusion.fromJson('canceled'),
+        conclusion:
+            UpdateDeploymentCheckRunRequestBodyConclusion.fromJson('canceled'),
         conclusionText: 'conclusionText',
       );
       example.expectAnswer(actual);
@@ -139,9 +144,11 @@ void main() {
         slug: 'my-team-url-slug',
         name: 'Example Name',
         isRerequestable: false,
-        requires: UpdateProjectCheckRequestBodyRequires.fromJson('deployment-url'),
+        requires:
+            UpdateProjectCheckRequestBodyRequires.fromJson('deployment-url'),
         targets: ['targets'],
-        blocks: UpdateProjectCheckRequestBodyBlocks.fromJson('deployment-alias'),
+        blocks:
+            UpdateProjectCheckRequestBodyBlocks.fromJson('deployment-alias'),
         timeout: 300,
       );
       example.expectAnswer(actual);

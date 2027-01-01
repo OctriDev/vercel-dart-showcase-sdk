@@ -4,22 +4,31 @@
 part of 'projects_get.dart';
 
 final class GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslModel
-  extends GetProjectEnvResponseWithInternalContentHintContentHint {
-  final GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSsl value;
-  const GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithInternalContentHintContentHint {
+  final GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSsl
+      value;
+  const GetProjectEnvResponseWithInternalContentHintContentHintPostgresUrlNoSslModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretModel
-  extends GetProjectEnvResponseWithInternalContentHintContentHint {
-  final GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecret value;
-  const GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithInternalContentHintContentHint {
+  final GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecret
+      value;
+  const GetProjectEnvResponseWithInternalContentHintContentHintIntegrationStoreSecretModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringModel
-  extends GetProjectEnvResponseWithInternalContentHintContentHint {
-  final GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionString value;
-  const GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends GetProjectEnvResponseWithInternalContentHintContentHint {
+  final GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionString
+      value;
+  const GetProjectEnvResponseWithInternalContentHintContentHintFlagsConnectionStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

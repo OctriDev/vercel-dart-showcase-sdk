@@ -6,12 +6,16 @@ part of '../vercel.dart';
 class ObservabilityNamespace {
   final ClientConfig _config;
   ObservabilityNamespace(ClientConfig config) : _config = config;
+
   /// Lists the projects currently configured as disabled for Observability Plus on a team. Use this request to review
   /// which projects have the disabled setting and when that setting was applied.
   ///
   /// Lists the projects that are currently configured as disabled for Observability Plus on a team.
-  Future<GetObservabilityConfigurationProjectsResponse> getConfigurationProjects(
-      {String? teamId, String? slug, RequestOptions? requestOptions}) async {
+  Future<GetObservabilityConfigurationProjectsResponse>
+      getConfigurationProjects(
+          {String? teamId,
+          String? slug,
+          RequestOptions? requestOptions}) async {
     return observability_methods.getObservabilityConfigurationProjects(
       _config,
       teamId: teamId,
@@ -79,18 +83,19 @@ class ObservabilityNamespace {
   /// identify metrics for querying.
   Future<GetObservabilitySchemaResponse> getSchema(
       {RequestOptions? requestOptions}) async {
-    return observability_methods.getObservabilitySchema(_config, requestOptions: requestOptions);
+    return observability_methods.getObservabilitySchema(_config,
+        requestOptions: requestOptions);
   }
 
   /// Retrieves the Observability schema for a specific metric. Supply `metricId` to get the metric's supported
   /// aggregations, dimensions, unit, and default aggregation.
-  Future<List<GetObservabilitySchemaByMetricIdResponseItem>> getSchemaByMetricId(
-      {required String metricId, RequestOptions? requestOptions}) async {
+  Future<List<GetObservabilitySchemaByMetricIdResponseItem>>
+      getSchemaByMetricId(
+          {required String metricId, RequestOptions? requestOptions}) async {
     return observability_methods.getObservabilitySchemaByMetricId(
       _config,
       metricId: metricId,
       requestOptions: requestOptions,
     );
   }
-
 }

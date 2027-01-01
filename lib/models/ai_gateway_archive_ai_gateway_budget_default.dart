@@ -5,13 +5,12 @@ part of 'ai_gateway.dart';
 
 /// The budget default scope to delete.
 final class ArchiveAiGatewayBudgetDefaultScopeType {
-
   final String value;
 
   const ArchiveAiGatewayBudgetDefaultScopeType._(this.value);
 
   factory ArchiveAiGatewayBudgetDefaultScopeType.fromJson(String value) =>
-    ArchiveAiGatewayBudgetDefaultScopeType._(value);
+      ArchiveAiGatewayBudgetDefaultScopeType._(value);
 
   static const team = ArchiveAiGatewayBudgetDefaultScopeType._('team');
   static const project = ArchiveAiGatewayBudgetDefaultScopeType._('project');
@@ -20,10 +19,13 @@ final class ArchiveAiGatewayBudgetDefaultScopeType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ArchiveAiGatewayBudgetDefaultScopeType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ArchiveAiGatewayBudgetDefaultScopeType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

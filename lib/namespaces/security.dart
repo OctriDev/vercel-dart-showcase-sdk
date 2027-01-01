@@ -6,6 +6,7 @@ part of '../vercel.dart';
 class SecurityNamespace {
   final ClientConfig _config;
   SecurityNamespace(ClientConfig config) : _config = config;
+
   /// Updates whether Attack Challenge mode is enabled for a project. Supply `projectId` and `attackModeEnabled`;
   /// include `attackModeActiveUntil` when using the request variant that sets an active-until time. The response
   /// includes the updated setting and its update timestamp.
@@ -32,7 +33,8 @@ class SecurityNamespace {
   /// Lists WAF configs for a project
   Future<GetSecurityFirewallConfigResponse> getFirewallConfig(
       {RequestOptions? requestOptions}) async {
-    return security_methods.getSecurityFirewallConfig(_config, requestOptions: requestOptions);
+    return security_methods.getSecurityFirewallConfig(_config,
+        requestOptions: requestOptions);
   }
 
   /// Replaces the firewall configuration for a project, creating a configuration if one does not already exist. Supply
@@ -128,8 +130,10 @@ class SecurityNamespace {
   /// promote; the response contains the activated configuration.
   ///
   /// Promotes a draft WAF config to an active config
-  Future<CreateSecurityFirewallConfigByConfigVersionActivateResponse> createFirewallConfigByConfigVersionActivate(
-      {required String configVersion, RequestOptions? requestOptions}) async {
+  Future<CreateSecurityFirewallConfigByConfigVersionActivateResponse>
+      createFirewallConfigByConfigVersionActivate(
+          {required String configVersion,
+          RequestOptions? requestOptions}) async {
     return security_methods.createSecurityFirewallConfigByConfigVersionActivate(
       _config,
       configVersion: configVersion,
@@ -276,7 +280,8 @@ class SecurityNamespace {
   Future<CreateConditionalBypassResponse> createConditionalBypass(
       {required String projectId,
       required String domain,
-      required List<CreateConditionalBypassRequestBodyConditionGroupItem> conditionGroup,
+      required List<CreateConditionalBypassRequestBodyConditionGroupItem>
+          conditionGroup,
       String? slug,
       String? teamId,
       String? note,
@@ -370,21 +375,20 @@ class SecurityNamespace {
   ///
   /// Aggregate counts over the firewall actions matched by the same filters as `GET /v1/security/firewall/events`,
   /// without fetching any rows. Counts are of policies (mitigations), including ones that matched no requests.
-  Future<GetSecurityFirewallEventsSummaryResponse>
-      getFirewallEventsSummary(
-          {required String projectId,
-          double? startTimestamp,
-          double? endTimestamp,
-          String? hosts,
-          List<String>? ip,
-          bool? isActive,
-          List<GetSecurityFirewallEventsSummaryAction>? action,
-          List<GetSecurityFirewallEventsSummaryActionType>? actionType,
-          GetSecurityFirewallEventsSummaryRuleKind? ruleKind,
-          List<String>? ruleId,
-          String? teamId,
-          String? slug,
-          RequestOptions? requestOptions}) async {
+  Future<GetSecurityFirewallEventsSummaryResponse> getFirewallEventsSummary(
+      {required String projectId,
+      double? startTimestamp,
+      double? endTimestamp,
+      String? hosts,
+      List<String>? ip,
+      bool? isActive,
+      List<GetSecurityFirewallEventsSummaryAction>? action,
+      List<GetSecurityFirewallEventsSummaryActionType>? actionType,
+      GetSecurityFirewallEventsSummaryRuleKind? ruleKind,
+      List<String>? ruleId,
+      String? teamId,
+      String? slug,
+      RequestOptions? requestOptions}) async {
     return security_methods.getSecurityFirewallEventsSummary(
       _config,
       projectId: projectId,
@@ -420,5 +424,4 @@ class SecurityNamespace {
       requestOptions: requestOptions,
     );
   }
-
 }

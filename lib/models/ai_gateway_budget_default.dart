@@ -40,51 +40,81 @@ class AiGatewayBudgetDefault implements SdkJsonModel {
     Object? refreshPeriod = sdkOmittedValue,
     Object? scopeType = sdkOmittedValue,
     Object? updatedAt = sdkOmittedValue,
-  }) => AiGatewayBudgetDefault(
-    active: identical(active, sdkOmittedValue) ? this.active : active as AiGatewayBudgetDefaultActive,
-    alertThresholds: identical(
-      alertThresholds,
-      sdkOmittedValue,
-    ) ? this.alertThresholds : alertThresholds as List<double>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    limitAmount: identical(limitAmount, sdkOmittedValue) ? this.limitAmount : limitAmount as double,
-    refreshPeriod: identical(
-      refreshPeriod,
-      sdkOmittedValue,
-    ) ? this.refreshPeriod : refreshPeriod as AiGatewayBudgetDefaultRefreshPeriod,
-    scopeType: identical(scopeType, sdkOmittedValue) ? this.scopeType : scopeType as AiGatewayBudgetDefaultScopeType,
-    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
-  );
+  }) =>
+      AiGatewayBudgetDefault(
+        active: identical(active, sdkOmittedValue)
+            ? this.active
+            : active as AiGatewayBudgetDefaultActive,
+        alertThresholds: identical(
+          alertThresholds,
+          sdkOmittedValue,
+        )
+            ? this.alertThresholds
+            : alertThresholds as List<double>?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        limitAmount: identical(limitAmount, sdkOmittedValue)
+            ? this.limitAmount
+            : limitAmount as double,
+        refreshPeriod: identical(
+          refreshPeriod,
+          sdkOmittedValue,
+        )
+            ? this.refreshPeriod
+            : refreshPeriod as AiGatewayBudgetDefaultRefreshPeriod,
+        scopeType: identical(scopeType, sdkOmittedValue)
+            ? this.scopeType
+            : scopeType as AiGatewayBudgetDefaultScopeType,
+        updatedAt: identical(updatedAt, sdkOmittedValue)
+            ? this.updatedAt
+            : updatedAt as double,
+      );
 
-  factory AiGatewayBudgetDefault.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AiGatewayBudgetDefault(
-    active: sdkRequired<AiGatewayBudgetDefaultActive>(
-      json['active'] != null ? AiGatewayBudgetDefaultActive.fromJson(json['active'] as bool) : null,
-      'active',
-    ),
-    alertThresholds: (json['alertThresholds'] as List?)?.map((e) => (e as num).toDouble()).toList(),
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    limitAmount: sdkRequired<double>((json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
-    refreshPeriod: sdkRequired<AiGatewayBudgetDefaultRefreshPeriod>(
-      json['refreshPeriod'] != null
-        ? AiGatewayBudgetDefaultRefreshPeriod.fromJson(json['refreshPeriod'] as String)
-        : null,
-      'refreshPeriod',
-    ),
-    scopeType: sdkRequired<AiGatewayBudgetDefaultScopeType>(
-      json['scopeType'] != null ? AiGatewayBudgetDefaultScopeType.fromJson(json['scopeType'] as String) : null,
-      'scopeType',
-    ),
-    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
-  ), json);
+  factory AiGatewayBudgetDefault.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          AiGatewayBudgetDefault(
+            active: sdkRequired<AiGatewayBudgetDefaultActive>(
+              json['active'] != null
+                  ? AiGatewayBudgetDefaultActive.fromJson(
+                      json['active'] as bool)
+                  : null,
+              'active',
+            ),
+            alertThresholds: (json['alertThresholds'] as List?)
+                ?.map((e) => (e as num).toDouble())
+                .toList(),
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            limitAmount: sdkRequired<double>(
+                (json['limitAmount'] as num?)?.toDouble(), 'limitAmount'),
+            refreshPeriod: sdkRequired<AiGatewayBudgetDefaultRefreshPeriod>(
+              json['refreshPeriod'] != null
+                  ? AiGatewayBudgetDefaultRefreshPeriod.fromJson(
+                      json['refreshPeriod'] as String)
+                  : null,
+              'refreshPeriod',
+            ),
+            scopeType: sdkRequired<AiGatewayBudgetDefaultScopeType>(
+              json['scopeType'] != null
+                  ? AiGatewayBudgetDefaultScopeType.fromJson(
+                      json['scopeType'] as String)
+                  : null,
+              'scopeType',
+            ),
+            updatedAt: sdkRequired<double>(
+                (json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'active': active.toJson(),
-    if (alertThresholds case final value?) 'alertThresholds': value,
-    'createdAt': createdAt,
-    'limitAmount': limitAmount,
-    'refreshPeriod': refreshPeriod.toJson(),
-    'scopeType': scopeType.toJson(),
-    'updatedAt': updatedAt,
-  };
+        'active': active.toJson(),
+        if (alertThresholds case final value?) 'alertThresholds': value,
+        'createdAt': createdAt,
+        'limitAmount': limitAmount,
+        'refreshPeriod': refreshPeriod.toJson(),
+        'scopeType': scopeType.toJson(),
+        'updatedAt': updatedAt,
+      };
 }

@@ -7,14 +7,19 @@ part of 'deployments.dart';
 class FileTree implements SdkJsonModel {
   /// The list of children files of the directory (only valid for the `directory` type)
   final List<FileTree>? children;
+
   /// The content-type of the file (only valid for the `file` type)
   final String? contentType;
+
   /// The file "mode" indicating file type and permissions.
   final double mode;
+
   /// The name of the file tree entry
   final String name;
+
   /// String indicating the type of file tree entry.
   final FileTreeType type;
+
   /// The unique identifier of the file (only valid for the `file` type)
   final String? uid;
 
@@ -43,52 +48,73 @@ class FileTree implements SdkJsonModel {
     Object? name = sdkOmittedValue,
     Object? type = sdkOmittedValue,
     Object? uid = sdkOmittedValue,
-  }) => FileTree(
-    children: identical(children, sdkOmittedValue) ? this.children : children as List<FileTree>?,
-    contentType: identical(contentType, sdkOmittedValue) ? this.contentType : contentType as String?,
-    mode: identical(mode, sdkOmittedValue) ? this.mode : mode as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    type: identical(type, sdkOmittedValue) ? this.type : type as FileTreeType,
-    uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
-  );
+  }) =>
+      FileTree(
+        children: identical(children, sdkOmittedValue)
+            ? this.children
+            : children as List<FileTree>?,
+        contentType: identical(contentType, sdkOmittedValue)
+            ? this.contentType
+            : contentType as String?,
+        mode: identical(mode, sdkOmittedValue) ? this.mode : mode as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        type:
+            identical(type, sdkOmittedValue) ? this.type : type as FileTreeType,
+        uid: identical(uid, sdkOmittedValue) ? this.uid : uid as String?,
+      );
 
-  factory FileTree.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(FileTree(
-    children: (json['children'] as List?)?.map((e) => FileTree.fromJson(e as Map<String, dynamic>)).toList(),
-    contentType: json['contentType'] as String?,
-    mode: sdkRequired<double>((json['mode'] as num?)?.toDouble(), 'mode'),
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    type: sdkRequired<FileTreeType>(
-      json['type'] != null ? FileTreeType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    uid: json['uid'] as String?,
-  ), json);
+  factory FileTree.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(
+      FileTree(
+        children: (json['children'] as List?)
+            ?.map((e) => FileTree.fromJson(e as Map<String, dynamic>))
+            .toList(),
+        contentType: json['contentType'] as String?,
+        mode: sdkRequired<double>((json['mode'] as num?)?.toDouble(), 'mode'),
+        name: sdkRequired<String>(json['name'] as String?, 'name'),
+        type: sdkRequired<FileTreeType>(
+          json['type'] != null
+              ? FileTreeType.fromJson(json['type'] as String)
+              : null,
+          'type',
+        ),
+        uid: json['uid'] as String?,
+      ),
+      json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (children case final value?) 'children': value.map((item) => item.toJson()).toList(),
-    if (contentType case final value?) 'contentType': value,
-    'mode': mode,
-    'name': name,
-    'type': type.toJson(),
-    if (uid case final value?) 'uid': value,
-  };
+        if (children case final value?)
+          'children': value.map((item) => item.toJson()).toList(),
+        if (contentType case final value?) 'contentType': value,
+        'mode': mode,
+        'name': name,
+        'type': type.toJson(),
+        if (uid case final value?) 'uid': value,
+      };
 }
 
 sealed class FlagJSONValue extends SdkUnion {
   const FlagJSONValue();
   factory FlagJSONValue.fromJson(Object? json) {
-    if (json is String) { return FlagJSONValueString(json); }
-    if (json is num) { return FlagJSONValueDouble(json.toDouble()); }
+    if (json is String) {
+      return FlagJSONValueString(json);
+    }
+    if (json is num) {
+      return FlagJSONValueDouble(json.toDouble());
+    }
     if (json is List) {
-      return FlagJSONValueList(json.map((item) => item == null ? null : FlagJSONValue.fromJson(item)).toList());
+      return FlagJSONValueList(json
+          .map((item) => item == null ? null : FlagJSONValue.fromJson(item))
+          .toList());
     }
     if (json is Map) {
-      return FlagJSONValueMap(
-        json.map((key, value) => MapEntry(key as String, value == null ? null : FlagJSONValue.fromJson(value)))
-      );
+      return FlagJSONValueMap(json.map((key, value) => MapEntry(key as String,
+          value == null ? null : FlagJSONValue.fromJson(value))));
     }
-    try { return FlagJSONValuePresetModel(FlagJSONValuePreset.fromJson(json as bool)); } catch (_) {}
+    try {
+      return FlagJSONValuePresetModel(
+          FlagJSONValuePreset.fromJson(json as bool));
+    } catch (_) {}
     throw FormatException("No variant matched for FlagJSONValue");
   }
 }
@@ -96,31 +122,36 @@ sealed class FlagJSONValue extends SdkUnion {
 final class FlagJSONValueString extends FlagJSONValue {
   final String value;
   const FlagJSONValueString(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class FlagJSONValueDouble extends FlagJSONValue {
   final double value;
   const FlagJSONValueDouble(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }
 
 final class FlagJSONValueList extends FlagJSONValue {
   final List<FlagJSONValue?> value;
   const FlagJSONValueList(this.value);
-  @override Object? toJson() => value.map((item) => item?.toJson()).toList();
+  @override
+  Object? toJson() => value.map((item) => item?.toJson()).toList();
 }
 
 final class FlagJSONValueMap extends FlagJSONValue {
   final Map<String, FlagJSONValue?> value;
   const FlagJSONValueMap(this.value);
-  @override Object? toJson() => value.map((key, value) => MapEntry(key, value?.toJson()));
+  @override
+  Object? toJson() => value.map((key, value) => MapEntry(key, value?.toJson()));
 }
 
 final class FlagJSONValuePresetModel extends FlagJSONValue {
   final FlagJSONValuePreset value;
   const FlagJSONValuePresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 class UploadFileResponseObject implements SdkJsonModel {
@@ -129,20 +160,28 @@ class UploadFileResponseObject implements SdkJsonModel {
 
   const UploadFileResponseObject({required this.urls});
 
-  UploadFileResponseObject Function({List<String> urls}) get copyWith => _copyWith;
+  UploadFileResponseObject Function({List<String> urls}) get copyWith =>
+      _copyWith;
 
-  UploadFileResponseObject _copyWith({Object? urls = sdkOmittedValue}) => UploadFileResponseObject(
-    urls: identical(urls, sdkOmittedValue) ? this.urls : urls as List<String>,
-  );
+  UploadFileResponseObject _copyWith({Object? urls = sdkOmittedValue}) =>
+      UploadFileResponseObject(
+        urls:
+            identical(urls, sdkOmittedValue) ? this.urls : urls as List<String>,
+      );
 
-  factory UploadFileResponseObject.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UploadFileResponseObject(
-    urls: sdkRequired<List<String>>((json['urls'] as List?)?.map((e) => e as String).toList(), 'urls'),
-  ), json);
+  factory UploadFileResponseObject.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadFileResponseObject(
+            urls: sdkRequired<List<String>>(
+                (json['urls'] as List?)?.map((e) => e as String).toList(),
+                'urls'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'urls': urls,
-  };
+        'urls': urls,
+      };
 }
 
 sealed class UploadFileResponse extends SdkUnion {
@@ -151,12 +190,17 @@ sealed class UploadFileResponse extends SdkUnion {
     if (json is Map<String, dynamic>) {
       try {
         final value = UploadFileResponseObject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadFileResponseObjectModel(value); }
+        if (sdkKeepsEveryKey(json, value.toJson())) {
+          return UploadFileResponseObjectModel(value);
+        }
       } catch (_) {}
     }
-    if (json is Map) { return UploadFileResponseMap(Map<String, Object?>.from(json)); }
+    if (json is Map) {
+      return UploadFileResponseMap(Map<String, Object?>.from(json));
+    }
     try {
-      return UploadFileResponseObjectModel(UploadFileResponseObject.fromJson(json as Map<String, dynamic>));
+      return UploadFileResponseObjectModel(
+          UploadFileResponseObject.fromJson(json as Map<String, dynamic>));
     } catch (_) {}
     throw FormatException("No variant matched for UploadFileResponse");
   }
@@ -165,11 +209,13 @@ sealed class UploadFileResponse extends SdkUnion {
 final class UploadFileResponseObjectModel extends UploadFileResponse {
   final UploadFileResponseObject value;
   const UploadFileResponseObjectModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class UploadFileResponseMap extends UploadFileResponse {
   final Map<String, Object?> value;
   const UploadFileResponseMap(this.value);
-  @override Object? toJson() => value;
+  @override
+  Object? toJson() => value;
 }

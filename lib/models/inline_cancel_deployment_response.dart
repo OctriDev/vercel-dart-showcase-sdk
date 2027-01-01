@@ -10,24 +10,30 @@ class CancelDeploymentResponse implements SdkJsonModel {
   /// A list of all the aliases (default aliases, staging aliases and production aliases) that were assigned upon
   /// deployment creation
   final List<String>? alias;
+
   /// A boolean that will be true when the aliases from the alias property were assigned successfully
   final CancelDeploymentResponseAliasAssigned aliasAssigned;
   final CancelDeploymentResponseAliasAssignedAt? aliasAssignedAt;
+
   /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
   final CancelDeploymentResponseAliasError? aliasError;
   final String? aliasFinal;
   final CancelDeploymentResponseAliasWarning? aliasWarning;
   final CancelDeploymentResponseAlwaysRefuseToBuild? alwaysRefuseToBuild;
   final CancelDeploymentResponseAtproto? atproto;
+
   /// Attribution metadata for the deployment, linking commit author to git and Vercel users. Only populated when the
   /// `enable-deployment-attribution` flag is enabled.
   final CancelDeploymentResponseAttribution? attribution;
+
   /// applies to custom domains only, defaults to `true`
-  final CancelDeploymentResponseAutoAssignCustomDomains? autoAssignCustomDomains;
+  final CancelDeploymentResponseAutoAssignCustomDomains?
+      autoAssignCustomDomains;
   final List<String>? automaticAliases;
   final double bootedAt;
   final CancelDeploymentResponseBuild build;
   final List<String>? buildArtifactUrls;
+
   /// Since April 2025 it necessary for On-Demand Concurrency Minutes calculation
   final double? buildContainerFinishedAt;
   final double? buildErrorAt;
@@ -38,21 +44,26 @@ class CancelDeploymentResponse implements SdkJsonModel {
   final CancelDeploymentResponseChecks? checks;
   final CancelDeploymentResponseChecksConclusion? checksConclusion;
   final CancelDeploymentResponseChecksState? checksState;
+
   /// Since February 2025 the configuration must include snapshot data at the time of deployment creation to capture
   /// properties for the /deployments/:id/config endpoint utilized for displaying Deployment Configuration on the
   /// frontend This is optional because older deployments may not have this data captured
   final CancelDeploymentResponseConfig? config;
   final CancelDeploymentResponseConnectBuildsEnabled? connectBuildsEnabled;
   final String? connectConfigurationId;
+
   /// A number containing the date when the deployment was created in milliseconds
   final double createdAt;
   final String createdIn;
+
   /// Information about the deployment creator
   final CancelDeploymentResponseCreator creator;
   final List<CancelDeploymentResponseCronsItem>? crons;
   final CancelDeploymentResponseCustomEnvironment? customEnvironment;
+
   /// Computed field that is only available for deployments with a microfrontend configuration.
   final String? defaultRoute;
+
   /// A number containing the date when the deployment was deleted at milliseconds
   final double? deletedAt;
   final CancelDeploymentResponseDuration duration;
@@ -65,92 +76,119 @@ class CancelDeploymentResponse implements SdkJsonModel {
   final Map<String, CancelDeploymentResponseFunctionsValue>? functions;
   final CancelDeploymentResponseGitRepo? gitRepo;
   final CancelDeploymentResponseGitSource? gitSource;
+
   /// A string holding the unique ID of the deployment
   final String id;
   final CancelDeploymentResponseImages? images;
   final double? initReadyAt;
   final String? inspectorUrl;
   final CancelDeploymentResponseIntegrations? integrations;
-  final CancelDeploymentResponseIsFirstBranchDeployment? isFirstBranchDeployment;
-  final CancelDeploymentResponseIsInConcurrentBuildsQueue isInConcurrentBuildsQueue;
+  final CancelDeploymentResponseIsFirstBranchDeployment?
+      isFirstBranchDeployment;
+  final CancelDeploymentResponseIsInConcurrentBuildsQueue
+      isInConcurrentBuildsQueue;
+
   /// Whether this deployment completed through the instant static fast path.
   final CancelDeploymentResponseIsInstantStatic? isInstantStatic;
   final CancelDeploymentResponseIsInSystemBuildsQueue isInSystemBuildsQueue;
   final List<CancelDeploymentResponseLambdasItem>? lambdas;
+
   /// Present when deployment was created with manual provisioning enabled, either explicitly or via the experimental
   /// BYOC git flow. The deployment stays in INITIALIZING until /continue is called.
   final CancelDeploymentResponseManualProvisioning? manualProvisioning;
   final Map<String, String> meta;
   final CancelDeploymentResponseMicrofrontends? microfrontends;
   final String? monorepoManager;
+
   /// The name of the project associated with the deployment at the time that the deployment was created
   final String name;
+
   /// If set it overrides the `projectSettings.nodeVersion` for this deployment.
   final CancelDeploymentResponseNodeVersion? nodeVersion;
   final CancelDeploymentResponseOidcTokenClaims? oidcTokenClaims;
   final CancelDeploymentResponseOomReport? oomReport;
   final String? originCacheRegion;
   final String ownerId;
+
   /// Since November 2023 this field defines a Secure Compute network that will only be used to deploy passive lambdas
   /// to (as in passiveRegions)
   final String? passiveConnectConfigurationId;
+
   /// Since November 2023 this field defines a set of regions that we will deploy the lambda to passively Lambdas will
   /// be deployed to these regions but only invoked if all of the primary `regions` are marked as out of service
   final List<String>? passiveRegions;
   final CancelDeploymentResponsePlan plan;
+
   /// Metadata about the source platform that triggered the deployment. Allows us to map a deployment back to a platform
   /// (e.g. the chat that created it)
   final CancelDeploymentResponsePlatform? platform;
   final CancelDeploymentResponsePrebuilt? prebuilt;
+
   /// Whether or not preview comments are enabled for the deployment
   final CancelDeploymentResponsePreviewCommentsEnabled? previewCommentsEnabled;
+
   /// The public project information associated with the deployment.
   final CancelDeploymentResponseProject? project;
   final String projectId;
   final CancelDeploymentResponseProjectSettings projectSettings;
+
   /// A boolean representing if the deployment is public or not. By default this is `false`
   final CancelDeploymentResponsePublic public;
   final double? ready;
+
   /// The state of the deployment depending on the process of deploying, or if it is ready or in an error state
   final CancelDeploymentResponseReadyState readyState;
   final String? readyStateReason;
+
   /// Substate of deployment when readyState is 'READY' Tracks whether or not deployment has seen production traffic: -
   /// STAGED: never seen production traffic - ROLLING: in the process of having production traffic gradually
   /// transitioned. - PROMOTED: has seen production traffic
   final CancelDeploymentResponseReadySubstate? readySubstate;
+
   /// The regions the deployment exists in
   final List<String> regions;
   final CancelDeploymentResponseResourceConfig? resourceConfig;
   final List<CancelDeploymentResponseRoutesItem>? routes;
+
   /// NSNB Blocked metadata
   final CancelDeploymentResponseSeatBlock? seatBlock;
+
   /// Services detected during build from vercel.json experimentalServices or auto-detected from project structure. Used
   /// to inject service URLs as environment variables at runtime.
   final List<CancelDeploymentResponseServicesItem>? services;
+
   /// flag to indicate if the deployment was deleted by retention policy
   final CancelDeploymentResponseSoftDeletedByRetention? softDeletedByRetention;
+
   /// Where was the deployment created from. Best-effort guess for metrics only — not authoritative; do not gate
   /// behavior on it.
   final CancelDeploymentResponseSource? source;
   final CancelDeploymentResponseStatus status;
+
   /// If defined, either `staging` if a staging alias in the format `&lt;project&gt;.&lt;team&gt;.now.sh` was assigned
   /// upon creation, or `production` if the aliases from `alias` were assigned. `null` value indicates the "preview"
   /// deployment.
   final CancelDeploymentResponseTarget? target;
+
   /// The team that owns the deployment if any
   final CancelDeploymentResponseTeam? team;
   final CancelDeploymentResponseTtyBuildLogs? ttyBuildLogs;
   final CancelDeploymentResponseType type;
+
   /// A number containing the date when the deployment was undeleted at milliseconds
   final double? undeletedAt;
+
   /// A string with the unique URL of the deployment
   final String url;
+
   /// An array of domains that were provided by the user when creating the Deployment.
   final List<String>? userAliases;
+
   /// Since January 2025 User-configured deployment ID for skew protection with pre-built deployments. This is set when
   /// users configure a custom deploymentId in their next.config.js file. This allows Next.js to use skew protection
   /// even when deployments are pre-built outside of Vercel's build system.
   final String? userConfiguredDeploymentId;
+
   /// The platform version that was used to create the deployment.
   final CancelDeploymentResponseVersion version;
 
@@ -443,534 +481,860 @@ class CancelDeploymentResponse implements SdkJsonModel {
     Object? userAliases = sdkOmittedValue,
     Object? userConfiguredDeploymentId = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => CancelDeploymentResponse(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as List<String>?,
-    aliasAssigned: identical(
-      aliasAssigned,
-      sdkOmittedValue,
-    ) ? this.aliasAssigned : aliasAssigned as CancelDeploymentResponseAliasAssigned,
-    aliasAssignedAt: identical(
-      aliasAssignedAt,
-      sdkOmittedValue,
-    ) ? this.aliasAssignedAt : aliasAssignedAt as CancelDeploymentResponseAliasAssignedAt?,
-    aliasError: identical(
-      aliasError,
-      sdkOmittedValue,
-    ) ? this.aliasError : aliasError as CancelDeploymentResponseAliasError?,
-    aliasFinal: identical(aliasFinal, sdkOmittedValue) ? this.aliasFinal : aliasFinal as String?,
-    aliasWarning: identical(
-      aliasWarning,
-      sdkOmittedValue,
-    ) ? this.aliasWarning : aliasWarning as CancelDeploymentResponseAliasWarning?,
-    alwaysRefuseToBuild: identical(
-      alwaysRefuseToBuild,
-      sdkOmittedValue,
-    ) ? this.alwaysRefuseToBuild : alwaysRefuseToBuild as CancelDeploymentResponseAlwaysRefuseToBuild?,
-    atproto: identical(atproto, sdkOmittedValue) ? this.atproto : atproto as CancelDeploymentResponseAtproto?,
-    attribution: identical(
-      attribution,
-      sdkOmittedValue,
-    ) ? this.attribution : attribution as CancelDeploymentResponseAttribution?,
-    autoAssignCustomDomains: identical(
-      autoAssignCustomDomains,
-      sdkOmittedValue,
-    ) ? this.autoAssignCustomDomains : autoAssignCustomDomains as CancelDeploymentResponseAutoAssignCustomDomains?,
-    automaticAliases: identical(
-      automaticAliases,
-      sdkOmittedValue,
-    ) ? this.automaticAliases : automaticAliases as List<String>?,
-    bootedAt: identical(bootedAt, sdkOmittedValue) ? this.bootedAt : bootedAt as double,
-    build: identical(build, sdkOmittedValue) ? this.build : build as CancelDeploymentResponseBuild,
-    buildArtifactUrls: identical(
-      buildArtifactUrls,
-      sdkOmittedValue,
-    ) ? this.buildArtifactUrls : buildArtifactUrls as List<String>?,
-    buildContainerFinishedAt: identical(
-      buildContainerFinishedAt,
-      sdkOmittedValue,
-    ) ? this.buildContainerFinishedAt : buildContainerFinishedAt as double?,
-    buildErrorAt: identical(buildErrorAt, sdkOmittedValue) ? this.buildErrorAt : buildErrorAt as double?,
-    buildingAt: identical(buildingAt, sdkOmittedValue) ? this.buildingAt : buildingAt as double,
-    builds: identical(builds, sdkOmittedValue) ? this.builds : builds as List<CancelDeploymentResponseBuildsItem>?,
-    buildSkipped: identical(
-      buildSkipped,
-      sdkOmittedValue,
-    ) ? this.buildSkipped : buildSkipped as CancelDeploymentResponseBuildSkipped,
-    canceledAt: identical(canceledAt, sdkOmittedValue) ? this.canceledAt : canceledAt as double?,
-    checks: identical(checks, sdkOmittedValue) ? this.checks : checks as CancelDeploymentResponseChecks?,
-    checksConclusion: identical(
-      checksConclusion,
-      sdkOmittedValue,
-    ) ? this.checksConclusion : checksConclusion as CancelDeploymentResponseChecksConclusion?,
-    checksState: identical(
-      checksState,
-      sdkOmittedValue,
-    ) ? this.checksState : checksState as CancelDeploymentResponseChecksState?,
-    config: identical(config, sdkOmittedValue) ? this.config : config as CancelDeploymentResponseConfig?,
-    connectBuildsEnabled: identical(
-      connectBuildsEnabled,
-      sdkOmittedValue,
-    ) ? this.connectBuildsEnabled : connectBuildsEnabled as CancelDeploymentResponseConnectBuildsEnabled?,
-    connectConfigurationId: identical(
-      connectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.connectConfigurationId : connectConfigurationId as String?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    createdIn: identical(createdIn, sdkOmittedValue) ? this.createdIn : createdIn as String,
-    creator: identical(creator, sdkOmittedValue) ? this.creator : creator as CancelDeploymentResponseCreator,
-    crons: identical(crons, sdkOmittedValue) ? this.crons : crons as List<CancelDeploymentResponseCronsItem>?,
-    customEnvironment: identical(
-      customEnvironment,
-      sdkOmittedValue,
-    ) ? this.customEnvironment : customEnvironment as CancelDeploymentResponseCustomEnvironment?,
-    defaultRoute: identical(defaultRoute, sdkOmittedValue) ? this.defaultRoute : defaultRoute as String?,
-    deletedAt: identical(deletedAt, sdkOmittedValue) ? this.deletedAt : deletedAt as double?,
-    duration: identical(duration, sdkOmittedValue) ? this.duration : duration as CancelDeploymentResponseDuration,
-    env: identical(env, sdkOmittedValue) ? this.env : env as List<String>,
-    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
-    errorLink: identical(errorLink, sdkOmittedValue) ? this.errorLink : errorLink as String?,
-    errorMessage: identical(errorMessage, sdkOmittedValue) ? this.errorMessage : errorMessage as String?,
-    errorStep: identical(errorStep, sdkOmittedValue) ? this.errorStep : errorStep as String?,
-    flags: identical(flags, sdkOmittedValue) ? this.flags : flags as CancelDeploymentResponseFlags?,
-    functions: identical(
-      functions,
-      sdkOmittedValue,
-    ) ? this.functions : functions as Map<String, CancelDeploymentResponseFunctionsValue>?,
-    gitRepo: identical(gitRepo, sdkOmittedValue) ? this.gitRepo : gitRepo as CancelDeploymentResponseGitRepo?,
-    gitSource: identical(gitSource, sdkOmittedValue) ? this.gitSource : gitSource as CancelDeploymentResponseGitSource?,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    images: identical(images, sdkOmittedValue) ? this.images : images as CancelDeploymentResponseImages?,
-    initReadyAt: identical(initReadyAt, sdkOmittedValue) ? this.initReadyAt : initReadyAt as double?,
-    inspectorUrl: identical(inspectorUrl, sdkOmittedValue) ? this.inspectorUrl : inspectorUrl as String?,
-    integrations: identical(
-      integrations,
-      sdkOmittedValue,
-    ) ? this.integrations : integrations as CancelDeploymentResponseIntegrations?,
-    isFirstBranchDeployment: identical(
-      isFirstBranchDeployment,
-      sdkOmittedValue,
-    ) ? this.isFirstBranchDeployment : isFirstBranchDeployment as CancelDeploymentResponseIsFirstBranchDeployment?,
-    isInConcurrentBuildsQueue: identical(
-      isInConcurrentBuildsQueue,
-      sdkOmittedValue,
-    ) ? this.isInConcurrentBuildsQueue : isInConcurrentBuildsQueue as CancelDeploymentResponseIsInConcurrentBuildsQueue,
-    isInstantStatic: identical(
-      isInstantStatic,
-      sdkOmittedValue,
-    ) ? this.isInstantStatic : isInstantStatic as CancelDeploymentResponseIsInstantStatic?,
-    isInSystemBuildsQueue: identical(
-      isInSystemBuildsQueue,
-      sdkOmittedValue,
-    ) ? this.isInSystemBuildsQueue : isInSystemBuildsQueue as CancelDeploymentResponseIsInSystemBuildsQueue,
-    lambdas: identical(lambdas, sdkOmittedValue) ? this.lambdas : lambdas as List<CancelDeploymentResponseLambdasItem>?,
-    manualProvisioning: identical(
-      manualProvisioning,
-      sdkOmittedValue,
-    ) ? this.manualProvisioning : manualProvisioning as CancelDeploymentResponseManualProvisioning?,
-    meta: identical(meta, sdkOmittedValue) ? this.meta : meta as Map<String, String>,
-    microfrontends: identical(
-      microfrontends,
-      sdkOmittedValue,
-    ) ? this.microfrontends : microfrontends as CancelDeploymentResponseMicrofrontends?,
-    monorepoManager: identical(monorepoManager, sdkOmittedValue) ? this.monorepoManager : monorepoManager as String?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String,
-    nodeVersion: identical(
-      nodeVersion,
-      sdkOmittedValue,
-    ) ? this.nodeVersion : nodeVersion as CancelDeploymentResponseNodeVersion?,
-    oidcTokenClaims: identical(
-      oidcTokenClaims,
-      sdkOmittedValue,
-    ) ? this.oidcTokenClaims : oidcTokenClaims as CancelDeploymentResponseOidcTokenClaims?,
-    oomReport: identical(oomReport, sdkOmittedValue) ? this.oomReport : oomReport as CancelDeploymentResponseOomReport?,
-    originCacheRegion: identical(
-      originCacheRegion,
-      sdkOmittedValue,
-    ) ? this.originCacheRegion : originCacheRegion as String?,
-    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
-    passiveConnectConfigurationId: identical(
-      passiveConnectConfigurationId,
-      sdkOmittedValue,
-    ) ? this.passiveConnectConfigurationId : passiveConnectConfigurationId as String?,
-    passiveRegions: identical(passiveRegions, sdkOmittedValue) ? this.passiveRegions : passiveRegions as List<String>?,
-    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as CancelDeploymentResponsePlan,
-    platform: identical(platform, sdkOmittedValue) ? this.platform : platform as CancelDeploymentResponsePlatform?,
-    prebuilt: identical(prebuilt, sdkOmittedValue) ? this.prebuilt : prebuilt as CancelDeploymentResponsePrebuilt?,
-    previewCommentsEnabled: identical(
-      previewCommentsEnabled,
-      sdkOmittedValue,
-    ) ? this.previewCommentsEnabled : previewCommentsEnabled as CancelDeploymentResponsePreviewCommentsEnabled?,
-    project: identical(project, sdkOmittedValue) ? this.project : project as CancelDeploymentResponseProject?,
-    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
-    projectSettings: identical(
-      projectSettings,
-      sdkOmittedValue,
-    ) ? this.projectSettings : projectSettings as CancelDeploymentResponseProjectSettings,
-    public: identical(public, sdkOmittedValue) ? this.public : public as CancelDeploymentResponsePublic,
-    ready: identical(ready, sdkOmittedValue) ? this.ready : ready as double?,
-    readyState: identical(
-      readyState,
-      sdkOmittedValue,
-    ) ? this.readyState : readyState as CancelDeploymentResponseReadyState,
-    readyStateReason: identical(
-      readyStateReason,
-      sdkOmittedValue,
-    ) ? this.readyStateReason : readyStateReason as String?,
-    readySubstate: identical(
-      readySubstate,
-      sdkOmittedValue,
-    ) ? this.readySubstate : readySubstate as CancelDeploymentResponseReadySubstate?,
-    regions: identical(regions, sdkOmittedValue) ? this.regions : regions as List<String>,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as CancelDeploymentResponseResourceConfig?,
-    routes: identical(routes, sdkOmittedValue) ? this.routes : routes as List<CancelDeploymentResponseRoutesItem>?,
-    seatBlock: identical(seatBlock, sdkOmittedValue) ? this.seatBlock : seatBlock as CancelDeploymentResponseSeatBlock?,
-    services: identical(
-      services,
-      sdkOmittedValue,
-    ) ? this.services : services as List<CancelDeploymentResponseServicesItem>?,
-    softDeletedByRetention: identical(
-      softDeletedByRetention,
-      sdkOmittedValue,
-    ) ? this.softDeletedByRetention : softDeletedByRetention as CancelDeploymentResponseSoftDeletedByRetention?,
-    source: identical(source, sdkOmittedValue) ? this.source : source as CancelDeploymentResponseSource?,
-    status: identical(status, sdkOmittedValue) ? this.status : status as CancelDeploymentResponseStatus,
-    target: identical(target, sdkOmittedValue) ? this.target : target as CancelDeploymentResponseTarget?,
-    team: identical(team, sdkOmittedValue) ? this.team : team as CancelDeploymentResponseTeam?,
-    ttyBuildLogs: identical(
-      ttyBuildLogs,
-      sdkOmittedValue,
-    ) ? this.ttyBuildLogs : ttyBuildLogs as CancelDeploymentResponseTtyBuildLogs?,
-    type: identical(type, sdkOmittedValue) ? this.type : type as CancelDeploymentResponseType,
-    undeletedAt: identical(undeletedAt, sdkOmittedValue) ? this.undeletedAt : undeletedAt as double?,
-    url: identical(url, sdkOmittedValue) ? this.url : url as String,
-    userAliases: identical(userAliases, sdkOmittedValue) ? this.userAliases : userAliases as List<String>?,
-    userConfiguredDeploymentId: identical(
-      userConfiguredDeploymentId,
-      sdkOmittedValue,
-    ) ? this.userConfiguredDeploymentId : userConfiguredDeploymentId as String?,
-    version: identical(version, sdkOmittedValue) ? this.version : version as CancelDeploymentResponseVersion,
-  );
+  }) =>
+      CancelDeploymentResponse(
+        alias: identical(alias, sdkOmittedValue)
+            ? this.alias
+            : alias as List<String>?,
+        aliasAssigned: identical(
+          aliasAssigned,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssigned
+            : aliasAssigned as CancelDeploymentResponseAliasAssigned,
+        aliasAssignedAt: identical(
+          aliasAssignedAt,
+          sdkOmittedValue,
+        )
+            ? this.aliasAssignedAt
+            : aliasAssignedAt as CancelDeploymentResponseAliasAssignedAt?,
+        aliasError: identical(
+          aliasError,
+          sdkOmittedValue,
+        )
+            ? this.aliasError
+            : aliasError as CancelDeploymentResponseAliasError?,
+        aliasFinal: identical(aliasFinal, sdkOmittedValue)
+            ? this.aliasFinal
+            : aliasFinal as String?,
+        aliasWarning: identical(
+          aliasWarning,
+          sdkOmittedValue,
+        )
+            ? this.aliasWarning
+            : aliasWarning as CancelDeploymentResponseAliasWarning?,
+        alwaysRefuseToBuild: identical(
+          alwaysRefuseToBuild,
+          sdkOmittedValue,
+        )
+            ? this.alwaysRefuseToBuild
+            : alwaysRefuseToBuild
+                as CancelDeploymentResponseAlwaysRefuseToBuild?,
+        atproto: identical(atproto, sdkOmittedValue)
+            ? this.atproto
+            : atproto as CancelDeploymentResponseAtproto?,
+        attribution: identical(
+          attribution,
+          sdkOmittedValue,
+        )
+            ? this.attribution
+            : attribution as CancelDeploymentResponseAttribution?,
+        autoAssignCustomDomains: identical(
+          autoAssignCustomDomains,
+          sdkOmittedValue,
+        )
+            ? this.autoAssignCustomDomains
+            : autoAssignCustomDomains
+                as CancelDeploymentResponseAutoAssignCustomDomains?,
+        automaticAliases: identical(
+          automaticAliases,
+          sdkOmittedValue,
+        )
+            ? this.automaticAliases
+            : automaticAliases as List<String>?,
+        bootedAt: identical(bootedAt, sdkOmittedValue)
+            ? this.bootedAt
+            : bootedAt as double,
+        build: identical(build, sdkOmittedValue)
+            ? this.build
+            : build as CancelDeploymentResponseBuild,
+        buildArtifactUrls: identical(
+          buildArtifactUrls,
+          sdkOmittedValue,
+        )
+            ? this.buildArtifactUrls
+            : buildArtifactUrls as List<String>?,
+        buildContainerFinishedAt: identical(
+          buildContainerFinishedAt,
+          sdkOmittedValue,
+        )
+            ? this.buildContainerFinishedAt
+            : buildContainerFinishedAt as double?,
+        buildErrorAt: identical(buildErrorAt, sdkOmittedValue)
+            ? this.buildErrorAt
+            : buildErrorAt as double?,
+        buildingAt: identical(buildingAt, sdkOmittedValue)
+            ? this.buildingAt
+            : buildingAt as double,
+        builds: identical(builds, sdkOmittedValue)
+            ? this.builds
+            : builds as List<CancelDeploymentResponseBuildsItem>?,
+        buildSkipped: identical(
+          buildSkipped,
+          sdkOmittedValue,
+        )
+            ? this.buildSkipped
+            : buildSkipped as CancelDeploymentResponseBuildSkipped,
+        canceledAt: identical(canceledAt, sdkOmittedValue)
+            ? this.canceledAt
+            : canceledAt as double?,
+        checks: identical(checks, sdkOmittedValue)
+            ? this.checks
+            : checks as CancelDeploymentResponseChecks?,
+        checksConclusion: identical(
+          checksConclusion,
+          sdkOmittedValue,
+        )
+            ? this.checksConclusion
+            : checksConclusion as CancelDeploymentResponseChecksConclusion?,
+        checksState: identical(
+          checksState,
+          sdkOmittedValue,
+        )
+            ? this.checksState
+            : checksState as CancelDeploymentResponseChecksState?,
+        config: identical(config, sdkOmittedValue)
+            ? this.config
+            : config as CancelDeploymentResponseConfig?,
+        connectBuildsEnabled: identical(
+          connectBuildsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.connectBuildsEnabled
+            : connectBuildsEnabled
+                as CancelDeploymentResponseConnectBuildsEnabled?,
+        connectConfigurationId: identical(
+          connectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.connectConfigurationId
+            : connectConfigurationId as String?,
+        createdAt: identical(createdAt, sdkOmittedValue)
+            ? this.createdAt
+            : createdAt as double,
+        createdIn: identical(createdIn, sdkOmittedValue)
+            ? this.createdIn
+            : createdIn as String,
+        creator: identical(creator, sdkOmittedValue)
+            ? this.creator
+            : creator as CancelDeploymentResponseCreator,
+        crons: identical(crons, sdkOmittedValue)
+            ? this.crons
+            : crons as List<CancelDeploymentResponseCronsItem>?,
+        customEnvironment: identical(
+          customEnvironment,
+          sdkOmittedValue,
+        )
+            ? this.customEnvironment
+            : customEnvironment as CancelDeploymentResponseCustomEnvironment?,
+        defaultRoute: identical(defaultRoute, sdkOmittedValue)
+            ? this.defaultRoute
+            : defaultRoute as String?,
+        deletedAt: identical(deletedAt, sdkOmittedValue)
+            ? this.deletedAt
+            : deletedAt as double?,
+        duration: identical(duration, sdkOmittedValue)
+            ? this.duration
+            : duration as CancelDeploymentResponseDuration,
+        env: identical(env, sdkOmittedValue) ? this.env : env as List<String>,
+        errorCode: identical(errorCode, sdkOmittedValue)
+            ? this.errorCode
+            : errorCode as String?,
+        errorLink: identical(errorLink, sdkOmittedValue)
+            ? this.errorLink
+            : errorLink as String?,
+        errorMessage: identical(errorMessage, sdkOmittedValue)
+            ? this.errorMessage
+            : errorMessage as String?,
+        errorStep: identical(errorStep, sdkOmittedValue)
+            ? this.errorStep
+            : errorStep as String?,
+        flags: identical(flags, sdkOmittedValue)
+            ? this.flags
+            : flags as CancelDeploymentResponseFlags?,
+        functions: identical(
+          functions,
+          sdkOmittedValue,
+        )
+            ? this.functions
+            : functions as Map<String, CancelDeploymentResponseFunctionsValue>?,
+        gitRepo: identical(gitRepo, sdkOmittedValue)
+            ? this.gitRepo
+            : gitRepo as CancelDeploymentResponseGitRepo?,
+        gitSource: identical(gitSource, sdkOmittedValue)
+            ? this.gitSource
+            : gitSource as CancelDeploymentResponseGitSource?,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        images: identical(images, sdkOmittedValue)
+            ? this.images
+            : images as CancelDeploymentResponseImages?,
+        initReadyAt: identical(initReadyAt, sdkOmittedValue)
+            ? this.initReadyAt
+            : initReadyAt as double?,
+        inspectorUrl: identical(inspectorUrl, sdkOmittedValue)
+            ? this.inspectorUrl
+            : inspectorUrl as String?,
+        integrations: identical(
+          integrations,
+          sdkOmittedValue,
+        )
+            ? this.integrations
+            : integrations as CancelDeploymentResponseIntegrations?,
+        isFirstBranchDeployment: identical(
+          isFirstBranchDeployment,
+          sdkOmittedValue,
+        )
+            ? this.isFirstBranchDeployment
+            : isFirstBranchDeployment
+                as CancelDeploymentResponseIsFirstBranchDeployment?,
+        isInConcurrentBuildsQueue: identical(
+          isInConcurrentBuildsQueue,
+          sdkOmittedValue,
+        )
+            ? this.isInConcurrentBuildsQueue
+            : isInConcurrentBuildsQueue
+                as CancelDeploymentResponseIsInConcurrentBuildsQueue,
+        isInstantStatic: identical(
+          isInstantStatic,
+          sdkOmittedValue,
+        )
+            ? this.isInstantStatic
+            : isInstantStatic as CancelDeploymentResponseIsInstantStatic?,
+        isInSystemBuildsQueue: identical(
+          isInSystemBuildsQueue,
+          sdkOmittedValue,
+        )
+            ? this.isInSystemBuildsQueue
+            : isInSystemBuildsQueue
+                as CancelDeploymentResponseIsInSystemBuildsQueue,
+        lambdas: identical(lambdas, sdkOmittedValue)
+            ? this.lambdas
+            : lambdas as List<CancelDeploymentResponseLambdasItem>?,
+        manualProvisioning: identical(
+          manualProvisioning,
+          sdkOmittedValue,
+        )
+            ? this.manualProvisioning
+            : manualProvisioning as CancelDeploymentResponseManualProvisioning?,
+        meta: identical(meta, sdkOmittedValue)
+            ? this.meta
+            : meta as Map<String, String>,
+        microfrontends: identical(
+          microfrontends,
+          sdkOmittedValue,
+        )
+            ? this.microfrontends
+            : microfrontends as CancelDeploymentResponseMicrofrontends?,
+        monorepoManager: identical(monorepoManager, sdkOmittedValue)
+            ? this.monorepoManager
+            : monorepoManager as String?,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String,
+        nodeVersion: identical(
+          nodeVersion,
+          sdkOmittedValue,
+        )
+            ? this.nodeVersion
+            : nodeVersion as CancelDeploymentResponseNodeVersion?,
+        oidcTokenClaims: identical(
+          oidcTokenClaims,
+          sdkOmittedValue,
+        )
+            ? this.oidcTokenClaims
+            : oidcTokenClaims as CancelDeploymentResponseOidcTokenClaims?,
+        oomReport: identical(oomReport, sdkOmittedValue)
+            ? this.oomReport
+            : oomReport as CancelDeploymentResponseOomReport?,
+        originCacheRegion: identical(
+          originCacheRegion,
+          sdkOmittedValue,
+        )
+            ? this.originCacheRegion
+            : originCacheRegion as String?,
+        ownerId: identical(ownerId, sdkOmittedValue)
+            ? this.ownerId
+            : ownerId as String,
+        passiveConnectConfigurationId: identical(
+          passiveConnectConfigurationId,
+          sdkOmittedValue,
+        )
+            ? this.passiveConnectConfigurationId
+            : passiveConnectConfigurationId as String?,
+        passiveRegions: identical(passiveRegions, sdkOmittedValue)
+            ? this.passiveRegions
+            : passiveRegions as List<String>?,
+        plan: identical(plan, sdkOmittedValue)
+            ? this.plan
+            : plan as CancelDeploymentResponsePlan,
+        platform: identical(platform, sdkOmittedValue)
+            ? this.platform
+            : platform as CancelDeploymentResponsePlatform?,
+        prebuilt: identical(prebuilt, sdkOmittedValue)
+            ? this.prebuilt
+            : prebuilt as CancelDeploymentResponsePrebuilt?,
+        previewCommentsEnabled: identical(
+          previewCommentsEnabled,
+          sdkOmittedValue,
+        )
+            ? this.previewCommentsEnabled
+            : previewCommentsEnabled
+                as CancelDeploymentResponsePreviewCommentsEnabled?,
+        project: identical(project, sdkOmittedValue)
+            ? this.project
+            : project as CancelDeploymentResponseProject?,
+        projectId: identical(projectId, sdkOmittedValue)
+            ? this.projectId
+            : projectId as String,
+        projectSettings: identical(
+          projectSettings,
+          sdkOmittedValue,
+        )
+            ? this.projectSettings
+            : projectSettings as CancelDeploymentResponseProjectSettings,
+        public: identical(public, sdkOmittedValue)
+            ? this.public
+            : public as CancelDeploymentResponsePublic,
+        ready:
+            identical(ready, sdkOmittedValue) ? this.ready : ready as double?,
+        readyState: identical(
+          readyState,
+          sdkOmittedValue,
+        )
+            ? this.readyState
+            : readyState as CancelDeploymentResponseReadyState,
+        readyStateReason: identical(
+          readyStateReason,
+          sdkOmittedValue,
+        )
+            ? this.readyStateReason
+            : readyStateReason as String?,
+        readySubstate: identical(
+          readySubstate,
+          sdkOmittedValue,
+        )
+            ? this.readySubstate
+            : readySubstate as CancelDeploymentResponseReadySubstate?,
+        regions: identical(regions, sdkOmittedValue)
+            ? this.regions
+            : regions as List<String>,
+        resourceConfig: identical(
+          resourceConfig,
+          sdkOmittedValue,
+        )
+            ? this.resourceConfig
+            : resourceConfig as CancelDeploymentResponseResourceConfig?,
+        routes: identical(routes, sdkOmittedValue)
+            ? this.routes
+            : routes as List<CancelDeploymentResponseRoutesItem>?,
+        seatBlock: identical(seatBlock, sdkOmittedValue)
+            ? this.seatBlock
+            : seatBlock as CancelDeploymentResponseSeatBlock?,
+        services: identical(
+          services,
+          sdkOmittedValue,
+        )
+            ? this.services
+            : services as List<CancelDeploymentResponseServicesItem>?,
+        softDeletedByRetention: identical(
+          softDeletedByRetention,
+          sdkOmittedValue,
+        )
+            ? this.softDeletedByRetention
+            : softDeletedByRetention
+                as CancelDeploymentResponseSoftDeletedByRetention?,
+        source: identical(source, sdkOmittedValue)
+            ? this.source
+            : source as CancelDeploymentResponseSource?,
+        status: identical(status, sdkOmittedValue)
+            ? this.status
+            : status as CancelDeploymentResponseStatus,
+        target: identical(target, sdkOmittedValue)
+            ? this.target
+            : target as CancelDeploymentResponseTarget?,
+        team: identical(team, sdkOmittedValue)
+            ? this.team
+            : team as CancelDeploymentResponseTeam?,
+        ttyBuildLogs: identical(
+          ttyBuildLogs,
+          sdkOmittedValue,
+        )
+            ? this.ttyBuildLogs
+            : ttyBuildLogs as CancelDeploymentResponseTtyBuildLogs?,
+        type: identical(type, sdkOmittedValue)
+            ? this.type
+            : type as CancelDeploymentResponseType,
+        undeletedAt: identical(undeletedAt, sdkOmittedValue)
+            ? this.undeletedAt
+            : undeletedAt as double?,
+        url: identical(url, sdkOmittedValue) ? this.url : url as String,
+        userAliases: identical(userAliases, sdkOmittedValue)
+            ? this.userAliases
+            : userAliases as List<String>?,
+        userConfiguredDeploymentId: identical(
+          userConfiguredDeploymentId,
+          sdkOmittedValue,
+        )
+            ? this.userConfiguredDeploymentId
+            : userConfiguredDeploymentId as String?,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as CancelDeploymentResponseVersion,
+      );
 
-  factory CancelDeploymentResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(CancelDeploymentResponse(
-    alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
-    aliasAssigned: sdkRequired<CancelDeploymentResponseAliasAssigned>(
-      json['aliasAssigned'] != null
-        ? CancelDeploymentResponseAliasAssigned.fromJson(json['aliasAssigned'] as bool)
-        : null,
-      'aliasAssigned',
-    ),
-    aliasAssignedAt: json['aliasAssignedAt'] != null
-      ? CancelDeploymentResponseAliasAssignedAt.fromJson(json['aliasAssignedAt'])
-      : null,
-    aliasError: json['aliasError'] != null ? CancelDeploymentResponseAliasError.fromJson(
-      json['aliasError'] as Map<String, dynamic>
-    ) : null,
-    aliasFinal: json['aliasFinal'] as String?,
-    aliasWarning: json['aliasWarning'] != null ? CancelDeploymentResponseAliasWarning.fromJson(
-      json['aliasWarning'] as Map<String, dynamic>
-    ) : null,
-    alwaysRefuseToBuild: json['alwaysRefuseToBuild'] != null
-      ? CancelDeploymentResponseAlwaysRefuseToBuild.fromJson(json['alwaysRefuseToBuild'] as bool)
-      : null,
-    atproto: json['atproto'] != null ? CancelDeploymentResponseAtproto.fromJson(json['atproto']) : null,
-    attribution: json['attribution'] != null ? CancelDeploymentResponseAttribution.fromJson(
-      json['attribution'] as Map<String, dynamic>
-    ) : null,
-    autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
-      ? CancelDeploymentResponseAutoAssignCustomDomains.fromJson(json['autoAssignCustomDomains'] as bool)
-      : null,
-    automaticAliases: (json['automaticAliases'] as List?)?.map((e) => e as String).toList(),
-    bootedAt: sdkRequired<double>((json['bootedAt'] as num?)?.toDouble(), 'bootedAt'),
-    build: sdkRequired<CancelDeploymentResponseBuild>(
-      json['build'] != null ? CancelDeploymentResponseBuild.fromJson(json['build'] as Map<String, dynamic>) : null,
-      'build',
-    ),
-    buildArtifactUrls: (json['buildArtifactUrls'] as List?)?.map((e) => e as String).toList(),
-    buildContainerFinishedAt: (json['buildContainerFinishedAt'] as num?)?.toDouble(),
-    buildErrorAt: (json['buildErrorAt'] as num?)?.toDouble(),
-    buildingAt: sdkRequired<double>((json['buildingAt'] as num?)?.toDouble(), 'buildingAt'),
-    builds: (json['builds'] as List?)?.map(
-      (e) => CancelDeploymentResponseBuildsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    buildSkipped: sdkRequired<CancelDeploymentResponseBuildSkipped>(
-      json['buildSkipped'] != null ? CancelDeploymentResponseBuildSkipped.fromJson(json['buildSkipped'] as bool) : null,
-      'buildSkipped',
-    ),
-    canceledAt: (json['canceledAt'] as num?)?.toDouble(),
-    checks: json['checks'] != null
-      ? CancelDeploymentResponseChecks.fromJson(json['checks'] as Map<String, dynamic>)
-      : null,
-    checksConclusion: json['checksConclusion'] != null
-      ? CancelDeploymentResponseChecksConclusion.fromJson(json['checksConclusion'] as String)
-      : null,
-    checksState: json['checksState'] != null
-      ? CancelDeploymentResponseChecksState.fromJson(json['checksState'] as String)
-      : null,
-    config: json['config'] != null
-      ? CancelDeploymentResponseConfig.fromJson(json['config'] as Map<String, dynamic>)
-      : null,
-    connectBuildsEnabled: json['connectBuildsEnabled'] != null
-      ? CancelDeploymentResponseConnectBuildsEnabled.fromJson(json['connectBuildsEnabled'] as bool)
-      : null,
-    connectConfigurationId: json['connectConfigurationId'] as String?,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    createdIn: sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
-    creator: sdkRequired<CancelDeploymentResponseCreator>(
-      json['creator'] != null
-        ? CancelDeploymentResponseCreator.fromJson(json['creator'] as Map<String, dynamic>)
-        : null,
-      'creator',
-    ),
-    crons: (json['crons'] as List?)?.map(
-      (e) => CancelDeploymentResponseCronsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    customEnvironment: json['customEnvironment'] != null
-      ? CancelDeploymentResponseCustomEnvironment.fromJson(json['customEnvironment'])
-      : null,
-    defaultRoute: json['defaultRoute'] as String?,
-    deletedAt: (json['deletedAt'] as num?)?.toDouble(),
-    duration: sdkRequired<CancelDeploymentResponseDuration>(
-      json['duration'] != null ? CancelDeploymentResponseDuration.fromJson(
-        json['duration'] as Map<String, dynamic>
-      ) : null,
-      'duration',
-    ),
-    env: sdkRequired<List<String>>((json['env'] as List?)?.map((e) => e as String).toList(), 'env'),
-    errorCode: json['errorCode'] as String?,
-    errorLink: json['errorLink'] as String?,
-    errorMessage: json['errorMessage'] as String?,
-    errorStep: json['errorStep'] as String?,
-    flags: json['flags'] != null ? CancelDeploymentResponseFlags.fromJson(json['flags']) : null,
-    functions: json['functions'] == null ? null : Map<String, dynamic>.from(json['functions'] as Map).map(
-      (key, value) => MapEntry(key, CancelDeploymentResponseFunctionsValue.fromJson(value as Map<String, dynamic>))
-    ),
-    gitRepo: json['gitRepo'] != null ? CancelDeploymentResponseGitRepo.fromJson(json['gitRepo']) : null,
-    gitSource: json['gitSource'] != null ? CancelDeploymentResponseGitSource.fromJson(json['gitSource']) : null,
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    images: json['images'] != null
-      ? CancelDeploymentResponseImages.fromJson(json['images'] as Map<String, dynamic>)
-      : null,
-    initReadyAt: (json['initReadyAt'] as num?)?.toDouble(),
-    inspectorUrl: json['inspectorUrl'] as String?,
-    integrations: json['integrations'] != null ? CancelDeploymentResponseIntegrations.fromJson(
-      json['integrations'] as Map<String, dynamic>
-    ) : null,
-    isFirstBranchDeployment: json['isFirstBranchDeployment'] != null
-      ? CancelDeploymentResponseIsFirstBranchDeployment.fromJson(json['isFirstBranchDeployment'] as bool)
-      : null,
-    isInConcurrentBuildsQueue: sdkRequired<CancelDeploymentResponseIsInConcurrentBuildsQueue>(
-      json['isInConcurrentBuildsQueue'] != null ? CancelDeploymentResponseIsInConcurrentBuildsQueue.fromJson(
-        json['isInConcurrentBuildsQueue'] as bool
-      ) : null,
-      'isInConcurrentBuildsQueue',
-    ),
-    isInstantStatic: json['isInstantStatic'] != null
-      ? CancelDeploymentResponseIsInstantStatic.fromJson(json['isInstantStatic'] as bool)
-      : null,
-    isInSystemBuildsQueue: sdkRequired<CancelDeploymentResponseIsInSystemBuildsQueue>(
-      json['isInSystemBuildsQueue'] != null
-        ? CancelDeploymentResponseIsInSystemBuildsQueue.fromJson(json['isInSystemBuildsQueue'] as bool)
-        : null,
-      'isInSystemBuildsQueue',
-    ),
-    lambdas: (json['lambdas'] as List?)?.map(
-      (e) => CancelDeploymentResponseLambdasItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    manualProvisioning: json['manualProvisioning'] != null ? CancelDeploymentResponseManualProvisioning.fromJson(
-      json['manualProvisioning'] as Map<String, dynamic>
-    ) : null,
-    meta: sdkRequired<Map<String, String>>(
-      json['meta'] == null ? null : Map<String, dynamic>.from(json['meta'] as Map).map(
-        (key, value) => MapEntry(key, value as String)
-      ),
-      'meta',
-    ),
-    microfrontends: json['microfrontends'] != null
-      ? CancelDeploymentResponseMicrofrontends.fromJson(json['microfrontends'])
-      : null,
-    monorepoManager: json['monorepoManager'] as String?,
-    name: sdkRequired<String>(json['name'] as String?, 'name'),
-    nodeVersion: json['nodeVersion'] != null
-      ? CancelDeploymentResponseNodeVersion.fromJson(json['nodeVersion'] as String)
-      : null,
-    oidcTokenClaims: json['oidcTokenClaims'] != null ? CancelDeploymentResponseOidcTokenClaims.fromJson(
-      json['oidcTokenClaims'] as Map<String, dynamic>
-    ) : null,
-    oomReport: json['oomReport'] != null
-      ? CancelDeploymentResponseOomReport.fromJson(json['oomReport'] as String)
-      : null,
-    originCacheRegion: json['originCacheRegion'] as String?,
-    ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
-    passiveConnectConfigurationId: json['passiveConnectConfigurationId'] as String?,
-    passiveRegions: (json['passiveRegions'] as List?)?.map((e) => e as String).toList(),
-    plan: sdkRequired<CancelDeploymentResponsePlan>(
-      json['plan'] != null ? CancelDeploymentResponsePlan.fromJson(json['plan'] as String) : null,
-      'plan',
-    ),
-    platform: json['platform'] != null ? CancelDeploymentResponsePlatform.fromJson(
-      json['platform'] as Map<String, dynamic>
-    ) : null,
-    prebuilt: json['prebuilt'] != null ? CancelDeploymentResponsePrebuilt.fromJson(json['prebuilt'] as bool) : null,
-    previewCommentsEnabled: json['previewCommentsEnabled'] != null
-      ? CancelDeploymentResponsePreviewCommentsEnabled.fromJson(json['previewCommentsEnabled'] as bool)
-      : null,
-    project: json['project'] != null
-      ? CancelDeploymentResponseProject.fromJson(json['project'] as Map<String, dynamic>)
-      : null,
-    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
-    projectSettings: sdkRequired<CancelDeploymentResponseProjectSettings>(
-      json['projectSettings'] != null ? CancelDeploymentResponseProjectSettings.fromJson(
-        json['projectSettings'] as Map<String, dynamic>
-      ) : null,
-      'projectSettings',
-    ),
-    public: sdkRequired<CancelDeploymentResponsePublic>(
-      json['public'] != null ? CancelDeploymentResponsePublic.fromJson(json['public'] as bool) : null,
-      'public',
-    ),
-    ready: (json['ready'] as num?)?.toDouble(),
-    readyState: sdkRequired<CancelDeploymentResponseReadyState>(
-      json['readyState'] != null ? CancelDeploymentResponseReadyState.fromJson(json['readyState'] as String) : null,
-      'readyState',
-    ),
-    readyStateReason: json['readyStateReason'] as String?,
-    readySubstate: json['readySubstate'] != null
-      ? CancelDeploymentResponseReadySubstate.fromJson(json['readySubstate'] as String)
-      : null,
-    regions: sdkRequired<List<String>>((json['regions'] as List?)?.map((e) => e as String).toList(), 'regions'),
-    resourceConfig: json['resourceConfig'] != null ? CancelDeploymentResponseResourceConfig.fromJson(
-      json['resourceConfig'] as Map<String, dynamic>
-    ) : null,
-    routes: (json['routes'] as List?)?.map((e) => CancelDeploymentResponseRoutesItem.fromJson(e)).toList(),
-    seatBlock: json['seatBlock'] != null ? CancelDeploymentResponseSeatBlock.fromJson(
-      json['seatBlock'] as Map<String, dynamic>
-    ) : null,
-    services: (json['services'] as List?)?.map((e) => CancelDeploymentResponseServicesItem.fromJson(e)).toList(),
-    softDeletedByRetention: json['softDeletedByRetention'] != null
-      ? CancelDeploymentResponseSoftDeletedByRetention.fromJson(json['softDeletedByRetention'] as bool)
-      : null,
-    source: json['source'] != null ? CancelDeploymentResponseSource.fromJson(json['source'] as String) : null,
-    status: sdkRequired<CancelDeploymentResponseStatus>(
-      json['status'] != null ? CancelDeploymentResponseStatus.fromJson(json['status'] as String) : null,
-      'status',
-    ),
-    target: json['target'] != null ? CancelDeploymentResponseTarget.fromJson(json['target'] as String) : null,
-    team: json['team'] != null ? CancelDeploymentResponseTeam.fromJson(json['team'] as Map<String, dynamic>) : null,
-    ttyBuildLogs: json['ttyBuildLogs'] != null
-      ? CancelDeploymentResponseTtyBuildLogs.fromJson(json['ttyBuildLogs'] as bool)
-      : null,
-    type: sdkRequired<CancelDeploymentResponseType>(
-      json['type'] != null ? CancelDeploymentResponseType.fromJson(json['type'] as String) : null,
-      'type',
-    ),
-    undeletedAt: (json['undeletedAt'] as num?)?.toDouble(),
-    url: sdkRequired<String>(json['url'] as String?, 'url'),
-    userAliases: (json['userAliases'] as List?)?.map((e) => e as String).toList(),
-    userConfiguredDeploymentId: json['userConfiguredDeploymentId'] as String?,
-    version: sdkRequired<CancelDeploymentResponseVersion>(
-      json['version'] != null ? CancelDeploymentResponseVersion.fromJson((json['version'] as num).toInt()) : null,
-      'version',
-    ),
-  ), json);
+  factory CancelDeploymentResponse.fromJson(Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CancelDeploymentResponse(
+            alias: (json['alias'] as List?)?.map((e) => e as String).toList(),
+            aliasAssigned: sdkRequired<CancelDeploymentResponseAliasAssigned>(
+              json['aliasAssigned'] != null
+                  ? CancelDeploymentResponseAliasAssigned.fromJson(
+                      json['aliasAssigned'] as bool)
+                  : null,
+              'aliasAssigned',
+            ),
+            aliasAssignedAt: json['aliasAssignedAt'] != null
+                ? CancelDeploymentResponseAliasAssignedAt.fromJson(
+                    json['aliasAssignedAt'])
+                : null,
+            aliasError: json['aliasError'] != null
+                ? CancelDeploymentResponseAliasError.fromJson(
+                    json['aliasError'] as Map<String, dynamic>)
+                : null,
+            aliasFinal: json['aliasFinal'] as String?,
+            aliasWarning: json['aliasWarning'] != null
+                ? CancelDeploymentResponseAliasWarning.fromJson(
+                    json['aliasWarning'] as Map<String, dynamic>)
+                : null,
+            alwaysRefuseToBuild: json['alwaysRefuseToBuild'] != null
+                ? CancelDeploymentResponseAlwaysRefuseToBuild.fromJson(
+                    json['alwaysRefuseToBuild'] as bool)
+                : null,
+            atproto: json['atproto'] != null
+                ? CancelDeploymentResponseAtproto.fromJson(json['atproto'])
+                : null,
+            attribution: json['attribution'] != null
+                ? CancelDeploymentResponseAttribution.fromJson(
+                    json['attribution'] as Map<String, dynamic>)
+                : null,
+            autoAssignCustomDomains: json['autoAssignCustomDomains'] != null
+                ? CancelDeploymentResponseAutoAssignCustomDomains.fromJson(
+                    json['autoAssignCustomDomains'] as bool)
+                : null,
+            automaticAliases: (json['automaticAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            bootedAt: sdkRequired<double>(
+                (json['bootedAt'] as num?)?.toDouble(), 'bootedAt'),
+            build: sdkRequired<CancelDeploymentResponseBuild>(
+              json['build'] != null
+                  ? CancelDeploymentResponseBuild.fromJson(
+                      json['build'] as Map<String, dynamic>)
+                  : null,
+              'build',
+            ),
+            buildArtifactUrls: (json['buildArtifactUrls'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            buildContainerFinishedAt:
+                (json['buildContainerFinishedAt'] as num?)?.toDouble(),
+            buildErrorAt: (json['buildErrorAt'] as num?)?.toDouble(),
+            buildingAt: sdkRequired<double>(
+                (json['buildingAt'] as num?)?.toDouble(), 'buildingAt'),
+            builds: (json['builds'] as List?)
+                ?.map((e) => CancelDeploymentResponseBuildsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            buildSkipped: sdkRequired<CancelDeploymentResponseBuildSkipped>(
+              json['buildSkipped'] != null
+                  ? CancelDeploymentResponseBuildSkipped.fromJson(
+                      json['buildSkipped'] as bool)
+                  : null,
+              'buildSkipped',
+            ),
+            canceledAt: (json['canceledAt'] as num?)?.toDouble(),
+            checks: json['checks'] != null
+                ? CancelDeploymentResponseChecks.fromJson(
+                    json['checks'] as Map<String, dynamic>)
+                : null,
+            checksConclusion: json['checksConclusion'] != null
+                ? CancelDeploymentResponseChecksConclusion.fromJson(
+                    json['checksConclusion'] as String)
+                : null,
+            checksState: json['checksState'] != null
+                ? CancelDeploymentResponseChecksState.fromJson(
+                    json['checksState'] as String)
+                : null,
+            config: json['config'] != null
+                ? CancelDeploymentResponseConfig.fromJson(
+                    json['config'] as Map<String, dynamic>)
+                : null,
+            connectBuildsEnabled: json['connectBuildsEnabled'] != null
+                ? CancelDeploymentResponseConnectBuildsEnabled.fromJson(
+                    json['connectBuildsEnabled'] as bool)
+                : null,
+            connectConfigurationId: json['connectConfigurationId'] as String?,
+            createdAt: sdkRequired<double>(
+                (json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+            createdIn:
+                sdkRequired<String>(json['createdIn'] as String?, 'createdIn'),
+            creator: sdkRequired<CancelDeploymentResponseCreator>(
+              json['creator'] != null
+                  ? CancelDeploymentResponseCreator.fromJson(
+                      json['creator'] as Map<String, dynamic>)
+                  : null,
+              'creator',
+            ),
+            crons: (json['crons'] as List?)
+                ?.map((e) => CancelDeploymentResponseCronsItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            customEnvironment: json['customEnvironment'] != null
+                ? CancelDeploymentResponseCustomEnvironment.fromJson(
+                    json['customEnvironment'])
+                : null,
+            defaultRoute: json['defaultRoute'] as String?,
+            deletedAt: (json['deletedAt'] as num?)?.toDouble(),
+            duration: sdkRequired<CancelDeploymentResponseDuration>(
+              json['duration'] != null
+                  ? CancelDeploymentResponseDuration.fromJson(
+                      json['duration'] as Map<String, dynamic>)
+                  : null,
+              'duration',
+            ),
+            env: sdkRequired<List<String>>(
+                (json['env'] as List?)?.map((e) => e as String).toList(),
+                'env'),
+            errorCode: json['errorCode'] as String?,
+            errorLink: json['errorLink'] as String?,
+            errorMessage: json['errorMessage'] as String?,
+            errorStep: json['errorStep'] as String?,
+            flags: json['flags'] != null
+                ? CancelDeploymentResponseFlags.fromJson(json['flags'])
+                : null,
+            functions: json['functions'] == null
+                ? null
+                : Map<String, dynamic>.from(json['functions'] as Map).map(
+                    (key, value) => MapEntry(
+                        key,
+                        CancelDeploymentResponseFunctionsValue.fromJson(
+                            value as Map<String, dynamic>))),
+            gitRepo: json['gitRepo'] != null
+                ? CancelDeploymentResponseGitRepo.fromJson(json['gitRepo'])
+                : null,
+            gitSource: json['gitSource'] != null
+                ? CancelDeploymentResponseGitSource.fromJson(json['gitSource'])
+                : null,
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            images: json['images'] != null
+                ? CancelDeploymentResponseImages.fromJson(
+                    json['images'] as Map<String, dynamic>)
+                : null,
+            initReadyAt: (json['initReadyAt'] as num?)?.toDouble(),
+            inspectorUrl: json['inspectorUrl'] as String?,
+            integrations: json['integrations'] != null
+                ? CancelDeploymentResponseIntegrations.fromJson(
+                    json['integrations'] as Map<String, dynamic>)
+                : null,
+            isFirstBranchDeployment: json['isFirstBranchDeployment'] != null
+                ? CancelDeploymentResponseIsFirstBranchDeployment.fromJson(
+                    json['isFirstBranchDeployment'] as bool)
+                : null,
+            isInConcurrentBuildsQueue:
+                sdkRequired<CancelDeploymentResponseIsInConcurrentBuildsQueue>(
+              json['isInConcurrentBuildsQueue'] != null
+                  ? CancelDeploymentResponseIsInConcurrentBuildsQueue.fromJson(
+                      json['isInConcurrentBuildsQueue'] as bool)
+                  : null,
+              'isInConcurrentBuildsQueue',
+            ),
+            isInstantStatic: json['isInstantStatic'] != null
+                ? CancelDeploymentResponseIsInstantStatic.fromJson(
+                    json['isInstantStatic'] as bool)
+                : null,
+            isInSystemBuildsQueue:
+                sdkRequired<CancelDeploymentResponseIsInSystemBuildsQueue>(
+              json['isInSystemBuildsQueue'] != null
+                  ? CancelDeploymentResponseIsInSystemBuildsQueue.fromJson(
+                      json['isInSystemBuildsQueue'] as bool)
+                  : null,
+              'isInSystemBuildsQueue',
+            ),
+            lambdas: (json['lambdas'] as List?)
+                ?.map((e) => CancelDeploymentResponseLambdasItem.fromJson(
+                    e as Map<String, dynamic>))
+                .toList(),
+            manualProvisioning: json['manualProvisioning'] != null
+                ? CancelDeploymentResponseManualProvisioning.fromJson(
+                    json['manualProvisioning'] as Map<String, dynamic>)
+                : null,
+            meta: sdkRequired<Map<String, String>>(
+              json['meta'] == null
+                  ? null
+                  : Map<String, dynamic>.from(json['meta'] as Map)
+                      .map((key, value) => MapEntry(key, value as String)),
+              'meta',
+            ),
+            microfrontends: json['microfrontends'] != null
+                ? CancelDeploymentResponseMicrofrontends.fromJson(
+                    json['microfrontends'])
+                : null,
+            monorepoManager: json['monorepoManager'] as String?,
+            name: sdkRequired<String>(json['name'] as String?, 'name'),
+            nodeVersion: json['nodeVersion'] != null
+                ? CancelDeploymentResponseNodeVersion.fromJson(
+                    json['nodeVersion'] as String)
+                : null,
+            oidcTokenClaims: json['oidcTokenClaims'] != null
+                ? CancelDeploymentResponseOidcTokenClaims.fromJson(
+                    json['oidcTokenClaims'] as Map<String, dynamic>)
+                : null,
+            oomReport: json['oomReport'] != null
+                ? CancelDeploymentResponseOomReport.fromJson(
+                    json['oomReport'] as String)
+                : null,
+            originCacheRegion: json['originCacheRegion'] as String?,
+            ownerId: sdkRequired<String>(json['ownerId'] as String?, 'ownerId'),
+            passiveConnectConfigurationId:
+                json['passiveConnectConfigurationId'] as String?,
+            passiveRegions: (json['passiveRegions'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            plan: sdkRequired<CancelDeploymentResponsePlan>(
+              json['plan'] != null
+                  ? CancelDeploymentResponsePlan.fromJson(
+                      json['plan'] as String)
+                  : null,
+              'plan',
+            ),
+            platform: json['platform'] != null
+                ? CancelDeploymentResponsePlatform.fromJson(
+                    json['platform'] as Map<String, dynamic>)
+                : null,
+            prebuilt: json['prebuilt'] != null
+                ? CancelDeploymentResponsePrebuilt.fromJson(
+                    json['prebuilt'] as bool)
+                : null,
+            previewCommentsEnabled: json['previewCommentsEnabled'] != null
+                ? CancelDeploymentResponsePreviewCommentsEnabled.fromJson(
+                    json['previewCommentsEnabled'] as bool)
+                : null,
+            project: json['project'] != null
+                ? CancelDeploymentResponseProject.fromJson(
+                    json['project'] as Map<String, dynamic>)
+                : null,
+            projectId:
+                sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+            projectSettings:
+                sdkRequired<CancelDeploymentResponseProjectSettings>(
+              json['projectSettings'] != null
+                  ? CancelDeploymentResponseProjectSettings.fromJson(
+                      json['projectSettings'] as Map<String, dynamic>)
+                  : null,
+              'projectSettings',
+            ),
+            public: sdkRequired<CancelDeploymentResponsePublic>(
+              json['public'] != null
+                  ? CancelDeploymentResponsePublic.fromJson(
+                      json['public'] as bool)
+                  : null,
+              'public',
+            ),
+            ready: (json['ready'] as num?)?.toDouble(),
+            readyState: sdkRequired<CancelDeploymentResponseReadyState>(
+              json['readyState'] != null
+                  ? CancelDeploymentResponseReadyState.fromJson(
+                      json['readyState'] as String)
+                  : null,
+              'readyState',
+            ),
+            readyStateReason: json['readyStateReason'] as String?,
+            readySubstate: json['readySubstate'] != null
+                ? CancelDeploymentResponseReadySubstate.fromJson(
+                    json['readySubstate'] as String)
+                : null,
+            regions: sdkRequired<List<String>>(
+                (json['regions'] as List?)?.map((e) => e as String).toList(),
+                'regions'),
+            resourceConfig: json['resourceConfig'] != null
+                ? CancelDeploymentResponseResourceConfig.fromJson(
+                    json['resourceConfig'] as Map<String, dynamic>)
+                : null,
+            routes: (json['routes'] as List?)
+                ?.map((e) => CancelDeploymentResponseRoutesItem.fromJson(e))
+                .toList(),
+            seatBlock: json['seatBlock'] != null
+                ? CancelDeploymentResponseSeatBlock.fromJson(
+                    json['seatBlock'] as Map<String, dynamic>)
+                : null,
+            services: (json['services'] as List?)
+                ?.map((e) => CancelDeploymentResponseServicesItem.fromJson(e))
+                .toList(),
+            softDeletedByRetention: json['softDeletedByRetention'] != null
+                ? CancelDeploymentResponseSoftDeletedByRetention.fromJson(
+                    json['softDeletedByRetention'] as bool)
+                : null,
+            source: json['source'] != null
+                ? CancelDeploymentResponseSource.fromJson(
+                    json['source'] as String)
+                : null,
+            status: sdkRequired<CancelDeploymentResponseStatus>(
+              json['status'] != null
+                  ? CancelDeploymentResponseStatus.fromJson(
+                      json['status'] as String)
+                  : null,
+              'status',
+            ),
+            target: json['target'] != null
+                ? CancelDeploymentResponseTarget.fromJson(
+                    json['target'] as String)
+                : null,
+            team: json['team'] != null
+                ? CancelDeploymentResponseTeam.fromJson(
+                    json['team'] as Map<String, dynamic>)
+                : null,
+            ttyBuildLogs: json['ttyBuildLogs'] != null
+                ? CancelDeploymentResponseTtyBuildLogs.fromJson(
+                    json['ttyBuildLogs'] as bool)
+                : null,
+            type: sdkRequired<CancelDeploymentResponseType>(
+              json['type'] != null
+                  ? CancelDeploymentResponseType.fromJson(
+                      json['type'] as String)
+                  : null,
+              'type',
+            ),
+            undeletedAt: (json['undeletedAt'] as num?)?.toDouble(),
+            url: sdkRequired<String>(json['url'] as String?, 'url'),
+            userAliases: (json['userAliases'] as List?)
+                ?.map((e) => e as String)
+                .toList(),
+            userConfiguredDeploymentId:
+                json['userConfiguredDeploymentId'] as String?,
+            version: sdkRequired<CancelDeploymentResponseVersion>(
+              json['version'] != null
+                  ? CancelDeploymentResponseVersion.fromJson(
+                      (json['version'] as num).toInt())
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'aliasAssigned': aliasAssigned.toJson(),
-    if (aliasAssignedAt case final value?) 'aliasAssignedAt': value.toJson(),
-    if (aliasError case final value?) 'aliasError': value.toJson(),
-    if (aliasFinal case final value?) 'aliasFinal': value,
-    if (aliasWarning case final value?) 'aliasWarning': value.toJson(),
-    if (alwaysRefuseToBuild case final value?) 'alwaysRefuseToBuild': value.toJson(),
-    if (atproto case final value?) 'atproto': value.toJson(),
-    if (attribution case final value?) 'attribution': value.toJson(),
-    if (autoAssignCustomDomains case final value?) 'autoAssignCustomDomains': value.toJson(),
-    if (automaticAliases case final value?) 'automaticAliases': value,
-    'bootedAt': bootedAt,
-    'build': build.toJson(),
-    if (buildArtifactUrls case final value?) 'buildArtifactUrls': value,
-    if (buildContainerFinishedAt case final value?) 'buildContainerFinishedAt': value,
-    if (buildErrorAt case final value?) 'buildErrorAt': value,
-    'buildingAt': buildingAt,
-    if (builds case final value?) 'builds': value.map((item) => item.toJson()).toList(),
-    'buildSkipped': buildSkipped.toJson(),
-    if (canceledAt case final value?) 'canceledAt': value,
-    if (checks case final value?) 'checks': value.toJson(),
-    if (checksConclusion case final value?) 'checksConclusion': value.toJson(),
-    if (checksState case final value?) 'checksState': value.toJson(),
-    if (config case final value?) 'config': value.toJson(),
-    if (connectBuildsEnabled case final value?) 'connectBuildsEnabled': value.toJson(),
-    if (connectConfigurationId case final value?) 'connectConfigurationId': value,
-    'createdAt': createdAt,
-    'createdIn': createdIn,
-    'creator': creator.toJson(),
-    if (crons case final value?) 'crons': value.map((item) => item.toJson()).toList(),
-    if (customEnvironment case final value?) 'customEnvironment': value.toJson(),
-    if (defaultRoute case final value?) 'defaultRoute': value,
-    if (deletedAt case final value?) 'deletedAt': value,
-    'duration': duration.toJson(),
-    'env': env,
-    if (errorCode case final value?) 'errorCode': value,
-    if (errorLink case final value?) 'errorLink': value,
-    if (errorMessage case final value?) 'errorMessage': value,
-    if (errorStep case final value?) 'errorStep': value,
-    if (flags case final value?) 'flags': value.toJson(),
-    if (functions case final value?) 'functions': value.map((key, value) => MapEntry(key, value.toJson())),
-    if (gitRepo case final value?) 'gitRepo': value.toJson(),
-    if (gitSource case final value?) 'gitSource': value.toJson(),
-    'id': id,
-    if (images case final value?) 'images': value.toJson(),
-    if (initReadyAt case final value?) 'initReadyAt': value,
-    'inspectorUrl': inspectorUrl,
-    if (integrations case final value?) 'integrations': value.toJson(),
-    if (isFirstBranchDeployment case final value?) 'isFirstBranchDeployment': value.toJson(),
-    'isInConcurrentBuildsQueue': isInConcurrentBuildsQueue.toJson(),
-    if (isInstantStatic case final value?) 'isInstantStatic': value.toJson(),
-    'isInSystemBuildsQueue': isInSystemBuildsQueue.toJson(),
-    if (lambdas case final value?) 'lambdas': value.map((item) => item.toJson()).toList(),
-    if (manualProvisioning case final value?) 'manualProvisioning': value.toJson(),
-    'meta': meta,
-    if (microfrontends case final value?) 'microfrontends': value.toJson(),
-    if (monorepoManager case final value?) 'monorepoManager': value,
-    'name': name,
-    if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
-    if (oidcTokenClaims case final value?) 'oidcTokenClaims': value.toJson(),
-    if (oomReport case final value?) 'oomReport': value.toJson(),
-    if (originCacheRegion case final value?) 'originCacheRegion': value,
-    'ownerId': ownerId,
-    if (passiveConnectConfigurationId case final value?) 'passiveConnectConfigurationId': value,
-    if (passiveRegions case final value?) 'passiveRegions': value,
-    'plan': plan.toJson(),
-    if (platform case final value?) 'platform': value.toJson(),
-    if (prebuilt case final value?) 'prebuilt': value.toJson(),
-    if (previewCommentsEnabled case final value?) 'previewCommentsEnabled': value.toJson(),
-    if (project case final value?) 'project': value.toJson(),
-    'projectId': projectId,
-    'projectSettings': projectSettings.toJson(),
-    'public': public.toJson(),
-    if (ready case final value?) 'ready': value,
-    'readyState': readyState.toJson(),
-    if (readyStateReason case final value?) 'readyStateReason': value,
-    if (readySubstate case final value?) 'readySubstate': value.toJson(),
-    'regions': regions,
-    if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
-    'routes': routes?.map((item) => item.toJson()).toList(),
-    if (seatBlock case final value?) 'seatBlock': value.toJson(),
-    if (services case final value?) 'services': value.map((item) => item.toJson()).toList(),
-    if (softDeletedByRetention case final value?) 'softDeletedByRetention': value.toJson(),
-    if (source case final value?) 'source': value.toJson(),
-    'status': status.toJson(),
-    if (target case final value?) 'target': value.toJson(),
-    if (team case final value?) 'team': value.toJson(),
-    if (ttyBuildLogs case final value?) 'ttyBuildLogs': value.toJson(),
-    'type': type.toJson(),
-    if (undeletedAt case final value?) 'undeletedAt': value,
-    'url': url,
-    if (userAliases case final value?) 'userAliases': value,
-    if (userConfiguredDeploymentId case final value?) 'userConfiguredDeploymentId': value,
-    'version': version.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        'aliasAssigned': aliasAssigned.toJson(),
+        if (aliasAssignedAt case final value?)
+          'aliasAssignedAt': value.toJson(),
+        if (aliasError case final value?) 'aliasError': value.toJson(),
+        if (aliasFinal case final value?) 'aliasFinal': value,
+        if (aliasWarning case final value?) 'aliasWarning': value.toJson(),
+        if (alwaysRefuseToBuild case final value?)
+          'alwaysRefuseToBuild': value.toJson(),
+        if (atproto case final value?) 'atproto': value.toJson(),
+        if (attribution case final value?) 'attribution': value.toJson(),
+        if (autoAssignCustomDomains case final value?)
+          'autoAssignCustomDomains': value.toJson(),
+        if (automaticAliases case final value?) 'automaticAliases': value,
+        'bootedAt': bootedAt,
+        'build': build.toJson(),
+        if (buildArtifactUrls case final value?) 'buildArtifactUrls': value,
+        if (buildContainerFinishedAt case final value?)
+          'buildContainerFinishedAt': value,
+        if (buildErrorAt case final value?) 'buildErrorAt': value,
+        'buildingAt': buildingAt,
+        if (builds case final value?)
+          'builds': value.map((item) => item.toJson()).toList(),
+        'buildSkipped': buildSkipped.toJson(),
+        if (canceledAt case final value?) 'canceledAt': value,
+        if (checks case final value?) 'checks': value.toJson(),
+        if (checksConclusion case final value?)
+          'checksConclusion': value.toJson(),
+        if (checksState case final value?) 'checksState': value.toJson(),
+        if (config case final value?) 'config': value.toJson(),
+        if (connectBuildsEnabled case final value?)
+          'connectBuildsEnabled': value.toJson(),
+        if (connectConfigurationId case final value?)
+          'connectConfigurationId': value,
+        'createdAt': createdAt,
+        'createdIn': createdIn,
+        'creator': creator.toJson(),
+        if (crons case final value?)
+          'crons': value.map((item) => item.toJson()).toList(),
+        if (customEnvironment case final value?)
+          'customEnvironment': value.toJson(),
+        if (defaultRoute case final value?) 'defaultRoute': value,
+        if (deletedAt case final value?) 'deletedAt': value,
+        'duration': duration.toJson(),
+        'env': env,
+        if (errorCode case final value?) 'errorCode': value,
+        if (errorLink case final value?) 'errorLink': value,
+        if (errorMessage case final value?) 'errorMessage': value,
+        if (errorStep case final value?) 'errorStep': value,
+        if (flags case final value?) 'flags': value.toJson(),
+        if (functions case final value?)
+          'functions': value.map((key, value) => MapEntry(key, value.toJson())),
+        if (gitRepo case final value?) 'gitRepo': value.toJson(),
+        if (gitSource case final value?) 'gitSource': value.toJson(),
+        'id': id,
+        if (images case final value?) 'images': value.toJson(),
+        if (initReadyAt case final value?) 'initReadyAt': value,
+        'inspectorUrl': inspectorUrl,
+        if (integrations case final value?) 'integrations': value.toJson(),
+        if (isFirstBranchDeployment case final value?)
+          'isFirstBranchDeployment': value.toJson(),
+        'isInConcurrentBuildsQueue': isInConcurrentBuildsQueue.toJson(),
+        if (isInstantStatic case final value?)
+          'isInstantStatic': value.toJson(),
+        'isInSystemBuildsQueue': isInSystemBuildsQueue.toJson(),
+        if (lambdas case final value?)
+          'lambdas': value.map((item) => item.toJson()).toList(),
+        if (manualProvisioning case final value?)
+          'manualProvisioning': value.toJson(),
+        'meta': meta,
+        if (microfrontends case final value?) 'microfrontends': value.toJson(),
+        if (monorepoManager case final value?) 'monorepoManager': value,
+        'name': name,
+        if (nodeVersion case final value?) 'nodeVersion': value.toJson(),
+        if (oidcTokenClaims case final value?)
+          'oidcTokenClaims': value.toJson(),
+        if (oomReport case final value?) 'oomReport': value.toJson(),
+        if (originCacheRegion case final value?) 'originCacheRegion': value,
+        'ownerId': ownerId,
+        if (passiveConnectConfigurationId case final value?)
+          'passiveConnectConfigurationId': value,
+        if (passiveRegions case final value?) 'passiveRegions': value,
+        'plan': plan.toJson(),
+        if (platform case final value?) 'platform': value.toJson(),
+        if (prebuilt case final value?) 'prebuilt': value.toJson(),
+        if (previewCommentsEnabled case final value?)
+          'previewCommentsEnabled': value.toJson(),
+        if (project case final value?) 'project': value.toJson(),
+        'projectId': projectId,
+        'projectSettings': projectSettings.toJson(),
+        'public': public.toJson(),
+        if (ready case final value?) 'ready': value,
+        'readyState': readyState.toJson(),
+        if (readyStateReason case final value?) 'readyStateReason': value,
+        if (readySubstate case final value?) 'readySubstate': value.toJson(),
+        'regions': regions,
+        if (resourceConfig case final value?) 'resourceConfig': value.toJson(),
+        'routes': routes?.map((item) => item.toJson()).toList(),
+        if (seatBlock case final value?) 'seatBlock': value.toJson(),
+        if (services case final value?)
+          'services': value.map((item) => item.toJson()).toList(),
+        if (softDeletedByRetention case final value?)
+          'softDeletedByRetention': value.toJson(),
+        if (source case final value?) 'source': value.toJson(),
+        'status': status.toJson(),
+        if (target case final value?) 'target': value.toJson(),
+        if (team case final value?) 'team': value.toJson(),
+        if (ttyBuildLogs case final value?) 'ttyBuildLogs': value.toJson(),
+        'type': type.toJson(),
+        if (undeletedAt case final value?) 'undeletedAt': value,
+        'url': url,
+        if (userAliases case final value?) 'userAliases': value,
+        if (userConfiguredDeploymentId case final value?)
+          'userConfiguredDeploymentId': value,
+        'version': version.toJson(),
+      };
 }

@@ -3,29 +3,40 @@
 
 part of 'projects_delete.dart';
 
-sealed class DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned extends SdkUnion {
+sealed class DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned
+    extends SdkUnion {
   const DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned();
-  factory DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {
-    if (json is num) { return DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(json.toDouble()); }
+  factory DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned.fromJson(
+      Object? json) {
+    if (json is num) {
+      return DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(
+          json.toDouble());
+    }
     try {
       return DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel(
-        DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset.fromJson(json as bool)
-      );
+          DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset
+              .fromJson(json as bool));
     } catch (_) {}
-    throw FormatException("No variant matched for DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned");
+    throw FormatException(
+        "No variant matched for DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned");
   }
 }
 
 final class DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble
-  extends DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
+    extends DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
   final double value;
-  const DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(this.value);
-  @override Object? toJson() => value;
+  const DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel
-  extends DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
-  final DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset value;
-  const DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned {
+  final DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPreset
+      value;
+  const DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssignedPresetModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

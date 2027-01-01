@@ -7,18 +7,24 @@ class DeleteRedirectsResponseWithOptionalAliasVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final DeleteRedirectsResponseWithOptionalAliasVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final DeleteRedirectsResponseWithOptionalAliasVersionIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -56,60 +62,81 @@ class DeleteRedirectsResponseWithOptionalAliasVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => DeleteRedirectsResponseWithOptionalAliasVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(
-      isLive,
-      sdkOmittedValue,
-    ) ? this.isLive : isLive as DeleteRedirectsResponseWithOptionalAliasVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as DeleteRedirectsResponseWithOptionalAliasVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      DeleteRedirectsResponseWithOptionalAliasVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(
+          isLive,
+          sdkOmittedValue,
+        )
+            ? this.isLive
+            : isLive as DeleteRedirectsResponseWithOptionalAliasVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging
+                as DeleteRedirectsResponseWithOptionalAliasVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
-  factory DeleteRedirectsResponseWithOptionalAliasVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteRedirectsResponseWithOptionalAliasVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null
-      ? DeleteRedirectsResponseWithOptionalAliasVersionIsLive.fromJson(json['isLive'] as bool)
-      : null,
-    isStaging: json['isStaging'] != null
-      ? DeleteRedirectsResponseWithOptionalAliasVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+  factory DeleteRedirectsResponseWithOptionalAliasVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRedirectsResponseWithOptionalAliasVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? DeleteRedirectsResponseWithOptionalAliasVersionIsLive
+                    .fromJson(json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? DeleteRedirectsResponseWithOptionalAliasVersionIsStaging
+                    .fromJson(json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
 class DeleteRedirectsResponseWithOptionalAlias implements SdkJsonModel {
   final String? alias;
   final DeleteRedirectsResponseWithOptionalAliasVersion version;
 
-  const DeleteRedirectsResponseWithOptionalAlias({this.alias, required this.version});
+  const DeleteRedirectsResponseWithOptionalAlias(
+      {this.alias, required this.version});
 
   DeleteRedirectsResponseWithOptionalAlias Function({
     String? alias,
@@ -119,48 +146,63 @@ class DeleteRedirectsResponseWithOptionalAlias implements SdkJsonModel {
   DeleteRedirectsResponseWithOptionalAlias _copyWith({
     Object? alias = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => DeleteRedirectsResponseWithOptionalAlias(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as DeleteRedirectsResponseWithOptionalAliasVersion,
-  );
+  }) =>
+      DeleteRedirectsResponseWithOptionalAlias(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version as DeleteRedirectsResponseWithOptionalAliasVersion,
+      );
 
-  factory DeleteRedirectsResponseWithOptionalAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteRedirectsResponseWithOptionalAlias(
-    alias: json['alias'] as String?,
-    version: sdkRequired<DeleteRedirectsResponseWithOptionalAliasVersion>(
-      json['version'] != null
-        ? DeleteRedirectsResponseWithOptionalAliasVersion.fromJson(json['version'] as Map<String, dynamic>)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory DeleteRedirectsResponseWithOptionalAlias.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRedirectsResponseWithOptionalAlias(
+            alias: json['alias'] as String?,
+            version:
+                sdkRequired<DeleteRedirectsResponseWithOptionalAliasVersion>(
+              json['version'] != null
+                  ? DeleteRedirectsResponseWithOptionalAliasVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'version': version.toJson(),
-  };
+        if (alias case final value?) 'alias': value,
+        'version': version.toJson(),
+      };
 }
 
 class DeleteRedirectsResponseWithAnyAliasVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final DeleteRedirectsResponseWithAnyAliasVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
   final DeleteRedirectsResponseWithAnyAliasVersionIsStaging? isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -198,60 +240,80 @@ class DeleteRedirectsResponseWithAnyAliasVersion implements SdkJsonModel {
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => DeleteRedirectsResponseWithAnyAliasVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(
-      isLive,
-      sdkOmittedValue,
-    ) ? this.isLive : isLive as DeleteRedirectsResponseWithAnyAliasVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as DeleteRedirectsResponseWithAnyAliasVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      DeleteRedirectsResponseWithAnyAliasVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(
+          isLive,
+          sdkOmittedValue,
+        )
+            ? this.isLive
+            : isLive as DeleteRedirectsResponseWithAnyAliasVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging as DeleteRedirectsResponseWithAnyAliasVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
-  factory DeleteRedirectsResponseWithAnyAliasVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteRedirectsResponseWithAnyAliasVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null
-      ? DeleteRedirectsResponseWithAnyAliasVersionIsLive.fromJson(json['isLive'] as bool)
-      : null,
-    isStaging: json['isStaging'] != null
-      ? DeleteRedirectsResponseWithAnyAliasVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+  factory DeleteRedirectsResponseWithAnyAliasVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRedirectsResponseWithAnyAliasVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? DeleteRedirectsResponseWithAnyAliasVersionIsLive.fromJson(
+                    json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? DeleteRedirectsResponseWithAnyAliasVersionIsStaging.fromJson(
+                    json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
 class DeleteRedirectsResponseWithAnyAlias implements SdkJsonModel {
   final dynamic alias;
   final DeleteRedirectsResponseWithAnyAliasVersion version;
 
-  const DeleteRedirectsResponseWithAnyAlias({required this.alias, required this.version});
+  const DeleteRedirectsResponseWithAnyAlias(
+      {required this.alias, required this.version});
 
   DeleteRedirectsResponseWithAnyAlias Function({
     dynamic alias,
@@ -261,45 +323,61 @@ class DeleteRedirectsResponseWithAnyAlias implements SdkJsonModel {
   DeleteRedirectsResponseWithAnyAlias _copyWith({
     Object? alias = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => DeleteRedirectsResponseWithAnyAlias(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as dynamic,
-    version: identical(version, sdkOmittedValue) ? this.version : version as DeleteRedirectsResponseWithAnyAliasVersion,
-  );
+  }) =>
+      DeleteRedirectsResponseWithAnyAlias(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as dynamic,
+        version: identical(version, sdkOmittedValue)
+            ? this.version
+            : version as DeleteRedirectsResponseWithAnyAliasVersion,
+      );
 
-  factory DeleteRedirectsResponseWithAnyAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteRedirectsResponseWithAnyAlias(
-    alias: json['alias'],
-    version: sdkRequired<DeleteRedirectsResponseWithAnyAliasVersion>(
-      json['version'] != null
-        ? DeleteRedirectsResponseWithAnyAliasVersion.fromJson(json['version'] as Map<String, dynamic>)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory DeleteRedirectsResponseWithAnyAlias.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRedirectsResponseWithAnyAlias(
+            alias: json['alias'],
+            version: sdkRequired<DeleteRedirectsResponseWithAnyAliasVersion>(
+              json['version'] != null
+                  ? DeleteRedirectsResponseWithAnyAliasVersion.fromJson(
+                      json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'version': version.toJson(),
-  };
+        'alias': alias,
+        'version': version.toJson(),
+      };
 }
 
-class DeleteRedirectsResponseWithAliasAndStringAliasVersion implements SdkJsonModel {
+class DeleteRedirectsResponseWithAliasAndStringAliasVersion
+    implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
   final String createdBy;
+
   /// The unique identifier for the version.
   final String id;
+
   /// Whether this version is currently live in production.
   final DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive? isLive;
+
   /// Whether this version has not been promoted to production yet and is not serving end users.
-  final DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging? isStaging;
+  final DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging?
+      isStaging;
+
   /// The key of the version. The key may be duplicated across versions if the contents are the same as a different
   /// version.
   final String key;
   final double lastModified;
+
   /// Optional name for the version. If not provided, defaults to an ISO timestamp string.
   final String? name;
+
   /// The number of redirects in this version.
   final double? redirectCount;
 
@@ -337,60 +415,82 @@ class DeleteRedirectsResponseWithAliasAndStringAliasVersion implements SdkJsonMo
     Object? lastModified = sdkOmittedValue,
     Object? name = sdkOmittedValue,
     Object? redirectCount = sdkOmittedValue,
-  }) => DeleteRedirectsResponseWithAliasAndStringAliasVersion(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String,
-    id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    isLive: identical(
-      isLive,
-      sdkOmittedValue,
-    ) ? this.isLive : isLive as DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive?,
-    isStaging: identical(
-      isStaging,
-      sdkOmittedValue,
-    ) ? this.isStaging : isStaging as DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging?,
-    key: identical(key, sdkOmittedValue) ? this.key : key as String,
-    lastModified: identical(lastModified, sdkOmittedValue) ? this.lastModified : lastModified as double,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    redirectCount: identical(redirectCount, sdkOmittedValue) ? this.redirectCount : redirectCount as double?,
-  );
+  }) =>
+      DeleteRedirectsResponseWithAliasAndStringAliasVersion(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        createdBy: identical(createdBy, sdkOmittedValue)
+            ? this.createdBy
+            : createdBy as String,
+        id: identical(id, sdkOmittedValue) ? this.id : id as String,
+        isLive: identical(
+          isLive,
+          sdkOmittedValue,
+        )
+            ? this.isLive
+            : isLive
+                as DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive?,
+        isStaging: identical(
+          isStaging,
+          sdkOmittedValue,
+        )
+            ? this.isStaging
+            : isStaging
+                as DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging?,
+        key: identical(key, sdkOmittedValue) ? this.key : key as String,
+        lastModified: identical(lastModified, sdkOmittedValue)
+            ? this.lastModified
+            : lastModified as double,
+        name: identical(name, sdkOmittedValue) ? this.name : name as String?,
+        redirectCount: identical(redirectCount, sdkOmittedValue)
+            ? this.redirectCount
+            : redirectCount as double?,
+      );
 
-  factory DeleteRedirectsResponseWithAliasAndStringAliasVersion.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteRedirectsResponseWithAliasAndStringAliasVersion(
-    alias: json['alias'] as String?,
-    createdBy: sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
-    id: sdkRequired<String>(json['id'] as String?, 'id'),
-    isLive: json['isLive'] != null
-      ? DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive.fromJson(json['isLive'] as bool)
-      : null,
-    isStaging: json['isStaging'] != null
-      ? DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging.fromJson(json['isStaging'] as bool)
-      : null,
-    key: sdkRequired<String>(json['key'] as String?, 'key'),
-    lastModified: sdkRequired<double>((json['lastModified'] as num?)?.toDouble(), 'lastModified'),
-    name: json['name'] as String?,
-    redirectCount: (json['redirectCount'] as num?)?.toDouble(),
-  ), json);
+  factory DeleteRedirectsResponseWithAliasAndStringAliasVersion.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRedirectsResponseWithAliasAndStringAliasVersion(
+            alias: json['alias'] as String?,
+            createdBy:
+                sdkRequired<String>(json['createdBy'] as String?, 'createdBy'),
+            id: sdkRequired<String>(json['id'] as String?, 'id'),
+            isLive: json['isLive'] != null
+                ? DeleteRedirectsResponseWithAliasAndStringAliasVersionIsLive
+                    .fromJson(json['isLive'] as bool)
+                : null,
+            isStaging: json['isStaging'] != null
+                ? DeleteRedirectsResponseWithAliasAndStringAliasVersionIsStaging
+                    .fromJson(json['isStaging'] as bool)
+                : null,
+            key: sdkRequired<String>(json['key'] as String?, 'key'),
+            lastModified: sdkRequired<double>(
+                (json['lastModified'] as num?)?.toDouble(), 'lastModified'),
+            name: json['name'] as String?,
+            redirectCount: (json['redirectCount'] as num?)?.toDouble(),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (alias case final value?) 'alias': value,
-    'createdBy': createdBy,
-    'id': id,
-    if (isLive case final value?) 'isLive': value.toJson(),
-    if (isStaging case final value?) 'isStaging': value.toJson(),
-    'key': key,
-    'lastModified': lastModified,
-    if (name case final value?) 'name': value,
-    if (redirectCount case final value?) 'redirectCount': value,
-  };
+        if (alias case final value?) 'alias': value,
+        'createdBy': createdBy,
+        'id': id,
+        if (isLive case final value?) 'isLive': value.toJson(),
+        if (isStaging case final value?) 'isStaging': value.toJson(),
+        'key': key,
+        'lastModified': lastModified,
+        if (name case final value?) 'name': value,
+        if (redirectCount case final value?) 'redirectCount': value,
+      };
 }
 
 class DeleteRedirectsResponseWithAliasAndStringAlias implements SdkJsonModel {
   final String? alias;
   final DeleteRedirectsResponseWithAliasAndStringAliasVersion version;
 
-  const DeleteRedirectsResponseWithAliasAndStringAlias({required this.alias, required this.version});
+  const DeleteRedirectsResponseWithAliasAndStringAlias(
+      {required this.alias, required this.version});
 
   DeleteRedirectsResponseWithAliasAndStringAlias Function({
     String? alias,
@@ -400,30 +500,39 @@ class DeleteRedirectsResponseWithAliasAndStringAlias implements SdkJsonModel {
   DeleteRedirectsResponseWithAliasAndStringAlias _copyWith({
     Object? alias = sdkOmittedValue,
     Object? version = sdkOmittedValue,
-  }) => DeleteRedirectsResponseWithAliasAndStringAlias(
-    alias: identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
-    version: identical(
-      version,
-      sdkOmittedValue,
-    ) ? this.version : version as DeleteRedirectsResponseWithAliasAndStringAliasVersion,
-  );
+  }) =>
+      DeleteRedirectsResponseWithAliasAndStringAlias(
+        alias:
+            identical(alias, sdkOmittedValue) ? this.alias : alias as String?,
+        version: identical(
+          version,
+          sdkOmittedValue,
+        )
+            ? this.version
+            : version as DeleteRedirectsResponseWithAliasAndStringAliasVersion,
+      );
 
-  factory DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(DeleteRedirectsResponseWithAliasAndStringAlias(
-    alias: json['alias'] as String?,
-    version: sdkRequired<DeleteRedirectsResponseWithAliasAndStringAliasVersion>(
-      json['version'] != null
-        ? DeleteRedirectsResponseWithAliasAndStringAliasVersion.fromJson(json['version'] as Map<String, dynamic>)
-        : null,
-      'version',
-    ),
-  ), json);
+  factory DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          DeleteRedirectsResponseWithAliasAndStringAlias(
+            alias: json['alias'] as String?,
+            version: sdkRequired<
+                DeleteRedirectsResponseWithAliasAndStringAliasVersion>(
+              json['version'] != null
+                  ? DeleteRedirectsResponseWithAliasAndStringAliasVersion
+                      .fromJson(json['version'] as Map<String, dynamic>)
+                  : null,
+              'version',
+            ),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'alias': alias,
-    'version': version.toJson(),
-  };
+        'alias': alias,
+        'version': version.toJson(),
+      };
 }
 
 sealed class DeleteRedirectsResponse extends SdkUnion {
@@ -431,32 +540,41 @@ sealed class DeleteRedirectsResponse extends SdkUnion {
   factory DeleteRedirectsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<DeleteRedirectsResponse>(json, [
-        () => DeleteRedirectsResponseWithOptionalAliasModel(DeleteRedirectsResponseWithOptionalAlias.fromJson(json)),
-        () => DeleteRedirectsResponseWithAnyAliasModel(DeleteRedirectsResponseWithAnyAlias.fromJson(json)),
+        () => DeleteRedirectsResponseWithOptionalAliasModel(
+            DeleteRedirectsResponseWithOptionalAlias.fromJson(json)),
+        () => DeleteRedirectsResponseWithAnyAliasModel(
+            DeleteRedirectsResponseWithAnyAlias.fromJson(json)),
         () => DeleteRedirectsResponseWithAliasAndStringAliasModel(
-          DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(json)
-        ),
+            DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for DeleteRedirectsResponse");
   }
 }
 
-final class DeleteRedirectsResponseWithOptionalAliasModel extends DeleteRedirectsResponse {
+final class DeleteRedirectsResponseWithOptionalAliasModel
+    extends DeleteRedirectsResponse {
   final DeleteRedirectsResponseWithOptionalAlias value;
   const DeleteRedirectsResponseWithOptionalAliasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteRedirectsResponseWithAnyAliasModel extends DeleteRedirectsResponse {
+final class DeleteRedirectsResponseWithAnyAliasModel
+    extends DeleteRedirectsResponse {
   final DeleteRedirectsResponseWithAnyAlias value;
   const DeleteRedirectsResponseWithAnyAliasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class DeleteRedirectsResponseWithAliasAndStringAliasModel extends DeleteRedirectsResponse {
+final class DeleteRedirectsResponseWithAliasAndStringAliasModel
+    extends DeleteRedirectsResponse {
   final DeleteRedirectsResponseWithAliasAndStringAlias value;
   const DeleteRedirectsResponseWithAliasAndStringAliasModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

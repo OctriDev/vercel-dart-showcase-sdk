@@ -3,38 +3,50 @@
 
 part of 'projects_upload.dart';
 
-class UploadProjectAvatarResponseExpirationWithExpiresAt implements SdkJsonModel {
+class UploadProjectAvatarResponseExpirationWithExpiresAt
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
 
-  const UploadProjectAvatarResponseExpirationWithExpiresAt({required this.expiresAt});
+  const UploadProjectAvatarResponseExpirationWithExpiresAt(
+      {required this.expiresAt});
 
-  UploadProjectAvatarResponseExpirationWithExpiresAt Function({double expiresAt}) get copyWith => _copyWith;
+  UploadProjectAvatarResponseExpirationWithExpiresAt Function(
+      {double expiresAt}) get copyWith => _copyWith;
 
   UploadProjectAvatarResponseExpirationWithExpiresAt _copyWith(
-    {Object? expiresAt = sdkOmittedValue}
-  ) => UploadProjectAvatarResponseExpirationWithExpiresAt(
-    expiresAt: identical(expiresAt, sdkOmittedValue) ? this.expiresAt : expiresAt as double,
-  );
+          {Object? expiresAt = sdkOmittedValue}) =>
+      UploadProjectAvatarResponseExpirationWithExpiresAt(
+        expiresAt: identical(expiresAt, sdkOmittedValue)
+            ? this.expiresAt
+            : expiresAt as double,
+      );
 
-  factory UploadProjectAvatarResponseExpirationWithExpiresAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseExpirationWithExpiresAt(
-    expiresAt: sdkRequired<double>((json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
-  ), json);
+  factory UploadProjectAvatarResponseExpirationWithExpiresAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseExpirationWithExpiresAt(
+            expiresAt: sdkRequired<double>(
+                (json['expiresAt'] as num?)?.toDouble(), 'expiresAt'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expiresAt': expiresAt,
-  };
+        'expiresAt': expiresAt,
+      };
 }
 
-class UploadProjectAvatarResponseExpirationWithLockedAt implements SdkJsonModel {
+class UploadProjectAvatarResponseExpirationWithLockedAt
+    implements SdkJsonModel {
   /// Unix ms timestamp when the project was locked.
   final double lockedAt;
+
   /// userId of the actor that triggered the lock (system or admin).
   final String lockedBy;
 
-  const UploadProjectAvatarResponseExpirationWithLockedAt({required this.lockedAt, required this.lockedBy});
+  const UploadProjectAvatarResponseExpirationWithLockedAt(
+      {required this.lockedAt, required this.lockedBy});
 
   UploadProjectAvatarResponseExpirationWithLockedAt Function({
     double lockedAt,
@@ -44,50 +56,66 @@ class UploadProjectAvatarResponseExpirationWithLockedAt implements SdkJsonModel 
   UploadProjectAvatarResponseExpirationWithLockedAt _copyWith({
     Object? lockedAt = sdkOmittedValue,
     Object? lockedBy = sdkOmittedValue,
-  }) => UploadProjectAvatarResponseExpirationWithLockedAt(
-    lockedAt: identical(lockedAt, sdkOmittedValue) ? this.lockedAt : lockedAt as double,
-    lockedBy: identical(lockedBy, sdkOmittedValue) ? this.lockedBy : lockedBy as String,
-  );
+  }) =>
+      UploadProjectAvatarResponseExpirationWithLockedAt(
+        lockedAt: identical(lockedAt, sdkOmittedValue)
+            ? this.lockedAt
+            : lockedAt as double,
+        lockedBy: identical(lockedBy, sdkOmittedValue)
+            ? this.lockedBy
+            : lockedBy as String,
+      );
 
-  factory UploadProjectAvatarResponseExpirationWithLockedAt.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(UploadProjectAvatarResponseExpirationWithLockedAt(
-    lockedAt: sdkRequired<double>((json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
-    lockedBy: sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
-  ), json);
+  factory UploadProjectAvatarResponseExpirationWithLockedAt.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          UploadProjectAvatarResponseExpirationWithLockedAt(
+            lockedAt: sdkRequired<double>(
+                (json['lockedAt'] as num?)?.toDouble(), 'lockedAt'),
+            lockedBy:
+                sdkRequired<String>(json['lockedBy'] as String?, 'lockedBy'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'lockedAt': lockedAt,
-    'lockedBy': lockedBy,
-  };
+        'lockedAt': lockedAt,
+        'lockedBy': lockedBy,
+      };
 }
 
 sealed class UploadProjectAvatarResponseExpiration extends SdkUnion {
   const UploadProjectAvatarResponseExpiration();
   factory UploadProjectAvatarResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<UploadProjectAvatarResponseExpiration>(json, [
+      final closest =
+          sdkClosestMember<UploadProjectAvatarResponseExpiration>(json, [
         () => UploadProjectAvatarResponseExpirationWithExpiresAtModel(
-          UploadProjectAvatarResponseExpirationWithExpiresAt.fromJson(json)
-        ),
+            UploadProjectAvatarResponseExpirationWithExpiresAt.fromJson(json)),
         () => UploadProjectAvatarResponseExpirationWithLockedAtModel(
-          UploadProjectAvatarResponseExpirationWithLockedAt.fromJson(json)
-        ),
+            UploadProjectAvatarResponseExpirationWithLockedAt.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
-    throw FormatException("No variant matched for UploadProjectAvatarResponseExpiration");
+    throw FormatException(
+        "No variant matched for UploadProjectAvatarResponseExpiration");
   }
 }
 
-final class UploadProjectAvatarResponseExpirationWithExpiresAtModel extends UploadProjectAvatarResponseExpiration {
+final class UploadProjectAvatarResponseExpirationWithExpiresAtModel
+    extends UploadProjectAvatarResponseExpiration {
   final UploadProjectAvatarResponseExpirationWithExpiresAt value;
   const UploadProjectAvatarResponseExpirationWithExpiresAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class UploadProjectAvatarResponseExpirationWithLockedAtModel extends UploadProjectAvatarResponseExpiration {
+final class UploadProjectAvatarResponseExpirationWithLockedAtModel
+    extends UploadProjectAvatarResponseExpiration {
   final UploadProjectAvatarResponseExpirationWithLockedAt value;
   const UploadProjectAvatarResponseExpirationWithLockedAtModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

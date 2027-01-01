@@ -3,31 +3,38 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq extends SdkUnion {
+sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq
+    extends SdkUnion {
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq();
-  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq.fromJson(Object? json) {
+  factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq.fromJson(
+      Object? json) {
     if (json is String) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqString(json);
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqString(
+          json);
     }
     if (json is num) {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqDouble(json.toDouble());
+      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqDouble(
+          json.toDouble());
     }
     throw FormatException(
-      "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq"
-    );
+        "No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq");
   }
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqString
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq {
   final String value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqString(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqDouble
-  extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq {
+    extends GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEq {
   final double value;
-  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqDouble(this.value);
-  @override Object? toJson() => value;
+  const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteMissingItemHostValueObjectEqDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

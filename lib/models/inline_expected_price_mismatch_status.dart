@@ -5,28 +5,30 @@ part of 'inline.dart';
 
 // Inline operation models
 final class ExpectedPriceMismatchStatus {
-
   final int value;
 
   const ExpectedPriceMismatchStatus._(this.value);
 
-  factory ExpectedPriceMismatchStatus.fromJson(int value) => ExpectedPriceMismatchStatus._(value);
+  factory ExpectedPriceMismatchStatus.fromJson(int value) =>
+      ExpectedPriceMismatchStatus._(value);
 
   static const v400 = ExpectedPriceMismatchStatus._(400);
 
   int toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ExpectedPriceMismatchStatus && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ExpectedPriceMismatchStatus && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// String indicating the type of file tree entry.
 final class FileTreeType {
-
   final String value;
 
   const FileTreeType._(this.value);
@@ -42,89 +44,102 @@ final class FileTreeType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FileTreeType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FileTreeType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithKeyDecrypted {
-
   final bool value;
 
   const FilterProjectEnvsResponseWithKeyDecrypted._(this.value);
 
   factory FilterProjectEnvsResponseWithKeyDecrypted.fromJson(bool value) =>
-    FilterProjectEnvsResponseWithKeyDecrypted._(value);
+      FilterProjectEnvsResponseWithKeyDecrypted._(value);
 
   static const false_ = FilterProjectEnvsResponseWithKeyDecrypted._(false);
   static const true_ = FilterProjectEnvsResponseWithKeyDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is FilterProjectEnvsResponseWithKeyDecrypted && other.value == value;
+  bool operator ==(Object other) =>
+      other is FilterProjectEnvsResponseWithKeyDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithKeySecurityIssuesItem {
-
   final String value;
 
   const FilterProjectEnvsResponseWithKeySecurityIssuesItem._(this.value);
 
-  factory FilterProjectEnvsResponseWithKeySecurityIssuesItem.fromJson(String value) =>
-    FilterProjectEnvsResponseWithKeySecurityIssuesItem._(value);
+  factory FilterProjectEnvsResponseWithKeySecurityIssuesItem.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithKeySecurityIssuesItem._(value);
 
-  static const flagsSecretNeedsSplit = FilterProjectEnvsResponseWithKeySecurityIssuesItem._('flags-secret-needs-split');
-  static const readableSecret = FilterProjectEnvsResponseWithKeySecurityIssuesItem._('readable-secret');
+  static const flagsSecretNeedsSplit =
+      FilterProjectEnvsResponseWithKeySecurityIssuesItem._(
+          'flags-secret-needs-split');
+  static const readableSecret =
+      FilterProjectEnvsResponseWithKeySecurityIssuesItem._('readable-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is FilterProjectEnvsResponseWithKeySecurityIssuesItem && other.value == value;
+  bool operator ==(Object other) =>
+      other is FilterProjectEnvsResponseWithKeySecurityIssuesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithKeySystem {
-
   final bool value;
 
   const FilterProjectEnvsResponseWithKeySystem._(this.value);
 
   factory FilterProjectEnvsResponseWithKeySystem.fromJson(bool value) =>
-    FilterProjectEnvsResponseWithKeySystem._(value);
+      FilterProjectEnvsResponseWithKeySystem._(value);
 
   static const false_ = FilterProjectEnvsResponseWithKeySystem._(false);
   static const true_ = FilterProjectEnvsResponseWithKeySystem._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FilterProjectEnvsResponseWithKeySystem && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FilterProjectEnvsResponseWithKeySystem && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithKeyType {
-
   final String value;
 
   const FilterProjectEnvsResponseWithKeyType._(this.value);
 
-  factory FilterProjectEnvsResponseWithKeyType.fromJson(String value) => FilterProjectEnvsResponseWithKeyType._(value);
+  factory FilterProjectEnvsResponseWithKeyType.fromJson(String value) =>
+      FilterProjectEnvsResponseWithKeyType._(value);
 
   static const encrypted = FilterProjectEnvsResponseWithKeyType._('encrypted');
   static const plain = FilterProjectEnvsResponseWithKeyType._('plain');
@@ -134,185 +149,226 @@ final class FilterProjectEnvsResponseWithKeyType {
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is FilterProjectEnvsResponseWithKeyType && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is FilterProjectEnvsResponseWithKeyType && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class FilterProjectEnvsResponseWithKeyVisibility {
-
   final String value;
 
   const FilterProjectEnvsResponseWithKeyVisibility._(this.value);
 
   factory FilterProjectEnvsResponseWithKeyVisibility.fromJson(String value) =>
-    FilterProjectEnvsResponseWithKeyVisibility._(value);
+      FilterProjectEnvsResponseWithKeyVisibility._(value);
 
   static const config = FilterProjectEnvsResponseWithKeyVisibility._('config');
   static const secret = FilterProjectEnvsResponseWithKeyVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
-  bool operator ==(Object other) => other is FilterProjectEnvsResponseWithKeyVisibility && other.value == value;
+  bool operator ==(Object other) =>
+      other is FilterProjectEnvsResponseWithKeyVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted {
-
   final bool value;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted.fromJson(bool value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted.fromJson(
+          bool value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(value);
 
-  static const false_ = FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(false);
-  static const true_ = FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(true);
+  static const false_ =
+      FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(false);
+  static const true_ =
+      FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted && other.value == value;
+      other is FilterProjectEnvsResponseWithPaginationEnvsItemDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem {
-
   final String value;
 
-  const FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._(this.value);
+  const FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem.fromJson(String value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._(
+          value);
 
   static const flagsSecretNeedsSplit =
-    FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._('flags-secret-needs-split');
-  static const readableSecret = FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._('readable-secret');
+      FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._(
+          'flags-secret-needs-split');
+  static const readableSecret =
+      FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem._(
+          'readable-secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem && other.value == value;
+      other
+          is FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemSystem {
-
   final bool value;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemSystem.fromJson(bool value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemSystem.fromJson(
+          bool value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(value);
 
-  static const false_ = FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(false);
-  static const true_ = FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(true);
+  static const false_ =
+      FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(false);
+  static const true_ =
+      FilterProjectEnvsResponseWithPaginationEnvsItemSystem._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemSystem && other.value == value;
+      other is FilterProjectEnvsResponseWithPaginationEnvsItemSystem &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithPaginationEnvsItemType {
-
   final String value;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemType._(this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemType.fromJson(String value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemType._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemType.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemType._(value);
 
-  static const encrypted = FilterProjectEnvsResponseWithPaginationEnvsItemType._('encrypted');
-  static const plain = FilterProjectEnvsResponseWithPaginationEnvsItemType._('plain');
-  static const secret = FilterProjectEnvsResponseWithPaginationEnvsItemType._('secret');
-  static const sensitive = FilterProjectEnvsResponseWithPaginationEnvsItemType._('sensitive');
-  static const system = FilterProjectEnvsResponseWithPaginationEnvsItemType._('system');
+  static const encrypted =
+      FilterProjectEnvsResponseWithPaginationEnvsItemType._('encrypted');
+  static const plain =
+      FilterProjectEnvsResponseWithPaginationEnvsItemType._('plain');
+  static const secret =
+      FilterProjectEnvsResponseWithPaginationEnvsItemType._('secret');
+  static const sensitive =
+      FilterProjectEnvsResponseWithPaginationEnvsItemType._('sensitive');
+  static const system =
+      FilterProjectEnvsResponseWithPaginationEnvsItemType._('system');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemType && other.value == value;
+      other is FilterProjectEnvsResponseWithPaginationEnvsItemType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 /// User-facing config/secret model. When set, authoritative for new code paths. Legacy rows omit this field and callers
 /// fall back to existing `type` behavior.
 final class FilterProjectEnvsResponseWithPaginationEnvsItemVisibility {
-
   final String value;
 
   const FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._(this.value);
 
-  factory FilterProjectEnvsResponseWithPaginationEnvsItemVisibility.fromJson(String value) =>
-    FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._(value);
+  factory FilterProjectEnvsResponseWithPaginationEnvsItemVisibility.fromJson(
+          String value) =>
+      FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._(value);
 
-  static const config = FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._('config');
-  static const secret = FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._('secret');
+  static const config =
+      FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._('config');
+  static const secret =
+      FilterProjectEnvsResponseWithPaginationEnvsItemVisibility._('secret');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithPaginationEnvsItemVisibility && other.value == value;
+      other is FilterProjectEnvsResponseWithPaginationEnvsItemVisibility &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted {
-
   final bool value;
 
-  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(this.value);
+  const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(
+      this.value);
 
-  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted.fromJson(bool value) =>
-    FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(value);
+  factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted.fromJson(
+          bool value) =>
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(
+          value);
 
-  static const false_ = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(false);
-  static const true_ = FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(true);
+  static const false_ =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(
+          false);
+  static const true_ =
+      FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted._(
+          true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted && other.value == value;
+      other
+          is FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemDecrypted &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -4,33 +4,39 @@
 part of 'deployments_cancel_deployment_response.dart';
 
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration
-  extends SdkUnion {
+    extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration();
-  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration.fromJson(Object? json) {
+  factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration.fromJson(
+      Object? json) {
     if (json is num) {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationDouble(json.toDouble());
+      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationDouble(
+          json.toDouble());
     }
     try {
       return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationCancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax.fromJson(json as String)
-      );
+          CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
+              .fromJson(json as String));
     } catch (_) {}
     throw FormatException(
-      "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration"
-    );
+        "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration");
   }
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationDouble
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration {
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration {
   final double value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationDouble(this.value);
-  @override Object? toJson() => value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationDouble(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationCancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
-  extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration {
-  final CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax value;
-  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationCancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDuration {
+  final CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax
+      value;
+  const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationCancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueMaxDurationMax(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

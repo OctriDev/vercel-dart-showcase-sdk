@@ -5,22 +5,25 @@ part of 'projects_list_projects_domains.dart';
 
 /// Filters only production domains when set to `true`.
 final class ListProjectsDomainsProduction {
-
   final String value;
 
   const ListProjectsDomainsProduction._(this.value);
 
-  factory ListProjectsDomainsProduction.fromJson(String value) => ListProjectsDomainsProduction._(value);
+  factory ListProjectsDomainsProduction.fromJson(String value) =>
+      ListProjectsDomainsProduction._(value);
 
   static const true_ = ListProjectsDomainsProduction._('true');
   static const false_ = ListProjectsDomainsProduction._('false');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
-  @override bool operator ==(Object other) => other is ListProjectsDomainsProduction && other.value == value;
+  @override
+  bool operator ==(Object other) =>
+      other is ListProjectsDomainsProduction && other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }

@@ -3,29 +3,38 @@
 
 part of 'user.dart';
 
-sealed class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget extends SdkUnion {
+sealed class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget
+    extends SdkUnion {
   const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget();
-  factory UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget.fromJson(Object? json) {
-    if (json is String) { return UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetString(json); }
+  factory UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget.fromJson(
+      Object? json) {
+    if (json is String) {
+      return UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetString(
+          json);
+    }
     if (json is List) {
       return UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetList(
-        json.map((item) => item as String).toList()
-      );
+          json.map((item) => item as String).toList());
     }
-    throw FormatException("No variant matched for UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget");
+    throw FormatException(
+        "No variant matched for UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget");
   }
 }
 
 final class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetString
-  extends UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget {
+    extends UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget {
   final String value;
-  const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetString(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetString(
+      this.value);
+  @override
+  Object? toJson() => value;
 }
 
 final class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetList
-  extends UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget {
+    extends UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget {
   final List<String> value;
-  const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetList(this.value);
-  @override Object? toJson() => value;
+  const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTargetList(
+      this.value);
+  @override
+  Object? toJson() => value;
 }

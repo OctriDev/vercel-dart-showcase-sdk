@@ -4,23 +4,33 @@
 part of 'integrations_create_integration_store.dart';
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? default_;
   final String? description;
   final double? maxLength;
   final double? minLength;
   final String? pattern;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType type;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl uiControl;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription? uiDescription;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled? uiDisabled;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue? uiFormattedValue;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden? uiHidden;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType
+      type;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl
+      uiControl;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription?
+      uiDescription;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled?
+      uiDisabled;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue?
+      uiFormattedValue;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden?
+      uiHidden;
   final String? uiLabel;
-  final List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem> uiOptions;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly? uiPaidOnly;
+  final List<
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem>
+      uiOptions;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly?
+      uiPaidOnly;
   final String? uiPlaceholder;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly? uiReadOnly;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly?
+      uiReadOnly;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry({
     this.default_,
@@ -41,26 +51,37 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     this.uiReadOnly,
   });
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry Function({
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
+      Function({
     String? default_,
     String? description,
     double? maxLength,
     double? minLength,
     String? pattern,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType type,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl uiControl,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription? uiDescription,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled? uiDisabled,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue? uiFormattedValue,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden? uiHidden,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType
+        type,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl
+        uiControl,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription?
+        uiDescription,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled?
+        uiDisabled,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue?
+        uiFormattedValue,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden?
+        uiHidden,
     String? uiLabel,
-    List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem> uiOptions,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly? uiPaidOnly,
+    List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem>
+        uiOptions,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly?
+        uiPaidOnly,
     String? uiPlaceholder,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly? uiReadOnly,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly?
+        uiReadOnly,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry _copyWith({
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
+      _copyWith({
     Object? default_ = sdkOmittedValue,
     Object? description = sdkOmittedValue,
     Object? maxLength = sdkOmittedValue,
@@ -77,185 +98,236 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     Object? uiPaidOnly = sdkOmittedValue,
     Object? uiPlaceholder = sdkOmittedValue,
     Object? uiReadOnly = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry(
-    default_: identical(default_, sdkOmittedValue) ? this.default_ : default_ as String?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    maxLength: identical(maxLength, sdkOmittedValue) ? this.maxLength : maxLength as double?,
-    minLength: identical(minLength, sdkOmittedValue) ? this.minLength : minLength as double?,
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType,
-    uiControl: identical(
-      uiControl,
-      sdkOmittedValue,
-    )
-      ? this.uiControl
-      : uiControl as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl,
-    uiDescription: identical(
-      uiDescription,
-      sdkOmittedValue,
-    )
-      ? this.uiDescription
-      : uiDescription as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription?,
-    uiDisabled: identical(
-      uiDisabled,
-      sdkOmittedValue,
-    )
-      ? this.uiDisabled
-      : uiDisabled as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled?,
-    uiFormattedValue: identical(
-      uiFormattedValue,
-      sdkOmittedValue,
-    )
-      ? this.uiFormattedValue
-      : uiFormattedValue as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue?,
-    uiHidden: identical(
-      uiHidden,
-      sdkOmittedValue,
-    )
-      ? this.uiHidden
-      : uiHidden as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden?,
-    uiLabel: identical(uiLabel, sdkOmittedValue) ? this.uiLabel : uiLabel as String?,
-    uiOptions: identical(
-      uiOptions,
-      sdkOmittedValue,
-    )
-      ? this.uiOptions
-      : uiOptions as List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem>,
-    uiPaidOnly: identical(
-      uiPaidOnly,
-      sdkOmittedValue,
-    )
-      ? this.uiPaidOnly
-      : uiPaidOnly as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly?,
-    uiPlaceholder: identical(uiPlaceholder, sdkOmittedValue) ? this.uiPlaceholder : uiPlaceholder as String?,
-    uiReadOnly: identical(
-      uiReadOnly,
-      sdkOmittedValue,
-    )
-      ? this.uiReadOnly
-      : uiReadOnly as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly?,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry(
+            default_: identical(default_, sdkOmittedValue)
+                ? this.default_
+                : default_ as String?,
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            maxLength: identical(maxLength, sdkOmittedValue)
+                ? this.maxLength
+                : maxLength as double?,
+            minLength: identical(minLength, sdkOmittedValue)
+                ? this.minLength
+                : minLength as double?,
+            pattern: identical(pattern, sdkOmittedValue)
+                ? this.pattern
+                : pattern as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType,
+            uiControl: identical(
+              uiControl,
+              sdkOmittedValue,
+            )
+                ? this.uiControl
+                : uiControl
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl,
+            uiDescription: identical(
+              uiDescription,
+              sdkOmittedValue,
+            )
+                ? this.uiDescription
+                : uiDescription
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription?,
+            uiDisabled: identical(
+              uiDisabled,
+              sdkOmittedValue,
+            )
+                ? this.uiDisabled
+                : uiDisabled
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled?,
+            uiFormattedValue: identical(
+              uiFormattedValue,
+              sdkOmittedValue,
+            )
+                ? this.uiFormattedValue
+                : uiFormattedValue
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue?,
+            uiHidden: identical(
+              uiHidden,
+              sdkOmittedValue,
+            )
+                ? this.uiHidden
+                : uiHidden
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden?,
+            uiLabel: identical(uiLabel, sdkOmittedValue)
+                ? this.uiLabel
+                : uiLabel as String?,
+            uiOptions: identical(
+              uiOptions,
+              sdkOmittedValue,
+            )
+                ? this.uiOptions
+                : uiOptions as List<
+                    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem>,
+            uiPaidOnly: identical(
+              uiPaidOnly,
+              sdkOmittedValue,
+            )
+                ? this.uiPaidOnly
+                : uiPaidOnly
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly?,
+            uiPlaceholder: identical(uiPlaceholder, sdkOmittedValue)
+                ? this.uiPlaceholder
+                : uiPlaceholder as String?,
+            uiReadOnly: identical(
+              uiReadOnly,
+              sdkOmittedValue,
+            )
+                ? this.uiReadOnly
+                : uiReadOnly
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly?,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry(
-    default_: json['default'] as String?,
-    description: json['description'] as String?,
-    maxLength: (json['maxLength'] as num?)?.toDouble(),
-    minLength: (json['minLength'] as num?)?.toDouble(),
-    pattern: json['pattern'] as String?,
-    type: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType>(
-      json['type'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    uiControl: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl>(
-      json['ui:control'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl.fromJson(json['ui:control'] as String)
-        : null,
-      'ui:control',
-    ),
-    uiDescription: json['ui:description'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription.fromJson(json['ui:description'])
-      : null,
-    uiDisabled: json['ui:disabled'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled.fromJson(json['ui:disabled'])
-      : null,
-    uiFormattedValue: json['ui:formatted-value'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue.fromJson(
-      json['ui:formatted-value'] as Map<String, dynamic>
-    ) : null,
-    uiHidden: json['ui:hidden'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden.fromJson(json['ui:hidden'])
-      : null,
-    uiLabel: json['ui:label'] as String?,
-    uiOptions: sdkRequired<List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem>>(
-      (json['ui:options'] as List?)?.map(
-        (e) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem.fromJson(e)
-      ).toList(),
-      'ui:options',
-    ),
-    uiPaidOnly: json['ui:paid-only'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly.fromJson(json['ui:paid-only'] as bool)
-      : null,
-    uiPlaceholder: json['ui:placeholder'] as String?,
-    uiReadOnly: json['ui:read-only'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly.fromJson(json['ui:read-only'])
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry(
+            default_: json['default'] as String?,
+            description: json['description'] as String?,
+            maxLength: (json['maxLength'] as num?)?.toDouble(),
+            minLength: (json['minLength'] as num?)?.toDouble(),
+            pattern: json['pattern'] as String?,
+            type: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType>(
+              json['type'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            uiControl: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl>(
+              json['ui:control'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiControl
+                      .fromJson(json['ui:control'] as String)
+                  : null,
+              'ui:control',
+            ),
+            uiDescription: json['ui:description'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDescription
+                    .fromJson(json['ui:description'])
+                : null,
+            uiDisabled: json['ui:disabled'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabled
+                    .fromJson(json['ui:disabled'])
+                : null,
+            uiFormattedValue: json['ui:formatted-value'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiFormattedValue
+                    .fromJson(
+                        json['ui:formatted-value'] as Map<String, dynamic>)
+                : null,
+            uiHidden: json['ui:hidden'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHidden
+                    .fromJson(json['ui:hidden'])
+                : null,
+            uiLabel: json['ui:label'] as String?,
+            uiOptions: sdkRequired<
+                List<
+                    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem>>(
+              (json['ui:options'] as List?)
+                  ?.map((e) =>
+                      CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItem
+                          .fromJson(e))
+                  .toList(),
+              'ui:options',
+            ),
+            uiPaidOnly: json['ui:paid-only'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiPaidOnly
+                    .fromJson(json['ui:paid-only'] as bool)
+                : null,
+            uiPlaceholder: json['ui:placeholder'] as String?,
+            uiReadOnly: json['ui:read-only'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnly
+                    .fromJson(json['ui:read-only'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (default_ case final value?) 'default': value,
-    if (description case final value?) 'description': value,
-    if (maxLength case final value?) 'maxLength': value,
-    if (minLength case final value?) 'minLength': value,
-    if (pattern case final value?) 'pattern': value,
-    'type': type.toJson(),
-    'ui:control': uiControl.toJson(),
-    if (uiDescription case final value?) 'ui:description': value.toJson(),
-    if (uiDisabled case final value?) 'ui:disabled': value.toJson(),
-    if (uiFormattedValue case final value?) 'ui:formatted-value': value.toJson(),
-    if (uiHidden case final value?) 'ui:hidden': value.toJson(),
-    if (uiLabel case final value?) 'ui:label': value,
-    'ui:options': uiOptions.map((item) => item.toJson()).toList(),
-    if (uiPaidOnly case final value?) 'ui:paid-only': value.toJson(),
-    if (uiPlaceholder case final value?) 'ui:placeholder': value,
-    if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
-  };
+        if (default_ case final value?) 'default': value,
+        if (description case final value?) 'description': value,
+        if (maxLength case final value?) 'maxLength': value,
+        if (minLength case final value?) 'minLength': value,
+        if (pattern case final value?) 'pattern': value,
+        'type': type.toJson(),
+        'ui:control': uiControl.toJson(),
+        if (uiDescription case final value?) 'ui:description': value.toJson(),
+        if (uiDisabled case final value?) 'ui:disabled': value.toJson(),
+        if (uiFormattedValue case final value?)
+          'ui:formatted-value': value.toJson(),
+        if (uiHidden case final value?) 'ui:hidden': value.toJson(),
+        if (uiLabel case final value?) 'ui:label': value,
+        'ui:options': uiOptions.map((item) => item.toJson()).toList(),
+        if (uiPaidOnly case final value?) 'ui:paid-only': value.toJson(),
+        if (uiPlaceholder case final value?) 'ui:placeholder': value,
+        if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
+      };
 }
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? default_;
   final String? description;
   final double? maxLength;
   final double? minLength;
   final String? pattern;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType type;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl uiControl;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription? uiDescription;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled? uiDisabled;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue? uiFormattedValue;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden? uiHidden;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType
+      type;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl
+      uiControl;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription?
+      uiDescription;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled?
+      uiDisabled;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue?
+      uiFormattedValue;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden?
+      uiHidden;
   final String? uiLabel;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly? uiPaidOnly;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly?
+      uiPaidOnly;
   final String? uiPlaceholder;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly? uiReadOnly;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly?
+      uiReadOnly;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain({
     this.default_,
@@ -275,25 +347,35 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     this.uiReadOnly,
   });
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain Function({
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain
+      Function({
     String? default_,
     String? description,
     double? maxLength,
     double? minLength,
     String? pattern,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType type,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl uiControl,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription? uiDescription,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled? uiDisabled,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue? uiFormattedValue,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden? uiHidden,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType
+        type,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl
+        uiControl,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription?
+        uiDescription,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled?
+        uiDisabled,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue?
+        uiFormattedValue,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden?
+        uiHidden,
     String? uiLabel,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly? uiPaidOnly,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly?
+        uiPaidOnly,
     String? uiPlaceholder,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly? uiReadOnly,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly?
+        uiReadOnly,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain _copyWith({
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain
+      _copyWith({
     Object? default_ = sdkOmittedValue,
     Object? description = sdkOmittedValue,
     Object? maxLength = sdkOmittedValue,
@@ -309,169 +391,217 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     Object? uiPaidOnly = sdkOmittedValue,
     Object? uiPlaceholder = sdkOmittedValue,
     Object? uiReadOnly = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain(
-    default_: identical(default_, sdkOmittedValue) ? this.default_ : default_ as String?,
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    maxLength: identical(maxLength, sdkOmittedValue) ? this.maxLength : maxLength as double?,
-    minLength: identical(minLength, sdkOmittedValue) ? this.minLength : minLength as double?,
-    pattern: identical(pattern, sdkOmittedValue) ? this.pattern : pattern as String?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType,
-    uiControl: identical(
-      uiControl,
-      sdkOmittedValue,
-    )
-      ? this.uiControl
-      : uiControl as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl,
-    uiDescription: identical(
-      uiDescription,
-      sdkOmittedValue,
-    )
-      ? this.uiDescription
-      : uiDescription as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription?,
-    uiDisabled: identical(
-      uiDisabled,
-      sdkOmittedValue,
-    )
-      ? this.uiDisabled
-      : uiDisabled as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled?,
-    uiFormattedValue: identical(
-      uiFormattedValue,
-      sdkOmittedValue,
-    )
-      ? this.uiFormattedValue
-      : uiFormattedValue as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue?,
-    uiHidden: identical(
-      uiHidden,
-      sdkOmittedValue,
-    )
-      ? this.uiHidden
-      : uiHidden as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden?,
-    uiLabel: identical(uiLabel, sdkOmittedValue) ? this.uiLabel : uiLabel as String?,
-    uiPaidOnly: identical(
-      uiPaidOnly,
-      sdkOmittedValue,
-    )
-      ? this.uiPaidOnly
-      : uiPaidOnly as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly?,
-    uiPlaceholder: identical(uiPlaceholder, sdkOmittedValue) ? this.uiPlaceholder : uiPlaceholder as String?,
-    uiReadOnly: identical(
-      uiReadOnly,
-      sdkOmittedValue,
-    )
-      ? this.uiReadOnly
-      : uiReadOnly as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly?,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain(
+            default_: identical(default_, sdkOmittedValue)
+                ? this.default_
+                : default_ as String?,
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            maxLength: identical(maxLength, sdkOmittedValue)
+                ? this.maxLength
+                : maxLength as double?,
+            minLength: identical(minLength, sdkOmittedValue)
+                ? this.minLength
+                : minLength as double?,
+            pattern: identical(pattern, sdkOmittedValue)
+                ? this.pattern
+                : pattern as String?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType,
+            uiControl: identical(
+              uiControl,
+              sdkOmittedValue,
+            )
+                ? this.uiControl
+                : uiControl
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl,
+            uiDescription: identical(
+              uiDescription,
+              sdkOmittedValue,
+            )
+                ? this.uiDescription
+                : uiDescription
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription?,
+            uiDisabled: identical(
+              uiDisabled,
+              sdkOmittedValue,
+            )
+                ? this.uiDisabled
+                : uiDisabled
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled?,
+            uiFormattedValue: identical(
+              uiFormattedValue,
+              sdkOmittedValue,
+            )
+                ? this.uiFormattedValue
+                : uiFormattedValue
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue?,
+            uiHidden: identical(
+              uiHidden,
+              sdkOmittedValue,
+            )
+                ? this.uiHidden
+                : uiHidden
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden?,
+            uiLabel: identical(uiLabel, sdkOmittedValue)
+                ? this.uiLabel
+                : uiLabel as String?,
+            uiPaidOnly: identical(
+              uiPaidOnly,
+              sdkOmittedValue,
+            )
+                ? this.uiPaidOnly
+                : uiPaidOnly
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly?,
+            uiPlaceholder: identical(uiPlaceholder, sdkOmittedValue)
+                ? this.uiPlaceholder
+                : uiPlaceholder as String?,
+            uiReadOnly: identical(
+              uiReadOnly,
+              sdkOmittedValue,
+            )
+                ? this.uiReadOnly
+                : uiReadOnly
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly?,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain(
-    default_: json['default'] as String?,
-    description: json['description'] as String?,
-    maxLength: (json['maxLength'] as num?)?.toDouble(),
-    minLength: (json['minLength'] as num?)?.toDouble(),
-    pattern: json['pattern'] as String?,
-    type: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType>(
-      json['type'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    uiControl: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl>(
-      json['ui:control'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl.fromJson(json['ui:control'] as String)
-        : null,
-      'ui:control',
-    ),
-    uiDescription: json['ui:description'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription.fromJson(json['ui:description'])
-      : null,
-    uiDisabled: json['ui:disabled'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled.fromJson(json['ui:disabled'])
-      : null,
-    uiFormattedValue: json['ui:formatted-value'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue.fromJson(
-      json['ui:formatted-value'] as Map<String, dynamic>
-    ) : null,
-    uiHidden: json['ui:hidden'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden.fromJson(json['ui:hidden'])
-      : null,
-    uiLabel: json['ui:label'] as String?,
-    uiPaidOnly: json['ui:paid-only'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly.fromJson(json['ui:paid-only'] as bool)
-      : null,
-    uiPlaceholder: json['ui:placeholder'] as String?,
-    uiReadOnly: json['ui:read-only'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly.fromJson(json['ui:read-only'])
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain(
+            default_: json['default'] as String?,
+            description: json['description'] as String?,
+            maxLength: (json['maxLength'] as num?)?.toDouble(),
+            minLength: (json['minLength'] as num?)?.toDouble(),
+            pattern: json['pattern'] as String?,
+            type: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType>(
+              json['type'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            uiControl: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl>(
+              json['ui:control'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiControl
+                      .fromJson(json['ui:control'] as String)
+                  : null,
+              'ui:control',
+            ),
+            uiDescription: json['ui:description'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDescription
+                    .fromJson(json['ui:description'])
+                : null,
+            uiDisabled: json['ui:disabled'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiDisabled
+                    .fromJson(json['ui:disabled'])
+                : null,
+            uiFormattedValue: json['ui:formatted-value'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiFormattedValue
+                    .fromJson(
+                        json['ui:formatted-value'] as Map<String, dynamic>)
+                : null,
+            uiHidden: json['ui:hidden'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiHidden
+                    .fromJson(json['ui:hidden'])
+                : null,
+            uiLabel: json['ui:label'] as String?,
+            uiPaidOnly: json['ui:paid-only'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiPaidOnly
+                    .fromJson(json['ui:paid-only'] as bool)
+                : null,
+            uiPlaceholder: json['ui:placeholder'] as String?,
+            uiReadOnly: json['ui:read-only'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainUiReadOnly
+                    .fromJson(json['ui:read-only'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (default_ case final value?) 'default': value,
-    if (description case final value?) 'description': value,
-    if (maxLength case final value?) 'maxLength': value,
-    if (minLength case final value?) 'minLength': value,
-    if (pattern case final value?) 'pattern': value,
-    'type': type.toJson(),
-    'ui:control': uiControl.toJson(),
-    if (uiDescription case final value?) 'ui:description': value.toJson(),
-    if (uiDisabled case final value?) 'ui:disabled': value.toJson(),
-    if (uiFormattedValue case final value?) 'ui:formatted-value': value.toJson(),
-    if (uiHidden case final value?) 'ui:hidden': value.toJson(),
-    if (uiLabel case final value?) 'ui:label': value,
-    if (uiPaidOnly case final value?) 'ui:paid-only': value.toJson(),
-    if (uiPlaceholder case final value?) 'ui:placeholder': value,
-    if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
-  };
+        if (default_ case final value?) 'default': value,
+        if (description case final value?) 'description': value,
+        if (maxLength case final value?) 'maxLength': value,
+        if (minLength case final value?) 'minLength': value,
+        if (pattern case final value?) 'pattern': value,
+        'type': type.toJson(),
+        'ui:control': uiControl.toJson(),
+        if (uiDescription case final value?) 'ui:description': value.toJson(),
+        if (uiDisabled case final value?) 'ui:disabled': value.toJson(),
+        if (uiFormattedValue case final value?)
+          'ui:formatted-value': value.toJson(),
+        if (uiHidden case final value?) 'ui:hidden': value.toJson(),
+        if (uiLabel case final value?) 'ui:label': value,
+        if (uiPaidOnly case final value?) 'ui:paid-only': value.toJson(),
+        if (uiPlaceholder case final value?) 'ui:placeholder': value,
+        if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
+      };
 }
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String expr;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue(
-    {required this.expr}
-  );
+      {required this.expr});
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue Function(
-    {String expr}
-  ) get copyWith => _copyWith;
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue
+      Function({String expr}) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue _copyWith(
-    {Object? expr = sdkOmittedValue}
-  ) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue(
-    expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
-  );
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue
+      _copyWith({Object? expr = sdkOmittedValue}) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue(
+            expr: identical(expr, sdkOmittedValue) ? this.expr : expr as String,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue(
-    expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue(
+            expr: sdkRequired<String>(json['expr'] as String?, 'expr'),
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    'expr': expr,
-  };
+        'expr': expr,
+      };
 }
 
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders
-  implements SdkJsonModel {
+    implements SdkJsonModel {
   final String? description;
-  final List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem>? gitProviders;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType type;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl uiControl;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription? uiDescription;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled? uiDisabled;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue? uiFormattedValue;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden? uiHidden;
+  final List<
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem>?
+      gitProviders;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType
+      type;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl
+      uiControl;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription?
+      uiDescription;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled?
+      uiDisabled;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue?
+      uiFormattedValue;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden?
+      uiHidden;
   final String? uiLabel;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly? uiPaidOnly;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly?
+      uiPaidOnly;
   final String? uiPlaceholder;
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly? uiReadOnly;
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly?
+      uiReadOnly;
 
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders({
     this.description,
@@ -488,22 +618,33 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     this.uiReadOnly,
   });
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders Function({
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders
+      Function({
     String? description,
-    List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem>? gitProviders,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType type,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl uiControl,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription? uiDescription,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled? uiDisabled,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue? uiFormattedValue,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden? uiHidden,
+    List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem>?
+        gitProviders,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType
+        type,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl
+        uiControl,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription?
+        uiDescription,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled?
+        uiDisabled,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue?
+        uiFormattedValue,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden?
+        uiHidden,
     String? uiLabel,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly? uiPaidOnly,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly?
+        uiPaidOnly,
     String? uiPlaceholder,
-    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly? uiReadOnly,
+    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly?
+        uiReadOnly,
   }) get copyWith => _copyWith;
 
-  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders _copyWith({
+  CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders
+      _copyWith({
     Object? description = sdkOmittedValue,
     Object? gitProviders = sdkOmittedValue,
     Object? type = sdkOmittedValue,
@@ -516,179 +657,218 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     Object? uiPaidOnly = sdkOmittedValue,
     Object? uiPlaceholder = sdkOmittedValue,
     Object? uiReadOnly = sdkOmittedValue,
-  }) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders(
-    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
-    gitProviders: identical(
-      gitProviders,
-      sdkOmittedValue,
-    )
-      ? this.gitProviders
-      : gitProviders as List<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem>?,
-    type: identical(
-      type,
-      sdkOmittedValue,
-    )
-      ? this.type
-      : type as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType,
-    uiControl: identical(
-      uiControl,
-      sdkOmittedValue,
-    )
-      ? this.uiControl
-      : uiControl as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl,
-    uiDescription: identical(
-      uiDescription,
-      sdkOmittedValue,
-    )
-      ? this.uiDescription
-      : uiDescription as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription?,
-    uiDisabled: identical(
-      uiDisabled,
-      sdkOmittedValue,
-    )
-      ? this.uiDisabled
-      : uiDisabled as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled?,
-    uiFormattedValue: identical(
-      uiFormattedValue,
-      sdkOmittedValue,
-    )
-      ? this.uiFormattedValue
-      : uiFormattedValue as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue?,
-    uiHidden: identical(
-      uiHidden,
-      sdkOmittedValue,
-    )
-      ? this.uiHidden
-      : uiHidden as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden?,
-    uiLabel: identical(uiLabel, sdkOmittedValue) ? this.uiLabel : uiLabel as String?,
-    uiPaidOnly: identical(
-      uiPaidOnly,
-      sdkOmittedValue,
-    )
-      ? this.uiPaidOnly
-      : uiPaidOnly as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly?,
-    uiPlaceholder: identical(uiPlaceholder, sdkOmittedValue) ? this.uiPlaceholder : uiPlaceholder as String?,
-    uiReadOnly: identical(
-      uiReadOnly,
-      sdkOmittedValue,
-    )
-      ? this.uiReadOnly
-      : uiReadOnly as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly?,
-  );
+  }) =>
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders(
+            description: identical(description, sdkOmittedValue)
+                ? this.description
+                : description as String?,
+            gitProviders: identical(
+              gitProviders,
+              sdkOmittedValue,
+            )
+                ? this.gitProviders
+                : gitProviders as List<
+                    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem>?,
+            type: identical(
+              type,
+              sdkOmittedValue,
+            )
+                ? this.type
+                : type
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType,
+            uiControl: identical(
+              uiControl,
+              sdkOmittedValue,
+            )
+                ? this.uiControl
+                : uiControl
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl,
+            uiDescription: identical(
+              uiDescription,
+              sdkOmittedValue,
+            )
+                ? this.uiDescription
+                : uiDescription
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription?,
+            uiDisabled: identical(
+              uiDisabled,
+              sdkOmittedValue,
+            )
+                ? this.uiDisabled
+                : uiDisabled
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled?,
+            uiFormattedValue: identical(
+              uiFormattedValue,
+              sdkOmittedValue,
+            )
+                ? this.uiFormattedValue
+                : uiFormattedValue
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue?,
+            uiHidden: identical(
+              uiHidden,
+              sdkOmittedValue,
+            )
+                ? this.uiHidden
+                : uiHidden
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden?,
+            uiLabel: identical(uiLabel, sdkOmittedValue)
+                ? this.uiLabel
+                : uiLabel as String?,
+            uiPaidOnly: identical(
+              uiPaidOnly,
+              sdkOmittedValue,
+            )
+                ? this.uiPaidOnly
+                : uiPaidOnly
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly?,
+            uiPlaceholder: identical(uiPlaceholder, sdkOmittedValue)
+                ? this.uiPlaceholder
+                : uiPlaceholder as String?,
+            uiReadOnly: identical(
+              uiReadOnly,
+              sdkOmittedValue,
+            )
+                ? this.uiReadOnly
+                : uiReadOnly
+                    as CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly?,
+          );
 
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(Map<String, dynamic> json) =>
-    sdkKeepRawJson(CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders(
-    description: json['description'] as String?,
-    gitProviders: (json['git:providers'] as List?)?.map(
-      (e) => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem.fromJson(e as String)
-    ).toList(),
-    type: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType>(
-      json['type'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType.fromJson(json['type'] as String)
-        : null,
-      'type',
-    ),
-    uiControl: sdkRequired<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl>(
-      json['ui:control'] != null
-        ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl.fromJson(json['ui:control'] as String)
-        : null,
-      'ui:control',
-    ),
-    uiDescription: json['ui:description'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription.fromJson(json['ui:description'])
-      : null,
-    uiDisabled: json['ui:disabled'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled.fromJson(json['ui:disabled'])
-      : null,
-    uiFormattedValue: json['ui:formatted-value'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue.fromJson(
-      json['ui:formatted-value'] as Map<String, dynamic>
-    ) : null,
-    uiHidden: json['ui:hidden'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden.fromJson(json['ui:hidden'])
-      : null,
-    uiLabel: json['ui:label'] as String?,
-    uiPaidOnly: json['ui:paid-only'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly.fromJson(json['ui:paid-only'] as bool)
-      : null,
-    uiPlaceholder: json['ui:placeholder'] as String?,
-    uiReadOnly: json['ui:read-only'] != null
-      ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly.fromJson(json['ui:read-only'])
-      : null,
-  ), json);
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(
+          Map<String, dynamic> json) =>
+      sdkKeepRawJson(
+          CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders(
+            description: json['description'] as String?,
+            gitProviders: (json['git:providers'] as List?)
+                ?.map((e) =>
+                    CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersGitProvidersItem
+                        .fromJson(e as String))
+                .toList(),
+            type: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType>(
+              json['type'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersType
+                      .fromJson(json['type'] as String)
+                  : null,
+              'type',
+            ),
+            uiControl: sdkRequired<
+                CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl>(
+              json['ui:control'] != null
+                  ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiControl
+                      .fromJson(json['ui:control'] as String)
+                  : null,
+              'ui:control',
+            ),
+            uiDescription: json['ui:description'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDescription
+                    .fromJson(json['ui:description'])
+                : null,
+            uiDisabled: json['ui:disabled'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiDisabled
+                    .fromJson(json['ui:disabled'])
+                : null,
+            uiFormattedValue: json['ui:formatted-value'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiFormattedValue
+                    .fromJson(
+                        json['ui:formatted-value'] as Map<String, dynamic>)
+                : null,
+            uiHidden: json['ui:hidden'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiHidden
+                    .fromJson(json['ui:hidden'])
+                : null,
+            uiLabel: json['ui:label'] as String?,
+            uiPaidOnly: json['ui:paid-only'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiPaidOnly
+                    .fromJson(json['ui:paid-only'] as bool)
+                : null,
+            uiPlaceholder: json['ui:placeholder'] as String?,
+            uiReadOnly: json['ui:read-only'] != null
+                ? CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnly
+                    .fromJson(json['ui:read-only'])
+                : null,
+          ),
+          json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (description case final value?) 'description': value,
-    if (gitProviders case final value?) 'git:providers': value.map((item) => item.toJson()).toList(),
-    'type': type.toJson(),
-    'ui:control': uiControl.toJson(),
-    if (uiDescription case final value?) 'ui:description': value.toJson(),
-    if (uiDisabled case final value?) 'ui:disabled': value.toJson(),
-    if (uiFormattedValue case final value?) 'ui:formatted-value': value.toJson(),
-    if (uiHidden case final value?) 'ui:hidden': value.toJson(),
-    if (uiLabel case final value?) 'ui:label': value,
-    if (uiPaidOnly case final value?) 'ui:paid-only': value.toJson(),
-    if (uiPlaceholder case final value?) 'ui:placeholder': value,
-    if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
-  };
+        if (description case final value?) 'description': value,
+        if (gitProviders case final value?)
+          'git:providers': value.map((item) => item.toJson()).toList(),
+        'type': type.toJson(),
+        'ui:control': uiControl.toJson(),
+        if (uiDescription case final value?) 'ui:description': value.toJson(),
+        if (uiDisabled case final value?) 'ui:disabled': value.toJson(),
+        if (uiFormattedValue case final value?)
+          'ui:formatted-value': value.toJson(),
+        if (uiHidden case final value?) 'ui:hidden': value.toJson(),
+        if (uiLabel case final value?) 'ui:label': value,
+        if (uiPaidOnly case final value?) 'ui:paid-only': value.toJson(),
+        if (uiPlaceholder case final value?) 'ui:placeholder': value,
+        if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
+      };
 }
 
-sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue extends SdkUnion {
+sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue
+    extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue();
-  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue.fromJson(Object? json) {
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue.fromJson(
+      Object? json) {
     if (json is Map<String, dynamic>) {
-      final closest = sdkClosestMember<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>(
-        json,
-        [
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueString.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumber.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBoolean.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArray.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelect.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButton.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegion.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(json)
-          ),
-          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersModel(
-            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(json)
-          ),
-        ]);
-      if (closest != null) { return closest; }
+      final closest = sdkClosestMember<
+              CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>(
+          json, [
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueString
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumber
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBoolean
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArray
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelect
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButton
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegion
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain
+                .fromJson(json)),
+        () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders
+                .fromJson(json)),
+      ]);
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException(
-      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue"
-    );
+        "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue");
   }
 }
 
 final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel
-  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue {
-  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueString value;
-  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel(this.value);
-  @override Object? toJson() => value.toJson();
+    extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueString
+      value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel(
+      this.value);
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -8,65 +8,90 @@ sealed class CreateProjectResponseLink extends SdkUnion {
   factory CreateProjectResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
       final closest = sdkClosestMember<CreateProjectResponseLink>(json, [
-        () => CreateProjectResponseLinkGithubModel(CreateProjectResponseLinkGithub.fromJson(json)),
-        () => CreateProjectResponseLinkGithubLimitedModel(CreateProjectResponseLinkGithubLimited.fromJson(json)),
-        () => CreateProjectResponseLinkGithubCustomHostModel(CreateProjectResponseLinkGithubCustomHost.fromJson(json)),
-        () => CreateProjectResponseLinkGitlabModel(CreateProjectResponseLinkGitlab.fromJson(json)),
-        () => CreateProjectResponseLinkBitbucketModel(CreateProjectResponseLinkBitbucket.fromJson(json)),
-        () => CreateProjectResponseLinkVercelModel(CreateProjectResponseLinkVercel.fromJson(json)),
-        () => CreateProjectResponseLinkV0Model(CreateProjectResponseLinkV0.fromJson(json)),
-        () => CreateProjectResponseLinkCursorOriginModel(CreateProjectResponseLinkCursorOrigin.fromJson(json)),
+        () => CreateProjectResponseLinkGithubModel(
+            CreateProjectResponseLinkGithub.fromJson(json)),
+        () => CreateProjectResponseLinkGithubLimitedModel(
+            CreateProjectResponseLinkGithubLimited.fromJson(json)),
+        () => CreateProjectResponseLinkGithubCustomHostModel(
+            CreateProjectResponseLinkGithubCustomHost.fromJson(json)),
+        () => CreateProjectResponseLinkGitlabModel(
+            CreateProjectResponseLinkGitlab.fromJson(json)),
+        () => CreateProjectResponseLinkBitbucketModel(
+            CreateProjectResponseLinkBitbucket.fromJson(json)),
+        () => CreateProjectResponseLinkVercelModel(
+            CreateProjectResponseLinkVercel.fromJson(json)),
+        () => CreateProjectResponseLinkV0Model(
+            CreateProjectResponseLinkV0.fromJson(json)),
+        () => CreateProjectResponseLinkCursorOriginModel(
+            CreateProjectResponseLinkCursorOrigin.fromJson(json)),
       ]);
-      if (closest != null) { return closest; }
+      if (closest != null) {
+        return closest;
+      }
     }
     throw FormatException("No variant matched for CreateProjectResponseLink");
   }
 }
 
-final class CreateProjectResponseLinkGithubModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkGithubModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkGithub value;
   const CreateProjectResponseLinkGithubModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseLinkGithubLimitedModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkGithubLimitedModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkGithubLimited value;
   const CreateProjectResponseLinkGithubLimitedModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseLinkGithubCustomHostModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkGithubCustomHostModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkGithubCustomHost value;
   const CreateProjectResponseLinkGithubCustomHostModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseLinkGitlabModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkGitlabModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkGitlab value;
   const CreateProjectResponseLinkGitlabModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseLinkBitbucketModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkBitbucketModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkBitbucket value;
   const CreateProjectResponseLinkBitbucketModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseLinkVercelModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkVercelModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkVercel value;
   const CreateProjectResponseLinkVercelModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
 final class CreateProjectResponseLinkV0Model extends CreateProjectResponseLink {
   final CreateProjectResponseLinkV0 value;
   const CreateProjectResponseLinkV0Model(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }
 
-final class CreateProjectResponseLinkCursorOriginModel extends CreateProjectResponseLink {
+final class CreateProjectResponseLinkCursorOriginModel
+    extends CreateProjectResponseLink {
   final CreateProjectResponseLinkCursorOrigin value;
   const CreateProjectResponseLinkCursorOriginModel(this.value);
-  @override Object? toJson() => value.toJson();
+  @override
+  Object? toJson() => value.toJson();
 }

@@ -7,16 +7,22 @@ part of 'inline.dart';
 enum CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType {
   split;
 
-  static CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType fromJson(String value) {
+  static CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType fromJson(
+      String value) {
     switch (value) {
-      case 'split': return CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType.split;
-      default: throw ArgumentError('Unknown CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType: $value');
+      case 'split':
+        return CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType
+            .split;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType.split: return 'split';
+      case CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType.split:
+        return 'split';
     }
   }
 
@@ -25,41 +31,55 @@ enum CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitType {
 }
 
 final class CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType {
-
   final String value;
 
-  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType._(this.value);
+  const CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType._(
+      this.value);
 
-  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType.fromJson(String value) =>
-    CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType._(value);
+  factory CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType.fromJson(
+          String value) =>
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType._(
+          value);
 
-  static const entity = CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType._('entity');
+  static const entity =
+      CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType._(
+          'entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType && other.value == value;
+      other
+          is CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType {
   rollout;
 
-  static CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType fromJson(String value) {
+  static CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+      fromJson(String value) {
     switch (value) {
-      case 'rollout': return CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType.rollout;
-      default: throw ArgumentError('Unknown CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType: $value');
+      case 'rollout':
+        return CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+            .rollout;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType.rollout: return 'rollout';
+      case CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType
+            .rollout:
+        return 'rollout';
     }
   }
 
@@ -70,16 +90,23 @@ enum CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutType {
 enum CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType {
   experiment;
 
-  static CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType fromJson(String value) {
+  static CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+      fromJson(String value) {
     switch (value) {
-      case 'experiment': return CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType.experiment;
-      default: throw ArgumentError('Unknown CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType: $value');
+      case 'experiment':
+        return CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+            .experiment;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType.experiment: return 'experiment';
+      case CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType
+            .experiment:
+        return 'experiment';
     }
   }
 
@@ -88,67 +115,83 @@ enum CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentType {
 }
 
 final class CreateFlagResponseVariantsItemValuePreset {
-
   final bool value;
 
   const CreateFlagResponseVariantsItemValuePreset._(this.value);
 
   factory CreateFlagResponseVariantsItemValuePreset.fromJson(bool value) =>
-    CreateFlagResponseVariantsItemValuePreset._(value);
+      CreateFlagResponseVariantsItemValuePreset._(value);
 
   static const false_ = CreateFlagResponseVariantsItemValuePreset._(false);
   static const true_ = CreateFlagResponseVariantsItemValuePreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
-
   @override
-  bool operator ==(Object other) => other is CreateFlagResponseVariantsItemValuePreset && other.value == value;
-
-  @override int get hashCode => value.hashCode;
-
-}
-
-final class CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType {
-
-  final String value;
-
-  const CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(this.value);
-
-  factory CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType.fromJson(String value) =>
-    CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(value);
-
-  static const listInline = CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._('list/inline');
-  static const list = CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._('list');
-
-  String toJson() => value;
-
-  @override String toString() => value.toString();
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType && other.value == value;
+      other is CreateFlagResponseVariantsItemValuePreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
+  @override
+  int get hashCode => value.hashCode;
+}
 
+final class CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType {
+  final String value;
+
+  const CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+      this.value);
+
+  factory CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType.fromJson(
+          String value) =>
+      CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+          value);
+
+  static const listInline =
+      CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+          'list/inline');
+  static const list =
+      CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType._(
+          'list');
+
+  String toJson() => value;
+
+  @override
+  String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+      other
+          is CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType &&
+      other.value == value;
+
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType {
   segment;
 
-  static CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType fromJson(String value) {
+  static CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType
+      fromJson(String value) {
     switch (value) {
-      case 'segment': return CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType.segment;
-      default: throw ArgumentError(
-        'Unknown CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType: $value'
-      );
+      case 'segment':
+        return CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType
+            .segment;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType.segment: return 'segment';
+      case CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType
+            .segment:
+        return 'segment';
     }
   }
 
@@ -159,16 +202,23 @@ enum CreateFlagSegmentResponseDataRulesItemConditionsItemLhsSegmentType {
 enum CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType {
   entity;
 
-  static CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType fromJson(String value) {
+  static CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType
+      fromJson(String value) {
     switch (value) {
-      case 'entity': return CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType.entity;
-      default: throw ArgumentError('Unknown CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType: $value');
+      case 'entity':
+        return CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType
+            .entity;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType.entity: return 'entity';
+      case CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType
+            .entity:
+        return 'entity';
     }
   }
 
@@ -177,89 +227,114 @@ enum CreateFlagSegmentResponseDataRulesItemConditionsItemLhsEntityType {
 }
 
 final class CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType {
-
   final String value;
 
-  const CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._(this.value);
+  const CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._(
+      this.value);
 
-  factory CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType.fromJson(String value) =>
-    CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._(value);
+  factory CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType.fromJson(
+          String value) =>
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._(
+          value);
 
-  static const list = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._('list');
-  static const listInline = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._('list/inline');
+  static const list =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._(
+          'list');
+  static const listInline =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType._(
+          'list/inline');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType && other.value == value;
+      other
+          is CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType {
-
   final String value;
 
-  const CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType._(this.value);
+  const CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType._(
+      this.value);
 
-  factory CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType.fromJson(String value) =>
-    CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType._(value);
+  factory CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType.fromJson(
+          String value) =>
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType._(value);
 
-  static const regex = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType._('regex');
+  static const regex =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType._(
+          'regex');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType && other.value == value;
+      other
+          is CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 final class CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset {
-
   final bool value;
 
-  const CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(this.value);
+  const CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(
+      this.value);
 
-  factory CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset.fromJson(bool value) =>
-    CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(value);
+  factory CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset.fromJson(
+          bool value) =>
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(value);
 
-  static const false_ = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(false);
-  static const true_ = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(true);
+  static const false_ =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(false);
+  static const true_ =
+      CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset._(true);
 
   bool toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset && other.value == value;
+      other is CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateFlagSegmentResponseDataRulesItemOutcomeAllType {
   all;
 
-  static CreateFlagSegmentResponseDataRulesItemOutcomeAllType fromJson(String value) {
+  static CreateFlagSegmentResponseDataRulesItemOutcomeAllType fromJson(
+      String value) {
     switch (value) {
-      case 'all': return CreateFlagSegmentResponseDataRulesItemOutcomeAllType.all;
-      default: throw ArgumentError('Unknown CreateFlagSegmentResponseDataRulesItemOutcomeAllType: $value');
+      case 'all':
+        return CreateFlagSegmentResponseDataRulesItemOutcomeAllType.all;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagSegmentResponseDataRulesItemOutcomeAllType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagSegmentResponseDataRulesItemOutcomeAllType.all: return 'all';
+      case CreateFlagSegmentResponseDataRulesItemOutcomeAllType.all:
+        return 'all';
     }
   }
 
@@ -268,41 +343,50 @@ enum CreateFlagSegmentResponseDataRulesItemOutcomeAllType {
 }
 
 final class CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType {
-
   final String value;
 
-  const CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType._(this.value);
+  const CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType._(
+      this.value);
 
-  factory CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType.fromJson(String value) =>
-    CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType._(value);
+  factory CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType.fromJson(
+          String value) =>
+      CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType._(value);
 
-  static const entity = CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType._('entity');
+  static const entity =
+      CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType._('entity');
 
   String toJson() => value;
 
-  @override String toString() => value.toString();
+  @override
+  String toString() => value.toString();
 
   @override
   bool operator ==(Object other) =>
-    other is CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType && other.value == value;
+      other is CreateFlagSegmentResponseDataRulesItemOutcomeSplitBaseType &&
+      other.value == value;
 
-  @override int get hashCode => value.hashCode;
-
+  @override
+  int get hashCode => value.hashCode;
 }
 
 enum CreateFlagSegmentResponseDataRulesItemOutcomeSplitType {
   split;
 
-  static CreateFlagSegmentResponseDataRulesItemOutcomeSplitType fromJson(String value) {
+  static CreateFlagSegmentResponseDataRulesItemOutcomeSplitType fromJson(
+      String value) {
     switch (value) {
-      case 'split': return CreateFlagSegmentResponseDataRulesItemOutcomeSplitType.split;
-      default: throw ArgumentError('Unknown CreateFlagSegmentResponseDataRulesItemOutcomeSplitType: $value');
+      case 'split':
+        return CreateFlagSegmentResponseDataRulesItemOutcomeSplitType.split;
+      default:
+        throw ArgumentError(
+            'Unknown CreateFlagSegmentResponseDataRulesItemOutcomeSplitType: $value');
     }
   }
 
   String toJson() {
     switch (this) {
-      case CreateFlagSegmentResponseDataRulesItemOutcomeSplitType.split: return 'split';
+      case CreateFlagSegmentResponseDataRulesItemOutcomeSplitType.split:
+        return 'split';
     }
   }
 
